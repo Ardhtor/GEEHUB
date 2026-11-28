@@ -162,9 +162,9 @@ const server=http.createServer(async(req,res)=>{
         return send(res,400,{ok:false,error:"A non-empty image title of 300 characters or fewer is required."});
       }
       if(typeof input.dataUrl!=="string")return send(res,400,{ok:false,error:"A base64 image data URL is required."});
-      const match=input.dataUrl.match(/^data:(image\\/(?:png|jpeg|webp));base64,([A-Za-z0-9+/=\\r\\n]+)$/);
+      const match=input.dataUrl.match(/^data:(image\/(?:png|jpeg|webp));base64,([A-Za-z0-9+/=\r\n]+)$/);
       if(!match)return send(res,415,{ok:false,error:"Only PNG, JPEG, and WebP images are accepted."});
-      const mime=match[1],bytes=Buffer.from(match[2].replace(/\\s/g,""),"base64");
+      const mime=match[1],bytes=Buffer.from(match[2].replace(/\s/g,""),"base64");
       if(!bytes.length||bytes.length>MAX_MEDIA_BYTES)return send(res,413,{ok:false,error:"Image output is empty or exceeds the 16 MB limit."});
       const validSignature=mime==="image/png"
         ? bytes.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]))

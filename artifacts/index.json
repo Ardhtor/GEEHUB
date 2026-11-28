@@ -22506,6 +22506,97 @@
       "canon": "unclassified",
       "dreamable": true,
       "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "activity-world-pulse-000392",
+      "created_at": "2026-11-28T14:21:31.909151+00:00",
+      "source": "tractus-world-engine",
+      "kind": "activity-event",
+      "title": "COLOSSAL ESCALATION",
+      "content": "NICK: A detail returns in COLOSSAL ESCALATION: Cloud moves behind the upper floors while he turns with the same unhurried gesture. The building measures the new state; the old room remains legible inside the view.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was research/embodied-scale/colossal-escalation.json.",
+      "lineage": {
+        "event_id": "world-pulse-000392",
+        "event": {
+          "id": "world-pulse-000392",
+          "pulse": 392,
+          "time": "2026-11-28T14:21:31.909151+00:00",
+          "actor": "TYLER",
+          "world": "COLOSSAL ESCALATION",
+          "region_id": "colossal-escalation",
+          "previous_region_id": "colossal-escalation",
+          "phase": "MEMORY",
+          "source": "research/embodied-scale/colossal-escalation.json",
+          "desire_state": "recognition",
+          "action": "NICK: A detail returns in COLOSSAL ESCALATION: Cloud moves behind the upper floors while he turns with the same unhurried gesture. The building measures the new state; the old room remains legible inside the view.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was research/embodied-scale/colossal-escalation.json.",
+          "narrative_rule": "comparison can become differentiation",
+          "relation": null,
+          "next_region": null,
+          "pressure": 1.0,
+          "memory": 1.0,
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-11-28T14:21:31.909151+00:00",
+          "inscription": "same-event",
+          "inscription_source": "tractus-world-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "world-production-000392",
+      "created_at": "2026-11-28T14:21:31.909151+00:00",
+      "source": "GEEHUB autonomous world engine",
+      "kind": "world-production",
+      "title": "MEMORY / COLOSSAL ESCALATION / research/embodied-scale/colossal-escalation.json",
+      "content": "NICK: A detail returns in COLOSSAL ESCALATION: Cloud moves behind the upper floors while he turns with the same unhurried gesture. The building measures the new state; the old room remains legible inside the view.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was research/embodied-scale/colossal-escalation.json.",
+      "production_note": "The world resolved its memory rule and retained the earlier state.",
+      "lineage": {
+        "pulse": 392,
+        "actor": "TYLER",
+        "world": "COLOSSAL ESCALATION",
+        "region_id": "colossal-escalation",
+        "source": "research/embodied-scale/colossal-escalation.json",
+        "phase": "MEMORY",
+        "relation": null
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue the retained world state"
+    },
+    {
+      "id": "activity-northgate-campus-00223",
+      "created_at": "2026-11-28T14:21:31.996074+00:00",
+      "source": "northgate-campus-engine",
+      "kind": "activity-event",
+      "title": "SUPPER IN THE COMMON KITCHEN",
+      "content": "The kitchen fills gradually. Someone has put rice on, another is chopping vegetables, and a third is trying to rescue a pan from yesterday. The conversation moves between coursework, a new record, and who has borrowed the good screwdriver. Nobody eats alone unless he wants to.",
+      "lineage": {
+        "event_id": "northgate-campus-00223",
+        "event": {
+          "id": "northgate-campus-00223",
+          "cycle": 223,
+          "world_pulse": 392,
+          "at": "2026-11-28T14:21:31.996074+00:00",
+          "region": "founders-dormitory",
+          "title": "SUPPER IN THE COMMON KITCHEN",
+          "kind": "dormitory",
+          "participants": [
+            "Dan Roman",
+            "Marek Ionescu",
+            "Elliot Ward",
+            "Noah Bell"
+          ],
+          "description": "The kitchen fills gradually. Someone has put rice on, another is chopping vegetables, and a third is trying to rescue a pan from yesterday. The conversation moves between coursework, a new record, and who has borrowed the good screwdriver. Nobody eats alone unless he wants to.",
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-11-28T14:21:31.996074+00:00",
+          "inscription": "same-event",
+          "inscription_source": "northgate-campus-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
     }
   ]
 }

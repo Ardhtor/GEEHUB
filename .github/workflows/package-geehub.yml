@@ -33,6 +33,7 @@ jobs:
           node --check tools/prepare-bridge-render-job.js
           node --check tools/extract-source-frames.js
           node --check tools/register-camera.js
+          node --check tools/build-scene-plate.js
           node --check tools/compose-growth-frame.js
           node --check tools/compose-growth-sequence.js
           npm run prepare:render -- --help
@@ -40,6 +41,7 @@ jobs:
           npm run compose:sequence -- --help
           npm run extract:frames -- --help
           npm run register:camera -- --help
+          npm run build:scene-plate -- --help
 
       - name: Validate Resolve Free bridge consumer
         working-directory: engine/growth-video-studio/integrations/davinci-resolve-free

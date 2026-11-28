@@ -178,6 +178,57 @@ function validateArtifactInput(plate, cameraRegistration, maxPixels) {
   return { width, height, pixelCount, coveredPixels, unresolvedPixels, hiddenPixels };
 }
 
+
+function validateSourceEvidence(evidence, plate, cameraRegistration) {
+  if (evidence === undefined) return false;
+  const fileEvidence = cameraRegistration?.fileEvidence;
+  const sha = value => typeof value === "string" && /^[a-f0-9]{64}$/i.test(value);
+  if (evidence?.schema !== "geehub.scene-plate-source-evidence.v1" ||
+      evidence.status !== "verified" ||
+      evidence.sourceFrameDerivationVerified !== false ||
+      evidence.pixelSemanticsVerified !== false ||
+      !Number.isSafeInteger(evidence.frameCount) ||
+      evidence.frameCount !== plate.frameNumbers.length ||
+      !Array.isArray(evidence.frames) ||
+      evidence.frames.length !== plate.frameNumbers.length ||
+      !sha(evidence.manifest?.sha256) ||
+      !sha(evidence.sourceFrameIndex?.sha256) ||
+      !sha(evidence.segmentationFrameSet?.sha256) ||
+      !sha(evidence.cameraRegistrationArtifact?.sha256) ||
+      !sha(evidence.cameraRegistrationArtifact?.receiptSha256) ||
+      evidence.cameraRegistrationArtifact?.checksum !== cameraRegistration.checksum ||
+      evidence.cameraRegistrationArtifact?.id !== cameraRegistration.id ||
+      evidence.cameraRegistrationArtifact?.status !== "verified" ||
+      cameraRegistration.cameraRegistrationIndependentlyVerified !== true ||
+      fileEvidence?.status !== "verified" ||
+      evidence.manifest.sha256 !== fileEvidence.manifest?.sha256 ||
+      evidence.sourceFrameIndex.sha256 !== fileEvidence.sourceFrameIndex?.sha256 ||
+      evidence.segmentationFrameSet.sha256 !== fileEvidence.segmentationFrameSet?.sha256 ||
+      evidence.frames.length !== fileEvidence.frames?.length) {
+    fail("scene-plate-artifact-source-evidence-invalid", "File-backed scene-plate source evidence is incomplete or does not match the camera registration");
+  }
+  for (let index = 0; index < evidence.frames.length; index += 1) {
+    const item = evidence.frames[index];
+    const measured = fileEvidence.frames[index];
+    if (item?.frame !== plate.frameNumbers[index] ||
+        item?.timeSeconds !== plate.frameTimesSeconds[index] ||
+        item?.frame !== measured?.frame ||
+        item?.timeSeconds !== measured?.timeSeconds ||
+        item?.sourceFrame?.sha256 !== measured?.sourceFrame?.sha256 ||
+        item?.sourceFrame?.file !== measured?.sourceFrame?.file ||
+        item?.bodyMask?.uri !== measured?.bodyMask?.uri ||
+        item?.bodyMask?.sha256 !== measured?.bodyMask?.sha256 ||
+        item?.protectedFaceMask?.uri !== measured?.protectedFaceMask?.uri ||
+        item?.protectedFaceMask?.sha256 !== measured?.protectedFaceMask?.sha256 ||
+        !sha(item.sourceFrame?.sha256) ||
+        !sha(item.bodyMask?.sha256) ||
+        !sha(item.protectedFaceMask?.sha256)) {
+      fail("scene-plate-artifact-source-frame-mismatch", "Source evidence does not match the camera measurement at frame " + plate.frameNumbers[index]);
+    }
+  }
+  return true;
+}
+
 function encodeBinaryMask(mask, width, height, limits) {
   const rgba = new Uint8Array(mask.length * 4);
   for (let pixel = 0; pixel < mask.length; pixel += 1) {
@@ -300,12 +351,14 @@ async function createOutputDirectory(requestedPath) {
 export async function writeTemporalScenePlateArtifact({
   plate,
   cameraRegistration,
+  sourceEvidence,
   outputDirectory,
   maxPixels = DEFAULT_MAX_PIXELS,
   maxOutputBytes = DEFAULT_MAX_OUTPUT_BYTES
 } = {}) {
   const limits = validateLimits({ maxPixels, maxOutputBytes });
   const summary = validateArtifactInput(plate, cameraRegistration, limits.maxPixels);
+  const independentlyVerified = validateSourceEvidence(sourceEvidence, plate, cameraRegistration);
   const pngLimits = { maxPixels: limits.maxPixels, maxBytes: DEFAULT_MAX_OUTPUT_BYTES };
   const plateBytes = encodeRgbaPng({
     width: summary.width,
@@ -362,8 +415,11 @@ export async function writeTemporalScenePlateArtifact({
       checksum: cameraRegistration.checksum,
       mode: cameraRegistration.mode,
       verificationMethod: cameraRegistration.verificationMethod,
-      independentlyVerified: false
+      independentlyVerified,
+      artifactSha256: sourceEvidence?.cameraRegistrationArtifact?.sha256 ?? null,
+      receiptSha256: sourceEvidence?.cameraRegistrationArtifact?.receiptSha256 ?? null
     },
+    sourceEvidence: sourceEvidence ? structuredClone(sourceEvidence) : null,
     thresholds: structuredClone(plate.thresholds),
     counts: {
       hiddenPixels: summary.hiddenPixels,
@@ -384,12 +440,14 @@ export async function writeTemporalScenePlateArtifact({
       ]
     },
     sourceFrameDerivationVerified: false,
-    cameraRegistrationIndependentlyVerified: false,
+    cameraRegistrationIndependentlyVerified: independentlyVerified,
     pixelSemanticsVerified: false,
     unresolvedPixelsRemainTransparent: true,
     donorSamplesSynthesized: false,
     inputBuffersModified: false,
-    note: "This is a durable repair-plate artifact from an already-built in-memory scene plate. It preserves per-pixel donor provenance and unresolved regions. It does not read or revalidate source files, estimate camera motion, prove mask anatomy, composite the transformed body, or export a finished frame."
+    note: independentlyVerified
+      ? "This repair plate was rebuilt from source and mask files rehashed against a persisted, independently measured camera-registration artifact. Source-video derivation and anatomical mask semantics remain unverified; the artifact does not composite the transformed body or export a finished frame."
+      : "This is a durable repair-plate artifact from an already-built in-memory scene plate. It preserves per-pixel donor provenance and unresolved regions but does not independently revalidate source files or camera motion."
   };
   const receiptBytes = Buffer.from(JSON.stringify(receipt, null, 2) + "\n", "utf8");
   const totalBytes = payloads.reduce((sum, item) => sum + item.bytes.length, receiptBytes.length);

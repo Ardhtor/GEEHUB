@@ -467,6 +467,46 @@ the transformed body, or export a finished frame. The receipt therefore keeps
 `pixelSemanticsVerified` false.
 
 
+
+## File-backed temporal scene-plate construction
+
+`core/scene-plate-files.js` exports
+`buildTemporalScenePlateFromFiles()`. It reopens the registered source-frame
+index, segmentation sidecar, source PNGs, body masks, protected-face masks,
+camera-registration JSON, and the camera artifact's adjacent receipt. The
+camera record must be independently verified and must still match the exact
+manifest revision, index checksum, sidecar checksum, frame identities, and
+per-file digests recorded when the camera was measured.
+
+Only after those checks does the worker decode the same source/mask files,
+rebuild the conservative temporal donor plate, and call the existing
+`writeTemporalScenePlateArtifact()`. The resulting receipt includes the
+camera-registration artifact and receipt digests, the manifest/index/sidecar
+digests, and per-frame source/mask evidence. A changed source or mask, stale
+camera artifact, altered receipt, moving-camera result, or mismatched frame
+prevents output creation.
+
+Run with Node 22 and the same local Dropbox mirror used for camera intake:
+
+~~~bash
+GEEHUB_DROPBOX_ROOT="$HOME/Library/CloudStorage/Dropbox" \
+  npm run build:scene-plate -- \
+  ./registered-manifest.json \
+  segmentation-frame-set-id \
+  ./source-frames/source-frame-index.json \
+  ./camera-registration.json \
+  ./scene-plate
+~~~
+
+A successful plate may still be partial: unresolved pixels remain transparent
+and `readyForComposite` stays false. The camera measurement is now carried as
+independently verified because its exact source and mask files are rehashed
+again during plate construction. `sourceFrameDerivationVerified` remains
+false because this worker does not rerun FFmpeg against the original video;
+`pixelSemanticsVerified` remains false because binary masks are not proof of
+anatomical correctness. No transformed body is composited and no video is
+exported by this command.
+
 ## Single-frame evidence-bound compositor
 
 `core/complete-frame-compositor.js` exports

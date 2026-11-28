@@ -375,3 +375,16 @@ The record still does not prove that the indexed PNGs came from the original sou
 
 The workshop can now measure the room from the same registered image files that the production sequence uses, and can keep the evidence beside the measurement. The next bench must read that durable camera record, reconstruct the scene plate from those same files, and carry the camera measurement's status into the plate receipt. Only then should the transformed figure be allowed back into the recovered room.
 
+
+
+## 2026-11-28 — The measuring table feeds the plate bench
+
+The scene-plate bench now takes its material from the same registered files that the camera instrument measured. It reopens the bridge manifest, the segmentation sidecar, the source-frame index, every extracted PNG, and both masks for every frame. It also reopens the camera-registration JSON and its adjacent receipt. The bench checks that the receipt names the same artifact bytes, that the camera record names the same manifest revision and sidecar, and that each source and mask digest still matches the evidence captured at measurement time.
+
+Only a verified fixed-camera record is admitted. A measured translation or an inconclusive camera remains outside the repair bench. The source images and masks are decoded again, then passed to the existing donor-consensus algorithm. The plate is not rebuilt from stale in-memory buffers and does not rely on the camera file's checksum alone. A mask changed after camera measurement is rejected even if the surrounding manifest still exists.
+
+The existing artifact writer receives the revalidated source evidence. Its receipt now carries the camera-registration artifact and receipt digests, the manifest, source-index and segmentation-sidecar digests, and each frame's source and mask digests. The camera-registration status is recorded as independently verified only after the new intake has rechecked those same files. The source-video derivation flag remains false because this stage does not rerun FFmpeg; anatomical mask semantics remain false because a binary mask is not proof that the correct body or face was identified.
+
+Four focused tests were added for a successful file-backed plate, a mask changed after camera measurement, a tampered camera receipt, and a moving-camera record. The package workflow will run these through the existing Node test command and explicitly check the new CLI syntax and help path. At this entry, those CI checks have not yet completed, so the tests are recorded as committed, not passed. No local Mac, Dropbox mirror, Resolve session, or personal footage was accessed.
+
+The plate bench can now rebuild its repair surface from the exact files that justified the camera measurement. The next step is to read the persisted plate back through its receipt and provenance ledger, then make the sequence compositor consume that verified artifact rather than trusting an in-memory plate object.

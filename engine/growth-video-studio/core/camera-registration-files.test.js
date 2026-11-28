@@ -13,6 +13,7 @@ import {
   estimateFixedCameraRegistrationFromFiles,
   readCameraRegistrationArtifact
 } from "./camera-registration-files.js";
+import { buildTemporalScenePlateFromFiles } from "./scene-plate-files.js";
 import { cameraRegistrationChecksum } from "./camera-registration.js";
 
 const WIDTH = 128;
@@ -398,4 +399,89 @@ test("rejects a source-index timestamp that differs from its registered segmenta
       code: "camera-registration-frame-lineage"
     });
   });
+});
+ 
+test("rebuilds and persists a scene plate from the exact camera-registered source and mask files", async () => {
+  await withFixture(async fixture => {
+    const camera = await runRegistration(fixture);
+    const result = await buildTemporalScenePlateFromFiles({
+      manifestPath: fixture.manifestPath,
+      segmentationFrameSetId: "segmentation-camera-file-test",
+      sourceFrameIndexPath: fixture.indexPath,
+      cameraRegistrationPath: fixture.outputPath,
+      dropboxRoot: fixture.dropboxRoot,
+      outputDirectory: path.join(fixture.directory, "scene-plate")
+    });
+    assert.equal(result.status, "complete");
+    assert.equal(result.repairStatus, "ready-for-composite");
+    assert.equal(result.readyForComposite, true);
+    assert.equal(result.cameraRegistrationIndependentlyVerified, true);
+    assert.equal(result.sourceFrameDerivationVerified, false);
+    assert.equal(result.pixelSemanticsVerified, false);
+    assert.equal(result.cameraRegistrationArtifactSha256, camera.artifactSha256);
+    const receipt = JSON.parse((await readFile(result.receiptPath)).toString("utf8"));
+    assert.equal(receipt.cameraRegistrationIndependentlyVerified, true);
+    assert.equal(receipt.cameraRegistration.artifactSha256, camera.artifactSha256);
+    assert.equal(receipt.sourceEvidence.schema, "geehub.scene-plate-source-evidence.v1");
+    assert.equal(receipt.sourceEvidence.frames.length, 3);
+    assert.equal(receipt.sourceEvidence.sourceFrameDerivationVerified, false);
+    assert.equal(receipt.sourceEvidence.pixelSemanticsVerified, false);
+    assert.equal(receipt.files.plate.sha256, digest(await readFile(
+      path.join(result.outputDirectory, "scene-plate.png")
+    )));
+  });
+});
+
+test("refuses a mask changed after camera measurement", async () => {
+  await withFixture(async fixture => {
+    await runRegistration(fixture);
+    const maskUri = fixture.sidecar.frames[0].bodyMask.uri;
+    const maskPath = path.join(
+      fixture.dropboxRoot, "GEEHUB", maskUri.slice("dropbox://GEEHUB/".length)
+    );
+    const bytes = await readFile(maskPath);
+    bytes[bytes.length - 1] ^= 1;
+    await writeFile(maskPath, bytes);
+    await assert.rejects(buildTemporalScenePlateFromFiles({
+      manifestPath: fixture.manifestPath,
+      segmentationFrameSetId: "segmentation-camera-file-test",
+      sourceFrameIndexPath: fixture.indexPath,
+      cameraRegistrationPath: fixture.outputPath,
+      dropboxRoot: fixture.dropboxRoot,
+      outputDirectory: path.join(fixture.directory, "rejected-plate")
+    }), { code: "scene-plate-mask-evidence-mismatch" });
+    await assert.rejects(readFile(path.join(fixture.directory, "rejected-plate")), { code: "ENOENT" });
+  });
+});
+
+test("requires the camera-registration receipt to match the persisted artifact", async () => {
+  await withFixture(async fixture => {
+    await runRegistration(fixture);
+    const receiptPath = fixture.outputPath + ".receipt.json";
+    const receipt = JSON.parse((await readFile(receiptPath)).toString("utf8"));
+    receipt.cameraRegistration.sha256 = "f".repeat(64);
+    await writeFile(receiptPath, JSON.stringify(receipt, null, 2) + "\n");
+    await assert.rejects(buildTemporalScenePlateFromFiles({
+      manifestPath: fixture.manifestPath,
+      segmentationFrameSetId: "segmentation-camera-file-test",
+      sourceFrameIndexPath: fixture.indexPath,
+      cameraRegistrationPath: fixture.outputPath,
+      dropboxRoot: fixture.dropboxRoot,
+      outputDirectory: path.join(fixture.directory, "rejected-receipt")
+    }), { code: "scene-plate-camera-evidence-mismatch" });
+  });
+});
+
+test("refuses a measured moving camera before creating a scene plate", async () => {
+  await withFixture(async fixture => {
+    await runRegistration(fixture);
+    await assert.rejects(buildTemporalScenePlateFromFiles({
+      manifestPath: fixture.manifestPath,
+      segmentationFrameSetId: "segmentation-camera-file-test",
+      sourceFrameIndexPath: fixture.indexPath,
+      cameraRegistrationPath: fixture.outputPath,
+      dropboxRoot: fixture.dropboxRoot,
+      outputDirectory: path.join(fixture.directory, "moving-camera-plate")
+    }), { code: "scene-plate-camera-evidence-mismatch" });
+  }, { movingCamera: true });
 });

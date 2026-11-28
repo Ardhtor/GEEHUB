@@ -619,3 +619,238 @@ export async function estimateFixedCameraRegistrationFromFiles({
     receiptSha256: receiptOutput.sha256
   };
 }
+
+
+/**
+ * Re-open the exact files named by a persisted camera-registration artifact.
+ * It verifies the artifact receipt and every source/mask digest before
+ * returning decoded pixels to a downstream scene-plate builder.
+ */
+export async function readCameraRegistrationFrameInputsFromFiles({
+  manifestPath,
+  segmentationFrameSetId,
+  sourceFrameIndexPath,
+  cameraRegistrationPath,
+  dropboxRoot,
+  options = {}
+} = {}) {
+  if (typeof segmentationFrameSetId !== "string" || !segmentationFrameSetId.trim()) {
+    fail("camera-registration-frame-set-required", "A registered segmentation frame-set id is required");
+  }
+  if (typeof dropboxRoot !== "string" || !dropboxRoot.trim()) {
+    fail("camera-registration-dropbox-root-required", "A local Dropbox root is required");
+  }
+  if (typeof cameraRegistrationPath !== "string" || !cameraRegistrationPath.trim()) {
+    fail("camera-registration-artifact-path-required", "A persisted camera-registration artifact is required");
+  }
+  const limits = validateFileOptions(options);
+  const [manifestFile, indexFile, cameraArtifact] = await Promise.all([
+    readRegularFile(manifestPath, "Bridge manifest", MAX_JSON_BYTES),
+    readRegularFile(sourceFrameIndexPath, "Source-frame index", MAX_JSON_BYTES),
+    readCameraRegistrationArtifact(cameraRegistrationPath)
+  ]);
+  const cameraReceiptFile = await readRegularFile(
+    cameraArtifact.path + ".receipt.json", "Camera-registration receipt", MAX_JSON_BYTES
+  );
+  const manifest = parseJson(manifestFile.bytes, "Bridge manifest");
+  const manifestValidation = validateBridgeManifest(manifest);
+  if (!manifestValidation.valid || manifest.source.immutable !== true ||
+      !SHA256.test(manifest.source.checksum || "")) {
+    fail("camera-registration-manifest-invalid", "A valid bridge manifest with an immutable checksummed source is required");
+  }
+  const frameSets = manifest.frameSets.filter(item =>
+    item.id === segmentationFrameSetId && item.role === "segmentation"
+  );
+  if (frameSets.length !== 1 || !SHA256.test(frameSets[0].checksum || "")) {
+    fail("camera-registration-frame-set-missing", "Manifest must contain exactly one checksummed segmentation frame set with that id");
+  }
+  const frameSet = frameSets[0];
+  const requestedRoot = path.resolve(dropboxRoot);
+  let rootStat;
+  try {
+    rootStat = await lstat(requestedRoot);
+  } catch (error) {
+    fail("camera-registration-dropbox-root-unavailable", "Configured Dropbox root is unavailable: " + error.message);
+  }
+  if (rootStat.isSymbolicLink() || !rootStat.isDirectory() ||
+      await realpath(requestedRoot) !== requestedRoot) {
+    fail("camera-registration-dropbox-root-invalid", "Configured Dropbox root must be a real, non-symlink directory");
+  }
+  const root = requestedRoot;
+  const sidecarFile = await readDropboxFile(
+    frameSet.uri, root, "Registered segmentation sidecar", MAX_JSON_BYTES
+  );
+  if (sidecarFile.sha256 !== frameSet.checksum.toLowerCase()) {
+    fail("camera-registration-sidecar-checksum-mismatch", "Segmentation sidecar bytes differ from the manifest checksum");
+  }
+  const sidecar = parseJson(sidecarFile.bytes, "Registered segmentation sidecar");
+  const index = parseJson(indexFile.bytes, "Source-frame index");
+  const { format } = validateSourceIndex(index, manifest, frameSet, sidecar, limits.maxFrames);
+  const registration = cameraArtifact.registration;
+  const fileEvidence = registration.fileEvidence;
+  const cameraReceipt = parseJson(cameraReceiptFile.bytes, "Camera-registration receipt");
+  if (registration.status !== "verified" || registration.mode !== "fixed-camera" ||
+      registration.cameraRegistrationIndependentlyVerified !== true ||
+      registration.sourceFrameDerivationVerified !== false ||
+      registration.pixelSemanticsVerified !== false ||
+      registration.width !== format.width || registration.height !== format.height ||
+      cameraReceipt?.schema !== "geehub.camera-registration-file-receipt.v1" ||
+      cameraReceipt.schemaVersion !== 1 || cameraReceipt.status !== "written" ||
+      cameraReceipt.cameraRegistration?.sha256 !== cameraArtifact.sha256 ||
+      cameraReceipt.cameraRegistration?.checksum !== registration.checksum ||
+      cameraReceipt.cameraRegistration?.id !== registration.id ||
+      cameraReceipt.cameraRegistration?.status !== "verified" ||
+      cameraReceipt.inputs?.manifest?.sha256 !== manifestFile.sha256 ||
+      cameraReceipt.inputs?.sourceFrameIndex?.sha256 !== indexFile.sha256 ||
+      cameraReceipt.inputs?.segmentationFrameSet?.sha256 !== sidecarFile.sha256 ||
+      fileEvidence?.status !== "verified" ||
+      fileEvidence.manifest?.sha256 !== manifestFile.sha256 ||
+      fileEvidence.manifest?.id !== manifest.id ||
+      fileEvidence.manifest?.revision !== manifest.revision ||
+      fileEvidence.sourceFrameIndex?.sha256 !== indexFile.sha256 ||
+      fileEvidence.sourceFrameIndex?.sourceAssetId !== index.sourceAssetId ||
+      fileEvidence.sourceFrameIndex?.sourceChecksum !== index.sourceChecksum ||
+      fileEvidence.sourceFrameIndex?.sequenceId !== index.sequenceId ||
+      fileEvidence.segmentationFrameSet?.id !== frameSet.id ||
+      fileEvidence.segmentationFrameSet?.uri !== frameSet.uri ||
+      fileEvidence.segmentationFrameSet?.sha256 !== sidecarFile.sha256 ||
+      fileEvidence.sourceFramesVerifiedAgainstIndex !== true ||
+      fileEvidence.maskFilesVerifiedAgainstSidecar !== true ||
+      fileEvidence.binaryMaskPixelsDecoded !== true ||
+      !Array.isArray(fileEvidence.frames) ||
+      fileEvidence.frames.length !== index.frames.length ||
+      registration.frames.length !== index.frames.length) {
+    fail("scene-plate-camera-evidence-mismatch", "Persisted camera evidence does not belong to the current manifest, index, and segmentation sidecar");
+  }
+  const receiptInputs = cameraReceipt.inputs;
+  if (receiptInputs.manifest?.id !== manifest.id ||
+      receiptInputs.manifest?.revision !== manifest.revision ||
+      receiptInputs.sourceFrameIndex?.file !== path.basename(indexFile.path) ||
+      receiptInputs.segmentationFrameSet?.id !== frameSet.id ||
+      receiptInputs.segmentationFrameSet?.uri !== frameSet.uri) {
+    fail("scene-plate-camera-receipt-mismatch", "Camera-registration receipt input references do not match the current exchange");
+  }
+
+  const indexDirectory = path.dirname(indexFile.path);
+  const directoryStat = await lstat(indexDirectory);
+  if (directoryStat.isSymbolicLink() || !directoryStat.isDirectory() ||
+      await realpath(indexDirectory) !== indexDirectory) {
+    fail("camera-registration-source-directory-invalid", "Source-frame index directory must be a real directory");
+  }
+  const pixelCount = format.width * format.height;
+  const decodedBytes = index.frames.length * pixelCount * 6;
+  if (pixelCount > limits.maxPixels || decodedBytes > limits.maxDecodedBytes) {
+    fail("camera-registration-decoded-work-limit", "Source and mask pixel buffers exceed the configured decoded-byte limit");
+  }
+  let totalInputBytes = manifestFile.byteLength + indexFile.byteLength +
+    sidecarFile.byteLength + cameraArtifact.byteLength + cameraReceiptFile.byteLength;
+  if (totalInputBytes > limits.maxTotalInputBytes) {
+    fail("camera-registration-input-work-limit", "Scene-plate inputs exceed the configured byte limit");
+  }
+
+  const maskUris = new Set();
+  const frames = [];
+  const verifiedFrames = [];
+  for (let offset = 0; offset < index.frames.length; offset += 1) {
+    const indexed = index.frames[offset];
+    const segmented = sidecar.frames[offset];
+    const recorded = fileEvidence.frames[offset];
+    const registered = registration.frames[offset];
+    if (recorded?.frame !== indexed.frame ||
+        recorded?.timeSeconds !== indexed.timeSeconds ||
+        registered?.frame !== indexed.frame ||
+        registered?.timeSeconds !== indexed.timeSeconds ||
+        registered?.transform?.translateX !== 0 ||
+        registered?.transform?.translateY !== 0 ||
+        registered?.transform?.scale !== 1 ||
+        registered?.transform?.rotationDegrees !== 0 ||
+        recorded.sourceFrame?.file !== indexed.file) {
+      fail("scene-plate-camera-frame-mismatch", "Camera evidence frame identity or fixed-camera transform differs at frame " + indexed.frame);
+    }
+    const sourcePath = path.join(indexDirectory, safeBasename(indexed.file, "Source-frame file"));
+    const sourceFile = await readRegularFile(sourcePath, "Source frame " + indexed.frame);
+    if (sourceFile.sha256 !== indexed.sha256.toLowerCase() ||
+        sourceFile.sha256 !== recorded.sourceFrame?.sha256 ||
+        sourceFile.byteLength !== recorded.sourceFrame?.byteLength) {
+      fail("scene-plate-source-frame-evidence-mismatch", "Source frame no longer matches the camera-registration evidence at frame " + indexed.frame);
+    }
+    const source = decodeRgbaPng(sourceFile.bytes, {
+      maxPixels: limits.maxPixels, maxBytes: MAX_INPUT_FILE_BYTES
+    });
+    if (source.width !== format.width || source.height !== format.height) {
+      fail("scene-plate-source-frame-dimensions", "Source PNG dimensions differ at frame " + indexed.frame);
+    }
+    totalInputBytes += sourceFile.byteLength;
+
+    const decodedMasks = [];
+    const maskEvidence = [];
+    for (const [mask, label, recordedMask] of [
+      [segmented.bodyMask, "Body mask", recorded.bodyMask],
+      [segmented.faceMask, "Protected-face mask", recorded.protectedFaceMask]
+    ]) {
+      if (maskUris.has(mask.uri)) {
+        fail("camera-registration-mask-uri-reused", "Segmentation mask URIs must be unique across the frame set");
+      }
+      maskUris.add(mask.uri);
+      const maskFile = await readDropboxFile(mask.uri, root, label + " " + indexed.frame);
+      if (maskFile.sha256 !== mask.checksum.toLowerCase() ||
+          maskFile.sha256 !== recordedMask?.sha256 ||
+          maskFile.byteLength !== recordedMask?.byteLength ||
+          recordedMask?.uri !== mask.uri) {
+        fail("scene-plate-mask-evidence-mismatch", label + " no longer matches the camera-registration evidence at frame " + indexed.frame);
+      }
+      const decoded = decodeBinaryMaskPng(maskFile.bytes, { maxPixels: limits.maxPixels });
+      if (decoded.width !== format.width || decoded.height !== format.height) {
+        fail("camera-registration-mask-dimensions", label + " dimensions differ at frame " + indexed.frame);
+      }
+      totalInputBytes += maskFile.byteLength;
+      if (totalInputBytes > limits.maxTotalInputBytes) {
+        fail("camera-registration-input-work-limit", "Scene-plate inputs exceed the configured byte limit");
+      }
+      decodedMasks.push(decoded);
+      maskEvidence.push({ uri: mask.uri, sha256: maskFile.sha256, byteLength: maskFile.byteLength });
+    }
+    if (totalInputBytes > limits.maxTotalInputBytes) {
+      fail("camera-registration-input-work-limit", "Scene-plate inputs exceed the configured byte limit");
+    }
+    frames.push({
+      frame: indexed.frame, timeSeconds: indexed.timeSeconds,
+      source, bodyMask: decodedMasks[0], faceMask: decodedMasks[1]
+    });
+    verifiedFrames.push({
+      frame: indexed.frame, timeSeconds: indexed.timeSeconds,
+      sourceFrame: { file: indexed.file, sha256: sourceFile.sha256, byteLength: sourceFile.byteLength },
+      bodyMask: maskEvidence[0],
+      protectedFaceMask: maskEvidence[1]
+    });
+  }
+  const sourceEvidence = {
+    schema: "geehub.scene-plate-source-evidence.v1",
+    status: "verified",
+    manifest: {
+      id: manifest.id, revision: manifest.revision,
+      file: path.basename(manifestFile.path), sha256: manifestFile.sha256
+    },
+    segmentationFrameSet: { id: frameSet.id, uri: frameSet.uri, sha256: sidecarFile.sha256 },
+    sourceFrameIndex: {
+      file: path.basename(indexFile.path), sha256: indexFile.sha256,
+      sourceAssetId: index.sourceAssetId, sourceChecksum: index.sourceChecksum,
+      sequenceId: index.sequenceId
+    },
+    cameraRegistrationArtifact: {
+      file: path.basename(cameraArtifact.path), sha256: cameraArtifact.sha256,
+      receiptFile: path.basename(cameraReceiptFile.path),
+      receiptSha256: cameraReceiptFile.sha256,
+      checksum: registration.checksum, id: registration.id, status: registration.status
+    },
+    frames: verifiedFrames,
+    frameCount: frames.length,
+    sourceFrameDerivationVerified: false,
+    pixelSemanticsVerified: false
+  };
+  return {
+    frames, cameraRegistration: registration, cameraRegistrationArtifact: cameraArtifact,
+    cameraRegistrationReceipt: cameraReceiptFile, sourceEvidence,
+    totalInputBytes, decodedPixelBytes: decodedBytes
+  };
+}

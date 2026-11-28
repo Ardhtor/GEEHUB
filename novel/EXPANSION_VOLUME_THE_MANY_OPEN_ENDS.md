@@ -694,3 +694,84 @@ The director asked whether he remembered Venn.
 He smiled at the memory, then went to finish his rounds.
 
 The Archive kept the chair where it was. The next morning would bring the new plate, another inspection at the Convent, and perhaps a key from the old workshop. The photograph had given the men a name and a direction, but not an ending. There were still six chairs in the old room, one repaired, one returned, and one now waiting beneath the gallery window. The men had not yet established which of them had come home.
+
+
+## XXXVIII. The Key on the Flat Tag
+
+The test plate reached the Convent before the morning bread. The quay maker had wrapped it in a length of canvas and marked the proposed screw position with a fine punch. Dan came with it, carrying the old plan and the keeper's rubbing of the stone seam. They did not remove the temporary plate. First they held the new one against the door and checked the clearance at the drain mouth. The screw had moved far enough to the right to avoid the patched stone. Its lower edge sat level with the old hinge leaf, and the door opened without scraping the threshold.
+
+The keeper tested it six times. On the seventh, he stopped with the door halfway open.
+
+“There,” he said.
+
+Dan crouched beside him. A small movement in the lower hinge had shifted the door outward by the width of a fingernail. It was not enough to bind the door, but it changed the line where rainwater ran from the sill. Dan placed a strip of dry paper along the stone and asked the keeper to pour a cup of water down the outer face. The water followed the new line and reached the drain without crossing the threshold. The paper stayed dry.
+
+They did not call the repair complete. The plate would need to be checked after a full day of rain, and the new screw would need a second inspection after the masonry had settled. Dan wrote the test conditions on the back of the plan. The keeper signed beneath them, then asked whether the old plate could be kept in the workshop.
+
+“It should,” Dan said. “It belongs with the door's history. We have changed its use, not erased it.”
+
+At the Archive, the director had asked the porter to search the old workshop inventory for the flat wooden tag. The porter found a reference to it in a list of tools transferred during the Convent renovation. The entry described a ring with two keys, a small file, and a tag marked E.V. The receiving signature was difficult to read. It might have been the keeper's predecessor, or a clerk whose name began with the same letter.
+
+The porter knew where the tools had been stored. He had helped carry boxes from the old reading room when the Archive moved, and he remembered a narrow cupboard behind the Convent's laundry. The cupboard had been used for paint, spare hinges, and tools that nobody wanted to throw away. He sent a note to Dan asking him to look there, but added that he could not be certain the ring had ever reached the cupboard.
+
+Dan received the message while the keeper was checking the plate. He read it aloud, and the keeper went to fetch the key to the laundry passage. They found the cupboard behind a stack of folded screens. Its lower door had swollen in the damp and would not open. The keeper tried the handle, then stopped before forcing it. The cupboard was old, and its contents might have shifted against the door.
+
+The quay maker had stayed to watch the test. He examined the hinge pins and offered a narrow lifting tool. The keeper eased the door upward while Dan held the frame. The swollen edge cleared. Inside were tins of screws, a broken plane, a bundle of leather straps, and a wooden box whose lid had warped but not split. No key ring was visible.
+
+The porter arrived before noon. He looked at the cupboard and recognized a shallow mark in the dust where a ring might once have hung from a nail. The nail remained. Beneath it, on the shelf, lay a flat wooden tag with a small hole at one end. Its face was worn smooth, but the letters E.V. could still be read under the light.
+
+The key ring was not there.
+
+The keeper found it in the wooden box, wrapped in a strip of cloth that had become stiff with age. Two keys hung from the ring. One was long and narrow, the other short and square at the shoulder. Neither bore a number. The tag fitted the ring's hole, though the cord that had once joined them had rotted away.
+
+The porter held the tag without taking the keys.
+
+“That is his,” he said. “I remember the letters. Venn used to mark his tools like that.”
+
+Dan asked what the keys opened.
+
+“I don't know. I never saw him use them.”
+
+The keeper wrote the find into the Convent's maintenance book. He listed the cupboard, the box, the cloth, the two keys, and the tag. The porter added his recollection in a separate line. The key ring was not carried away. It was placed in a clean envelope and sealed with the keeper's mark until the Archive could receive it properly.
+
+At the Digitorium, Herbarius had been watching the smoked glass since the previous evening. It had shown the room at different times, but never in a way that allowed him to tell whether the delay belonged to the glass or to his own expectation. He had moved the lamp, changed the angle of the desk, and asked two other men to stand in the room without telling them what he was looking for. The reflection changed, but not according to any simple rule.
+
+That morning, the glass showed the copyist entering with an empty sleeve. The real copyist was still at the Archive. Herbarius wrote down the time and the position of the chair. A minute later, the reflected copyist placed a small object on the sill. It looked like a key, but the shape was blurred where the light crossed the pane.
+
+Herbarius did not go to the Archive to ask whether a key had been found. He sent a note to the copyist, asking only whether any new object had been brought into the records room. The answer came back with the porter’s description of the cupboard and the key ring. Herbarius compared the time of the reflection with the time recorded in the Convent book. The reflected figure had appeared before the key was found.
+
+He drew the object as it had appeared in the glass. The long key was clear enough to distinguish from the short one, but the tag was not. He marked the drawing as an image observed before the reported discovery, then added the time at which the message arrived. He did not write that the glass had predicted anything. It had shown an object that later appeared in a different place, or an image that resembled one. The distinction mattered.
+
+The copyist brought the sealed envelope to the Archive that afternoon. He did not open it. The keeper's mark was intact, and the envelope's outer paper bore the time of sealing. The director asked the porter to compare the keys with the workshop cabinet. The long key did not fit. The short one entered the lock but would not turn. They stopped rather than forcing it.
+
+The director remembered a second cabinet, narrower and lower, that had been moved into the west gallery. It contained old patterns for chair legs and table braces. The lock had not been used in years. The porter examined the key and said it might fit, but he would not promise. They carried the envelope to the cabinet and opened it only after the keeper's seal had been recorded and the director had signed as witness.
+
+The short key turned halfway, then stopped. The porter felt a catch inside the lock. He withdrew it, examined the teeth, and noticed a bright line on one edge. It had been filed recently, or at least more recently than the rust around the bow. The long key had a different wear pattern. The director asked the quay maker to look at the lock, but the maker was still at the Convent. They left the cabinet closed.
+
+By late afternoon, a message came from the quay foreman. He had found another copy of the storm list, this one folded inside a shipping ledger. It named the old service door, the storehouse, and a set of fittings. Beneath the entry was a note in a different hand: “Return chair to north room when floor is sound.” The note did not name Elias Venn. It did not say which chair. It did, however, place a chair in the same sequence of work as the door and its fittings.
+
+The director placed the new copy beside the photograph. The porter leaned over the table and pointed to the chair nearest the stove.
+
+“That one,” he said. “I think that's the one with the brace.”
+
+The photograph was too small for certainty. The chair in the west gallery had the same rear feet, but the pale curve beneath its seat was not visible in the image. The copyist enlarged the photograph by making a careful drawing of the chair's outline, not by altering the original. He marked the brace as visible, the feet as similar, and the seat underside as unknown.
+
+The Archive now had a name, a key ring, a photograph, and a note about a returned chair. It did not yet have a chain of custody connecting the chair in the gallery to the chair in the old room. The director wrote a request to the former storehouse keeper, if he could be found, and asked the porter to search the old staff books for Venn's departure date. The question was no longer simply who had made the chair. It was who had carried it, who had repaired it, and why it had been returned.
+
+At the Convent, the test plate held through the evening rain. The paper at the threshold remained dry. The keeper recorded the result and left the grate accessible for the next inspection. The quay maker took the old plate back to his workshop, not to discard it but to compare its screw marks with the holes in the cupboard's wooden box. He had noticed that the old plate carried two shallow impressions on its reverse. They might have come from a different fitting, or from being stored against another piece of metal.
+
+The cabin received its own small consequence. Daddy found that the woodshed latch no longer caught after the new screw recess had been measured, though the plate had not yet been cut. He opened the door with one hand while carrying a basket in the other. Coach watched him do it and said that the door had finally learned some manners. Daddy said the door had always had manners; it was the frame that had been arguing. He put the basket down, marked the frame with a pencil, and left the adjustment for the next dry morning.
+
+At the Archive, the director returned to the west gallery after the last visitor had gone. The chair stood beneath the window. He looked at the two unused holes and then at the photograph of the north room. The porter had left a note beside it: “Venn carried chairs upside down. He checked the feet before he put them down.”
+
+The director turned the photograph over. The words “One chair comes back” were still visible. He placed the key envelope beside it, not on top of it, and closed the gallery door.
+
+The chair had not yet told them where it belonged. The key had not yet opened the cabinet. The glass had shown something that the records could not explain. The Convent's door was working better, but the rain test was not finished. Each place had gained a little knowledge and another reason to continue.
+
+In the morning, the men would try the short key again, with the quay maker present. The porter would search the staff books. Herbarius would wait for the glass to change without moving the lamp. At the Convent, the keeper would inspect the drain after the next rainfall. No one had been asked to stop his own work so that the mystery could become the only thing in the world.
+
+The Archive's index received one new line before closing:
+
+*Elias Venn — carpenter; workshop tools transferred to the Convent; possible connection to the north-room chair; key ring recovered; cabinet lock not yet opened.*
+
+The line ended with a question mark. The copyist left it there.

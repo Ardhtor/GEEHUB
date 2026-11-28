@@ -69,6 +69,32 @@ assert.ok(characterActivity.persistence_rule.includes('persisted'),
 assert.ok(characterActivity.canon_rule.includes('do not become world canon automatically'),
   'Observation and interpretation must not be promoted to canon automatically');
 
+const spiritualInformation = manifest.spiritual_information;
+assert.ok(spiritualInformation && spiritualInformation.enabled === true,
+  'Spiritual information must be integrated in the production manifest');
+nonEmptyString(spiritualInformation.domain, 'spiritual_information.domain');
+const userSpiritualInterpretation = spiritualInformation.user_established_interpretation;
+assert.ok(userSpiritualInterpretation && userSpiritualInterpretation.category === 'INTERPRETATION',
+  'The user's bodybuilding spirituality reading must remain an attributed interpretation');
+nonEmptyString(userSpiritualInterpretation.statement, 'spiritual_information.user_established_interpretation.statement');
+nonEmptyString(userSpiritualInterpretation.rule, 'spiritual_information.user_established_interpretation.rule');
+for (const field of ['visual_research_rule', 'transformation_rule', 'character_writing_rule', 'relationship_rule', 'integration_rule', 'persistence_rule']) {
+  nonEmptyString(spiritualInformation[field], `spiritual_information.${field}`);
+}
+stringList(spiritualInformation.epistemic_categories, 'spiritual_information.epistemic_categories');
+for (const category of ['SOURCE', 'EXPERIENCE', 'INTERPRETATION', 'SYNTHESIS', 'SPECULATION', 'PRACTICE']) {
+  assert.ok(spiritualInformation.epistemic_categories.includes(category),
+    `Spiritual information must preserve the ${category} category`);
+}
+assert.ok(userSpiritualInterpretation.rule.includes('not apply it universally'),
+  'The user-established spiritual interpretation must not be universalized');
+assert.ok(spiritualInformation.visual_research_rule.includes('observations'),
+  'Visual research must separate observed details from spiritual interpretation');
+assert.ok(spiritualInformation.character_writing_rule.includes('own vocabulary'),
+  'Characters must express spiritual meaning in their own voices');
+assert.ok(spiritualInformation.transformation_rule.includes('more than measurement'),
+  'Transformation work must preserve meaning beyond physique measurements');
+
 const execution = manifest.execution;
 assert.ok(execution && typeof execution === 'object', 'execution configuration is required');
 assert.equal(execution.instance_model, 'single-persistent-instance', 'GEEHUB must use one persistent task instance');

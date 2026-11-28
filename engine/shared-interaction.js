@@ -28,6 +28,16 @@
     if(!response.ok||!result.ok)throw new Error(result.error||('HTTP '+response.status));
     return result;
   }
+  let retryTimer=null,retryAttempt=0,flushing=false;
+  function scheduleInscriptionRetry(){
+    if(retryTimer!==null||!readInscriptionOutbox().length)return;
+    const delay=Math.min(300000,5000*Math.pow(2,Math.min(retryAttempt,6)));
+    retryAttempt+=1;
+    retryTimer=setTimeout(()=>{
+      retryTimer=null;
+      void flushInscriptionOutbox();
+    },delay);
+  }
   async function inscribeInteraction(event){
     if(!event?.id||!INSCRIBABLE_TYPES.has(event.type))return 'not-applicable';
     if(event.persist===false||event.inscription==='same-event'||event.status==='OCCURRED_AND_INSCRIBED'||event.inscription_status==='durable')return 'already-accounted-for';
@@ -42,27 +52,39 @@
       writeInscriptionOutbox(readInscriptionOutbox().filter(item=>item.id!==record.id));
       event.inscription_status='durable';event.inscription_receipt=result.event?.status||'OCCURRED_AND_INSCRIBED';
       delete event.inscription_error;upsertPendingEvent(event);
+      retryAttempt=0;
       document.dispatchEvent(new CustomEvent('geehub:inscription-result',{detail:{event,status:'durable',receipt:result.event||null}}));
       return 'durable';
     }catch(error){
       event.inscription_status='local-only';event.inscription_error=String(error?.message||error).slice(0,240);
       upsertPendingEvent(event);
       document.dispatchEvent(new CustomEvent('geehub:inscription-result',{detail:{event,status:'local-only',error:event.inscription_error}}));
+      scheduleInscriptionRetry();
       return 'local-only';
     }
   }
   async function flushInscriptionOutbox(){
-    for(const event of readInscriptionOutbox().slice(0,20)){
-      try{
-        await sendInscription(event);
-        writeInscriptionOutbox(readInscriptionOutbox().filter(item=>item.id!==event.id));
-        upsertPendingEvent({...event,inscription_status:'durable',inscription_receipt:'OCCURRED_AND_INSCRIBED'});
-        document.dispatchEvent(new CustomEvent('geehub:inscription-result',{detail:{event,status:'durable'}}));
-      }catch(error){
-        const failed={...event,inscription_status:'local-only',inscription_error:String(error?.message||error).slice(0,240)};
-        upsertPendingEvent(failed);
-        document.dispatchEvent(new CustomEvent('geehub:inscription-result',{detail:{event:failed,status:'local-only',error:failed.inscription_error}}));
+    if(flushing)return;
+    flushing=true;
+    try{
+      for(const event of readInscriptionOutbox().slice(0,20)){
+        try{
+          await sendInscription(event);
+          writeInscriptionOutbox(readInscriptionOutbox().filter(item=>item.id!==event.id));
+          upsertPendingEvent({...event,inscription_status:'durable',inscription_receipt:'OCCURRED_AND_INSCRIBED'});
+          retryAttempt=0;
+          document.dispatchEvent(new CustomEvent('geehub:inscription-result',{detail:{event,status:'durable'}}));
+        }catch(error){
+          const failed={...event,inscription_status:'local-only',inscription_error:String(error?.message||error).slice(0,240)};
+          upsertPendingEvent(failed);
+          document.dispatchEvent(new CustomEvent('geehub:inscription-result',{detail:{event:failed,status:'local-only',error:failed.inscription_error}}));
+          break;
+        }
       }
+    }finally{
+      flushing=false;
+      if(readInscriptionOutbox().length)scheduleInscriptionRetry();
+      else retryAttempt=0;
     }
   }
   const bus=window.GEEHUB_INTERACTION=window.GEEHUB_INTERACTION||(()=>{

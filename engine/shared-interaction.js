@@ -10,6 +10,54 @@
   const $=s=>root.querySelector(s);
   const esc=v=>String(v??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
+  const INSCRIPTION_KEY='geehub-inscription-outbox-v1';
+  const INSCRIBABLE_TYPES=new Set(['ARRIVAL','NOTICE','ENCOUNTER','OFFER','TRANSFORM','RETURN','MEMORY','UTTERANCE']);
+  const readInscriptionOutbox=()=>{try{const v=JSON.parse(localStorage.getItem(INSCRIPTION_KEY)||'[]');return Array.isArray(v)?v:[]}catch{return []}};
+  const writeInscriptionOutbox=items=>{try{localStorage.setItem(INSCRIPTION_KEY,JSON.stringify(items.slice(-200)))}catch{}};
+  const upsertPendingEvent=event=>{
+    try{
+      const raw=JSON.parse(localStorage.getItem('geehub-interaction-events')||'[]'),list=Array.isArray(raw)?raw:[];
+      const i=list.findIndex(x=>x?.id===event.id);
+      if(i>=0)list[i]={...list[i],...event};else list.unshift(event);
+      localStorage.setItem('geehub-interaction-events',JSON.stringify(list.slice(0,80)));
+    }catch{}
+  };
+  async function sendInscription(event){
+    const response=await fetch('/api/geehub/inscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({event})});
+    const result=await response.json();
+    if(!response.ok||!result.ok)throw new Error(result.error||('HTTP '+response.status));
+    return result;
+  }
+  async function inscribeInteraction(event){
+    if(!event?.id||!INSCRIBABLE_TYPES.has(event.type))return 'not-applicable';
+    if(event.persist===false||event.inscription==='same-event'||event.status==='OCCURRED_AND_INSCRIBED'||event.inscription_status==='durable')return 'already-accounted-for';
+    const at=typeof event.at==='number'?new Date(event.at).toISOString():new Date(event.at||Date.now()).toISOString();
+    const record={...event,at,source:event.source||'GEEHUB interaction'};
+    delete record.persist;delete record.live;delete record.inscription_status;delete record.inscription_error;
+    const queue=readInscriptionOutbox();
+    if(!queue.some(item=>item.id===record.id)){queue.push(record);writeInscriptionOutbox(queue);}
+    event.inscription_status='pending';upsertPendingEvent(event);
+    try{
+      const result=await sendInscription(record);
+      writeInscriptionOutbox(readInscriptionOutbox().filter(item=>item.id!==record.id));
+      event.inscription_status='durable';event.inscription_receipt=result.event?.status||'OCCURRED_AND_INSCRIBED';
+      delete event.inscription_error;upsertPendingEvent(event);return 'durable';
+    }catch(error){
+      event.inscription_status='local-only';event.inscription_error=String(error?.message||error).slice(0,240);
+      upsertPendingEvent(event);return 'local-only';
+    }
+  }
+  async function flushInscriptionOutbox(){
+    for(const event of readInscriptionOutbox().slice(0,20)){
+      try{
+        await sendInscription(event);
+        writeInscriptionOutbox(readInscriptionOutbox().filter(item=>item.id!==event.id));
+        upsertPendingEvent({...event,inscription_status:'durable',inscription_receipt:'OCCURRED_AND_INSCRIBED'});
+      }catch(error){
+        upsertPendingEvent({...event,inscription_status:'local-only',inscription_error:String(error?.message||error).slice(0,240)});
+      }
+    }
+  }
   const bus=window.GEEHUB_INTERACTION=window.GEEHUB_INTERACTION||(()=>{
     const listeners=new Set();
     return {
@@ -17,11 +65,15 @@
         const payload={...event,at:event.at||Date.now()};
         listeners.forEach(fn=>{try{fn(payload)}catch{}});
         window.dispatchEvent(new CustomEvent('geehub:interaction',{detail:payload}));
+        if(payload.persist!==false&&!payload.status&&!payload.inscription)void inscribeInteraction(payload);
         return payload;
       },
+      inscribe:inscribeInteraction,flush:flushInscriptionOutbox,
       on(fn){listeners.add(fn);return()=>listeners.delete(fn);}
     };
   })();
+  window.addEventListener('online',flushInscriptionOutbox);
+  setTimeout(flushInscriptionOutbox,800);
 
   const person=id=>state.agents?.agents?.find(a=>a.id===id)||null;
   const participant=id=>state.manifest?.participants?.find(p=>p.id===id)||null;
@@ -119,12 +171,9 @@
     }));
   }
 
-  function persistLocal(e){
-    let local=[];try{local=JSON.parse(localStorage.getItem('geehub-interaction-events')||'[]')}catch{}
-    local.unshift(e);localStorage.setItem('geehub-interaction-events',JSON.stringify(local.slice(0,24)));
-  }
+  function persistLocal(e){upsertPendingEvent(e);}
 
-  bus.on(e=>{if(['ENCOUNTER','OFFER','TRANSFORM','RETURN','MEMORY','UTTERANCE'].includes(e.type)){persistLocal(e);render();}});
+  bus.on(e=>{if(INSCRIBABLE_TYPES.has(e.type)||e.persist===false){persistLocal(e);render();}});
 
   const runButton=document.querySelector('#runWorld');
   if(runButton){
@@ -188,7 +237,7 @@
         state.events=[...merged.values()].sort((a,b)=>stamp(b.at||b.occurred_at)-stamp(a.at||a.occurred_at));
         if(additions.size){
           const newest=[...additions.values()].sort((a,b)=>stamp(b.at||b.occurred_at)-stamp(a.at||a.occurred_at))[0];
-          if(newest)bus.emit({...newest,at:newest.at||newest.occurred_at});
+          if(newest)bus.emit({...newest,at:newest.at||newest.occurred_at,persist:false});
         }
         render();
       }catch{}

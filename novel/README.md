@@ -126,6 +126,10 @@ This is the local navigation page for `novel/`. The lists below link to immediat
 - [Book II Completion Register](./BOOK_II_COMPLETION_REGISTER.md) — nine-chapter census, narrative word-count baseline, open threads, and completion gate.
 - [Book II Chronology and Open Threads](./BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md) — nine-chapter event order, relationship continuity, geographic state, unresolved questions, and canonical revision order.
 
+## Book III — The Many Open Ends
+
+- [The Many Open Ends — complete working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Book III source; current narrative reaches Section XXXVII, “The Chair's First Owner.”
+
 ## Book II — Kirk Expedition
 
 The second book follows the living geography of Kirk's extraordinary anatomy, the older settlement at the Measure House, and the relationships that develop as the country changes. Its central social engine is the men's enduring competitiveness: they enjoy showing off, one-upping one another, and carrying every achievement into the next challenge. The Evermeasure makes this recursive culture permanent without turning affection or Kirk's bodily autonomy into a score. Its local atlas is deliberately separate from the Veyrthalis and Colossus world maps.

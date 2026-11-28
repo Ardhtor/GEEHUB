@@ -167,5 +167,38 @@
       "PRACTICE"
     ],
     "persistence_rule": "Retain the source, the attributed interpretation, the resulting production or narrative artifact, and their lineage as distinct connected records."
+  },
+  "interaction_persistence": {
+    "endpoint": "POST /api/geehub/inscribe",
+    "canonical_log": "engine/activity.jsonl",
+    "canonical_artifacts": "artifacts/activity-events/ and artifacts/index.json",
+    "supported_ui_events": [
+      "ARRIVAL",
+      "NOTICE",
+      "ENCOUNTER",
+      "OFFER",
+      "TRANSFORM",
+      "RETURN",
+      "MEMORY",
+      "UTTERANCE"
+    ],
+    "retry_queue": "geehub-inscription-outbox-v1",
+    "retry_rule": "Keep unconfirmed actions marked local-only and retry on reconnection. Do not describe browser storage as canonical persistence.",
+    "replay_rule": "Do not reinscribe events already carrying an inscription receipt or received from canonical activity polling."
+  },
+  "media_output": {
+    "endpoint": "POST /api/geehub/media",
+    "local_file_root": "production/generated/",
+    "max_file_bytes": 16777216,
+    "accepted_types": [
+      "image/png",
+      "image/jpeg",
+      "image/webp"
+    ],
+    "integrity": "SHA-256 digest plus media signature validation",
+    "inscription_event": "RETURN",
+    "artifact_projection": "Persist the file reference and media metadata in the canonical artifact ledger.",
+    "failure_rule": "A rendered preview without a saved file and inscription receipt is RETURNED_LOCAL_ONLY, not a completed durable artifact.",
+    "remote_sync": "GitHub commit and Dropbox transfer are separate, explicitly verified operations."
   }
 }

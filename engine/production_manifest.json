@@ -144,5 +144,28 @@
     "agency_rule": "Arousal or attraction describes the experiencing character only. It does not establish reciprocity, permission, or consent. Do not infer another character's interest; invitations and changes in proximity leave room for an actual answer, including refusal or no response.",
     "persistence_rule": "Record the signal as a DESIRE_SIGNAL event through POST /api/geehub/inscribe, retaining actor, optional target, kind, location, timestamp, and the authored narrative passage. Keep it local-only when no inscription receipt is returned; never label it durable without confirmation.",
     "failure_rule": "If the inscription endpoint is unavailable or rejects the event, preserve the signal and authored passage in local state and the configured artifact outbox, visibly marked local-only until a later successful inscription."
+  },
+  "spiritual_information": {
+    "enabled": true,
+    "domain": "An interpretive layer connected to visual research, transformation production, character writing, relationships, places, and memory.",
+    "user_established_interpretation": {
+      "category": "INTERPRETATION",
+      "statement": "For part of the bodybuilding corpus, the user understands the pursuit, shaping, scale, and continual transformation of the body as spirituality expressed through the body.",
+      "rule": "Preserve this reading as a user-supplied interpretation. Do not claim it is a directly observed fact or apply it universally to every person, creator, character, or image."
+    },
+    "visual_research_rule": "Record visible practice, gesture, pose, environment, repetition, effort, presentation, and social context as observations. Use a person's own words and documented context as source evidence for stated meaning. Keep interpretation and speculation separately attributed.",
+    "transformation_rule": "Where supported by the source or adopted in fiction, treat physical development as more than measurement: show practice, discipline, repetition, attention, bodily change, and the meaning attached to the evolving form. Keep anatomy, continuity, source fidelity, and material consequences concrete.",
+    "character_writing_rule": "Allow each character to express what training and bodily transformation mean through his own vocabulary, habits, choices, relationships, and reflections. Do not write a generic spiritual monologue or assume all characters share the same beliefs.",
+    "relationship_rule": "Show how shared practice, mentorship, recognition, care, rivalry, and witnessing affect relationships over time. Do not infer reciprocity, intimacy, belief, or private motive from appearance alone.",
+    "integration_rule": "A spiritual interpretation may inform research questions, visual treatment, character interiority, scene construction, and later artifacts. It does not replace source analysis, narrative action, production quality, or canon review.",
+    "epistemic_categories": [
+      "SOURCE",
+      "EXPERIENCE",
+      "INTERPRETATION",
+      "SYNTHESIS",
+      "SPECULATION",
+      "PRACTICE"
+    ],
+    "persistence_rule": "Retain the source, the attributed interpretation, the resulting production or narrative artifact, and their lineage as distinct connected records."
   }
 }

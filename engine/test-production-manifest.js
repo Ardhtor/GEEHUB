@@ -110,6 +110,14 @@ assert.ok(sharedInteraction.includes("fetch('/api/geehub/inscribe'"),
   'The shared interaction bus must call canonical inscription');
 assert.ok(sharedInteraction.includes('geehub-inscription-outbox-v1'),
   'Unconfirmed interaction actions must have a retryable outbox');
+assert.ok(sharedInteraction.includes('function scheduleInscriptionRetry()'),
+  'Failed inscriptions must schedule an automatic retry');
+assert.ok(sharedInteraction.includes('Math.min(300000,5000*Math.pow(2,Math.min(retryAttempt,6)))'),
+  'Inscription retries must use bounded exponential backoff');
+assert.ok(sharedInteraction.includes('if(flushing)return;') && sharedInteraction.includes('flushing=false;'),
+  'Only one outbox flush may run at a time');
+assert.ok(sharedInteraction.includes('if(readInscriptionOutbox().length)scheduleInscriptionRetry()'),
+  'Unsent outbox events must remain scheduled until confirmed');
 assert.ok(recordingSpace.includes('recording:packet') && recordingSpace.includes("type:'ARRIVAL'"),
   'Spatial selection and recording must retain full state in Tractus events');
 

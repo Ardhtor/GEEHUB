@@ -6,12 +6,13 @@
   const KEY='geehub-recording-packets';
   const esc=v=>String(v??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const local=()=>{try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch{return[]}};
-  const save=a=>localStorage.setItem(KEY,JSON.stringify(a.slice(0,40)));
+  const save=a=>{try{localStorage.setItem(KEY,JSON.stringify(a.slice(0,40)))}catch{}};
   Promise.all([
     fetch(MAP+'?ts='+Date.now(),{cache:'no-store'}).then(r=>r.json()),
     fetch('./world.json?ts='+Date.now(),{cache:'no-store'}).then(r=>r.json()),
-    fetch(REC+'?ts='+Date.now(),{cache:'no-store'}).then(r=>r.json())
-  ]).then(([map,world,schema])=>{
+    fetch(REC+'?ts='+Date.now(),{cache:'no-store'}).then(r=>r.json()),
+    fetch('/api/geehub/activity?limit=100&ts='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{events:[]}).catch(()=>({events:[]}))
+  ]).then(([map,world,schema,activity])=>{
     const byId=id=>world.regions.find(x=>x.id===id);
     const center=map.regions[0]||{x:50,y:50};
     root.innerHTML=
@@ -30,15 +31,18 @@
         '<div class="recording-packet"><div><div class="eyebrow">CURRENT PACKET</div><h3 id="packetTitle">NO RECORDING</h3></div><pre id="packetJson">{}</pre></div>'+
         '<div class="recording-memory"><div class="eyebrow">RECORDED STATES</div><div id="recordedList"></div></div>';
     let selected=center,packet=null;
+    let inscribedRecordings=(activity.events||[]).filter(event=>event?.recording);
     const place=$('#recordPlace'),agent=$('#recordAgent'),scale=$('#recordScale'),scaleValue=$('#recordScaleValue'),intent=$('#recordIntent');
     const mapEl=$('#recordingMap'),you=$('#mapYou');
-    function moveTo(id){
+    function moveTo(id,userInitiated=false){
       const p=map.regions.find(x=>x.id===id); if(!p)return;
+      const changed=selected?.id!==p.id;
       selected=p; place.value=id; you.style.left=p.x+'%';you.style.top=p.y+'%';
       root.querySelectorAll('.map-node').forEach(n=>n.classList.toggle('active',n.dataset.region===id));
+      if(userInitiated&&changed)window.GEEHUB_INTERACTION?.emit({id:'map-select-'+id+'-'+Date.now(),at:new Date().toISOString(),from:'you',to:'recording-space',type:'ARRIVAL',title:'Selected '+(byId(id)||p).name,body:'The user selected this location on the GEEHUB spatial map.',source:'GEEHUB recording space',artifact_kind:'spatial-navigation',map_id:map.id,region_id:id,position:{x:p.x,y:p.y,z:0}});
     }
-    root.querySelectorAll('.map-node').forEach(n=>n.addEventListener('click',()=>moveTo(n.dataset.region)));
-    place.addEventListener('change',()=>moveTo(place.value));
+    root.querySelectorAll('.map-node').forEach(n=>n.addEventListener('click',()=>moveTo(n.dataset.region,true)));
+    place.addEventListener('change',()=>moveTo(place.value,true));
     scale.addEventListener('input',()=>scaleValue.textContent=Number(scale.value).toFixed(2)+'×');
     function record(){
       const w=byId(selected.id)||selected;
@@ -46,12 +50,22 @@
       const all=local();all.unshift(packet);save(all);
       $('#packetTitle').textContent=w.name+' / '+packet.subject.scale.toFixed(2)+'×';
       $('#packetJson').textContent=JSON.stringify(packet,null,2);
+      window.GEEHUB_INTERACTION?.emit({
+        id:packet.id,at:packet.timestamp,from:'recording-space',to:'geehub',type:'MEMORY',
+        title:'Recorded '+w.name,
+        body:'Spatial state packet recorded at '+packet.position.x+','+packet.position.y+' for '+agent.value+'.',
+        source:'GEEHUB recording space',artifact_kind:'spatial-recording',
+        recording:packet,map_id:map.id,region_id:selected.id,subject:packet.subject,position:packet.position
+      });
       renderRecords();
-      window.GEEHUB_INTERACTION?.emit({id:packet.id,at:Date.now(),from:'recording-space',to:'geehub',type:'MEMORY',title:'Recorded '+w.name,body:'Spatial state packet recorded at '+packet.position.x+','+packet.position.y+' for '+agent.value+'.',source:'GEEHUB recording space',artifact:packet.id,live:true});
       return packet;
     }
     function renderRecords(){
-      const arr=local();$('#recordedList').innerHTML=arr.length?arr.slice(0,8).map(x=>'<button class="record-card" data-record="'+esc(x.id)+'"><span>'+new Date(x.timestamp).toLocaleTimeString()+'</span><strong>'+esc((byId(x.regionId)||{}).name||x.regionId)+'</strong><small>'+esc(x.subject.agent)+' / '+Number(x.subject.scale).toFixed(2)+'×</small></button>').join(''):'<span>NO RECORDED STATES.</span>';
+      const combined=new Map();
+      inscribedRecordings.forEach(event=>{if(event.recording?.id)combined.set(event.recording.id,{...event.recording,inscription_status:'durable'});});
+      local().forEach(item=>{if(item?.id&&!combined.has(item.id))combined.set(item.id,{...item,inscription_status:'local-only'});});
+      const arr=[...combined.values()].sort((a,b)=>Date.parse(b.timestamp||0)-Date.parse(a.timestamp||0));
+      $('#recordedList').innerHTML=arr.length?arr.slice(0,12).map(x=>'<button class="record-card" data-record="'+esc(x.id)+'"><span>'+new Date(x.timestamp).toLocaleTimeString()+' / '+(x.inscription_status==='durable'?'INSCRIBED':'LOCAL COPY — SYNC PENDING')+'</span><strong>'+esc((byId(x.regionId)||{}).name||x.regionId)+'</strong><small>'+esc(x.subject.agent)+' / '+Number(x.subject.scale).toFixed(2)+'×</small></button>').join(''):'<span>NO RECORDED STATES.</span>';
       root.querySelectorAll('.record-card').forEach(b=>b.addEventListener('click',()=>{const x=arr.find(q=>q.id===b.dataset.record);if(!x)return;packet=x;$('#packetTitle').textContent=(byId(x.regionId)||{}).name+' / '+Number(x.subject.scale).toFixed(2)+'×';$('#packetJson').textContent=JSON.stringify(x,null,2)}));
     }
     $('#recordNow').addEventListener('click',()=>{packet=record()});

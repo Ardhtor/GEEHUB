@@ -260,8 +260,9 @@
       width: state.sourceWidth,
       height: state.sourceHeight
     } : null;
-    const denoisingStrength = Number(host.querySelector('#imageStrength')?.value || 0.45);
+    const denoisingStrength = Number(host.querySelector('#imageStrength')?.value || 0.62);
     const mode = sourceDataUrl ? 'IMAGE_TO_IMAGE' : 'TEXT_TO_IMAGE';
+    let generatedDataUrl = null;
 
     state.running = true;
     setEndpoint(endpoint);
@@ -302,23 +303,57 @@
         headers: {'Content-Type':'application/json'},
         body: JSON.stringify(payload)
       });
-      if (!response.ok) throw new Error('HTTP ' + response.status);
+      if (!response.ok) throw new Error('IMAGE_ENGINE_HTTP_' + response.status);
       const data = await response.json();
       const encoded = Array.isArray(data.images) ? data.images[0] : null;
       if (!encoded) throw new Error('NO IMAGE RETURNED');
-      const src = encoded.startsWith('data:') ? encoded : 'data:image/png;base64,' + encoded;
+      generatedDataUrl = encoded.startsWith('data:') ? encoded : 'data:image/png;base64,' + encoded;
 
-      job.status = 'RETURNED';
+      const mediaResponse = await fetch('/api/geehub/media', {
+        method: 'POST',
+        headers: {'Content-Type':'application/json'},
+        body: JSON.stringify({
+          id: job.id,
+          at: new Date(job.at).toISOString(),
+          title: (mode === 'IMAGE_TO_IMAGE' ? 'IMAGE EDIT / ' : 'IMAGE / ') + title,
+          dataUrl: generatedDataUrl,
+          width: sourceFile?.width || (mode === 'TEXT_TO_IMAGE' ? 1024 : null),
+          height: sourceFile?.height || (mode === 'TEXT_TO_IMAGE' ? 1024 : null),
+          imageJob: {
+            id: job.id,
+            mode,
+            prompt,
+            denoisingStrength: mode === 'IMAGE_TO_IMAGE' ? denoisingStrength : null,
+            sourceFile,
+            engine: endpoint
+          }
+        })
+      });
+      let mediaReceipt;
+      try { mediaReceipt = await mediaResponse.json(); }
+      catch { throw new Error('MEDIA_API_UNAVAILABLE'); }
+      if (!mediaResponse.ok || !mediaReceipt.ok) {
+        throw new Error('MEDIA_PERSISTENCE_FAILED: ' + (mediaReceipt.error || mediaResponse.status));
+      }
+
+      job.status = 'RETURNED_AND_INSCRIBED';
       job.returnedAt = Date.now();
+      job.output = {
+        path: mediaReceipt.media_path,
+        mime: mediaReceipt.mime,
+        bytes: mediaReceipt.bytes,
+        sha256: mediaReceipt.sha256
+      };
       upsertJob(job);
       state.last = {
         title,
-        html: '<img class="image-worker-image" src="' + esc(src) + '" alt="' + esc(title) + '"><div class="image-worker-return">RETURNED / ' + esc(title) + '</div><a class="image-worker-download" href="' + esc(src) + '" download="geehub-image-edit.png">SAVE RESULT</a>'
+        html: '<img class="image-worker-image" src="' + esc(mediaReceipt.media_url) + '" alt="' + esc(title) + '"><div class="image-worker-return">INSCRIBED / ' + esc(title) + '</div><a class="image-worker-download" href="' + esc(mediaReceipt.media_url) + '" download="' + esc(job.id) + '.png">SAVE RESULT</a>'
       };
       ART?.emit?.({
+        id: 'activity-image-artifact-' + job.id,
         type: 'image',
         title: (mode === 'IMAGE_TO_IMAGE' ? 'IMAGE EDIT / ' : 'IMAGE / ') + title,
-        body: 'A concrete visual artifact returned from the visual-synthesis engine.',
+        body: 'A generated image was saved to the local GEEHUB production library and inscribed with source lineage.',
         source: 'GEEHUB image worker',
         lineage: {
           job: job.id,
@@ -327,13 +362,18 @@
           encounter: title,
           mode,
           sourceFile,
-          denoisingStrength: mode === 'IMAGE_TO_IMAGE' ? denoisingStrength : null
+          denoisingStrength: mode === 'IMAGE_TO_IMAGE' ? denoisingStrength : null,
+          mediaPath: mediaReceipt.media_path,
+          mediaSha256: mediaReceipt.sha256
         },
         prompt,
         canon: 'unclassified',
         dreamable: true,
         quietness: 'high',
-        media: src
+        media: mediaReceipt.media_path,
+        mediaMime: mediaReceipt.mime,
+        mediaSha256: mediaReceipt.sha256,
+        mediaBytes: mediaReceipt.bytes
       });
       window.GEEHUB_INTERACTION?.emit({
         id: 'return-' + job.id,
@@ -342,19 +382,26 @@
         to: 'geehub',
         type: 'RETURN',
         title: (mode === 'IMAGE_TO_IMAGE' ? 'IMAGE EDIT RETURN / ' : 'IMAGE RETURN / ') + title,
-        body: 'A concrete image returned from the visual-synthesis engine and entered memory.',
+        body: 'A concrete image returned, written to the production library, and inscribed in Tractus.',
         source: 'GEEHUB image worker',
         artifact: job.id,
+        media_path: mediaReceipt.media_path,
+        persist: false,
         live: true
       });
     } catch (error) {
-      job.status = 'WAITING_FOR_ENGINE';
+      job.status = generatedDataUrl ? 'RETURNED_LOCAL_ONLY' : 'WAITING_FOR_ENGINE';
       job.error = String(error.message || error);
       upsertJob(job);
-      state.last = {
-        title,
-        html: '<div class="image-worker-offline"><strong>JOB KEPT.</strong><span>' + esc(job.status) + ' // ' + esc(job.error) + '</span><small>For a source edit, the configured Automatic1111-compatible engine must expose /sdapi/v1/img2img. Start the local engine and rerun the job.</small></div>'
-      };
+      state.last = generatedDataUrl
+        ? {
+            title,
+            html: '<img class="image-worker-image" src="' + esc(generatedDataUrl) + '" alt="' + esc(title) + '"><div class="image-worker-offline"><strong>IMAGE RETURNED / NOT INSCRIBED.</strong><span>' + esc(job.error) + '</span><small>The image is still available to save, but the local GEEHUB media endpoint did not confirm a durable file and activity record. Open GEEHUB through the local server and rerun the job to inscribe it.</small><a class="image-worker-download" href="' + esc(generatedDataUrl) + '" download="' + esc(job.id) + '.png">SAVE LOCAL COPY</a></div>'
+          }
+        : {
+            title,
+            html: '<div class="image-worker-offline"><strong>JOB KEPT.</strong><span>' + esc(job.status) + ' // ' + esc(job.error) + '</span><small>For a source edit, the configured Automatic1111-compatible engine must expose /sdapi/v1/img2img. Start the local engine and rerun the job.</small></div>'
+          };
     }
 
     state.running = false;

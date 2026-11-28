@@ -621,3 +621,76 @@ Gilgamesh's return to Uruk was added as a literary entry. The city walls endured
 The final field was titled *What remains to be noticed*. It was left blank on every first entry. The archivists wanted the next observation to come from someone who had used the change, not from the person who had designed it.
 
 The register was carried to the Oak Thread platform and placed on the cedar bench. Travelers could read it, add a dated observation, or leave it untouched. The worlds had begun to understand that a story did not end when its chapter closed. It continued in the behavior of people who had encountered it.
+
+
+## XXXVII. The Chair's First Owner
+
+The chair remained in the west gallery after the Archive had closed. The director had asked for it to be left where it stood, not because it was fragile but because moving it would erase the one mark that had made the men look beneath it. A pale curve crossed the underside of the seat. It was the width of a hand, though no one could say whether the curve had been made by a palm, a tool, or the repeated pressure of a strap.
+
+The night porter found the first new detail. He was making his rounds before dawn when he noticed that the chair's rear left foot did not sit squarely on the stone. He fetched a thin wedge from the maintenance cupboard and slid it beneath the foot. The chair settled. When he crouched to check the fit, he saw two small holes in the underside of the seat, set too close together to belong to the present screws. He did not touch them. He wrote the location in the porter’s book and left the chair as he had found it.
+
+At the same hour, the quay foreman was reading the storm list by the light above his bench. The list named the storehouse that had received the old service door, but the entry had been made after the storm and gave no account of the men who had carried it. He found the delivery number in a second ledger. It had been copied from a temporary sheet, and the temporary sheet was missing. The foreman knew the clerk who had prepared it. He sent a note asking him to come to the quay before the next tide.
+
+At the Convent, the keeper lowered a lamp beside the open grate. The water had fallen during the night, but a thin thread still entered behind the stonework. It did not come from the overflow passage. He placed a clean tile beneath the trickle and marked its position with chalk. If the water carried fresh silt, the tile would show it. He then walked to the service door and examined the new hinge plate. It cleared the drain mouth, as Dan had hoped, but the upper screw sat close to a seam in the old stone. He left it in place until Dan could inspect the fixing.
+
+The Archive opened with three messages waiting.
+
+The porter’s note was first. The director read it twice, then went to the gallery with the copyist. They lifted the chair only far enough to inspect the underside. The two old holes were dark with dust. Around them, the wood had a shallow rectangular impression, as though a small fitting had once been fixed there and later removed. The copyist measured the distance between the holes and drew their position. He did not clean the dust from the recess.
+
+“Could have held a label,” the director said.
+
+“Or a brace,” said the porter. “The chair used to be in the old reading room. I remember a bar beneath the seat. Not this chair, perhaps. One like it.”
+
+The director asked him to describe the room. The porter could remember the windows, the stove, and a row of chairs against the north wall. He could not remember whether the bar belonged to every chair or only the one nearest the door. The copyist recorded the recollection as a memory given that morning, not as proof of the chair’s earlier form.
+
+The second message came from the quay. The foreman had found the clerk, who remembered the temporary sheet. During the storm, the old service door had been removed from a damaged building and taken to the storehouse. The hinges had been shortened so that the door could be hung on a narrower frame. The clerk had written the new measurements on the back of a packing list, then used the clean side to record a different shipment. He believed the sheet had gone to the Archive with a bundle of papers after the storehouse was cleared.
+
+The director looked at the copyist.
+
+“That bundle came here,” he said. “We have not finished sorting it.”
+
+The copyist returned to the records room. The bundle was still tied with faded cord and sat on the lower shelf beneath the winter accounts. He brought it to the long table and opened it without cutting the knot. Inside were receipts, two damp lists, a torn plan of the quay, and a folded sheet whose reverse carried the faint impression of writing. The ink had run, but the pressure marks remained. The copyist placed a sheet of thin paper over it and worked from the side light. Numbers emerged first, then the words “service door,” and below them a short notation: “chair returned with fittings.”
+
+The room became quiet.
+
+The chair had not necessarily travelled with the door. The note might refer to a different chair, or to a chair returned in the same load. The copyist made no correction to the inventory. He placed the traced notation beside the chair drawing and marked the relationship as possible, not established.
+
+The third message arrived from the Convent just before noon. Dan read the keeper’s description and asked for a fresh measurement of the stone seam. He did not want the new hinge plate removed unless the fixing was unsafe. The keeper sent back the distance from the upper screw to the seam, together with a small rubbing of the stone. Dan compared it with the older plan. The wall had been repaired twice since the drawing was made. The seam was not a crack in the original masonry; it was the edge of a later patch. A longer screw might pass through it and reach sound stone, but the keeper would need to know the depth before drilling.
+
+Dan asked the quay maker to prepare a test piece of the same length and diameter as the proposed screw. The maker turned one from scrap brass and marked its tip at measured intervals. They would use it as a depth gauge, not as a fastener. Dan sent it to the Convent with instructions to stop if the masonry changed or the gauge met an unexpected void.
+
+By afternoon the three messages had brought separate men to the same table. The porter stood beside the chair drawing. The copyist held the traced packing note. Dan had joined them by messenger and was speaking with the keeper at the Convent through a written exchange. The quay maker had laid out the old hinge, the new plate, and the brass gauge in a row.
+
+The director did not call the gathering a hearing. He asked each man to say what he knew and how he knew it.
+
+The porter described the old reading room from memory. The clerk’s note described a load. The inventory described a chair without a maker’s mark. The chair itself carried two unused holes and a pale curve beneath the seat. None of the accounts proved that this was the chair from the old reading room. Together they gave the men a reason to look for a missing record.
+
+The copyist returned to the bundle. Beneath the damp lists he found a narrow strip of paper folded into the binding of an account book. It contained a row of numbers and a name written in a hand he did not recognize. The name was “Elias Venn.” Beside it stood the words “north room, six chairs, one repaired.” There was no date, only a small mark used by the old storekeeper.
+
+The director knew the name. Elias Venn had worked at the Archive before the present building was opened. He had been a carpenter, not a clerk, and had repaired furniture for the reading rooms. His records were scattered because he had written on whatever paper was at hand. The director remembered a small collection of workshop drawings kept in a cabinet near the eastern stair.
+
+They found the cabinet locked. The key was not in the usual drawer. The porter remembered that Venn had kept a second key on a ring with a flat wooden tag. The ring had been listed among the old workshop tools, then marked as transferred to the Convent during the renovation. Nobody knew whether it had arrived there.
+
+Dan's reply came late. The brass gauge had entered the patch cleanly for the first measured depth, then met a harder surface. The keeper had stopped, as instructed. The screw could be fixed safely if it were moved a little to the right, where the stone was sound, but that would require a new plate. The old plate could remain as a temporary fitting. The drain continued to run, and the tile beneath the trickle showed a faint line of fresh silt.
+
+The director asked the quay maker to draw a plate with the screw moved clear of the seam. He also asked him to make no more than one. The first fitting would be tested at the Convent, and the old plate would be kept with the record. The repair was not finished, but the next step was now clear.
+
+At dusk the porter returned to the west gallery. He had found an old photograph in the back of a maintenance album. The image showed the north reading room before the Archive moved. Six chairs stood against the wall. One had a narrow brace beneath the seat and a pale curve along the lower edge. The photograph was too small to show the holes clearly, but the chair's rear feet were shaped like the feet of the one in the gallery.
+
+On the back, in Elias Venn's hand, were four words: “One chair comes back.”
+
+The director did not announce that the mystery was solved. The photograph might show the same design rather than the same chair. The note might refer to a chair that had been repaired and returned to the room, not to the one now standing in the gallery. The copyist placed the photograph in a protective sleeve and recorded where it had been found. The chair remained in the west gallery, with its underside uncleaned and its two holes untouched.
+
+At the Convent, the keeper left the grate open for another night. At the quay, the maker began the single test plate. At the Archive, the director put Elias Venn's name into the index, with a reference to the photograph and the traced packing note. He did not connect the name to the chair as a settled fact. He gave the next reader enough to continue.
+
+The porter came back once more before leaving. He stood beside the chair and looked at the pale curve beneath the seat.
+
+“I used to sit in that room,” he said. “Not in that chair. I was too young to be allowed near the stove.”
+
+The director asked whether he remembered Venn.
+
+“I remember a man who carried chairs upside down,” the porter said. “He said you could tell whether one was honest by looking at its feet.”
+
+He smiled at the memory, then went to finish his rounds.
+
+The Archive kept the chair where it was. The next morning would bring the new plate, another inspection at the Convent, and perhaps a key from the old workshop. The photograph had given the men a name and a direction, but not an ending. There were still six chairs in the old room, one repaired, one returned, and one now waiting beneath the gallery window. The men had not yet established which of them had come home.

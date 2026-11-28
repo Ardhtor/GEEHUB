@@ -70,6 +70,8 @@ The autonomous narrative writer must load this contract as a continuity source a
 
 The world engine continues to inscribe world events through its existing event path. When a future implementation gives a passage a machine-readable event record, that record should use the shared inscription and artifact systems rather than inventing a parallel history.
 
+Browser interactions that represent an actual occurrence use the shared interaction bus and `POST /api/geehub/inscribe`. The browser outbox is a delivery buffer, not the canonical record. An unconfirmed event remains visibly local-only and queued; the client retries automatically with bounded exponential backoff, retries immediately when connectivity returns, and permits only one outbox flush at a time. A successful receipt removes the event from the outbox. If the queue is empty, retry scheduling stops. A local copy is never reported as durable merely because it was written to browser storage.
+
 ## Completion test
 
 A Tractus passage is connected when the relevant GEEHUB systems can discover its source, understand its status, continue from its resulting state, preserve its artifact, and return the result to the shared world without relying on the original conversation.

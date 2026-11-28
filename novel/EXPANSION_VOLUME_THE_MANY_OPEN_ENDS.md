@@ -896,3 +896,148 @@ Neither man touched the pegs.
 The Archive closed with the cabinet locked, the chair still in the gallery, and a new drawing on the table. The key had opened one small drawer and revealed a piece of Venn's work. It had also shown that the cabinet concealed something the plans did not record.
 
 The porter had been right to say uh-oh. It was not yet a disaster. It was the sound men made when the room had become larger than the drawing.
+
+
+## XL. What They Chose to Do
+
+The director expected the men at nine.
+
+At nine, the porter was at the north gate, helping a delivery driver turn a cart whose wheel had caught in the drainage channel. The quay maker was in his workshop, finishing a handle for a neighbour who had paid him three weeks earlier. Dan was at the Convent, where the keeper had decided that the stone dust beneath the hinge deserved attention before another day of rain. Herbarius had not opened the Digitorium. The copyist came alone, carrying the previous day's drawings and a note from the porter.
+
+The director read it.
+
+*I will come when the cart is clear. I want to check the old staff books myself. I remember more than I gave you yesterday, but I don't want to guess in front of everyone.*
+
+The director folded the note and put it beside the chair drawing. He had been about to send someone to fetch the porter. Instead, he moved the meeting.
+
+The copyist looked at the cabinet.
+
+“Shall we start without them?”
+
+“We can start with what belongs to us,” the director said. “The rest can wait for its owner.”
+
+He asked the copyist to check the dates on the plans, not to search for the recess. They found that the oldest drawing had been made before the gallery was built. The second showed the wall after a renovation, but its scale differed from the first. The cabinet's position had been copied from a later furniture plan, not measured from the masonry. The director had been treating the plan as a record of the wall. It was only a record of where someone had intended the cabinet to stand.
+
+The copyist laid the sheets side by side.
+
+“So the wall may be right,” he said. “The cabinet may be right. It's the relationship between them that was never measured.”
+
+The director nodded. He crossed out the question he had written for the morning: *What is behind the panel?* In its place he wrote: *When was the cabinet placed here, and by whom?*
+
+That was a different inquiry. It did not require opening the panel.
+
+At the Convent, Dan had expected to inspect the screw and leave. The keeper had other plans. He wanted the drain cleared before the next rain, and he wanted the hinge plate removed while the stone dust could still be collected separately from the older grit in the channel. Dan pointed out that removing the plate might disturb the new fixing. The keeper agreed, but said the door was his responsibility and the drain had been failing longer than the Archive had been interested in it.
+
+They stood together in the passage.
+
+“You're right about the drain,” Dan said. “But I don't want us to lose the evidence under the plate.”
+
+“Then help me take it off without losing it.”
+
+They made a shallow paper tray and marked the screw positions. Dan held the plate while the keeper backed out the upper screw by hand. It came free with a small thread of pale dust. The lower screw followed. The plate lifted cleanly. Beneath it, the stone showed a narrow dark line that continued behind the patch and disappeared under the frame.
+
+The keeper looked at it for a long time.
+
+“I've been asking for this drain to be opened for two winters,” he said. “Everyone wanted the door fixed first.”
+
+Dan did not defend the order. He helped the keeper remove the grate and clear the channel. The water ran more freely, carrying out a small piece of mortar and a leaf folded hard by the current. They kept both. The hinge could wait until the stone had dried.
+
+At Bluewater Quay, the foreman received a call from the former storehouse keeper's daughter. She had found the envelope. It contained a photograph, a receipt, and a letter addressed to Elias Venn. She asked whether the foreman could come and look at them. She did not want to send the originals through the post.
+
+The foreman said he would come after the tide change. He did not ask the director to arrange it. The daughter had asked him, and he had known her father. That was reason enough.
+
+The photograph showed a man carrying a chair upside down through a yard. The face was turned away. The chair's legs were wrapped in cloth, and a second man stood by the storehouse door. On the back, in pencil, was a date and the words: “Venn takes the north-room chair home for repair.”
+
+The receipt was for a length of ash, two brass pins, and a small quantity of hide glue. The letter was shorter.
+
+*You were right to keep the holes. I have made the brace so it can be removed. I will bring it back when the floor is ready. Do not let them screw it down again.*
+
+The foreman read it twice. He asked the daughter whether she knew why Venn had taken the chair home.
+
+“He was looking after my grandfather,” she said. “Grandfather had a room above the storehouse. He couldn't manage the stairs after his leg went bad. Venn made him a chair with arms. I don't know if it's the same chair.”
+
+The foreman looked at the photograph again.
+
+“Did your grandfather keep it?”
+
+“He kept everything. That's why the house is so full.”
+
+She did not offer the chair. She did not say it was the Archive's property. She said she would look for it, and the foreman thanked her. He asked permission to make a copy of the photograph and letter. She agreed, provided the originals stayed with her.
+
+The foreman sent the director a message with the new evidence and the daughter's condition. He did not promise to bring the originals to the Archive.
+
+At the Digitorium, Herbarius sat with the smoked glass covered. He had spent the previous night thinking about the reflected man holding a lamp behind the cabinet. The image had not shown a face, a date, or a reason. It had shown a posture that he recognized from his own work: one hand steadying a surface, the other protecting a flame from a draught.
+
+He had been tempted to uncover the glass and ask for the image again. Instead, he took the observation book to the garden.
+
+The Digitorium's junior keeper was pruning a climbing vine from the stone arch. Herbarius asked whether he could help. The younger man handed him the shears and showed him which stems to leave. They worked without discussing the glass. When they finished, the arch looked less crowded, and the path beneath it was passable again.
+
+“You haven't looked today,” the junior keeper said.
+
+“No.”
+
+“Are you afraid of what you'll see?”
+
+Herbarius considered the question.
+
+“I'm more afraid of becoming the man who only looks.”
+
+The junior keeper laughed, not unkindly. Herbarius put the shears away and left the glass covered. The observation could continue tomorrow. The garden needed him now.
+
+The porter arrived at the Archive shortly after noon. He had cleared the cart and gone through the staff books before coming. He brought a page of notes, written in his own hand. He had found Venn's departure entry, but also a record of a dispute over the north reading room. The room had been closed for repairs after the floorboards near the stove began to lift. The chairs had been moved to the storehouse. One was returned to the Archive; another was kept by a member of staff until the room could be reopened.
+
+The porter tapped the second entry.
+
+“I think I know who kept it,” he said. “My father worked here then. He used to talk about a chair in the room above the storehouse. He said it was the only one with arms.”
+
+The director asked whether his father had named the person who owned it.
+
+“No. And I don't want to put a name in the record because I think I remember it. I want to find the staff register and read it.”
+
+The director gave him the key to the records cabinet. The porter took it and went by himself. He did not ask the copyist to accompany him. The copyist did not follow.
+
+While the porter searched, the director and copyist returned to the cabinet. They did not touch the panel. They measured the gap at the top and bottom, then checked the floor beneath the rear feet. A faint line in the dust showed that the cabinet had been moved forward and back more than once. The marks did not establish when or why. The copyist drew them anyway.
+
+When the porter returned, he carried the register open in both hands. The entry named the staff member who had kept the second chair: Martin Vale, assistant storekeeper. The transfer had been approved for the duration of the floor repairs. There was no record of the chair's return.
+
+The director read the line.
+
+“Vale,” he said. “The name is familiar.”
+
+“He had a daughter,” the porter said. “I remember her coming to the gate. She might still be alive.”
+
+The director did not immediately ask for her address. He asked the porter whether he wanted to make the contact.
+
+“Yes,” the porter said. “If she's willing to speak to me.”
+
+The director wrote that into the action register. The porter would make the approach in his own time. The Archive would not send a formal demand for the chair. It had not established that the chair in the storehouse photograph was the one now in the gallery, or that the second chair was the same object. There were two possible journeys, and neither belonged to the Archive alone.
+
+The quay maker arrived later than expected. He had brought the repaired handle to his neighbour and stayed for tea. He apologized for the delay, but did not seem troubled by it.
+
+The director showed him the drawing of Venn's removable brace.
+
+The maker studied the measurements. “I can make this,” he said. “But I don't want to make it until we've checked the chair. The drawing may be for a different frame.”
+
+“Can you tell from the holes?”
+
+“I can tell whether the pin would fit. I can't tell whether it belongs there.”
+
+He asked to inspect the chair with the porter present. The director agreed. The maker measured the holes, checked the underside, and compared the dimensions with the drawing. The brace could fit. Its pin would sit at the right angle. But the pale curve beneath the seat was wider than the line shown in Venn's sketch.
+
+The maker straightened.
+
+“I don't think the drawing is finished.”
+
+The director looked at the note. “What makes you say that?”
+
+“The brace is shown without the part that meets the curve. Either he changed it later, or this is a pattern for another chair.”
+
+The maker returned the drawing to its sleeve. He would not build from it yet. The chair would remain as it was until a better comparison could be made.
+
+By evening, the men had not opened the recess, removed the panel, or solved the chair's history. They had done something else. The keeper had cleared a drain he had been asking to repair for two winters. The foreman had respected a family's custody of its own papers. Herbarius had chosen the garden over another uncertain observation. The porter had taken responsibility for a search that belonged to his memory and his family. The maker had refused to turn an incomplete drawing into a finished object. The director had learned to leave a question with the person who had the right to answer it.
+
+The Archive's register grew by five entries, each with a named person and a chosen next action. None was assigned merely because the mystery required it.
+
+The cabinet remained where it stood. Behind its panel, the recess was still unknown. But the men were no longer arranged around it like pieces waiting for a move. They had their own work, their own obligations, and their own reasons for returning.
+
+The next meeting would happen if they chose to come.

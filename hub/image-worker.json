@@ -5,7 +5,7 @@
   "adapter": "automatic1111",
   "endpoint": "http://127.0.0.1:7860",
   "api": "/sdapi/v1/txt2img",
-  "output": "data-url",
+  "output": "file-backed-artifact",
   "defaultEncounter": {
     "title": "SIZE FOCUS / GAMER DAD",
     "tags": [
@@ -46,5 +46,14 @@
       "treatment": "classic heavyweight bodybuilding mass exaggerated several times beyond the archetype",
       "identity_copy": false
     }
+  },
+  "mediaApi": "/api/geehub/media",
+  "mediaRoot": "production/generated/",
+  "mediaMaxBytes": 16777216,
+  "outputPersistence": {
+    "file": "Local repository file written by the GEEHUB server.",
+    "event": "RETURN event inscribed through /api/geehub/inscribe and engine/inscription.py.",
+    "artifact": "The artifact ledger stores media path, MIME type, SHA-256, bytes and dimensions.",
+    "remoteSync": "No automatic GitHub commit or Dropbox synchronization is claimed."
   }
 }

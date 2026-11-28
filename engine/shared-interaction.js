@@ -41,10 +41,14 @@
       const result=await sendInscription(record);
       writeInscriptionOutbox(readInscriptionOutbox().filter(item=>item.id!==record.id));
       event.inscription_status='durable';event.inscription_receipt=result.event?.status||'OCCURRED_AND_INSCRIBED';
-      delete event.inscription_error;upsertPendingEvent(event);return 'durable';
+      delete event.inscription_error;upsertPendingEvent(event);
+      document.dispatchEvent(new CustomEvent('geehub:inscription-result',{detail:{event,status:'durable',receipt:result.event||null}}));
+      return 'durable';
     }catch(error){
       event.inscription_status='local-only';event.inscription_error=String(error?.message||error).slice(0,240);
-      upsertPendingEvent(event);return 'local-only';
+      upsertPendingEvent(event);
+      document.dispatchEvent(new CustomEvent('geehub:inscription-result',{detail:{event,status:'local-only',error:event.inscription_error}}));
+      return 'local-only';
     }
   }
   async function flushInscriptionOutbox(){
@@ -53,8 +57,11 @@
         await sendInscription(event);
         writeInscriptionOutbox(readInscriptionOutbox().filter(item=>item.id!==event.id));
         upsertPendingEvent({...event,inscription_status:'durable',inscription_receipt:'OCCURRED_AND_INSCRIBED'});
+        document.dispatchEvent(new CustomEvent('geehub:inscription-result',{detail:{event,status:'durable'}}));
       }catch(error){
-        upsertPendingEvent({...event,inscription_status:'local-only',inscription_error:String(error?.message||error).slice(0,240)});
+        const failed={...event,inscription_status:'local-only',inscription_error:String(error?.message||error).slice(0,240)};
+        upsertPendingEvent(failed);
+        document.dispatchEvent(new CustomEvent('geehub:inscription-result',{detail:{event:failed,status:'local-only',error:failed.inscription_error}}));
       }
     }
   }

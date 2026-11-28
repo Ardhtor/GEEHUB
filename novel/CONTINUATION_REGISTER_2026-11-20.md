@@ -69,3 +69,8 @@ The Long Table holds an open evening for adult men without a dress code, achieve
 ## Chapter XCII — The Can Opener
 
 The open table returns the following week. The missing can opener becomes the focus of a petty kitchen argument among Dorian, Gabe, Boeskin, Leon, Pavel, and Niko. The ring-pull peaches are opened safely while the men debate which opener they mean, where it belongs, and who last moved it. Boeskin finds that he put it in the cupboard to keep it dry. The group establishes a labeled slot for shared tools without turning a small mistake into a judgment about character. Dorian and Gabe's connection stays quiet and mutual; no new relationship status is assigned. The chapter is signed Ardhtor.
+
+
+## Chapter XCVI — The Map That Needed Three Hands
+
+The three unresolved traces from Chapter XCV are examined through a coordinated, non-destructive survey. Tyler separates measured positions, historical sightlines, and documented alterations instead of forcing them into one map. The first overlay exposes a datum error caused by a moved boundary stone; Andrew's suggestion shifts the investigation from simple coordinates to visibility and movement. Dorian and the grounds team recover an earlier sightline, Gabe and the archivist identify the music-room recess's renovation history, and Joseph finds two related inventory references without claiming either object explains the register sentence. The group produces a revised three-layer map, a conservation-safe next phase, and a shared record that preserves disagreement. The mystery remains unresolved; the mission is successful because it improves the evidence and creates a testable next operation.

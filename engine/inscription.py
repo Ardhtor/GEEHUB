@@ -181,6 +181,22 @@ def _inscribe_event_locked(event: dict, source: str) -> dict:
         "next_action": "continue from this event's changed world state",
     }
 
+    media_path = record.get("media_path")
+    if (
+        isinstance(media_path, str)
+        and media_path.startswith("production/generated/")
+        and ".." not in Path(media_path).parts
+        and not Path(media_path).is_absolute()
+    ):
+        artifact["media"] = {
+            "path": media_path,
+            "mime": record.get("media_mime"),
+            "sha256": record.get("media_sha256"),
+            "bytes": record.get("media_bytes"),
+            "width": record.get("media_width"),
+            "height": record.get("media_height"),
+        }
+
     ARTIFACT_DIR.mkdir(parents=True, exist_ok=True)
     artifact_path = ARTIFACT_DIR / f"{event_id}.json"
     _ensure_json(artifact_path, artifact)

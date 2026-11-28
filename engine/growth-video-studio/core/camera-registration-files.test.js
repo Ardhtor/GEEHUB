@@ -152,18 +152,19 @@ async function withFixture(run, { movingCamera = false } = {}) {
     for (let offset = 0; offset < 3; offset += 1) {
       const frame = 10 + offset;
       const timeSeconds = offset / FPS;
-      const dx = movingCamera && offset > 0 ? 2 : 0;
-      const dy = movingCamera && offset > 0 ? -1 : 0;
+      const cameraDx = movingCamera && offset > 0 ? 2 : 0;
+      const cameraDy = movingCamera && offset > 0 ? -1 : 0;
+      const subjectDx = [-40, 0, 40][offset];
       const sourceBytes = encodeRgbaPng({
         width: WIDTH,
         height: HEIGHT,
-        data: movingCamera ? shiftImage(base, dx, dy) : base
+        data: movingCamera ? shiftImage(base, cameraDx, cameraDy) : base
       });
       const sourceName = "frame-" + String(frame).padStart(9, "0") + ".png";
       await writeFile(path.join(frameDirectory, sourceName), sourceBytes);
       inputFrameDigests.push(digest(sourceBytes));
 
-      const masks = makeMasks(dx, dy);
+      const masks = makeMasks(subjectDx + cameraDx, cameraDy);
       const bodyBytes = encodeBinaryMask(WIDTH, HEIGHT, masks.body);
       const faceBytes = encodeBinaryMask(WIDTH, HEIGHT, masks.face);
       const bodyName = "body-" + frame + ".png";

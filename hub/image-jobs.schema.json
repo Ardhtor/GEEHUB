@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "title": "GEEHUB IMAGE JOBS",
   "rule": "Image jobs are render instructions derived from canonical spatial recordings. Renderers consume the map and recording directly.",
   "fields": [
@@ -17,7 +17,27 @@
     "sourceFile",
     "denoisingStrength",
     "endpoint",
-    "adapter"
+    "adapter",
+    "outputMediaPath",
+    "outputMime",
+    "outputBytes",
+    "outputSha256",
+    "outputWidth",
+    "outputHeight",
+    "returnedAt"
   ],
-  "sourceHandling": "For IMAGE_TO_IMAGE jobs, sourceFile records metadata only. The selected image bytes are submitted directly from the browser to the configured engine and are not stored in the canonical job JSON."
+  "sourceHandling": "For IMAGE_TO_IMAGE jobs, sourceFile records metadata only. The selected image bytes are submitted directly from the browser to the configured engine and are not stored in the canonical job JSON.",
+  "outputHandling": {
+    "endpoint": "POST /api/geehub/media",
+    "acceptedTypes": [
+      "image/png",
+      "image/jpeg",
+      "image/webp"
+    ],
+    "maxBytes": 16777216,
+    "fileRoot": "production/generated/",
+    "canonicalEvent": "RETURN",
+    "artifactProjection": "media path, MIME type, SHA-256, byte count and dimensions",
+    "rule": "Do not treat a base64 data URL in browser state as a durable artifact. The file and its canonical inscription receipt must both exist."
+  }
 }

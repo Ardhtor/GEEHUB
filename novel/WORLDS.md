@@ -511,3 +511,11 @@ SETH: A hand slides along the doorframe as the man turns sideways to pass. His f
 NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
 
 Source retained: research/embodied-scale/README.md. Pressure 1.00; memory 1.00.
+
+## COLOSSAL ESCALATION / pulse 391 / ATMOSPHERE
+
+SETH: The view retreats from doorway to building while the man's face remains recognizable. The first threshold stays visible at the bottom of the scene as a scale memory.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Source retained: research/embodied-scale/colossal-escalation.json. Pressure 1.00; memory 1.00.

@@ -1041,3 +1041,106 @@ The Archive's register grew by five entries, each with a named person and a chos
 The cabinet remained where it stood. Behind its panel, the recess was still unknown. But the men were no longer arranged around it like pieces waiting for a move. They had their own work, their own obligations, and their own reasons for returning.
 
 The next meeting would happen if they chose to come.
+
+## XLI. The Work Beyond the Panel
+
+The porter did not go to the Archive the next morning.
+
+He had promised to call Mark Davis's daughter, and he meant to do it before the day filled with other people's requests. He found her number in the old directory, checked it against the number the foreman had been given, and called from the kitchen at home.
+
+A woman answered.
+
+“My name is Tom,” he said. “I used to work at the Archive. My father knew your father. I have a question about a chair, but I don't want you to think I'm calling to claim anything.”
+
+She was quiet for a moment.
+
+“Dad kept a lot of chairs,” she said. “You'll have to be more specific.”
+
+Tom told her about the north reading room, the repairs, and the entry in the staff register. He did not mention the hidden recess. That was not why he had called.
+
+“I remember the room,” she said. “I remember the chair, too. It was in the upstairs room at our house. Dad used it when his leg was bad. After he died, I kept it because it was comfortable. The arms are worn smooth.”
+
+“Would you be willing to let someone look at it?”
+
+“Someone can look. Nobody is taking it.”
+
+“That's fair.”
+
+She suggested Saturday. Tom agreed. He wrote the time in his own calendar and told the director only that a visit had been arranged. He did not ask the Archive to send a letter or prepare a claim.
+
+At the Convent, Dan had a different concern. The drain was running, but the stone around the hinge plate needed to dry before anyone could decide whether it was safe to refit. He asked the keeper to walk the passage with him and mark the damp line. The keeper brought a chalk pencil and marked it himself.
+
+“You can come back tomorrow,” Dan said.
+
+“I'll come back tonight. I want to see whether the water rises when the kitchens are working.”
+
+Dan looked at the mark. “Then I'll leave you the gauge.”
+
+The keeper accepted it. He had no interest in turning a small repair into a committee, and Dan had no reason to insist. They agreed on what each would check and when they would compare notes.
+
+At the Archive, the director found that the cabinet had become the subject of a rumor among the staff. Someone had said there was a passage behind it. Someone else had said the old plans proved there was a room sealed inside the wall. The copyist had heard both versions before lunch.
+
+“There isn't a room in the plan,” she told him. “There is a recess on one later drawing. We don't know what it was for.”
+
+“Then that's what we should say.”
+
+The director asked her to prepare a notice for the staff board. It stated what had been observed, what the drawings showed, and what remained unknown. It also said that nobody was to move the cabinet or remove the panel without a recorded inspection and the agreement of the building keeper.
+
+The copyist wrote it plainly. She added her name as the person who had checked the plans. The director signed beneath it.
+
+The quay maker came in after lunch. He had spent the morning repairing a gate at home and had brought the old hinge pin with him. He wanted to show the director how the wear had formed on one side.
+
+“If that panel is fixed with the same sort of pin, forcing it could tear the wood,” he said. “If it's fixed with nails, we need to know where they are before we start. Either way, I want a proper light and a mirror. No levering.”
+
+The director asked whether he could arrange the equipment.
+
+“I can bring my own. But I want the building keeper here. It's his wall.”
+
+That settled the matter. They would inspect the panel on Monday, provided the keeper agreed and the room could be closed for the work. Until then, the cabinet would stay in place.
+
+The maker left to finish the gate. He had promised his neighbor it would latch before the weekend.
+
+In the garden, Herbarius had taken the smoked glass out of its case, but he had not uncovered it. He was cleaning the frame when the junior keeper asked whether the glass could show what was behind the cabinet.
+
+“It might show an image,” Herbarius said. “That isn't the same as showing what is there.”
+
+“Then why keep using it?”
+
+“Because sometimes an image gives us a question worth asking. It doesn't get to answer the question for us.”
+
+The junior keeper considered this. He had been asked to take over the lower garden beds, and he wanted to move the rosemary before the first frost. Herbarius offered to help him choose a new place. They spent the afternoon checking the soil and shifting two heavy planters. One cracked at the base. They saved the plant and agreed to build a new box rather than patch the old one.
+
+The glass stayed on the bench.
+
+By late afternoon, the director had received three separate messages. Tom had arranged the visit with Mark Davis's daughter. Dan and the Convent keeper had agreed on their next inspection. The quay maker had set out the equipment he would bring on Monday.
+
+None of the messages asked the director to take charge. Each gave him information because the work crossed the Archive's interests. He entered the decisions in the register and left the names beside them.
+
+Then he went home.
+
+On Saturday, Tom visited the Davis house alone. The daughter met him at the door and led him upstairs. The chair stood beside a window. Its arms were worn smooth, just as she had said. One rear leg had been repaired with a piece of darker wood. Under the seat, two small holes sat beside a shallow curve.
+
+Tom did not touch it.
+
+“That's the chair,” she said. “Or that's the chair Dad had. I can't tell you where he got it.”
+
+Tom looked at the shape of the arms. He remembered his father describing a chair that could be carried with one hand beneath the seat. This one could. But memory was not a measurement, and resemblance was not a chain of custody.
+
+“Would you let us measure it?” he asked.
+
+“If I can be there.”
+
+“Of course.”
+
+She chose the following Wednesday. Tom wrote down the date and asked whether she wanted a copy of the measurements. She did. He promised that the chair would remain in her house.
+
+When he returned to the Archive, he did not say they had found the missing chair. He said they had found a chair that might be connected to the record. The director entered that exact distinction.
+
+The cabinet could wait until Monday. The chair could wait until Wednesday. The drain had its own timetable. The garden needed a new planter. The gate at the maker's neighbor's house was now working.
+
+For once, the Archive's calendar contained several kinds of work, none of them pretending to be the only important thing.
+
+Tom looked at the action register before leaving. His name was beside the Wednesday visit. He added one more line: *No transfer requested. Owner present for measurements.*
+
+Then he closed the book.
+

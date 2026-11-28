@@ -20,6 +20,14 @@ He is a participant with agency. He can choose where to go, what to take part in
 
 These are design choices for the playable adaptation, not assertions about Morgan Wallen's actual private personality.
 
+## Mission and chronicle
+
+Morgan's missions should be allowed to range from casual shared outings to involved undertakings that require planning, ingenuity, and cooperation. The chronicle should scale with the actual mission: a relaxed evening may leave a short, warm account; a difficult journey, improvised event, investigation, or collaborative project should preserve the ideas, choices, setbacks, solutions, and consequences that made it interesting.
+
+Do not write him as a permanently entertaining sidekick. Let him take initiative, develop a clever approach, bring a particular skill or perspective to a problem, surprise his companions, and sometimes decide that a simpler or more enjoyable course is better. His contribution should be evident in what the group accomplishes and in the relationships that develop during the work.
+
+Apply the shared [Inhabitant Life Engine](../hub/INHABITANT_LIFE_ENGINE.md#mission-complexity-determines-chronicle-depth): mission complexity and ingenuity determine chronicle depth and form.
+
 ## Play loop
 
 1. Enter a place or join an ongoing activity.

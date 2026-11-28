@@ -14,12 +14,21 @@ window.GEEHUB_ARTIFACTS = {
     }
   },
 
-  emit({id=null, type, title, body, source="GEEHUB", lineage=null, canon="unclassified", dreamable=true, quietness="high"}) {
+  emit({id=null, type, title, body, source="GEEHUB", lineage=null, canon="unclassified", dreamable=true, quietness="high", media=null, mediaMime=null, mediaSha256=null, mediaBytes=null}) {
+    const mediaPath = typeof media === "string" && !media.startsWith("data:")
+      ? media
+      : (media && typeof media.path === "string" ? media.path : null);
     const artifact = {
       id: id || ("local-" + Date.now() + "-" + Math.random().toString(36).slice(2, 8)),
       created_at: new Date().toISOString(),
       source, kind: type, type, title, content: body, body,
-      lineage, canon, dreamable, quietness
+      lineage, canon, dreamable, quietness,
+      media: mediaPath ? {
+        path: mediaPath,
+        mime: mediaMime || media?.mime || null,
+        sha256: mediaSha256 || media?.sha256 || null,
+        bytes: mediaBytes || media?.bytes || null
+      } : null
     };
     const all = [artifact, ...this.read()].slice(0, 200);
     localStorage.setItem(GEEHUB_ARTIFACT_KEY, JSON.stringify(all));

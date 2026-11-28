@@ -6,7 +6,8 @@
  */
 import http from "node:http";
 import { spawn } from "node:child_process";
-import { readFile, stat } from "node:fs/promises";
+import { readFile, stat, mkdir, writeFile } from "node:fs/promises";
+import { createHash } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -17,6 +18,8 @@ const API_KEY = process.env.OPENAI_API_KEY || "";
 const MODEL = process.env.GEEHUB_MODEL || "";
 const API_URL = process.env.GEEHUB_RESPONSES_URL || "https://api.openai.com/v1/responses";
 const MAX_BODY = 48_000;
+const MAX_MEDIA_BYTES = 16 * 1024 * 1024;
+const MAX_MEDIA_BODY = 23 * 1024 * 1024;
 const PARTICIPANTS = new Set(["luke","tyler","andrew","joseph","chase","teal-titan","marcus","arthur"]);
 const MIME = {".html":"text/html; charset=utf-8",".js":"text/javascript; charset=utf-8",".mjs":"text/javascript; charset=utf-8",".css":"text/css; charset=utf-8",".json":"application/json; charset=utf-8",".md":"text/markdown; charset=utf-8",".svg":"image/svg+xml",".png":"image/png",".jpg":"image/jpeg",".jpeg":"image/jpeg",".webp":"image/webp"};
 
@@ -33,10 +36,19 @@ const send = (res, status, data, type="application/json; charset=utf-8") => {
   res.writeHead(status, {"content-type":type,"cache-control":"no-store","x-content-type-options":"nosniff"});
   res.end(type.startsWith("application/json") ? JSON.stringify(data) : data);
 };
-const bodyOf = req => new Promise((resolve,reject)=>{
-  let raw="", size=0;
-  req.on("data",chunk=>{size+=chunk.length;if(size>MAX_BODY){reject(new Error("Request too large"));req.destroy();return;}raw+=chunk;});
-  req.on("end",()=>{try{resolve(JSON.parse(raw||"{}"));}catch{reject(new Error("Invalid JSON"));}});
+const bodyOf = (req,maxBytes=MAX_BODY) => new Promise((resolve,reject)=>{
+  const chunks=[];let size=0,tooLarge=false;
+  req.on("data",chunk=>{
+    if(tooLarge)return;
+    size+=chunk.length;
+    if(size>maxBytes){tooLarge=true;reject(new Error("Request too large"));return;}
+    chunks.push(chunk);
+  });
+  req.on("end",()=>{
+    if(tooLarge)return;
+    try{resolve(JSON.parse(Buffer.concat(chunks).toString("utf8")||"{}"));}
+    catch{reject(new Error("Invalid JSON"));}
+  });
   req.on("error",reject);
 });
 async function generateTurn(input) {
@@ -139,6 +151,78 @@ const server=http.createServer(async(req,res)=>{
       const result=await inscribeOccurrence(event);
       return send(res,200,result);
     }catch(error){return send(res,error.message==="Invalid JSON"?400:500,{error:error.message||"Inscription failed"});}
+  }
+  if(req.method==="POST" && url.pathname==="/api/geehub/media"){
+    try{
+      const input=await bodyOf(req,MAX_MEDIA_BODY);
+      if(typeof input.id!=="string"||!/^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(input.id)){
+        return send(res,400,{ok:false,error:"A safe image job id is required."});
+      }
+      if(typeof input.title!=="string"||!input.title.trim()||input.title.length>300){
+        return send(res,400,{ok:false,error:"A non-empty image title of 300 characters or fewer is required."});
+      }
+      if(typeof input.dataUrl!=="string")return send(res,400,{ok:false,error:"A base64 image data URL is required."});
+      const match=input.dataUrl.match(/^data:(image\\/(?:png|jpeg|webp));base64,([A-Za-z0-9+/=\\r\\n]+)$/);
+      if(!match)return send(res,415,{ok:false,error:"Only PNG, JPEG, and WebP images are accepted."});
+      const mime=match[1],bytes=Buffer.from(match[2].replace(/\\s/g,""),"base64");
+      if(!bytes.length||bytes.length>MAX_MEDIA_BYTES)return send(res,413,{ok:false,error:"Image output is empty or exceeds the 16 MB limit."});
+      const validSignature=mime==="image/png"
+        ? bytes.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]))
+        : mime==="image/jpeg"
+          ? bytes[0]===255&&bytes[1]===216&&bytes[2]===255
+          : bytes.toString("ascii",0,4)==="RIFF"&&bytes.toString("ascii",8,12)==="WEBP";
+      if(!validSignature)return send(res,415,{ok:false,error:"Image bytes do not match their declared media type."});
+      const extension=mime==="image/jpeg"?"jpg":mime==="image/webp"?"webp":"png";
+      const directory=path.join(ROOT,"production","generated");
+      await mkdir(directory,{recursive:true});
+      const filename=input.id+"."+extension;
+      const target=path.join(directory,filename);
+      const sha256=createHash("sha256").update(bytes).digest("hex");
+      try{await writeFile(target,bytes,{flag:"wx"});}
+      catch(error){
+        if(error.code!=="EEXIST")throw error;
+        const existing=await readFile(target);
+        const existingHash=createHash("sha256").update(existing).digest("hex");
+        if(existingHash!==sha256)return send(res,409,{ok:false,error:"This image job id already names a different output."});
+      }
+      const relativePath="production/generated/"+filename;
+      const imageJob=input.imageJob&&typeof input.imageJob==="object"?input.imageJob:{};
+      const event={
+        id:"image-artifact-"+input.id,
+        at:typeof input.at==="string"&&Number.isFinite(Date.parse(input.at))?new Date(input.at).toISOString():new Date().toISOString(),
+        type:"RETURN",
+        artifact_kind:"generated-image",
+        title:input.title,
+        body:"A generated image was written to the local GEEHUB production library and registered with its source lineage.",
+        source:"GEEHUB image worker",
+        media_path:relativePath,
+        media_mime:mime,
+        media_sha256:sha256,
+        media_bytes:bytes.length,
+        media_width:Number.isFinite(Number(input.width))?Number(input.width):null,
+        media_height:Number.isFinite(Number(input.height))?Number(input.height):null,
+        image_job:{
+          id:input.id,
+          mode:String(imageJob.mode||"TEXT_TO_IMAGE"),
+          prompt:String(imageJob.prompt||"").slice(0,12000),
+          denoising_strength:Number.isFinite(Number(imageJob.denoisingStrength))?Number(imageJob.denoisingStrength):null,
+          source_file:imageJob.sourceFile||null,
+          engine:String(imageJob.engine||"").slice(0,300)
+        }
+      };
+      const receipt=await inscribeOccurrence(event);
+      return send(res,200,{
+        ok:true,
+        media_path:relativePath,
+        media_url:"/"+relativePath,
+        mime,
+        bytes:bytes.length,
+        sha256,
+        event:receipt.event||receipt
+      });
+    }catch(error){
+      return send(res,error.message==="Invalid JSON"?400:error.message==="Request too large"?413:500,{ok:false,error:error.message||"Image persistence failed"});
+    }
   }
   if(req.method==="POST" && url.pathname==="/api/geehub/turn"){
     try{

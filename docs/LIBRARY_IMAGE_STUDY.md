@@ -139,6 +139,14 @@ Linia Eterna is a dense symbolic plate organized around persistence, inheritance
 
 The forest images create a mythic environment where physical scale, weather, darkness, vegetation, and emotional intensity are linked. They should be developed as a location family with repeated landmarks, not merely as interchangeable fantasy backdrops.
 
+### Devotion expressed through the body
+
+The user has identified the bodybuilding pursuit represented in part of this corpus as a form of spirituality: devotion expressed through the body's discipline, shaping, scale, and transformation. This is an important interpretive lens for the collection, but it must not be mistaken for something established by physique alone.
+
+During visual research, record visible evidence first: training settings, repeated poses, preparation, bodily effort, presentation, interaction with training partners, and the ways a transformed body occupies familiar spaces. Captions, statements, and first-person accounts may establish meanings that an image cannot. Keep the source observation separate from the user's spiritual interpretation and from any later fictional adaptation.
+
+This reading should inform how GEEHUB develops transformation imagery and character scenes. Growth is not only a larger silhouette; where supported, it can be shown as the accumulated result of practice, attention, persistence, and a personally meaningful ideal. Do not flatten distinct creators, athletes, or characters into one spiritual narrative.
+
 ## 7. Ordinary life is a required visual category
 
 Several titles explicitly point toward ordinary activities and quieter states:

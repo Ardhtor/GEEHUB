@@ -27,6 +27,33 @@ Useful activity includes practical work, skilled craft, sport, study, civic part
 
 A good activity has an owner, a reason, a place, a duration or rhythm, and some consequence. It may produce an artifact, a changed relationship, a new capability, a public improvement, a memory, or simply a satisfying afternoon. It should not exist solely to make another character look impressive.
 
+## Mission complexity determines chronicle depth
+
+The chronicle must grow in proportion to the complexity, ingenuity, and consequence of the mission. Do not assign every mission the same scene count, word count, or dramatic structure. A straightforward errand may need only a concise inscription. A mission that requires investigation, design, experimentation, negotiation, coordination, travel, construction, risk management, or a sequence of interdependent decisions may warrant a substantial multi-part chronicle.
+
+Judge depth by what the participants actually have to work out and accomplish, not by inflated stakes or decorative prose. Ingenuity matters: show the problem as understood at the outset, the constraints that make an obvious solution inadequate, the ideas considered, the tests or attempts made, the revisions, and the reasoning behind the final approach. When participants contribute different skills, make those contributions visible and show how the plan changes through collaboration or disagreement.
+
+A developed mission chronicle should preserve, when relevant:
+
+1. **Commission and purpose:** who initiated the mission, what is wanted, why it matters, and who has authority to decide.
+2. **Initial understanding:** what the participants know, suspect, misunderstand, or still need to discover.
+3. **Conditions and constraints:** geography, time, resources, tools, rules, relationships, physical limits, and competing obligations.
+4. **Plan and alternatives:** the proposed approach, discarded options, and the reasons for choosing one route over another.
+5. **Execution:** concrete actions, observations, movement, dialogue, skill, coordination, and changes in circumstance.
+6. **Ingenuity:** inventions, adaptations, discoveries, clever uses of ordinary materials, experiments, and successful or failed improvisations.
+7. **Turning points:** surprises, setbacks, conflicts, new evidence, and decisions that materially redirect the mission.
+8. **Outcome:** what was achieved, what was not, what it cost, and what remains unresolved.
+9. **Consequences:** durable changes to places, capabilities, artifacts, resources, relationships, reputation, or future possibilities.
+10. **Participant experience:** what each participant learned, enjoyed, regretted, found difficult, or now wants to attempt.
+11. **Evidence and provenance:** distinguish observed events, participant accounts, interpretations, and later embellishment.
+12. **Next thread:** the next action that follows naturally, without manufacturing a sequel when the mission is complete.
+
+Not every chronicle needs every element. Use only the dimensions the mission earns. Do not pad a small task with a twelve-part report, and do not compress an ingenious, consequential undertaking into a bland completion notice.
+
+The chronicle's form should also adapt. A mission may be best told as continuous narrative, field notes, dialogue, a technical record, a map with annotations, a sequence of dated entries, or a combination. Choose the form that makes its method and experience clearest. Narrative should retain the texture of lived action; technical appendices should preserve reproducible methods and exact results where needed.
+
+A mission is not complete merely because the participants reach the destination or announce success. Record the actual result and verify it where possible. Failed approaches remain part of the history when they explain the eventual solution. If the result is partial, uncertain, or disputed, say so. A consequential mission should leave a readable chain from intention through action to outcome.
+
 ## The open invitation rule
 
 Shared schedules and noticeboards are invitations, not compulsory quest logs. Each event should make clear who is organizing it, what will happen, where it takes place, and whether someone may join, watch, help, or decline. A character's refusal is a valid choice. Do not turn every declined invitation into a conflict or a punishment.

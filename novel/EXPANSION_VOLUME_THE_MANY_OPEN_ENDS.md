@@ -665,11 +665,11 @@ The director did not call the gathering a hearing. He asked each man to say what
 
 The porter described the old reading room from memory. The clerk’s note described a load. The inventory described a chair without a maker’s mark. The chair itself carried two unused holes and a pale curve beneath the seat. None of the accounts proved that this was the chair from the old reading room. Together they gave the men a reason to look for a missing record.
 
-The copyist returned to the bundle. Beneath the damp lists he found a narrow strip of paper folded into the binding of an account book. It contained a row of numbers and a name written in a hand he did not recognize. The name was “Elias Venn.” Beside it stood the words “north room, six chairs, one repaired.” There was no date, only a small mark used by the old storekeeper.
+The copyist returned to the bundle. Beneath the damp lists he found a narrow strip of paper folded into the binding of an account book. It contained a row of numbers and a name written in a hand he did not recognize. The name was “Eli Carter.” Beside it stood the words “north room, six chairs, one repaired.” There was no date, only a small mark used by the old storekeeper.
 
-The director knew the name. Elias Venn had worked at the Archive before the present building was opened. He had been a carpenter, not a clerk, and had repaired furniture for the reading rooms. His records were scattered because he had written on whatever paper was at hand. The director remembered a small collection of workshop drawings kept in a cabinet near the eastern stair.
+The director knew the name. Eli Carter had worked at the Archive before the present building was opened. He had been a carpenter, not a clerk, and had repaired furniture for the reading rooms. His records were scattered because he had written on whatever paper was at hand. The director remembered a small collection of workshop drawings kept in a cabinet near the eastern stair.
 
-They found the cabinet locked. The key was not in the usual drawer. The porter remembered that Venn had kept a second key on a ring with a flat wooden tag. The ring had been listed among the old workshop tools, then marked as transferred to the Convent during the renovation. Nobody knew whether it had arrived there.
+They found the cabinet locked. The key was not in the usual drawer. The porter remembered that Carter had kept a second key on a ring with a flat wooden tag. The ring had been listed among the old workshop tools, then marked as transferred to the Convent during the renovation. Nobody knew whether it had arrived there.
 
 Dan's reply came late. The brass gauge had entered the patch cleanly for the first measured depth, then met a harder surface. The keeper had stopped, as instructed. The screw could be fixed safely if it were moved a little to the right, where the stone was sound, but that would require a new plate. The old plate could remain as a temporary fitting. The drain continued to run, and the tile beneath the trickle showed a faint line of fresh silt.
 
@@ -677,17 +677,17 @@ The director asked the quay maker to draw a plate with the screw moved clear of 
 
 At dusk the porter returned to the west gallery. He had found an old photograph in the back of a maintenance album. The image showed the north reading room before the Archive moved. Six chairs stood against the wall. One had a narrow brace beneath the seat and a pale curve along the lower edge. The photograph was too small to show the holes clearly, but the chair's rear feet were shaped like the feet of the one in the gallery.
 
-On the back, in Elias Venn's hand, were four words: “One chair comes back.”
+On the back, in Eli Carter's hand, were four words: “One chair comes back.”
 
 The director did not announce that the mystery was solved. The photograph might show the same design rather than the same chair. The note might refer to a chair that had been repaired and returned to the room, not to the one now standing in the gallery. The copyist placed the photograph in a protective sleeve and recorded where it had been found. The chair remained in the west gallery, with its underside uncleaned and its two holes untouched.
 
-At the Convent, the keeper left the grate open for another night. At the quay, the maker began the single test plate. At the Archive, the director put Elias Venn's name into the index, with a reference to the photograph and the traced packing note. He did not connect the name to the chair as a settled fact. He gave the next reader enough to continue.
+At the Convent, the keeper left the grate open for another night. At the quay, the maker began the single test plate. At the Archive, the director put Eli Carter's name into the index, with a reference to the photograph and the traced packing note. He did not connect the name to the chair as a settled fact. He gave the next reader enough to continue.
 
 The porter came back once more before leaving. He stood beside the chair and looked at the pale curve beneath the seat.
 
 “I used to sit in that room,” he said. “Not in that chair. I was too young to be allowed near the stove.”
 
-The director asked whether he remembered Venn.
+The director asked whether he remembered Carter.
 
 “I remember a man who carried chairs upside down,” the porter said. “He said you could tell whether one was honest by looking at its feet.”
 
@@ -726,7 +726,7 @@ The keeper found it in the wooden box, wrapped in a strip of cloth that had beco
 
 The porter held the tag without taking the keys.
 
-“That is his,” he said. “I remember the letters. Venn used to mark his tools like that.”
+“That is his,” he said. “I remember the letters. Carter used to mark his tools like that.”
 
 Dan asked what the keys opened.
 
@@ -748,7 +748,7 @@ The director remembered a second cabinet, narrower and lower, that had been move
 
 The short key turned halfway, then stopped. The porter felt a catch inside the lock. He withdrew it, examined the teeth, and noticed a bright line on one edge. It had been filed recently, or at least more recently than the rust around the bow. The long key had a different wear pattern. The director asked the quay maker to look at the lock, but the maker was still at the Convent. They left the cabinet closed.
 
-By late afternoon, a message came from the quay foreman. He had found another copy of the storm list, this one folded inside a shipping ledger. It named the old service door, the storehouse, and a set of fittings. Beneath the entry was a note in a different hand: “Return chair to north room when floor is sound.” The note did not name Elias Venn. It did not say which chair. It did, however, place a chair in the same sequence of work as the door and its fittings.
+By late afternoon, a message came from the quay foreman. He had found another copy of the storm list, this one folded inside a shipping ledger. It named the old service door, the storehouse, and a set of fittings. Beneath the entry was a note in a different hand: “Return chair to north room when floor is sound.” The note did not name Eli Carter. It did not say which chair. It did, however, place a chair in the same sequence of work as the door and its fittings.
 
 The director placed the new copy beside the photograph. The porter leaned over the table and pointed to the chair nearest the stove.
 
@@ -756,13 +756,13 @@ The director placed the new copy beside the photograph. The porter leaned over t
 
 The photograph was too small for certainty. The chair in the west gallery had the same rear feet, but the pale curve beneath its seat was not visible in the image. The copyist enlarged the photograph by making a careful drawing of the chair's outline, not by altering the original. He marked the brace as visible, the feet as similar, and the seat underside as unknown.
 
-The Archive now had a name, a key ring, a photograph, and a note about a returned chair. It did not yet have a chain of custody connecting the chair in the gallery to the chair in the old room. The director wrote a request to the former storehouse keeper, if he could be found, and asked the porter to search the old staff books for Venn's departure date. The question was no longer simply who had made the chair. It was who had carried it, who had repaired it, and why it had been returned.
+The Archive now had a name, a key ring, a photograph, and a note about a returned chair. It did not yet have a chain of custody connecting the chair in the gallery to the chair in the old room. The director wrote a request to the former storehouse keeper, if he could be found, and asked the porter to search the old staff books for Carter's departure date. The question was no longer simply who had made the chair. It was who had carried it, who had repaired it, and why it had been returned.
 
 At the Convent, the test plate held through the evening rain. The paper at the threshold remained dry. The keeper recorded the result and left the grate accessible for the next inspection. The quay maker took the old plate back to his workshop, not to discard it but to compare its screw marks with the holes in the cupboard's wooden box. He had noticed that the old plate carried two shallow impressions on its reverse. They might have come from a different fitting, or from being stored against another piece of metal.
 
 The cabin received its own small consequence. Daddy found that the woodshed latch no longer caught after the new screw recess had been measured, though the plate had not yet been cut. He opened the door with one hand while carrying a basket in the other. Coach watched him do it and said that the door had finally learned some manners. Daddy said the door had always had manners; it was the frame that had been arguing. He put the basket down, marked the frame with a pencil, and left the adjustment for the next dry morning.
 
-At the Archive, the director returned to the west gallery after the last visitor had gone. The chair stood beneath the window. He looked at the two unused holes and then at the photograph of the north room. The porter had left a note beside it: “Venn carried chairs upside down. He checked the feet before he put them down.”
+At the Archive, the director returned to the west gallery after the last visitor had gone. The chair stood beneath the window. He looked at the two unused holes and then at the photograph of the north room. The porter had left a note beside it: “Carter carried chairs upside down. He checked the feet before he put them down.”
 
 The director turned the photograph over. The words “One chair comes back” were still visible. He placed the key envelope beside it, not on top of it, and closed the gallery door.
 
@@ -772,7 +772,7 @@ In the morning, the men would try the short key again, with the quay maker prese
 
 The Archive's index received one new line before closing:
 
-*Elias Venn — carpenter; workshop tools transferred to the Convent; possible connection to the north-room chair; key ring recovered; cabinet lock not yet opened.*
+*Eli Carter — carpenter; workshop tools transferred to the Convent; possible connection to the north-room chair; key ring recovered; cabinet lock not yet opened.*
 
 The line ended with a question mark. The copyist left it there.
 
@@ -807,7 +807,7 @@ The director asked whether the cabinet was likely to contain anything dangerous.
 
 The maker supported the drawer with both hands while the porter eased the door outward. The drawer came free. It was shallow, lined with old felt, and contained three small wooden patterns, a brass rule, and a folded sheet wrapped in waxed cloth. At the back lay a narrow iron pin with a flattened head. The pin had been resting against the drawer's side; it was the object that had slid.
 
-The copyist was called from the records room. He brought a clean board and a sheet of unbleached paper. Nobody unfolded the waxed cloth until the maker had checked that it was not stuck to the sheet. The wrapping opened without tearing. Inside was a drawing of a chair joint, a measurement of the underside brace, and a note in Elias Venn's hand.
+The copyist was called from the records room. He brought a clean board and a sheet of unbleached paper. Nobody unfolded the waxed cloth until the maker had checked that it was not stuck to the sheet. The wrapping opened without tearing. Inside was a drawing of a chair joint, a measurement of the underside brace, and a note in Eli Carter's hand.
 
 The note read: “North room. Keep the old holes. New brace must come away without damage.”
 
@@ -849,7 +849,7 @@ The maker brought the lamp closer. The panel had been fitted over an older openi
 
 Nobody tried to open it.
 
-The director asked for the room plan. The copyist brought the old gallery drawing and laid it beside Venn's chair sketch. The wall behind the cabinet was marked as solid masonry. A later plan showed a narrow service recess in the same position, but the dimensions did not agree. The recess might have been filled when the Archive was renovated. The cabinet could have been placed there to hide an imperfect repair, or it could have covered an opening that had remained in use.
+The director asked for the room plan. The copyist brought the old gallery drawing and laid it beside Carter's chair sketch. The wall behind the cabinet was marked as solid masonry. A later plan showed a narrow service recess in the same position, but the dimensions did not agree. The recess might have been filled when the Archive was renovated. The cabinet could have been placed there to hide an imperfect repair, or it could have covered an opening that had remained in use.
 
 The maker examined the two pegs. One was square-cut and dark with age. The other was newer, with a pale edge where the saw had passed through it. He could remove the newer peg without touching the older one, but the panel might still be under pressure from behind.
 
@@ -881,7 +881,7 @@ Coach did it once more and nodded. The door was not remarkable, but it no longer
 
 That evening the director returned to the gallery with the copyist. They stood at the proper distance from the cabinet and looked at the panel line. The chair drawing was on the table nearby. The note about keeping the old holes lay beside it. The photograph of the north room remained in its sleeve.
 
-The director thought of the porter saying that Venn carried chairs upside down. He thought of the old service recess, the key ring, and the cabinet that had been placed where the plan claimed there was only wall.
+The director thought of the porter saying that Carter carried chairs upside down. He thought of the old service recess, the key ring, and the cabinet that had been placed where the plan claimed there was only wall.
 
 “Tomorrow,” he said, “we find out who last moved this cabinet.”
 
@@ -893,7 +893,7 @@ The copyist looked once more at the lower panel. Behind it, something gave a fai
 
 Neither man touched the pegs.
 
-The Archive closed with the cabinet locked, the chair still in the gallery, and a new drawing on the table. The key had opened one small drawer and revealed a piece of Venn's work. It had also shown that the cabinet concealed something the plans did not record.
+The Archive closed with the cabinet locked, the chair still in the gallery, and a new drawing on the table. The key had opened one small drawer and revealed a piece of Carter's work. It had also shown that the cabinet concealed something the plans did not record.
 
 The porter had been right to say uh-oh. It was not yet a disaster. It was the sound men made when the room had become larger than the drawing.
 
@@ -942,19 +942,19 @@ The keeper looked at it for a long time.
 
 Dan did not defend the order. He helped the keeper remove the grate and clear the channel. The water ran more freely, carrying out a small piece of mortar and a leaf folded hard by the current. They kept both. The hinge could wait until the stone had dried.
 
-At Bluewater Quay, the foreman received a call from the former storehouse keeper's daughter. She had found the envelope. It contained a photograph, a receipt, and a letter addressed to Elias Venn. She asked whether the foreman could come and look at them. She did not want to send the originals through the post.
+At Bluewater Quay, the foreman received a call from the former storehouse keeper's daughter. She had found the envelope. It contained a photograph, a receipt, and a letter addressed to Eli Carter. She asked whether the foreman could come and look at them. She did not want to send the originals through the post.
 
 The foreman said he would come after the tide change. He did not ask the director to arrange it. The daughter had asked him, and he had known her father. That was reason enough.
 
-The photograph showed a man carrying a chair upside down through a yard. The face was turned away. The chair's legs were wrapped in cloth, and a second man stood by the storehouse door. On the back, in pencil, was a date and the words: “Venn takes the north-room chair home for repair.”
+The photograph showed a man carrying a chair upside down through a yard. The face was turned away. The chair's legs were wrapped in cloth, and a second man stood by the storehouse door. On the back, in pencil, was a date and the words: “Carter takes the north-room chair home for repair.”
 
 The receipt was for a length of ash, two brass pins, and a small quantity of hide glue. The letter was shorter.
 
 *You were right to keep the holes. I have made the brace so it can be removed. I will bring it back when the floor is ready. Do not let them screw it down again.*
 
-The foreman read it twice. He asked the daughter whether she knew why Venn had taken the chair home.
+The foreman read it twice. He asked the daughter whether she knew why Carter had taken the chair home.
 
-“He was looking after my grandfather,” she said. “Grandfather had a room above the storehouse. He couldn't manage the stairs after his leg went bad. Venn made him a chair with arms. I don't know if it's the same chair.”
+“He was looking after my grandfather,” she said. “Grandfather had a room above the storehouse. He couldn't manage the stairs after his leg went bad. Carter made him a chair with arms. I don't know if it's the same chair.”
 
 The foreman looked at the photograph again.
 
@@ -984,7 +984,7 @@ Herbarius considered the question.
 
 The junior keeper laughed, not unkindly. Herbarius put the shears away and left the glass covered. The observation could continue tomorrow. The garden needed him now.
 
-The porter arrived at the Archive shortly after noon. He had cleared the cart and gone through the staff books before coming. He brought a page of notes, written in his own hand. He had found Venn's departure entry, but also a record of a dispute over the north reading room. The room had been closed for repairs after the floorboards near the stove began to lift. The chairs had been moved to the storehouse. One was returned to the Archive; another was kept by a member of staff until the room could be reopened.
+The porter arrived at the Archive shortly after noon. He had cleared the cart and gone through the staff books before coming. He brought a page of notes, written in his own hand. He had found Carter's departure entry, but also a record of a dispute over the north reading room. The room had been closed for repairs after the floorboards near the stove began to lift. The chairs had been moved to the storehouse. One was returned to the Archive; another was kept by a member of staff until the room could be reopened.
 
 The porter tapped the second entry.
 
@@ -998,11 +998,11 @@ The director gave him the key to the records cabinet. The porter took it and wen
 
 While the porter searched, the director and copyist returned to the cabinet. They did not touch the panel. They measured the gap at the top and bottom, then checked the floor beneath the rear feet. A faint line in the dust showed that the cabinet had been moved forward and back more than once. The marks did not establish when or why. The copyist drew them anyway.
 
-When the porter returned, he carried the register open in both hands. The entry named the staff member who had kept the second chair: Martin Vale, assistant storekeeper. The transfer had been approved for the duration of the floor repairs. There was no record of the chair's return.
+When the porter returned, he carried the register open in both hands. The entry named the staff member who had kept the second chair: Mark Davis, assistant storekeeper. The transfer had been approved for the duration of the floor repairs. There was no record of the chair's return.
 
 The director read the line.
 
-“Vale,” he said. “The name is familiar.”
+“Davis,” he said. “The name is familiar.”
 
 “He had a daughter,” the porter said. “I remember her coming to the gate. She might still be alive.”
 
@@ -1014,7 +1014,7 @@ The director wrote that into the action register. The porter would make the appr
 
 The quay maker arrived later than expected. He had brought the repaired handle to his neighbour and stayed for tea. He apologized for the delay, but did not seem troubled by it.
 
-The director showed him the drawing of Venn's removable brace.
+The director showed him the drawing of Carter's removable brace.
 
 The maker studied the measurements. “I can make this,” he said. “But I don't want to make it until we've checked the chair. The drawing may be for a different frame.”
 
@@ -1022,7 +1022,7 @@ The maker studied the measurements. “I can make this,” he said. “But I don
 
 “I can tell whether the pin would fit. I can't tell whether it belongs there.”
 
-He asked to inspect the chair with the porter present. The director agreed. The maker measured the holes, checked the underside, and compared the dimensions with the drawing. The brace could fit. Its pin would sit at the right angle. But the pale curve beneath the seat was wider than the line shown in Venn's sketch.
+He asked to inspect the chair with the porter present. The director agreed. The maker measured the holes, checked the underside, and compared the dimensions with the drawing. The brace could fit. Its pin would sit at the right angle. But the pale curve beneath the seat was wider than the line shown in Carter's sketch.
 
 The maker straightened.
 

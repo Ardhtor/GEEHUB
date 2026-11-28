@@ -26,11 +26,11 @@ export async function buildTemporalScenePlateFromFiles({
     input.frames, input.cameraRegistration, scenePlateOptions
   );
   const artifact = await writeTemporalScenePlateArtifact({
+    ...artifactOptions,
     plate,
     cameraRegistration: input.cameraRegistration,
     sourceEvidence: input.sourceEvidence,
-    outputDirectory,
-    ...artifactOptions
+    outputDirectory
   });
   return {
     ...artifact,

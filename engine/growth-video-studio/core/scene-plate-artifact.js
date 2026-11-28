@@ -344,9 +344,10 @@ async function createOutputDirectory(requestedPath) {
 /**
  * Write a buildTemporalScenePlate() result to a new directory.
  *
- * The writer serializes already-decoded in-memory evidence. It does not read
- * source video, source PNGs, or mask files and does not independently prove
- * the external camera-registration assertion.
+ * The writer serializes already-decoded evidence. Optional sourceEvidence is
+ * checked against the persisted camera record, but the writer does not open
+ * source files; only the file-backed intake may supply that evidence after
+ * rehashing the registered inputs and camera artifact receipt.
  */
 export async function writeTemporalScenePlateArtifact({
   plate,

@@ -48,6 +48,14 @@ For example:
 
 The important object is the person's lived relationship to the symbol.
 
+## Devotion expressed through the body
+
+Some material in the GEEHUB bodybuilding corpus is understood by the user as spiritual practice: devotion expressed through the pursuit, shaping, scale, and transformation of the body. In this reading, the body is the medium. Training, discipline, repetition, display, recognition, and the continual remaking of a physical ideal may carry meaning beyond appearance or measurement.
+
+This is a recorded interpretation, not a conclusion that can be read from physique alone. Keep the person's own account, captions, statements, practices, and documented context as source evidence. Record the user's interpretive reading as **INTERPRETATION** unless the source itself explicitly states the same meaning. Do not assign one belief, motivation, or spiritual identity to every bodybuilder or every image.
+
+When the material supports it, explore how devotion is expressed through routines, repeated gestures, effort, patience, care for the body, shared practice, mentorship, competition, ritualized presentation, and the meaning attached to physical change. Preserve differences between individuals and communities. The spiritual layer should enrich visual research, character interiority, and transformation work without replacing any of them.
+
 ## Spiritual output forms
 
 The spiritual layer may produce:

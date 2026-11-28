@@ -59,3 +59,5 @@ This is the local navigation page for `novel/chapters/`. The lists below link to
 ## Unnumbered relationship branch — cross-book continuity
 
 - [Ian Kistner, Gabe, and Kirk — The Threefold Attraction](../../lore/IAN_GABE_KIRK_TRIANGLE.md) — provisional relationship branch under review for Book II continuity. It is not yet a numbered chapter; placement must account for Gabe's Dorian connection, Andrew's attention to Kirk, and Joseph's established relationship with Kirk. See [The Three Books Moving at Once](../THREE_BOOKS_IN_MOTION.md) for the cross-book influence map.
+
+- [Chapter XCVI — The Map That Needed Three Hands](./CHAPTER_XCVI_THE_MAP_THAT_NEEDED_THREE_HANDS.md) — a coordinated survey turns three unexplained traces into a careful, multi-layer investigation without forcing a premature solution.

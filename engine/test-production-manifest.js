@@ -121,8 +121,19 @@ assert.ok(sharedInteraction.includes('if(flushing)return;') && sharedInteraction
   'Only one outbox flush may run at a time');
 assert.ok(sharedInteraction.includes('if(readInscriptionOutbox().length)scheduleInscriptionRetry()'),
   'Unsent outbox events must remain scheduled until confirmed');
+assert.ok(sharedInteraction.includes("window.addEventListener('online',flushInscriptionOutbox)"),
+  'Pending inscriptions must flush immediately when connectivity returns');
 assert.ok(recordingSpace.includes('recording:packet') && recordingSpace.includes("type:'ARRIVAL'"),
   'Spatial selection and recording must retain full state in Tractus events');
+assert.ok(recordingSpace.includes('function recordControlChange(control,value)'),
+  'Meaningful recording-control changes must be captured as they happen');
+for (const control of ['subject', 'scale', 'intent']) {
+  assert.ok(recordingSpace.includes(`recordControlChange('${control}'`),
+    `Recording ${control} changes must create interaction events`);
+}
+assert.ok(recordingSpace.includes("artifact_kind:'recording-control-change'") &&
+  recordingSpace.includes('recording_context:{map_id:map.id,region_id:selected.id'),
+  'Control-change events must retain their spatial and recording context');
 
 const mediaOutput = manifest.media_output;
 assert.ok(mediaOutput && mediaOutput.endpoint === 'POST /api/geehub/media',

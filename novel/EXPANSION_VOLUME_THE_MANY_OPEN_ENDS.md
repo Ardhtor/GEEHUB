@@ -861,7 +861,7 @@ The discovery had changed the room. Until that morning, the cabinet had been a l
 
 At the Convent, the keeper inspected the new hinge plate after the night rain. The threshold remained dry, but a dark line had appeared beneath the upper screw. He wiped it with a cloth and found fine stone dust. The screw had not moved, though the patch around it had shed a little material. Dan asked him to mark the line and leave the fitting in place until the maker could inspect it. The door still opened cleanly. The repair had passed the water test, but the masonry needed watching.
 
-At Bluewater Quay, the foreman received a reply from the former storehouse keeper's family. The man had died several years earlier, but his daughter remembered a carpenter who had come to collect a chair after the storm. She could not remember his name. She remembered that he had brought a folded cloth and had refused help carrying the chair because he wanted to keep its feet off the wet ground. The foreman asked whether she had any papers or photographs. She said there might be a small envelope among her father's effects and promised to look.
+At Bluewater Quay, the foreman received a reply from the former storehouse keeper's family. The man had died several years earlier, but his son remembered a carpenter who had come to collect a chair after the storm. He could not remember his name. He remembered that he had brought a folded cloth and had refused help carrying the chair because he wanted to keep its feet off the wet ground. The foreman asked whether he had any papers or photographs. He said there might be a small envelope among his father's effects and promised to look.
 
 In the Digitorium, Herbarius set the smoked glass beside the window and left the lamp where it was. He had drawn the key from the previous reflection and placed the drawing in the observation book. This time the glass showed the Archive's west gallery, but the cabinet stood a little farther from the wall than it did in the real room. A man reached behind it and held something flat against the panel. The image did not show his face. It showed his hands, one resting on the cabinet and the other holding a small lamp.
 
@@ -942,9 +942,9 @@ The keeper looked at it for a long time.
 
 Dan did not defend the order. He helped the keeper remove the grate and clear the channel. The water ran more freely, carrying out a small piece of mortar and a leaf folded hard by the current. They kept both. The hinge could wait until the stone had dried.
 
-At Bluewater Quay, the foreman received a call from the former storehouse keeper's daughter. She had found the envelope. It contained a photograph, a receipt, and a letter addressed to Eli Carter. She asked whether the foreman could come and look at them. She did not want to send the originals through the post.
+At Bluewater Quay, the foreman received a call from the former storehouse keeper's son. He had found the envelope. It contained a photograph, a receipt, and a letter addressed to Eli Carter. He asked whether the foreman could come and look at them. He did not want to send the originals through the post.
 
-The foreman said he would come after the tide change. He did not ask the director to arrange it. The daughter had asked him, and he had known her father. That was reason enough.
+The foreman said he would come after the tide change. He did not ask the director to arrange it. The son had asked him, and he had known his father. That was reason enough.
 
 The photograph showed a man carrying a chair upside down through a yard. The face was turned away. The chair's legs were wrapped in cloth, and a second man stood by the storehouse door. On the back, in pencil, was a date and the words: “Carter takes the north-room chair home for repair.”
 
@@ -952,9 +952,9 @@ The receipt was for a length of ash, two brass pins, and a small quantity of hid
 
 *You were right to keep the holes. I have made the brace so it can be removed. I will bring it back when the floor is ready. Do not let them screw it down again.*
 
-The foreman read it twice. He asked the daughter whether she knew why Carter had taken the chair home.
+The foreman read it twice. He asked the son whether he knew why Carter had taken the chair home.
 
-“He was looking after my grandfather,” she said. “Grandfather had a room above the storehouse. He couldn't manage the stairs after his leg went bad. Carter made him a chair with arms. I don't know if it's the same chair.”
+“He was looking after my grandfather,” he said. “Grandfather had a room above the storehouse. He couldn't manage the stairs after his leg went bad. Carter made him a chair with arms. I don't know if it's the same chair.”
 
 The foreman looked at the photograph again.
 
@@ -962,9 +962,9 @@ The foreman looked at the photograph again.
 
 “He kept everything. That's why the house is so full.”
 
-She did not offer the chair. She did not say it was the Archive's property. She said she would look for it, and the foreman thanked her. He asked permission to make a copy of the photograph and letter. She agreed, provided the originals stayed with her.
+He did not offer the chair. He did not say it was the Archive's property. He said he would look for it, and the foreman thanked his. He asked permission to make a copy of the photograph and letter. He agreed, provided the originals stayed with his.
 
-The foreman sent the director a message with the new evidence and the daughter's condition. He did not promise to bring the originals to the Archive.
+The foreman sent the director a message with the new evidence and the son's condition. He did not promise to bring the originals to the Archive.
 
 At the Digitorium, Herbarius sat with the smoked glass covered. He had spent the previous night thinking about the reflected man holding a lamp behind the cabinet. The image had not shown a face, a date, or a reason. It had shown a posture that he recognized from his own work: one hand steadying a surface, the other protecting a flame from a draught.
 
@@ -1004,11 +1004,11 @@ The director read the line.
 
 “Davis,” he said. “The name is familiar.”
 
-“He had a daughter,” the porter said. “I remember her coming to the gate. She might still be alive.”
+“He had a son,” the porter said. “I remember his coming to the gate. He might still be alive.”
 
-The director did not immediately ask for her address. He asked the porter whether he wanted to make the contact.
+The director did not immediately ask for his address. He asked the porter whether he wanted to make the contact.
 
-“Yes,” the porter said. “If she's willing to speak to me.”
+“Yes,” the porter said. “If he's willing to speak to me.”
 
 The director wrote that into the action register. The porter would make the approach in his own time. The Archive would not send a formal demand for the chair. It had not established that the chair in the storehouse photograph was the one now in the gallery, or that the second chair was the same object. There were two possible journeys, and neither belonged to the Archive alone.
 
@@ -1046,19 +1046,19 @@ The next meeting would happen if they chose to come.
 
 The porter did not go to the Archive the next morning.
 
-He had promised to call Mark Davis's daughter, and he meant to do it before the day filled with other people's requests. He found her number in the old directory, checked it against the number the foreman had been given, and called from the kitchen at home.
+He had promised to call Mark Davis's son, and he meant to do it before the day filled with other people's requests. He found his number in the old directory, checked it against the number the foreman had been given, and called from the kitchen at home.
 
-A woman answered.
+A man answered.
 
 “My name is Tom,” he said. “I used to work at the Archive. My father knew your father. I have a question about a chair, but I don't want you to think I'm calling to claim anything.”
 
-She was quiet for a moment.
+He was quiet for a moment.
 
-“Dad kept a lot of chairs,” she said. “You'll have to be more specific.”
+“Dad kept a lot of chairs,” he said. “You'll have to be more specific.”
 
-Tom told her about the north reading room, the repairs, and the entry in the staff register. He did not mention the hidden recess. That was not why he had called.
+Tom told his about the north reading room, the repairs, and the entry in the staff register. He did not mention the hidden recess. That was not why he had called.
 
-“I remember the room,” she said. “I remember the chair, too. It was in the upstairs room at our house. Dad used it when his leg was bad. After he died, I kept it because it was comfortable. The arms are worn smooth.”
+“I remember the room,” he said. “I remember the chair, too. It was in the upstairs room at our house. Dad used it when his leg was bad. After he died, I kept it because it was comfortable. The arms are worn smooth.”
 
 “Would you be willing to let someone look at it?”
 
@@ -1066,7 +1066,7 @@ Tom told her about the north reading room, the repairs, and the entry in the sta
 
 “That's fair.”
 
-She suggested Saturday. Tom agreed. He wrote the time in his own calendar and told the director only that a visit had been arranged. He did not ask the Archive to send a letter or prepare a claim.
+He suggested Saturday. Tom agreed. He wrote the time in his own calendar and told the director only that a visit had been arranged. He did not ask the Archive to send a letter or prepare a claim.
 
 At the Convent, Dan had a different concern. The drain was running, but the stone around the hinge plate needed to dry before anyone could decide whether it was safe to refit. He asked the keeper to walk the passage with him and mark the damp line. The keeper brought a chalk pencil and marked it himself.
 
@@ -1080,13 +1080,13 @@ The keeper accepted it. He had no interest in turning a small repair into a comm
 
 At the Archive, the director found that the cabinet had become the subject of a rumor among the staff. Someone had said there was a passage behind it. Someone else had said the old plans proved there was a room sealed inside the wall. The copyist had heard both versions before lunch.
 
-“There isn't a room in the plan,” she told him. “There is a recess on one later drawing. We don't know what it was for.”
+“There isn't a room in the plan,” he told him. “There is a recess on one later drawing. We don't know what it was for.”
 
 “Then that's what we should say.”
 
-The director asked her to prepare a notice for the staff board. It stated what had been observed, what the drawings showed, and what remained unknown. It also said that nobody was to move the cabinet or remove the panel without a recorded inspection and the agreement of the building keeper.
+The director asked his to prepare a notice for the staff board. It stated what had been observed, what the drawings showed, and what remained unknown. It also said that nobody was to move the cabinet or remove the panel without a recorded inspection and the agreement of the building keeper.
 
-The copyist wrote it plainly. She added her name as the person who had checked the plans. The director signed beneath it.
+The copyist wrote it plainly. He added his name as the person who had checked the plans. The director signed beneath it.
 
 The quay maker came in after lunch. He had spent the morning repairing a gate at home and had brought the old hinge pin with him. He wanted to show the director how the wear had formed on one side.
 
@@ -1112,17 +1112,17 @@ The junior keeper considered this. He had been asked to take over the lower gard
 
 The glass stayed on the bench.
 
-By late afternoon, the director had received three separate messages. Tom had arranged the visit with Mark Davis's daughter. Dan and the Convent keeper had agreed on their next inspection. The quay maker had set out the equipment he would bring on Monday.
+By late afternoon, the director had received three separate messages. Tom had arranged the visit with Mark Davis's son. Dan and the Convent keeper had agreed on their next inspection. The quay maker had set out the equipment he would bring on Monday.
 
 None of the messages asked the director to take charge. Each gave him information because the work crossed the Archive's interests. He entered the decisions in the register and left the names beside them.
 
 Then he went home.
 
-On Saturday, Tom visited the Davis house alone. The daughter met him at the door and led him upstairs. The chair stood beside a window. Its arms were worn smooth, just as she had said. One rear leg had been repaired with a piece of darker wood. Under the seat, two small holes sat beside a shallow curve.
+On Saturday, Tom visited the Davis house alone. The son met him at the door and led him upstairs. The chair stood beside a window. Its arms were worn smooth, just as he had said. One rear leg had been repaired with a piece of darker wood. Under the seat, two small holes sat beside a shallow curve.
 
 Tom did not touch it.
 
-“That's the chair,” she said. “Or that's the chair Dad had. I can't tell you where he got it.”
+“That's the chair,” he said. “Or that's the chair Dad had. I can't tell you where he got it.”
 
 Tom looked at the shape of the arms. He remembered his father describing a chair that could be carried with one hand beneath the seat. This one could. But memory was not a measurement, and resemblance was not a chain of custody.
 
@@ -1132,7 +1132,7 @@ Tom looked at the shape of the arms. He remembered his father describing a chair
 
 “Of course.”
 
-She chose the following Wednesday. Tom wrote down the date and asked whether she wanted a copy of the measurements. She did. He promised that the chair would remain in her house.
+He chose the following Wednesday. Tom wrote down the date and asked whether he wanted a copy of the measurements. He did. He promised that the chair would remain in his house.
 
 When he returned to the Archive, he did not say they had found the missing chair. He said they had found a chair that might be connected to the record. The director entered that exact distinction.
 

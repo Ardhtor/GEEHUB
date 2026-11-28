@@ -54,6 +54,33 @@ class InscriptionTests(unittest.TestCase):
         self.assertTrue((self.outbox / "dialogue-test-001.json").exists())
         self.assertEqual(len(self.log.read_text().splitlines()), 1)
 
+    def test_generated_media_is_referenced_in_artifact_and_ledger(self):
+        event = self.event()
+        event.update({
+            "id": "image-artifact-test-001",
+            "type": "RETURN",
+            "artifact_kind": "generated-image",
+            "media_path": "production/generated/image-job-test-001.png",
+            "media_mime": "image/png",
+            "media_sha256": "a" * 64,
+            "media_bytes": 1234,
+            "media_width": 1028,
+            "media_height": 1529,
+        })
+        inscription.inscribe_event(event, "unit-test")
+        artifact = json.loads((self.artifacts / "image-artifact-test-001.json").read_text())
+        self.assertEqual(artifact["media"]["path"], event["media_path"])
+        self.assertEqual(artifact["media"]["sha256"], event["media_sha256"])
+        ledger = json.loads(self.index.read_text())
+        self.assertEqual(ledger["artifacts"][0]["media"]["mime"], "image/png")
+
+    def test_media_path_outside_generated_library_is_not_projected(self):
+        event = self.event()
+        event.update({"media_path": "../private/photo.png", "media_mime": "image/png"})
+        inscription.inscribe_event(event, "unit-test")
+        artifact = json.loads((self.artifacts / "dialogue-test-001.json").read_text())
+        self.assertNotIn("media", artifact)
+
     def test_duplicate_event_id_is_inscribed_once(self):
         inscription.inscribe_event(self.event(), "unit-test")
         inscription.inscribe_event(self.event(), "unit-test")

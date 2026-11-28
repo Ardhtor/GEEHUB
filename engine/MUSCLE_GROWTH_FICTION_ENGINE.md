@@ -64,6 +64,14 @@ Use the friction of ordinary life selectively: fabric stretched or twisted, skin
 
 Sensual physicality is welcome: awareness of pressure, weight, fullness, muscle shifting, anticipation, held moments and release. Keep the prose intimate and charged without becoming mechanically explicit. Never replace felt physical action with clinical reports such as “muscle volume increases.”
 
+## Devotion and the meaning of the body
+
+Some GEEHUB bodybuilding material is approached as spirituality expressed through the body: devotion enacted through training, repetition, discipline, physical shaping, scale, and continued transformation. Treat this as a meaningful interpretive possibility grounded in the character's own account or in the user's explicit reading, not as a universal motive assigned to every bodybuilder.
+
+Let the character reveal what the practice means through what he does and says. Show the routine he keeps, the effort he accepts, the details he notices, how he treats his changing body, what he learns from another man, and what remains important after the pose or spectacle ends. Physical growth can carry reverence, pride, aspiration, gratitude, identity, or a sense of becoming, but choose the meaning that fits this particular character and his history.
+
+Do not pause the story to explain the spiritual framework. Let it appear in the scene, in the character's vocabulary, and in repeated actions. A witness may recognize the significance without automatically sharing the character's beliefs. Preserve that difference as part of their relationship.
+
 ## Character rule: Luke as proving case
 
 Luke's face and personhood remain continuous through extreme growth. Preserve his established cocky, casual, “yo” manner where it fits, and retain his history and relationship with the viewer. He can enjoy his increasing magnitude, want it witnessed, and act like himself while his body becomes extraordinary. Growth should make him more recognisably Luke, not erase him beneath generic bodybuilder language.

@@ -1238,3 +1238,111 @@ The director left him to it.
 
 Outside, the day had become bright and windy. Tom had promised to help a friend move a workbench that afternoon. He went to keep that promise. The panel stayed in place, and the next decision belonged to the men who would have to remove it safely.
 
+## XLIII. The Measurements at Davis's House
+
+Tom arrived on Wednesday with the copyist, a folding rule, a camera, and a clean sheet for the owner's notes. Ben Davis met them at the door. He had moved the chair away from the window so they could get to all four sides, but he had not cleared the books and tools from the room.
+
+“I'm not putting it on a table,” Ben said. “The last time we moved it, that rear leg nearly came off.”
+
+“We can measure it where it stands,” Tom replied.
+
+Ben introduced them to the chair as if it were an old friend. He showed them the repaired leg, the worn armrests, and a small dent in the front rail. He knew which floorboard creaked when the chair was moved and which arm had been polished by his father's hand. He did not know where it had been made.
+
+The copyist asked permission before taking each photograph. Ben agreed to the exterior views but asked him not to photograph the family papers stacked on the desk. The copyist shifted his angle and took the pictures against a plain cloth.
+
+The measurements were close to Carter's drawing, but not exact. The distance between the rear legs matched. The arm height differed by a fraction. The two holes beneath the seat were in the right position, though one had been widened. The curve in the underside was broader than the drawing showed.
+
+The quay maker had come at Ben's invitation. He knelt beside the chair and examined the repaired leg without touching it.
+
+“That's a good repair,” he said. “Who did it?”
+
+“Dad. He did it twice. First time he used a screw. Second time he made a wooden peg because he said the screw was pulling the grain apart.”
+
+The maker nodded. “He was right.”
+
+Ben smiled. “He usually was about wood.”
+
+The copyist finished the measurements and read them back. Ben corrected one figure: the seat was deeper than the first measurement suggested because the rear edge curved inward. The copyist amended the sheet and marked the correction. Ben signed the owner's note, not as a transfer or a declaration of ownership history, but as confirmation that the measurements had been taken in his house with his permission.
+
+Tom asked whether Ben remembered anyone named Eli Carter.
+
+“I remember the name. Dad said Carter could make a chair fit a man instead of making a man fit a chair. I never met him.”
+
+“Would you mind if we compared these measurements with the drawing?”
+
+“That's why I let you take them. But I want a copy, and I want to know what you find.”
+
+“You'll get both.”
+
+Ben walked them downstairs. At the door, he asked the maker whether the rear leg could be checked without removing it.
+
+“Not today,” the maker said. “I'd want to see the old repair in better light, and I'd want you here. There's no reason to disturb it just to satisfy our curiosity.”
+
+“Good,” Ben said. “I like the chair as it is.”
+
+Tom carried the signed note back to the Archive. He placed it in a separate folder from the building inspection. The chair had its own owner, its own history, and its own conditions. The Archive could compare evidence. It could not turn permission to measure into permission to possess.
+
+That evening, the copyist laid the new figures beside Carter's drawing. The measurements did not settle the question. They did, however, reveal a pattern: the chair's frame had likely been altered after its first construction. The widened hole and the repaired rear leg belonged to different periods. The broad curve beneath the seat might have been shaped by a later brace.
+
+He wrote a note in the margin: *Possible sequence of alterations. Do not treat present dimensions as original dimensions.*
+
+The director read it and asked him to keep the note attached to the comparison, not to the catalog entry. The chair was not yet identified.
+
+Tom went home with a copy of the measurements for Ben. He had promised to deliver it himself rather than send it through the Archive. He would do that on Friday, after helping his friend finish the workbench.
+
+## XLIV. The Surveyor's Line
+
+The building keeper returned on Thursday with a surveyor named Mike Turner. Mike had worked on the Archive's east wing before and knew how the old walls changed from one construction period to another. He carried a laser measure, a level, and a roll of tracing paper.
+
+The director offered to show him the cabinet.
+
+“I'd rather see the plans first,” Mike said. “Then you can show me the place without telling me what you think is there.”
+
+The keeper liked that. He spread the earliest plan on the table, then the later drawing with the doorway crossed out. Mike compared the wall thicknesses and marked a narrow strip along the service corridor.
+
+“This line doesn't agree with the present wall,” he said.
+
+“Because the wall moved?” the director asked.
+
+“Maybe. Or the drawing was copied from an older survey. Or the doorway was filled and the wall faced over. We need the measurements.”
+
+They went into the closed room. Mike set the laser against the opposite wall and took readings at three heights. The upper section was straight. The lower section narrowed by a small amount near the cabinet. He checked the floor and found that the oak channel continued beneath the skirting, exactly where the copyist had drawn it.
+
+The keeper showed him the hollow-sounding section.
+
+Mike tapped it, listened, and took another reading.
+
+“There's a void,” he said. “But I can't tell you whether it's a doorway, a service chase, or a shallow recess. We need a non-invasive scan before anyone opens the wall.”
+
+The director asked how soon that could be done.
+
+“When the keeper has the room ready and the equipment booked. I won't cut into it to save a day.”
+
+The keeper said he would arrange the scan. Mike marked the points where he wanted to take readings and asked the copyist to add them to the drawing. The two men compared measurements until they agreed on the location of the old threshold.
+
+The maker arrived while they were finishing. He had spoken to a carpenter about the painted bead and brought back a recommendation: the bead could be lifted in short sections with a thin spatula, but only after the wall scan and only if the keeper approved. It was not necessary to remove it to perform the scan.
+
+“Then we wait,” the keeper said.
+
+The maker looked at the cabinet. “Waiting is part of doing it properly.”
+
+Mike rolled up the tracing paper. Before leaving, he asked to see the oak strip again. He measured the channel and compared it with the old doorway width. The strip was too narrow to have been a threshold by itself, but it might have supported a guide or a movable fitting.
+
+“Something used to run here,” he said. “That is all I would put in the report.”
+
+The copyist wrote the sentence down exactly.
+
+At the Convent, Dan found that the drain gauge had stopped rising. The keeper there had cleared the channel a second time and discovered a small iron hook lodged behind the grate. It was not part of the hinge. Dan cleaned it, measured it, and entered it as a separate find. The keeper wanted to know whether it belonged to an old screen or a door. Dan said he would ask the maker, but he would not attach it to the Archive cabinet without evidence.
+
+Herbarius spent the afternoon building the replacement planter with the junior keeper. The wood was plain and strong. They fitted a removable base so the box could be emptied without breaking it again. Herbarius left the smoked glass covered in its case. When the junior keeper asked whether he missed using it, he said he missed the certainty he used to imagine it gave him.
+
+At the Archive, the director read Mike's preliminary notes. The report did not identify a hidden room. It established a void, a change in wall thickness, and an old floor channel. The next step was a scan, not an opening.
+
+The director entered the work under the building keeper's name. The copyist attached the survey points to the drawing. Tom's chair measurements remained in their own folder. Dan's iron hook went into the Convent register. The planter was finished before dusk.
+
+The men had not found one answer. They had made four separate pieces of work more reliable.
+
+On Friday, Tom would take Ben his copy. On Monday, the keeper would book the scan. The maker would finish the neighbor's gate. Mike would write his full report after he had checked the readings against the original plans.
+
+The next chapter would begin with those commitments already in motion.
+

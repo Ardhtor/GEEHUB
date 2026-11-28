@@ -1080,11 +1080,11 @@ The keeper accepted it. He had no interest in turning a small repair into a comm
 
 At the Archive, the director found that the cabinet had become the subject of a rumor among the staff. Someone had said there was a passage behind it. Someone else had said the old plans proved there was a room sealed inside the wall. The copyist had heard both versions before lunch.
 
-“There isn't a room in the plan,” he told him. “There is a recess on one later drawing. We don't know what it was for.”
+“There isn't a room in the plan,” the copyist told the director. “There is a recess on one later drawing. We don't know what it was for.”
 
 “Then that's what we should say.”
 
-The director asked his to prepare a notice for the staff board. It stated what had been observed, what the drawings showed, and what remained unknown. It also said that nobody was to move the cabinet or remove the panel without a recorded inspection and the agreement of the building keeper.
+The director asked him to prepare a notice for the staff board. It stated what had been observed, what the drawings showed, and what remained unknown. It also said that nobody was to move the cabinet or remove the panel without a recorded inspection and the agreement of the building keeper.
 
 The copyist wrote it plainly. He added his name as the person who had checked the plans. The director signed beneath it.
 
@@ -1118,11 +1118,11 @@ None of the messages asked the director to take charge. Each gave him informatio
 
 Then he went home.
 
-On Saturday, Tom visited the Davis house alone. The son met him at the door and led him upstairs. The chair stood beside a window. Its arms were worn smooth, just as he had said. One rear leg had been repaired with a piece of darker wood. Under the seat, two small holes sat beside a shallow curve.
+On Saturday, Tom visited the Davis house alone. The son met him at the door and led him upstairs. The chair stood beside a window. Its arms were worn smooth, just as the son had said. One rear leg had been repaired with a piece of darker wood. Under the seat, two small holes sat beside a shallow curve.
 
 Tom did not touch it.
 
-“That's the chair,” he said. “Or that's the chair Dad had. I can't tell you where he got it.”
+“That's the chair,” the son said. “Or that's the chair Dad had. I can't tell you where he got it.”
 
 Tom looked at the shape of the arms. He remembered his father describing a chair that could be carried with one hand beneath the seat. This one could. But memory was not a measurement, and resemblance was not a chain of custody.
 
@@ -1132,7 +1132,7 @@ Tom looked at the shape of the arms. He remembered his father describing a chair
 
 “Of course.”
 
-He chose the following Wednesday. Tom wrote down the date and asked whether he wanted a copy of the measurements. He did. He promised that the chair would remain in his house.
+The son chose the following Wednesday. Tom wrote down the date and asked whether the son wanted a copy of the measurements. He did. He promised that the chair would remain in his house.
 
 When he returned to the Archive, he did not say they had found the missing chair. He said they had found a chair that might be connected to the record. The director entered that exact distinction.
 
@@ -1143,4 +1143,98 @@ For once, the Archive's calendar contained several kinds of work, none of them p
 Tom looked at the action register before leaving. His name was beside the Wednesday visit. He added one more line: *No transfer requested. Owner present for measurements.*
 
 Then he closed the book.
+
+## XLII. Monday's Inspection
+
+The building keeper arrived before the director and found the quay maker setting a lamp on the floor.
+
+“You're early,” the keeper said.
+
+“I wanted to see the room in daylight before we shut it.”
+
+The keeper looked at the cabinet. “And I wanted to check the wall from the other side.”
+
+He had brought the maintenance plans, a moisture meter, and a narrow inspection mirror. He had also brought his own decision: the panel would not come off today unless it could be removed without damage. The maker agreed. The director had arranged the room closure, but the keeper controlled the building work.
+
+Tom came in carrying the action register. He had no assigned task for the inspection. He asked whether the keeper wanted him to record measurements.
+
+“Record what we actually find,” the keeper said. “Not what we hope it means.”
+
+The copyist set up his drawing board. Dan arrived from the Convent with the gauge readings. The water level had stayed below the chalk mark overnight. He left the figures with the keeper and stayed because he wanted to see how the cabinet panel had been fixed.
+
+The maker began with the lamp and mirror. He traced the upper seam, then the sides, then the lower edge. There were no visible screws. The panel was held by a narrow wooden bead, painted several times. At the right corner, the paint had split along a line no wider than a hair.
+
+“Someone has opened this before,” he said.
+
+The director leaned closer.
+
+“Or the wood has moved,” the keeper replied. “We don't know yet.”
+
+The maker nodded. He used a soft brush to clear dust from the seam and passed the mirror behind the bead. The reflection showed a dark space, then a pale surface at an angle. He shifted the lamp. A second line appeared, running vertically behind the panel.
+
+“That's not the back of the cabinet,” Dan said.
+
+“No,” said the maker. “But it could be a brace, a partition, or the edge of the recess.”
+
+The keeper checked the wall from the service corridor. He tapped the plaster at measured intervals and listened. Most of the wall returned a dull, even sound. Near the cabinet's right side, one section answered with a sharper hollow note.
+
+He marked the spot in chalk.
+
+The director asked whether that proved the plan was right.
+
+“It proves there's a change in the wall,” the keeper said. “The plan can wait.”
+
+They moved the cabinet only far enough to inspect its feet. The copyist recorded the old floor marks, including a shallow groove that continued beneath the skirting board. The groove did not line up with the cabinet's center. It ran toward the service corridor.
+
+Tom crouched to look.
+
+“Could it be from a cart?”
+
+“Could be,” Dan said. “Could be from a door that used to swing there. Could be from something dragged across the floor for years. We need another measurement.”
+
+The keeper checked the groove against the maintenance plan. The corridor wall had been rebuilt twice. The earliest drawing showed a narrow doorway, crossed out in a later hand. The later plan showed solid wall. Neither drawing gave a reason.
+
+The maker stood back. “We should stop here.”
+
+The director looked at the seam. “We haven't opened it.”
+
+“That's why we should stop. We know enough to plan a careful opening. We don't know enough to do it today.”
+
+The keeper agreed. He wanted a carpenter to assess the bead and a surveyor to check the wall before any panel was removed. The director asked who would arrange them.
+
+“I will,” the keeper said. “It's building work.”
+
+The director entered the decision in the register without assigning it to the Archive staff.
+
+Dan had noticed something else. The cabinet's rear foot sat on a thin strip of oak, unlike the other three. He asked the maker to look at it. The strip was not a shim. It had been shaped to fit a shallow channel in the floor and had a small brass nail at either end.
+
+“That's deliberate,” the maker said.
+
+“Does it tell us where the cabinet stood?” Tom asked.
+
+“It tells us somebody wanted that foot to stay in that channel. It doesn't tell us why.”
+
+The copyist drew the strip at full size. The maker asked him to include the nail heads and the grain direction. The drawing would be useful if the strip had to be lifted later.
+
+The director wanted to know whether the cabinet could be moved back.
+
+“Not until the keeper has checked the floor,” the maker said.
+
+The keeper looked at the clock. “And not until I've finished checking the other side.”
+
+They left the cabinet where it was. The inspection had produced no hidden chamber, no recovered object, and no final answer. It had produced a sequence of practical work: a carpenter's assessment, a wall survey, a floor check, and a comparison with the old doorway plan.
+
+Tom closed the register.
+
+“I'll make sure the Wednesday chair visit stays separate,” he said. “That man's letting us measure his property. He isn't part of this building inspection.”
+
+“Good,” the director said. “Keep the records separate.”
+
+The keeper took the chalk marks away from the public side of the corridor but left the measurement marks inside the closed room. The maker packed his mirror and lamp. Dan returned to the Convent with the gauge readings and a new question about the old corridor drain.
+
+The copyist remained to finish the drawing. He had noticed that the oak strip's grain ran across the channel rather than along it. That might matter when they compared it with the carpenter's report. He wanted the detail on paper before the room was reopened.
+
+The director left him to it.
+
+Outside, the day had become bright and windy. Tom had promised to help a friend move a workbench that afternoon. He went to keep that promise. The panel stayed in place, and the next decision belonged to the men who would have to remove it safely.
 

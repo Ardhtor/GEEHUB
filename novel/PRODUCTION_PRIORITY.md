@@ -1,22 +1,21 @@
-# GEEHUB Production Priority — Book II, then Book III
+# GEEHUB Production Priority — Book III continuation with Book II continuity retained
 
-**User-directed order:** 25 November 2026  
-**Active priority:** Finish Book II before beginning Book III.  
-**Source of truth:** This file governs the order of literary production until the user changes it.
+**Latest user direction:** 28 November 2026  
+**Active writing:** Book III — *The Many Open Ends*, confirmed by the user as the numbered third book; continue from Section XXXVII.  
+**Book II status:** The Kirk Expedition remains unfinished and its completion register stays active. The earlier Book II-first order is superseded for the current writing session by the user's direct instruction to keep writing Book III.  
+**Source of truth:** This file records the latest explicit production direction; update it when the user changes the order.
 
 ## Production order
 
-### First — Book II: the Kirk Expedition
+### Book II — the Kirk Expedition (unfinished; continuity retained)
 
 Book II is the active manuscript. Its current numbered sequence is held in `novel/chapters/` and presently contains Chapters I–IX. The book is not finished: no concluding chapter is currently registered, and the nine chapters have not completed the whole-book continuity and final editorial process. All nine chapters have received first body-level line edits. The current narrative census is 33,723 words. Whole-book continuity review and final copyedit remain open.
 
 Finishing Book II means more than adding the next chapter. Work must return to the existing sequence, develop each chapter in canonical order, reconcile its continuity, continue the story through its natural ending, and then perform the whole-book editorial close-out. The chapter expansion protocol remains in force.
 
-### Second — Book III
+### Active — Book III: *The Many Open Ends*
 
-Book III is queued behind Book II. Do not begin parallel Book III narrative drafting or expansion while Book II remains active, except for preserving an already established reference that Book II directly needs.
-
-The present repository and Dropbox search did not locate a canonical manuscript explicitly identified as `Book III`. The repository's *Three Books Moving at Once* file lists *The Road of Seven Wells*, *The Golden Lion and the Seven Great Houses*, and *The Many Open Ends* as three distinct long-form works; it does not label one of them Book III. The separate Expansion Atlas file named Volume III — The People is also not proof of the intended Book III manuscript. Do not silently equate these numbering systems. When Book II is complete, identify the canonical Book III source and establish its own census, continuity map, and completion register before drafting it.
+The user confirmed on 28 November 2026 that *The Many Open Ends* is Book III and directed continued writing. Its source manuscript is `novel/EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md`. Continue from Section XXXVII, preserve its established locations and unresolved matters, and keep its own chapter sequence. The title *The Many Open Ends* remains the manuscript title; Book III is its series position. The Expansion Atlas Volume III — The People remains a supporting atlas, not the novel itself.
 
 ## Dropbox production state
 
@@ -38,7 +37,7 @@ Book II may be called complete only when all of the following are true:
 6. **Relationships reconciled:** preserve Andrew and Kirk's established chemistry and promises, Joseph and Kirk's continuing relationship direction, Andrew's attention-related conflict with Joseph, and Michael Brock and Kirk's secret, gentle connection. Keep Gabe, Robert, Chase, Michael, and the wider ensemble active as men with separate lives. Do not use one relationship to silently erase another.
 7. **Canon propagated:** update character records, relationship canon, spatial atlas, event records, chapter index, continuation register, and Dropbox mirrors after each durable change.
 8. **Final manuscript finish:** the book has a stable title and contents, consistent chapter numbering, coherent beginning, middle, and ending, no placeholder or process prose in the narrative, and a final copyedit for grammar, point of view, repetition, chronology, and continuity. Verify the source after every accepted revision.
-9. **Completion record:** publish the final chapter count, word-count snapshot, unresolved intentional threads, and the verified canonical source links. Only then advance the production cursor to Book III.
+9. **Completion record:** publish the final chapter count, word-count snapshot, unresolved intentional threads, and the verified canonical source links. Book III drafting is active by the user's latest direction; this does not mark Book II complete or erase its remaining work.
 
 ## Current Book II census — 25 November 2026
 

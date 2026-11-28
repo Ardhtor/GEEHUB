@@ -1,11 +1,27 @@
 # GEEHUB Image Worker
 
-The main GEEHUB page contains a visual worker for new image generation and source-conditioned editing.
+The main GEEHUB page supports text-to-image generation and source-conditioned image editing.
 
-When a source image is selected, RUN creates an `IMAGE_TO_IMAGE` job and posts the selected image to the configured Automatic1111-compatible `/sdapi/v1/img2img` endpoint. With no source selected, it continues to use `/sdapi/v1/txt2img`.
+With a selected source photograph, RUN submits the image to the configured Automatic1111-compatible `/sdapi/v1/img2img` endpoint. With no source selected, it uses `/sdapi/v1/txt2img`. The car portrait edit preserves the photographed adult man's own face, beard, expression, pose, hands, car interior, window view, light and framing. Its current target uses classic Lou Ferrigno-era heavyweight bodybuilding scale as a physique reference only, exaggerated several times beyond that archetype. The default edit strength is 0.62; the available range is 0.20–0.75.
 
-The current edit prompt is set up for the supplied car portrait: preserve the same adult man, face, beard, expression, pose, hands, car interior, window view, lighting and framing using several-fold classic Lou Ferrigno-era heavyweight bodybuilding scale as a physique reference only, with enormous pectorals and proportionally expanded shoulders, traps, arms, torso and back. Preserve the photographed man's own identity. The current portrait edit defaults to an edit strength of 0.62, with an available range of 0.20–0.75. Lower values retain more of the source; higher values allow larger changes but increase the chance of identity or scene drift.
+## Local run
 
-The source file is selected in the browser. Its bytes are sent directly to the configured local image engine and are not committed to GitHub or copied into the canonical JSON job queue. The job record retains the prompt, source filename and technical metadata, mode, endpoint and edit strength. A returned image is shown in the worker, offered for saving, and emitted into GEEHUB's artifact and interaction channels.
+Run the GEEHUB server from the repository root:
 
-The default endpoint is `http://127.0.0.1:7860`. The local engine must be running with its API enabled and must permit the browser origin to make requests. A queued job that reports `WAITING_FOR_ENGINE` is retained; it is not a completed render.
+```sh
+node server/geehub-server.mjs
+```
+
+Open the local Hub at `http://127.0.0.1:8788`. Start the image engine separately at `http://127.0.0.1:7860`, with its API enabled and the browser origin permitted. The source image is selected in the browser and sent to the image engine; it is not uploaded to GitHub.
+
+## Output and persistence
+
+A render is not considered a durable GEEHUB artifact merely because the image engine returned base64 data.
+
+After a successful render, the worker posts the image to the local `POST /api/geehub/media` endpoint. The endpoint accepts PNG, JPEG or WebP, validates the media signature, enforces a 16 MB file limit, writes the file to `production/generated/`, calculates SHA-256, and inscribes a `RETURN` event through the canonical Tractus inscription path. The event carries the image-job prompt, mode, source-file metadata, engine endpoint, media path, MIME type, byte count, dimensions and digest. The canonical artifact projection and index retain a file reference and integrity metadata; they do not store the image as a data URL.
+
+Image-job offers are also sent through the shared interaction bus. The queue in browser storage is a retryable convenience cache, not the canonical record. Activity events and the artifact ledger are the canonical record.
+
+If the image engine returns an image but the local media endpoint is unavailable, the worker marks the job `RETURNED_LOCAL_ONLY`, keeps a saveable preview, and does not claim that the output was inscribed. If the engine itself is unavailable, the job remains `WAITING_FOR_ENGINE`.
+
+The generated file is durable in the local repository workspace, but it is not automatically committed to GitHub or synchronized to Dropbox. Those transfers remain separate operations and must be verified after delivery.

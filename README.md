@@ -194,6 +194,18 @@ The in-memory temporal scene plate now has a file-backed artifact writer that pe
 
 The new `core/complete-frame-compositor.js` adds an in-memory single-frame assembly pass. It uses temporal-plate pixels only where the current frame's original-body mask says the background is hidden, overlays the transformed body with straight-alpha source-over, and preserves protected-face source pixels unchanged. Pixels that lack both a verified plate sample and full transformed-body coverage remain visible from the original frame and are marked unresolved. The result can be ready for further assembly but is never marked export-ready; camera registration and anatomical mask semantics remain unverified.
 
+
+The file-backed `scene-plate-files.js` worker now rebuilds the repair plate from
+the same source PNGs and body/face masks that were checked by the persisted
+camera-registration artifact. It revalidates the camera receipt, manifest,
+source index, segmentation sidecar, and every source/mask digest before
+persisting the plate, coverage mask, unresolved mask, donor ledger, and a
+receipt carrying the complete input provenance. A moving camera or any
+changed input is refused. Camera registration is independently verified
+against those files; source-video derivation and anatomical mask semantics
+remain unverified. Run it with
+`npm run build:scene-plate -- <manifest> <segmentation-frame-set-id> <source-frame-index> <camera-registration> <new-output-directory>`.
+
 ## Commentary as memory
 
 The conversations that produce GEEHUB contain decisions that are easy to lose: what was added, what failed, what aesthetic mattered, what the next experiment was for, and which concepts belong together.

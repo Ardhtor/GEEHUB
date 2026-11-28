@@ -118,6 +118,14 @@ Keep observed source, interpretation, and generative application distinct. Clust
 
 The active example is the [Tumblr Likes Source Register](../lore/TUMBLR_LIKES_SOURCE_REGISTER.md), a dated, continuing scan rather than a complete or static representation of taste.
 
+## Embodiment, devotion, and transformation
+
+For part of the bodybuilding corpus, carry the user's interpretation that the pursuit and continual remaking of an immense physique can be a form of spirituality: devotion made physical. Treat the body as a medium of practice and expression, not only as a set of dimensions. Let this reading inform visual comparison, transformation studies, character writing, environments, and the relationships formed around training and growth.
+
+Keep the evidentiary boundary intact. Describe what an image or recording actually shows; use a person's own words and documented practices as source evidence; record the spiritual meaning attributed by the user or character as interpretation. Do not infer a real person's beliefs, private motives, or spiritual identity from appearance alone, and do not impose this meaning on every character or source. Different people may understand the same practice differently.
+
+In production, express the meaning through concrete action and consequence: repetition, preparation, effort, recovery, attention to form, the experience of changing scale, care from training partners, the use of familiar spaces, and how others respond. In fiction, let characters articulate or embody their own understanding in their established voices. Do not turn scenes into explanatory sermons or replace the physical transformation with abstract language.
+
 ## Keeping different kinds of material clear
 
 Keep four statuses distinct:

@@ -1056,7 +1056,7 @@ He was quiet for a moment.
 
 “Dad kept a lot of chairs,” he said. “You'll have to be more specific.”
 
-Tom told his about the north reading room, the repairs, and the entry in the staff register. He did not mention the hidden recess. That was not why he had called.
+Tom told him about the north reading room, the repairs, and the entry in the staff register. He did not mention the hidden recess. That was not why he had called.
 
 “I remember the room,” he said. “I remember the chair, too. It was in the upstairs room at our house. Dad used it when his leg was bad. After he died, I kept it because it was comfortable. The arms are worn smooth.”
 

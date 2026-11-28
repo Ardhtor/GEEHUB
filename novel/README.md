@@ -128,7 +128,7 @@ This is the local navigation page for `novel/`. The lists below link to immediat
 
 ## Book III — The Many Open Ends
 
-- [The Many Open Ends — complete working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Book III source; current narrative reaches Section XL, “What They Chose to Do.”
+- [The Many Open Ends — complete working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Book III source; current narrative reaches Section XLI, “The Work Beyond the Panel.”
 
 ## Book II — Kirk Expedition
 

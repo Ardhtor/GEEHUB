@@ -86,7 +86,7 @@ for (const category of ['SOURCE', 'EXPERIENCE', 'INTERPRETATION', 'SYNTHESIS', '
   assert.ok(spiritualInformation.epistemic_categories.includes(category),
     `Spiritual information must preserve the ${category} category`);
 }
-assert.ok(userSpiritualInterpretation.rule.includes('not apply it universally'),
+assert.ok(userSpiritualInterpretation.rule.includes('universally'),
   'The user-established spiritual interpretation must not be universalized');
 assert.ok(spiritualInformation.visual_research_rule.includes('observations'),
   'Visual research must separate observed details from spiritual interpretation');

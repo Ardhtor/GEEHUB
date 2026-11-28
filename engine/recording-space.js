@@ -44,6 +44,24 @@
     root.querySelectorAll('.map-node').forEach(n=>n.addEventListener('click',()=>moveTo(n.dataset.region,true)));
     place.addEventListener('change',()=>moveTo(place.value,true));
     scale.addEventListener('input',()=>scaleValue.textContent=Number(scale.value).toFixed(2)+'×');
+    const controlState={subject:agent.value,scale:Number(scale.value),intent:intent.value};
+    let controlSequence=0;
+    function recordControlChange(control,value){
+      const previous=controlState[control];
+      if(previous===value)return;
+      controlState[control]=value;
+      const at=new Date().toISOString();
+      window.GEEHUB_INTERACTION?.emit({
+        id:'record-control-'+Date.now()+'-'+(++controlSequence),at,from:'you',to:'recording-space',type:'NOTICE',
+        title:'Changed recording '+control,
+        body:'Recording '+control+' changed from '+String(previous)+' to '+String(value)+'.',
+        source:'GEEHUB recording space',artifact_kind:'recording-control-change',
+        recording_context:{map_id:map.id,region_id:selected.id,control,previous,value,subject:agent.value,scale:Number(scale.value),intent:intent.value}
+      });
+    }
+    agent.addEventListener('change',()=>recordControlChange('subject',agent.value));
+    scale.addEventListener('change',()=>recordControlChange('scale',Number(scale.value)));
+    intent.addEventListener('change',()=>recordControlChange('intent',intent.value));
     function record(){
       const w=byId(selected.id)||selected;
       packet={id:'recording-'+Date.now(),map:map.id,regionId:selected.id,position:{x:selected.x,y:selected.y,z:0},camera:{x:selected.x,y:selected.y,z:1.7,heading:0,pitch:0,fov:50},subject:{agent:agent.value,scale:Number(scale.value)},environment:{occupancy:Number(scale.value),clearance:Number((1/Number(scale.value)).toFixed(3)),dominantMaterials:[],lighting:'world-default',sound:'world-default'},anchors:[{type:'region',id:selected.id,name:w.name}],deltas:[{property:'subject.scale',from:null,to:Number(scale.value)}],intent:intent.value,timestamp:new Date().toISOString(),interpretation:schema.interpretationOrder};

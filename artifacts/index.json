@@ -22597,6 +22597,96 @@
       "canon": "unclassified",
       "dreamable": true,
       "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "activity-world-pulse-000393",
+      "created_at": "2026-11-28T21:40:38.443918+00:00",
+      "source": "tractus-world-engine",
+      "kind": "activity-event",
+      "title": "MUSCLE MYTH",
+      "content": "SETH: Amber light collects along the carved shoulder of a figure in the recessed arch. Resin-dark beams reflect a dull shine where generations of hands have passed.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "lineage": {
+        "event_id": "world-pulse-000393",
+        "event": {
+          "id": "world-pulse-000393",
+          "pulse": 393,
+          "time": "2026-11-28T21:40:38.443918+00:00",
+          "actor": "LUKE",
+          "world": "MUSCLE MYTH",
+          "region_id": "muscle-myth",
+          "previous_region_id": "muscle-myth",
+          "phase": "ATMOSPHERE",
+          "source": "lore/MUSCLE_MYTH_GENTLE_KING_LION.md",
+          "desire_state": "attention",
+          "action": "SETH: Amber light collects along the carved shoulder of a figure in the recessed arch. Resin-dark beams reflect a dull shine where generations of hands have passed.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+          "narrative_rule": "approach extends geography",
+          "relation": null,
+          "next_region": null,
+          "pressure": 1.0,
+          "memory": 1.0,
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-11-28T21:40:38.443918+00:00",
+          "inscription": "same-event",
+          "inscription_source": "tractus-world-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "world-production-000393",
+      "created_at": "2026-11-28T21:40:38.443918+00:00",
+      "source": "GEEHUB autonomous world engine",
+      "kind": "world-production",
+      "title": "ATMOSPHERE / MUSCLE MYTH / lore/MUSCLE_MYTH_GENTLE_KING_LION.md",
+      "content": "SETH: Amber light collects along the carved shoulder of a figure in the recessed arch. Resin-dark beams reflect a dull shine where generations of hands have passed.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "production_note": "The world resolved its atmosphere rule and retained the earlier state.",
+      "lineage": {
+        "pulse": 393,
+        "actor": "LUKE",
+        "world": "MUSCLE MYTH",
+        "region_id": "muscle-myth",
+        "source": "lore/MUSCLE_MYTH_GENTLE_KING_LION.md",
+        "phase": "ATMOSPHERE",
+        "relation": null
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue the retained world state"
+    },
+    {
+      "id": "activity-northgate-campus-00224",
+      "created_at": "2026-11-28T21:40:38.558062+00:00",
+      "source": "northgate-campus-engine",
+      "kind": "activity-event",
+      "title": "THE EVENING TRAINING GROUP",
+      "content": "The training group gathers beneath the high timber roof. They move through warm-ups, careful sets and recovery work, trading observations about technique. Afterward they linger by the pool windows, making plans to walk back to the dormitory together.",
+      "lineage": {
+        "event_id": "northgate-campus-00224",
+        "event": {
+          "id": "northgate-campus-00224",
+          "cycle": 224,
+          "world_pulse": 393,
+          "at": "2026-11-28T21:40:38.558062+00:00",
+          "region": "athletic-commons",
+          "title": "THE EVENING TRAINING GROUP",
+          "kind": "training",
+          "participants": [
+            "Dan Roman",
+            "Noah Bell",
+            "Adrian Varga"
+          ],
+          "description": "The training group gathers beneath the high timber roof. They move through warm-ups, careful sets and recovery work, trading observations about technique. Afterward they linger by the pool windows, making plans to walk back to the dormitory together.",
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-11-28T21:40:38.558062+00:00",
+          "inscription": "same-event",
+          "inscription_source": "northgate-campus-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
     }
   ]
 }

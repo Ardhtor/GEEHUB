@@ -3045,3 +3045,11 @@ NICK: A detail returns in COLOSSAL ESCALATION: Cloud moves behind the upper floo
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was research/embodied-scale/colossal-escalation.json.
 
 Rule: comparison can become differentiation
+
+### Pulse 393 — ATMOSPHERE / MUSCLE MYTH / 2026-11-28T21:40:38.443918+00:00
+
+SETH: Amber light collects along the carved shoulder of a figure in the recessed arch. Resin-dark beams reflect a dull shine where generations of hands have passed.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Rule: approach extends geography

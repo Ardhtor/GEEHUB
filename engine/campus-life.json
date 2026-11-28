@@ -1,6 +1,25 @@
 {
-  "cycle": 223,
+  "cycle": 224,
   "events": [
+    {
+      "id": "northgate-campus-00224",
+      "cycle": 224,
+      "world_pulse": 393,
+      "at": "2026-11-28T21:40:38.558062+00:00",
+      "region": "athletic-commons",
+      "title": "THE EVENING TRAINING GROUP",
+      "kind": "training",
+      "participants": [
+        "Dan Roman",
+        "Noah Bell",
+        "Adrian Varga"
+      ],
+      "description": "The training group gathers beneath the high timber roof. They move through warm-ups, careful sets and recovery work, trading observations about technique. Afterward they linger by the pool windows, making plans to walk back to the dormitory together.",
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-11-28T21:40:38.558062+00:00",
+      "inscription": "same-event",
+      "inscription_source": "northgate-campus-engine"
+    },
     {
       "id": "northgate-campus-00223",
       "cycle": 223,
@@ -4227,29 +4246,28 @@
     }
   ],
   "attendance": {
-    "Dan Roman": 172,
+    "Dan Roman": 173,
     "Marek Ionescu": 121,
     "Elliot Ward": 138,
-    "Noah Bell": 137,
-    "Adrian Varga": 136
+    "Noah Bell": 138,
+    "Adrian Varga": 137
   },
   "last_event": {
-    "id": "northgate-campus-00223",
-    "cycle": 223,
-    "world_pulse": 392,
-    "at": "2026-11-28T14:21:31.996074+00:00",
-    "region": "founders-dormitory",
-    "title": "SUPPER IN THE COMMON KITCHEN",
-    "kind": "dormitory",
+    "id": "northgate-campus-00224",
+    "cycle": 224,
+    "world_pulse": 393,
+    "at": "2026-11-28T21:40:38.558062+00:00",
+    "region": "athletic-commons",
+    "title": "THE EVENING TRAINING GROUP",
+    "kind": "training",
     "participants": [
       "Dan Roman",
-      "Marek Ionescu",
-      "Elliot Ward",
-      "Noah Bell"
+      "Noah Bell",
+      "Adrian Varga"
     ],
-    "description": "The kitchen fills gradually. Someone has put rice on, another is chopping vegetables, and a third is trying to rescue a pan from yesterday. The conversation moves between coursework, a new record, and who has borrowed the good screwdriver. Nobody eats alone unless he wants to.",
+    "description": "The training group gathers beneath the high timber roof. They move through warm-ups, careful sets and recovery work, trading observations about technique. Afterward they linger by the pool windows, making plans to walk back to the dormitory together.",
     "status": "OCCURRED_AND_INSCRIBED",
-    "occurred_at": "2026-11-28T14:21:31.996074+00:00",
+    "occurred_at": "2026-11-28T21:40:38.558062+00:00",
     "inscription": "same-event",
     "inscription_source": "northgate-campus-engine"
   },

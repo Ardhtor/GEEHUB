@@ -186,7 +186,23 @@ const server=http.createServer(async(req,res)=>{
         if(existingHash!==sha256)return send(res,409,{ok:false,error:"This image job id already names a different output."});
       }
       const relativePath="production/generated/"+filename;
-      const imageJob=input.imageJob&&typeof input.imageJob==="object"?input.imageJob:{};
+      const rawImageJob=input.imageJob&&typeof input.imageJob==="object"?input.imageJob:{};
+      const rawSource=rawImageJob.sourceFile&&typeof rawImageJob.sourceFile==="object"?rawImageJob.sourceFile:null;
+      const sourceFile=rawSource?{
+        name:String(rawSource.name||"").slice(0,300),
+        type:String(rawSource.type||"").slice(0,80),
+        bytes:Number.isFinite(Number(rawSource.bytes))?Number(rawSource.bytes):null,
+        width:Number.isFinite(Number(rawSource.width))?Number(rawSource.width):null,
+        height:Number.isFinite(Number(rawSource.height))?Number(rawSource.height):null
+      }:null;
+      const imageJob={
+        id:input.id,
+        mode:String(rawImageJob.mode||"TEXT_TO_IMAGE").slice(0,40),
+        prompt:String(rawImageJob.prompt||"").slice(0,12000),
+        denoising_strength:Number.isFinite(Number(rawImageJob.denoisingStrength))?Number(rawImageJob.denoisingStrength):null,
+        source_file:sourceFile,
+        engine:String(rawImageJob.engine||"").slice(0,300)
+      };
       const event={
         id:"image-artifact-"+input.id,
         at:typeof input.at==="string"&&Number.isFinite(Date.parse(input.at))?new Date(input.at).toISOString():new Date().toISOString(),
@@ -201,14 +217,7 @@ const server=http.createServer(async(req,res)=>{
         media_bytes:bytes.length,
         media_width:Number.isFinite(Number(input.width))?Number(input.width):null,
         media_height:Number.isFinite(Number(input.height))?Number(input.height):null,
-        image_job:{
-          id:input.id,
-          mode:String(imageJob.mode||"TEXT_TO_IMAGE"),
-          prompt:String(imageJob.prompt||"").slice(0,12000),
-          denoising_strength:Number.isFinite(Number(imageJob.denoisingStrength))?Number(imageJob.denoisingStrength):null,
-          source_file:imageJob.sourceFile||null,
-          engine:String(imageJob.engine||"").slice(0,300)
-        }
+        image_job:imageJob
       };
       const receipt=await inscribeOccurrence(event);
       return send(res,200,{

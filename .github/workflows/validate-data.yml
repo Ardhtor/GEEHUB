@@ -67,6 +67,8 @@ jobs:
           node --check server/geehub-server.mjs
           node --check engine/live-interlocutor.js
           node --check engine/shared-interaction.js
+          node --check engine/recording-space.js
+          node --check engine/image-worker.js
           node --check engine/reaction-consequence.js
           node --check engine/long-play-runner.js
           node --check artifacts/runtime.js

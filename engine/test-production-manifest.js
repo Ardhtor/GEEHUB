@@ -75,7 +75,7 @@ assert.ok(spiritualInformation && spiritualInformation.enabled === true,
 nonEmptyString(spiritualInformation.domain, 'spiritual_information.domain');
 const userSpiritualInterpretation = spiritualInformation.user_established_interpretation;
 assert.ok(userSpiritualInterpretation && userSpiritualInterpretation.category === 'INTERPRETATION',
-  'The user's bodybuilding spirituality reading must remain an attributed interpretation');
+  "The user's bodybuilding spirituality reading must remain an attributed interpretation");
 nonEmptyString(userSpiritualInterpretation.statement, 'spiritual_information.user_established_interpretation.statement');
 nonEmptyString(userSpiritualInterpretation.rule, 'spiritual_information.user_established_interpretation.rule');
 for (const field of ['visual_research_rule', 'transformation_rule', 'character_writing_rule', 'relationship_rule', 'integration_rule', 'persistence_rule']) {

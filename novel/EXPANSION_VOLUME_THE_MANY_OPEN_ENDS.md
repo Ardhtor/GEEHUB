@@ -775,3 +775,124 @@ The Archive's index received one new line before closing:
 *Elias Venn — carpenter; workshop tools transferred to the Convent; possible connection to the north-room chair; key ring recovered; cabinet lock not yet opened.*
 
 The line ended with a question mark. The copyist left it there.
+
+
+## XXXIX. Uh-Oh
+
+The quay maker arrived at the Archive with a narrow file, a small lamp, and the patience of a man who had spent years persuading old fittings to move without breaking. The porter had laid the key ring on a square of clean cloth. The short key sat beside the cabinet, its flat bow turned toward the lock. The long key remained in its envelope.
+
+“Before we try it,” the maker said, “show me what happened last time.”
+
+The porter inserted the short key and turned until it met resistance. He did not lean on it. The maker watched the movement, then asked him to withdraw it. A bright line ran along one tooth. He examined the lock with the lamp and found a small burr inside the keyway. It was not rust. Something had been pressed against the mechanism and left a narrow edge.
+
+“Someone tried this recently,” he said.
+
+The director looked at the porter. The porter shook his head.
+
+“Not me. I stopped when it caught.”
+
+The maker passed a thin strip of paper through the keyway, then drew it back. A trace of dark grease marked the edge. He did not file the key. Instead he used a fine pick to lift the burr from the lock, working slowly enough that the metal did not scrape. When he was satisfied, he asked the director to stand clear of the cabinet and the porter to hold the door steady.
+
+The key turned.
+
+There was a small click inside the lock, followed by a heavier sound lower down. The cabinet door opened less than an inch and stopped. The porter held it there. The maker put his lamp through the gap and saw that a narrow wooden drawer had shifted forward behind the lower shelf. Its corner was caught against the door frame.
+
+“Don't pull it,” he said.
+
+He loosened the cabinet door by lifting it a fraction. The drawer moved another inch. Something inside slid from one end to the other. The sound was not paper. It was a hard object, perhaps a tool, striking the wooden side.
+
+The director asked whether the cabinet was likely to contain anything dangerous.
+
+“Not if we let it tell us how it opens.”
+
+The maker supported the drawer with both hands while the porter eased the door outward. The drawer came free. It was shallow, lined with old felt, and contained three small wooden patterns, a brass rule, and a folded sheet wrapped in waxed cloth. At the back lay a narrow iron pin with a flattened head. The pin had been resting against the drawer's side; it was the object that had slid.
+
+The copyist was called from the records room. He brought a clean board and a sheet of unbleached paper. Nobody unfolded the waxed cloth until the maker had checked that it was not stuck to the sheet. The wrapping opened without tearing. Inside was a drawing of a chair joint, a measurement of the underside brace, and a note in Elias Venn's hand.
+
+The note read: “North room. Keep the old holes. New brace must come away without damage.”
+
+The director leaned closer.
+
+“That is our chair,” the porter said.
+
+“It's a chair,” the maker replied. “It may be that one. We still have to compare the measurements.”
+
+The drawing gave the distance between the two holes beneath the seat. The copyist measured the chair in the gallery and found that the distance matched within the width of his pencil line. The brace was drawn as a removable fitting, secured by a pin rather than by screws. The two holes in the chair could have held it. The pale curve beneath the seat might have been made by the brace pressing against the wood, though the drawing did not show a curve.
+
+The director allowed himself a brief smile.
+
+“That's closer.”
+
+The maker had not finished examining the cabinet. The drawer's runners were sound, but the lower shelf sat at a slight angle. He placed a level against it. The bubble moved toward the wall. He checked the cabinet feet and found that the rear right foot stood on a thin wedge. The wedge was not part of the original joinery. It had been inserted to correct a tilt.
+
+“Who put that there?”
+
+The porter looked down. The wedge was old, but the cut was clean. It could have been placed during the last move, or during an earlier repair. The maker touched it with the end of his file. It moved.
+
+“Don't take it out,” the director said.
+
+“I wasn't going to.”
+
+The maker asked the porter to hold the cabinet door open while he examined the rear panel. A thin line ran down the inside edge, almost hidden behind the shelf. He pressed gently at three points. The upper panel was solid. The lower panel gave a little beneath his hand.
+
+The porter took one step back.
+
+“Uh-oh.”
+
+The maker stopped pressing. The director looked at him.
+
+“What?”
+
+“That isn't a cabinet back,” the porter said. “Not all of it.”
+
+The maker brought the lamp closer. The panel had been fitted over an older opening. Its lower edge was secured by two wooden pegs, and the right peg had been cut short. He could see a dark space behind the panel, but not its depth. The cabinet had not been built against a solid wall. It had been placed in front of a recess.
+
+Nobody tried to open it.
+
+The director asked for the room plan. The copyist brought the old gallery drawing and laid it beside Venn's chair sketch. The wall behind the cabinet was marked as solid masonry. A later plan showed a narrow service recess in the same position, but the dimensions did not agree. The recess might have been filled when the Archive was renovated. The cabinet could have been placed there to hide an imperfect repair, or it could have covered an opening that had remained in use.
+
+The maker examined the two pegs. One was square-cut and dark with age. The other was newer, with a pale edge where the saw had passed through it. He could remove the newer peg without touching the older one, but the panel might still be under pressure from behind.
+
+“Not today,” he said. “We need to know what is holding it.”
+
+The director agreed. He asked the porter to keep the cabinet closed and the copyist to record the panel's dimensions. The maker sketched the peg positions and the line of the recess. The chair drawing and the note were placed in separate sleeves. The key ring was returned to its envelope, and the envelope was resealed under the director's mark.
+
+The discovery had changed the room. Until that morning, the cabinet had been a locked container. Now it was also a screen, and whatever stood behind it had remained out of sight while the Archive catalogued the wall as solid. The men did not yet know whether the recess was an ordinary service space, a blocked doorway, or merely a cavity left by the building work. The plan was wrong in at least one respect. That was enough to suspend any further attempt.
+
+At the Convent, the keeper inspected the new hinge plate after the night rain. The threshold remained dry, but a dark line had appeared beneath the upper screw. He wiped it with a cloth and found fine stone dust. The screw had not moved, though the patch around it had shed a little material. Dan asked him to mark the line and leave the fitting in place until the maker could inspect it. The door still opened cleanly. The repair had passed the water test, but the masonry needed watching.
+
+At Bluewater Quay, the foreman received a reply from the former storehouse keeper's family. The man had died several years earlier, but his daughter remembered a carpenter who had come to collect a chair after the storm. She could not remember his name. She remembered that he had brought a folded cloth and had refused help carrying the chair because he wanted to keep its feet off the wet ground. The foreman asked whether she had any papers or photographs. She said there might be a small envelope among her father's effects and promised to look.
+
+In the Digitorium, Herbarius set the smoked glass beside the window and left the lamp where it was. He had drawn the key from the previous reflection and placed the drawing in the observation book. This time the glass showed the Archive's west gallery, but the cabinet stood a little farther from the wall than it did in the real room. A man reached behind it and held something flat against the panel. The image did not show his face. It showed his hands, one resting on the cabinet and the other holding a small lamp.
+
+Herbarius did not move. He wrote down the time, the light, and the position of the reflected cabinet. Then he covered the glass with a cloth and sent the copyist a message: “Please measure the space between the cabinet and the wall. Do not move it.”
+
+The copyist measured it the next morning. There was a gap of less than a finger's width at the top and almost two fingers at the bottom. The cabinet leaned slightly forward. The reflected image had shown the opposite: a wider gap at the top, as though the cabinet had been pulled away from the wall.
+
+Herbarius wrote both measurements into the book. He did not ask the glass to explain itself.
+
+At the cabin, Daddy finished the woodshed latch. He cut the plate only after checking the frame twice, then fitted it with screws long enough to hold without splitting the old timber. Coach tried the door with a basket in each hand. It opened and closed without catching. Daddy made him do it again, this time without looking at the latch.
+
+“That's the test?” Coach asked.
+
+“That's the test.”
+
+Coach did it once more and nodded. The door was not remarkable, but it no longer demanded attention every time someone used it. Daddy wrote the screw lengths on the back of the old plate and put it in the workshop drawer. He had begun to understand why the Archive kept failed fittings. A thing that had been replaced could still explain what the replacement needed to do.
+
+That evening the director returned to the gallery with the copyist. They stood at the proper distance from the cabinet and looked at the panel line. The chair drawing was on the table nearby. The note about keeping the old holes lay beside it. The photograph of the north room remained in its sleeve.
+
+The director thought of the porter saying that Venn carried chairs upside down. He thought of the old service recess, the key ring, and the cabinet that had been placed where the plan claimed there was only wall.
+
+“Tomorrow,” he said, “we find out who last moved this cabinet.”
+
+“And after that?”
+
+“After that, we find out what the wall remembers.”
+
+The copyist looked once more at the lower panel. Behind it, something gave a faint settling sound. It might have been the building cooling. It might have been a loose piece of wood shifting in the recess.
+
+Neither man touched the pegs.
+
+The Archive closed with the cabinet locked, the chair still in the gallery, and a new drawing on the table. The key had opened one small drawer and revealed a piece of Venn's work. It had also shown that the cabinet concealed something the plans did not record.
+
+The porter had been right to say uh-oh. It was not yet a disaster. It was the sound men made when the room had become larger than the drawing.

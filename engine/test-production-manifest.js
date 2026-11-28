@@ -15,6 +15,9 @@ const serverPath = path.resolve(__dirname, '../server/geehub-server.mjs');
 const artifactRuntimePath = path.resolve(__dirname, '../artifacts/runtime.js');
 const exchangeSchemaPath = path.resolve(__dirname, '../hub/exchange.schema.json');
 const interactionSpacePath = path.resolve(__dirname, '../hub/interaction-space.json');
+const sharedInteractionPath = path.resolve(__dirname, 'shared-interaction.js');
+const recordingSpacePath = path.resolve(__dirname, 'recording-space.js');
+const imageWorkerPath = path.resolve(__dirname, 'image-worker.js');
 const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
 const anticipation = fs.readFileSync(anticipationPath, 'utf8');
 const discovery = fs.readFileSync(discoveryPath, 'utf8');
@@ -25,6 +28,9 @@ const server = fs.readFileSync(serverPath, 'utf8');
 const artifactRuntime = fs.readFileSync(artifactRuntimePath, 'utf8');
 const exchangeSchema = JSON.parse(fs.readFileSync(exchangeSchemaPath, 'utf8'));
 const interactionSpace = JSON.parse(fs.readFileSync(interactionSpacePath, 'utf8'));
+const sharedInteraction = fs.readFileSync(sharedInteractionPath, 'utf8');
+const recordingSpace = fs.readFileSync(recordingSpacePath, 'utf8');
+const imageWorker = fs.readFileSync(imageWorkerPath, 'utf8');
 
 function nonEmptyString(value, label) {
   assert.equal(typeof value, 'string', `${label} must be a string`);
@@ -94,6 +100,36 @@ assert.ok(spiritualInformation.character_writing_rule.includes('own vocabulary')
   'Characters must express spiritual meaning in their own voices');
 assert.ok(spiritualInformation.transformation_rule.includes('more than measurement'),
   'Transformation work must preserve meaning beyond physique measurements');
+
+const interactionPersistence = manifest.interaction_persistence;
+assert.ok(interactionPersistence && interactionPersistence.endpoint === 'POST /api/geehub/inscribe',
+  'Ordinary interface actions must use canonical Tractus inscription');
+nonEmptyString(interactionPersistence.retry_queue, 'interaction_persistence.retry_queue');
+stringList(interactionPersistence.supported_ui_events, 'interaction_persistence.supported_ui_events');
+assert.ok(sharedInteraction.includes("fetch('/api/geehub/inscribe'"),
+  'The shared interaction bus must call canonical inscription');
+assert.ok(sharedInteraction.includes('geehub-inscription-outbox-v1'),
+  'Unconfirmed interaction actions must have a retryable outbox');
+assert.ok(recordingSpace.includes('recording:packet') && recordingSpace.includes("type:'ARRIVAL'"),
+  'Spatial selection and recording must retain full state in Tractus events');
+
+const mediaOutput = manifest.media_output;
+assert.ok(mediaOutput && mediaOutput.endpoint === 'POST /api/geehub/media',
+  'Image output must have a durable media endpoint');
+assert.equal(mediaOutput.max_file_bytes, 16777216, 'Media output size limit must remain explicit');
+stringList(mediaOutput.accepted_types, 'media_output.accepted_types');
+assert.ok(mediaOutput.failure_rule.includes('RETURNED_LOCAL_ONLY'),
+  'A preview without a media file and inscription receipt must not be called durable');
+assert.ok(server.includes('url.pathname==="/api/geehub/media"'),
+  'The live server must implement the media persistence route');
+assert.ok(server.includes('createHash("sha256")'),
+  'The media route must calculate a SHA-256 digest');
+assert.ok(imageWorker.includes("fetch('/api/geehub/media'"),
+  'The image worker must save returned renders through the media endpoint');
+assert.ok(imageWorker.includes('RETURNED_AND_INSCRIBED') && imageWorker.includes('RETURNED_LOCAL_ONLY'),
+  'The image worker must distinguish durable results from local-only previews');
+assert.ok(artifactRuntime.includes('mediaPath ? {'),
+  'Browser artifact records must retain media references without embedding image bytes');
 
 const execution = manifest.execution;
 assert.ok(execution && typeof execution === 'object', 'execution configuration is required');

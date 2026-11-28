@@ -106,6 +106,9 @@ assert.ok(interactionPersistence && interactionPersistence.endpoint === 'POST /a
   'Ordinary interface actions must use canonical Tractus inscription');
 nonEmptyString(interactionPersistence.retry_queue, 'interaction_persistence.retry_queue');
 stringList(interactionPersistence.supported_ui_events, 'interaction_persistence.supported_ui_events');
+assert.equal(interactionPersistence.retry_schedule.initial_delay_ms, 5000, 'Inscription retry must begin after five seconds');
+assert.equal(interactionPersistence.retry_schedule.maximum_delay_ms, 300000, 'Inscription retry delay must remain bounded');
+assert.equal(interactionPersistence.retry_schedule.serialization, 'single in-flight outbox flush', 'Outbox writes must be serialized');
 assert.ok(sharedInteraction.includes("fetch('/api/geehub/inscribe'"),
   'The shared interaction bus must call canonical inscription');
 assert.ok(sharedInteraction.includes('geehub-inscription-outbox-v1'),

@@ -68,6 +68,14 @@
       $('#recordedList').innerHTML=arr.length?arr.slice(0,12).map(x=>'<button class="record-card" data-record="'+esc(x.id)+'"><span>'+new Date(x.timestamp).toLocaleTimeString()+' / '+(x.inscription_status==='durable'?'INSCRIBED':'LOCAL COPY — SYNC PENDING')+'</span><strong>'+esc((byId(x.regionId)||{}).name||x.regionId)+'</strong><small>'+esc(x.subject.agent)+' / '+Number(x.subject.scale).toFixed(2)+'×</small></button>').join(''):'<span>NO RECORDED STATES.</span>';
       root.querySelectorAll('.record-card').forEach(b=>b.addEventListener('click',()=>{const x=arr.find(q=>q.id===b.dataset.record);if(!x)return;packet=x;$('#packetTitle').textContent=(byId(x.regionId)||{}).name+' / '+Number(x.subject.scale).toFixed(2)+'×';$('#packetJson').textContent=JSON.stringify(x,null,2)}));
     }
+    document.addEventListener('geehub:inscription-result',event=>{
+      const saved=event.detail?.event;
+      if(!saved?.recording?.id)return;
+      if(event.detail.status==='durable'){
+        inscribedRecordings=[saved,...inscribedRecordings.filter(item=>item.id!==saved.id)];
+      }
+      renderRecords();
+    });
     $('#recordNow').addEventListener('click',()=>{packet=record()});
     $('#sendImage').addEventListener('click',()=>{
       if(!packet)packet=record();

@@ -24,6 +24,8 @@ Preserve recurring expressions, nicknames, private jokes, verbal habits, and cha
 
 ## Point of view belongs to the man
 
+Apply [Character Interior Continuity](CHARACTER_INTERIOR_CONTINUITY.md) across all novels. The rule below governs scene-level perspective; the linked standard governs the continuing inner life that persists between scenes and chapters.
+
 Write each scene from a perspective that is appropriate to the particular man experiencing it. Do not treat “the men's perspective” as one shared voice or give every character the same polished awareness. Choose whose experience carries the scene, then let the prose follow what he notices, knows, remembers, misunderstands, wants, avoids, and has reason to care about at that moment.
 
 The focal man's attention governs selection and emphasis. One man may register the engineering of a room; another notices how a shirt fits across a back, how another man's weight shifts, or whether a familiar expression has changed. A competitive man may immediately compare physiques; another may be more interested in the person's humour, ease, or kindness. These are possibilities, not permanent assignments. Let the actual character and situation determine what matters.

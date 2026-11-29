@@ -6,11 +6,11 @@ Chase found this out while trying to fit the Narrow Turn drawings beside the Lon
 
 Robert watched him.
 
-“You need another shelf.”
+“I think we need another shelf.”
 
-“I need another room.”
+“I was wondering whether we might need another room too.”
 
-“You need both.”
+“Perhaps both,” Robert said.
 
 Chase set the drawings down. “The room is for maps. The shelf is for records. We keep treating every new thing as if it belongs in the same place.”
 
@@ -34,13 +34,11 @@ They did. By the time Gabe arrived, the table held four headings and no agreemen
 
 Andrew came next. He read the headings, took the pencil, and added a fifth: **WHAT WE WANT TO TRY.**
 
-“That's not a record,” Chase said.
+“That sounds more like a wish than a record,” Chase said.
 
-“It will be.”
+“Then let's keep it as a wish,” Andrew replied.
 
-“It is a proposal.”
-
-“Then record the proposal.”
+“We can give it a place of its own,” Chase said.
 
 Kirk joined them through the open passage. He had been listening from the adjoining room. He looked at the crowded table, then at the bowed shelf.
 
@@ -54,13 +52,13 @@ Kirk looked at Chase. “What do you need?”
 
 “And somewhere to put the next thing,” Andrew said.
 
-Kirk considered the shelf. “Build it.”
+Kirk considered the shelf. “I'd like us to build it,” Kirk said.
 
 Robert was already drawing.
 
 They did not make the Record House larger that afternoon. Robert wanted a site survey first. Chase wanted the routes and ground conditions recorded. Joseph wanted to know how the cabinet panels would be moved and replaced. Gabe asked for a workroom where equipment could be tested without blocking the common hall. Andrew wanted the new building to be worth visiting.
 
-“You can have all of that,” Robert said, “if you stop adding rooms before we know where the building goes.”
+“We can make room for all of that,” Robert said. “Let's find the right place first.”
 
 Andrew grinned. “That's why you're drawing.”
 
@@ -136,7 +134,7 @@ Andrew picked up the western map. “And after that?”
 
 “After that,” Chase said, “we measure it again.”
 
-Andrew smiled. “Good. I was worried we might finish.”
+Andrew smiled. “Good. I like having somewhere to return to.”
 
 They left the papers on the table. The country had acquired six new accounts and a building that did not yet exist. The next day would give them something to test.
 

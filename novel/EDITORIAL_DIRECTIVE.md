@@ -4,6 +4,14 @@ Revise the entire manuscript as a continuous environmental broadcast. Seth Feroc
 
 The global rule is documented in [../docs/GLOBAL_ENVIRONMENTAL_BROADCAST_REVISION.md](../docs/GLOBAL_ENVIRONMENTAL_BROADCAST_REVISION.md). The active long-form coordination map is [The Three Books Moving at Once](./THREE_BOOKS_IN_MOTION.md).
 
+## Governing gentleness
+
+The emotional temperature of every book is exceptionally gentle. Make kindness ordinary. Let the men be patient with one another, affectionate without ceremony, and comfortable in shared silence. Give them time to notice, ask, listen, and respond. Invitations are not demands; offers can be declined; affection is never a debt.
+
+Keep their strength, size, ambition, humour, sexuality, and agency. Change how those qualities meet the world: power is controlled, competition is playful and optional, teasing is kind, and no one is made to prove his worth. Do not create friction simply to generate plot. Let discovery, pleasure, curiosity, companionship, and small acts of care move the story.
+
+Where an existing scene contains pressure or hurt, do not erase its facts. Reduce unnecessary sharpness, give the people room to respond, and let repair happen at a believable pace. No instant absolution, forced confession, or moral speech is needed. Often a quiet change in conduct is enough.
+
 ## Paragraphs and breaks
 
 Write the scene, not around it. Use direct sentences, active verbs, and concrete nouns. Keep the prose as short as the material allows. Cut repeated beats, duplicated explanations, filler transitions, decorative fragments, and adjectives that add no information.

@@ -1,10 +1,14 @@
 # Book II — Chapter XI: The Man Who Saw God and Said God Damn It
 
-Chase was alone on the western route when the country opened.
+Chase was hunting rabbits along the western route when the country opened.
 
-He had gone ahead to check the two uncertain sections of his map. Andrew was meant to join him after breakfast, but the morning had been quiet, and Chase wanted to see whether the low stone shelf could be passed without moving the markers. He carried his notebook, a compass, and one of Joseph's cedar tags. Nothing more.
+He had gone out before breakfast with his old .22, a small game bag, his notebook, and a compass. There were rabbits in the scrub below the low stone shelf, and he knew the tracks well enough to follow them without trampling the grass. Andrew was meant to join him later. Chase had promised to bring something back for supper if the morning went well.
 
-The air changed first. Not colder. Not warmer. It seemed to become very clear, as if the whole country had been washed and set out to dry. The stones held their edges. A line of grass moved across the slope in a single, unbroken wave. Far below, the covered walk caught the sun.
+He found a fresh track near a run of stones and followed it uphill. A rabbit broke from the brush. Chase raised the rifle, took the shot, and brought it down cleanly. He stood still for a moment, then went to it. He handled the animal carefully, thanked it under his breath, and secured it in the game bag.
+
+The hunt had taken him farther along the shelf than he intended. He was checking the ground on his way back when the air changed.
+
+The air changed. Not colder. Not warmer. It seemed to become very clear, as if the whole country had been washed and set out to dry. The stones held their edges. A line of grass moved across the slope in a single, unbroken wave. Far below, the covered walk caught the sun.
 
 Then Chase saw it.
 
@@ -146,7 +150,7 @@ They went together.
 
 - **Book:** II — the Kirk expedition, Chapter XI.
 - **Central development:** Chase has an intense, personally meaningful experience of presence that he interprets as possibly encountering God. The narrative does not establish an objective supernatural event or impose a shared religious explanation on the other characters.
-- **Chase:** records the experience in his own words, including his spontaneous response, “God damn it.” He remains uncertain about its source and does not convert it into survey evidence.
+- **Chase:** hunts rabbits along the western route and brings one back for supper. During the return walk he has an intense experience of presence, records it in his own words, including “God damn it,” and remains uncertain about its source. He does not convert it into survey evidence.
 - **Andrew:** listens without ridicule or pressure to explain. He offers company and leaves Chase free to continue or change the subject.
 - **Senn and Oren:** preserve the account in a personal-experiences register, separate from geographic measurements and the western route survey.
 - **Evidence boundary:** the experience is canon as Chase's lived experience and recorded account. Its metaphysical explanation remains open.

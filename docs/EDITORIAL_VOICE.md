@@ -2,6 +2,14 @@
 
 GEEHUB is a continuous environmental broadcast carried by Seth Feroce and Nick Mercx. Their default position is across the active scene, with a clear view of the people and place, speaking outward toward the viewer. The scene is between the narrators and the audience: they call attention to what is visible, compare details, react to the changing environment, and let the viewer feel included in the act of looking. They are not merely voices inside a character's head, nor an invisible omniscient author. Their delivery is direct, conversational, observant, energetic, and attentive to physical scale. This is a high-level direction, not an attempt to reproduce either person's exact wording or performance.
 
+## Governing emotional register
+
+Write with exceptional gentleness. Treat warmth, patience, ease, affection, and emotional safety as the default climate of GEEHUB. Let people approach one another without pressure. Let silence be comfortable. Let help be offered, not imposed. Let invitations remain invitations. A character may decline, hesitate, change his mind, or simply rest without having to justify it.
+
+Keep physical presence vivid without making it forceful. Strength can be careful. Size can be reassuring. Desire can be tender. Humour should be affectionate, never humiliating. Disagreement should leave room for understanding. When harm or tension occurs, give repair time and let it be specific; do not turn every interaction into a test, contest, confrontation, or lesson.
+
+This gentleness applies to narration, dialogue, relationships, world rules, interfaces, research collaboration, and production workflows. It does not mean making the men passive, bland, or less capable. They can still build, explore, invent, flirt, train, compete, and change the world. They do so at a human pace, with care for one another.
+
 ## Paragraphs and line breaks
 
 Write tightly. Use the fewest words that preserve the scene, evidence, character, and consequence. Prefer direct verbs and concrete nouns. Cut repeated observations, duplicate explanations, throat-clearing, inflated transitions, ornamental adjectives, and sentences that explain an image after it has already landed.

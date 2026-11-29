@@ -11,6 +11,14 @@ The user has assigned five public social accounts as personality and voice refer
 | Gabe | [@river_m_g](https://www.instagram.com/river_m_g/) | Instagram | [Gabe](../characters/records/GABE.md) |
 | Andrew | [@andrewpsim](https://x.com/andrewpsim) | X | [Andrew](../characters/records/ANDREW.md) |
 
+## Living language implementation
+
+Character language is built in code, not assigned as a glossary after the fact. The event-sourced implementation is [engine/language.py](../engine/language.py). It records situated utterances, registers an expression only when there is an observed origin, and preserves later adoption, mutation, quotation, misunderstanding, questioning, and refusal as separate events. The current lexicon is derived from the append-only Tractus activity stream; it is not a second vocabulary database.
+
+An expression can remain emerging, become shared, stay private, or be retired. These are revisable social states, not measures of a character's importance. One use does not make a catchphrase. Keep the speaker, scene, original wording, and later context so a phrase can develop without losing where it came from.
+
+The Joseph / Joey public-reference mapping remains in the machine-readable reference map. It is a creative reference mapping, not a substitute for observing how the fictional Joseph actually speaks in scenes. His language should develop through his own recorded dialogue and relationships.
+
 ## Review state
 
 These are user-designated source mappings. The current public web viewer could not open the five profile pages, and indexed search did not supply a representative collection of their posts. Accordingly, the repository does not claim to have established account-specific personality findings yet. The current voice notes in each character record are derived from pre-existing GEEHUB canon, not invented observations of these account holders.

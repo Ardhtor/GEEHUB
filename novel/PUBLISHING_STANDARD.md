@@ -5,16 +5,15 @@
 
 ## Chapter scale
 
-- Standard full chapter: 4,000–7,000 words.
-- Major turning-point chapter: 6,000–9,000 words when the material sustains it.
-- Short interludes are permitted only when structurally necessary and should be identified as interludes, not used as substitutes for chapters.
-- A chapter must contain a complete dramatic movement: an arrival or disturbance, sustained development, a consequential change, and an ending that opens the next movement.
-- Do not inflate chapters with repetition. Length comes from developed scenes, character interaction, setting, action, discovery, memory, and consequence.
+- No fixed word-count target. Length follows the dramatic material.
+- Short chapters and interludes are valid when the movement is complete.
+- A chapter should contain a meaningful change and leave the next movement possible.
+- Do not inflate scenes or add material to meet a publishing range.
 
 ## Prose and narration
 
-- Write finished, continuous prose with deliberate syntax, paragraph rhythm, scene transitions, and a consistent narrative perspective.
-- The environment remains present throughout: geography, architecture, weather, light, sound, surfaces, distance, temperature, machinery, and the physical presence of people.
+- Write finished prose with deliberate syntax and a clear narrative perspective.
+- Use environmental detail selectively: keep what establishes place, scale, action, mood, or continuity.
 - Dialogue must reveal personality, history, disagreement, affection, status, humor, and changing understanding. Avoid dialogue that merely explains the plot to the reader.
 - Give each recurring narrator and character an identifiable vocabulary, rhythm, attention, and judgment. Regional speech is conveyed through cadence and idiom, not phonetic caricature.
 - Bill's Southern voice is mature, measured, observant, dryly funny, practical, and emotionally restrained. He can be wrong, surprised, amused, protective, or moved. He must not sound like a generic folksy narrator.
@@ -30,7 +29,7 @@ A full chapter should normally include several developed scenes or one sustained
 4. A change in knowledge, relationship, material conditions, or intention.
 5. A transition that arises from the environment or consequence rather than an arbitrary cut.
 
-Do not turn every beat into a separate paragraph. Use substantial paragraphs where thought, movement, atmosphere, and consequence belong together. Vary paragraph length for pace and emphasis.
+Vary paragraph length with the scene. Keep related action together; do not force long paragraphs or split every beat into its own line.
 
 ## Character and continuity
 
@@ -69,7 +68,7 @@ When a chapter establishes a new person, habit, relationship, or group practice,
 1. Read the whole relevant book and its continuity records before revising a chapter.
 2. Build a chapter map and identify gaps, repeated material, unresolved threads, and pacing problems.
 3. Revise in sequence, preserving canon and improving the book as a whole.
-4. Expand scenes where they need room; do not pad.
+4. Develop scenes where needed; otherwise compress. Do not pad.
 5. Copyedit each revised chapter and check continuity against adjacent chapters.
 6. Record the revision, chapter status, and unresolved editorial issues.
 7. Only promote spinoff discoveries into main canon through an explicit continuity decision.

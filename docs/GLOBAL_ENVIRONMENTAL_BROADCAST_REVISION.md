@@ -16,7 +16,9 @@ When mythic figures are present, they are participants in the scene rather than 
 
 ## Formatting and continuity
 
-The hub-wide paragraph standard is long-form continuity. Write prose in substantial paragraphs that carry a complete movement of thought or experience, generally using several connected sentences before a break. Keep related action, observation, physical detail, memory, and consequence together rather than splitting them into short dramatic lines. Break when the focus or environment meaningfully changes, and use that transition to deepen context. This applies to all prose surfaces, including documentation, lore, research, production records, interface descriptions, captions, and generated narrative. Functional structures such as headings, lists, metadata, code, tables, and step-by-step procedures remain structured where needed; do not disguise prose as a list.
+The global style is concise, not skeletal. Use direct sentences and concrete detail. Keep a paragraph only as long as its thought or action requires. Cut repeated information, redundant transitions, inflated descriptions, and explanations that merely restate the scene. Short paragraphs are acceptable when the action is short.
+
+Environmental detail remains essential when it establishes place, scale, sound, texture, movement, or continuity. It is not a requirement to decorate every transition. Preserve headings, lists, metadata, code, tables, citations, and procedures in their useful forms.
 
 
 
@@ -39,7 +41,7 @@ The environment carries the transition. Plot events remain present, but paragrap
 
 ## Application
 
-This directive is the global editorial authority for future revisions throughout GEEHUB. Apply it to the README and editorial documentation, the novel and corpus, setting and map descriptions, archive and artifact prose, experience manifests, interface language, and any new text. When revising existing material, work through the source files in place, preserving canon and documenting completed scope. A directive defining the pass does not itself mean every existing file has already been rewritten.
+This directive applies across GEEHUB: documentation, novels, lore, character records, research, production notes, archives, captions, interface copy, and new text. Revise in place. Preserve canon and provenance. Track completed files by path; a directive does not mean the corpus has already been revised.
 
 ## Shared Inertia: relationship and memory
 

@@ -30,7 +30,7 @@ Andrew disliked this more than the others. “If it wanted us to know something,
 
 “No,” Joseph said. “It isn't.”
 
-They sat in the gallery while the evening light moved across the floor. The house made its familiar sounds around them: a pipe contracting behind the wall, a distant door closing, the low shift of timber as the temperature changed. Nothing in the room seemed extraordinary. The ordinary sounds were part of what made the unexplained details difficult to separate from the rest of the estate. The house was full of things that had been built, moved, repaired, forgotten, and used again. Most of them had explanations. A few had lost theirs. The boys were beginning to understand that losing an explanation did not necessarily make a thing meaningless.
+They sat in the gallery as evening light crossed the floor. Pipes clicked behind the wall; a distant door closed. The house held years of building, repair, use, and forgetting. Some things had explanations. Others had simply outlasted them.
 
 Tyler proposed a record that would not force the three traces into a single theory. He made a page for each one, noting its exact location, material, dimensions, condition, and the circumstances of its discovery. He added the source records and the names of everyone who had examined it. Under interpretation, he wrote: UNRESOLVED. Under action, he wrote: PRESERVE IN PLACE.
 
@@ -42,7 +42,7 @@ Andrew looked at the sentence in the register again. “So we just keep it?”
 
 “We keep it,” Tyler said. “We don't pretend we've understood it.”
 
-Joseph found that answer more satisfying than he expected. The house had given them something that did not become more useful when explained. They could protect it without possessing it. They could return to it without demanding that it change. The three traces became part of the estate's ordinary record, not because they had been solved, but because the boys had decided that uncertainty was a condition in which something could still be cared for.
+Joseph liked the answer. They could protect the traces without possessing them, and return without demanding an explanation. Uncertainty, too, could be cared for.
 
 A week later, the Lion sent a short message asking how the western court had fared through the spring rain. Dorian mentioned the discoveries and included Tyler's careful descriptions. The Lion replied that old houses often kept more than their inhabitants remembered, and that not every retained thing was waiting to be understood. He asked them not to damage the painted door. He did not offer a theory.
 
@@ -50,6 +50,6 @@ That evening the boys returned to the music room. The piano had been moved back 
 
 The outline remained a door without an opening. The sentence remained a sentence without an author. The circle in the clearing remained a shape in the grass. Each was preserved, and each was allowed to remain itself.
 
-The boys had once believed that the purpose of discovery was to turn an unknown thing into a known one. Now they had another kind of work: to recognize what had been found, keep it from being lost, and allow the next encounter to happen without forcing its conclusion. The house had not given them a message they could translate. It had given them something to live beside.
+They had thought discovery meant turning the unknown into the known. Now they knew another task: preserve what they found and leave its meaning open. The house had given them something to live beside.
 
 — Ardhtor

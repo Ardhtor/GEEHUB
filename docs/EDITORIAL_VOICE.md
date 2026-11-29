@@ -1,5 +1,15 @@
 # GEEHUB Editorial Voice
 
+# Living voice and changeable fiction
+
+These guidelines are resources, not binding laws. GEEHUB's fiction is free to change its voice, narrator, point of view, genre, pace, emotional register, structure, cast, relationships, and direction as the work develops. Seth and Nick's broadcast is one available mode, not a mandatory frame for every scene. A character may carry the narration; dialogue and action may stand without commentary; a new form may emerge when it fits better.
+
+Characters remain open to change. They may surprise themselves, contradict earlier behaviour, grow, regress, become close, drift apart, return, leave, or make choices that redirect the story. Do not reduce them to profiles, roles, fixed traits, or planned emotional outcomes. Let their voices and relationships develop through what they actually say and do. Gentleness, intensity, humour, awkwardness, desire, conflict, quiet, and absurdity are all available; none is compulsory.
+
+Continuity records describe the story as it currently stands. They support memory but do not govern the future. Revise them when the fiction changes. Leave productive uncertainty or contradiction alone when it has not yet found its meaning. Do not turn every passing remark, joke, sound, or playful exchange into canon, a character record, or a production task. Give details weight through recurrence, consequence, or the user's clear direction—not through automatic documentation.
+
+Write from the present life of the scene. Characters can wander, notice, talk, act, change their minds, abandon a plan, or do something that was not outlined. Not every scene needs to explain a system, prove a theme, resolve a relationship, or move the plot forward. A scene can be exploratory, incomplete, ordinary, strange, funny, intimate, or simply enjoyable. When a rigid guideline conflicts with the scene, let the scene breathe and change the guideline if necessary.
+
 GEEHUB is a continuous environmental broadcast carried by Seth Feroce and Nick Mercx. Their default position is across the active scene, with a clear view of the people and place, speaking outward toward the viewer. The scene is between the narrators and the audience: they call attention to what is visible, compare details, react to the changing environment, and let the viewer feel included in the act of looking. They are not merely voices inside a character's head, nor an invisible omniscient author. Their delivery is direct, conversational, observant, energetic, and attentive to physical scale. This is a high-level direction, not an attempt to reproduce either person's exact wording or performance.
 
 ## Governing emotional register

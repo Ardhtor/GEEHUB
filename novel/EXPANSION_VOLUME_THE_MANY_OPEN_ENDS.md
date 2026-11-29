@@ -1478,3 +1478,30 @@ At the cabin, the repaired steps held under all of them. Daddy climbed without l
 Daddy considered this. "We'll have lemonade anyway."
 
 That was the plan. It was not much of a plan, but everyone understood it.
+
+
+## XLVI. The One I Loved
+
+I knew him before I could have described him to anyone else.
+
+He had no name I could use, and no face I could hold in memory. When I tried to picture him afterward, those details slipped away. What stayed was the feeling of being near him: the breadth of him, the warmth of his body, the way the space around him seemed to become somewhere I belonged. He was enormous, almost comically so, but I never experienced him as an idea or a spectacle. He was the man I loved.
+
+We had already been lovers. There was no uncertainty about that between us. We had slept together, more than once; I knew the intimacy of being close to him when there was nobody else to entertain, reassure, or impress. I knew the quiet that came afterward, the unguarded ease of waking beside him, the small negotiations of sharing a bed with a man whose body seemed to have been made on a scale intended for another world. It was not a fantasy of distant admiration. We had crossed that distance. We knew one another in the private way that follows.
+
+That history changed the simplest things. When he looked toward me, I did not wonder whether I was welcome. When he made room, I understood the invitation. I could touch him without turning the touch into a question about what we were. Sometimes he reached for me first. Sometimes I settled against him and he shifted carefully, making space without making a performance of his care.
+
+At the lake, he was laughing at something Coach had said. The red plaid cap sat crooked on his head. Water moved around his chest and shoulders, and the trees behind him made his size seem even more unreasonable. Everyone else saw the joke of the scene. I saw him enjoying himself. I knew the sound of that laugh in a quiet room, too.
+
+He caught me watching.
+
+There was no need to call me over. He held my gaze for a moment, then rested his hand on the stone beside him, palm open. I went to him. The others carried on talking behind us. I sat close enough for our arms to meet, and he let his hand settle over mine.
+
+His skin was cool from the lake. His fingers were warm underneath.
+
+I loved him. I had loved him before that afternoon, and I would love him when the towels were dry and the food had been put away, when the trees were dark and the ordinary business of the next day had begun. The fact that I could not give him a name or a face did not make the love less particular. I knew what it was to be wanted by him. I knew what it was to want him. We did not need to explain any of it to the people on the bank.
+
+He squeezed my hand once.
+
+I squeezed back.
+
+Then he leaned toward me, and I rested against him as naturally as if we had been sitting that way for years. In a sense, we had.

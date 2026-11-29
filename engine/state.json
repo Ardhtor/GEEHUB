@@ -1,5 +1,5 @@
 {
-  "pulse": 397,
+  "pulse": 398,
   "events": [
     {
       "pulse": 1,
@@ -7751,6 +7751,28 @@
       "occurred_at": "2026-11-29T16:53:08.863844+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000398",
+      "pulse": 398,
+      "time": "2026-11-29T16:54:05.971093+00:00",
+      "actor": "KIRK",
+      "world": "COLOSSAL ESCALATION",
+      "region_id": "colossal-escalation",
+      "previous_region_id": "colossal-escalation",
+      "phase": "ROUTE_OPEN",
+      "source": "research/embodied-scale/colossal-escalation.json",
+      "desire_state": "tension",
+      "action": "SETH: A line becomes visible between COLOSSAL ESCALATION and MUSCLE MYTH. The archive names the relation \"THE CITY LEARNS HIS NAME\".\n\nNICK: At monumental scale, routes and public spaces reorganize around a recognizable person without turning him into an anonymous landmark. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "narrative_rule": "arrival activates aftermath",
+      "relation": "THE CITY LEARNS HIS NAME",
+      "next_region": "muscle-myth",
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-11-29T16:54:05.971093+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -7810,7 +7832,7 @@
     "world.json": 20,
     "research/embodied-scale/README.md": 20,
     "archive/male-harem/README.md": 18,
-    "research/embodied-scale/colossal-escalation.json": 22,
+    "research/embodied-scale/colossal-escalation.json": 23,
     "projects.json": 9,
     "README.md": 10,
     "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md": 11,
@@ -7826,14 +7848,19 @@
     "worlds/athletic-commons/README.md": 13,
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 2
   },
-  "next_region": null,
-  "phase": 2,
+  "next_region": "muscle-myth",
+  "phase": 3,
   "active_region": "colossal-escalation",
-  "current_phase": "MEMORY",
-  "current_desire_state": "recognition",
-  "current_question": "Which detail remains from the prior state?",
-  "current_narrative_rule": "comparison can become differentiation",
-  "next_relation": null,
+  "current_phase": "ROUTE_OPEN",
+  "current_desire_state": "tension",
+  "current_question": "Which existing relation now becomes traversable?",
+  "current_narrative_rule": "arrival activates aftermath",
+  "next_relation": {
+    "title": "THE CITY LEARNS HIS NAME",
+    "text": "At monumental scale, routes and public spaces reorganize around a recognizable person without turning him into an anonymous landmark.",
+    "from": "colossal-escalation",
+    "to": "muscle-myth"
+  },
   "long_play": {
     "cycle": 252,
     "agent": "tyler",

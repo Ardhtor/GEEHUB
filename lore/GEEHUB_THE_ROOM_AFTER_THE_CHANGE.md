@@ -318,3 +318,7 @@ The game had become its own kind of intimacy: strength offered, strength answere
 ## Character correction: Chase, Joey, and Kirk
 
 Chase, Joey, and Kirk are the more bookish, nerdy men in the group. Their intelligence should show through what they read, notice, remember, research, and argue about—not through generic awkwardness or a loss of physical confidence. They can be deeply muscular, competitive, flirtatious, and physically capable while also being the ones who reach for a reference book, explain a mechanism, spot a pattern, or get absorbed in an obscure question. Chase belongs in this trio alongside Joey and Kirk; do not write him as merely the impulsive one. In scenes involving the responsive spheres, let these three approach the phenomenon with curiosity and analysis as well as play.
+
+## Character correction: Tyler and Andrew
+
+Tyler and Andrew are upper-class snobs and jocks. They are socially assured, competitive, physically confident, accustomed to privilege, and particular about standards, presentation, and status. Their snobbery should come through in assumptions, taste, manners, entitlement, and effortless comparisons—not as cartoon villainy. Their athleticism is genuine, and so is their capacity for loyalty, humour, and affection. Keep their voices distinct: do not make them interchangeable rich-boy caricatures. In group scenes, their polished confidence and competitive instincts should contrast with the bookish curiosity of Chase, Joey, and Kirk.

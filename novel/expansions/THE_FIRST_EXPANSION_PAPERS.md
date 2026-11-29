@@ -61,11 +61,11 @@ A second route is proposed: a wider turn, a level recovery platform, and an alte
 
 Training should improve capability without making participation compulsory. A man may train, observe, assist, or leave.
 
-## 5. Andrew — Challenges for the Country
+## 5. Andrew — Invitations to Explore
 
-**Purpose:** make exploration worth repeating.
+**Purpose:** make exploration pleasant to repeat and easy to share.
 
-Speed is one kind of challenge, not the whole contest. The country should offer tasks that reward attention, cooperation, memory, and judgment.
+Speed can be fun, but it is never expected. The country should offer gentle activities that reward attention, cooperation, memory, and curiosity.
 
 **The Quiet Carry:** two men move an object through a known route without speaking. They must agree on signals beforehand.
 
@@ -75,7 +75,7 @@ Speed is one kind of challenge, not the whole contest. The country should offer 
 
 **The Changed Landmark:** participants identify what has altered since their last visit, distinguishing a genuine change from a mistaken memory.
 
-The challenges should remain open to new rules. A result is worth keeping when it teaches the next group something.
+The activities can change whenever the men have a better idea. Joining is optional. A result is worth keeping when it gives the next group something useful or makes them smile.
 
 ## 6. Kirk — Notes from Within the Country
 

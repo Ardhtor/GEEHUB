@@ -6,7 +6,7 @@ This is the local navigation page for `artifacts/activity-events/`. The lists be
 
 ## Files
 
-### JSON (166)
+### JSON (167)
 
 - [`northgate-campus-00017.json`](./northgate-campus-00017.json)
 - [`northgate-campus-00018.json`](./northgate-campus-00018.json)
@@ -174,3 +174,5 @@ This is the local navigation page for `artifacts/activity-events/`. The lists be
 - [`world-pulse-000266.json`](./world-pulse-000266.json)
 - [`world-pulse-000267.json`](./world-pulse-000267.json)
 - [`world-pulse-000268.json`](./world-pulse-000268.json)
+
+- [`assistant-response-00001.json`](./assistant-response-00001.json) — the common-room response and its first spatial consequence.

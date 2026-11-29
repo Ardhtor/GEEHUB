@@ -98,3 +98,84 @@ You can write that it was tight. You can also write that we got it through.
 
 I did. Both are true.
 
+
+
+## The block list
+
+Kirk found out about the competition when his phone stopped behaving normally.
+
+Andrew had blocked him on Instagram. Luke had removed him from a private group. Tyler had restricted his stories. Joseph had unfollowed him, followed him again, and then blocked him with the solemnity of a man signing a treaty. Chase had changed the audience settings on three separate posts and was now pretending that this was not part of the same campaign.
+
+Kirk looked up from his phone.
+
+“Which one of you started this?”
+
+“Started what?” Andrew asked.
+
+“You've all made yourselves disappear.”
+
+“Not disappear,” Joseph said. “Become difficult to access.”
+
+“That's a very Tyler way to describe being blocked,” Luke said.
+
+Tyler didn't look up. “I chose a platform-specific boundary. It is not the same as blocking someone everywhere.”
+
+“You blocked me on the one you use most,” Kirk said.
+
+“For experimental consistency.”
+
+Andrew laughed. “He means he wants you to notice.”
+
+“I noticed,” Kirk said. “I also noticed that none of you has managed to stop watching whether I've noticed.”
+
+That landed. Joseph covered his mouth. Luke turned away, smiling. Chase wrote something down.
+
+Andrew stepped closer. “Maybe we wanted to see who you'd come looking for first.”
+
+“You could have asked me to spend time with you.”
+
+“We did,” Andrew said. “This is the advanced version.”
+
+“No,” Kirk said. “This is the childish version.”
+
+He said it without anger, which somehow made the judgment worse. He held out his phone. “I'm not going to chase five different block lists. If you want my attention, make something of it. Invite me somewhere. Tell me what you want to do together. Don't turn access into a punishment.”
+
+Tyler considered that. “So the competition changes.”
+
+“The competition was never the point,” Luke said.
+
+Andrew looked at him. “Easy for you to say. You didn't block him.”
+
+“I muted you,” Luke replied. “There's a difference.”
+
+Joseph burst out laughing. Even Kirk couldn't keep a straight face.
+
+Chase turned the notebook around. “I've got a new record. Five separate attempts to attract one man's attention by reducing his access to us. Result: he came into the room and told us to behave like adults.”
+
+“Leave out the last part,” Andrew said.
+
+“It's the most useful finding.”
+
+Kirk put his phone away. “Here's the actual challenge. Each of you gets to plan something with me. It has to be something you genuinely want to share, not a stunt designed to make the others jealous. I'll decide what I want to do, and nobody gets to punish me for the answer.”
+
+“Can we still compete?” Andrew asked.
+
+“You can compete by making good plans.”
+
+That restored the room's energy at once. Joseph began proposing a night out. Tyler wanted to arrange a training session with a clear start and finish. Luke suggested getting out of the building for a while. Andrew said he had something bigger in mind, but refused to explain it yet.
+
+Chase wrote the new terms at the top of the page:
+
+*No fake scarcity. No access games. Make an invitation worth accepting.*
+
+Kirk read it over his shoulder. “That's better.”
+
+Andrew was already reaching for his phone.
+
+“Don't unblock me just to send a dramatic message,” Kirk said.
+
+Andrew paused.
+
+“Fine,” he said. “I'll come and ask you in person.”
+
+And for the first time that evening, he did exactly that.

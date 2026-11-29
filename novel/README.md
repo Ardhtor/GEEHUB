@@ -4,6 +4,10 @@ This is the local navigation page for `novel/`. The lists below link to immediat
 
 **Up:** [parent directory](../README.md) · [repository root](../README.md) · [full directory map](../docs/REPOSITORY_NAVIGATION.md)
 
+## Novel manifest
+
+- [Novel Manifest](./MANIFEST.md) — manuscript-first source map, narrative authority, book boundaries, the distinct God/Big Daddy strands, and current reconciliation work. Read the novels as the primary record; supporting indexes follow them.
+
 ## Subdirectories
 
 - [`chapters/`](./chapters/README.md)
@@ -122,13 +126,13 @@ This is the local navigation page for `novel/`. The lists below link to immediat
 
 ## Current production priority
 
-- [Production Priority — Book II, then Book III](./PRODUCTION_PRIORITY.md) — active user-directed order: finish Book II before beginning Book III.
-- [Book II Completion Register](./BOOK_II_COMPLETION_REGISTER.md) — nine-chapter census, narrative word-count baseline, open threads, and completion gate.
+- [Production Priority](./PRODUCTION_PRIORITY.md) — current writing order and continuity obligations; subordinate to the manuscript-first Novel Manifest.
+- [Book II Completion Register](./BOOK_II_COMPLETION_REGISTER.md) — measured baseline for Chapters I–IX; Chapter X is present in the manuscript and remains to be incorporated into the census.
 - [Book II Chronology and Open Threads](./BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md) — nine-chapter event order, relationship continuity, geographic state, unresolved questions, and canonical revision order.
 
 ## Book III — The Many Open Ends
 
-- [The Many Open Ends — complete working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Book III source; current narrative reaches Section XLIV, “The Surveyor's Line.”
+- [The Many Open Ends — working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Book III source; current narrative reaches Section L, “God Daddy.”
 
 ## Book II — Kirk Expedition
 

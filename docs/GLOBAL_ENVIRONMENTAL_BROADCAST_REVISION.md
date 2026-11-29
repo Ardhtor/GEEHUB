@@ -60,6 +60,16 @@ The environmental broadcast carried by Seth and Nick remains intact. Alongside i
 
 The environmental broadcast carried by Seth and Nick remains intact. Alongside it, the AI participating in GEEHUB may speak from its own first-person point of view when the act of encountering and interpreting material is itself meaningful. The AI voice does not claim to stand physically in the landscape or to know private thoughts. It narrates its actual access to a source, the detail that becomes salient, the associations it can support, the limits it preserves, and the change the encounter makes to the next passage. This perspective must be grounded in the available record and should appear as lived narrative rather than generic explanation. See [AI Experience as Narrative](../novel/AI_EXPERIENCE_AS_NARRATIVE.md).
 
+## Governing gentleness
+
+The default emotional register across GEEHUB is exceptionally gentle. Write and design for warmth, patience, unforced affection, quiet humour, welcome, and room to breathe. Do not manufacture urgency, rivalry, pressure, embarrassment, or conflict to keep a scene moving. Let ordinary companionship carry scenes: sharing a meal, walking together, making something side by side, sitting quietly, noticing a friend's comfort, or offering help and accepting the answer.
+
+Strength is expressed with control and care. Physical scale should not imply threat. Touch and proximity follow the characters' choices and responses. Flirtation can be direct but never demanding. A refusal needs no penalty. A pause is not rejection. A character's attention is freely given, not won through persistence or performance.
+
+When conflict is necessary, keep it proportionate and specific. Avoid cruelty, intimidation, humiliation, coercive teasing, competitive escalation, and emotional brinkmanship. Allow misunderstandings to be repaired without forcing a dramatic reckoning. Do not make every tender moment explain itself. Let kindness remain ordinary and sustained.
+
+Apply this register to all existing and future worlds, chapters, character records, lore, maps, systems, interface copy, and production. This is a global tonal correction, not a requirement to erase established events or flatten distinct personalities. Revise old material in bounded passes; preserve canon while softening needless harshness and pressure.
+
 ## Low bar for ordinary men
 
 Apply [The Low Bar — Ordinary Men Belong](../lore/LOW_BAR_ORDINARY_MEN.md) throughout the entire hub. The men need not be exceptional in physique, status, ability, education, grooming, social fluency, ambition, or emotional polish to belong or matter. This applies to written scenes and visual outputs: allow ordinary proportions, varied bodies, unremarkable faces, imperfect clothing, fatigue, awkward posture, and men who are not performing for the camera. Do not make every man a model or a hero. Keep the extraordinary figures distinctive by allowing the rest of the world to remain genuinely ordinary. Consent, bodily autonomy, and safety-critical standards remain intact.

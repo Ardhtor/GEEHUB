@@ -67,3 +67,34 @@ Luke picked up the first plate again. “Let's find out.”
 They began the ordinary session. The room answered with footsteps, the low contact of metal against rubber, and the small adjustments people make when a shared space starts to work differently. Tyler kept the tablet nearby. Joseph left the photograph open. Chase stayed long enough to record the first passage of the training frame through the doorway. Andrew went ahead to clear the workshop threshold.
 
 The change had become more than a note. It had altered where the men could go, what they could carry, and what they could attempt together. The next revision would have to answer to that use.
+
+## What they wrote afterward
+
+**Luke**
+
+I thought the room was the problem. It wasn't exactly the room. It was the way we'd got used to moving around the things in it. You stop noticing a bad route when you've taken it a hundred times. Today I had to carry the plates through it, and I noticed. I want the next test to be something we actually do, not another walk-through for the record.
+
+**Tyler**
+
+The first measurement was useful because we kept it. The second was useful because we took it from the same points. The aisle is wider; the rack clearance is not. Those are two separate facts. I don't want us turning a successful furniture move into evidence that the whole room is solved. The frame test is next. We should measure the frame, the doorway, and the turn into the workshop before moving anything else.
+
+**Andrew**
+
+Luke was right about the route. Tyler was right about measuring it. Both things can be true, even if Tyler makes a ceremony out of saying so. The frame is going through that doorway. If it doesn't, we'll find out why and change what needs changing. I'm not interested in keeping a room arranged just because that's how it happened to be arranged yesterday.
+
+**Joseph**
+
+I took the photograph because I know how quickly a place loses its earlier shape. The chalk marks matter too. They let us compare without pretending we remember every inch. I like that the room has two arrangements now: the one we had, and the one we're trying. Neither should disappear from the record. A change is more interesting when you can see what it changed.
+
+**Chase**
+
+The session began after the layout test. The bench was moved, the table was turned, and the chair was relocated. Luke carried two plates through the aisle. Andrew carried the chair and later cleared the workshop threshold. Tyler repeated the measurements. Joseph preserved the previous positions in photographs and chalk. The frame passed through the doorway on the first attempt, but the turn at the workshop entrance was tight. That's the next constraint. No claim about expansion. No claim that the room is finished.
+
+**Andrew, added beneath Chase's entry**
+
+You can write that it was tight. You can also write that we got it through.
+
+**Chase**
+
+I did. Both are true.
+

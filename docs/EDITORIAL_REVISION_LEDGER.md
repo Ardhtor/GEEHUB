@@ -10,6 +10,8 @@ Updated:
 - `novel/EDITORIAL_DIRECTIVE.md` — removed paragraph-length and chapter-word-count targets.
 - `novel/chapters/CHAPTER_XCV_THE_UNTRANSLATED.md` — tightened repeated explanations and the ending.
 - `novel/chapters/CHAPTER_XCVI_THE_MAP_THAT_NEEDED_THREE_HANDS.md` — compressed repeated summaries while preserving the evidence and each man's contribution.
+- `novel/PUBLISHING_STANDARD.md` — removed chapter-length quotas and clarified selective environmental detail.
+- `novel/CHAPTER_EXPANSION_PROTOCOL.md` — removed long-form and word-count mandates.
 
 ## Remaining scope
 

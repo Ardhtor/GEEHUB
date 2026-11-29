@@ -442,3 +442,333 @@ He brought back a plate of food and set it between them.
 
 “Eat,” He said. “We can keep thinking after.”
 
+## IV. The Price of a New Currency
+
+In January 2002, God Daddy went to Italy.
+
+The euro had become money people could hold. For years it had existed as an accounting unit, a promise written into contracts and bank systems. Now the notes and coins were passing through shops, cafés, train stations, and the hands of people who had spent their lives counting lire.
+
+At a café in Milan, a man held two coins in his palm and turned them over.
+
+“Foreign money,” he said.
+
+“Not anymore,” his daughter replied.
+
+“Yesterday it was.”
+
+“Yesterday you were paying in lire.”
+
+“And today I am paying in euros. I have not changed.”
+
+His daughter laughed. God Daddy, waiting for coffee, smiled into His cup.
+
+The father noticed Him. “You are not Italian.”
+
+“No.”
+
+“American?”
+
+“Yes.”
+
+“Then you have no opinion.”
+
+“I have several. I thought I would wait until I was invited.”
+
+The daughter laughed again. The father looked at the coins.
+
+“You see? Already the Americans are waiting to tell us what to do.”
+
+God Daddy sat at the small table beside them. His dark coat strained a little across the width of His shoulders. The café was crowded, and the chairs had been designed for men who did not have His chest. He had folded Himself into the seat with good humour.
+
+“What do you think will happen?” the daughter asked.
+
+“To the euro?”
+
+“To Italy.”
+
+“That is a larger question.”
+
+“My father thinks the euro will make everything expensive.”
+
+“My father thinks everything is expensive,” she said.
+
+“He has experience,” the father replied.
+
+God Daddy placed the coins on the table. “A currency can make prices easier to compare. It cannot make the things being compared equally productive, equally well made, or equally affordable. People will notice the change in their daily purchases before they notice the larger economic effects.”
+
+“So we will get poorer?” the father asked.
+
+“Not because the coins have changed. But if prices rise faster than incomes, people will feel poorer. If businesses use the transition to round prices upward, customers will remember. If the new currency makes trade and investment easier, that may help other parts of the economy. Both things can happen.”
+
+The daughter studied Him. “You speak as if you have been waiting for this.”
+
+“I have been watching it.”
+
+“Do you think Europe will become one country?”
+
+“No. I think Europe is trying to become more capable of acting together without becoming one country. That is a difficult arrangement. It may be useful precisely because it leaves national differences in place, though those differences will also make agreement difficult.”
+
+The father pushed the coins across the table. “And Italy?”
+
+“Italy is not a small country waiting for Europe to rescue it.”
+
+The father looked up.
+
+“You have manufacturers, designers, engineers, banks, universities, ports, agricultural producers, and a cultural influence that reaches far beyond your population. You have regional strengths that other countries cannot easily reproduce. You also have public debt, a difficult gap between the north and south, uneven productivity, and a political system that can make long-term planning difficult.”
+
+“You have been reading,” the daughter said.
+
+“I try.”
+
+The father pocketed his coins. “You make us sound like a project.”
+
+“Every country is a project. The citizens are not.”
+
+They left together, the father still unconvinced and the daughter still amused. God Daddy finished His coffee and walked toward the station.
+
+The city was working. Delivery vans occupied the narrow spaces between parked cars. A woman carried fabric samples in a flat case. Two men argued beside a loading bay. A shopkeeper wrote the day's prices on a small board, paused, crossed out a figure, and wrote it again in euros.
+
+God Daddy had come to meet the owners of a manufacturing company outside the city. It made components for furniture and interiors, supplying larger firms while retaining a reputation for careful work. The company had grown through family relationships, specialist knowledge, and the ability to adapt a product without losing its quality. It was not a vast corporation. It employed people whose names the owners knew.
+
+The factory manager met Him at the entrance.
+
+“You are early,” she said.
+
+“I was nearby.”
+
+“You are always early.”
+
+“Not always.”
+
+She glanced at His watch. “You are early today.”
+
+Inside, the factory smelled of wood, oil, and warm machinery. Workers moved between benches and cutting equipment. A new computer-controlled machine stood beside an older tool that had been repaired so often its casing seemed to have become part of the company's history.
+
+The manager introduced Him to her brother, who handled sales, and to their production director. They showed Him the new machine, the order book, and the figures for the coming year.
+
+The sales director pointed to a chart. “We are losing some orders to larger suppliers. They can produce more cheaply.”
+
+“Can they produce this?” God Daddy asked.
+
+He picked up a finished component and examined the joint.
+
+“They can make something similar,” the director said.
+
+“Is it as good?”
+
+“No.”
+
+“Does the customer know?”
+
+“Sometimes.”
+
+“Then you have two problems. One is production cost. The other is that your customer cannot see the difference.”
+
+The manager crossed her arms. “We know that.”
+
+“I assumed you did.”
+
+“We cannot spend every meeting being told that we need a better story.”
+
+“Then don't tell a better story. Show the work.”
+
+He set the component on the table.
+
+“Which customers need the precision? Which need the finish? Which need the price? You're treating every order as if it were the same product. It isn't.”
+
+The production director looked at the machine. “We could separate the lines.”
+
+“Could you?”
+
+“Yes, but it would complicate scheduling.”
+
+“Would it reduce waste?”
+
+“Possibly.”
+
+“Then measure both.”
+
+The sales director shook his head. “This is not the problem we came to discuss. The problem is China.”
+
+The room went still for a moment.
+
+“China is one of the problems,” God Daddy said. “It is also a market, a supplier, and a country whose industrial capacity is expanding. You cannot answer that by pretending it is temporary.”
+
+“They can pay people less.”
+
+“In some places, yes. They can also invest in machinery, infrastructure, training, and logistics. Low wages are not the whole explanation for a competitive factory.”
+
+“So what do we do?”
+
+“Decide what you can make better, what you can make differently, and what you should stop making. Then decide which customers value those differences enough to pay for them.”
+
+The manager looked at her brother. “I've been saying this for two years.”
+
+“You've been saying we should abandon half our orders,” he replied.
+
+“I said we should stop losing money on them.”
+
+“You said it at Christmas.”
+
+“Because you brought the same figures to Christmas.”
+
+God Daddy watched them. Their argument was not a failure of affection. It was how the family had been managing a decision they had postponed.
+
+He pulled a chair closer to the table.
+
+“Show me the orders.”
+
+For the next two hours, they went through the figures. Some products were profitable only because the owners did not count the time spent correcting them. Some customers paid late. One line used expensive material to achieve a finish the buyer did not notice. Another line was difficult to produce but had almost no returns. The new machine could improve output, but only if the work was scheduled differently.
+
+At the end, the production director had written three columns on a sheet of paper: keep, redesign, discontinue.
+
+The manager looked at it.
+
+“I don't like the last column.”
+
+“You don't have to like it,” God Daddy said. “You have to know what belongs there.”
+
+“And the people who work on those products?”
+
+“They need to know what is happening before the decision is made for them. If you can retrain them or move them to another line, plan that. If you cannot, don't conceal the problem until the last possible day.”
+
+The brother tapped the paper. “You make this sound very clean.”
+
+“It isn't clean. That's why you should not pretend the numbers are the whole decision.”
+
+They went to lunch at a restaurant near the factory. The manager ordered for the table. Her brother complained about the wine. The production director asked God Daddy whether American companies were better at this sort of restructuring.
+
+“No,” He said.
+
+The man looked surprised.
+
+“Some are good. Some are careless. Some are large enough to hide their mistakes for years. Some are small enough to feel every one of them. The country doesn't determine whether a manager is competent.”
+
+“America has the advantage,” the brother said. “The dollar, the size of the market, the military.”
+
+“Yes. Those are advantages.”
+
+“And Italy?”
+
+“Different advantages.”
+
+“Not enough.”
+
+“Not always. But don't mistake a smaller market for a smaller contribution. Italy can influence the world through design, machinery, food, fashion, architecture, and specialized manufacturing. It can also lose ground if it treats reputation as a substitute for investment.”
+
+The manager lifted her glass. “That sounds like us.”
+
+“It sounds like every country that has been successful long enough to become comfortable.”
+
+After lunch, God Daddy took the train to Rome.
+
+The capital had a different rhythm. The streets carried the visible weight of centuries, but the offices were full of current disputes: budgets, coalition agreements, European commitments, regional demands, immigration, pensions, and the question of how much authority could be exercised from Rome without making the rest of the country feel ignored.
+
+Silvio Berlusconi had returned to the premiership the previous year. The government spoke of modernization and reform. Its supporters saw energy and business experience; its critics worried about conflicts of interest, media concentration, and the health of public institutions. Italy's politics had never been a simple contest between two stable camps. The new government had inherited a country with deep regional differences and a long argument over what the state should do.
+
+God Daddy met a group of economists and civil servants in a government building. They discussed the euro, public debt, productivity, the common market, and Italy's place in a changing Europe.
+
+One official said, “We are expected to behave as if we are all the same economy.”
+
+“You are expected to meet common obligations,” God Daddy replied. “That does not mean your regions have the same needs or that your industries have the same strengths.”
+
+“The markets will punish any sign of weakness.”
+
+“Markets respond to risk. They do not always understand the political cost of the decisions they reward.”
+
+An economist turned a page. “Italy has to improve productivity.”
+
+“Yes.”
+
+“And reduce debt.”
+
+“Yes.”
+
+“And modernize public administration.”
+
+“Yes.”
+
+The official smiled. “You agree with everything.”
+
+“I agree that those are real problems. I don't agree that listing them is a plan.”
+
+“What would you do?”
+
+“Start by separating the problems. A business that cannot invest because it is carrying debt has one problem. A region that lacks reliable transport has another. A school that does not prepare people for available work has another. A public office that takes months to issue a routine decision has another. You can put them under one heading called competitiveness, but that won't make them the same problem.”
+
+The economist leaned back. “And the south?”
+
+“The south is not a single condition. It contains cities, industries, universities, ports, farms, and people with different opportunities. If you describe an entire region as a problem, you will stop seeing the places where solutions are already working.”
+
+A civil servant said, “There are places where the state is not fully present.”
+
+“Then the state needs to become present in ways people can rely on. Roads that are maintained. Courts that function. Schools that open. Contracts that mean something. Public money that can be accounted for. People should not have to choose between a government that is distant and a local power that is personal.”
+
+The room quieted.
+
+“Do you think Italy is declining?” the economist asked.
+
+God Daddy looked through the window. A small car was trying to reverse into a space barely larger than itself. A man stood in the road directing it with broad, impatient gestures.
+
+“I think Italy is being asked to change while carrying a great deal of history. That is not the same as decline. But history can become an excuse. A country can be proud of what it has made and still fail to make what it needs next.”
+
+The economist closed his notebook.
+
+“And Europe?” he asked.
+
+“Europe has made a currency. It has not yet made all the institutions that currency requires. It has to learn how to share responsibility without pretending that every country has the same economy, the same electorate, or the same memory.”
+
+“Will it work?”
+
+“It will work in some ways, fail in others, and be revised by people who have not yet entered public life.”
+
+The meeting ended late. God Daddy walked out into the evening and took a longer route through the city. He passed a bookshop, a crowded bus stop, a family arguing over where to eat, and a man selling umbrellas beneath a clear sky. Rome did not look like a country in decline. It looked like a country that had never been only one thing.
+
+His phone rang. Tyler.
+
+“Where are you?”
+
+“Rome.”
+
+“Are you coming home?”
+
+“Tomorrow.”
+
+“Bring something.”
+
+“What?”
+
+“Something Italian.”
+
+“That's not very specific.”
+
+“Pasta.”
+
+“They have pasta here.”
+
+“Then bring the good kind.”
+
+God Daddy smiled. “I'll see what I can do.”
+
+“Andrew says the euro is going to ruin everything.”
+
+“Andrew says a lot of things.”
+
+“He says Italy is going broke.”
+
+“Tell Andrew to read the figures before he declares a country finished.”
+
+“He says he has.”
+
+“Then tell him to read them again.”
+
+Tyler laughed. “All right. See you tomorrow.”
+
+God Daddy put the phone away.
+
+Italy had not been replaced by Europe. The lire had disappeared from the cash register, but the country remained: its regions, arguments, workshops, institutions, old loyalties, new ambitions, and the people trying to make a living inside them. The euro might change the terms under which Italy traded with its neighbours. It could not decide what Italy would become.
+
+That would require work.
+
+And, as He had learned in the factory, work began with looking closely at what was actually there.
+

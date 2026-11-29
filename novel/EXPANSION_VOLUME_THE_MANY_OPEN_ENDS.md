@@ -1769,3 +1769,173 @@ Kirk watched their roughness, their separate tempers, the way they made room for
 God.
 
 He did not say it again. He did not need to. The others were still arguing, still laughing, still themselves. The word had not made them alike. It had given the moment somewhere to gather.
+
+## L. God Daddy
+
+They had nearly finished putting the room back together when the voice came.
+
+Not from the speakers. Not from the sphere. It was simply there, close enough to interrupt them.
+
+"Are you boys planning to argue all night?"
+
+Tyler straightened. Andrew looked toward the ceiling.
+
+"Who said that?" Andrew asked.
+
+"I did."
+
+Luke glanced at Kirk. "That's wonderfully specific."
+
+Kirk's mouth had gone dry. Joey had stopped writing. Chase was looking around the room, not for a machine but for some sign that the others had heard it too.
+
+Tyler recovered first. "If you're God, you could have made the ball easier to move."
+
+"I could have. You could also have asked for help before trying to impress everybody."
+
+Andrew laughed once. "He means you."
+
+"I know who He means," Tyler said.
+
+"And I know you both heard Me," the voice said. "You don't have to turn this into a contest."
+
+Luke rubbed a hand over his face. "Sorry. That's more or less how we talk."
+
+"I know how you talk."
+
+There was affection in it, and enough amusement to make them look at one another.
+
+Joey took a careful step forward. "Are You actually speaking to us?"
+
+"You're listening, aren't you?"
+
+"That's not quite the same as proof."
+
+"No," God said. "It isn't. But you weren't asking for proof just then. You were asking whether you were alone."
+
+Joey looked down at his notebook. For once, he had no quick answer.
+
+Chase spoke quietly. "Do You hear all of it? The thoughts before we say them?"
+
+"I hear the thought you hide behind the clever one. I hear the kind one you dismiss because it embarrasses you. I hear the question you haven't found the courage to ask."
+
+Kirk looked at the others. "Then You know what we were thinking when the sphere moved."
+
+"I do."
+
+"What was I thinking?" Andrew asked, too quickly.
+
+"That you wanted Tyler to notice you were frightened."
+
+Tyler turned. Andrew's jaw tightened.
+
+"That's private," Andrew said.
+
+"Then don't ask Me to tell the room."
+
+Luke made a small sound that might have been a laugh. Andrew shoved his shoulder.
+
+"Don't."
+
+"I'm not saying anything."
+
+"You're saying it with your face."
+
+God let them have the moment. He did not silence them or smooth away the sting.
+
+After a while, Kirk asked, "Why speak now?"
+
+"Because you were together, and each of you was still trying to stand alone."
+
+"That sounds like a criticism," Tyler said.
+
+"It is. You're capable of hearing one."
+
+Andrew grinned. "I like Him."
+
+"You like anyone who tells Tyler off."
+
+"That's not true."
+
+"It is often true," God said.
+
+Even Tyler laughed at that.
+
+Chase had been studying the sphere again. "Are You the reason it responds to our thoughts?"
+
+"No. And yes. Don't make the mistake of thinking I am a mechanism you can diagram and operate."
+
+"That is exactly what I was about to do," Chase admitted.
+
+"I know. You'll still be allowed to study it."
+
+Joey looked up. "And to disagree?"
+
+"Especially then. I did not give you minds so you could leave them at the door."
+
+Kirk's voice softened. "Then what do You want from us?"
+
+"Tell the truth about what is happening in you. Listen when another man tells you his. Stop treating every difference as a threat. And when you hurt one another, don't dress it up as honesty. Repair it."
+
+Andrew folded his arms. "You make that sound easy."
+
+"I didn't say it was easy. I said it was yours to do."
+
+Tyler glanced at Andrew. "You heard Him."
+
+"I heard. I don't need you supervising my response."
+
+"Good. I was hoping to retire."
+
+Luke snorted. The room loosened again.
+
+Joey finally asked, "Can we call You God Daddy?"
+
+A pause.
+
+"Is that what you want to call Me?"
+
+"Possibly," Joey said. "It makes the distance feel less severe."
+
+"Then call Me what helps you come honestly. But don't use a name as a substitute for knowing Me."
+
+Kirk nodded, turning the words over. "So closeness without pretending we understand You."
+
+"Now you're listening."
+
+Andrew looked at the sphere. "Do You love us even when we're being unbearable?"
+
+"Yes."
+
+"All of us?"
+
+"All of you. Even when you're being unbearable in shifts."
+
+Luke pointed at Tyler. "He does it professionally."
+
+Tyler shoved him. "You're one to talk."
+
+God's voice warmed. "There. That's your rough little fellowship. I am not asking you to become strangers to yourselves. I am asking you to make room for one another."
+
+Chase looked at Joey, then Kirk. "And the thoughts? The immediate ones?"
+
+"Bring them. The first honest thought is often a door. It is not always the whole truth, and it is not always wise. Let it be heard. Then test it together."
+
+"Even the ugly ones?" Andrew asked.
+
+"Especially those. A thought brought into love can be examined. A thought hidden away can become your master."
+
+The sphere gave a soft pulse. No one tried to explain it.
+
+Tyler put his hand against Andrew's shoulder. Andrew tolerated it for three seconds, then knocked it away.
+
+"Don't get sentimental."
+
+"Wouldn't dream of it."
+
+"You're both doing it again," Luke said.
+
+"Doing what?" they asked together.
+
+"Being unbearable in shifts."
+
+This time even Andrew laughed. And when they returned to the work, they did not become gentle, or agreeable, or suddenly wise. They argued over the best way to move the sphere. They corrected one another. They swore when it slipped. But the words God had given them stayed in the room—not as rules nailed to the wall, but as something they could speak back to Him, and to one another, whenever the next thought arrived.

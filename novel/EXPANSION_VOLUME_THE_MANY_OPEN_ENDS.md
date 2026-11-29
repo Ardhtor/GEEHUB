@@ -2098,6 +2098,34 @@ Tyler pointed at the sphere. “You said You could move it.”
 
 God stepped beside him and set both hands against the teal surface. “Together?”
 
+God reached to the worktable and picked up a slim tablet. The sight of it, held easily in His enormous hand, made Joey grin.
+
+“You have a tablet?”
+
+“I do.” God woke the screen with His thumb. A plan of the room appeared, overlaid with the sphere's position, the floor's load limits, and the route they had been testing. “I have been keeping track of your measurements.”
+
+Kirk leaned over the display. “You made a model?”
+
+“I made a few. This one is yours.”
+
+Tyler pointed at a line. “That angle's wrong.”
+
+“Show Me.”
+
+Tyler took the tablet, pinched the diagram larger, and corrected the route. God watched without taking it back. “Better.”
+
+“You're just going to let me edit it?”
+
+“It's your work.”
+
+Andrew looked at the tablet. “Can it record the next attempt?”
+
+“It can record the attempt, the readings, and your notes. It cannot tell you what the result means.”
+
+“Good,” said Kirk. “We can argue about that ourselves.”
+
+God smiled. “I was counting on it.”
+
 Tyler looked at the others. “Together.”
 
 They took their places. God pushed when they pushed, adjusted when they adjusted, and let the sphere's weight travel through the group. He did not take over. He did not make the work effortless. When Andrew called the count too early, God stopped with the rest of them.

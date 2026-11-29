@@ -179,3 +179,138 @@ Andrew paused.
 “Fine,” he said. “I'll come and ask you in person.”
 
 And for the first time that evening, he did exactly that.
+
+
+## Giant ball play
+
+The first sphere was the size of a compact car.
+
+The second was bigger.
+
+“That's not a ball,” Luke said, standing with his hands on his hips. “That's a municipal project.”
+
+Tyler gave it a shove. The enormous teal sphere rolled six inches, stopped, and seemed to consider him.
+
+“It's judging you,” Andrew said.
+
+“It's got no face.”
+
+“Still.”
+
+Joseph approached and put both palms against its smooth surface. It gave slightly beneath his hands, like a muscle responding to pressure. A low hum passed through the floor.
+
+“Oh, that's interesting,” he said.
+
+“Don't say that,” Chase warned. “Every time you say that, something gets bigger.”
+
+The sphere pulsed.
+
+It grew.
+
+Luke stepped backward. “There it is.”
+
+Within seconds, the ball was taller than Joseph, then taller than all of them. Its surface caught the studio lights in broad teal reflections. Joseph kept his hands against it, laughing as the expanding curve gently pushed him backward.
+
+“Somebody help me.”
+
+Tyler planted his shoulder against the other side. Andrew joined him. Chase took up position behind Luke, who immediately objected.
+
+“Why am I the foundation?”
+
+“Because you're standing there.”
+
+“That's not a qualification.”
+
+Together they pushed. The sphere rolled across the studio, gathering speed. The men scattered, then regrouped, each trying to claim some authority over its direction. Tyler threw himself against it with a theatrical grunt. Andrew found a better angle and redirected it. Joseph ran around the edge and caught it before it reached the glass doors.
+
+“Teamwork,” he announced.
+
+“Your team was three men shouting and one man nearly getting flattened,” Luke replied.
+
+“Effective teamwork.”
+
+The sphere stopped in the centre of the room. A second, smaller one emerged from its surface, followed by a third. They rolled out like an extravagant collection of planets.
+
+Chase looked at them. “Are we supposed to play with all of these?”
+
+A panel illuminated on the wall:
+
+**GIANT BALL — OPEN PLAY**
+
+Underneath it, a smaller line appeared:
+
+**Strength is not the same as control.**
+
+Tyler read it aloud. “That's directed at Andrew.”
+
+“It's directed at you,” Andrew said.
+
+“I'm the strongest one here.”
+
+“Then demonstrate.”
+
+Tyler grinned and wrapped both arms around the nearest sphere. He lifted. The ball rose, slowly at first, then with surprising ease. His expression changed from confidence to delighted disbelief.
+
+“Oh, come on.”
+
+The sphere floated above his head.
+
+Joseph stared. “You look like you're presenting the moon.”
+
+“Take a picture.”
+
+“You look like you're about to be elected mayor of it.”
+
+The others laughed. Tyler held the pose, then carefully lowered the sphere. It settled against his chest with a soft, resonant thump. For a moment he stood there with his arms around it, pleased with himself and making no attempt to hide it.
+
+The next challenge was balance. Then rolling races. Then a contest to see who could hold the largest sphere steady while the others tried to move it. The rules became increasingly improvised, and the alliances changed whenever somebody discovered a new advantage.
+
+At one point, Luke and Chase ended up on opposite sides of the largest ball, each pushing with all his strength. Neither moved it. They looked at one another over the curve.
+
+“Truce?” Luke asked.
+
+“Temporary.”
+
+They pushed together. The ball rolled immediately, carrying them both forward in an undignified shuffle.
+
+“That's teamwork,” Chase said.
+
+“Don't tell anyone.”
+
+The game grew more physical as the men learned the spheres' strange responses. A firm push made one accelerate; a steady palm could slow another. Leaning into a sphere together sent a warm vibration through its surface. The balls seemed to register not just force but the different ways the men approached them: Tyler's directness, Andrew's competitive bursts, Luke's patient leverage, Joseph's curiosity, Chase's careful timing.
+
+The largest sphere rolled close enough that Joseph had to brace himself against it. Andrew caught his waist before he lost his footing. They stayed there a moment, laughing, hands still in place.
+
+“Got you,” Andrew said.
+
+“I noticed.”
+
+“Want me to let go?”
+
+Joseph looked at him. “Not particularly.”
+
+Andrew's grin softened. He kept his hold until Joseph was steady, then gave the sphere a push and sent it rolling back into the game.
+
+By evening, the studio was full of enormous spheres, exhausted men, and arguments about who had actually won. Nobody could agree. Joseph claimed the game had been about coordination. Tyler claimed it had been about strength. Andrew said both were wrong and proposed a rematch with proper scoring.
+
+The largest sphere gave one final, gentle pulse.
+
+A new message appeared:
+
+**NEXT STAGE: PLAY TOGETHER.**
+
+Luke looked around at the others.
+
+“I'm beginning to think this thing knows us.”
+
+“Then it knows we're not leaving,” Joseph said.
+
+“Speak for yourself,” Chase replied, already walking toward the largest ball. “I want to know what happens if five people push at once.”
+
+Tyler rolled his shoulders. Andrew took his place opposite Luke. Joseph put his palms on the sphere, and Chase counted them in.
+
+They pushed together.
+
+The sphere moved, the floor hummed, and the room opened around them. No one was keeping score now. They were learning how to move as a group, how much force to give, when to yield, when to catch someone, and when to let the enormous thing carry them a little farther than they had intended.
+
+The game had become its own kind of intimacy: strength offered, strength answered, laughter shared at close quarters. The men were playing with the spheres, but they were also learning how to play with one another.

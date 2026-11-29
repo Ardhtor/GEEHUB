@@ -3101,3 +3101,11 @@ NICK: The world crosses the route from COLOSSAL ESCALATION into MUSCLE MYTH. The
 SETH: Pantheon, symbols, artifacts, transformation, mass, charisma. Relation carried forward: THE CITY LEARNS HIS NAME.
 
 Rule: meaningful change becomes an outward-facing signal
+
+### Pulse 400 — ATMOSPHERE / MUSCLE MYTH / 2026-11-29T16:56:12.419500+00:00
+
+SETH: Amber light collects along the carved shoulder of a figure in the recessed arch. Resin-dark beams reflect a dull shine where generations of hands have passed.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Rule: approach extends geography

@@ -1,6 +1,25 @@
 {
-  "cycle": 230,
+  "cycle": 231,
   "events": [
+    {
+      "id": "northgate-campus-00231",
+      "cycle": 231,
+      "world_pulse": 400,
+      "at": "2026-11-29T16:56:12.515876+00:00",
+      "region": "northgate-university",
+      "title": "THE CLUBS AND SOCIETIES FAIR",
+      "kind": "community",
+      "participants": [
+        "Dan Roman",
+        "Elliot Ward",
+        "Noah Bell"
+      ],
+      "description": "Tables appear beneath the arcade: architecture, music, rowing, film, natural history, computing and the old debating society. New students drift between them while returning members explain what they actually do, rather than reciting polished pitches.",
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-11-29T16:56:12.515876+00:00",
+      "inscription": "same-event",
+      "inscription_source": "northgate-campus-engine"
+    },
     {
       "id": "northgate-campus-00230",
       "cycle": 230,
@@ -4360,28 +4379,28 @@
     }
   ],
   "attendance": {
-    "Dan Roman": 176,
+    "Dan Roman": 177,
     "Marek Ionescu": 124,
-    "Elliot Ward": 141,
-    "Noah Bell": 142,
+    "Elliot Ward": 142,
+    "Noah Bell": 143,
     "Adrian Varga": 142
   },
   "last_event": {
-    "id": "northgate-campus-00230",
-    "cycle": 230,
-    "world_pulse": 399,
-    "at": "2026-11-29T16:54:18.227202+00:00",
-    "region": "northgate-library",
-    "title": "THE FILM ARCHIVE CLUB",
-    "kind": "film",
+    "id": "northgate-campus-00231",
+    "cycle": 231,
+    "world_pulse": 400,
+    "at": "2026-11-29T16:56:12.515876+00:00",
+    "region": "northgate-university",
+    "title": "THE CLUBS AND SOCIETIES FAIR",
+    "kind": "community",
     "participants": [
+      "Dan Roman",
       "Elliot Ward",
-      "Marek Ionescu",
-      "Adrian Varga"
+      "Noah Bell"
     ],
-    "description": "The media room screens a short sequence from the university archive. The group pauses on a camera move, rewinds it, and talks about light, scale and continuity. One student makes a note to try the same movement in the campus workshop.",
+    "description": "Tables appear beneath the arcade: architecture, music, rowing, film, natural history, computing and the old debating society. New students drift between them while returning members explain what they actually do, rather than reciting polished pitches.",
     "status": "OCCURRED_AND_INSCRIBED",
-    "occurred_at": "2026-11-29T16:54:18.227202+00:00",
+    "occurred_at": "2026-11-29T16:56:12.515876+00:00",
     "inscription": "same-event",
     "inscription_source": "northgate-campus-engine"
   },

@@ -1,6 +1,25 @@
 {
-  "cycle": 227,
+  "cycle": 228,
   "events": [
+    {
+      "id": "northgate-campus-00228",
+      "cycle": 228,
+      "world_pulse": 397,
+      "at": "2026-11-29T16:53:08.973995+00:00",
+      "region": "founders-dormitory",
+      "title": "THE COURTYARD AFTER RAIN",
+      "kind": "social",
+      "participants": [
+        "Marek Ionescu",
+        "Noah Bell",
+        "Adrian Varga"
+      ],
+      "description": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-11-29T16:53:08.973995+00:00",
+      "inscription": "same-event",
+      "inscription_source": "northgate-campus-engine"
+    },
     {
       "id": "northgate-campus-00227",
       "cycle": 227,
@@ -4304,27 +4323,27 @@
   ],
   "attendance": {
     "Dan Roman": 175,
-    "Marek Ionescu": 122,
+    "Marek Ionescu": 123,
     "Elliot Ward": 140,
-    "Noah Bell": 140,
-    "Adrian Varga": 139
+    "Noah Bell": 141,
+    "Adrian Varga": 140
   },
   "last_event": {
-    "id": "northgate-campus-00227",
-    "cycle": 227,
-    "world_pulse": 396,
-    "at": "2026-11-29T16:52:58.175320+00:00",
-    "region": "northgate-university",
-    "title": "THE MUSIC SOCIETY REHEARSAL",
-    "kind": "music",
+    "id": "northgate-campus-00228",
+    "cycle": 228,
+    "world_pulse": 397,
+    "at": "2026-11-29T16:53:08.973995+00:00",
+    "region": "founders-dormitory",
+    "title": "THE COURTYARD AFTER RAIN",
+    "kind": "social",
     "participants": [
-      "Adrian Varga",
-      "Elliot Ward",
-      "Dan Roman"
+      "Marek Ionescu",
+      "Noah Bell",
+      "Adrian Varga"
     ],
-    "description": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
+    "description": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
     "status": "OCCURRED_AND_INSCRIBED",
-    "occurred_at": "2026-11-29T16:52:58.175320+00:00",
+    "occurred_at": "2026-11-29T16:53:08.973995+00:00",
     "inscription": "same-event",
     "inscription_source": "northgate-campus-engine"
   },

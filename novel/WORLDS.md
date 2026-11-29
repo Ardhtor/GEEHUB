@@ -559,3 +559,11 @@ SETH: The view retreats from doorway to building while the man's face remains re
 NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
 
 Source retained: research/embodied-scale/colossal-escalation.json. Pressure 1.00; memory 1.00.
+
+## COLOSSAL ESCALATION / pulse 397 / MEMORY
+
+NICK: A detail returns in COLOSSAL ESCALATION: Cloud moves behind the upper floors while he turns with the same unhurried gesture. The building measures the new state; the old room remains legible inside the view.
+
+SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was research/embodied-scale/colossal-escalation.json.
+
+Source retained: research/embodied-scale/colossal-escalation.json. Pressure 1.00; memory 1.00.

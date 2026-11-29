@@ -8,7 +8,7 @@ He found a fresh track near a run of stones and followed it uphill. A rabbit bro
 
 The hunt had taken him farther along the shelf than he intended. He was checking the ground on his way back when the air changed.
 
-The air changed. Not colder. Not warmer. It seemed to become very clear, as if the whole country had been washed and set out to dry. The stones held their edges. A line of grass moved across the slope in a single, unbroken wave. Far below, the covered walk caught the sun.
+It was not colder or warmer. The country seemed to become very clear, as if the whole country had been washed and set out to dry. The stones held their edges. A line of grass moved across the slope in a single, unbroken wave. Far below, the covered walk caught the sun.
 
 Then Chase saw it.
 

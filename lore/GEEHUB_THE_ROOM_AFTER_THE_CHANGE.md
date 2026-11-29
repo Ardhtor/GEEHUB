@@ -314,3 +314,7 @@ They pushed together.
 The sphere moved, the floor hummed, and the room opened around them. No one was keeping score now. They were learning how to move as a group, how much force to give, when to yield, when to catch someone, and when to let the enormous thing carry them a little farther than they had intended.
 
 The game had become its own kind of intimacy: strength offered, strength answered, laughter shared at close quarters. The men were playing with the spheres, but they were also learning how to play with one another.
+
+## Character correction: Chase, Joey, and Kirk
+
+Chase, Joey, and Kirk are the more bookish, nerdy men in the group. Their intelligence should show through what they read, notice, remember, research, and argue about—not through generic awkwardness or a loss of physical confidence. They can be deeply muscular, competitive, flirtatious, and physically capable while also being the ones who reach for a reference book, explain a mechanism, spot a pattern, or get absorbed in an obscure question. Chase belongs in this trio alongside Joey and Kirk; do not write him as merely the impulsive one. In scenes involving the responsive spheres, let these three approach the phenomenon with curiosity and analysis as well as play.

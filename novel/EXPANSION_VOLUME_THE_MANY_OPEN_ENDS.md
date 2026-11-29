@@ -1603,3 +1603,169 @@ I understood then that euphoria did not always feel like being carried out of or
 In the morning he would probably complain about the pillow. I would tell him he had taken most of it. He would deny this with complete confidence. We would get up, find coffee, and discover what the day had in store.
 
 I was already looking forward to it.
+
+## XLIX. The First Thought
+
+The sphere had grown until it occupied most of the gym. It rested against the padded wall, teal and glossy, while a smaller sphere rolled in lazy circles around its base.
+
+Tyler stood with his hands on his hips. His shirt was expensive, his trainers spotless, and his expression suggested the room had personally failed to meet his standards.
+
+"Who ordered the planet?"
+
+"Nobody ordered it," Chase said. He was crouched beside the smaller sphere, studying the faint rings that appeared whenever it changed direction. "It seems to be responding."
+
+"To what?"
+
+"Pressure. Sound. Possibly proximity."
+
+Andrew gave the sphere a shove with his shoulder. It moved just enough to make him stumble. Tyler caught his arm, then immediately let go.
+
+"Don't make a habit of needing me," Tyler said.
+
+"Don't make a habit of being available," Andrew replied.
+
+Luke laughed. "You two flirt like men negotiating a property purchase."
+
+Joey had a notebook open on the floor. Kirk was beside him, turning a small instrument over in his hands.
+
+"There's a repeating interval," Joey said. "Every time it expands, the smaller one changes direction."
+
+"Resonance?" Kirk asked.
+
+"Maybe. Or a shared field. I want another reading."
+
+Tyler looked down at them. "You brought a notebook to a ball game?"
+
+Joey glanced up. "You brought loafers to a gym."
+
+"They're Italian."
+
+"They're impractical."
+
+"They're beautifully made."
+
+"So is a violin. You don't wear one."
+
+Andrew barked a laugh. Tyler gave him a flat look, then stepped toward the sphere as if the argument had been settled by his superior posture.
+
+The sphere pulsed.
+
+All five felt it. The pressure arrived before the movement: a deep, bodily awareness of size, as though the room had briefly become too small to contain the thought of the thing. Tyler braced his feet. Andrew put a hand against the wall. Luke swore. Chase reached out instinctively, and Joey caught his wrist.
+
+"Wait."
+
+Chase looked at him. "I was only—"
+
+"I know. Give it a second."
+
+Kirk had gone still. He was listening with the concentration he brought to a difficult passage in a book.
+
+"What?" Luke asked.
+
+"I don't know yet."
+
+"Useful."
+
+"Give me a moment."
+
+The sphere grew another foot. Its curve pressed toward them, but none stepped away. The sensation of expansion moved through their bodies again, not as a command but as a common event. Each man had his own thought. Tyler thought of control. Andrew thought of the absurdity of being impressed. Luke thought they would have to explain the dent in the wall. Chase wondered whether the sphere could register intention before action. Joey thought of the old theological argument that attention might be a form of participation. Kirk, without quite knowing why, thought: God.
+
+He said it aloud.
+
+Nobody laughed.
+
+Tyler turned. "What?"
+
+"God," Kirk repeated. "I don't mean the sphere is God. I mean—look at us. Five separate minds, all trying to get hold of the same moment."
+
+"Six," Luke said. "You forgot yourself."
+
+"Five of us trying to understand it," Joey said. "Luke's trying to stop it wrecking the room."
+
+"Someone has to."
+
+Chase sat back on his heels. "Maybe the point isn't that we're having the same thought. We're not. We're noticing the same thing, and bringing what we notice into the room."
+
+Andrew folded his arms. "That sounds suspiciously like a seminar."
+
+"It would be a short one," Chase said. "You'd interrupt."
+
+"I'd improve it."
+
+Tyler leaned against the wall. "So what, we all think about God and the ball gets bigger?"
+
+"No," Joey said. "That would be a very poor experiment."
+
+"Thank you."
+
+Kirk closed his hand around the instrument. "Maybe God is the name for the fact that none of us has to own the moment. We can each arrive with what's actually in our heads. We don't have to pretend we've reached the same conclusion."
+
+Andrew considered that. "I can work with that."
+
+Tyler looked at him. "You can?"
+
+"I can work with not pretending. I do it all the time."
+
+"That's not what you do all the time."
+
+"Careful. You're about to become the example."
+
+Luke stepped between them, not to stop a fight so much as to keep them from turning every discovery into one. "Can we have one minute without trying to win?"
+
+"You're asking the wrong group," Tyler said.
+
+"Then try to surprise me."
+
+The sphere gave a low hum. The smaller one rolled to Joey's knee and stopped there. He placed his palm on it. Its surface warmed beneath his hand.
+
+He did not announce a theory. He simply said, "I'm glad we're here."
+
+Chase nodded. Kirk looked at him. Andrew's expression softened for half a second before he covered it with a scoff.
+
+"Don't get sentimental. We still have to move the bloody thing."
+
+Tyler pushed away from the wall. "Together, then."
+
+"That sounded painful," Luke said.
+
+"Don't get used to it."
+
+They took their places around the sphere. Tyler and Andrew chose the strongest positions, each pretending the other had taken the worse one. Chase and Joey watched its rhythm. Kirk counted the pulses under his breath. Luke stood where he could keep the ball from crushing the equipment.
+
+"On three," Kirk said.
+
+"Why are you counting?" Andrew asked.
+
+"Because you won't."
+
+"One," Kirk said.
+
+Tyler began pushing.
+
+"That was one," Chase said. "He said three."
+
+"Then count faster."
+
+They laughed, lost the rhythm, and started again. This time they moved together. The sphere rolled away from the wall, slow and immense, carrying their hands with it. No one was in charge for more than a second. Each adjusted to the others; each felt the pressure change and answered it. The ball crossed the room and settled beneath the high windows.
+
+For a moment, the men stood around it, breathing hard.
+
+Tyler's hair had fallen out of place. Andrew had a streak of dust on his shirt. Joey was already writing down the sequence. Chase leaned over his shoulder, correcting a number. Kirk watched the others with a small, private smile.
+
+"Don't write that we succeeded," Andrew said. "We haven't tested repeatability."
+
+Joey looked up. "I was writing that you pushed too early."
+
+"That's a hostile interpretation."
+
+"It's a measurement."
+
+Luke clapped Andrew on the shoulder. "Welcome to science."
+
+Andrew shoved him away, laughing. Tyler caught Luke's other shoulder and gave him a rough shake. Luke retaliated. In seconds they were jostling one another around the sphere, all elbows and mock complaints, while Chase tried to protect the notebook and Joey told them they were ruining the data.
+
+Kirk watched their roughness, their separate tempers, the way they made room for one another without becoming gentle in any obvious sense. The thought returned, not as an answer but as an opening.
+
+God.
+
+He did not say it again. He did not need to. The others were still arguing, still laughing, still themselves. The word had not made them alike. It had given the moment somewhere to gather.

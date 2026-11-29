@@ -2,6 +2,48 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-sound-00252",
+      "type": "SOUND",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00252.json",
+      "route": {
+        "from": "muscle-myth",
+        "to": "colossal-escalation",
+        "relation": "THE CITY LEARNS HIS NAME"
+      },
+      "target": "sound",
+      "output": "inherited world sound state",
+      "created": "2026-11-29T13:06:04.042Z"
+    },
+    {
+      "id": "scheduled-video-00252",
+      "type": "VIDEO",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00252.json",
+      "route": {
+        "from": "muscle-myth",
+        "to": "colossal-escalation",
+        "relation": "THE CITY LEARNS HIS NAME"
+      },
+      "target": "video",
+      "output": "inherited world video state",
+      "created": "2026-11-29T13:06:04.042Z"
+    },
+    {
+      "id": "scheduled-space-00252",
+      "type": "SPACE",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00252.json",
+      "route": {
+        "from": "muscle-myth",
+        "to": "colossal-escalation",
+        "relation": "THE CITY LEARNS HIS NAME"
+      },
+      "target": "spatial-perception",
+      "output": "inherited world space state",
+      "created": "2026-11-29T13:06:04.042Z"
+    },
+    {
       "id": "scheduled-sound-00251",
       "type": "SOUND",
       "status": "QUEUED",
@@ -4158,48 +4200,6 @@
       "target": "spatial-perception",
       "output": "inherited world space state",
       "created": "2026-11-03T11:57:35.768Z"
-    },
-    {
-      "id": "scheduled-sound-00152",
-      "type": "SOUND",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00152.json",
-      "route": {
-        "from": "complex",
-        "to": "beefythiq",
-        "relation": "MASS BECOMES WEATHER"
-      },
-      "target": "sound",
-      "output": "inherited world sound state",
-      "created": "2026-11-03T04:04:22.478Z"
-    },
-    {
-      "id": "scheduled-video-00152",
-      "type": "VIDEO",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00152.json",
-      "route": {
-        "from": "complex",
-        "to": "beefythiq",
-        "relation": "MASS BECOMES WEATHER"
-      },
-      "target": "video",
-      "output": "inherited world video state",
-      "created": "2026-11-03T04:04:22.478Z"
-    },
-    {
-      "id": "scheduled-space-00152",
-      "type": "SPACE",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00152.json",
-      "route": {
-        "from": "complex",
-        "to": "beefythiq",
-        "relation": "MASS BECOMES WEATHER"
-      },
-      "target": "spatial-perception",
-      "output": "inherited world space state",
-      "created": "2026-11-03T04:04:22.478Z"
     }
   ]
 }

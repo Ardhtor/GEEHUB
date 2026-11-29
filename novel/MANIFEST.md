@@ -47,7 +47,7 @@ Their domestic scale is essential. Meals, drives, jokes, work, arguments, rest, 
 
 - Source manuscript: [The Many Open Ends](EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md).
 - This is the user-confirmed numbered Book III source.
-- Its narrative now runs through Section LII, “The Number on the Screen.” Section LI, “A Man in the Room,” establishes God’s embodied presence; Section LII develops His ordinary participation in the men’s work and communications. God appears physically as a white American man; the older Section XXXVII continuation instruction and older index endpoints at XXXVII and XLIV are stale.
+- Its narrative now runs through Section LIII, “The Morning Meeting.” Section LII, “The Number on the Screen,” develops His shared work and communications; Section LIII establishes His active business and operational leadership. Section LI, “A Man in the Room,” establishes God’s embodied presence; Section LII develops His ordinary participation in the men’s work and communications. God appears physically as a white American man; the older Section XXXVII continuation instruction and older index endpoints at XXXVII and XLIV are stale.
 - The Expansion Atlas and People volume are supporting records, not substitute manuscripts.
 
 ## God and the voices

@@ -4,11 +4,11 @@ GEEHUB is a continuous environmental broadcast carried by Seth Feroce and Nick M
 
 ## Paragraphs and line breaks
 
-Default to longer, fully developed paragraphs across GEEHUB. A paragraph should hold a continuous stretch of thought or experience, allowing observation, action, physical detail, memory, and consequence to develop together. Prefer several connected sentences over a sequence of short standalone lines. Start a new paragraph when attention, place, subject, or the direction of thought genuinely changes, and let the transition carry useful environmental or contextual information. Do not manufacture breaks for emphasis or rhythm. This applies to narrative, lore, research commentary, production notes, descriptions, and explanatory prose; retain compact labels, lists, code, tables, and machine-readable structures where they are functionally necessary.
+Write tightly. Use the fewest words that preserve the scene, evidence, character, and consequence. Prefer direct verbs and concrete nouns. Cut repeated observations, duplicate explanations, throat-clearing, inflated transitions, ornamental adjectives, and sentences that explain an image after it has already landed.
 
-Every paragraph break, line break, and scene transition should introduce or deepen non-plot information: geography, architecture, weather, light, color, spatial depth, surfaces, ambient sound, temperature, distance, machinery, atmosphere, or the physical presence of people within a place.
+Vary paragraph length to match the movement. Use a short paragraph when the beat is short; use a longer one when action, dialogue, and consequence genuinely belong together. Do not stretch a scene to satisfy a paragraph or word-count rule. Do not fragment prose for artificial drama.
 
-Line breaks are environmental descriptors, not plot beats. Action can occur within a paragraph, but the reader's movement through the prose is carried by the changing world. Environmental description is the medium of the narration, not decoration around it.
+Environmental detail stays, but earns its place: it should establish location, scale, mood, physical contact, or continuity. Keep labels, lists, code, tables, citations, and machine-readable structures functional and compact.
 
 ## Broadcast delivery
 
@@ -47,13 +47,11 @@ Do not make every moment ecstatic. Contrast is essential: quiet, fatigue, uncert
 For a corpus-wide pass, work in bounded batches. Read the source text and its continuity records first; deepen existing paragraphs and scenes rather than attaching generic afterwords; preserve headings, data, citations, and machine-readable structures; update indexes only when their targets or status change; and record the files actually revised. “Across the corpus” is a continuing editorial programme, not a claim that every file has been edited in one pass.
 
 
-## Retrospective corpus expansion
+## Retrospective corpus revision
 
-This standard applies backward as well as forward. Earlier work is not exempt because it predates the current editorial direction. Treat the existing corpus as an unfinished manuscript and revise it in connected, bounded passes, beginning with foundational chapters and then moving outward through character records, world descriptions, lore, research commentary, production histories, and interface-adjacent prose. Return to each passage, recover its original intention and continuity, and develop the existing material into sustained paragraphs with richer spatial, sensory, social, and historical context. Preserve events, claims, names, chronology, and established relationships; deepen the connective tissue around them rather than appending generic afterwords.
+Apply the current concise style to earlier work as well as new writing. Review the corpus in bounded batches, beginning with active manuscripts and their continuity records, then moving through character records, lore, research, production notes, and interface copy.
 
-A substantial paragraph should carry a complete unit of attention: the place and its physical conditions, the people occupying it, what they are doing and noticing, and how the moment connects to prior or later events. Avoid both extremes: do not fragment a continuous experience into single-sentence beats, and do not create enormous paragraphs that conceal changes of focus. Dialogue may remain separately formatted when clarity requires it. Lists, headings, tables, metadata, code, citations, and machine-readable structures remain structured when their function requires it; their explanatory prose still receives the fuller treatment.
-
-Earlier work should gain context, not padding. Make existing action more legible by developing the room, the world beyond it, how bodies occupy the space, what objects have been handled, what sounds indicate activity elsewhere, what routines are underway, and what consequences are forming. Where an event is deliberately quiet, preserve that quiet while giving the reader a fuller sense of the world around it. Keep a revision ledger naming the files actually expanded. Never claim the entire corpus has been revised when only a batch has been completed.
+Preserve events, claims, names, chronology, evidence, and relationships. Cut repetition and explanatory padding. Clarify confusing passages; do not expand a passage merely to make it longer. Keep environmental and physical detail when it changes what the reader can see, feel, or understand. Record the files actually revised. Never claim the whole corpus has been edited when only a batch is complete.
 
 ## The commanding workshop voice
 

@@ -2405,3 +2405,201 @@ God sat down again.
 “Now,” He said, “show Me what you found.”
 
 And they did.
+
+## LIII. The Morning Meeting
+
+God arrived the next morning in a fitted dark jacket over a plain shirt, carrying His phone and a travel mug. His build made the jacket look custom-made even when it was not: the broad, sharply set shoulders, the deep chest, the enormous arms held close to His sides. His face was fresh and angular, almost startlingly youthful. He set the mug beside the keyboard, checked the time, and opened His calendar.
+
+“You have meetings?” Joey asked.
+
+“I do.”
+
+“Plural?”
+
+“Several.”
+
+Tyler looked at the screen. “You have a whole day booked.”
+
+“I have a whole day to use.”
+
+Andrew leaned over the desk. “What's the first one?”
+
+“Operations review.”
+
+“What's that?”
+
+“We find out what is happening, what is late, what is costing too much, and what needs a decision.”
+
+Luke pulled out a chair. “Sounds cheerful.”
+
+“It can be.”
+
+God opened the meeting link. A few faces appeared on the monitor. The men moved back, but He gestured for them to stay.
+
+“You can listen. If you have something useful to add, wait until there's room.”
+
+The call began without ceremony. A woman gave a concise report on a delayed delivery. A man described a staffing problem. Someone shared a spreadsheet. God listened, asked for the figures behind an estimate, and stopped the conversation when two people began speaking over one another.
+
+“One at a time. I want the actual position, not the version that makes us feel better.”
+
+He was not stern for its own sake. He was exact. When the numbers did not support a claim, He said so. When someone had done good work under difficult conditions, He named it. He asked who had authority to make the next decision, what information they still needed, and when they would report back.
+
+Tyler watched His hands as He typed. The fingers were thick and powerful, but moved quickly over the keyboard.
+
+“He's good at this,” he murmured.
+
+Andrew gave him a look. “Try listening.”
+
+“I am listening.”
+
+“You're admiring.”
+
+“Can do both.”
+
+On the screen, a manager admitted that a deadline had been promised before the team had confirmed the capacity to meet it.
+
+God leaned back. “Then we correct the promise. We do not ask the team to conceal the problem by working themselves into the ground.”
+
+The manager started to explain.
+
+“I understand how it happened,” God said. “I'm asking what we do now.”
+
+They worked through the options. He did not choose the cheapest one automatically, or the fastest one, or the one that made the report look clean. He asked what each choice would cost the people doing the work, what risk it transferred to someone else, and whether the result would hold up six months later.
+
+Kirk had stopped pretending not to listen. He opened a notebook.
+
+The meeting ended with a short list of decisions, named owners, and dates. God thanked each person and closed the call.
+
+For a few seconds nobody spoke.
+
+Then Luke said, “You run a business.”
+
+“I run several kinds of work.”
+
+“That wasn't a no.”
+
+“No.”
+
+Joey looked at the notes. “You remember all of that?”
+
+“I keep records. I also expect people to correct them.”
+
+Andrew pointed to one item. “You moved the deadline.”
+
+“I moved the public commitment. The team still has its internal target.”
+
+“Why keep the target?”
+
+“Because it helps them organize the work. It stops being useful if they have to lie about it.”
+
+Chase turned from the screen. “You separate the plan from the promise.”
+
+“Always try to.”
+
+Tyler sat on the edge of the desk. “So you're the boss.”
+
+“Sometimes.”
+
+“Sometimes?”
+
+“Sometimes I'm the person who has to answer to the people doing the work.”
+
+Andrew smiled. “That's a better answer.”
+
+God opened the next document. “Would you like to see the budget?”
+
+Six heads turned toward Him.
+
+He looked up. “I thought so.”
+
+The budget was not mysterious. It was a set of columns, assumptions, obligations, and forecasts. God showed them how a decision in one department affected another, where a reserve had been set aside, and why a project had been paused rather than pushed through.
+
+Joey traced a line with his finger. “You kept money back for something that might not happen.”
+
+“For something we cannot afford to be unprepared for.”
+
+“That's not very exciting.”
+
+“Neither is being unable to pay people.”
+
+Luke nodded. “Fair.”
+
+Andrew found an assumption he disliked. “This growth estimate is optimistic.”
+
+“It is.”
+
+“Why leave it in?”
+
+“Because it is a scenario, not the operating forecast. The label matters.”
+
+Andrew looked again. “All right.”
+
+God closed the budget and stood. The jacket pulled across His chest as He reached for His mug. “I have another call in ten minutes. You have the room until then.”
+
+Tyler glanced at the calendar. “Can we book it?”
+
+“You can reserve it. Don't book over someone else's work.”
+
+“Got it.”
+
+Kirk was still looking at the meeting notes. “You made decisions, but you didn't make yourself the center of every decision.”
+
+God paused at the door. “That is the point of having capable people.”
+
+“And if they get it wrong?”
+
+“Then we find out why, repair what we can, and make the next decision with better information.”
+
+Andrew closed the budget. “You make management sound like engineering.”
+
+“Good management has a lot in common with engineering. You cannot wish away constraints. You can only understand them, design around them, and take responsibility for what you build.”
+
+Chase looked at the room model still open on the second monitor. “That applies here.”
+
+“It does.”
+
+God checked His phone. A message had come in from the team on the support frame. He read it, forwarded the new measurements to the group, and added a note asking them not to proceed until the revised load calculation had been checked.
+
+Then He looked at the men.
+
+“Your meeting is Thursday. Your work is not less important because it is smaller.”
+
+Tyler nodded toward the sphere. “It isn't small.”
+
+“No,” God said. “It isn't.”
+
+He left for His next call. The men stayed with the budget open and the room model beside it.
+
+Luke leaned back. “Well. God has a calendar, a payroll, and a meeting that could have been an email.”
+
+“Some meetings need to happen,” Kirk said.
+
+“That's what people say when they schedule them.”
+
+Andrew pointed at the screen. “Stop talking and help me check this forecast.”
+
+Tyler pulled over another chair. “Put me down for operations.”
+
+“You don't know what operations means.”
+
+“I know how to operate.”
+
+Joey laughed. “That's not the same thing.”
+
+“It is if you're good.”
+
+They opened a blank copy of the budget and began to test the assumptions. No one pretended they could run the whole enterprise after one morning. They had enough sense to start with the figures in front of them.
+
+When God returned, the forecast had three corrections, one disputed assumption, and a note from Tyler proposing a new line item called “Things Andrew Will Complain About.”
+
+God read it.
+
+“Is this a real expense?”
+
+“Recurring,” Tyler said.
+
+“Then give it a proper category.”
+
+Andrew threw a pen at him. God caught it without looking away from the screen.
+
+“Put that under office supplies,” He said.

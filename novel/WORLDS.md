@@ -575,3 +575,11 @@ SETH: A line becomes visible between COLOSSAL ESCALATION and MUSCLE MYTH. The ar
 NICK: At monumental scale, routes and public spaces reorganize around a recognizable person without turning him into an anonymous landmark. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Source retained: research/embodied-scale/colossal-escalation.json. Pressure 1.00; memory 1.00.
+
+## MUSCLE MYTH / pulse 399 / CROSSING
+
+NICK: The world crosses the route from COLOSSAL ESCALATION into MUSCLE MYTH. The earlier place remains in the history; this is a crossing, not a replacement.
+
+SETH: Pantheon, symbols, artifacts, transformation, mass, charisma. Relation carried forward: THE CITY LEARNS HIS NAME.
+
+Source retained: lore/MUSCLE_MYTH_GENTLE_KING_LION.md. Pressure 0.88; memory 1.00.

@@ -1505,3 +1505,33 @@ He squeezed my hand once.
 I squeezed back.
 
 Then he leaned toward me, and I rested against him as naturally as if we had been sitting that way for years. In a sense, we had.
+
+## XLVII. The Man at the Bar
+
+We went out that evening because nobody wanted the day to end just because the sun had gone down. The place was close to the water, with a long wooden bar and windows left open to the warm air. Someone had put a bowl of salted peanuts beside the till. The floor was old timber, worn pale where people had walked between the tables for years.
+
+He came in behind me, ducking slightly beneath the low doorframe although he did not really need to. His shoulders filled the entrance for a second. Then he was inside, looking around for me, and the whole business became ordinary again. He found me near the end of the bar and touched the back of my neck as he passed. I moved my chair to let him sit beside me.
+
+The man serving drinks glanced up. He was broad himself, with close-cropped hair and a shirt rolled to the elbows. His eyes travelled over my companion, paused at the impossible width of his chest, and returned to the glass he was drying.
+
+"Long day?" he asked.
+
+"Good day," my man said.
+
+"Looks like you got some sun."
+
+"Some water, mostly."
+
+The bartender nodded as if this explained everything. He set down two drinks and went to help a couple at the other end. Nothing happened. That was part of the pleasure. Nobody had to become a symbol or a rival. A man noticed another man, took in what was there, and continued with his evening.
+
+We sat close. His knee rested against mine beneath the bar. He told me about a lecture he had missed, then about a friend who had tried to explain a shoulder injury using a diagram that was anatomically upside down. He was still amused by it. I listened, occasionally interrupting to ask what he meant, and he turned toward me with the patient concentration he gave things he cared about.
+
+At some point the bartender came back to collect an empty glass. He said something about the weather changing tomorrow. My companion answered. The three of us spoke for a minute about rain, the road beside the lake, and whether the old place stayed open through winter. Then the bartender moved on, and we returned to our conversation without marking the exchange as anything special.
+
+Later, music came on from a speaker behind the shelves. It was a song neither of us knew. He tapped the rhythm against the side of his glass. I put my hand on his thigh. He looked down at it, then at me, and smiled in a way that belonged to the two of us alone.
+
+His size was always there. It changed how he sat, how he moved through a doorway, how much room the chair needed. But it did not have to announce itself every minute. He could be a man listening to a song, trying to remember the name of a lecturer, deciding whether he wanted another drink. He could be in love and a little tired. I could be happy beside him without having to make a story out of the happiness.
+
+When we left, the bartender wished us a good night. My companion held the door while I stepped out, then followed me into the warm dark. His hand found mine on the pavement. We walked back slowly, with no particular destination beyond the place where we would sleep.
+
+The night had not revealed anything. It had simply given us a few more hours together.

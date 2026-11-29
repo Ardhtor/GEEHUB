@@ -56,7 +56,7 @@ Keep these narrative layers distinct unless a later scene explicitly joins them:
 
 - **Big Daddy's Voice:** the ambiguous, recurring voice in Book I. Its source remains disputed in the text.
 - **The God Daddies:** the post-book cycles' name and domestic frame for the continuing group of men. The title alone does not establish a supernatural identity.
-- **God in Book III:** the direct speaking presence introduced in Section L, “God Daddy,” and physically present from Section LI, “A Man in the Room.” He appears as a white American man, while the narrative keeps the distinction between His embodied form and His identity. Let it develop through actual exchanges, consequences, questions, affection, humour, and disagreement. Do not retroactively declare that every earlier voice was the same being.
+- **God in Book III:** the direct speaking presence introduced in Section L, “God Daddy,” and physically present from Section LI, “A Man in the Room.” He appears as a white American man in his late fifties, massively muscled with elite bodybuilder proportions; this is not a merely broad or fit older man. Preserve the distinction between His embodied form and His identity. Let it develop through actual exchanges, consequences, questions, affection, humour, and disagreement. Do not retroactively declare that every earlier voice was the same being.
 
 God's unifying presence must not erase the men's separate minds or agency. He may address their immediate thoughts, but he does not turn them into one mind, make them agree, or replace their own judgement. The men remain rough with one another.
 

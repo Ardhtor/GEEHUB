@@ -3109,3 +3109,11 @@ SETH: Amber light collects along the carved shoulder of a figure in the recessed
 NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
 
 Rule: approach extends geography
+
+### Pulse 401 — MEMORY / MUSCLE MYTH / 2026-11-29T16:56:24.414502+00:00
+
+NICK: A detail returns in MUSCLE MYTH: Footsteps cross the stone. A man near the arch shifts his chair to make room beside him, without bowing or announcing that anything has happened.
+
+SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was lore/MUSCLE_MYTH_GENTLE_KING_LION.md.
+
+Rule: comparison can become differentiation

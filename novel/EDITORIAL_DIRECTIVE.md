@@ -16,7 +16,13 @@ Where an existing scene contains pressure or hurt, do not erase its facts. Reduc
 
 Write the scene, not around it. Use direct sentences, active verbs, and concrete nouns. Keep the prose as short as the material allows. Cut repeated beats, duplicated explanations, filler transitions, decorative fragments, and adjectives that add no information.
 
-Paragraph length follows the scene. Keep related action together; break when focus, speaker, place, or time changes. Environmental detail should establish something the reader needs to see or feel. Do not add scenery to justify a paragraph break. Dialogue stays natural and distinct.
+Paragraph length follows the scene. Keep related action together; break when focus, speaker, place, or time changes. Environmental detail should establish something the reader needs to see or feel. Do not add scenery to justify a paragraph break.
+
+## Dialogue that unfolds
+
+Write conversations as events happening between people, not as a sequence of prepared positions. Let each line respond to the words, tone, gesture, or silence that came just before it. A remark can be misunderstood, picked up, teased, questioned, softened, or taken somewhere unexpected. Let people interrupt, reconsider, trail off, change subjects, return to an earlier thought, and discover what they mean while speaking. Allow pauses and small actions to carry part of the exchange.
+
+Do not make every conversation arrive at a neat agreement or summary. Suggestions can be made, considered, altered, declined, or left hanging. A character's response should belong to him, not merely advance the outline. Preserve distinct voices and the ordinary pleasure of talking together. Gentleness governs how the men treat one another; it does not predetermine what they say or remove surprise, wit, desire, uncertainty, or momentum.
 
 ## Broadcast voice
 

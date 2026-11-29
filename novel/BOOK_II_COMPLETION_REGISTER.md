@@ -1,6 +1,6 @@
 # Book II Completion Register — The Kirk Expedition
 
-**Priority:** First active manuscript. Book III follows only after Book II is complete.  
+**Role:** Book II continuity and completion register. The current user-directed writing focus is Book III; this register preserves the separate Kirk Expedition's unfinished state and does not set the active writing order.  
 **Status as of 29 November 2026:** In progress; ten numbered chapter files are present; only Chapters I–IX have the measured baseline and recorded first body-level edit pass. Chapter X is present but not yet incorporated into the census; whole-book completion not achieved.  
 **Source of truth:** `novel/chapters/BOOK_II_CHAPTER_*.md`; supporting records in this directory and `characters/`.
 

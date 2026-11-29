@@ -1,0 +1,80 @@
+# Novel Manifest — Manuscripts Lead
+
+**Purpose:** This is the reading and continuity manifest for GEEHUB's long-form fiction. It is derived from the manuscripts themselves, not from stale production notes or inherited labels.
+
+## Authority
+
+The actual narrative text is the primary evidence for what has happened. A scene establishes character knowledge, relationships, places, objects, chronology, and consequences only to the extent that the scene shows or states them. Character files, lore, maps, registers, and editorial directives preserve or organize that material; they do not silently rewrite it.
+
+When records disagree, re-read the relevant passages and adjacent scenes; preserve uncertainty where the narrative has not decided something; correct indexes and continuity records to match the text; and preserve alternate sources until their relationship to the accepted text is resolved. Do not promote a draft, proposal, interpretation, or supporting atlas into narrative fact.
+
+The novel is not merely an output of the world engine. It is the accumulated, readable memory of what the men have lived, noticed, chosen, said, built, misunderstood, and carried forward. Observation, movement, ordinary conversation, work, play, and private reflection are all productive narrative acts.
+
+## Manuscript map
+
+### Book I — *The Road of Seven Wells* / *The House of Open Screens*
+
+- Entry point: [Book I source map](BOOK_I.md).
+- Principal text candidate: [Rewritten Opening](REWRITTEN_OPENING.md), whose own heading uses *The House of Open Screens* and contains Chapters I–LXXII.
+- The title discrepancy is unresolved. Do not silently choose one title.
+- [Book I Final Movement](BOOK_I_FINAL_MOVEMENT.md), [Continuation 02](BOOK_I_CONTINUATION_02.md), [Continuation 03](BOOK_I_CONTINUATION_03.md), and the continuity supplement contain overlapping or alternate chapter material. They are not automatically appendable.
+- The Book I Expansion Register is a review queue, not proof that all listed chapters are complete or consolidated.
+
+**Big Daddy's Voice:** Chapter III of the rewritten opening introduces a recurring voice whose source is disputed in-world. The text offers competing explanations and does not establish that it is a single identifiable man, God, or the later God Daddy. Later appearances reinforce its imperative to retain earlier states and memory. Preserve the uncertainty.
+
+### Post-book cycles — *The God Daddies*
+
+These are separate quotidian continuations after Book I, not numbered chapters silently folded into Book I.
+
+- [The God Daddies — After the Road](THE_GOD_DADDIES_AFTER_THE_ROAD.md) follows the men after the ending through ordinary domestic life, travel, conversation, and continued building.
+- [The God Daddies — Production Days](THE_GOD_DADDIES_TEN_ORDINARY_DAYS.md) follows Luke's habit of turning ordinary days into production.
+
+Their domestic scale is essential. Meals, drives, jokes, work, arguments, rest, and familiar company are story, not filler. Do not make every ordinary event carry a supernatural explanation.
+
+### The Kirk Expedition — Book II chapter sequence
+
+- The numbered expedition chapters live in [chapters/](chapters/README.md), with Chapters I–X currently present.
+- Chapter X, [The Papers of the New Country](chapters/BOOK_II_CHAPTER_X_THE_PAPERS_OF_THE_NEW_COUNTRY.md), is a real manuscript chapter and must appear in the census. Existing completion tables and word-count baselines that stop at IX are incomplete.
+- The expedition's local atlas and Evermeasure doctrine support the narrative; they do not replace the chapters.
+- The completion register must distinguish the ten chapters present from the nine chapters previously measured and edited. Do not claim Chapter X has received the same revision pass without evidence.
+
+### *The Golden Lion and the Seven Great Houses*
+
+- The [Golden Lion saga](../lore/MUSCLE_MYTH_GENTLE_KING_LION.md) is a distinct long-form narrative with its own characters, geography, and continuity.
+- Its placement in the overall numbered series is not settled by the current records. Do not conflate it with the Kirk Expedition merely because both have been called Book II in different maps.
+
+### Book III — *The Many Open Ends*
+
+- Source manuscript: [The Many Open Ends](EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md).
+- This is the user-confirmed numbered Book III source.
+- Its narrative currently runs through Section L, “God Daddy.” The older Section XXXVII continuation instruction and older index endpoint at XLIV are stale.
+- The Expansion Atlas and People volume are supporting records, not substitute manuscripts.
+
+## God and the voices
+
+Keep these narrative layers distinct unless a later scene explicitly joins them:
+
+- **Big Daddy's Voice:** the ambiguous, recurring voice in Book I. Its source remains disputed in the text.
+- **The God Daddies:** the post-book cycles' name and domestic frame for the continuing group of men. The title alone does not establish a supernatural identity.
+- **God in Book III:** the direct speaking presence in Section L, “God Daddy.” This is a new explicit dramatic relationship in Book III. Let it develop through actual exchanges, consequences, questions, affection, humour, and disagreement. Do not retroactively declare that every earlier voice was the same being.
+
+God's unifying presence must not erase the men's separate minds or agency. He may address their immediate thoughts, but he does not turn them into one mind, make them agree, or replace their own judgement. The men remain rough with one another.
+
+## Reading and writing rules
+
+- Read the preceding and following scenes before adding a continuation.
+- Write from the men's own attention and agency: what they see, where they go, what they try, what they misunderstand, and what they do next.
+- Preserve established voices and relationships. Do not homogenize the bookish, analytical men with the polished, competitive jocks.
+- Keep dialogue responsive. A character's line should change what another character knows, feels, chooses, or says.
+- Keep prose terse enough to carry the action. Do not explain a scene after its action and emotional turn have already made the point.
+- Ordinary life and shared wit belong throughout the books, not only in designated comic scenes.
+- Record uncertainty honestly. Distinguish observation, character belief, interpretation, proposal, and established event.
+- After a manuscript change, update only the supporting records actually affected, then read back the changed files.
+
+## Known reconciliation work
+
+- Resolve Book I's title and overlapping chapter sources before calling it a consolidated manuscript.
+- Update the Kirk Expedition census to include Chapter X; recalculate word counts and revision status from the actual ten chapter files.
+- Correct stale references to Book III's earlier endpoint and continuation cursor.
+- Clarify the numbering relationship between the Kirk Expedition and the Golden Lion saga without inventing a series order.
+- Keep the Book III God Daddy dialogue connected to the established but distinct Book I voice and post-book domestic cycles.

@@ -531,11 +531,14 @@ marks it unresolved. Such a result has status `partial-frame` and is not ready
 for assembly. A frame with no unresolved original-body pixels is marked
 `complete-frame` and `readyForAssembly=true`; this is a per-frame coverage
 claim, not a claim that the mask anatomy or camera registration is correct.
-Every result keeps `readyForExport=false`, `sourceFrameDerivationVerified=false`,
+Every in-memory result keeps `readyForExport=false`,
+`sourceFrameDerivationVerified=false`,
 `cameraRegistrationIndependentlyVerified=false`, and
-`pixelSemanticsVerified=false`. The result is in memory: PNG persistence,
-sequence orchestration, clothing/depth response, and Resolve export remain
-separate work.
+`pixelSemanticsVerified=false`. The file-backed wrapper separately verifies
+persisted scene-plate artifacts and can inherit independently measured camera
+status from a complete source-evidence record. PNG persistence and sequence
+orchestration are implemented; clothing/depth response and Resolve export
+remain separate work.
 
 Ten focused tests cover background replacement only beneath the current body,
 visible-background preservation, unresolved pixels, protected-face priority,
@@ -582,8 +585,10 @@ The output PNG is created exclusively, read back, and hashed; its adjacent
 `.receipt.json` is published last. Existing output or receipt files are refused.
 The receipt binds the batch, source index, source frame, body-layer receipt,
 masks, scene-plate receipt, donor files, and output digest. Partial frames remain
-partial and retain their unresolved count. `readyForExport`,
-`cameraRegistrationIndependentlyVerified`, and `pixelSemanticsVerified` remain
+partial and retain their unresolved count. `readyForExport` and
+`pixelSemanticsVerified` remain false. `cameraRegistrationIndependentlyVerified`
+is inherited as true only when the scene-plate receipt carries a complete,
+matching file-backed source-evidence record; legacy in-memory plates retain
 false. This produces one PNG candidate, not a video or a Resolve render.
 
 
@@ -615,7 +620,7 @@ GEEHUB_DROPBOX_ROOT="$HOME/Library/CloudStorage/Dropbox" \
   ./composited-sequence
 ~~~
 
-The output parent must already exist and the output directory must be new. The supplied segmentation sidecar must be the exact registered revision named by the batch receipt. Partial frames are preserved as explicit artifacts but prevent sequence assembly. This produces a PNG sequence, not a video or a Resolve timeline. Camera registration remains externally asserted, mask anatomy remains unverified, and no clothing/depth response or export-ready flag is inferred.
+The output parent must already exist and the output directory must be new. The supplied segmentation sidecar must be the exact registered revision named by the batch receipt. Partial frames are preserved as explicit artifacts but prevent sequence assembly. This produces a PNG sequence, not a video or a Resolve timeline. Independently measured camera status is inherited from a validated file-backed scene-plate receipt and aggregated across the frames; legacy plates remain externally asserted. Mask anatomy remains unverified, and no clothing/depth response or export-ready flag is inferred.
 
 
 The first sequence-compositor package run [45695407336](https://github.com/Ardhtor/GEEHUB/actions/runs/45695407336) passed all 193 Node tests, all 14 Resolve Free Lua tests, Lua 5.4 syntax validation, package construction, and artifact upload. The package workflow now also includes explicit syntax and `--help` checks for `tools/compose-growth-sequence.js` and `npm run compose:sequence`.

@@ -1944,7 +1944,7 @@ This time even Andrew laughed. And when they returned to the work, they did not 
 
 The next time they came to the gym, God was already there.
 
-He stood beside the great teal sphere with one hand resting on its upper curve. At first Luke thought a visitor had arrived early. The man wore a plain white shirt, dark jeans, and work boots. He was tall, broad through the shoulders, and powerfully built, with the dense, settled musculature of someone who had spent a lifetime making strength useful. His hair was short, light brown gone grey at the temples. His face was open and weathered, unmistakably that of a white American man in his late fifties.
+He stood beside the great teal sphere with one hand resting on its upper curve. At first Luke thought a visitor had arrived early. The man wore a plain white shirt, dark jeans, and work boots. He was fucking enormous. His shoulders were absurdly wide, his deltoids round and heavy, his traps rising thickly into his neck. The shirt stretched across a colossal chest and a deep, densely muscled torso; his sleeves strained around arms that looked carved for lifting far more than the sphere. His waist was comparatively tight, his thighs immense beneath the denim. This was not simply a strong older man. He had the outrageous, fully developed proportions of an elite bodybuilder, carried with the ease of someone entirely at home in his own strength. His hair was short, light brown gone grey at the temples. His face was open and weathered, unmistakably that of a white American man in his late fifties.
 
 He looked directly at them.
 
@@ -1976,7 +1976,7 @@ Luke glanced at the work boots. “You came dressed to help?”
 
 “They can be the same.”
 
-Tyler stood close enough now to see the grey in His hair. “Can I ask something without everybody turning it into a debate?”
+Tyler stood close enough now to see the grey in His hair and the way the shirt pulled tight over His chest and shoulders. “Can I ask something without everybody turning it into a debate?”
 
 “Ask.”
 
@@ -2026,7 +2026,7 @@ Kirk came forward last. He stopped in front of Him, searching His expression. �
 
 “Of course.”
 
-Kirk placed a hand against His upper arm. The muscle was warm and firm beneath the cotton sleeve. Not a vision. Not a pressure in the mind. A man standing there, breathing, with the quiet weight of a body.
+Kirk placed a hand against His upper arm. The sleeve was stretched tight over a mass of warm, hard muscle; even relaxed, the arm was far larger than Kirk's own. Not a vision. Not a pressure in the mind. A man standing there, breathing, with the quiet weight of a body.
 
 Kirk withdrew his hand slowly. “You're real.”
 
@@ -2042,7 +2042,7 @@ Joey stepped in and offered his hand. God took it. The handshake was strong, war
 
 “Then I spared you.”
 
-Luke laughed. Tyler moved in and clapped God on the shoulder, testing the weight of Him with the casual boldness he used on the others. God barely shifted.
+Luke laughed. Tyler moved in and clapped God on the shoulder, testing the weight of Him with the casual boldness he used on the others. His hand disappeared against the vast curve of the deltoid. God barely shifted.
 
 “That's annoying,” Tyler said.
 

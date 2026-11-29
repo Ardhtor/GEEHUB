@@ -50,6 +50,15 @@ Their domestic scale is essential. Meals, drives, jokes, work, arguments, rest, 
 - Its narrative now runs through Section LIV, “The Pickup.” Section LIII, “The Morning Meeting,” establishes His business and operational leadership; Section LIV shows Him keeping a personal commitment by picking the narrator up from school. Section LII, “The Number on the Screen,” develops His shared work and communications; Section LIII establishes His active business and operational leadership. Section LI, “A Man in the Room,” establishes God’s embodied presence; Section LII develops His ordinary participation in the men’s work and communications. God appears physically as a white American man; the older Section XXXVII continuation instruction and older index endpoints at XXXVII and XLIV are stale.
 - The Expansion Atlas and People volume are supporting records, not substitute manuscripts.
 
+### Standalone historical novel — *The Century Changes Hands*
+
+- Source manuscript: [The Century Changes Hands](THE_CENTURY_CHANGES_HANDS.md).
+- This is a separate, ongoing historical novel about God Daddy moving through the political, economic, and cultural changes of the turn of the twenty-first century.
+- It begins in late 1999 and follows the uneven redistribution of power: the post-Soviet transition, China's expanding industrial and geopolitical role, European integration, India's growth, the changing position of the United States, and the consequences of the post-September 11 security era.
+- Treat historical events as the setting and pressure of lived scenes, not as a lecture or a retrospective list. Keep distinctions between states, governments, populations, institutions, and armed groups clear. Track both the measurable rise or decline of national power and the lives affected by it.
+- God Daddy remains a participant with work, relationships, judgement, and limits. His youthful embodied appearance does not require the narrative to explain his nature or turn every historical event into a supernatural allegory.
+- The current opening contains Sections I–III, ending in autumn 2001. Continue chronologically, with room for time jumps when the intervening changes are shown through their consequences.
+
 ## God and the voices
 
 Keep these narrative layers distinct unless a later scene explicitly joins them:

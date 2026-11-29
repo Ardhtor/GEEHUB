@@ -4,11 +4,11 @@ This is the local navigation page for `novel/chapters/`. The lists below link to
 
 **Up:** [parent directory](../README.md) · [repository root](../../README.md) · [full directory map](../../docs/REPOSITORY_NAVIGATION.md)
 
-## Current Book II production priority
+## Manuscript index and production order
 
 - [Book II Completion Register](../BOOK_II_COMPLETION_REGISTER.md) — active chapter census and whole-book completion status.
 - [Book II Chronology and Open Threads](../BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md) — current sequence, relationship and geography state, open questions, and revision order.
-- [Production Priority — Book II, then Book III](../PRODUCTION_PRIORITY.md) — Book II must be completed before Book III begins.
+- [Production Priority](../PRODUCTION_PRIORITY.md) — current user-directed Book III writing focus; Book II Kirk Expedition continuity remains separately tracked.
 
 ## Files
 

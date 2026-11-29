@@ -2126,6 +2126,42 @@ Andrew looked at the tablet. “Can it record the next attempt?”
 
 God smiled. “I was counting on it.”
 
+Joey nodded toward the tablet. “So that's your setup? Just the tablet?”
+
+“My phone is over there.” God indicated a phone beside His keys on the worktable. It was an ordinary modern smartphone, its screen lighting briefly with a message. He glanced at it, read the notification, and put it face down again.
+
+“You get messages?” Luke asked.
+
+“People write to Me.”
+
+“And You answer?”
+
+“When an answer is useful. Sometimes I call.”
+
+Tyler looked amused. “God has a phone.”
+
+“God has a phone,” Joey repeated, as if testing how it sounded.
+
+“And a computer,” God said.
+
+He crossed to the desk at the far side of the room and woke a large monitor. A desktop computer sat beneath it, connected to a keyboard, mouse, and a small external drive. The display opened to the same project they had been examining on the tablet: the room model, the movement logs, their notes, and a record of each attempt.
+
+Kirk came over. “It's all synced?”
+
+“The tablet is useful when we're standing together. The phone is useful when I'm away from the desk. The computer is where I do the heavier work.”
+
+Andrew leaned toward the screen. “Can we get access?”
+
+“You can. Your work should not depend on borrowing My devices.”
+
+“Good,” Tyler said. “Because I'm keeping the tablet.”
+
+“You can keep using it,” God replied. “That is not the same thing.”
+
+Tyler grinned. “Worth asking.”
+
+God turned the monitor toward them. “Now. Let's look at the data before we move anything.”
+
 Tyler looked at the others. “Together.”
 
 They took their places. God pushed when they pushed, adjusted when they adjusted, and let the sphere's weight travel through the group. He did not take over. He did not make the work effortless. When Andrew called the count too early, God stopped with the rest of them.

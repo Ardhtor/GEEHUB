@@ -36,3 +36,10 @@ For each file:
 5. Record the exact file path here after revision.
 
 Do not expand text to meet a word count. Let the material determine length.
+
+## Pass 3 — 2026-11-29: dialogue and Book II alignment
+
+Updated:
+- `novel/EDITORIAL_DIRECTIVE.md` — specified that dialogue unfolds responsively in real time; suggestions may be considered, changed, declined, or left open, and conversations need not resolve neatly.
+- `novel/BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md` — expanded the stated scope through Chapter X and its expansion papers; clarified that promises are recorded through conduct without predetermining relationship outcomes.
+- `novel/chapters/BOOK_II_SPATIAL_ATLAS.md` — aligned the Evermeasure description with the voluntary, gentle doctrine; removed the implication that every demonstration must generate a new competitive standard.

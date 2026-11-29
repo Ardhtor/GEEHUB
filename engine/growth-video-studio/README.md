@@ -656,3 +656,8 @@ The package workflow [46060015728](https://github.com/Ardhtor/GEEHUB/actions/run
 
 The companion data-validation workflow [46060015731](https://github.com/Ardhtor/GEEHUB/actions/runs/46060015731) passed its other checks but still fails browser repository-link validation for the four pre-existing stale tuples `information-portability`, `lineage-pantheon`, `hubby`, and `media-tools`. No local Mac, Dropbox mirror, Resolve session, or personal footage was accessed.
 
+
+
+## Scene-plate camera evidence at composition time
+
+The file-backed scene-plate writer records the manifest, source-frame index, segmentation sidecar, persisted camera-registration artifact, and per-frame source/mask digests that were rechecked before reconstruction. The complete-frame reader now validates that evidence record and the camera artifact/receipt digests before inheriting `cameraRegistrationIndependentlyVerified=true` into frame and sequence receipts. Older in-memory scene plates remain readable as externally asserted camera records and keep the flag false. Source-video derivation remains inherited separately from the batch receipt; anatomical mask semantics remain unverified.

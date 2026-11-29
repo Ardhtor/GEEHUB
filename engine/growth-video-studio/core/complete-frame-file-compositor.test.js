@@ -299,6 +299,76 @@ async function makeFixture({ partial = false } = {}) {
   };
 }
 
+async function markScenePlateCameraAsIndependentlyVerified(fixture) {
+  const receiptPath = path.join(fixture.sceneDirectory, "scene-plate.receipt.json");
+  const receipt = JSON.parse((await readFile(receiptPath)).toString("utf8"));
+  const camera = receipt.cameraRegistration;
+  const cameraArtifact = {
+    file: "camera-registration.json",
+    sha256: digest(Buffer.from("camera-registration-artifact")),
+    receiptFile: "camera-registration.json.receipt.json",
+    receiptSha256: digest(Buffer.from("camera-registration-receipt")),
+    checksum: camera.checksum,
+    id: camera.id,
+    status: "verified"
+  };
+  const evidence = {
+    schema: "geehub.scene-plate-source-evidence.v1",
+    status: "verified",
+    manifest: {
+      id: "manifest-001",
+      revision: 1,
+      file: "bridge-manifest.json",
+      sha256: digest(Buffer.from("bridge-manifest"))
+    },
+    segmentationFrameSet: {
+      id: "segmentation-001",
+      uri: "dropbox://GEEHUB/FrameEvidence/segmentation/sidecar.json",
+      sha256: digest(Buffer.from("segmentation-sidecar"))
+    },
+    sourceFrameIndex: {
+      file: "source-frame-index.json",
+      sha256: digest(Buffer.from("source-frame-index")),
+      sourceAssetId: "asset-001",
+      sourceChecksum: videoChecksum,
+      sequenceId: "sequence-001"
+    },
+    cameraRegistrationArtifact: cameraArtifact,
+    frames: receipt.frames.map(item => {
+      const name = "frame-" + String(item.frame).padStart(9, "0") + ".png";
+      return {
+        frame: item.frame,
+        timeSeconds: item.timeSeconds,
+        sourceFrame: {
+          file: name,
+          sha256: digest(Buffer.from("source:" + item.frame)),
+          byteLength: 128
+        },
+        bodyMask: {
+          uri: "dropbox://GEEHUB/FrameEvidence/body/" + name,
+          sha256: digest(Buffer.from("body:" + item.frame)),
+          byteLength: 64
+        },
+        protectedFaceMask: {
+          uri: "dropbox://GEEHUB/FrameEvidence/face/" + name,
+          sha256: digest(Buffer.from("face:" + item.frame)),
+          byteLength: 64
+        }
+      };
+    }),
+    frameCount: receipt.frames.length,
+    sourceFrameDerivationVerified: false,
+    pixelSemanticsVerified: false
+  };
+  camera.independentlyVerified = true;
+  camera.artifactSha256 = cameraArtifact.sha256;
+  camera.receiptSha256 = cameraArtifact.receiptSha256;
+  receipt.cameraRegistrationIndependentlyVerified = true;
+  receipt.sourceEvidence = evidence;
+  await writeJson(receiptPath, receipt);
+  return receiptPath;
+}
+
 async function withFixture(options, run) {
   const fixture = await makeFixture(options);
   try {
@@ -554,6 +624,53 @@ test("writes a verified single-frame PNG and binds every persisted input receipt
     assert.equal(receipt.counts.unresolvedPixels, 0);
     assert.equal(receipt.readyForExport, false);
     assert.equal(digest(receiptBytes), result.receiptSha256);
+  });
+});
+
+test("inherits independently measured camera evidence through frame and sequence receipts", async () => {
+  await withFixture({}, async fixture => {
+    await markScenePlateCameraAsIndependentlyVerified(fixture);
+    const result = await compose(fixture);
+    assert.equal(result.cameraRegistrationIndependentlyVerified, true);
+    assert.equal(result.cameraRegistrationVerificationInheritedFromScenePlateReceipt, true);
+    assert.equal(result.scenePlate.cameraRegistrationIndependentlyVerified, true);
+    const receipt = JSON.parse((await readFile(result.receiptPath)).toString("utf8"));
+    assert.equal(receipt.cameraRegistrationIndependentlyVerified, true);
+    assert.equal(receipt.scenePlate.cameraRegistrationArtifactSha256, receipt.scenePlate.cameraRegistrationArtifactSha256);
+  });
+
+  await withSequenceFixture({}, async fixture => {
+    await markScenePlateCameraAsIndependentlyVerified(fixture);
+    const result = await composeSequence(fixture);
+    assert.equal(result.cameraRegistrationIndependentlyVerified, true);
+    assert.equal(result.cameraRegistrationVerificationInheritedFromScenePlateReceipt, true);
+    const frameReceipt = JSON.parse((await readFile(
+      path.join(result.outputDirectory, result.frames[0].receiptFile)
+    )).toString("utf8"));
+    assert.equal(frameReceipt.cameraRegistrationIndependentlyVerified, true);
+  });
+});
+
+test("rejects independently verified camera flags without matching file-backed evidence", async () => {
+  await withFixture({}, async fixture => {
+    const receiptPath = await markScenePlateCameraAsIndependentlyVerified(fixture);
+    const receipt = JSON.parse((await readFile(receiptPath)).toString("utf8"));
+    receipt.sourceEvidence.frames[0].timeSeconds += 0.25;
+    await writeJson(receiptPath, receipt);
+    await assert.rejects(compose(fixture), {
+      code: "frame-composite-camera-frame-evidence-mismatch"
+    });
+  });
+
+  await withFixture({}, async fixture => {
+    const receiptPath = path.join(fixture.sceneDirectory, "scene-plate.receipt.json");
+    const receipt = JSON.parse((await readFile(receiptPath)).toString("utf8"));
+    receipt.cameraRegistration.independentlyVerified = true;
+    receipt.cameraRegistrationIndependentlyVerified = true;
+    await writeJson(receiptPath, receipt);
+    await assert.rejects(compose(fixture), {
+      code: "frame-composite-camera-evidence-invalid"
+    });
   });
 });
 

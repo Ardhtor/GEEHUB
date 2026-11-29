@@ -92,6 +92,103 @@ function decodeArtifactMask(bytes, label, maxPixels) {
   return { width: decoded.width, height: decoded.height, pixels };
 }
 
+function isEvidenceFileName(value) {
+  return typeof value === "string" && value.length > 0 &&
+    value !== "." && value !== ".." && path.basename(value) === value &&
+    !value.includes("/") && !value.includes("\\");
+}
+
+function isEvidenceDropboxUri(value) {
+  if (typeof value !== "string" || !value.startsWith("dropbox://")) return false;
+  try {
+    const decoded = decodeURIComponent(value.slice("dropbox://".length));
+    const segments = decoded.split("/");
+    return segments.length >= 2 && segments.every(segment =>
+      segment.length > 0 && segment !== "." && segment !== ".." && !segment.includes("\\")
+    );
+  } catch {
+    return false;
+  }
+}
+
+function validateSceneCameraEvidence(receipt, camera) {
+  const evidence = receipt.sourceEvidence;
+  const legacyUnmeasured = camera.independentlyVerified === false &&
+    receipt.cameraRegistrationIndependentlyVerified === false &&
+    (evidence === null || evidence === undefined) &&
+    (camera.artifactSha256 === null || camera.artifactSha256 === undefined) &&
+    (camera.receiptSha256 === null || camera.receiptSha256 === undefined);
+  if (legacyUnmeasured) return false;
+
+  const validDigest = value => typeof value === "string" && SHA256.test(value);
+  const validByteLength = value => Number.isSafeInteger(value) && value > 0;
+  const manifest = evidence?.manifest;
+  const sourceIndex = evidence?.sourceFrameIndex;
+  const segmentation = evidence?.segmentationFrameSet;
+  const cameraArtifact = evidence?.cameraRegistrationArtifact;
+  if (camera.independentlyVerified !== true ||
+      receipt.cameraRegistrationIndependentlyVerified !== true ||
+      evidence?.schema !== "geehub.scene-plate-source-evidence.v1" ||
+      evidence.status !== "verified" ||
+      evidence.sourceFrameDerivationVerified !== false ||
+      evidence.pixelSemanticsVerified !== false ||
+      !Number.isSafeInteger(evidence.frameCount) ||
+      evidence.frameCount !== receipt.frames.length ||
+      !Array.isArray(evidence.frames) ||
+      evidence.frames.length !== receipt.frames.length ||
+      typeof manifest?.id !== "string" || !manifest.id.trim() ||
+      !Number.isSafeInteger(manifest.revision) || manifest.revision < 1 ||
+      !isEvidenceFileName(manifest.file) || !validDigest(manifest.sha256) ||
+      !isEvidenceFileName(sourceIndex?.file) ||
+      !validDigest(sourceIndex?.sha256) ||
+      typeof sourceIndex.sourceAssetId !== "string" || !sourceIndex.sourceAssetId.trim() ||
+      !validDigest(sourceIndex.sourceChecksum) ||
+      typeof sourceIndex.sequenceId !== "string" || !sourceIndex.sequenceId.trim() ||
+      typeof segmentation?.id !== "string" || !segmentation.id.trim() ||
+      !isEvidenceDropboxUri(segmentation.uri) ||
+      !validDigest(segmentation.sha256) ||
+      !isEvidenceFileName(cameraArtifact?.file) ||
+      !validDigest(cameraArtifact?.sha256) ||
+      !isEvidenceFileName(cameraArtifact?.receiptFile) ||
+      !validDigest(cameraArtifact?.receiptSha256) ||
+      cameraArtifact.checksum !== camera.checksum ||
+      cameraArtifact.id !== camera.id ||
+      cameraArtifact.status !== "verified" ||
+      camera.artifactSha256 !== cameraArtifact.sha256 ||
+      camera.receiptSha256 !== cameraArtifact.receiptSha256) {
+    fail("frame-composite-camera-evidence-invalid", "Independently measured camera status requires a complete, matching file-backed source-evidence record");
+  }
+
+  const sourceFiles = new Set();
+  const maskUris = new Set();
+  for (let index = 0; index < evidence.frames.length; index += 1) {
+    const item = evidence.frames[index];
+    const registered = receipt.frames[index];
+    const source = item?.sourceFrame;
+    const body = item?.bodyMask;
+    const face = item?.protectedFaceMask;
+    if (item?.frame !== registered.frame ||
+        item?.timeSeconds !== registered.timeSeconds ||
+        !isEvidenceFileName(source?.file) ||
+        !validDigest(source?.sha256) ||
+        !validByteLength(source?.byteLength) ||
+        sourceFiles.has(source.file) ||
+        !isEvidenceDropboxUri(body?.uri) ||
+        !validDigest(body?.sha256) ||
+        !validByteLength(body?.byteLength) ||
+        !isEvidenceDropboxUri(face?.uri) ||
+        !validDigest(face?.sha256) ||
+        !validByteLength(face?.byteLength) ||
+        maskUris.has(body.uri) || maskUris.has(face.uri) || body.uri === face.uri) {
+      fail("frame-composite-camera-frame-evidence-mismatch", "Camera source evidence does not match the scene-plate frame range at frame " + registered.frame);
+    }
+    sourceFiles.add(source.file);
+    maskUris.add(body.uri);
+    maskUris.add(face.uri);
+  }
+  return true;
+}
+
 async function readScenePlateArtifact(directoryPath) {
   if (typeof directoryPath !== "string" || !directoryPath.trim()) {
     fail("frame-composite-scene-directory-invalid", "Scene-plate artifact directory is required");
@@ -151,11 +248,10 @@ async function readScenePlateArtifact(directoryPath) {
   const camera = receipt.cameraRegistration;
   if (!camera || typeof camera.id !== "string" || !camera.id.trim() ||
       !SHA256.test(camera.checksum || "") || camera.mode !== "fixed-camera" ||
-      typeof camera.verificationMethod !== "string" || !camera.verificationMethod.trim() ||
-      camera.independentlyVerified !== false ||
-      receipt.cameraRegistrationIndependentlyVerified !== false) {
-    fail("frame-composite-camera-evidence-invalid", "Scene-plate camera evidence must retain its external-verification limitation");
+      typeof camera.verificationMethod !== "string" || !camera.verificationMethod.trim()) {
+    fail("frame-composite-camera-evidence-invalid", "Scene-plate camera evidence must identify a checksummed fixed-camera measurement");
   }
+  const cameraRegistrationIndependentlyVerified = validateSceneCameraEvidence(receipt, camera);
   const thresholds = receipt.thresholds;
   if (!Number.isInteger(thresholds?.minDonors) || thresholds.minDonors < 1 ||
       thresholds.minDonors > receipt.frames.length ||
@@ -244,7 +340,8 @@ async function readScenePlateArtifact(directoryPath) {
       frameRange: structuredClone(frameRange),
       thresholds: structuredClone(thresholds),
       counts: structuredClone(counts)
-    }
+    },
+    cameraRegistrationIndependentlyVerified
   };
 }
 
@@ -499,6 +596,7 @@ export async function composeGrowthFrameFiles({
   }
 
   const sceneArtifact = await readScenePlateArtifact(scenePlateDirectory);
+  const cameraRegistrationIndependentlyVerified = sceneArtifact.cameraRegistrationIndependentlyVerified;
   if (sceneArtifact.scenePlate.width !== expectedWidth ||
       sceneArtifact.scenePlate.height !== expectedHeight) {
     fail("frame-composite-scene-dimensions-mismatch", "Scene plate dimensions differ from the indexed source frame");
@@ -592,6 +690,9 @@ export async function composeGrowthFrameFiles({
       repairStatus: sceneArtifact.receipt.repairStatus,
       cameraRegistrationId: sceneArtifact.receipt.cameraRegistration.id,
       cameraRegistrationChecksum: sceneArtifact.receipt.cameraRegistration.checksum,
+      cameraRegistrationIndependentlyVerified,
+      cameraRegistrationArtifactSha256: sceneArtifact.receipt.cameraRegistration.artifactSha256,
+      cameraRegistrationReceiptSha256: sceneArtifact.receipt.cameraRegistration.receiptSha256,
       files: structuredClone(sceneArtifact.receipt.files)
     },
     counts: structuredClone(composed.counts),
@@ -607,13 +708,16 @@ export async function composeGrowthFrameFiles({
     sourceFrameDerivationVerified: true,
     sourceFramePixelsRevalidated: true,
     sourceDerivationVerificationInheritedFromBatchReceipt: true,
-    cameraRegistrationIndependentlyVerified: false,
+    cameraRegistrationIndependentlyVerified,
+    cameraRegistrationVerificationInheritedFromScenePlateReceipt: cameraRegistrationIndependentlyVerified,
     pixelSemanticsVerified: false,
     protectedFacePixelsPreserved: composed.protectedFacePixelsPreserved,
     unresolvedPixelsExplicit: composed.unresolvedPixelsExplicit,
     inputFilesModified: false,
     outputCreatedExclusively: true,
-    note: "This is a persisted single-frame composite. Source derivation and pixel revalidation are inherited from the exact complete batch receipt; the compositor does not rerun FFmpeg. Camera registration remains externally asserted, anatomical mask semantics remain unverified, and this PNG is not export-ready video."
+    note: cameraRegistrationIndependentlyVerified
+      ? "This is a persisted single-frame composite. Source derivation and pixel revalidation are inherited from the exact complete batch receipt; independently measured fixed-camera evidence is inherited from the verified scene-plate receipt. Anatomical mask semantics remain unverified, and this PNG is not export-ready video."
+      : "This is a persisted single-frame composite. Source derivation and pixel revalidation are inherited from the exact complete batch receipt; camera registration remains externally asserted, anatomical mask semantics remain unverified, and this PNG is not export-ready video."
   };
   const receiptBytes = Buffer.from(JSON.stringify(receipt, null, 2) + "\n", "utf8");
 

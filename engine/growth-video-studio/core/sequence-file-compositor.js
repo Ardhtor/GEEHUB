@@ -437,6 +437,9 @@ export async function composeGrowthFrameSequenceFiles({
       results.reduce((sum, item) => sum + item.counts[key], 0)
     ]));
     const readyForAssembly = results.every(item => item.readyForAssembly);
+    const cameraRegistrationIndependentlyVerified = results.every(
+      item => item.cameraRegistrationIndependentlyVerified === true
+    );
     const receipt = {
       schema: "geehub.composited-growth-frame-sequence-receipt.v1",
       schemaVersion: 1,
@@ -475,13 +478,16 @@ export async function composeGrowthFrameSequenceFiles({
       sourceFrameDerivationVerified: true,
       sourceFramePixelsRevalidated: true,
       sourceDerivationVerificationInheritedFromBatchReceipt: true,
-      cameraRegistrationIndependentlyVerified: false,
+      cameraRegistrationIndependentlyVerified,
+      cameraRegistrationVerificationInheritedFromScenePlateReceipt: cameraRegistrationIndependentlyVerified,
       pixelSemanticsVerified: false,
       protectedFacePixelsPreserved: true,
       unresolvedPixelsExplicit: true,
       inputFilesModified: false,
       outputCreatedExclusively: true,
-      note: "All indexed frames were composed and accounted for. Partial frames remain explicitly marked and prevent sequence assembly. Source derivation is inherited from the exact independently verified batch receipt; camera registration and anatomical mask semantics remain unverified. This PNG sequence is not ready for video export."
+      note: cameraRegistrationIndependentlyVerified
+        ? "All indexed frames were composed and accounted for. Partial frames remain explicitly marked and prevent sequence assembly. Source derivation is inherited from the exact independently verified batch receipt; independently measured fixed-camera evidence is inherited from the verified scene-plate receipt. Anatomical mask semantics remain unverified, and this PNG sequence is not ready for video export."
+        : "All indexed frames were composed and accounted for. Partial frames remain explicitly marked and prevent sequence assembly. Source derivation is inherited from the exact independently verified batch receipt; camera registration and anatomical mask semantics remain unverified. This PNG sequence is not ready for video export."
     };
     const receiptBytes = Buffer.from(JSON.stringify(receipt, null, 2) + "\n", "utf8");
     const receiptPath = path.join(targetDirectory, "sequence.receipt.json");

@@ -1,6 +1,6 @@
 # GEEHUB construction state
 
-Updated: 2026-11-28
+Updated: 2026-11-29
 
 ## File-backed temporal scene-plate construction added — 2026-11-28
 - `core/camera-registration-files.js` now exports `readCameraRegistrationFrameInputsFromFiles()`. It reopens the exact manifest, segmentation sidecar, source-frame index, source PNGs, body masks, protected-face masks, persisted camera-registration JSON, and adjacent camera receipt. It rechecks every digest and confirms the camera artifact was measured against the same manifest revision, sequence, frame timestamps, and file identities.
@@ -337,3 +337,12 @@ Each item changes status only when evidence exists.
 - No local Mac, Dropbox mirror, Resolve session, or personal footage was accessed. The integration fixtures use synthetic source frames and masks.
 - Next: add a file-backed temporal scene-plate builder that reads the camera artifact through `readCameraRegistrationArtifact()`, decodes the same source/index/mask set, and passes only a checksum-verified fixed-camera record to `buildTemporalScenePlate()`. Propagate the independently measured camera flag into the plate receipt without changing the source-derivation or anatomical-mask limitations.
 
+
+
+## Independently measured camera evidence reaches composed sequences — 2026-11-29
+- The file-backed scene-plate builder already writes `sourceEvidence` and camera artifact/receipt digests when it reopens the manifest, source index, segmentation sidecar, source PNGs, masks, and persisted camera-registration artifact. The complete-frame reader previously rejected that valid artifact because it only admitted legacy receipts whose camera verification flags were false.
+- `complete-frame-file-compositor.js` now accepts two explicit receipt forms: legacy in-memory plates with no file-backed source evidence and both camera flags false; or file-backed plates with a complete `geehub.scene-plate-source-evidence.v1` record whose manifest/index/segmentation references, camera artifact/receipt digests, frame timestamps, source filenames, and per-frame mask references are structurally consistent.
+- The frame compositor now carries `cameraRegistrationIndependentlyVerified` and `cameraRegistrationVerificationInheritedFromScenePlateReceipt` into its output receipt. The sequence compositor aggregates the flag across all frames and preserves the evidence in the sequence receipt. Source-video derivation remains inherited from the batch receipt; `pixelSemanticsVerified` remains false.
+- Two focused tests exercise successful propagation through single-frame and sequence receipts, and refusal of a timestamp-mismatched or missing file-backed evidence record. The GitHub package workflow will execute them; results are not claimed until the workflow returns.
+- No local Mac, Dropbox mirror, Resolve session, or personal footage was accessed. The test fixtures synthesize the file-backed receipt shape; they do not run the full local camera-registration and scene-plate commands against user media.
+- Next: add a real end-to-end fixture that runs camera registration, scene-plate construction, and sequence composition from the same synthetic manifest/source-index/sidecar/mask files, then move to depth-aware clothing and occlusion integration.

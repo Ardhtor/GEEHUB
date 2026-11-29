@@ -6,13 +6,9 @@ The global rule is documented in [../docs/GLOBAL_ENVIRONMENTAL_BROADCAST_REVISIO
 
 ## Paragraphs and breaks
 
-Use longer, continuous paragraphs as the default throughout the manuscript and connected GEEHUB prose. Each paragraph should sustain a complete stretch of attention, allowing atmosphere, movement, physical sensation, memory, character presence, thought, and consequence to develop together across several sentences. Avoid frequent one-sentence paragraphs, isolated fragments, and line breaks used only for dramatic emphasis. Break when the scene's focus, spatial position, speaker, or environmental condition genuinely changes, and let the new paragraph establish that change. Preserve dialogue formatting where clarity requires it, but do not turn narration into screenplay beats or a stack of decorative fragments.
+Write the scene, not around it. Use direct sentences, active verbs, and concrete nouns. Keep the prose as short as the material allows. Cut repeated beats, duplicated explanations, filler transitions, decorative fragments, and adjectives that add no information.
 
-
-
-Every paragraph break and scene transition should be driven by non-plot information: environment, geography, architecture, weather, light, color, spatial depth, surfaces, sound, temperature, distance, machinery, atmosphere, and the physical presence of people within a place. Line breaks are environmental descriptors, not isolated plot beats.
-
-Use substantial paragraphs. Keep atmosphere, movement, physical sensation, memory, character presence, thought, and consequence together when they belong to the same stretch of experience. Let the setting carry transitions. Avoid object inventories, screenplay beats, ornamental fragments, and explanatory padding.
+Paragraph length follows the scene. Keep related action together; break when focus, speaker, place, or time changes. Environmental detail should establish something the reader needs to see or feel. Do not add scenery to justify a paragraph break. Dialogue stays natural and distinct.
 
 ## Broadcast voice
 
@@ -54,15 +50,11 @@ For Hulum's Cave material, treat the original audiovisual source as primary evid
 
 ## Retrospective revision of earlier chapters
 
-The paragraph standard is retroactive. Apply it to opening chapters and every earlier chapter, draft, and connected book written before this directive. Do not leave early material in a thinner, skeletal style while later chapters receive full environmental treatment. Revisit original text in sequence, preserve its events and established facts, and expand the scene itself: give the reader a fuller sense of the room, the route into it, the people present, the physical details they notice, the wider life continuing beyond the immediate action, and the consequences that carry forward. Merge isolated one-sentence narration into the paragraph it belongs to unless the scene genuinely changes focus or location. Do not merely add explanatory paragraphs after the scene.
+Apply the concise style to the full manuscript, including older chapters. Revise in bounded batches. Preserve events, established facts, chronology, and character voice. Remove repetition, compress explanations, and clarify action. Do not pad scenes or replace them with summaries. Record each revised chapter and check continuity before moving on.
 
-Work in bounded chapter batches and record exactly which chapters have been revised. The First Room sequence is foundational and deserves particular care: its domestic setting, municipal geography, courtyard, doors, maintenance activity, and gradual dimensional discoveries should feel like a continuous inhabited history rather than a chain of plot beats. Longer prose should make evidence, atmosphere, and choices more tangible, not solve questions prematurely or inflate every event into a revelation.
+## Publishing revision
 
-## Publishing-length revision
-
-The manuscript now follows [PUBLISHING_STANDARD.md](PUBLISHING_STANDARD.md). Revise the books themselves in sequence, not merely their instructions. Standard chapters should generally reach 4,000–7,000 words through fully developed scenes, character interaction, environmental continuity, and consequential turns. Major chapters may run longer when the material earns it. Do not pad or repeat. Preserve canon, and keep research notes and production commentary outside reader-facing prose.
-
-The Bill chapter is the first expanded chapter under this standard. Apply the same standard to the remaining chapters and connected books after reading their full continuity context. Maintain a revision ledger so the books become coherent manuscripts rather than a set of individually polished but disconnected passages.
+Do not target a word count. Chapter length follows the material. Keep scenes complete, but remove anything that repeats, delays, or explains what the reader already understands. Maintain a revision ledger and verify continuity across adjacent chapters.
 
 ## Cognitive tempo: quick minds, consequential action
 

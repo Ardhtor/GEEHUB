@@ -2,10 +2,10 @@
 
 **Work:** *The Kirk Expedition*  
 **Status:** working editorial map, 25 November 2026  
-**Scope:** canonical Chapters I–IX and the supporting Book II spatial, relationship, and Evermeasure records.  
+**Scope:** canonical Chapters I–X and the supporting Book II spatial, relationship, Evermeasure, and expansion-paper records.  
 **Purpose:** preserve the order of events, distinguish established facts from unresolved questions, and guide the whole-book revision without inventing dates, measurements, or outcomes.
 
-This map is a navigation aid for revision, not a replacement for the chapters. The scenes remain the source of narrative truth. Where the chapters establish sequence but not elapsed time, the map records the sequence and leaves the calendar open. Where a place has been named but not surveyed, it remains named and unmeasured. Where a character has made a promise, the promise remains a choice that must be lived rather than a guarantee that future conflict has disappeared.
+This map is a navigation aid for revision, not a replacement for the chapters. The scenes remain the source of narrative truth. Where the chapters establish sequence but not elapsed time, the map records the sequence and leaves the calendar open. Where a place has been named but not surveyed, it remains named and unmeasured. Promises remain choices renewed through conduct; the chronology records what has happened without deciding in advance how a relationship must develop.
 
 ## Chronology of the present manuscript
 

@@ -146,3 +146,10 @@ The motif is shared across the three principal works, but its expression must ar
 **Production priority:** Book II remains the immediate writing priority, followed by Book III. This three-work motif map does not reorder that production schedule or conflate the three principal manuscripts with the separate numbered Book II and Book III production sequence. For Book II, use the motif first as a quiet nature-walk episode or recurring mode of attention within the Kirk Expedition's existing geography. Only introduce a literal mouse or divine identity if the manuscript earns it through scene and continuity.
 
 **Writing rule:** preserve the original phrase, “God as an eclectic mouse,” as the seed. Keep the humour gentle and the divinity curious rather than grandiose. The mouse's power is attention: it makes a world by noticing what is already there and carrying unlikely things into relation. Do not flatten this into a moral lesson or a mechanical allegory.
+
+
+## Shared comic intelligence
+
+All three books carry the same underlying wit without sharing one uniform speaking voice. Their humour should be present in ordinary life as well as in contests, journeys, discoveries, and crises: teasing that shows familiarity, precise observations that catch a man out, boasts that provoke an ingenious answer, practical problems that become unexpectedly funny, and reversals that reveal what somebody really wanted. The recent Kirk attention contest is a useful tonal reference: the blocking campaign is absurd, each man's tactic reflects his temperament, and Kirk's response restores agency without flattening the affection underneath.
+
+Keep the comedy specific to the people and place. Preserve the books' separate atmospheres, narrative methods, and character voices. Do not turn every man into a quip machine, make the narrators explain jokes, or use sarcasm to undercut sincere emotion. Let wit reveal character and alter the social movement of a scene. Apply this standard retrospectively to existing chapters and manuscripts as well as future writing; the editorial directive governs the actual revision work, not just the style description.

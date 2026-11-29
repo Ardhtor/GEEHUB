@@ -366,7 +366,7 @@ async function markScenePlateCameraAsIndependentlyVerified(fixture) {
   receipt.cameraRegistrationIndependentlyVerified = true;
   receipt.sourceEvidence = evidence;
   await writeJson(receiptPath, receipt);
-  return receiptPath;
+  return { receiptPath, cameraArtifact };
 }
 
 async function withFixture(options, run) {
@@ -629,14 +629,15 @@ test("writes a verified single-frame PNG and binds every persisted input receipt
 
 test("inherits independently measured camera evidence through frame and sequence receipts", async () => {
   await withFixture({}, async fixture => {
-    await markScenePlateCameraAsIndependentlyVerified(fixture);
+    const cameraEvidence = await markScenePlateCameraAsIndependentlyVerified(fixture);
     const result = await compose(fixture);
     assert.equal(result.cameraRegistrationIndependentlyVerified, true);
     assert.equal(result.cameraRegistrationVerificationInheritedFromScenePlateReceipt, true);
     assert.equal(result.scenePlate.cameraRegistrationIndependentlyVerified, true);
     const receipt = JSON.parse((await readFile(result.receiptPath)).toString("utf8"));
     assert.equal(receipt.cameraRegistrationIndependentlyVerified, true);
-    assert.equal(receipt.scenePlate.cameraRegistrationArtifactSha256, receipt.scenePlate.cameraRegistrationArtifactSha256);
+    assert.equal(receipt.scenePlate.cameraRegistrationArtifactSha256, cameraEvidence.cameraArtifact.sha256);
+    assert.equal(receipt.scenePlate.cameraRegistrationReceiptSha256, cameraEvidence.cameraArtifact.receiptSha256);
   });
 
   await withSequenceFixture({}, async fixture => {
@@ -653,7 +654,7 @@ test("inherits independently measured camera evidence through frame and sequence
 
 test("rejects independently verified camera flags without matching file-backed evidence", async () => {
   await withFixture({}, async fixture => {
-    const receiptPath = await markScenePlateCameraAsIndependentlyVerified(fixture);
+    const { receiptPath } = await markScenePlateCameraAsIndependentlyVerified(fixture);
     const receipt = JSON.parse((await readFile(receiptPath)).toString("utf8"));
     receipt.sourceEvidence.frames[0].timeSeconds += 0.25;
     await writeJson(receiptPath, receipt);

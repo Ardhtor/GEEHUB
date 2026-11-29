@@ -53,6 +53,7 @@ This is the local navigation page for `novel/`. The lists below link to immediat
 - [`CONTINUATION_REGISTER_2026-11-20.md`](./CONTINUATION_REGISTER_2026-11-20.md)
 - [`EDITORIAL_DIRECTIVE.md`](./EDITORIAL_DIRECTIVE.md)
 - [`EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md`](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md)
+- [`THE_CENTURY_CHANGES_HANDS.md`](./THE_CENTURY_CHANGES_HANDS.md) — standalone historical novel following God Daddy through the changing powers and political order of the twenty-first century; opening Sections I–III.
 - [`GEEHUB_LIVING_REVISION_ENGINE.md`](./GEEHUB_LIVING_REVISION_ENGINE.md)
 - [`HULUMS_CAVE_VIDEO_LAYER.md`](./HULUMS_CAVE_VIDEO_LAYER.md)
 - [`JOSEPH_KIRK_CONTINUITY.md`](./JOSEPH_KIRK_CONTINUITY.md)

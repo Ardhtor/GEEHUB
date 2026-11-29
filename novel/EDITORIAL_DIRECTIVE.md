@@ -179,6 +179,11 @@ These rules apply across all three works, their older chapters, companion passag
 
 
 
+
+## Established lovers and remembered sexual intimacy
+
+When the source or the user's direction establishes that two adult characters are already in love and have had sex, write that as settled relationship history. Do not downgrade them to tentative friends, imply that intimacy is merely potential, or make them repeatedly prove the relationship. Their shared sexual history can be clear without graphic description: familiarity with one another's bodies, private ease, remembered nights together, waking beside one another, the trust to initiate or receive touch, and the unremarkable intimacy of being alone. Let that history shape how they move and speak in public as well as in private. An unnamed or faceless character may remain unnamed and faceless; anonymity is not a gap to be filled with an invented identity. Preserve the specificity of the bond through what the lovers know and remember about each other.
+
 ## Emotive physical comedy and ordinary tenderness
 
 When a scene involves extraordinary bodies, exaggerated scale, or an improbable physical situation, let the emotion remain recognisably ordinary. A man may be astonishing to look at and still be cold, hungry, amused, embarrassed, tired, or pleased that his friends came along. Let physical scale affect the setting in concrete, sometimes funny ways: water displaced, a chair tested, a doorway filled, a towel found to be too small, a familiar path taken slowly. Do not turn every such detail into spectacle. Balance the grand image with small human actions, casual speech, teasing, food, weather, clothing, and the practical care men show one another. Humour should come from character and circumstance, not from contempt. Let affection appear in proximity, patience, shared routines, and the freedom to enjoy being seen. Keep bodies individual and expressive; never substitute an anatomy inventory for a man's presence. The scene may be playful, visually extravagant, and emotionally sincere at the same time.

@@ -57,17 +57,17 @@ Chase keeps the map's three evidence layers separate: direct measurements, Kirk'
 
 ## Competitive culture — the Evermeasure
 
-The residents' instinct to compete and show off is a permanent feature of Book II, not a temporary period of rivalry. A demonstration invites a response; the response establishes a new standard; the new standard becomes the next man's starting point. The cycle passes between physique, sport, technical skill, architecture, timing, precision, hospitality, humour, and personal style. No single ranking captures the whole culture, and no final champion ends it.
+The residents enjoy showing one another what they can do. A demonstration may invite a question, an appreciative remark, a suggestion, or an optional attempt of one's own. Sometimes the men compare methods; sometimes they simply enjoy watching. Their interests range across physique, sport, technical skill, architecture, timing, precision, hospitality, humour, and personal style. No single ranking captures the culture, and no one is expected to turn every gathering into a contest.
 
 The first formal expression is the **Evermeasure**, the continuing exhibition and challenge practice established in Chapter VII. The **Evermeasure Board** is fixed to the common pavilion wall. It preserves dated achievements, methods, previous records, and next challenges. It does not reduce the men to a permanent hierarchy or erase a result when it is surpassed. The Long Return remains cooperative in its original form; later competitive variations must retain voluntary participation, alternate routes, and recovery points. Chapter IX introduces the **Narrow Turn**, a temporary, adjustable mock-up assembled inside the pavilion to test the removable display frame. It is an apparatus, not a new geographic landmark: it does not alter the Cedar Span or the Twin Grounds. Its two records distinguish the cleanest controlled passage from the fastest clean passage, and the method remains provisional until repeated on another day. Robert also builds a miniature-theatre reconstruction with separate views of the carriers' hands and the far corner; it explains the geometry but is not source footage or a substitute for the recorded attempts.
 
 | ID | Feature | Location | Function | Status |
 |---|---|---|---|---|
 | `evermeasure-board` | Evermeasure Board | Common pavilion | Permanent archive of demonstrations, records, methods, and next challenges | Established |
-| `evermeasure` | The Evermeasure | Shared green and pavilion | Recurring exhibition and one-upmanship culture | Established |
+| `evermeasure` | The Evermeasure | Shared green and pavilion | Recurring exhibition and optional shared play | Established |
 | `narrow-turn-mock-up` | Narrow Turn mock-up | Common pavilion | Temporary adjustable test apparatus for paired frame carries | First two pairs passed; repeatability pending |
 
-The phrase **forever** refers to the continuing and inheritable nature of the practice: each result becomes material for another attempt. It does not require every gathering to be competitive. Private rooms, quiet days, meals, care, and relationships remain necessary parts of the residents' lives.
+The phrase **forever** refers to the continuing and inheritable nature of the practice: each result may become material for another attempt, a new design, or a story the men enjoy remembering. It does not require another attempt. Private rooms, quiet days, meals, care, and relationships remain necessary parts of the residents' lives.
 
 ## Residents and ongoing life
 

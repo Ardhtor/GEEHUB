@@ -115,6 +115,9 @@ The Tractus World Atlas states that worlds and canons remain distinct. A method 
 - The Twin Grounds, Cedar Span, eastern hollow, viewing arch, first playable Long Return route, and the Evermeasure Board in the common pavilion.
 - The Evermeasure as a recurring exhibition and challenge cycle with no final champion.
 - The temporary Narrow Turn mock-up and Joseph's revised oak corner cradle; two carrier pairs have passed, while a fresh-day repeatability test remains open.
+- The proposed Record House and preliminary room programme; the site is not approved and construction has not begun.
+- The western route survey, with measured, observed, and unresolved sections kept distinct.
+- The proposed second movement route and modular cabinet prototype; both require further tests.
 - The Measure House's dated map archive and the residents' continued domestic, workshop, kitchen, route, and archival routines.
 - Andrew's increasing need for Kirk's attention and the resulting pressure on Joseph's access to shared time, as developed in [Chapter IV — The Promises That Keep](./BOOK_II_CHAPTER_IV_THE_PROMISES_THAT_KEEP.md) and [Chapter V — Four Mansions](./BOOK_II_CHAPTER_V_FOUR_MANSIONS.md).
 

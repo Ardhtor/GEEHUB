@@ -98,4 +98,4 @@ The character directory now has a [Wider Character and Ensemble Register](ENSEMB
 
 ## New character — 29 November 2026
 
-- [David](records/DAVID.md) — newly named adult male character. His identity is established; appearance, voice, biography, relationships, and story placement remain open for development through scenes.
+- [David](records/DAVID.md) — newly named cat character. His individual appearance, temperament, history, and relationships remain open for development through scenes.

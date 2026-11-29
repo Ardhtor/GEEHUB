@@ -1,7 +1,7 @@
-# GEEHUB Production Priority — Book III continuation with Book II continuity retained
+# GEEHUB Production Priority — Book III drafting with manuscript continuity retained
 
 **Latest user direction:** 28 November 2026  
-**Active writing:** Book III — *The Many Open Ends*, confirmed by the user as the numbered third book; continue from Section XXXVII.  
+**Active writing:** Book III — *The Many Open Ends*, confirmed by the user as the numbered third book; the manuscript currently reaches Section L, “God Daddy.” Continue from the actual end of the source manuscript, not the obsolete Section XXXVII cursor.  
 **Book II status:** The Kirk Expedition remains unfinished and its completion register stays active. The earlier Book II-first order is superseded for the current writing session by the user's direct instruction to keep writing Book III.  
 **Source of truth:** This file records the latest explicit production direction; update it when the user changes the order.
 
@@ -9,13 +9,13 @@
 
 ### Book II — the Kirk Expedition (unfinished; continuity retained)
 
-Book II is the active manuscript. Its current numbered sequence is held in `novel/chapters/` and presently contains Chapters I–IX. The book is not finished: no concluding chapter is currently registered, and the nine chapters have not completed the whole-book continuity and final editorial process. All nine chapters have received first body-level line edits. The current narrative census is 33,723 words. Whole-book continuity review and final copyedit remain open.
+The Kirk Expedition sequence is a separate Book II manuscript strand held in `novel/chapters/`. Chapters I–X are present. The previous completion register measured and revised only Chapters I–IX; Chapter X must be added to the census and reviewed before any whole-book completion claim. The expedition remains unfinished, and its continuity and final editorial work remain open.
 
 Finishing Book II means more than adding the next chapter. Work must return to the existing sequence, develop each chapter in canonical order, reconcile its continuity, continue the story through its natural ending, and then perform the whole-book editorial close-out. The chapter expansion protocol remains in force.
 
 ### Active — Book III: *The Many Open Ends*
 
-The user confirmed on 28 November 2026 that *The Many Open Ends* is Book III and directed continued writing. Its source manuscript is `novel/EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md`. Continue from Section XXXVII, preserve its established locations and unresolved matters, and keep its own chapter sequence. The title *The Many Open Ends* remains the manuscript title; Book III is its series position. The Expansion Atlas Volume III — The People remains a supporting atlas, not the novel itself.
+The user confirmed on 28 November 2026 that *The Many Open Ends* is Book III and directed continued writing. Its source manuscript is `novel/EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md`. Continue from the actual manuscript endpoint, currently Section L, “God Daddy.” Preserve established locations, character knowledge, unresolved matters, and the distinct history of the Book I voice and post-book God Daddies cycles. The title *The Many Open Ends* remains the manuscript title; Book III is its series position. The Expansion Atlas Volume III — The People remains a supporting atlas, not the novel itself.
 
 ## Dropbox production state
 
@@ -77,7 +77,7 @@ Narrative word counts below exclude the separate continuity record at the end of
 5. Perform the whole-book continuity sweep, copyedit, contents/index reconciliation, and final proof.
 6. Mark Book II complete, then open the Book III census and production register.
 
-**Priority rule:** Book II first. Book III second. The wider corpus remains available for reference and continuity, but it is not a reason to split the active production effort.
+**Priority rule:** Book III is the current user-directed writing focus. The Kirk Expedition's Book II continuity and completion register remain active in parallel as records, but they do not override the current Book III instruction. Do not confuse the Kirk Expedition's chapter numbering with the separate Golden Lion saga. For manuscript authority and boundaries, follow [Novel Manifest](MANIFEST.md).
 
 
 ## Thematic material retained for Book II

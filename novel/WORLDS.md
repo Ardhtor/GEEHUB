@@ -599,3 +599,11 @@ NICK: A detail returns in MUSCLE MYTH: Footsteps cross the stone. A man near the
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was lore/MUSCLE_MYTH_GENTLE_KING_LION.md.
 
 Source retained: lore/MUSCLE_MYTH_GENTLE_KING_LION.md. Pressure 0.94; memory 1.00.
+
+## MUSCLE MYTH / pulse 402 / ROUTE_OPEN
+
+SETH: A line becomes visible between MUSCLE MYTH and COLOSSAL ESCALATION. The archive names the relation "THE CITY LEARNS HIS NAME".
+
+NICK: At monumental scale, routes and public spaces reorganize around a recognizable person without turning him into an anonymous landmark. The current place remains visible; the route is open, but nobody has crossed it yet.
+
+Source retained: lore/MUSCLE_MYTH_GENTLE_KING_LION.md. Pressure 1.00; memory 1.00.

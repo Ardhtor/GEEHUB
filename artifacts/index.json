@@ -23408,6 +23408,96 @@
       "canon": "unclassified",
       "dreamable": true,
       "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "activity-world-pulse-000402",
+      "created_at": "2026-11-29T19:19:29.463910+00:00",
+      "source": "tractus-world-engine",
+      "kind": "activity-event",
+      "title": "MUSCLE MYTH",
+      "content": "SETH: A line becomes visible between MUSCLE MYTH and COLOSSAL ESCALATION. The archive names the relation \"THE CITY LEARNS HIS NAME\".\n\nNICK: At monumental scale, routes and public spaces reorganize around a recognizable person without turning him into an anonymous landmark. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "lineage": {
+        "event_id": "world-pulse-000402",
+        "event": {
+          "id": "world-pulse-000402",
+          "pulse": 402,
+          "time": "2026-11-29T19:19:29.463910+00:00",
+          "actor": "KIRK",
+          "world": "MUSCLE MYTH",
+          "region_id": "muscle-myth",
+          "previous_region_id": "muscle-myth",
+          "phase": "ROUTE_OPEN",
+          "source": "lore/MUSCLE_MYTH_GENTLE_KING_LION.md",
+          "desire_state": "tension",
+          "action": "SETH: A line becomes visible between MUSCLE MYTH and COLOSSAL ESCALATION. The archive names the relation \"THE CITY LEARNS HIS NAME\".\n\nNICK: At monumental scale, routes and public spaces reorganize around a recognizable person without turning him into an anonymous landmark. The current place remains visible; the route is open, but nobody has crossed it yet.",
+          "narrative_rule": "arrival activates aftermath",
+          "relation": "THE CITY LEARNS HIS NAME",
+          "next_region": "colossal-escalation",
+          "pressure": 1.0,
+          "memory": 1.0,
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-11-29T19:19:29.463910+00:00",
+          "inscription": "same-event",
+          "inscription_source": "tractus-world-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "world-production-000402",
+      "created_at": "2026-11-29T19:19:29.463910+00:00",
+      "source": "GEEHUB autonomous world engine",
+      "kind": "world-production",
+      "title": "ROUTE_OPEN / MUSCLE MYTH / lore/MUSCLE_MYTH_GENTLE_KING_LION.md",
+      "content": "SETH: A line becomes visible between MUSCLE MYTH and COLOSSAL ESCALATION. The archive names the relation \"THE CITY LEARNS HIS NAME\".\n\nNICK: At monumental scale, routes and public spaces reorganize around a recognizable person without turning him into an anonymous landmark. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "production_note": "The world resolved its route_open rule and retained the earlier state.",
+      "lineage": {
+        "pulse": 402,
+        "actor": "KIRK",
+        "world": "MUSCLE MYTH",
+        "region_id": "muscle-myth",
+        "source": "lore/MUSCLE_MYTH_GENTLE_KING_LION.md",
+        "phase": "ROUTE_OPEN",
+        "relation": "THE CITY LEARNS HIS NAME"
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue the retained world state"
+    },
+    {
+      "id": "activity-northgate-campus-00233",
+      "created_at": "2026-11-29T19:19:29.573472+00:00",
+      "source": "northgate-campus-engine",
+      "kind": "activity-event",
+      "title": "THE NORTHGATE MATCH",
+      "content": "Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.",
+      "lineage": {
+        "event_id": "northgate-campus-00233",
+        "event": {
+          "id": "northgate-campus-00233",
+          "cycle": 233,
+          "world_pulse": 402,
+          "at": "2026-11-29T19:19:29.573472+00:00",
+          "region": "northgate-university",
+          "title": "THE NORTHGATE MATCH",
+          "kind": "sport",
+          "participants": [
+            "Noah Bell",
+            "Adrian Varga",
+            "Dan Roman"
+          ],
+          "description": "Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.",
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-11-29T19:19:29.573472+00:00",
+          "inscription": "same-event",
+          "inscription_source": "northgate-campus-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
     }
   ]
 }

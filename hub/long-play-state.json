@@ -4,12 +4,24 @@
   "status": "ACTIVE",
   "rule": "Each scheduled cycle advances the inherited world one step. Nothing is reset; each cycle appends memory and queues concrete renderer work.",
   "cadence": "15 minutes",
-  "cycle": 252,
-  "currentAgent": "tyler",
+  "cycle": 253,
+  "currentAgent": "andrew",
   "currentRegion": "colossal-escalation",
-  "scale": 18.58,
-  "lastRun": "2026-11-29T13:06:04.042Z",
+  "scale": 18.66,
+  "lastRun": "2026-11-29T21:18:56.694Z",
   "history": [
+    {
+      "cycle": 253,
+      "agent": "andrew",
+      "previousRegion": "muscle-myth",
+      "region": "colossal-escalation",
+      "relation": "THE CITY LEARNS HIS NAME",
+      "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+      "priorScale": 18.58,
+      "scale": 18.66,
+      "recording": "scheduled-recording-00253",
+      "at": "2026-11-29T21:18:56.694Z"
+    },
     {
       "cycle": 252,
       "agent": "tyler",
@@ -1197,18 +1209,6 @@
       "scale": 12.38,
       "recording": "scheduled-recording-00154",
       "at": "2026-11-03T19:25:20.857Z"
-    },
-    {
-      "cycle": 153,
-      "agent": "andrew",
-      "previousRegion": "beefythiq",
-      "region": "facility",
-      "relation": "THE ROOM GETS SMALLER",
-      "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-      "priorScale": 12.18,
-      "scale": 12.26,
-      "recording": "scheduled-recording-00153",
-      "at": "2026-11-03T11:57:35.768Z"
     }
   ],
   "previousRegion": "muscle-myth",
@@ -1217,10 +1217,10 @@
   "regionVisits": {
     "deep-lore": 14,
     "kingdom-land": 2,
-    "colossal-escalation": 16,
+    "colossal-escalation": 17,
     "embodied-scale": 15,
     "discovery": 13,
-    "muscle-myth": 11,
+    "muscle-myth": 12,
     "veyrthalis": 13,
     "facility": 15,
     "complex": 14,
@@ -1242,10 +1242,10 @@
   "lastRegionAt": {
     "deep-lore": "2026-11-06T15:17:54.601671+00:00",
     "kingdom-land": "2026-10-10T23:39:46.635Z",
-    "colossal-escalation": "2026-11-29T13:06:04.042Z",
+    "colossal-escalation": "2026-11-29T21:18:56.694Z",
     "embodied-scale": "2026-11-28T04:54:39.587725+00:00",
     "discovery": "2026-11-06T00:20:20.894720+00:00",
-    "muscle-myth": "2026-11-29T11:03:13.011312+00:00",
+    "muscle-myth": "2026-11-29T19:19:29.463910+00:00",
     "veyrthalis": "2026-11-06T07:15:34.935870+00:00",
     "facility": "2026-11-27T23:20:06.734820+00:00",
     "complex": "2026-11-26T14:20:30.285210+00:00",

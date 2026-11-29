@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00252.json",
+  "activeRecording": "./recordings/scheduled-recording-00253.json",
   "activeEncounter": {
     "regionId": "colossal-escalation",
     "regionName": "COLOSSAL ESCALATION",
     "subject": {
-      "agent": "tyler",
-      "scale": 18.58,
+      "agent": "andrew",
+      "scale": 18.66,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / MUSCLE MYTH → COLOSSAL ESCALATION / TYLER",
+    "intent": "LONG PLAY / MUSCLE MYTH → COLOSSAL ESCALATION / ANDREW",
     "continuity": [
       "face",
       "identity",
@@ -21,7 +21,7 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 18.53× → 18.58×",
+      "scale 18.58× → 18.66×",
       "MUSCLE MYTH → COLOSSAL ESCALATION",
       "relation: THE CITY LEARNS HIS NAME",
       "room clearance recalibrated",
@@ -37,18 +37,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-11-29T13:06:04.042Z",
+  "snapshot": "2026-11-29T21:18:56.694Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 252,
-    "agent": "tyler",
+    "cycle": 253,
+    "agent": "andrew",
     "previousRegionId": "muscle-myth",
     "regionId": "colossal-escalation",
     "relation": "THE CITY LEARNS HIS NAME",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 18.53,
-    "scale": 18.58,
-    "recording": "scheduled-recording-00252",
-    "at": "2026-11-29T13:06:04.042Z"
+    "previousScale": 18.58,
+    "scale": 18.66,
+    "recording": "scheduled-recording-00253",
+    "at": "2026-11-29T21:18:56.694Z"
   }
 }

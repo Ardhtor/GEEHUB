@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-11-29T13:06:04.042Z",
+  "generated": "2026-11-29T21:18:56.694Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00253",
+      "at": "2026-11-29T21:18:56.694Z",
+      "from": "geehub-long-play",
+      "to": "andrew",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / MUSCLE MYTH → COLOSSAL ESCALATION / ANDREW",
+      "body": "The world crossed the existing relation \"THE CITY LEARNS HIS NAME\" from MUSCLE MYTH into COLOSSAL ESCALATION. Scale increased from 18.58× to 18.66×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00253",
+      "live": true,
+      "regionId": "colossal-escalation",
+      "previousRegionId": "muscle-myth",
+      "relation": "THE CITY LEARNS HIS NAME"
+    },
     {
       "id": "scheduled-long-play-00252",
       "at": "2026-11-29T13:06:04.042Z",
@@ -1482,21 +1497,6 @@
       "regionId": "deep-lore",
       "previousRegionId": "veyrthalis",
       "relation": "DEPARTURE LEAVES A SHAPE"
-    },
-    {
-      "id": "scheduled-long-play-00156",
-      "at": "2026-11-04T06:28:24.182Z",
-      "from": "geehub-long-play",
-      "to": "luke",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / DISCOVERY → VEYRTHALIS / LUKE",
-      "body": "The world crossed the existing relation \"THE DOOR REMEMBERS\" from DISCOVERY into VEYRTHALIS. Scale increased from 12.42× to 12.45×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00156",
-      "live": true,
-      "regionId": "veyrthalis",
-      "previousRegionId": "discovery",
-      "relation": "THE DOOR REMEMBERS"
     }
   ]
 }

@@ -1,7 +1,7 @@
 # Book II Completion Register — The Kirk Expedition
 
 **Priority:** First active manuscript. Book III follows only after Book II is complete.  
-**Status as of 25 November 2026:** In progress; nine numbered chapters present; whole-book completion not achieved.  
+**Status as of 29 November 2026:** In progress; ten numbered chapter files are present; only Chapters I–IX have the measured baseline and recorded first body-level edit pass. Chapter X is present but not yet incorporated into the census; whole-book completion not achieved.  
 **Source of truth:** `novel/chapters/BOOK_II_CHAPTER_*.md`; supporting records in this directory and `characters/`.
 
 ## Census baseline
@@ -78,7 +78,7 @@ Book II is not complete merely because Chapter IX has been drafted or because th
 
 ## Next operation
 
-The [Book II Chronology and Open Threads](BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md) now consolidates the relative sequence, geography, relationships, Evermeasure development, and unresolved consequences across Chapters I–IX. The first body-level line-edit pass is complete across Chapters I–IX. The ending-compression passes removed 1,518 words across the book. The in-chapter pass across Chapters V–VIII removed 627 words: 225 from Chapter V, 170 from Chapter VI, 155 from Chapter VII, and 77 from Chapter VIII. A further pass across Chapters I, II, IV, and IX removed 451 words: 107, 101, 167, and 76 respectively. A further 19-word correction in Chapter VII removes a premature reference to a later event, bringing the combined reduction to 2,615 words. The focused in-chapter compression pass is now complete across Chapters I–IX. The next operation is the whole-book continuity sweep, followed by final copyedit and source verification. Continue to Book III only after this register is formally closed.
+The [Book II Chronology and Open Threads](BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md) currently consolidates the relative sequence, geography, relationships, Evermeasure development, and unresolved consequences across Chapters I–IX. Chapter X, “The Papers of the New Country,” is present and must now be brought into that chronology and census. The first body-level line-edit pass is complete across Chapters I–IX. The ending-compression passes removed 1,518 words across the book. The in-chapter pass across Chapters V–VIII removed 627 words: 225 from Chapter V, 170 from Chapter VI, 155 from Chapter VII, and 77 from Chapter VIII. A further pass across Chapters I, II, IV, and IX removed 451 words: 107, 101, 167, and 76 respectively. A further 19-word correction in Chapter VII removes a premature reference to a later event, bringing the combined reduction to 2,615 words. The focused in-chapter compression pass is now complete across Chapters I–IX. The next operation is the whole-book continuity sweep, followed by final copyedit and source verification. Do not treat this register as closed. Chapter X must first be counted, continuity-reviewed, and added to the chronology. The current user-directed writing focus is Book III; this register remains the separate Book II continuity and completion record.
 
 ## Motif held for scene development
 

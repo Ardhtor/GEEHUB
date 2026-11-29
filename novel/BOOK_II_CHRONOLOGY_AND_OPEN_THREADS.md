@@ -180,3 +180,12 @@ The first body-level line-edit pass is complete. The next operation is the whole
 10. **Chapter X:** preserve the six authored roles and the distinction between proposal, observation, and measurement. The Record House remains unbuilt; the western route remains partly unresolved; the cabinet and movement course remain prototypes.
 
 After each line-edit, fetch the committed source again, recalculate the narrative word count excluding the continuity record, update the source hash, and review its influence on the atlas, relationship records, indexes, and later chapters. The final whole-book pass must check chronology, spatial continuity, character agency, repeated motifs, point of view, and the balance between direct observation and interpretation. Book II is not complete until its ending has been earned and the entire manuscript has passed this final continuity and copyedit review.
+
+### Movement 10 — The man who saw God
+
+**Source:** [Chapter XI — The Man Who Saw God and Said God Damn It](chapters/BOOK_II_CHAPTER_XI_THE_MAN_WHO_SAW_GOD_AND_SAID_GOD_DAMN_IT.md)
+
+Chase experiences an overwhelming sense of presence while surveying the western route. He understands it as possibly encountering God, but cannot establish its source or offer a definitive explanation. His spontaneous response is “God damn it.” He records the experience in his own words and asks Senn to preserve it in a personal-experiences register, separate from geographic measurements. Andrew listens without ridicule or pressure and accompanies him back to the survey. Chase intends to return to the western shelf.
+
+**State carried forward:** Chase's account is preserved as a genuine personal experience, not as proof of an external supernatural event or a new geographic feature. The western route remains unfinished and its uncertain sections remain unresolved. No shared religious doctrine is established.
+

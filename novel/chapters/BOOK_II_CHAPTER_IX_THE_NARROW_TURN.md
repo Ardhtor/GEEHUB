@@ -8,7 +8,7 @@ Andrew had returned the next morning to find that the smaller line had acquired 
 
 “You've made my challenge sound like a public examination.”
 
-“I've made it sound like a test,” Chase said.
+“I've made it sound a little more organised,” Chase said.
 
 “Those are usually the same thing.”
 
@@ -64,7 +64,7 @@ Chase checked the frame at rest. The lower rail had been fitted since Michael's 
 
 Andrew took hold of one end. “Then I'll expect it.”
 
-“You can expect it all you like. The corner still moves.”
+“It's good to expect it,” Chase said. “We should still leave room for the corner.”
 
 Gabe stepped beside him. “Let's do the first pass without trying to make it impressive.”
 
@@ -76,7 +76,7 @@ They lifted the frame and approached the mock-up. Andrew took the western end; G
 
 “Nearly,” he said.
 
-“Nearly is not a passage,” Chase replied.
+“Almost,” Chase said gently. “Let's give it a little more room.”
 
 “Nothing touched.”
 
@@ -88,7 +88,7 @@ They lowered the frame onto the protected floor. Robert moved the crosspiece out
 
 The cradle did not make the object lighter. It made the change of grip more deliberate. Andrew could rest the lower rail for a moment without allowing the frame to roll, while Gabe moved his hand to the new position. The upper corner remained clear. The frame came through the turn and settled on the far side without a scrape.
 
-Andrew looked at Joseph. “That's a win.”
+Andrew looked at Joseph. “That worked beautifully.”
 
 “It's a useful result.”
 
@@ -250,7 +250,7 @@ Andrew looked at him. “I wanted you to see the first pass this morning. I kept
 
 “I know. But I wanted you to say it.”
 
-Joseph leaned against the table. “You can ask me what I think. You don't have to turn every thing into a contest to make me look.”
+Joseph leaned against the table. “You can ask me what I think. I like being included. It doesn't have to become a contest.”
 
 Andrew nodded. The remark did not sting as much as it might have earlier. He had asked for a technical opinion and received one. The rest was an admission he had not planned to make.
 
@@ -264,7 +264,7 @@ Andrew nodded. The remark did not sting as much as it might have earlier. He had
 
 Andrew looked down at the drawing. “I don't want to make you compete for a place beside me.”
 
-“Then don't.”
+“I won't,” Andrew said. “I'll ask you directly.”
 
 The answer was plain. Joseph did not make it into a lesson, and Andrew did not try to turn it into a promise that would solve everything. He folded the drawing carefully and placed it on the table.
 

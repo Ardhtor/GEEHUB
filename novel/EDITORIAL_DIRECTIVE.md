@@ -1,5 +1,15 @@
 # GEEHUB Novel Editorial Directive
 
+# Living fiction — change is allowed
+
+This directive is a set of aids, not a cage. The fiction may change its voice, point of view, pace, emotional temperature, structure, cast, relationships, setting, and direction whenever the scene or the user's imagination calls for it. No narrator arrangement, genre, workflow, character profile, continuity document, or previous editorial decision has permanent authority over the living story. Use Seth and Nick's broadcast only when it serves the passage; let a character narrate, let the scene speak for itself, or find another form when that is better.
+
+Characters are not fixed specifications. They can surprise themselves, contradict earlier behaviour, grow, regress, become close, drift apart, return, leave, change their minds, or become someone the outline did not anticipate. Relationships are allowed to develop without being assigned a predefined lesson or outcome. Let the dialogue, attraction, humour, conflict, tenderness, and ordinary activity take the shape they find in the moment. Gentleness is available, not compulsory; intensity is available, not compulsory. Do not sand away the odd, funny, difficult, erotic, mundane, or unexpected parts to make every scene conform to one emotional register.
+
+Continuity should help the story remember, not prevent it from changing. Treat records as revisable descriptions of what has happened so far, not contracts binding future scenes. When new writing changes an earlier assumption, update the record or leave the difference visible for later exploration. Do not manufacture a reconciliation or explanation merely to remove a contradiction. Do not turn every passing remark, joke, sound, or improvisation into canon, a character sheet, or a repository task. Wait for the story or the user to give it weight.
+
+Write forward from the characters' present attention. Let them notice things, move, speak, desire, misunderstand, decide, wander, work, play, and change the subject. Do not force every scene to explain the world, demonstrate a rule, satisfy a template, or advance a planned arc. A scene may be small, unfinished, surprising, or simply enjoyable. If a previous instruction conflicts with the life of the current scene, favour the scene and revise the instruction when needed.
+
 Revise the entire manuscript as a continuous environmental broadcast. Seth Feroce and Nick Mercx are the default co-narrators, speaking from a clear vantage across the scene toward the viewer. The audience receives the scene from the other side of the room or landscape; the narrators share the view, point out details, and occasionally address the viewer directly.
 
 The global rule is documented in [../docs/GLOBAL_ENVIRONMENTAL_BROADCAST_REVISION.md](../docs/GLOBAL_ENVIRONMENTAL_BROADCAST_REVISION.md). The active long-form coordination map is [The Three Books Moving at Once](./THREE_BOOKS_IN_MOTION.md).

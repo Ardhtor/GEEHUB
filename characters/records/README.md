@@ -6,14 +6,14 @@ This is the local navigation page for `characters/records/`. The lists below lin
 
 ## Files
 
-### MD (22)
+### MD (23)
 
 - [`ANDREW.md`](./ANDREW.md)
 - [`ARTHUR.md`](./ARTHUR.md)
 - [`ATLAS.md`](./ATLAS.md)
 - [`CHASE.md`](./CHASE.md)
 - [`DAN_ROMAN.md`](./DAN_ROMAN.md)
-- [`DAVID.md`](./DAVID.md) — newly named adult character; further details remain open.
+- [`DAVID.md`](./DAVID.md) — David, a cat; individual traits remain open.
 - [`DANIEL_GOEBEL.md`](./DANIEL_GOEBEL.md)
 - [`DONGUS.md`](./DONGUS.md)
 - [`DORIAN_VALE.md`](./DORIAN_VALE.md)

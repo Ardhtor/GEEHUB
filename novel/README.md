@@ -132,7 +132,7 @@ This is the local navigation page for `novel/`. The lists below link to immediat
 
 ## Book III — The Many Open Ends
 
-- [The Many Open Ends — working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Book III source; current narrative reaches Section L, “God Daddy.”
+- [The Many Open Ends — working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Book III source; current narrative reaches Section LI, “A Man in the Room.”
 
 ## Book II — Kirk Expedition
 

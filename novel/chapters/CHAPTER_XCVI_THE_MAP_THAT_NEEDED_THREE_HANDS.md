@@ -14,7 +14,7 @@ He had put the register sentence, the painted door, and the circle in the cleari
 
 They were in the old map room, where the long table had been cleared of the spring maintenance plans. Dorian had brought the grounds schedule. Gabe had the room-repair drawings. Joseph had the residence register in its protective sleeve. Andrew had come with coffee and a willingness to be useful that he preferred not to advertise. They had invited two members of the grounds team and the estate archivist, who knew the building's repair history better than anyone else present.
 
-Tyler explained the problem without making it sound more mysterious than it was. The three traces had been found in separate places. Their dates were uncertain, their purposes unknown, and their materials belonged to different kinds of record. A simple map might show that they occupied a shared area of the estate, but that would not establish a relationship. If they wanted to learn anything, they needed to test whether the apparent separation was real.
+Tyler kept the problem plain. The traces came from separate places, their dates and purposes were unknown, and they belonged to different kinds of record. A map could show proximity, not connection. They needed to test the apparent separation.
 
 The first plan was straightforward: plot the three locations against the current estate plan and compare them with the oldest available survey. The archivist warned them that the older plan had been drawn before the west wing was extended. Its reference point was a stone at the north boundary, and that stone had been moved during drainage work. The modern plan used the entrance steps as its datum. Overlaying the two without correction would produce a convincing but false alignment.
 
@@ -80,7 +80,7 @@ Andrew accepted the correction. He had begun the afternoon wanting a solution. N
 
 The archivist suggested a second phase: search the storage rooms for the wooden case and brass key, but only through the existing inventory and with the estate's permission. Nobody proposed opening the wall or excavating the circle. Dorian added that the grounds team should preserve the old marker and record the replacement cedar's position. Gabe offered to draw a reversible panel for the piano recess, so the outline could be inspected without removing any more plaster. Tyler would maintain the three map layers separately until a new piece of evidence justified combining them.
 
-They had not solved the mystery. They had produced a better account of what was known, corrected a misleading map, found two relevant inventory references, recovered an earlier sightline, and designed a non-destructive way to inspect the wall. The work had also changed their understanding of one another. Andrew's suggestion had redirected the survey. Gabe had made the building history legible. Dorian had connected the old photographs to the present grounds. Joseph had found the administrative sequence. Tyler had held the evidence together without pretending that the separate layers were already one story.
+They had not solved the mystery. They had corrected the map, found two inventory references, recovered an earlier sightline, and planned a non-destructive wall inspection. Each man had contributed something distinct: Andrew redirected the survey; Gabe read the building; Dorian connected photographs to the grounds; Joseph found the administrative sequence; Tyler kept the evidence separate.
 
 That evening, the men returned to the dining room. The map sheets were stored flat in the archive cabinet, each with its own date and revision note. Andrew took the seat beside Tyler and asked whether the next survey would involve another long afternoon.
 
@@ -96,7 +96,7 @@ Gabe laughed. “That's the first honest contribution you've made.”
 
 Andrew looked offended for half a second, then grinned. “You want the good coffee, you need a better mission.”
 
-The joke settled the room. It did not erase the work or turn the afternoon into a legend. It made the work something they could remember with pleasure, which was another kind of continuity.
+The joke settled the room. The work remained serious, but now they could remember it with pleasure.
 
 Before they left, Tyler added one final line to the record:
 
@@ -104,7 +104,7 @@ Before they left, Tyler added one final line to the record:
 
 He signed it, then left space for the others.
 
-They signed beneath him, not because they had reached the same interpretation, but because they had taken part in the same work.
+They signed beneath him. Their interpretations differed; the work was shared.
 
 The map needed three hands. The next stage would need more.
 

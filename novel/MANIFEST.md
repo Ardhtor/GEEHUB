@@ -47,7 +47,7 @@ Their domestic scale is essential. Meals, drives, jokes, work, arguments, rest, 
 
 - Source manuscript: [The Many Open Ends](EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md).
 - This is the user-confirmed numbered Book III source.
-- Its narrative currently runs through Section L, “God Daddy.” The older Section XXXVII continuation instruction and older index endpoint at XLIV are stale.
+- Its narrative now runs through Section LI, “A Man in the Room.” God appears physically as a white American man; the older Section XXXVII continuation instruction and older index endpoints at XXXVII and XLIV are stale.
 - The Expansion Atlas and People volume are supporting records, not substitute manuscripts.
 
 ## God and the voices
@@ -56,7 +56,7 @@ Keep these narrative layers distinct unless a later scene explicitly joins them:
 
 - **Big Daddy's Voice:** the ambiguous, recurring voice in Book I. Its source remains disputed in the text.
 - **The God Daddies:** the post-book cycles' name and domestic frame for the continuing group of men. The title alone does not establish a supernatural identity.
-- **God in Book III:** the direct speaking presence in Section L, “God Daddy.” This is a new explicit dramatic relationship in Book III. Let it develop through actual exchanges, consequences, questions, affection, humour, and disagreement. Do not retroactively declare that every earlier voice was the same being.
+- **God in Book III:** the direct speaking presence introduced in Section L, “God Daddy,” and physically present from Section LI, “A Man in the Room.” He appears as a white American man, while the narrative keeps the distinction between His embodied form and His identity. Let it develop through actual exchanges, consequences, questions, affection, humour, and disagreement. Do not retroactively declare that every earlier voice was the same being.
 
 God's unifying presence must not erase the men's separate minds or agency. He may address their immediate thoughts, but he does not turn them into one mind, make them agree, or replace their own judgement. The men remain rough with one another.
 

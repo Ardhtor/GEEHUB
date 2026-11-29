@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-11-28T23:29:33.816Z",
+  "generated": "2026-11-29T03:54:15.748Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00251",
+      "at": "2026-11-29T03:54:15.748Z",
+      "from": "geehub-long-play",
+      "to": "luke",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / COLOSSAL ESCALATION → MUSCLE MYTH / LUKE",
+      "body": "The world crossed the existing relation \"THE CITY LEARNS HIS NAME\" from COLOSSAL ESCALATION into MUSCLE MYTH. Scale increased from 18.50× to 18.53×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00251",
+      "live": true,
+      "regionId": "muscle-myth",
+      "previousRegionId": "colossal-escalation",
+      "relation": "THE CITY LEARNS HIS NAME"
+    },
     {
       "id": "scheduled-long-play-00250",
       "at": "2026-11-28T23:29:33.816Z",
@@ -1482,21 +1497,6 @@
       "regionId": "discovery",
       "previousRegionId": "embodied-scale",
       "relation": "SCALE HAS HISTORY"
-    },
-    {
-      "id": "scheduled-long-play-00154",
-      "at": "2026-11-03T19:25:20.857Z",
-      "from": "geehub-long-play",
-      "to": "joseph",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / THE FACILITY → EMBODIED SCALE / JOSEPH",
-      "body": "The world crossed the existing relation \"THE FLOOR REPLIES\" from THE FACILITY into EMBODIED SCALE. Scale increased from 12.26× to 12.38×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00154",
-      "live": true,
-      "regionId": "embodied-scale",
-      "previousRegionId": "facility",
-      "relation": "THE FLOOR REPLIES"
     }
   ]
 }

@@ -46,13 +46,13 @@ Do not make every character articulate the same authorial philosophy. Let them d
 
 Revise the chapter in place. Retain its established dramatic events, character identities, chronology, meaningful dialogue, and intended unresolved questions. Give each existing event the room it needs: arrival, setting, physical action, differentiated perception, character intention, interaction, consequence, and transition. Add scenes where the chapter's dramatic movement requires them. Develop ordinary life and the material world alongside central events.
 
-Use the established long-form GEEHUB prose standard: substantial connected paragraphs, sustained scenes, lived environmental detail, distinct character behaviour, and a sense that the world continues beyond the immediate plot. Let characters notice, infer, decide, and act with pace. Do not make them repeat obvious points or wait through artificial rounds of exposition.
+Use the concise GEEHUB prose standard: direct sentences, distinct character behaviour, and only the environmental detail the scene needs. Let characters notice, infer, decide, and act. Cut repeated points, artificial deliberation, and explanatory padding.
 
 Expansion is not padding. Do not repeat the same emotional conclusion, restate an event in different words, inflate a minor beat into a revelation, or add unrelated spectacle to reach a word count. A short chapter may remain short when it has a deliberate structural function; record the reason rather than forcing it to 4,000 words.
 
 ### 4. Publishing scale
 
-Use the publishing standard as the default scale: 4,000–7,000 words for a full chapter, and 6,000–9,000 for a major turning-point chapter when the material sustains it. Interludes and deliberately compressed transitions may remain shorter when structurally necessary. Length is evidence of developed dramatic material, not the objective by itself.
+There is no fixed word-count target. A chapter is complete when its dramatic movement is clear and its scenes have earned their length. Keep short chapters short when that is the right form. Never add repetition to satisfy a numerical target.
 
 ### 5. Continuity propagation
 

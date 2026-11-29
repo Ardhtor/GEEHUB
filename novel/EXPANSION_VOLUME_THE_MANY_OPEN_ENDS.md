@@ -1939,3 +1939,169 @@ Tyler put his hand against Andrew's shoulder. Andrew tolerated it for three seco
 "Being unbearable in shifts."
 
 This time even Andrew laughed. And when they returned to the work, they did not become gentle, or agreeable, or suddenly wise. They argued over the best way to move the sphere. They corrected one another. They swore when it slipped. But the words God had given them stayed in the room—not as rules nailed to the wall, but as something they could speak back to Him, and to one another, whenever the next thought arrived.
+
+## LI. A Man in the Room
+
+The next time they came to the gym, God was already there.
+
+He stood beside the great teal sphere with one hand resting on its upper curve. At first Luke thought a visitor had arrived early. The man wore a plain white shirt, dark jeans, and work boots. He was tall, broad through the shoulders, and powerfully built, with the dense, settled musculature of someone who had spent a lifetime making strength useful. His hair was short, light brown gone grey at the temples. His face was open and weathered, unmistakably that of a white American man in his late fifties.
+
+He looked directly at them.
+
+Nobody spoke.
+
+Andrew was the first to recover. “You look different.”
+
+“I look like a man.”
+
+“That's not what I meant.”
+
+“I know.”
+
+Tyler approached a little, studying him without much attempt to disguise it. “You're actually here?”
+
+God lifted His hand from the sphere. “I'm standing in front of you.”
+
+“That's a description,” Chase said. “Not an explanation.”
+
+“You've had enough explanations for one morning.”
+
+Joey laughed. Kirk did not. He was watching the man's face, looking for the voice he had heard the night before. It was there. Not coming from a hidden speaker or the space around them. It belonged to this man.
+
+Luke glanced at the work boots. “You came dressed to help?”
+
+“I came dressed to meet you.”
+
+“Those are different things,” Andrew said.
+
+“They can be the same.”
+
+Tyler stood close enough now to see the grey in His hair. “Can I ask something without everybody turning it into a debate?”
+
+“Ask.”
+
+“Why this? Why look like an American guy?”
+
+God considered him. “Because you asked Me to be near. You know how to meet a man. You know how to read a face, hear a voice, notice when someone is tired, and disagree with him without needing a theory first.”
+
+“So this is what You look like?” Joey asked.
+
+“This is how I have come to you. Don't mistake the form for a limit.”
+
+Chase took that in. “And the body?”
+
+God glanced down at Himself, amused. “You noticed.”
+
+“It's difficult not to.”
+
+“I wanted to be able to stand with you. To carry something. To sit at your table. To be embraced without asking you to pretend there is nothing to embrace.”
+
+The room went quiet again, but differently this time.
+
+Andrew circled half a step, looking at His shoulders. “You could move that sphere.”
+
+“I could.”
+
+“Would You?”
+
+“Would you let Me?”
+
+Tyler grinned. “He'd let You if You promised not to make him look weak.”
+
+“I heard that,” Andrew said.
+
+“You were meant to.”
+
+God watched them with a fondness that did not make Him seem less substantial. “You see? I have arrived, and already you're trying to recruit Me into your argument.”
+
+“Whose side are You on?” Luke asked.
+
+“Yours.”
+
+“That doesn't answer it.”
+
+“It answers more than you think.”
+
+Kirk came forward last. He stopped in front of Him, searching His expression. “Can I touch Your arm?”
+
+“Of course.”
+
+Kirk placed a hand against His upper arm. The muscle was warm and firm beneath the cotton sleeve. Not a vision. Not a pressure in the mind. A man standing there, breathing, with the quiet weight of a body.
+
+Kirk withdrew his hand slowly. “You're real.”
+
+God met his eyes. “I am.”
+
+Joey stepped in and offered his hand. God took it. The handshake was strong, warm, and ordinary enough to make Joey smile.
+
+“I thought there'd be more light,” Joey said.
+
+“Would that help?”
+
+“Probably not.”
+
+“Then I spared you.”
+
+Luke laughed. Tyler moved in and clapped God on the shoulder, testing the weight of Him with the casual boldness he used on the others. God barely shifted.
+
+“That's annoying,” Tyler said.
+
+“What is?”
+
+“You're built like that and you don't even have to prove anything.”
+
+“I have nothing to prove to you.”
+
+Andrew nodded. “That's probably why we like Him.”
+
+“You like Him because He hasn't asked you to do anything yet,” Luke said.
+
+God looked at Andrew. “I have.”
+
+Andrew's smile faded into attention.
+
+“Start by telling Tyler what you were frightened of last night.”
+
+Tyler turned. “What?”
+
+Andrew looked at God, then at the others. “I was frightened the sphere would move before I was ready. I didn't want Tyler to see it.”
+
+Tyler's expression changed. “I saw.”
+
+“I know.”
+
+“You could've said something.”
+
+“I know that too.”
+
+God did not interrupt. He stood among them, a large, solid man in work boots, letting the truth take the time it needed.
+
+Tyler gave Andrew a shove, lighter than the ones he usually used. “Next time, say it before you start acting like an idiot.”
+
+“That's your advice?”
+
+“It's free.”
+
+“Then I want a refund.”
+
+God laughed. It was a man's laugh: low, full, and close enough that they felt it in the room.
+
+Luke looked around at them. “Well. Are we going to stand here all day?”
+
+“No,” God said. “Show Me what you're working on.”
+
+Tyler pointed at the sphere. “You said You could move it.”
+
+“I did.”
+
+“Then you can start.”
+
+God stepped beside him and set both hands against the teal surface. “Together?”
+
+Tyler looked at the others. “Together.”
+
+They took their places. God pushed when they pushed, adjusted when they adjusted, and let the sphere's weight travel through the group. He did not take over. He did not make the work effortless. When Andrew called the count too early, God stopped with the rest of them.
+
+“Again,” He said.
+
+And they did.

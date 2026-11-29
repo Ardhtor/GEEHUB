@@ -1,6 +1,6 @@
 # The Three Books Moving at Once
 
-This is the working map for the three principal long-form books presently being developed in GEEHUB. Their titles and internal histories remain distinct. They share a world of roads, houses, halls, ships, workshops, libraries, forests, signals, remembered objects, and men whose actions may reach farther than they expect. The [Book II Chronology and Open Threads](BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md) is the relative-sequence and continuity index for the Kirk Expedition; it records the nine-chapter order without assigning unsupported calendar dates.
+This is the working map for the three principal long-form books presently being developed in GEEHUB. Their titles and internal histories remain distinct. They share a world of roads, houses, halls, ships, workshops, libraries, forests, signals, remembered objects, and men whose actions may reach farther than they expect. The [Book II Chronology and Open Threads](BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md) is the relative-sequence and continuity index for the Kirk Expedition; it records the current nine-chapter chronology baseline; Chapter X exists in the manuscript and remains to be integrated without assigning unsupported calendar dates.
 
 ## The three books
 
@@ -30,7 +30,7 @@ Seth and Nick remain the principal voices who look across the scene with the rea
 
 ## Present working order
 
-**User direction, 28 November 2026:** *The Many Open Ends* is confirmed as Book III. The earlier Book II-first schedule remains part of the project's history, but the user has now explicitly resumed Book III drafting. Continue the Book III manuscript from its latest numbered section while preserving Book II's separate continuity and completion register. See [Production Priority](PRODUCTION_PRIORITY.md) and [Book II Completion Register](BOOK_II_COMPLETION_REGISTER.md).
+**User direction, 28 November 2026:** *The Many Open Ends* is confirmed as Book III. The earlier Book II-first schedule remains part of the project's history, but the user has now explicitly resumed Book III drafting. Continue the Book III manuscript from its current endpoint, Section L, “God Daddy.” while preserving Book II's separate continuity and completion register. See [Production Priority](PRODUCTION_PRIORITY.md) and [Book II Completion Register](BOOK_II_COMPLETION_REGISTER.md).
 
 - Preserve each book's own latest point and unresolved events.
 - Keep Book II's completion work and continuity register intact; Book III drafting is now active by the user's latest direction.
@@ -43,7 +43,7 @@ Seth and Nick remain the principal voices who look across the scene with the rea
 
 ## Book III continuation — 28 November 2026
 
-The user confirmed *The Many Open Ends* as numbered Book III and directed continued writing. Section XXXVII, “The Chair's First Owner,” is now part of the source manuscript. It advances the Archive chair, Elias Venn, the old reading room photograph, the Convent drain, and the test hinge plate without collapsing uncertain evidence into a solved mystery.
+The user confirmed *The Many Open Ends* as numbered Book III and directed continued writing. Section XXXVII, “The Chair's First Owner,” remains part of the source manuscript; the manuscript has since advanced through Section L, “God Daddy.” It advances the Archive chair, Elias Venn, the old reading room photograph, the Convent drain, and the test hinge plate without collapsing uncertain evidence into a solved mystery.
 
 ## First braided revision pass — 20 November 2026
 

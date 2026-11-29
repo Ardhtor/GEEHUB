@@ -57,7 +57,7 @@ Their domestic scale is essential. Meals, drives, jokes, work, arguments, rest, 
 - It begins in late 1999 and follows the uneven redistribution of power: the post-Soviet transition, China's expanding industrial and geopolitical role, European integration, India's growth, the changing position of the United States, and the consequences of the post-September 11 security era.
 - Treat historical events as the setting and pressure of lived scenes, not as a lecture or a retrospective list. Keep distinctions between states, governments, populations, institutions, and armed groups clear. Track both the measurable rise or decline of national power and the lives affected by it.
 - God Daddy remains a participant with work, relationships, judgement, and limits. His youthful embodied appearance does not require the narrative to explain his nature or turn every historical event into a supernatural allegory.
-- The current opening contains Sections I–III, ending in autumn 2001. Continue chronologically, with room for time jumps when the intervening changes are shown through their consequences.
+- The current opening contains Sections I–IV, ending in Italy in early 2002. Section IV follows the euro's arrival as cash, Italian manufacturing, regional disparities, public institutions, and Italy's place in an integrating Europe. Continue chronologically, with room for time jumps when the intervening changes are shown through their consequences.
 
 ## God and the voices
 

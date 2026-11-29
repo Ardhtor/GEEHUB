@@ -22777,6 +22777,96 @@
       "canon": "unclassified",
       "dreamable": true,
       "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "activity-world-pulse-000395",
+      "created_at": "2026-11-29T11:03:13.011312+00:00",
+      "source": "tractus-world-engine",
+      "kind": "activity-event",
+      "title": "MUSCLE MYTH",
+      "content": "SETH: Amber light collects along the carved shoulder of a figure in the recessed arch. Resin-dark beams reflect a dull shine where generations of hands have passed.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "lineage": {
+        "event_id": "world-pulse-000395",
+        "event": {
+          "id": "world-pulse-000395",
+          "pulse": 395,
+          "time": "2026-11-29T11:03:13.011312+00:00",
+          "actor": "LUKE",
+          "world": "MUSCLE MYTH",
+          "region_id": "muscle-myth",
+          "previous_region_id": "muscle-myth",
+          "phase": "ATMOSPHERE",
+          "source": "lore/MUSCLE_MYTH_GENTLE_KING_LION.md",
+          "desire_state": "attention",
+          "action": "SETH: Amber light collects along the carved shoulder of a figure in the recessed arch. Resin-dark beams reflect a dull shine where generations of hands have passed.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+          "narrative_rule": "approach extends geography",
+          "relation": null,
+          "next_region": null,
+          "pressure": 1.0,
+          "memory": 1.0,
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-11-29T11:03:13.011312+00:00",
+          "inscription": "same-event",
+          "inscription_source": "tractus-world-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "world-production-000395",
+      "created_at": "2026-11-29T11:03:13.011312+00:00",
+      "source": "GEEHUB autonomous world engine",
+      "kind": "world-production",
+      "title": "ATMOSPHERE / MUSCLE MYTH / lore/MUSCLE_MYTH_GENTLE_KING_LION.md",
+      "content": "SETH: Amber light collects along the carved shoulder of a figure in the recessed arch. Resin-dark beams reflect a dull shine where generations of hands have passed.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "production_note": "The world resolved its atmosphere rule and retained the earlier state.",
+      "lineage": {
+        "pulse": 395,
+        "actor": "LUKE",
+        "world": "MUSCLE MYTH",
+        "region_id": "muscle-myth",
+        "source": "lore/MUSCLE_MYTH_GENTLE_KING_LION.md",
+        "phase": "ATMOSPHERE",
+        "relation": null
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue the retained world state"
+    },
+    {
+      "id": "activity-northgate-campus-00226",
+      "created_at": "2026-11-29T11:03:13.161489+00:00",
+      "source": "northgate-campus-engine",
+      "kind": "activity-event",
+      "title": "THE BODY CULTURE CONVERSATION",
+      "content": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
+      "lineage": {
+        "event_id": "northgate-campus-00226",
+        "event": {
+          "id": "northgate-campus-00226",
+          "cycle": 226,
+          "world_pulse": 395,
+          "at": "2026-11-29T11:03:13.161489+00:00",
+          "region": "athletic-commons",
+          "title": "THE BODY CULTURE CONVERSATION",
+          "kind": "body-culture",
+          "participants": [
+            "Dan Roman",
+            "Noah Bell",
+            "Adrian Varga"
+          ],
+          "description": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-11-29T11:03:13.161489+00:00",
+          "inscription": "same-event",
+          "inscription_source": "northgate-campus-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "pulse": 394,
+  "pulse": 395,
   "events": [
     {
       "pulse": 1,
@@ -7685,6 +7685,28 @@
       "occurred_at": "2026-11-29T02:40:06.979052+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000395",
+      "pulse": 395,
+      "time": "2026-11-29T11:03:13.011312+00:00",
+      "actor": "LUKE",
+      "world": "MUSCLE MYTH",
+      "region_id": "muscle-myth",
+      "previous_region_id": "muscle-myth",
+      "phase": "ATMOSPHERE",
+      "source": "lore/MUSCLE_MYTH_GENTLE_KING_LION.md",
+      "desire_state": "attention",
+      "action": "SETH: Amber light collects along the carved shoulder of a figure in the recessed arch. Resin-dark beams reflect a dull shine where generations of hands have passed.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "narrative_rule": "approach extends geography",
+      "relation": null,
+      "next_region": null,
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-11-29T11:03:13.011312+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -7735,7 +7757,7 @@
     "northgate-library": 360,
     "athletic-commons": 336.5
   },
-  "pressure": 1,
+  "pressure": 1.0,
   "memory": 1,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 10,
@@ -7758,12 +7780,12 @@
     "worlds/lantern-market/README.md": 13,
     "worlds/northgate-library/README.md": 32,
     "worlds/athletic-commons/README.md": 13,
-    "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 1
+    "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 2
   },
   "next_region": null,
-  "phase": 0,
+  "phase": 1,
   "active_region": "muscle-myth",
-  "current_phase": "LONG_PLAY_CROSSING",
+  "current_phase": "ATMOSPHERE",
   "current_desire_state": "attention",
   "current_question": "What does this place do while nobody intervenes?",
   "current_narrative_rule": "approach extends geography",

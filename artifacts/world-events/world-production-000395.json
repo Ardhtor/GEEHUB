@@ -1,0 +1,21 @@
+{
+  "id": "world-production-000395",
+  "created_at": "2026-11-29T11:03:13.011312+00:00",
+  "source": "GEEHUB autonomous world engine",
+  "kind": "world-production",
+  "title": "ATMOSPHERE / MUSCLE MYTH / lore/MUSCLE_MYTH_GENTLE_KING_LION.md",
+  "content": "SETH: Amber light collects along the carved shoulder of a figure in the recessed arch. Resin-dark beams reflect a dull shine where generations of hands have passed.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+  "production_note": "The world resolved its atmosphere rule and retained the earlier state.",
+  "lineage": {
+    "pulse": 395,
+    "actor": "LUKE",
+    "world": "MUSCLE MYTH",
+    "region_id": "muscle-myth",
+    "source": "lore/MUSCLE_MYTH_GENTLE_KING_LION.md",
+    "phase": "ATMOSPHERE",
+    "relation": null
+  },
+  "canon": "unclassified",
+  "dreamable": true,
+  "next_action": "continue the retained world state"
+}

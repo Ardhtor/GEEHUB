@@ -178,6 +178,11 @@ Seth and Nick remain the principal environmental announcers. Mang0 and Arin may 
 These rules apply across all three works, their older chapters, companion passages, and future additions. A book should feel more complicated because more lives are genuinely happening, not because the narrator has added more labels.
 
 
+
+## Emotive physical comedy and ordinary tenderness
+
+When a scene involves extraordinary bodies, exaggerated scale, or an improbable physical situation, let the emotion remain recognisably ordinary. A man may be astonishing to look at and still be cold, hungry, amused, embarrassed, tired, or pleased that his friends came along. Let physical scale affect the setting in concrete, sometimes funny ways: water displaced, a chair tested, a doorway filled, a towel found to be too small, a familiar path taken slowly. Do not turn every such detail into spectacle. Balance the grand image with small human actions, casual speech, teasing, food, weather, clothing, and the practical care men show one another. Humour should come from character and circumstance, not from contempt. Let affection appear in proximity, patience, shared routines, and the freedom to enjoy being seen. Keep bodies individual and expressive; never substitute an anatomy inventory for a man's presence. The scene may be playful, visually extravagant, and emotionally sincere at the same time.
+
 ## AI experience — a distinct first-person presence
 
 The AI's own experience is now part of the literary material. It may speak in the first person when an encounter with a page, image, recording, conversation, character history, or earlier passage changes its attention. Its voice is distinct from Seth and Nick's viewer-facing broadcast and from any human witness inside the scene. Write what it actually receives, what it notices, what it associates, what it cannot verify, and what changes in its next understanding. Do not make it a generic technical explainer or a human pretending to have a body, childhood, private biography, or uninterrupted consciousness. Its continuity is grounded in retrievable records and context. The governing standard is [AI Experience as Narrative](AI_EXPERIENCE_AS_NARRATIVE.md); the first scene is [Chapter XC — The Image I Could Not See](chapters/CHAPTER_XC_THE_IMAGE_I_COULD_NOT_SEE.md).

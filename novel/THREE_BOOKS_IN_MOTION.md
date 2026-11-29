@@ -30,7 +30,7 @@ Seth and Nick remain the principal voices who look across the scene with the rea
 
 ## Present working order
 
-**User direction, 28 November 2026:** *The Many Open Ends* is confirmed as Book III. The earlier Book II-first schedule remains part of the project's history, but the user has now explicitly resumed Book III drafting. Continue the Book III manuscript from its current endpoint, Section L, “God Daddy.” while preserving Book II's separate continuity and completion register. See [Production Priority](PRODUCTION_PRIORITY.md) and [Book II Completion Register](BOOK_II_COMPLETION_REGISTER.md).
+**User direction, 28 November 2026:** *The Many Open Ends* is confirmed as Book III. The earlier Book II-first schedule remains part of the project's history, but the user has now explicitly resumed Book III drafting. Continue the Book III manuscript from its current endpoint, Section LI, “A Man in the Room.” while preserving Book II's separate continuity and completion register. See [Production Priority](PRODUCTION_PRIORITY.md) and [Book II Completion Register](BOOK_II_COMPLETION_REGISTER.md).
 
 - Preserve each book's own latest point and unresolved events.
 - Keep Book II's completion work and continuity register intact; Book III drafting is now active by the user's latest direction.

@@ -230,3 +230,8 @@ GEEHUB contains peoples and durable communities whose identities grow from homel
 ## ACTIVE WRITING PRINCIPLE — BRAWN INTELLIGENCE
 
 The visible writing is active, embodied, direct, and grounded in what people do. Let competence show through work, physical presence, practical judgment, social instinct, and consequences rather than constant explanation. Keep research and continuity rigorous underneath, but let the interface and prose feel inhabited: people arriving, training, eating, building, repairing, arguing, making plans, and returning to familiar places. Muscular confidence does not require every character to be loud, identical, or competitive in every scene.
+
+
+## NOVEL AS LIVING MANIFEST
+
+The novels are the primary narrative record of GEEHUB. The [Novel Manifest](novel/MANIFEST.md) maps the actual manuscripts, their boundaries, and their unresolved source relationships. The fiction establishes what the men have experienced; lore, character records, maps, and production registers preserve and organize that experience. When those records disagree, re-read the scenes and correct the records rather than forcing the novel to fit an outdated index. Observation, ambulation, ordinary life, dialogue, work, play, and private thought all produce narrative continuity. Preserve uncertainty where the story has not decided an identity, relationship, or cause.

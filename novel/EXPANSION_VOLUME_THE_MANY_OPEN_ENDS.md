@@ -2603,3 +2603,141 @@ God read it.
 Andrew threw a pen at him. God caught it without looking away from the screen.
 
 “Put that under office supplies,” He said.
+
+## LIV. The Pickup
+
+You came out of the building with your bag over one shoulder and your mind still caught on the last thing the instructor had said. The afternoon had run long. People were crossing the lot in groups, checking their phones, looking for rides.
+
+God's car was waiting near the curb.
+
+It was a large, immaculate black vehicle, understated except for the fact that He was standing beside it. He had one hand in his pocket and the other holding His phone. His jacket was open over a fitted shirt. The shoulders were enormous beneath it; the deep chest pulled the fabric into clean lines, and His youthful, angular face was turned toward the doors as He watched people come out.
+
+He saw you immediately.
+
+“There you are.”
+
+He ended the call, slipped the phone away, and came around to open the passenger door.
+
+“How was school?”
+
+“Long.”
+
+“Useful?”
+
+You thought about it. “Mostly.”
+
+“That's a respectable result.”
+
+You put your bag in the back and got into the car. He waited until you had settled, then closed the door and walked around to the driver's side. The interior was cool. A bottle of water sat in the cup holder, and there was a paper bag on the seat between you.
+
+“I brought you something to eat,” He said.
+
+You looked inside. A sandwich, fruit, and a little packet of something salty.
+
+“You planned this?”
+
+“I know what time you finish.”
+
+He started the car and checked the mirrors. His phone connected to the dashboard. A calendar reminder appeared, then disappeared when He dismissed it.
+
+“Are you working?” you asked.
+
+“I was. I'm picking you up now.”
+
+“Don't you have meetings?”
+
+“I moved one.”
+
+“For me?”
+
+“For this. I said I would be here.”
+
+He said it as plainly as if he were confirming an appointment with a client. There was no performance in it. He had made the time and kept it.
+
+You opened the sandwich.
+
+“Tell Me what happened today.”
+
+You began with the class, then the part that had annoyed you, then the thing you had understood only after someone else asked a question. He listened without interrupting. At a red light, He glanced over.
+
+“That's a good question to keep.”
+
+“I don't know if I got it right.”
+
+“You don't have to know yet. Write down what you think, and what would change your mind.”
+
+You looked at Him. “You turn everything into work.”
+
+“Not everything.” He smiled. “Some things are lunch.”
+
+You took another bite.
+
+His phone rang through the car speakers. He glanced at the display. “I need to decline this one.”
+
+He tapped the screen and the call ended.
+
+“You can answer it,” you said.
+
+“I can. I don't need to.”
+
+“You're the boss.”
+
+“I'm the person who made a commitment to you.”
+
+The light changed. He drove on, one hand easy on the wheel. His forearm was thick beneath the sleeve, and the jacket sat tightly across His chest. He looked as though He could have stepped out of a board meeting or a bodybuilding show without changing expression.
+
+You asked about His day. He told you about the operations review, the delayed delivery, the revised forecast, and the men arguing over the sphere. He described Andrew's objection and Tyler's proposed budget category.
+
+“Things Andrew Will Complain About,” you said.
+
+“Recurring expense.”
+
+You laughed.
+
+“He caught a pen,” you said. “Without looking?”
+
+“He did.”
+
+“Show-off.”
+
+“I thought it was rather efficient.”
+
+The road opened ahead. He asked whether you wanted to go straight home or stop somewhere first. You chose home. He confirmed it and sent a short message that He was on the way, then put the phone away.
+
+For a while you watched the afternoon pass beyond the window. You were tired, but the day no longer seemed to be pressing against you from every side.
+
+At the next light, He reached over and adjusted the air vent so it wasn't blowing directly at you.
+
+“Anything you need to do tonight?” He asked.
+
+“Some reading.”
+
+“Then we'll get you settled, you can eat properly, and you can decide how much of it deserves your attention.”
+
+“What if all of it does?”
+
+“Then we'll make a plan.”
+
+You looked at Him. “You always have a plan.”
+
+“Not always. I have a calendar. There's a difference.”
+
+“And a phone.”
+
+“And a computer.”
+
+“And a tablet.”
+
+“And apparently a passenger who audits My equipment.”
+
+You smiled and leaned back.
+
+When you reached home, He parked and came around to take your bag. You reached for it at the same time.
+
+“I can carry it.”
+
+“I know.”
+
+He let you take it. Then He picked up the paper bag with the rest of the food and walked beside you toward the door.
+
+He had moved a meeting, crossed town, and come to collect you. There was no grand announcement waiting at home. Just the evening, your reading, something to eat, and the knowledge that when He said He would be there, He was.

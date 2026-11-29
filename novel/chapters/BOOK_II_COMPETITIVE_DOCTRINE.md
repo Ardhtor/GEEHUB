@@ -5,9 +5,9 @@
 
 ## The central premise
 
-The men are inherently competitive. They like to demonstrate what they can do, to be noticed doing it, and to discover whether somebody else can do it better. They show off because admiration feels good, because a challenge gives the day shape, because a personal achievement becomes more satisfying when witnessed, and because another man's display is almost impossible to leave unanswered. One good performance invites a better one. A new standard is not the end of the contest; it is the beginning of its next form.
+The men enjoy showing one another what they can do. They like being admired, discovering a new skill, and sharing the pleasure of a good result. Their competitiveness is gentle at its root: a playful invitation, a friendly demonstration, a chance to learn from another man, or a joke that makes everyone feel included.
 
-This is not a temporary phase that the characters eventually outgrow. It is one of the durable engines of Book II. Their one-upmanship carries forward indefinitely, into new games, buildings, skills, records, gatherings, styles, bodies, and generations of challenges. The contents change, the stakes change, and the men become more inventive, but the appetite to show something, answer something, and surpass something remains.
+No one is obliged to answer a challenge. A display can be enjoyed without being matched. A record can be celebrated without becoming a demand. The men may try to outdo one another, but the point is shared delight, not pressure. Their games can continue across years because they remain welcoming and easy to leave. A man can win, lose, watch, help, or spend the afternoon doing something else and still belong.
 
 The competition is not a single ladder with one winner at the top. It is a whole culture of parallel contests. A man may be proud of his physique and still be outdone by another man's timing, precision, hospitality, humour, engineering, memory, courage, or ability to make a difficult thing look effortless. Categories multiply whenever the men discover a new way to distinguish themselves.
 
@@ -15,9 +15,9 @@ The competition is not a single ladder with one winner at the top. It is a whole
 
 The recurring mechanism is:
 
-**DISPLAY → WITNESS → COMPARISON → ONE-UP → NEW STANDARD → RECORD → NEXT CHALLENGE**
+**INVITATION → SHARED PLAY → APPRECIATION → OPTIONAL TRY → RECORD IF WANTED → REST OR RETURN**
 
-A display creates an audience. The audience notices a detail the performer may not have intended to emphasize. Another man answers with a stronger, stranger, more elegant, more exact, or more entertaining demonstration. The first man studies the answer and returns with a revision. The record is kept, not to close the contest, but so that the next attempt has something real to exceed.
+A man offers to show something. The others can watch, join, or carry on with their day. Someone may try a variation; someone else may offer a useful suggestion. The record keeps the pleasure and the method, not a debt to improve. A later attempt happens because the men want it.
 
 A win is therefore temporary without being meaningless. The winner has earned the moment; the others have gained a new target. A record becomes a baseline, not a final border. The contest keeps going because every success makes more possibilities visible.
 
@@ -48,6 +48,11 @@ The word **forever** means that competition remains an inheritable practice of t
 ## Play, excess, and recovery
 The Evermeasure's first correction is stated plainly in Chapter VII: **The game may continue; the man may stop.** A player may refuse a repeat, change routes, rest, or leave without losing the value of an earlier attempt. The board records methods, conditions, and different forms of achievement separately; it does not compress the men into a single score. The competition remains alive because its participants can keep choosing it.
 
+## Gentle competition — controlling rule
+
+The Evermeasure is a friendly culture, not a pressure system. No escalating stakes, relentless rematches, public ranking of personal worth, or expectation that every man must perform. The Board can hold shared memories, amusing attempts, useful methods, and milestones. It should make people feel welcome when they return, not watched when they do not.
+
+The men are allowed to be impressive without being intimidating. A very large man can move carefully, make room, ask before helping, and take pleasure in another man's success. A joke should leave its target smiling. A disagreement should not threaten belonging. If a game stops being enjoyable, they change it or stop.
 
 A user-supplied thematic line, retained verbatim for later scene development:
 

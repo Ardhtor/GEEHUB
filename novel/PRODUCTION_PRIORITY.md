@@ -1,7 +1,7 @@
 # GEEHUB Production Priority — Book III drafting with manuscript continuity retained
 
 **Latest user direction:** 28 November 2026  
-**Active writing:** Book III — *The Many Open Ends*, confirmed by the user as the numbered third book; the manuscript currently reaches Section L, “God Daddy.” Continue from the actual end of the source manuscript, not the obsolete Section XXXVII cursor.  
+**Active writing:** Book III — *The Many Open Ends*, confirmed by the user as the numbered third book; the manuscript now reaches Section LI, “A Man in the Room.” God Daddy has appeared physically as a white American man. Continue from the actual end of the source manuscript, not the obsolete Section XXXVII cursor.  
 **Book II status:** The Kirk Expedition remains unfinished and its completion register stays active. The earlier Book II-first order is superseded for the current writing session by the user's direct instruction to keep writing Book III.  
 **Source of truth:** This file records the latest explicit production direction; update it when the user changes the order.
 
@@ -15,7 +15,7 @@ Finishing Book II means more than adding the next chapter. Work must return to t
 
 ### Active — Book III: *The Many Open Ends*
 
-The user confirmed on 28 November 2026 that *The Many Open Ends* is Book III and directed continued writing. Its source manuscript is `novel/EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md`. Continue from the actual manuscript endpoint, currently Section L, “God Daddy.” Preserve established locations, character knowledge, unresolved matters, and the distinct history of the Book I voice and post-book God Daddies cycles. The title *The Many Open Ends* remains the manuscript title; Book III is its series position. The Expansion Atlas Volume III — The People remains a supporting atlas, not the novel itself.
+The user confirmed on 28 November 2026 that *The Many Open Ends* is Book III and directed continued writing. Its source manuscript is `novel/EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md`. Continue from the actual manuscript endpoint, currently Section LI, “A Man in the Room.” Preserve established locations, character knowledge, unresolved matters, and the distinct history of the Book I voice and post-book God Daddies cycles. The title *The Many Open Ends* remains the manuscript title; Book III is its series position. The Expansion Atlas Volume III — The People remains a supporting atlas, not the novel itself.
 
 ## Dropbox production state
 

@@ -129,6 +129,33 @@ def register_expression(
     })
 
 
+def set_expression_status(
+    phrase_id: str,
+    status: str,
+    *,
+    reason: str = "",
+    at: str | None = None,
+) -> dict[str, Any]:
+    """Record a status change without rewriting the phrase's earlier history."""
+    phrase_id = _text(phrase_id, "phrase_id", 160)
+    if status not in {"emerging", "shared", "private", "retired"}:
+        raise ValueError("status must be emerging, shared, private, or retired")
+    phrase = next((e for e in _events() if e.get("type") == "language_expression_registered" and e.get("phrase_id") == phrase_id), None)
+    if phrase is None:
+        raise ValueError("Unknown phrase_id")
+    return _append({
+        "id": stable_id("status", phrase_id, status, at or ""),
+        "at": at or utc_now(),
+        "type": "language_expression_status",
+        "artifact_kind": "language-status-change",
+        "title": f"{phrase.get('expression', phrase_id)}: {status}",
+        "phrase_id": phrase_id,
+        "status": status,
+        "reason": reason.strip(),
+        "action": "Record the current social status while preserving the expression's earlier uses and meanings.",
+    })
+
+
 def record_use(
     phrase_id: str,
     speaker: str,
@@ -183,6 +210,14 @@ def lexicon(*, include_retired: bool = False) -> list[dict[str, Any]]:
                 "registered_at": event.get("at"),
                 "uses": [],
             }
+        elif kind == "language_expression_status" and phrase_id in phrases:
+            phrases[phrase_id]["status"] = event.get("status", phrases[phrase_id]["status"])
+            phrases[phrase_id]["status_history"] = phrases[phrase_id].get("status_history", []) + [{
+                "status": event.get("status"),
+                "reason": event.get("reason", ""),
+                "at": event.get("at"),
+                "event_id": event.get("id"),
+            }]
         elif kind == "language_expression_use" and phrase_id in phrases:
             phrases[phrase_id]["uses"].append({
                 "speaker": event.get("speaker"),

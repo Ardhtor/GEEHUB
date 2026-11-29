@@ -22867,6 +22867,96 @@
       "canon": "unclassified",
       "dreamable": true,
       "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "activity-world-pulse-000396",
+      "created_at": "2026-11-29T16:52:58.053766+00:00",
+      "source": "tractus-world-engine",
+      "kind": "activity-event",
+      "title": "COLOSSAL ESCALATION",
+      "content": "SETH: The view retreats from doorway to building while the man's face remains recognizable. The first threshold stays visible at the bottom of the scene as a scale memory.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "lineage": {
+        "event_id": "world-pulse-000396",
+        "event": {
+          "id": "world-pulse-000396",
+          "pulse": 396,
+          "time": "2026-11-29T16:52:58.053766+00:00",
+          "actor": "LUKE",
+          "world": "COLOSSAL ESCALATION",
+          "region_id": "colossal-escalation",
+          "previous_region_id": "colossal-escalation",
+          "phase": "ATMOSPHERE",
+          "source": "research/embodied-scale/colossal-escalation.json",
+          "desire_state": "attention",
+          "action": "SETH: The view retreats from doorway to building while the man's face remains recognizable. The first threshold stays visible at the bottom of the scene as a scale memory.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+          "narrative_rule": "approach extends geography",
+          "relation": null,
+          "next_region": null,
+          "pressure": 1.0,
+          "memory": 1.0,
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-11-29T16:52:58.053766+00:00",
+          "inscription": "same-event",
+          "inscription_source": "tractus-world-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "world-production-000396",
+      "created_at": "2026-11-29T16:52:58.053766+00:00",
+      "source": "GEEHUB autonomous world engine",
+      "kind": "world-production",
+      "title": "ATMOSPHERE / COLOSSAL ESCALATION / research/embodied-scale/colossal-escalation.json",
+      "content": "SETH: The view retreats from doorway to building while the man's face remains recognizable. The first threshold stays visible at the bottom of the scene as a scale memory.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "production_note": "The world resolved its atmosphere rule and retained the earlier state.",
+      "lineage": {
+        "pulse": 396,
+        "actor": "LUKE",
+        "world": "COLOSSAL ESCALATION",
+        "region_id": "colossal-escalation",
+        "source": "research/embodied-scale/colossal-escalation.json",
+        "phase": "ATMOSPHERE",
+        "relation": null
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue the retained world state"
+    },
+    {
+      "id": "activity-northgate-campus-00227",
+      "created_at": "2026-11-29T16:52:58.175320+00:00",
+      "source": "northgate-campus-engine",
+      "kind": "activity-event",
+      "title": "THE MUSIC SOCIETY REHEARSAL",
+      "content": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
+      "lineage": {
+        "event_id": "northgate-campus-00227",
+        "event": {
+          "id": "northgate-campus-00227",
+          "cycle": 227,
+          "world_pulse": 396,
+          "at": "2026-11-29T16:52:58.175320+00:00",
+          "region": "northgate-university",
+          "title": "THE MUSIC SOCIETY REHEARSAL",
+          "kind": "music",
+          "participants": [
+            "Adrian Varga",
+            "Elliot Ward",
+            "Dan Roman"
+          ],
+          "description": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-11-29T16:52:58.175320+00:00",
+          "inscription": "same-event",
+          "inscription_source": "northgate-campus-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
     }
   ]
 }

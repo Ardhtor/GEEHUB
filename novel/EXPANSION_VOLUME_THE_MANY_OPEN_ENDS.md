@@ -1535,3 +1535,71 @@ His size was always there. It changed how he sat, how he moved through a doorway
 When we left, the bartender wished us a good night. My companion held the door while I stepped out, then followed me into the warm dark. His hand found mine on the pavement. We walked back slowly, with no particular destination beyond the place where we would sleep.
 
 The night had not revealed anything. It had simply given us a few more hours together.
+
+## XLVIII. Euphoria
+
+It began before either of us had decided to call it anything.
+
+We had walked back from the bar with the windows of the houses glowing through the trees. The road was uneven, and he kept taking the outside of the pavement without seeming to notice he was doing it. Every so often his shoulder brushed mine. The night air had cooled the dampness in his hair, and he smelled faintly of lake water, soap, and the beer he had barely finished.
+
+I was happy in a way that made the whole walk feel unusually clear. The gravel under our shoes, the low voices from a garden, the small yellow light above the cabin door: everything seemed to arrive with its own particular brightness. I did not feel as if I had escaped the world. I felt more completely inside it.
+
+He noticed me smiling.
+
+"What?"
+
+"Nothing."
+
+"That's not convincing."
+
+"I was thinking."
+
+"That sounds serious."
+
+"It isn't."
+
+He stopped beneath the porch light. His expression was open, amused, a little tired. I reached for him and he bent toward me, bringing that enormous warmth down into the small circle of light. I put both hands against his chest. Beneath the fabric, his breathing was slow and steady.
+
+"You've been smiling for ten minutes," he said.
+
+"Have I?"
+
+"At least."
+
+"Maybe I'm having a good evening."
+
+"Well, don't let it go to your head."
+
+He said it so solemnly that I laughed. He smiled then, not the broad laugh from the lake but the private one that began at the corners of his mouth. He drew me close. I could feel the width of his back beneath my hands, the solid shift of him as he settled his weight, and the slight care he took not to crowd me against the door.
+
+We stayed there longer than we needed to. There was no urgency to get inside. The night had become generous. Somewhere down the road a car passed, its headlights moving briefly across the trees. He rested his forehead against mine, and for a little while we said nothing.
+
+I had known excitement before. This was different. It was not a rush away from myself, nor the frantic conviction that something wonderful might disappear if I did not hold it tightly enough. It was a feeling of being entirely where I wanted to be, with the man I wanted beside me, and no part of the evening asking to be improved.
+
+Inside, he went to find a towel for his hair. I took the glasses from the table and carried them to the sink. He returned wearing an old shirt that strained gently across his shoulders and hung loose at the waist. He caught me looking.
+
+"What now?"
+
+"Your shirt."
+
+"What about it?"
+
+"It looks like it's negotiating."
+
+"It's doing its best."
+
+"Is it winning?"
+
+"Not remotely."
+
+He came over and kissed me. The joke dissolved between us, but the happiness did not. It followed us into the quiet room, into the ordinary business of turning off lights and moving a chair out of the way, into the familiar question of which side of the bed each of us wanted. We had done all of this before. That was precisely why it felt so good. Nothing had to be invented to make the moment matter.
+
+Later, with the room dark and his arm resting across me, I listened to him breathe. His body occupied a great deal of the bed. It always had. I shifted closer anyway, and he made room without waking fully, his hand finding my shoulder with the ease of long practice.
+
+The feeling stayed. It did not need to keep rising. It settled into the warmth between us, into the quiet knowledge that morning would come and we would still be there. I thought of the lake, the bar, the bartender's passing remark, the ridiculous shirt, the way he had stopped beneath the porch light to ask what I was smiling about. None of those things had been extraordinary by themselves. Together they had made an evening I wanted to keep.
+
+I understood then that euphoria did not always feel like being carried out of ordinary life. Sometimes it was ordinary life, suddenly vivid. A man you loved beside you. A hand resting where it belonged. A room that held you both. The whole world continuing beyond the window, and for once there being nowhere else you needed to go.
+
+In the morning he would probably complain about the pillow. I would tell him he had taken most of it. He would deny this with complete confidence. We would get up, find coffee, and discover what the day had in store.
+
+I was already looking forward to it.

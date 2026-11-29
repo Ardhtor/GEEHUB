@@ -2169,3 +2169,239 @@ They took their places. God pushed when they pushed, adjusted when they adjusted
 “Again,” He said.
 
 And they did.
+
+## LII. The Number on the Screen
+
+They had been at the computer for twenty minutes when the first disagreement became useful.
+
+Joey had the movement log open. Chase was comparing it with the room model. Kirk stood behind them, reading the measurements aloud while Andrew leaned over the desk and objected to the units.
+
+“They're consistent,” Chase said.
+
+“They're consistently wrong,” Andrew replied.
+
+Tyler was on the floor beside the sphere, checking the marks they'd made on its surface. “Could we have one argument at a time?”
+
+“No,” said Luke. “That would be against our principles.”
+
+God sat at the desk beside them. His enormous shoulders made the office chair look undersized, but He had adjusted it without comment. One hand rested near the keyboard; the other held His phone. He had been reading the notes, not directing the discussion.
+
+“Show Me where you think the error begins,” He said.
+
+Andrew pointed at the second measurement. “Here. We recorded the sphere's position after it settled, but the model treats that as the end of the movement. It ignores the rebound.”
+
+Joey looked at the screen. “I thought the rebound was negligible.”
+
+“You thought wrong.”
+
+“I made an estimate.”
+
+“You made an estimate and forgot to label it.”
+
+Joey took the criticism, then reached for the keyboard. “Fine. I'll separate the measured position from the estimated stopping point.”
+
+“Good,” God said. “Keep both. Don't erase the first record because the second one is better.”
+
+Kirk glanced at Him. “You really mean that about everything?”
+
+“I do. A correction should not make the history disappear.”
+
+The phone vibrated against the desk. God glanced at the screen.
+
+“Are You going to answer?” Luke asked.
+
+“Yes.”
+
+He accepted the call. “Hello. Yes, I'm here.”
+
+The men returned to the model, though Tyler watched Him from the floor. God listened for a while, asked two short questions, and made a note on the tablet. His voice had changed slightly: still warm, but practical and attentive.
+
+“I understand,” He said. “Don't move it until you've checked the support. Send Me the photographs and the measurements. I'll look at them.”
+
+He ended the call.
+
+“Something wrong?” Chase asked.
+
+“Someone has a problem with a structure they've been working on.”
+
+“Can we help?” Joey asked.
+
+“If you want to. First finish this one.”
+
+Andrew leaned back. “So You have other work.”
+
+“I have always had other work.”
+
+Tyler stood. “I thought we were the whole point.”
+
+“You are the point of this afternoon.”
+
+“That's a very diplomatic answer.”
+
+“It's also true.”
+
+Luke grinned. “He's learning how to manage us.”
+
+“I am not sure anyone can do that,” God said.
+
+“Correct,” Andrew replied.
+
+Kirk had opened the shared project folder on his own machine. The new measurement appeared there a moment later. He checked the timestamp, then looked across at the tablet.
+
+“It updated.”
+
+“Yes,” God said. “Your record is shared. The device is not the important part.”
+
+“Still,” Joey said, “it's nice not to have to copy everything by hand.”
+
+“Then don't.”
+
+Tyler came over and looked at the screen. “Can I put the next test on the schedule?”
+
+“Go ahead.”
+
+Tyler opened the calendar and entered a time. “Thursday. Same room. We try the lower approach.”
+
+Andrew frowned. “We haven't agreed on that approach.”
+
+“I'm scheduling a test, not declaring a religion.”
+
+“Put the alternative in the notes.”
+
+Tyler did. “There.”
+
+Chase read the entry. “We should include a control run.”
+
+“Add it,” God said.
+
+Joey typed it in. Kirk added a field for the rebound. Luke added a note reminding everyone to secure the equipment before they started. Andrew corrected the order of operations. Within a few minutes the schedule had become a working plan, with names beside each task and the unresolved questions left visible.
+
+God watched them finish.
+
+“That's better than a plan I could have made alone.”
+
+Andrew turned in his chair. “You could have made it faster.”
+
+“Certainly.”
+
+“Then why didn't You?”
+
+“Because speed wasn't what you needed.”
+
+The answer annoyed Andrew just enough to make him think about it.
+
+Tyler picked up the phone from the desk and held it out. “Can I put my number in?”
+
+God took it back, unlocked it, and handed it over. “You can add yourself.”
+
+Tyler entered his contact details, then passed the phone to Luke. Luke added his. The others followed, each checking the spelling of the previous man's name and making at least one unnecessary comment about it.
+
+Joey returned the phone last. “Now we can reach You.”
+
+“Yes.”
+
+“Even when we're not here?”
+
+“Yes.”
+
+Kirk looked at Him. “And if we have a question?”
+
+“Ask it.”
+
+“What if it's a stupid question?”
+
+“Then we'll have an opportunity to improve it.”
+
+Luke laughed. “That's generous.”
+
+“It's practical.”
+
+The phone lit again. This time it was a message. God read it, then turned the screen so they could see the photograph that had arrived: a support frame, a marked floor, and a handwritten measurement.
+
+“That's the other job,” He said. “Would any of you like to look?”
+
+Andrew was already standing. “I want to see the measurements.”
+
+“Of course you do,” Tyler said.
+
+“And you want to lift something.”
+
+“Also true.”
+
+God opened the photograph on the tablet and enlarged it. The men gathered around Him, shoulder to shoulder, arguing about the angle of the frame. Chase asked for a second photograph. Joey noticed that the scale was missing. Kirk wanted the original drawing. Luke asked whether anyone had checked the floor beneath it.
+
+God listened, then began a list.
+
+“Send them the questions,” Andrew said. “Don't tell them what to do until we know.”
+
+God looked at him. “Agreed.”
+
+Andrew seemed pleased by that. He tried not to show it.
+
+The list went out. The reply came back with the original drawing attached. Chase opened it on the desktop computer. The room filled with the small sounds of work: keys, a chair rolling, Tyler tapping the edge of the desk, Luke asking for the dimensions again.
+
+After a while, God stood.
+
+“I'm going to make coffee. Does anyone want some?”
+
+“Is it good?” Tyler asked.
+
+“It's coffee.”
+
+“That wasn't the question.”
+
+“You'll survive the uncertainty.”
+
+He left them at the computer. No light followed Him. No voice filled the room. They heard a cupboard open, a cup set down, the quiet operation of the machine.
+
+Joey looked at the shared screen. “He's actually making coffee.”
+
+“People do that,” Andrew said.
+
+“God does that,” Joey replied.
+
+Tyler leaned back. “Apparently God also has a calendar.”
+
+“And a phone,” Luke said.
+
+“And a computer,” Chase added.
+
+Kirk kept reading the drawing. “And He lets us tell Him when He's wrong.”
+
+Andrew glanced toward the doorway. “That might be the strangest part.”
+
+God returned with a tray. “I heard that.”
+
+“Good,” Andrew said. “We were discussing it.”
+
+God set the cups down. “Then keep discussing it. Just don't spill coffee on the keyboard.”
+
+Tyler took a cup. “You worry about the keyboard?”
+
+“I worry about the work.”
+
+“And the people doing it?” Luke asked.
+
+God looked around the table. “Them too.”
+
+No one made a joke immediately. It lasted only a moment.
+
+Then Andrew picked up his coffee and said, “This is terrible.”
+
+God took a sip of His own. “You haven't tasted it.”
+
+“I can tell.”
+
+“Then your next experiment should be learning to wait.”
+
+Tyler laughed so hard he nearly spilled his cup. Luke caught it. Joey saved the tablet. Chase moved the keyboard. Kirk shook his head.
+
+God stood in the middle of the commotion, smiling, while the men restored order badly and noisily.
+
+The schedule remained open on the screen. Thursday's test had a time, a location, and six separate responsibilities. The unanswered questions were still there. So was the record of the mistake that had led them to ask better ones.
+
+God sat down again.
+
+“Now,” He said, “show Me what you found.”
+
+And they did.

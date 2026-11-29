@@ -1346,3 +1346,135 @@ On Friday, Tom would take Ben his copy. On Monday, the keeper would book the sca
 
 The next chapter would begin with those commitments already in motion.
 
+
+## XLV. The Lake Holds Its Own
+
+The lake was colder than Daddy expected.
+
+He had lowered himself into it one careful step at a time, testing the stones with his feet while Coach stood on the bank holding a red plaid cap and pretending not to supervise. The water reached Daddy's waist, then his chest, and finally settled beneath his shoulders. His beard was wet at the ends. His hair had flattened against his head. The rest of him seemed to occupy the whole inlet.
+
+"You're making a wake," Coach said.
+
+"I'm standing still."
+
+"That's what makes it impressive."
+
+Daddy looked down. A small ring of water moved away from his ribs and touched the reeds along the bank. He shifted his weight, and the ring widened. The lake answered him with a soft slap against the stones.
+
+Brograntimax had brought a towel large enough to cover a dining table. He had also brought sandwiches, a jar of pickles, and three bottles of lemonade. Pipethor had packed a measuring tape, which nobody had asked him to bring.
+
+"Put that away," Ursalon said.
+
+"I was only going to check the depth."
+
+"The depth is water."
+
+"That's not a measurement."
+
+"It's the one we're using today."
+
+Daddy laughed. The sound carried across the inlet and startled a bird from the low branches. Coach tossed him the cap. It landed against his shoulder and slid into the water.
+
+"Excellent throw," Daddy said.
+
+"Excellent target."
+
+The cap floated between them. Daddy reached down to retrieve it, and the movement sent another broad ripple across the inlet. Coach caught the cap before it drifted under the dock. He wrung it out and handed it back.
+
+"Keep it on your head this time."
+
+Daddy put it on. The red checks looked absurdly small above his shoulders. Brograntimax tried not to laugh and failed.
+
+"What?" Daddy asked.
+
+"Nothing."
+
+"You're looking at me."
+
+"I'm allowed."
+
+Daddy turned toward him, smiling. "Then look properly."
+
+There was no challenge in it. He was enjoying himself. That was what made the others look: not the sheer breadth of him, though that was difficult to ignore, but the ease with which he had stopped trying to fit the afternoon into anyone else's idea of a reasonable size. His arms rested on the surface. His chest rose and fell. Water gathered in the thick hair across his shoulders and ran in narrow streams down his sides. When he leaned back, the lake lifted him just enough that his expression changed from concentration to surprise.
+
+"Oh," he said.
+
+Coach stepped closer. "What?"
+
+"Nothing. It's holding me."
+
+"That's generally what lakes do."
+
+"Not like this."
+
+Daddy let his head rest against the water. For a moment he looked almost solemn, his beard spreading darkly over the surface. Then he closed his eyes. The trees moved in the light wind. Somewhere behind them, a woodpecker began knocking at a trunk with the determination of a man who had been given one job and meant to finish it.
+
+Brograntimax sat on the bank and opened the sandwiches. Ursalon took the lemonade from him and began removing the caps. Pipethor finally put the measuring tape away, though he kept looking at the waterline as if it might reveal a useful engineering principle.
+
+Coach stayed beside Daddy. He did not ask whether the water felt good or whether the cold was bothering him. He could see the answer in Daddy's face. Instead, he rested one hand on the smooth stone beside him.
+
+"You're staying in for a while?" he asked.
+
+"Yes."
+
+"All right."
+
+The answer was enough. Coach sat down, rolled his trousers above his knees, and put his feet in. Daddy opened one eye.
+
+"Cold?"
+
+"Terrible."
+
+"Then get in."
+
+"I'm enjoying being right here."
+
+"You're missing the best part."
+
+Coach looked at the water, then at the enormous man floating in it. "The best part appears to be that you have become a public bathing facility."
+
+Daddy laughed again. The water moved around him. Brograntimax nearly dropped the sandwiches.
+
+They ate on the bank, passing the food between them. Daddy stayed in the shallows, close enough to take a sandwich when Coach held one out. He ate slowly, with both hands above the water, and listened while the others argued about whether the old footpath should be cleared before winter. Ursalon wanted the fallen branches removed. Pipethor wanted a proper drainage channel. Brograntimax thought they should leave the path alone until they knew whether the deer still used it.
+
+"Ask the deer," Daddy said.
+
+"They don't answer," Pipethor replied.
+
+"Maybe you're asking badly."
+
+Coach handed Daddy another pickle. "He's right. You're very formal with them."
+
+The discussion wandered. Nobody reached a decision. The sandwiches disappeared, the lemonade warmed, and the sun moved far enough west that the opposite bank came into shade. Daddy finally stood. Water streamed from him in bright lines. The lake dropped back into the space he had occupied, and the reeds slowly straightened.
+
+Coach held out the towel. Daddy took it, wrapped it around his shoulders, and sat beside him on the bank. His knees were bent, his feet planted wide on the grass. The red cap remained on his head, crooked now.
+
+For a while they watched the ripples settle.
+
+"You look happy," Coach said.
+
+"I am."
+
+"Good."
+
+Daddy leaned his shoulder against Coach's. The movement was easy, familiar, and large enough to make Coach shift his footing.
+
+"Sorry," Daddy said.
+
+"Don't be. I knew who I sat next to."
+
+They stayed until the light began to leave the water. Brograntimax packed the food away. Ursalon gathered the bottles. Pipethor carried the towel basket, having finally found a task for which no measurement was required.
+
+On the path back, Daddy walked slowly so the others could keep pace. His wet footprints darkened the dust between the trees. Coach walked beside him, close enough that their arms touched now and then. The lake disappeared behind the branches, but the cold remained pleasantly in Daddy's skin.
+
+At the cabin, the repaired steps held under all of them. Daddy climbed without looking down. At the top he turned and waited while Coach came up after him.
+
+"Tomorrow?" Coach asked.
+
+"If it's warm."
+
+"And if it isn't?"
+
+Daddy considered this. "We'll have lemonade anyway."
+
+That was the plan. It was not much of a plan, but everyone understood it.

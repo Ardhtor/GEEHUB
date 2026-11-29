@@ -13,6 +13,7 @@ This is the local navigation page for `characters/records/`. The lists below lin
 - [`ATLAS.md`](./ATLAS.md)
 - [`CHASE.md`](./CHASE.md)
 - [`DAN_ROMAN.md`](./DAN_ROMAN.md)
+- [`DAVID.md`](./DAVID.md) — newly named adult character; further details remain open.
 - [`DANIEL_GOEBEL.md`](./DANIEL_GOEBEL.md)
 - [`DONGUS.md`](./DONGUS.md)
 - [`DORIAN_VALE.md`](./DORIAN_VALE.md)

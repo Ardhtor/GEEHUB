@@ -94,3 +94,8 @@ These are provisional fictional records. Their biographies remain open beyond th
 ## Wider cast and ensemble navigation
 
 The character directory now has a [Wider Character and Ensemble Register](ENSEMBLE_REGISTER.md). It maps the original Convergence guests alongside the many other men and figures across the Confluence, Book II, Grand Meridian, the Scale Commons, the training hall, Northgate, the Cabin, the Fingerlands, and The Men at the Terminal. These branches remain distinct; the register is a continuity map, not a command to merge their casts.
+
+
+## New character — 29 November 2026
+
+- [David](records/DAVID.md) — newly named adult male character. His identity is established; appearance, voice, biography, relationships, and story placement remain open for development through scenes.

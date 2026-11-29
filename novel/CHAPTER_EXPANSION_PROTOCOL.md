@@ -118,3 +118,10 @@ For each new chapter, create an influence record and perform these passes:
 The influence radius is global; the edit radius is evidence-led. A new chapter must be considered against every book, but only genuinely affected manuscripts should be changed. The three principal books retain their distinct histories, clocks, settings, and points of view. The same rule applies to spinoffs and numbered Book II sequences.
 
 **Standing rule:** every new chapter changes the corpus's available understanding. It may change one book directly, several books indirectly, or none of their present scenes; the decision must be made and recorded rather than assumed.
+
+
+## Mandatory wit-and-voice pass
+
+Every chapter revision includes a wit-and-voice pass, not as an optional polish after expansion. Read the complete chapter in its book context and look for scenes where dialogue is only functional, social dynamics are underplayed, a character's tactic goes unobserved, or narration explains what an exchange could reveal more naturally. Strengthen those moments with character-specific humour, timing, teasing, understatement, reversals, and concrete comic consequences. Preserve the book's atmosphere, point of view, paragraph standard, chronology, and established relationships.
+
+The pass must not impose jokes on every page or flatten distinct voices into one style. Record which chapters have actually received the pass; a style directive or a revised index is not evidence that manuscript prose has been revised. The three principal books each require their own full-chapter sweep, and untouched chapters remain pending. Do not mark a book's wit pass complete until every chapter in its accepted manuscript sequence has been read and revised where warranted, then read back in context.

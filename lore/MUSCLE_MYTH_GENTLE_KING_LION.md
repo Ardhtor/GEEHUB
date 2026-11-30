@@ -1749,6 +1749,71 @@ The water was still moving.
 
 It had not waited for an answer from the tower.
 
+
+
+### XXXVI. The Wedge in the Register
+
+The crew returned to the channel after the next cooling period.
+
+The timber wedge remained where they had left it, though the softened end had shifted slightly between the stones. The waterline was lower. Kareth checked the three marked points before anyone approached the wedge, and the first crewman repeated the measurements from the previous slate.
+
+“The channel has changed,” he said.
+
+“How much?” asked the Master.
+
+“Not enough to explain the movement by itself. We need the earlier readings beside these.”
+
+Kareth laid the slates side by side. The difference was small, but real. The wedge had settled, and the flow around the stone had altered. They could not tell whether the timber belonged to the old gate, a later repair, or some unrelated piece carried into the channel.
+
+The Lion watched the water pass.
+
+“Can it be removed now?” he asked.
+
+“Not safely,” said the crewman. “If it is holding something in place, we could disturb the bank.”
+
+“Then we leave it.”
+
+Kareth nodded. “We need the maintenance register.”
+
+The lower hall had a cabinet of old work records. Some were written on slate, others on treated paper, and a few survived only as copied summaries. The keeper brought out the volume covering the years when the lower gate had last been repaired. It contained entries for new braces, replacement pins, and a temporary timber support installed during a high-water season. The date was incomplete.
+
+The Master read the line twice.
+
+“Could this be our wedge?”
+
+“It could be related,” Kareth said. “We have no measurement of the original piece, and the note gives no exact position.”
+
+The Lion looked at the entry. “It is a lead, not an answer.”
+
+“Exactly.”
+
+They recorded the reference and returned the volume to its shelf. The crew prepared a method for examining the bank without pulling the timber free. It would require a second inspection from the side passage and a safe platform at the lower edge. The work would be scheduled after the next ordinary water reading.
+
+The Master copied the new measurements into the road book. He kept the old readings beside them and marked the difference. Kareth signed the inspection slate. The crewman who had found the wedge added his initials.
+
+At the doorway, the Lion asked whether the silent tower had sent any message.
+
+“No,” said Kareth.
+
+“And the channel?”
+
+“Still moving.”
+
+The Lion looked toward the quarry. “Then the work continues.”
+
+On the way back, the Master asked whether the register should be copied in full.
+
+“Not yet,” Kareth said. “We should preserve the relevant page and the volume's condition. If we copy it without the surrounding entries, we may make the line appear more certain than it is.”
+
+The Master smiled. “You have learned to distrust a convenient sentence.”
+
+“I have learned that a convenient sentence can make a poor foundation.”
+
+The Lion walked beside them. The old tower remained beyond the ridge, its upper opening dark. Nothing had answered. Yet the channel had been measured again, the timber had been left undisturbed, and the old register had supplied a new question.
+
+For now, that was enough.
+
+
 ## Provenance and custody
 
 This record captures a prior user-led artwork interpretation from August 2026. The source artwork's binary is not asserted to be stored in the project archive. The interpretation is preserved as text; the original image remains a separate asset until its file is verifiably archived and linked. This follows the recognition–custody principle: an artwork can be meaningfully interpreted before its image file has entered durable custody.

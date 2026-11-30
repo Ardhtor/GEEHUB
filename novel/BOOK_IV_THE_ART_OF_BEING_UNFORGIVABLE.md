@@ -3210,3 +3210,113 @@ Kirk, who had been listening from the table, said, “I think the squirrel has m
 God Daddy looked at him.
 
 “That's what makes it dangerous.”
+
+## XXVI. The Notice
+
+The notice appeared on Monday.
+
+It had been typed, printed, and laminated. It was fixed to the garden door at eye level. The wording was plain:
+
+PLEASE DO NOT LEAVE FOOD OUTSIDE.
+
+God Daddy read it twice.
+
+“That's not strong enough.”
+
+Andrew, who had been trying to get past him with a box of files, stopped. “It's a notice about food.”
+
+“It doesn't identify the threat.”
+
+“It doesn't need to.”
+
+“It doesn't mention theft.”
+
+“Because it's not a police report.”
+
+Joseph came down the corridor, read the notice, and said, “You should specify that the restriction applies to wildlife as well as visitors.”
+
+God Daddy turned toward him. “Exactly.”
+
+Andrew looked at Joseph. “Don't encourage this.”
+
+“I am improving the wording.”
+
+“You are making a sandwich into a security policy.”
+
+“An unsecured resource was taken.”
+
+Tyler appeared behind them. “The squirrel has a better legal team than we do.”
+
+Kirk leaned over to read the notice. “It says what people should do. That's enough.”
+
+God Daddy tapped the laminate. “Where is the consequence?”
+
+“For whom?” Kirk asked.
+
+“For the offender.”
+
+“It's a squirrel.”
+
+God Daddy looked at him for a long moment. “You have become very forgiving.”
+
+“I'm not forgiving it. I'm just not issuing a sentence.”
+
+They left the notice where it was. At lunchtime, God Daddy took his sandwich into the garden and sat at the far end of the bench, where the hedge was visible but not close enough to reach without effort. He ate with one eye on the path.
+
+The squirrel appeared at the corner of the lawn.
+
+God Daddy stopped.
+
+It sat upright, looked at him, and began washing its face.
+
+“Don't,” God Daddy said.
+
+The squirrel continued.
+
+Tyler sat beside him. “It can't hear you.”
+
+“That's not the point.”
+
+“What is the point?”
+
+God Daddy took another bite. “The point is that I know what it is capable of.”
+
+Tyler considered the squirrel. “It's capable of being a squirrel.”
+
+“That's a lot.”
+
+The animal crossed the grass and disappeared beneath the hedge. It did not approach the bench. God Daddy watched the leaves settle.
+
+“It's testing the boundary,” he said.
+
+“Maybe it has lunch somewhere else.”
+
+“That's what it wants us to think.”
+
+Tyler finished his drink. “I think I'm going inside.”
+
+God Daddy remained seated until the sandwich was gone. He folded the paper, picked up every crumb, and carried the rubbish indoors. The notice stayed on the door. The squirrel stayed in the garden.
+
+In the afternoon, the organiser asked who had requested the sign.
+
+God Daddy raised his hand.
+
+“It's helpful,” she said. “Thank you.”
+
+He nodded. He had no need to explain that the matter was not closed.
+
+That evening, Joseph found him looking out of the kitchen window.
+
+“Still watching?”
+
+“I'm not watching.”
+
+“Of course.”
+
+“I'm aware.”
+
+Joseph stood beside him. “The notice is doing its job.”
+
+God Daddy folded his arms. “We shall see.”
+
+Outside, the squirrel ran along the wall and vanished into the dark.

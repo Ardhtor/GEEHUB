@@ -772,3 +772,100 @@ That would require work.
 
 And, as He had learned in the factory, work began with looking closely at what was actually there.
 
+## V. The Price of a Working Day
+
+The factory's new price list arrived in a cardboard tube.
+
+It was printed in euros, with the old figures crossed out in blue pencil. The owner had laid it across the counter and was trying to decide whether the new prices looked too high or whether the old ones had simply become familiar.
+
+God Daddy stood beside the window, reading the figures.
+
+“You've rounded them.”
+
+“Some of them.”
+
+“Why?”
+
+“People don't like awkward prices.”
+
+“People don't like paying more either.”
+
+The owner sighed. “That is also true.”
+
+They were in a small workshop outside the city, where the machines had been kept running through the changeover. The work was ordinary and necessary: fittings, brackets, replacement parts, and the occasional custom piece for a customer who could not find what he needed elsewhere. The business had customers in the region and suppliers beyond it. Its ledgers were being rewritten, but the workbench looked the same.
+
+A machinist came in carrying a part wrapped in paper.
+
+“This one is wrong.”
+
+The owner took it. “The measurement?”
+
+“The hole spacing. It's for the old model.”
+
+“Who ordered it?”
+
+“I did.”
+
+The owner looked up.
+
+“I thought the new list meant the new series.”
+
+“It means the prices are in euros.”
+
+The machinist stared at the part. “So we still have to make the old ones?”
+
+“Until the customers stop needing them.”
+
+God Daddy put the price list down. “A currency change does not make the old machine disappear.”
+
+The owner nodded. “Nor the old customer.”
+
+They checked the order book. The part had been requested by a repair shop that had used the same fittings for years. The new production line would not solve its problem. The owner wrote a separate order and marked the dimensions for the machinist.
+
+Then they returned to the price list.
+
+The owner had converted the old figures and rounded them to the nearest convenient amount. Some prices had risen slightly; others had fallen. He showed God Daddy the supplier invoices.
+
+“Steel costs more. The transport is different. The energy bill has gone up. I can't keep every old price.”
+
+“You shouldn't pretend you can.”
+
+“But customers will say we're using the new currency to raise prices.”
+
+“Some will. Then you show them the old price, the conversion, and the cost that changed.”
+
+The owner tapped the paper. “That's a lot to explain at the counter.”
+
+“Then explain it once, clearly. Keep the sheet where people can see it.”
+
+The machinist returned to ask whether the old fitting would be ready that afternoon. The owner said it would. He asked whether the new list applied to the order. The owner said the price would be the one agreed when it was placed.
+
+The machinist nodded and took the part away.
+
+God Daddy watched him go. “That's one customer you kept.”
+
+“One customer isn't a business.”
+
+“No. But a business is made of customers.”
+
+The owner laughed. “You make it sound very simple.”
+
+“It isn't simple. It's just the part you should not forget.”
+
+They spent another hour checking the list. The owner marked which prices needed a second look, which supplier costs had changed, and which old products still required their own line. He did not finish the whole catalogue. He did not need to. The first page was clear enough to use, and the remaining work had names beside it.
+
+When God Daddy left, the machinist was at the bench again. The old fitting was complete. He held it up, checked the spacing, and placed it beside the new model.
+
+“Still fits,” he said.
+
+“Good,” the owner replied.
+
+God Daddy stopped at the door.
+
+“Keep both.”
+
+The owner glanced at the parts. “For how long?”
+
+“Until you have a reason not to.”
+
+Outside, the street carried on. The signs had not changed. The factory doors were still open. In the office, the old price book remained on the shelf beside the new one. The country had changed the money people used, but the working day still depended on a man measuring a hole correctly and another man keeping his promise to deliver the part.

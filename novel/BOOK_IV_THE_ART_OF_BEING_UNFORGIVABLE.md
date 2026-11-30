@@ -673,3 +673,426 @@ Joseph took the last piece of toast.
 “Not that toast.”
 
 And for once, the ledger stayed closed.
+
+
+## VII. A Small Application
+
+The school had an old computer room, which Joseph discovered on the second morning.
+
+It was at the end of a corridor behind a door marked STAFF ONLY. The computers were mismatched, the chairs were too low, and one monitor had a strip of masking tape across the corner. Joseph considered the room salvageable.
+
+“What are you doing in here?” Kirk asked.
+
+“Solving a problem.”
+
+“Which one?”
+
+“The points ledger.”
+
+Kirk looked at the whiteboard. Joseph had drawn a series of boxes connected by arrows. At the top was a box marked EVENT. Beneath it were PARTICIPANT, HOUSE, SCORE, and REVIEW. There was another box to the side marked ADMINISTRATOR, with arrows pointing almost everywhere.
+
+“You're making software.”
+
+“I'm making the ledger usable.”
+
+“The ledger was usable.”
+
+“It was handwritten.”
+
+“People can write.”
+
+“People can also lose things.”
+
+Joseph turned back to the screen. A small application was taking shape in a browser window. It had a clean interface, a list of events, a score panel, and a narrow strip at the side for administrative actions. He had already made the Serpents' totals editable. The other houses could submit claims, but only an administrator could confirm them.
+
+Kirk read the labels. “Who gets to be administrator?”
+
+“Someone responsible.”
+
+“Joseph.”
+
+“Someone technically competent.”
+
+“Joseph.”
+
+“Someone who understands the data model.”
+
+Kirk pulled over a chair. “Let me see.”
+
+Joseph showed him the code. He was fast, exact, and irritatingly good at explaining the parts that were difficult. The event records were separate from the totals; the totals could be recalculated from the underlying entries. He had thought about duplicate submissions, missing participants, and the possibility that two people might update the same score at once.
+
+“You've done a lot,” Kirk said.
+
+“I know.”
+
+“It's good.”
+
+Joseph looked pleased. He tried not to show it and failed.
+
+Kirk scrolled down. “Why can the administrator change an event after it's been approved?”
+
+“Correction.”
+
+“Why can the administrator delete the previous value?”
+
+“Tidiness.”
+
+“That's not correction. That's erasure.”
+
+Joseph took the mouse back. “You can preserve every intermediate state if you want to make the database twice as large.”
+
+“Storage is cheap.”
+
+“Principles are expensive.”
+
+“Not that expensive.”
+
+Joseph stared at the screen. Kirk had found the weak point in less than a minute. Worse, it was a weak point Joseph had noticed himself and left in place because it made the administrator's job easier.
+
+“Fine,” Joseph said. “We'll keep a history.”
+
+“We?”
+
+“You're sitting here.”
+
+Kirk smiled. “Ten points to the Owls.”
+
+“Don't start.”
+
+The application was not finished by lunch. It was, however, already more interesting to Joseph than the House Cup.
+
+God Daddy appeared in the doorway.
+
+“Is this the software?”
+
+“Yes,” Joseph said.
+
+“Can I use it?”
+
+“Not yet.”
+
+“Can I see it?”
+
+“From there.”
+
+God Daddy came closer. His reflection filled the dark part of the monitor. He leaned down to read the screen.
+
+“Where's the button?”
+
+“What button?”
+
+“The points button.”
+
+“There is no points button.”
+
+“Then you've made a terrible mistake.”
+
+Joseph pointed to the event list. “You select an event, submit a claim, and the administrator reviews it.”
+
+God Daddy looked at Kirk. “Can I have a button that says TEN POINTS?”
+
+Kirk nodded. “I think that's reasonable.”
+
+“It's not reasonable,” Joseph said.
+
+“It's a user requirement,” Kirk replied.
+
+God Daddy beamed. “I like him.”
+
+Joseph added a button.
+
+## VIII. The Administrator
+
+By the afternoon, the application had acquired a name: Housebook.
+
+God Daddy had suggested several alternatives, all of which were rejected. He had wanted something with the word “glory” in it. Tyler said it sounded like a municipal gym. Andrew suggested they leave the naming to someone who had used software before.
+
+Joseph put Housebook on the local network and gave the organiser an administrator account.
+
+He kept a second one for himself.
+
+The organiser could approve scores, resolve disputes, and correct obvious mistakes. Joseph's account could do all of that, plus change the rules, alter house membership, and edit the record of an event after it had been closed.
+
+“You've made yourself a super-administrator,” Andrew said.
+
+“It's a development account.”
+
+“Does it need to be active?”
+
+“While the system is being tested.”
+
+“Who tests it?”
+
+“I do.”
+
+Andrew looked at Kirk. Kirk looked at the screen.
+
+“Joseph,” Kirk said, “the organiser should be able to see what the development account does.”
+
+“Why?”
+
+“So they know the system isn't changing things behind their backs.”
+
+“It's not changing things behind their backs.”
+
+“Then it won't matter if they can see.”
+
+Joseph clicked away from the permissions panel.
+
+God Daddy arrived with his phone in his hand. “I've submitted a score.”
+
+“For what?” Joseph asked.
+
+“Being handsome.”
+
+“That is not an event.”
+
+“It was an event for everyone who saw me this morning.”
+
+Tyler leaned over. “He's submitted it under ‘general contribution’.”
+
+Joseph opened the claim. “There is no evidence.”
+
+“There's a photograph,” God Daddy said.
+
+“Of what?”
+
+“Me.”
+
+“That's not evidence of a contribution.”
+
+“It's evidence of a condition.”
+
+Kirk was laughing now. Joseph looked at him, then back at the screen. The claim had been submitted correctly. It had an event identifier, a timestamp, a participant, and a proposed score. The application had done exactly what it was supposed to do.
+
+Joseph approved it.
+
+God Daddy's phone chimed.
+
+“Twenty points!”
+
+“Five,” Joseph said.
+
+“Twenty.”
+
+“Five.”
+
+“Ten, and I'll stop talking.”
+
+“Ten.”
+
+God Daddy considered this. “Deal.”
+
+The organiser came in a few minutes later. She had been reviewing the activity list.
+
+“Why does the administrator account have permission to change the rules?”
+
+“Because I built the application.”
+
+“That isn't an answer.”
+
+“It's the reason.”
+
+She turned the screen toward him. “I need an account that can run the school without depending on you.”
+
+Joseph looked genuinely puzzled. “It already does.”
+
+“Then give me the same permissions.”
+
+“That would be unwise.”
+
+“Why?”
+
+“Because you don't understand the structure.”
+
+“Then document it.”
+
+He could have done that. The code was clear to him. The data model was sound. He had deliberately kept the most important parts of the system in his own hands, not because they were impossible to explain, but because he liked being the person everyone had to ask.
+
+Kirk watched him understand that he had been understood.
+
+“It's a small school competition,” Joseph said.
+
+“Exactly,” Andrew replied. “So it should be easy to hand over.”
+
+Joseph closed the permissions panel.
+
+God Daddy leaned against the desk. “Ten points to the organiser.”
+
+“That's not how the system works,” Joseph said.
+
+“It's how mine works.”
+
+The organiser did not smile. “I want the administrator guide by tomorrow.”
+
+Joseph nodded once. He was already considering how much to leave out.
+
+## IX. The Record
+
+The first serious problem appeared during the final evening.
+
+A score disappeared.
+
+It had been submitted by one of the Owls, reviewed by the organiser, and approved. The event appeared in the activity list, but the points were no longer included in the house total. The student who had submitted it came to the computer room with a phone showing the original confirmation.
+
+Joseph examined the record.
+
+“It's a display issue,” he said.
+
+“Is the score there?” Andrew asked.
+
+“Of course.”
+
+“Then show us.”
+
+Joseph opened the database view. The score was present, but its status had changed from APPROVED to REVISED. There was no visible explanation. The current total ignored it.
+
+Kirk came around the desk. “Who revised it?”
+
+Joseph said nothing.
+
+The history panel was still incomplete. The application knew that the record had changed, but not who had changed it or why. Joseph had built the first version to make the system easy to administer. Now the system could not explain its own decisions.
+
+“Can you restore it?” the organiser asked.
+
+“Yes.”
+
+“Can you tell me what happened?”
+
+Joseph clicked through the available logs. His own account had made the change. The timestamp was clear. The reason was not recorded.
+
+He remembered doing it. He had been testing the recalculation function and had changed the status to see whether the total updated. He had meant to put it back. Then God Daddy had asked him about the button, and Tyler had brought in food, and Joseph had left the record in the wrong state.
+
+He could have said that immediately.
+
+Instead he said, “The system permitted an incomplete transition.”
+
+Kirk looked at him. “You changed it.”
+
+“I was testing.”
+
+“Then say that.”
+
+Joseph restored the score. The total recalculated correctly. The student left satisfied, but the organiser remained beside the desk.
+
+“Tomorrow,” she said, “I want every change recorded with the account, time, previous value, new value, and reason.”
+
+“That's excessive for a temporary application.”
+
+“Then it should be easy to add.”
+
+God Daddy appeared in the doorway. “Ten points to the Owl who noticed.”
+
+Joseph looked at the activity list. “The score is restored.”
+
+“Good,” God Daddy said. “Now make it so nobody has to take your word for it.”
+
+The room went quiet.
+
+Joseph turned to Kirk. “You agree with him?”
+
+“I agree that the record should explain itself.”
+
+“And if it doesn't?”
+
+“Then we don't know what happened.”
+
+“We know what happened.”
+
+“You know. The rest of us have to guess.”
+
+Joseph looked again at the database. He had built a system in which every score could be changed by the right person, and had assumed that the right person would be him. It had seemed efficient. It had even seemed elegant. Now the application had exposed the difference between a system that worked and a system that could be trusted.
+
+He opened the editor.
+
+The next version would keep an append-only history of every action. A correction would create a new record linked to the old one; it would not erase the earlier state. Each action would identify the account responsible. Administrative changes would be visible to the organiser. The rules would be versioned. The totals would be derived from the recorded events, not quietly edited by hand.
+
+Kirk read the new fields as they appeared.
+
+“That's better,” he said.
+
+“It's more work.”
+
+“Yes.”
+
+“More storage.”
+
+“Yes.”
+
+“More complicated.”
+
+“Only if you want to hide something.”
+
+Joseph looked at him. “You have become very pleased with yourself.”
+
+“Ten points to the Owls.”
+
+God Daddy came in, took one look at the screen, and pointed.
+
+“Where's my button?”
+
+Joseph added a bright, unmistakable button labelled AWARD POINTS. It opened a form requiring an event, a recipient, a reason, and a proposed score. The submission entered the same review queue as every other claim. God Daddy tested it immediately.
+
+“Ten points for Joseph.”
+
+Joseph glanced at the screen. “For what?”
+
+“Fixing the record.”
+
+The claim appeared in the queue. Joseph could approve it himself, but the rules prevented a person from approving a claim made on their own behalf. The organiser would have to review it.
+
+God Daddy read the notice aloud.
+
+“Conflict of interest. Oh, that's beautiful.”
+
+“It's a basic safeguard,” Joseph said.
+
+“It's a little miracle.”
+
+“It's software.”
+
+“Ten points to software.”
+
+Tyler leaned over the chair. “Which house is software in?”
+
+“Whichever one wins,” God Daddy said.
+
+The organiser approved the claim the next morning. Joseph received ten points. He did not mention that he had been the one who designed the rule that prevented him from awarding them to himself.
+
+The application remained in use after the school event ended. The organiser kept the records. Andrew asked for a copy of the administrator guide. Kirk suggested a few improvements. God Daddy continued submitting claims for his physique, his helpfulness, and the general morale of the building.
+
+Joseph kept developing Housebook.
+
+He also kept the second administrator account.
+
+He told himself it was necessary for maintenance. That was plausible. It was even partly true. But the new history made every use of it visible, and the knowledge that the others could see him had become an irritation he could not code away.
+
+One night, Kirk sent him a message.
+
+*I saw the new version. It's good. You made it possible for someone else to run it.*
+
+Joseph read it, then looked at the administrator panel. There were still things he could do that nobody else could. There would always be things he could do that nobody else could, if he wanted to make them that way.
+
+He typed:
+
+*It was the obvious design.*
+
+Kirk replied:
+
+*It wasn't obvious to you.*
+
+Joseph smiled despite himself.
+
+From the other room, God Daddy called, “Joseph! The points button is broken!”
+
+“It is not broken.”
+
+“Then why won't it give me a hundred?”
+
+“Because you haven't earned a hundred.”
+
+A pause.
+
+“That's a software defect.”
+
+Joseph closed the laptop and went to investigate.

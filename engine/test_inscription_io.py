@@ -62,6 +62,9 @@ class InscriptionIOTests(unittest.TestCase):
         self.assertEqual(len({row["id"] for row in rows}), 48)
         ledger = json.loads(self.index.read_text(encoding="utf-8"))
         self.assertEqual(len(ledger["artifacts"]), 48)
+        current_world = json.loads(self.current_world.read_text(encoding="utf-8"))
+        self.assertEqual(current_world["event_count"], 48)
+        self.assertEqual(len(current_world["history"]), 48)
         for row in rows:
             saved = json.loads((self.artifacts / f"{row['id']}.json").read_text(encoding="utf-8"))
             self.assertEqual(saved["lineage"]["event"]["id"], row["id"])
@@ -73,6 +76,9 @@ class InscriptionIOTests(unittest.TestCase):
         self.assertEqual(len(self.log.read_text(encoding="utf-8").splitlines()), 1)
         ledger = json.loads(self.index.read_text(encoding="utf-8"))
         self.assertEqual(len(ledger["artifacts"]), 1)
+        current_world = json.loads(self.current_world.read_text(encoding="utf-8"))
+        self.assertEqual(current_world["event_count"], 1)
+        self.assertEqual(len(current_world["history"]), 1)
 
     def test_conflicting_event_id_is_rejected(self):
         inscription.inscribe_event(self.event("conflict-001", "first payload"), "io-test")

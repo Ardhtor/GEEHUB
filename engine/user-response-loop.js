@@ -5,7 +5,6 @@
 (() => {
   const KEY='geehub-user-response-v1';
   const root=document.querySelector('#userResponse');
-  if(!root)return;
   const bus=window.GEEHUB_INTERACTION;
   const esc=v=>String(v??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const read=()=>{try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch{return{}}};
@@ -29,7 +28,7 @@
 
   function persist(){
     state.signals=state.signals.slice(0,32);
-    localStorage.setItem(KEY,JSON.stringify(state));
+    try{localStorage.setItem(KEY,JSON.stringify(state));}catch(_){}
   }
   function preference(){
     const entries=Object.entries(state.weights||{}).sort((a,b)=>b[1]-a[1]);
@@ -45,6 +44,7 @@
     return 'You are spending time in '+current.sectionName+'. I will keep this as the current point of attention.';
   }
   function render(){
+    if(!root)return;
     const current=state.current;
     const recent=state.signals.slice(0,4);
     root.innerHTML=`
@@ -70,7 +70,7 @@
     state.current={section:detail.section,sectionName:detail.sectionName};
     if(kind==='ACTION')state.lastAction=signal;
     persist();render();
-    bus?.emit({id:'user-'+kind.toLowerCase()+'-'+signal.at,from:'you',to:'geehub',type:'USER_ACTION',title:detail.label,body:detail.sectionName,section:detail.section,category:categoryFor(detail.section),feedback:detail.feedback||null,preference_score:detail.preferenceScore??null,source:'user-response-loop',local:true});
+    bus?.emit({id:'user-'+kind.toLowerCase()+'-'+signal.at+'-'+Math.random().toString(36).slice(2,8),from:'you',to:'geehub',type:'USER_ACTION',title:detail.label,body:detail.sectionName,section:detail.section,category:categoryFor(detail.section),feedback:detail.feedback||null,preference_score:detail.preferenceScore??null,source:'user-response-loop',local:true});
   }
   function feedback(kind){
     if(kind==='clear'){
@@ -86,7 +86,7 @@
 
   document.addEventListener('click',event=>{
     const el=event.target.closest('button,a,[role="button"],[data-user-response]');
-    if(!el||root.contains(el))return;
+    if(!el||(root&&root.contains(el)))return;
     const detail=labelFor(el);
     record('ACTION',detail);
   },true);
@@ -102,7 +102,7 @@
       const detail={section:section.id,sectionName:(section.getAttribute('aria-label')||section.querySelector('h1,h2,h3')?.textContent||section.id).trim().slice(0,90),label:'Entered '+section.id};
       state.current={section:detail.section,sectionName:detail.sectionName};
       state.signals.unshift({kind:'FOCUS',at:now,...detail});persist();render();
-      bus?.emit({id:'user-focus-'+now,from:'you',to:'geehub',type:'USER_FOCUS',title:detail.label,body:detail.sectionName,section:detail.section,category:categoryFor(detail.section),source:'user-response-loop',local:true});
+      bus?.emit({id:'user-focus-'+now+'-'+Math.random().toString(36).slice(2,8),from:'you',to:'geehub',type:'USER_FOCUS',title:detail.label,body:detail.sectionName,section:detail.section,category:categoryFor(detail.section),source:'user-response-loop',local:true});
     },{threshold:[0.35,0.6]});
     document.querySelectorAll('main section[id]').forEach(section=>observer.observe(section));
   }

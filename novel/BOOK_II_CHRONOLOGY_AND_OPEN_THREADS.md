@@ -189,3 +189,10 @@ Chase experiences an overwhelming sense of presence while surveying the western 
 
 **State carried forward:** Chase's account is preserved as a genuine personal experience, not as proof of an external supernatural event or a new geographic feature. The western route remains unfinished and its uncertain sections remain unresolved. No shared religious doctrine is established.
 
+### Movement 11 — The rabbit at supper
+
+**Source:** [Chapter XII — The Rabbit at Supper](chapters/BOOK_II_CHAPTER_XII_THE_RABBIT_AT_SUPPER.md)
+
+Chase returns from the western shelf with the rabbit he hunted and tells Andrew what he can of the experience recorded in Chapter XI. Andrew listens without turning it into a theory or claiming to share it. They prepare supper together, agree to return to the shelf, and plan to compare two compasses because one drifted near the stones.
+
+**State carried forward:** the personal account remains separate from the survey; the western shelf remains accessible; compass drift near the stones requires a comparative check. Chase and Andrew will return together. No new geographic feature or supernatural explanation is established.

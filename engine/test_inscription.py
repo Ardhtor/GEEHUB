@@ -148,13 +148,16 @@ class SharedInteractionContractTests(unittest.TestCase):
         server = (root / "server" / "geehub-server.mjs").read_text(encoding="utf-8")
         import re
 
-        browser_match = re.search(r"const INSCRIBABLE_TYPES=new Set\\(\\[(.*?)\\]\\);", browser, re.S)
-        server_match = re.search(r"const sharedEventTypes = new Set\\(\\[(.*?)\\]\\);", server, re.S)
-        self.assertIsNotNone(browser_match, "Browser inscription event set is missing")
-        self.assertIsNotNone(server_match, "Server inscription event set is missing")
-        quoted = r"['\\\"]([A-Z_]+)['\\\"]"
-        browser_types = set(re.findall(quoted, browser_match.group(1)))
-        server_types = set(re.findall(quoted, server_match.group(1)))
+        browser_start = browser.find("const INSCRIBABLE_TYPES=new Set([")
+        server_start = server.find("const sharedEventTypes = new Set([")
+        self.assertGreaterEqual(browser_start, 0, "Browser inscription event set is missing")
+        self.assertGreaterEqual(server_start, 0, "Server inscription event set is missing")
+        browser_end = browser.find("]);", browser_start)
+        server_end = server.find("]);", server_start)
+        self.assertGreater(browser_end, browser_start)
+        self.assertGreater(server_end, server_start)
+        browser_types = set(re.findall(r"'([A-Z_]+)'", browser[browser_start:browser_end]))
+        server_types = set(re.findall(r'"([A-Z_]+)"', server[server_start:server_end]))
         self.assertEqual(browser_types, server_types)
 
     def test_observation_movement_writing_and_action_events_are_durable(self):

@@ -1,5 +1,5 @@
 {
-  "pulse": 411,
+  "pulse": 412,
   "events": [
     {
       "pulse": 1,
@@ -8059,6 +8059,28 @@
       "occurred_at": "2026-11-30T22:09:23.481308+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000412",
+      "pulse": 412,
+      "time": "2026-11-30T22:12:51.765074+00:00",
+      "actor": "JOSEPH",
+      "world": "COLOSSAL ESCALATION",
+      "region_id": "colossal-escalation",
+      "previous_region_id": "muscle-myth",
+      "phase": "CROSSING",
+      "source": "research/embodied-scale/colossal-escalation.json",
+      "desire_state": "continuity",
+      "action": "NICK: The world crosses the route from MUSCLE MYTH into COLOSSAL ESCALATION. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: Oversized → room-dominant → building-scale → monumental → landscape-scale → mythic colossus. Identity persists as the world rescales. Relation carried forward: THE CITY LEARNS HIS NAME.",
+      "narrative_rule": "meaningful change becomes an outward-facing signal",
+      "relation": "THE CITY LEARNS HIS NAME",
+      "next_region": null,
+      "pressure": 0.88,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-11-30T22:12:51.765074+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -8070,7 +8092,7 @@
     "growth": 13,
     "deep-lore": 14,
     "male-harem": 16,
-    "colossal-escalation": 18,
+    "colossal-escalation": 19,
     "muscle-myth": 14,
     "discovery": 13,
     "veyrthalis": 13,
@@ -8094,7 +8116,7 @@
     "growth": 152.5,
     "deep-lore": 157.5,
     "male-harem": 167,
-    "colossal-escalation": 404.5,
+    "colossal-escalation": 412,
     "muscle-myth": 408,
     "discovery": 155.5,
     "veyrthalis": 156.5,
@@ -8109,7 +8131,7 @@
     "northgate-library": 360,
     "athletic-commons": 336.5
   },
-  "pressure": 1.0,
+  "pressure": 0.88,
   "memory": 1.0,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 10,
@@ -8118,7 +8140,7 @@
     "world.json": 20,
     "research/embodied-scale/README.md": 20,
     "archive/male-harem/README.md": 18,
-    "research/embodied-scale/colossal-escalation.json": 27,
+    "research/embodied-scale/colossal-escalation.json": 28,
     "projects.json": 9,
     "README.md": 10,
     "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md": 11,
@@ -8134,19 +8156,14 @@
     "worlds/athletic-commons/README.md": 13,
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
-  "next_region": "colossal-escalation",
-  "phase": 3,
-  "active_region": "muscle-myth",
-  "current_phase": "ROUTE_OPEN",
-  "current_desire_state": "tension",
-  "current_question": "Which existing relation now becomes traversable?",
-  "current_narrative_rule": "arrival activates aftermath",
-  "next_relation": {
-    "title": "THE CITY LEARNS HIS NAME",
-    "text": "At monumental scale, routes and public spaces reorganize around a recognizable person without turning him into an anonymous landmark.",
-    "from": "colossal-escalation",
-    "to": "muscle-myth"
-  },
+  "next_region": null,
+  "phase": 0,
+  "active_region": "colossal-escalation",
+  "current_phase": "CROSSING",
+  "current_desire_state": "continuity",
+  "current_question": "What can change without erasing where it came from?",
+  "current_narrative_rule": "meaningful change becomes an outward-facing signal",
+  "next_relation": null,
   "long_play": {
     "cycle": 255,
     "agent": "chase",

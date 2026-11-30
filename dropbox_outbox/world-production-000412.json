@@ -1,0 +1,21 @@
+{
+  "id": "world-production-000412",
+  "created_at": "2026-11-30T22:12:51.765074+00:00",
+  "source": "GEEHUB autonomous world engine",
+  "kind": "world-production",
+  "title": "CROSSING / COLOSSAL ESCALATION / research/embodied-scale/colossal-escalation.json",
+  "content": "NICK: The world crosses the route from MUSCLE MYTH into COLOSSAL ESCALATION. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: Oversized → room-dominant → building-scale → monumental → landscape-scale → mythic colossus. Identity persists as the world rescales. Relation carried forward: THE CITY LEARNS HIS NAME.",
+  "production_note": "The world resolved its crossing rule and retained the earlier state.",
+  "lineage": {
+    "pulse": 412,
+    "actor": "JOSEPH",
+    "world": "COLOSSAL ESCALATION",
+    "region_id": "colossal-escalation",
+    "source": "research/embodied-scale/colossal-escalation.json",
+    "phase": "CROSSING",
+    "relation": "THE CITY LEARNS HIS NAME"
+  },
+  "canon": "unclassified",
+  "dreamable": true,
+  "next_action": "continue the retained world state"
+}

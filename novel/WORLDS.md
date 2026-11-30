@@ -607,3 +607,11 @@ SETH: A line becomes visible between MUSCLE MYTH and COLOSSAL ESCALATION. The ar
 NICK: At monumental scale, routes and public spaces reorganize around a recognizable person without turning him into an anonymous landmark. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Source retained: lore/MUSCLE_MYTH_GENTLE_KING_LION.md. Pressure 1.00; memory 1.00.
+
+## COLOSSAL ESCALATION / pulse 403 / ATMOSPHERE
+
+SETH: The view retreats from doorway to building while the man's face remains recognizable. The first threshold stays visible at the bottom of the scene as a scale memory.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Source retained: research/embodied-scale/colossal-escalation.json. Pressure 1.00; memory 1.00.

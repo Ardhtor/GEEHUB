@@ -52,6 +52,9 @@ Their domestic scale is essential. Meals, drives, jokes, work, arguments, rest, 
 
 ### Book IV — *The Art of Being Unforgivable* (working title)
 
+- Chapter XXVII, “The Office,” establishes a durable institution born from God Daddy's formal shoulder complaint. It grows from a borrowed room into a public-facing system for requests, complaints, personal arrangements, appeals, and continuity records. Its rules require attributed decisions, preserved history, scoped privacy, accessible submissions, and review independent of the person named in a complaint. Joseph attempts to centralise authority through its software; Kirk, Andrew, Tyler, and God Daddy insist that maintenance must not become a throne. The Office becomes a recurring plot engine where ordinary needs, unresolved messages, disputes, and consequential requests enter the shared world without being guaranteed an outcome.
+
+
 - Source manuscript: [Book IV — The Art of Being Unforgivable](BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md).
 - A new Joseph-centred fourth book, opened at the user's direction. Its working title and eventual scope remain open.
 - Joseph is allowed to be genuinely villainous: sardonic, manipulative, ambitious, vain, and entertained by the schemes he devises. Do not reduce his conduct to misunderstood goodness or excuse it because other characters love him.

@@ -132,7 +132,10 @@ def _update_current_world(
         "latest_event": None,
         "history": [],
     }
-    state = _read_json(CURRENT_WORLD, fallback)
+    try:
+        state = _read_json(CURRENT_WORLD, fallback)
+    except (OSError, json.JSONDecodeError):
+        state = fallback
     rebuild = not CURRENT_WORLD.exists() or not isinstance(state, dict) or state.get("id") != "tractus-current-world"
     if rebuild:
         state = fallback

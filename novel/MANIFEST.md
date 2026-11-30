@@ -50,6 +50,13 @@ Their domestic scale is essential. Meals, drives, jokes, work, arguments, rest, 
 - Its narrative now runs through Section LVII, “The Things That Came Back.” Section LVII follows reports from the Convent, Northgate, and Bluewater Quay, with local decisions and unresolved ownership preserved. Section LIII, “The Morning Meeting,” establishes His business and operational leadership; Section LIV shows Him keeping a personal commitment by picking the narrator up from school. Section LII, “The Number on the Screen,” develops His shared work and communications; Section LIII establishes His active business and operational leadership. Section LI, “A Man in the Room,” establishes God’s embodied presence; Section LII develops His ordinary participation in the men’s work and communications. God appears physically as a white American man; the older Section XXXVII continuation instruction and older index endpoints at XXXVII and XLIV are stale.
 - The Expansion Atlas and People volume are supporting records, not substitute manuscripts.
 
+### Standalone romance — *Elias Mchail*
+
+- Source manuscript: [Elias Mchail](ELIAS_MCHAIL.md).
+- This is a developing, unnumbered romance strand. Elias is an adult, very large and heavily muscled man who studies kinesiology; his relationship with the first-person narrator is already intimate and affectionate.
+- The opening follows their domestic life and a beach afternoon. Another exceptionally large adult man appears at the beach, but his relationship to the lovers remains deliberately open.
+- Keep the romance grounded in ordinary life, physical ease, humour, attraction, and the characters' own choices. Do not force the beach encounter into a predetermined triangle or plot function.
+
 ### Standalone historical novel — *The Century Changes Hands*
 
 - Source manuscript: [The Century Changes Hands](THE_CENTURY_CHANGES_HANDS.md).

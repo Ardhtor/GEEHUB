@@ -42,7 +42,15 @@
     if(!event?.id||!INSCRIBABLE_TYPES.has(event.type))return 'not-applicable';
     if(event.persist===false||event.inscription==='same-event'||event.status==='OCCURRED_AND_INSCRIBED'||event.inscription_status==='durable')return 'already-accounted-for';
     const at=typeof event.at==='number'?new Date(event.at).toISOString():new Date(event.at||Date.now()).toISOString();
-    const record={...event,at,source:event.source||'GEEHUB interaction'};
+    const body=[event.body,event.text,event.action,event.description,event.utterance]
+      .find(value=>typeof value==='string'&&value.trim())||('Recorded '+event.type.toLowerCase()+' in the shared world.');
+    const record={
+      ...event,
+      at,
+      source:event.source||'GEEHUB interaction',
+      title:typeof event.title==='string'&&event.title.trim()?event.title:event.type,
+      body
+    };
     delete record.persist;delete record.live;delete record.inscription_status;delete record.inscription_error;
     const queue=readInscriptionOutbox();
     if(!queue.some(item=>item.id===record.id)){queue.push(record);writeInscriptionOutbox(queue);}

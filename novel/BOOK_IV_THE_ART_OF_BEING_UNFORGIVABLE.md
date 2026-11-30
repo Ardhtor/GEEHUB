@@ -3058,3 +3058,155 @@ Tyler laughed so hard he nearly dropped his cup.
 The complaint had been received. The photograph had been accepted. The walk was over.
 
 For the rest of the afternoon, nobody asked anyone to become an example.
+
+## XXV. This Squirrel Will Rue the Day
+
+The squirrel took God Daddy's sandwich.
+
+It happened in the garden behind the hall, while the others were deciding whether the walk had earned them a second lunch. God Daddy had set his plate on the low wall and turned away to explain, at length, why the photograph should be printed at a larger size. When he turned back, the sandwich was gone.
+
+A squirrel sat on the path with it.
+
+For a moment they regarded one another.
+
+The squirrel began to eat.
+
+God Daddy lowered his voice. “You.”
+
+The squirrel paused, one paw holding the bread.
+
+“You know what you've done.”
+
+Tyler looked over. “It's a squirrel.”
+
+“That's what it wants you to think.”
+
+Andrew stood up. “Don't chase it.”
+
+“I wasn't going to chase it.”
+
+“You were leaning forward.”
+
+“I was assessing.”
+
+Joseph watched the animal. “It's made a clean acquisition.”
+
+“Don't admire it,” God Daddy said.
+
+“I'm describing the event.”
+
+“Describe it as theft.”
+
+Kirk had started laughing. He tried to stop, which made it worse. The squirrel took the remaining sandwich and disappeared under the hedge.
+
+God Daddy stared at the empty wall.
+
+“This squirrel will rue the day.”
+
+“What day?” Tyler asked.
+
+“Today.”
+
+“What are you going to do?”
+
+God Daddy looked at him as if the question were insulting. “I shall remember.”
+
+Joseph took out his phone.
+
+“No,” Andrew said.
+
+“I haven't done anything.”
+
+“You're about to make a squirrel incident record.”
+
+“An incident occurred.”
+
+“It stole half a sandwich.”
+
+“It removed the whole sandwich.”
+
+Kirk wiped his eyes. “What would the record achieve?”
+
+“Prevention,” Joseph said.
+
+“Of what?” Tyler asked. “Squirrels?”
+
+“Uncontrolled access to food.”
+
+God Daddy pointed at him. “Now you're thinking.”
+
+Andrew sat back down. “Nobody is building squirrel permissions.”
+
+Joseph put his phone away. “Fine. We'll use the existing incident form.”
+
+“No,” said everyone except God Daddy.
+
+God Daddy looked pleased. “I support the form.”
+
+They went inside. God Daddy obtained another sandwich, this time keeping it in his hand. He ate it while standing by the kitchen counter, watching the garden through the window.
+
+The squirrel reappeared on the wall.
+
+God Daddy stopped chewing.
+
+It had found a crumb. It sat upright, perfectly at ease, and cleaned its paws.
+
+“Look at it,” he said.
+
+“We are,” Tyler replied.
+
+“No remorse.”
+
+“It's a squirrel.”
+
+“That's not a defence.”
+
+Kirk came to stand beside him. “You could put the food away.”
+
+“I could. But then it wins.”
+
+Joseph leaned against the doorframe. “It has already won.”
+
+God Daddy turned. “You are enjoying this far too much.”
+
+“It's the first opponent you've had all week who doesn't care about your shoulders.”
+
+God Daddy looked back at the window. “A low creature.”
+
+The squirrel vanished again.
+
+That afternoon, God Daddy asked the organiser whether the garden had a food-waste policy. The organiser said yes. He asked whether wildlife feeding was prohibited. She said people were asked not to leave food outside. He asked whether the notice could be made more prominent.
+
+“You want a sign?” Andrew said later.
+
+“I want a boundary.”
+
+“For the squirrel?”
+
+“For everyone.”
+
+Tyler shook his head. “You've turned a sandwich into a campaign.”
+
+“Every campaign begins somewhere.”
+
+The organiser put a small notice beside the garden door the following week. It asked visitors not to leave food outside. It did not mention squirrels, theft, or the dignity of sandwiches.
+
+God Daddy read it carefully.
+
+“Good,” he said. “The matter is now on record.”
+
+The squirrel continued to live in the garden. It climbed the wall, crossed the path, and ignored the notice. God Daddy watched it whenever he passed the window. He never fed it. He never chased it. He did, however, keep his lunch close.
+
+The others learned that this was not a book in which every irritation had to become wisdom, or every indignity had to be forgiven. Sometimes a man lost his sandwich to a squirrel and remained cross about it. Sometimes the squirrel got away with it. Sometimes the only consequence was that everyone remembered.
+
+God Daddy called this unfinished business.
+
+Joseph called it a successful long-term adversary.
+
+Tyler called it lunch.
+
+Kirk, who had been listening from the table, said, “I think the squirrel has moved on.”
+
+God Daddy looked at him.
+
+“That's what makes it dangerous.”

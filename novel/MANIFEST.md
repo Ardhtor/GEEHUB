@@ -15,7 +15,7 @@ The novel is not merely an output of the world engine. It is the accumulated, re
 ### Book I — *The Road of Seven Wells* / *The House of Open Screens*
 
 - Entry point: [Book I source map](BOOK_I.md).
-- Principal text candidate: [Rewritten Opening](REWRITTEN_OPENING.md), whose own heading uses *The House of Open Screens* and contains Chapters I–LXXII.
+- Principal text candidate: [Rewritten Opening](REWRITTEN_OPENING.md), whose own heading uses *The House of Open Screens* and contains Chapters I–LXXII. Chapter LXVIII has received a new scene expansion in which Luke, Joseph, Tyler, and Kirk respond to the unnamed figure's contact; it remains part of the un-consolidated candidate and is queued for continuity review.
 - The title discrepancy is unresolved. Do not silently choose one title.
 - [Book I Final Movement](BOOK_I_FINAL_MOVEMENT.md), [Continuation 02](BOOK_I_CONTINUATION_02.md), [Continuation 03](BOOK_I_CONTINUATION_03.md), and the continuity supplement contain overlapping or alternate chapter material. They are not automatically appendable.
 - The Book I Expansion Register is a review queue, not proof that all listed chapters are complete or consolidated.
@@ -33,21 +33,21 @@ Their domestic scale is essential. Meals, drives, jokes, work, arguments, rest, 
 
 ### The Kirk Expedition — Book II chapter sequence
 
-- The numbered expedition chapters live in [chapters/](chapters/README.md), with Chapters I–X currently present.
+- The numbered expedition chapters live in [chapters/](chapters/README.md), with Chapters I–XII currently present.
 - Chapter X, [The Papers of the New Country](chapters/BOOK_II_CHAPTER_X_THE_PAPERS_OF_THE_NEW_COUNTRY.md), is a real manuscript chapter and must appear in the census. Existing completion tables and word-count baselines that stop at IX are incomplete.
 - The expedition's local atlas and Evermeasure doctrine support the narrative; they do not replace the chapters.
-- The completion register must distinguish the ten chapters present from the nine chapters previously measured and edited. Do not claim Chapter X has received the same revision pass without evidence.
+- Chapter XI records Chase's personal experience; Chapter XII follows him and Andrew at supper and establishes their plan to return to the western shelf with two compasses. The chronology now includes Chapter XII. The completion register still needs its chapter census and revision baseline reconciled; do not imply Chapters XI–XII have received the earlier line-edit pass.
 
 ### *The Golden Lion and the Seven Great Houses*
 
 - The [Golden Lion saga](../lore/MUSCLE_MYTH_GENTLE_KING_LION.md) is a distinct long-form narrative with its own characters, geography, and continuity.
-- Its placement in the overall numbered series is not settled by the current records. Do not conflate it with the Kirk Expedition merely because both have been called Book II in different maps.
+- Its placement in the overall numbered series is not settled by the current records. Do not conflate it with the Kirk Expedition merely because both have been called Book II in different maps. The saga now continues through Chapter XXXV, “The Channel After Cooling,” in which the Master, the Lion, Kareth, and the water crew inspect the quarry channel without prematurely clearing the obstruction or resolving the silent tower.
 
 ### Book III — *The Many Open Ends*
 
 - Source manuscript: [The Many Open Ends](EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md).
 - This is the user-confirmed numbered Book III source.
-- Its narrative now runs through Section LIV, “The Pickup.” Section LIII, “The Morning Meeting,” establishes His business and operational leadership; Section LIV shows Him keeping a personal commitment by picking the narrator up from school. Section LII, “The Number on the Screen,” develops His shared work and communications; Section LIII establishes His active business and operational leadership. Section LI, “A Man in the Room,” establishes God’s embodied presence; Section LII develops His ordinary participation in the men’s work and communications. God appears physically as a white American man; the older Section XXXVII continuation instruction and older index endpoints at XXXVII and XLIV are stale.
+- Its narrative now runs through Section LVII, “The Things That Came Back.” Section LVII follows reports from the Convent, Northgate, and Bluewater Quay, with local decisions and unresolved ownership preserved. Section LIII, “The Morning Meeting,” establishes His business and operational leadership; Section LIV shows Him keeping a personal commitment by picking the narrator up from school. Section LII, “The Number on the Screen,” develops His shared work and communications; Section LIII establishes His active business and operational leadership. Section LI, “A Man in the Room,” establishes God’s embodied presence; Section LII develops His ordinary participation in the men’s work and communications. God appears physically as a white American man; the older Section XXXVII continuation instruction and older index endpoints at XXXVII and XLIV are stale.
 - The Expansion Atlas and People volume are supporting records, not substitute manuscripts.
 
 ### Standalone historical novel — *The Century Changes Hands*

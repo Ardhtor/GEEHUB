@@ -238,6 +238,17 @@ class SharedInteractionContractTests(InscriptionTests):
         server_types = set(re.findall(r'"([A-Z_]+)"', server[server_start:server_end]))
         self.assertEqual(browser_types, server_types)
 
+
+
+    def test_character_observation_and_ambulation_use_shared_event_types(self):
+        root = Path(__file__).resolve().parents[1]
+        world_engine = (root / "engine" / "world-autonomy.js").read_text(encoding="utf-8")
+        self.assertIn("type === 'ATMOSPHERE' ? 'OBSERVE'", world_engine)
+        self.assertIn("type === 'CROSSING' ? 'MOVE'", world_engine)
+        self.assertIn("type === 'ARRIVAL' ? 'ARRIVAL'", world_engine)
+        self.assertIn("region_id:", world_engine)
+        self.assertIn("previous_region_id:", world_engine)
+
     def test_observation_movement_writing_and_action_events_are_durable(self):
         for event_type in ("OBSERVE", "MOVE", "WRITE", "DECISION", "ACTION", "USER_ACTION", "USER_FOCUS", "USER_POST", "WORLD_RESPONSE"):
             with self.subTest(event_type=event_type):

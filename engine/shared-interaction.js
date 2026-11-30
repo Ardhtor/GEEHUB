@@ -37,18 +37,25 @@
     },delay);
   }
   async function inscribeInteraction(event){
-    if(!event?.id||!INSCRIBABLE_TYPES.has(event.type))return 'not-applicable';
+    if(!event||!INSCRIBABLE_TYPES.has(event.type))return 'not-applicable';
     if(event.persist===false||event.inscription==='same-event'||event.status==='OCCURRED_AND_INSCRIBED'||event.inscription_status==='durable')return 'already-accounted-for';
-    const at=typeof event.at==='number'?new Date(event.at).toISOString():new Date(event.at||Date.now()).toISOString();
-    const body=[event.body,event.text,event.action,event.description,event.utterance]
-      .find(value=>typeof value==='string'&&value.trim())||('Recorded '+event.type.toLowerCase()+' in the shared world.');
+    const parsedAt=typeof event.at==='number'?event.at:Date.parse(event.at||'');
+    const at=Number.isFinite(parsedAt)?new Date(parsedAt).toISOString():new Date().toISOString();
+    const safeId=typeof event.id==='string'&&/^[A-Za-z0-9][A-Za-z0-9._-]{0,159}$/.test(event.id)
+      ?event.id
+      :'interaction-'+event.type.toLowerCase()+'-'+Date.now()+'-'+Math.random().toString(36).slice(2,8);
+    const body=([event.body,event.text,event.action,event.description,event.utterance]
+      .find(value=>typeof value==='string'&&value.trim())||('Recorded '+event.type.toLowerCase()+' in the shared world.')).slice(0,12000);
+    const title=(typeof event.title==='string'&&event.title.trim()?event.title:event.type).slice(0,2000);
     const record={
       ...event,
+      id:safeId,
       at,
-      source:event.source||'GEEHUB interaction',
-      title:typeof event.title==='string'&&event.title.trim()?event.title:event.type,
+      source:typeof event.source==='string'&&event.source.trim()?event.source:'GEEHUB interaction',
+      title,
       body
     };
+    event.id=safeId;event.at=at;event.title=title;event.body=body;
     delete record.persist;delete record.live;delete record.inscription_status;delete record.inscription_error;
     const queue=readInscriptionOutbox();
     if(!queue.some(item=>item.id===record.id)){queue.push(record);writeInscriptionOutbox(queue);}

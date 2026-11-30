@@ -1664,6 +1664,91 @@ When the party returned to their rooms, the Master opened the road book. He reco
 
 The Lion rested beside the window. Far above, the upper tower remained dark. From the middle ridge, a single lamp appeared and disappeared as the keeper completed his night check. The lower gate's watchman answered with the ordinary lamp, not the signal code. The exchange was simple, local, and understood by the men who lived there. The Lion began to purr. The Master closed the book. The mountain had not given them its answer, but it had allowed them to ask a better question.
 
+
+### XXXV. The Channel After Cooling
+
+The next morning Kareth met the Master and the Lion at the lower gate. Two members of the water crew were already there. One carried a hooked pole; the other had a leather case of small tools and a slate on which the previous inspection had been recorded.
+
+“The channel changes after the mountain cools,” Kareth said. “Yesterday's flow was not the whole account.”
+
+The Lion looked toward the quarry. The water ran beneath the stone lip and disappeared into the cut. From this distance it seemed steady. The crewman with the pole explained that the upper surface could remain smooth while a pocket of silt gathered beneath the bend. The obstruction did not always appear in the same place. It depended on the amount of water entering from the higher channel and on what the rockfall had loosened.
+
+“Show us,” the Master said.
+
+They followed the channel along its lower edge. The path was narrow, and the water crew went first. The Lion walked behind them, placing his feet carefully where the stone had been worn smooth. His mane brushed the outer wall once. He turned sideways to pass a low projection, then waited for the others rather than trying to make the path wider by force.
+
+At the first inspection point, the crewman lowered the hooked pole into the water. It touched the bed, moved beneath the current, and caught against something soft. He drew it back with a small clump of dark sediment.
+
+“Not enough to stop the flow,” Kareth said.
+
+“No,” the man replied. “Enough to change it.”
+
+The Master looked at the slate. “Was this present yesterday?”
+
+“We did not test beneath the bend yesterday. We watched the surface and checked the outlet.”
+
+“Then we should not write that it appeared overnight.”
+
+The crewman nodded. He added a line to the slate: *Sediment found beneath the bend; time of accumulation unknown.* The Master watched him write it and did not ask for a more decisive phrase.
+
+They moved to the next point. Here the water passed over a shallow shelf and struck the far side of the channel. The crewman placed a small marker at the edge and waited while the second man measured the depth. They repeated the measurement. The difference was slight but consistent.
+
+“The channel is carrying more water against the outer wall,” the second man said.
+
+“Because of the sediment?” Kareth asked.
+
+“Possibly. We need another reading after the upper flow settles.”
+
+The Lion lowered his head to look along the surface. The water reflected the pale sky in broken strips. He could see the small change in direction, but not its cause.
+
+“Would clearing the bend help?” he asked.
+
+“It might,” said the first crewman. “But if we clear it before we know where the material came from, we could send more of it downstream.”
+
+The Lion looked at Kareth. “Then we wait.”
+
+“We inspect again,” Kareth said. “Waiting without a record is only forgetting.”
+
+The Master smiled faintly. “Put that in the road book.”
+
+Kareth shook his head. “It belongs on the slate. The road book can record what we decided.”
+
+They spent the rest of the morning checking the channel at three more points. The crew showed the visitors where the stone had been repaired, where the old marks were still visible beneath the waterline, and where a narrow side passage carried overflow during heavy rain. The work was not dramatic. It required crouching, measuring, cleaning the end of the pole, and keeping the slate dry. The Lion's great paws became damp. The Master held the tool case while the second crewman checked a joint. Kareth asked questions and listened to the answers without finishing them for the men.
+
+At the final point, the crewman found a small wedge of timber lodged between two stones. It was old and softened by the water. He did not pull it free.
+
+“Could be part of the old gate,” he said.
+
+“Could be,” Kareth replied. “Do we know?”
+
+“No.”
+
+“Then mark it. We will compare it with the maintenance record.”
+
+The timber was photographed in place, measured, and left undisturbed. The crewman entered its position on the slate. The Master added the observation to his road book, making clear that the object's origin remained unknown.
+
+On the walk back, the Lion asked Kareth how often the crew inspected the channel.
+
+“Twice each week in ordinary weather. After heavy rain, after a rockfall, or when the upper tower sends a warning, we go again.”
+
+“And when the tower does not answer?”
+
+“We inspect the water anyway.”
+
+The Lion considered this. “You have not waited for the tower to tell you what you can see.”
+
+“No. The tower is useful. It is not the mountain.”
+
+They returned to the lower hall at midday. The water crew cleaned and dried its tools, entered the measurements in the local register, and agreed to repeat the readings after the next cooling period. The channel had not been cleared. The timber remained in place. The upper tower was still silent.
+
+The Master recorded the distinction between what had been measured and what remained unknown. Kareth signed the entry. The two crewmen added their names beneath his.
+
+The Lion rested beside the open doorway while the men worked. His mane had dried in the mountain air. He watched the crew carry the slate back to its shelf, then looked toward the quarry again.
+
+The water was still moving.
+
+It had not waited for an answer from the tower.
+
 ## Provenance and custody
 
 This record captures a prior user-led artwork interpretation from August 2026. The source artwork's binary is not asserted to be stored in the project archive. The interpretation is preserved as text; the original image remains a separate asset until its file is verifiably archived and linked. This follows the recognition–custody principle: an artwork can be meaningfully interpreted before its image file has entered durable custody.

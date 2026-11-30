@@ -100,10 +100,22 @@
       inscribe:inscribeInteraction,flush:flushInscriptionOutbox,
       record(type,details={}) {
         if(!INSCRIBABLE_TYPES.has(type)) throw new Error('Unsupported interaction event type: '+type);
+        const supplied=details&&typeof details==='object'&&!Array.isArray(details)?{...details}:{};
+        // Persistence controls belong to the bus, not to caller-supplied event details.
+        ['persist','status','inscription','inscription_status','inscription_error'].forEach(key=>delete supplied[key]);
         const now=Date.now();
+        const summary=[supplied.body,supplied.description,supplied.text,supplied.action,supplied.utterance]
+          .find(value=>typeof value==='string'&&value.trim());
+        const label=type.charAt(0)+type.slice(1).toLowerCase();
         const event={
-          id:'interaction-'+type.toLowerCase()+'-'+now+'-'+Math.random().toString(36).slice(2,8),
-          at:now,type,source:'GEEHUB interaction bus',...details
+          ...supplied,
+          id:typeof supplied.id==='string'&&supplied.id.trim()?supplied.id:
+            'interaction-'+type.toLowerCase()+'-'+now+'-'+Math.random().toString(36).slice(2,8),
+          at:supplied.at||now,
+          type,
+          source:typeof supplied.source==='string'&&supplied.source.trim()?supplied.source:'GEEHUB interaction bus',
+          title:typeof supplied.title==='string'&&supplied.title.trim()?supplied.title:label,
+          body:summary||('Recorded '+type.toLowerCase()+' in the shared world.')
         };
         return this.emit(event);
       },

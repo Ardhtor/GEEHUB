@@ -1469,3 +1469,174 @@ Then, with great reluctance, he turned back and clicked the status menu. He mark
 God Daddy inspected the screen.
 
 “Look at that,” he said. “He's learned to leave.”
+
+
+## XIII. The Wincing Pikachu
+
+The problem began with a message from Joseph.
+
+*I've made a small change to the permissions. Nothing disruptive.*
+
+Andrew read it aloud at breakfast.
+
+Tyler put down his fork. “That's never good.”
+
+“It might be good,” Joseph said.
+
+Kirk looked up from his coffee. “What changed?”
+
+“Nothing that affects ordinary use.”
+
+“That's not an answer.”
+
+Joseph explained that he had simplified the administrator roles. The organiser no longer needed separate permissions for approving claims, editing events, and managing membership. Joseph had combined them into one role. It was cleaner, easier to maintain, and less likely to produce inconsistent settings.
+
+“And who has that role?” Andrew asked.
+
+“The organiser.”
+
+“Anyone else?”
+
+“Me, obviously.”
+
+Kirk waited.
+
+Joseph sighed. “I need it for maintenance.”
+
+“You've combined three separate powers and kept them for yourself.”
+
+“I've combined them for the organiser.”
+
+“And yourself.”
+
+“I'm not going to debate the same point every morning.”
+
+God Daddy was looking at his phone. His expression had changed into something so concentrated that Tyler leaned over to see.
+
+“What?”
+
+God Daddy turned the screen around.
+
+It was the wincing Pikachu.
+
+Nobody spoke for a moment.
+
+Then Andrew laughed into his coffee.
+
+Joseph looked at the picture. “What is that supposed to mean?”
+
+“It's the face,” Tyler said.
+
+“I can see that.”
+
+“It's the face everyone makes when they know what's coming.”
+
+“I haven't done anything.”
+
+Kirk set down his cup. “You changed the permissions without asking the organiser.”
+
+“I improved them.”
+
+“You changed who can do what.”
+
+“The organiser has more power now.”
+
+“So do you.”
+
+Joseph looked from Kirk to the phone. “This is an absurd way to conduct a technical review.”
+
+God Daddy nodded gravely. “The wincing Pikachu has reviewed your changes.”
+
+“Pikachu is not an administrator.”
+
+“Neither are you, in the organiser's account.”
+
+That was the first useful thing anyone had said.
+
+Joseph opened the application. The organiser had already noticed the change and sent a message asking why the role had been altered. Joseph began composing an answer. He deleted it. He started again, explaining the maintenance burden, the duplicated permissions, and the risk of inconsistent administration.
+
+Kirk read over his shoulder.
+
+“You're answering a different question.”
+
+“What question?”
+
+“Why did you change it without telling them?”
+
+Joseph stopped typing.
+
+There was no technical answer to that. He had seen a messy arrangement and corrected it. He had also assumed that because he understood the system, he was entitled to decide how everyone else would use it. The two things had arrived together, as they often did.
+
+He wrote:
+
+*I changed the role structure without consulting you. That was my decision, and I should have asked first. I'll restore the previous permissions while we agree on the replacement.*
+
+He sent it.
+
+God Daddy examined the phone again. “Pikachu is relieved.”
+
+“Pikachu can mind his own business,” Joseph said.
+
+The organiser replied that they wanted the permissions restored immediately and a short explanation of the proposed change before any further work. Joseph did both. He made a draft role structure, documented the consequences, and left it unpublished.
+
+Kirk checked the restored settings.
+
+“Good.”
+
+“Don't sound surprised.”
+
+“I'm not.”
+
+Joseph leaned back. “You all behave as if I'm about to seize the building.”
+
+Andrew glanced at the phone. “You did ask for the master key.”
+
+“For maintenance.”
+
+“And the spare.”
+
+“For emergencies.”
+
+“And the list of people with keys.”
+
+“For security.”
+
+God Daddy lifted the phone again.
+
+The wincing Pikachu appeared.
+
+Joseph pointed at him. “If you send that to the group, I'm removing your account.”
+
+“You can't remove my account. I'm a presence.”
+
+“Then I'll remove your presence.”
+
+“That's a serious threat.”
+
+Tyler was laughing now. Kirk tried not to, and failed.
+
+Joseph looked genuinely offended. It was not the offence of a man who had been misunderstood. It was the offence of a man who had been understood perfectly and found the result inconvenient.
+
+He went back to his draft.
+
+The change would be discussed at the next meeting. The organiser would decide. The application would record the decision and the person who made it. Joseph could still make the technical case, and he intended to make it well. He simply could not quietly make the decision himself.
+
+God Daddy saved the picture to the group chat.
+
+A moment later, Andrew replied with a second one.
+
+Then Tyler.
+
+Kirk did not send anything. He only looked across the table at Joseph, whose face had settled into an expression very close to the original.
+
+“Don't,” Joseph said.
+
+“I haven't said anything.”
+
+“You're thinking it.”
+
+Kirk smiled. “I am.”
+
+Joseph closed the laptop.
+
+For once, he left the permissions alone.

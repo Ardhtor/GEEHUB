@@ -15,11 +15,13 @@ class InscriptionTests(unittest.TestCase):
         self.log = root / "activity.jsonl"
         self.artifacts = root / "activity-events"
         self.index = root / "index.json"
+        self.current_world = root / "current-world.json"
         self.outbox = root / "dropbox_outbox"
         self.patches = [
             patch.object(inscription, "ACTIVITY_LOG", self.log),
             patch.object(inscription, "ARTIFACT_DIR", self.artifacts),
             patch.object(inscription, "ARTIFACT_INDEX", self.index),
+            patch.object(inscription, "CURRENT_WORLD", self.current_world),
             patch.object(inscription, "OUTBOX", self.outbox),
         ]
         for item in self.patches:
@@ -95,6 +97,58 @@ class InscriptionTests(unittest.TestCase):
             inscription.inscribe_event(event, "unit-test")
         self.assertFalse(self.log.exists())
 
+
+
+
+    def test_current_world_projection_tracks_focus_and_location_separately(self):
+        observed = self.event()
+        observed.update({
+            "id": "atlas-observe-001",
+            "type": "OBSERVE",
+            "title": "Observed Veyrthalis",
+            "body": "Inspected the map and its authored passages.",
+            "region_id": "veyrthalis",
+            "map_scale": "WORLD",
+        })
+        inscription.inscribe_event(observed, "unit-test")
+        state = json.loads(self.current_world.read_text(encoding="utf-8"))
+        self.assertEqual(state["focus"]["target"], "veyrthalis")
+        self.assertIsNone(state["current_location"])
+
+        arrived = self.event()
+        arrived.update({
+            "id": "atlas-arrival-001",
+            "type": "ARRIVAL",
+            "title": "Arrived in Veyrthalis",
+            "body": "The character entered the territory.",
+            "region_id": "veyrthalis",
+            "region_name": "Veyrthalis",
+        })
+        inscription.inscribe_event(arrived, "unit-test")
+        state = json.loads(self.current_world.read_text(encoding="utf-8"))
+        self.assertEqual(state["current_location"]["id"], "veyrthalis")
+        self.assertEqual(state["current_location"]["name"], "Veyrthalis")
+        self.assertEqual(state["event_count"], 2)
+        self.assertEqual(len(state["history"]), 2)
+
+    def test_current_world_projection_replays_prior_activity_on_first_write(self):
+        prior = self.event()
+        prior.update({"id": "prior-world-event", "type": "ARRIVAL", "region_id": "northgate"})
+        self.log.parent.mkdir(parents=True, exist_ok=True)
+        self.log.write_text(json.dumps({
+            **prior,
+            "occurred_at": prior["at"],
+            "inscription": "same-event",
+            "inscription_source": "unit-test",
+            "status": "OCCURRED_AND_INSCRIBED",
+        }) + "\\n", encoding="utf-8")
+        next_event = self.event()
+        next_event.update({"id": "next-world-event", "type": "OBSERVE", "section": "atlas"})
+        inscription.inscribe_event(next_event, "unit-test")
+        state = json.loads(self.current_world.read_text(encoding="utf-8"))
+        self.assertEqual(state["event_count"], 2)
+        self.assertEqual([item["id"] for item in state["history"]], ["prior-world-event", "next-world-event"])
+        self.assertEqual(state["current_location"]["id"], "northgate")
 
     def test_invalid_canon_update_is_downgraded_to_observation(self):
         event = {

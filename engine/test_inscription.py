@@ -154,13 +154,25 @@ class InscriptionTests(unittest.TestCase):
 
 
     def test_current_world_projection_recovers_from_corrupt_json(self):
+        prior = self.event()
+        prior.update({"id": "prior-projection-event", "type": "ARRIVAL", "region_id": "northgate"})
+        self.log.parent.mkdir(parents=True, exist_ok=True)
+        self.log.write_text(json.dumps({
+            **prior,
+            "occurred_at": prior["at"],
+            "inscription": "same-event",
+            "inscription_source": "unit-test",
+            "status": "OCCURRED_AND_INSCRIBED",
+        }) + "\n", encoding="utf-8")
         self.current_world.write_text('{"partial":', encoding="utf-8")
         event = self.event()
         event.update({"id": "projection-recovery-001", "type": "OBSERVE", "section": "atlas"})
         inscription.inscribe_event(event, "unit-test")
         state = json.loads(self.current_world.read_text(encoding="utf-8"))
         self.assertEqual(state["latest_event"]["id"], "projection-recovery-001")
-        self.assertEqual(state["event_count"], 1)
+        self.assertEqual(state["event_count"], 2)
+        self.assertEqual([item["id"] for item in state["history"]], ["prior-projection-event", "projection-recovery-001"])
+        self.assertEqual(state["current_location"]["id"], "northgate")
 
     def test_invalid_canon_update_is_downgraded_to_observation(self):
         event = {

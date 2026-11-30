@@ -128,8 +128,8 @@ This is the local navigation page for `novel/`. The lists below link to immediat
 ## Current production priority
 
 - [Production Priority](./PRODUCTION_PRIORITY.md) — current writing order and continuity obligations; subordinate to the manuscript-first Novel Manifest.
-- [Book II Completion Register](./BOOK_II_COMPLETION_REGISTER.md) — measured baseline for Chapters I–IX; Chapter X is present in the manuscript and remains to be incorporated into the census.
-- [Book II Chronology and Open Threads](./BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md) — nine-chapter event order, relationship continuity, geographic state, unresolved questions, and canonical revision order.
+- [Book II Completion Register](./BOOK_II_COMPLETION_REGISTER.md) — measured baseline for Chapters I–IX; Chapters X–XIII are present in the manuscript and remain to be incorporated into the census.
+- [Book II Chronology and Open Threads](./BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md) — thirteen-chapter event order, relationship continuity, geographic state, unresolved questions, and canonical revision order.
 
 ## Book III — The Many Open Ends
 

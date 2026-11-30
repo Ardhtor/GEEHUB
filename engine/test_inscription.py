@@ -132,6 +132,20 @@ class InscriptionTests(unittest.TestCase):
         self.assertEqual(state["event_count"], 2)
         self.assertEqual(len(state["history"]), 2)
 
+        moved = self.event()
+        moved.update({
+            "id": "atlas-move-001",
+            "type": "MOVE",
+            "title": "Crossed into Northgate Library",
+            "body": "The route was crossed and the new location entered.",
+            "region_id": "northgate-library",
+            "previous_region_id": "veyrthalis",
+        })
+        inscription.inscribe_event(moved, "unit-test")
+        state = json.loads(self.current_world.read_text(encoding="utf-8"))
+        self.assertEqual(state["current_location"]["id"], "northgate-library")
+        self.assertEqual(state["event_count"], 3)
+
     def test_current_world_projection_replays_prior_activity_on_first_write(self):
         prior = self.event()
         prior.update({"id": "prior-world-event", "type": "ARRIVAL", "region_id": "northgate"})

@@ -1,5 +1,5 @@
 {
-  "pulse": 405,
+  "pulse": 406,
   "events": [
     {
       "pulse": 1,
@@ -7927,6 +7927,28 @@
       "occurred_at": "2026-11-30T14:20:50.036460+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000406",
+      "pulse": 406,
+      "time": "2026-11-30T22:03:59.189437+00:00",
+      "actor": "TYLER",
+      "world": "COLOSSAL ESCALATION",
+      "region_id": "colossal-escalation",
+      "previous_region_id": "colossal-escalation",
+      "phase": "MEMORY",
+      "source": "research/embodied-scale/colossal-escalation.json",
+      "desire_state": "recognition",
+      "action": "NICK: A detail returns in COLOSSAL ESCALATION: Cloud moves behind the upper floors while he turns with the same unhurried gesture. The building measures the new state; the old room remains legible inside the view.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was research/embodied-scale/colossal-escalation.json.",
+      "narrative_rule": "comparison can become differentiation",
+      "relation": null,
+      "next_region": null,
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-11-30T22:03:59.189437+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -7978,7 +8000,7 @@
     "athletic-commons": 336.5
   },
   "pressure": 1.0,
-  "memory": 1,
+  "memory": 1.0,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 10,
     "creative/luke-bwomph.json": 20,
@@ -7986,7 +8008,7 @@
     "world.json": 20,
     "research/embodied-scale/README.md": 20,
     "archive/male-harem/README.md": 18,
-    "research/embodied-scale/colossal-escalation.json": 25,
+    "research/embodied-scale/colossal-escalation.json": 26,
     "projects.json": 9,
     "README.md": 10,
     "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md": 11,
@@ -8003,12 +8025,12 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 7
   },
   "next_region": null,
-  "phase": 1,
+  "phase": 2,
   "active_region": "colossal-escalation",
-  "current_phase": "ATMOSPHERE",
-  "current_desire_state": "attention",
-  "current_question": "What does this place do while nobody intervenes?",
-  "current_narrative_rule": "approach extends geography",
+  "current_phase": "MEMORY",
+  "current_desire_state": "recognition",
+  "current_question": "Which detail remains from the prior state?",
+  "current_narrative_rule": "comparison can become differentiation",
   "next_relation": null,
   "long_play": {
     "cycle": 255,

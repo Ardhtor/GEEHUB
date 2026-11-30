@@ -1,0 +1,36 @@
+{
+  "id": "activity-world-pulse-000411",
+  "created_at": "2026-11-30T22:09:23.481308+00:00",
+  "source": "tractus-world-engine",
+  "kind": "activity-event",
+  "title": "MUSCLE MYTH",
+  "content": "SETH: A line becomes visible between MUSCLE MYTH and COLOSSAL ESCALATION. The archive names the relation \"THE CITY LEARNS HIS NAME\".\n\nNICK: At monumental scale, routes and public spaces reorganize around a recognizable person without turning him into an anonymous landmark. The current place remains visible; the route is open, but nobody has crossed it yet.",
+  "lineage": {
+    "event_id": "world-pulse-000411",
+    "event": {
+      "id": "world-pulse-000411",
+      "pulse": 411,
+      "time": "2026-11-30T22:09:23.481308+00:00",
+      "actor": "KIRK",
+      "world": "MUSCLE MYTH",
+      "region_id": "muscle-myth",
+      "previous_region_id": "muscle-myth",
+      "phase": "ROUTE_OPEN",
+      "source": "lore/MUSCLE_MYTH_GENTLE_KING_LION.md",
+      "desire_state": "tension",
+      "action": "SETH: A line becomes visible between MUSCLE MYTH and COLOSSAL ESCALATION. The archive names the relation \"THE CITY LEARNS HIS NAME\".\n\nNICK: At monumental scale, routes and public spaces reorganize around a recognizable person without turning him into an anonymous landmark. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "narrative_rule": "arrival activates aftermath",
+      "relation": "THE CITY LEARNS HIS NAME",
+      "next_region": "colossal-escalation",
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-11-30T22:09:23.481308+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
+    }
+  },
+  "canon": "unclassified",
+  "dreamable": true,
+  "next_action": "continue from this event's changed world state"
+}

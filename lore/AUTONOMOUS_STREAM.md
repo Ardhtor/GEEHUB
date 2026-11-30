@@ -3205,3 +3205,11 @@ NICK: The world crosses the route from MUSCLE MYTH into COLOSSAL ESCALATION. The
 SETH: Oversized → room-dominant → building-scale → monumental → landscape-scale → mythic colossus. Identity persists as the world rescales. Relation carried forward: THE CITY LEARNS HIS NAME.
 
 Rule: meaningful change becomes an outward-facing signal
+
+### Pulse 413 — ATMOSPHERE / COLOSSAL ESCALATION / 2026-11-30T22:18:08.488298+00:00
+
+SETH: The view retreats from doorway to building while the man's face remains recognizable. The first threshold stays visible at the bottom of the scene as a scale memory.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Rule: approach extends geography

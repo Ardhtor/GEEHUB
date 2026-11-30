@@ -1,0 +1,129 @@
+# Elias Mchail
+
+*A developing romance*
+
+This is a standalone, open-ended romance strand. It is not assigned to one of the numbered books until its place in the wider sequence is established.
+
+## Continuity
+
+Elias is an adult man: very large and heavily muscled, gentle in close company, playful, and attentive. He trains seriously and studies kinesiology. At home he has worn a black hoodie and a small gold cross; he keeps protein powder in the kitchen and talks easily about training, joints, and movement. He is not a lecture disguised as a man. His ordinary habits, humour, appetite, affection, and choices lead the story.
+
+The narrator and Elias are already lovers. Their intimacy is established and comfortable. Elias calls the narrator “sweetheart.” Their relationship develops through shared domestic life, physical closeness, teasing, and the pleasure of being together.
+
+The beach strand introduces another exceptionally large adult man. He is present in the afternoon and joins the conversation and the easy humour. His relationship to either of the lovers remains open; do not assign him a role prematurely. Preserve the atmosphere rather than turning every detail into a plot mechanism.
+
+## I. The Kitchen
+
+Elias was standing in the kitchen when I first noticed how much I liked having him around.
+
+He had his black hoodie unzipped, a little gold cross resting against his chest, and an enormous tub of protein powder tucked into his hands. He was explaining something about training, although I had stopped following the explanation several minutes earlier. I was watching his face.
+
+“You're not listening,” he said.
+
+“I am.”
+
+“What did I just say?”
+
+“Something about protein.”
+
+He laughed. It was a good laugh, unguarded and slightly disbelieving. He set the tub on the counter and came over to me.
+
+There was something wonderfully ordinary about him. He could fill a room without trying. His shoulders seemed to arrive a moment before the rest of him, and even in loose clothes there was no disguising the extraordinary size of his frame. But what I liked most was the gentleness with which he moved around me. He never made me feel crowded.
+
+We started seeing each other without quite announcing that we were seeing each other. He would come over after training. I would find an excuse to stay a little longer. Eventually he had a place for his things in my bathroom, and I knew which cupboard he preferred.
+
+One evening he came in, put his keys down, and asked whether I had eaten.
+
+“No.”
+
+“Good. Neither have I.”
+
+“That doesn't sound good.”
+
+“Then we'll fix it.”
+
+He made dinner. I sat on the counter and watched him work, occasionally getting in his way just to be kissed. He pretended to be irritated. He was terrible at pretending.
+
+Later, when the dishes were done, he settled beside me on the sofa and drew me against him. His arm rested around my shoulders. I could feel the warmth of him through his shirt, the steady rise and fall of his breathing.
+
+“Comfortable?” he asked.
+
+“Very.”
+
+“Good.”
+
+And that was Elias. A man who could spend hours thinking about how to make himself stronger, but who seemed perfectly content to spend an entire evening holding someone.
+
+I fell asleep against him. He stayed there, even after his arm went numb.
+
+## II. The Beach
+
+Elias was laughing so hard he could barely stand still.
+
+The sun was directly behind him, catching the edges of his shoulders and turning the sea into a sheet of silver. He had taken off his shirt hours ago. His red shorts were damp at the hem, and his sunglasses had somehow ended up on top of his head.
+
+I was kneeling in the sand, looking up at him.
+
+“What's so funny?” I asked.
+
+“You.”
+
+“I'm being perfectly serious.”
+
+“That's what makes it funny.”
+
+He put a hand behind my neck, gently, and I leaned into him. There was something almost ridiculous about the difference in our size. Elias was already a very large man, but beside the other fellow he looked as though he had finally found someone who could meet him on his own terms.
+
+The other man was enormous. His chest seemed to catch the whole afternoon, his arms hanging at his sides with the relaxed weight of someone who had long ago stopped worrying about taking up space. He was laughing with his eyes shut.
+
+I liked that most of all.
+
+Not the spectacle. Not even the astonishing proportions. The laughter.
+
+Elias looked between us. “You two are going to get sand everywhere.”
+
+“We're at the beach,” I said.
+
+“Excellent point.”
+
+He crouched down beside me, and the three of us stayed there for a while, talking nonsense while the tide came in. Eventually somebody suggested swimming. Nobody moved.
+
+Then Elias kissed my forehead and said, “Come on, sweetheart.”
+
+And I went with him.
+
+## III. After the Water
+
+We did eventually swim. Elias made a production of claiming the water was cold, then walked straight in up to his waist and turned around with an expression of deep betrayal.
+
+“You said it was refreshing,” I called.
+
+“It is. That's the problem.”
+
+The other man was already farther out, moving through the water with an ease that made his size seem briefly impossible. Elias watched him, then looked at me.
+
+“Show-off,” he said.
+
+“You're jealous.”
+
+“Of his swimming? Obviously.”
+
+He took my hand and pulled me in beside him. The water reached my ribs. He stayed close, one hand steady at my back, and when a wave lifted us both he laughed against my cheek. I kissed him there, salty and sun-warmed.
+
+We stayed until the light began to soften. The three of us came back up the beach carrying our things, disagreeing about where to eat and whether any place nearby would serve a proper meal. Elias insisted that a place with a view was not necessarily a place with good food. The other man said he was willing to conduct a thorough investigation.
+
+“You'll eat anywhere,” I said.
+
+“I have standards,” Elias replied.
+
+“You ate crisps for lunch.”
+
+“Those were a considered choice.”
+
+At the road, Elias reached for my hand again. He did it without looking, as naturally as taking his keys from a counter. I liked that. The day had not needed to become anything extraordinary. It had simply made room for us.
+
+He leaned down and murmured, “You look happy.”
+
+“I am.”
+
+“Good,” he said, and kissed me before we went to find dinner.

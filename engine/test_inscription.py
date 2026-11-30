@@ -280,6 +280,9 @@ class SharedInteractionContractTests(InscriptionTests):
         self.assertIn("type === 'ARRIVAL' ? 'ARRIVAL'", world_engine)
         self.assertIn("region_id:", world_engine)
         self.assertIn("previous_region_id:", world_engine)
+        self.assertIn("character-observation-prose", world_engine)
+        self.assertIn("character-movement-prose", world_engine)
+        self.assertIn("character-arrival-prose", world_engine)
 
     def test_observation_movement_writing_and_action_events_are_durable(self):
         for event_type in ("OBSERVE", "MOVE", "WRITE", "DECISION", "ACTION", "USER_ACTION", "USER_FOCUS", "USER_POST", "WORLD_RESPONSE"):

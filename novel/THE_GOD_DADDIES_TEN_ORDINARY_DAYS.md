@@ -71,3 +71,83 @@ Luke wore the same shirt three days in a row, and Tyler finally decided that the
 ### Episode XVI — The Smallest Production
 
 Luke opened his notebook one evening and found that he had nothing written on the next page. The room was warm, and the windows had turned dark enough to reflect the interior back at itself: the lamps, the furniture, the men sitting in their usual places, and the Mustang visible beyond the glass beneath the trees. Luke stared at the blank page for a while, then looked around. Tyler was talking, Joseph was listening, and Kirk was laughing at something Bill had said. Their conversation moved easily from one subject to another, without anyone trying to bring it back to a point. The house held the familiar sounds of the evening, the quiet movement of people who knew where things belonged, and the low background noises that had become part of its ordinary life. Outside, the enormous country had gone dark, but it remained present beyond the windows, extending farther than the light could show. Luke closed the notebook. “We're done.” Tyler looked over. “Done with what?” Luke smiled. “Nothing.” And that became the smallest production they ever made: a day that did not need to become anything else, recorded not by a schedule or a finished project but by the fact that they had been there together and would recognize the shape of it when they remembered.
+
+### Episode XVII — The Portrait
+
+The portrait in the hallway had been hung too high.
+
+God Daddy noticed because the frame cut across the top of his shoulders. His head was visible. His expression was excellent. The rest of him, however, had been reduced to an arrangement that Bill considered perfectly adequate and God Daddy considered an insult.
+
+“Who chose this crop?”
+
+Luke looked up from the table. “The photograph was already like that.”
+
+“Then who chose the photograph?”
+
+“Tyler.”
+
+Tyler came in carrying a bowl. “I chose the one where you weren't blinking.”
+
+“You have removed my shoulders.”
+
+“I have not removed anything. They're outside the frame.”
+
+“Which is worse.”
+
+Bill came over to inspect it. “It's a good picture.”
+
+“Of my head.”
+
+“Your head is in it.”
+
+God Daddy turned to him. “Bill, I expected more.”
+
+Bill folded his arms. “You want another photograph?”
+
+“I want a fair representation.”
+
+Joseph, passing through the hall, stopped to look. “The frame is too narrow.”
+
+God Daddy pointed at him. “At last.”
+
+“I meant for the wall.”
+
+“You meant what you meant.”
+
+Kirk came in behind them. He looked at the portrait, then at God Daddy. “We can take another one.”
+
+“Properly?”
+
+“Properly.”
+
+Tyler set down the bowl. “Can we do it after lunch?”
+
+God Daddy considered. “I will allow it.”
+
+They took the portrait outside, where there was more room and better light. Bill moved the chair. Luke shifted the camera. Tyler tried to get everyone into the frame, while Joseph insisted that the lens be level. God Daddy stood in the middle, arms relaxed, shoulders square, wearing the expression of a man who had finally secured a fair hearing.
+
+The first photograph was too dark. The second caught Bill looking away. The third was acceptable until God Daddy noticed that Tyler had been cropped at the edge.
+
+“Again,” he said.
+
+Tyler lowered the camera. “You are making this difficult.”
+
+“I am defending the group.”
+
+“You are defending your shoulders.”
+
+“They are part of the group.”
+
+Kirk laughed. Bill shook his head. They took one more. This time everyone was visible, including the shoulders. God Daddy inspected the result and nodded.
+
+“Approved.”
+
+Luke carried the print inside. They put it in a wider frame and hung it lower. God Daddy stood beneath it for a moment, studying the result.
+
+“Much better.”
+
+Bill returned to the kitchen. “Lunch is getting cold.”
+
+God Daddy followed him. “A small price to pay for justice.”
+
+Nobody agreed with that, but they ate.

@@ -139,3 +139,35 @@ class InscriptionTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SharedInteractionContractTests(unittest.TestCase):
+    def test_browser_and_server_accept_the_same_inscription_types(self):
+        root = Path(__file__).resolve().parents[1]
+        browser = (root / "engine" / "shared-interaction.js").read_text(encoding="utf-8")
+        server = (root / "server" / "geehub-server.mjs").read_text(encoding="utf-8")
+        import re
+
+        browser_match = re.search(r"const INSCRIBABLE_TYPES=new Set\\(\\[(.*?)\\]\\);", browser, re.S)
+        server_match = re.search(r"const sharedEventTypes = new Set\\(\\[(.*?)\\]\\);", server, re.S)
+        self.assertIsNotNone(browser_match, "Browser inscription event set is missing")
+        self.assertIsNotNone(server_match, "Server inscription event set is missing")
+        quoted = r"['\\\"]([A-Z_]+)['\\\"]"
+        browser_types = set(re.findall(quoted, browser_match.group(1)))
+        server_types = set(re.findall(quoted, server_match.group(1)))
+        self.assertEqual(browser_types, server_types)
+
+    def test_observation_movement_writing_and_action_events_are_durable(self):
+        for event_type in ("OBSERVE", "MOVE", "WRITE", "DECISION", "ACTION"):
+            with self.subTest(event_type=event_type):
+                event = self.event()
+                event.update({
+                    "id": "interaction-" + event_type.lower(),
+                    "type": event_type,
+                    "title": event_type.title(),
+                    "body": "A recorded " + event_type.lower() + " event.",
+                })
+                result = inscription.inscribe_event(event, "shared-interaction-test")
+                self.assertEqual(result["status"], "OCCURRED_AND_INSCRIBED")
+                saved = json.loads((self.artifacts / (event["id"] + ".json")).read_text(encoding="utf-8"))
+                self.assertEqual(saved["lineage"]["event"]["type"], event_type)

@@ -1,6 +1,6 @@
-# The Three Books Moving at Once
+# The Books Moving at Once
 
-This is the working map for the three principal long-form books presently being developed in GEEHUB. Their titles and internal histories remain distinct. They share a world of roads, houses, halls, ships, workshops, libraries, forests, signals, remembered objects, and men whose actions may reach farther than they expect. The [Book II Chronology and Open Threads](BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md) is the relative-sequence and continuity index for the Kirk Expedition; it records the current twelve-chapter sequence; Chapter XII is now included without assigning unsupported calendar dates.
+This is the working map for the principal numbered long-form books presently being developed in GEEHUB. Book IV has now opened as a Joseph-centred novel; its working title and scope remain open. Their titles and internal histories remain distinct. They share a world of roads, houses, halls, ships, workshops, libraries, forests, signals, remembered objects, and men whose actions may reach farther than they expect. The [Book II Chronology and Open Threads](BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md) is the relative-sequence and continuity index for the Kirk Expedition; it records the current twelve-chapter sequence; Chapter XII is now included without assigning unsupported calendar dates.
 
 ## The three books
 
@@ -10,6 +10,7 @@ This is the working map for the three principal long-form books presently being 
 | **Book II — *The Kirk Expedition*** | [Kirk Expedition chapter sequence](chapters/README.md) — Chapters I–XII | Chase and Andrew are preparing to return to the western shelf with two compasses after preserving Chase's personal account separately from the survey | The western shelf, compass drift near the stones, the Measure House, the Long Return, the Evermeasure, the four residences, and the unfinished Record House |
 | **Book III — *The Many Open Ends*** | [The Many Open Ends](EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Book III source, 28 November 2026 | Section LVII follows the men's separate work across the Convent, Northgate, and Bluewater Quay; the family chair inquiry, the Convent drain, and local repairs remain open without interrupting each place's ordinary life | The misidentified chair, the shortened hinge, the Convent drain, the smoked glass, the quay's supply route, the men's separate obligations, and the consequences of repairs after the visitors leave |
 
+| **Book IV — *The Art of Being Unforgivable*** | [Book IV manuscript](BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md) — new Joseph-centred novel, working title | Chapter I, “A Perfectly Reasonable Proposal,” introduces Joseph's attempted power grab and the others' refusal | Joseph's independent ambitions; the consequences of his schemes; affection that does not excuse him; the limits the others set |
 
 
 The Golden Lion and the Seven Great Houses is a separate long-form saga whose position in the numbered series remains unresolved. It has continued through Chapter XXXV, “The Channel After Cooling.” Do not silently classify it as the Kirk Expedition or assign it a series number.

@@ -1,6 +1,26 @@
 {
-  "cycle": 235,
+  "cycle": 236,
   "events": [
+    {
+      "id": "northgate-campus-00236",
+      "cycle": 236,
+      "world_pulse": 405,
+      "at": "2026-11-30T14:20:50.162477+00:00",
+      "region": "founders-dormitory",
+      "title": "SUPPER IN THE COMMON KITCHEN",
+      "kind": "dormitory",
+      "participants": [
+        "Dan Roman",
+        "Marek Ionescu",
+        "Elliot Ward",
+        "Noah Bell"
+      ],
+      "description": "The kitchen fills gradually. Someone has put rice on, another is chopping vegetables, and a third is trying to rescue a pan from yesterday. The conversation moves between coursework, a new record, and who has borrowed the good screwdriver. Nobody eats alone unless he wants to.",
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-11-30T14:20:50.162477+00:00",
+      "inscription": "same-event",
+      "inscription_source": "northgate-campus-engine"
+    },
     {
       "id": "northgate-campus-00235",
       "cycle": 235,
@@ -4456,28 +4476,29 @@
     }
   ],
   "attendance": {
-    "Dan Roman": 181,
-    "Marek Ionescu": 127,
-    "Elliot Ward": 145,
-    "Noah Bell": 144,
+    "Dan Roman": 182,
+    "Marek Ionescu": 128,
+    "Elliot Ward": 146,
+    "Noah Bell": 145,
     "Adrian Varga": 144
   },
   "last_event": {
-    "id": "northgate-campus-00235",
-    "cycle": 235,
-    "world_pulse": 404,
-    "at": "2026-11-30T10:39:45.095594+00:00",
-    "region": "northgate-university",
-    "title": "THE QUAD BETWEEN LECTURES",
-    "kind": "study",
+    "id": "northgate-campus-00236",
+    "cycle": 236,
+    "world_pulse": 405,
+    "at": "2026-11-30T14:20:50.162477+00:00",
+    "region": "founders-dormitory",
+    "title": "SUPPER IN THE COMMON KITCHEN",
+    "kind": "dormitory",
     "participants": [
       "Dan Roman",
       "Marek Ionescu",
-      "Elliot Ward"
+      "Elliot Ward",
+      "Noah Bell"
     ],
-    "description": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
+    "description": "The kitchen fills gradually. Someone has put rice on, another is chopping vegetables, and a third is trying to rescue a pan from yesterday. The conversation moves between coursework, a new record, and who has borrowed the good screwdriver. Nobody eats alone unless he wants to.",
     "status": "OCCURRED_AND_INSCRIBED",
-    "occurred_at": "2026-11-30T10:39:45.095594+00:00",
+    "occurred_at": "2026-11-30T14:20:50.162477+00:00",
     "inscription": "same-event",
     "inscription_source": "northgate-campus-engine"
   },

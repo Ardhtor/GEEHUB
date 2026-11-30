@@ -60,6 +60,7 @@
     const queue=readInscriptionOutbox();
     if(!queue.some(item=>item.id===record.id)){queue.push(record);writeInscriptionOutbox(queue);}
     event.inscription_status='pending';upsertPendingEvent(event);
+    document.dispatchEvent(new CustomEvent('geehub:inscription-result',{detail:{event,status:'pending'}}));
     try{
       const result=await sendInscription(record);
       writeInscriptionOutbox(readInscriptionOutbox().filter(item=>item.id!==record.id));
@@ -247,6 +248,7 @@
   function persistLocal(e){upsertPendingEvent(e);}
 
   bus.on(e=>{if(INSCRIBABLE_TYPES.has(e.type)||e.persist===false){persistLocal(e);render();}});
+  document.addEventListener('geehub:inscription-result',render);
 
   const runButton=document.querySelector('#runWorld');
   if(runButton){

@@ -1370,6 +1370,8 @@ Joseph added the access log. It recorded the account, the time, the record opene
 
 “You really want every little thing recorded,” Joseph said.
 
+“Only the things someone might later say never happened,” Kirk replied.
+
 “Not every little thing.”
 
 “Just every little thing that matters.”
@@ -1692,6 +1694,10 @@ Joseph arrived while they were still looking at the reply. He read the proposal,
 
 “You weren't being asked to maintain it. We were asking the organiser how they wanted to run it.”
 
+“And you didn't think to tell me?”
+
+“We hadn't decided anything. It was still pending.”
+
 “You've made technical decisions without technical review.”
 
 “We haven't made them. The organiser has made a policy decision. You can tell us what it takes to implement.”
@@ -1846,6 +1852,10 @@ Tyler made a face. “That's a horrible distinction.”
 
 “It's an important one.”
 
+“Important isn't the same as helpful,” Tyler said.
+
+“No,” Kirk said. “But pretending it happened would be worse.”
+
 Kirk had been watching the activity history. “We should be able to preserve the attempted action too. Not as an accepted change, but as an interrupted submission. Then the person can see what they tried to do.”
 
 Joseph considered it. “That could create a lot of noise.”
@@ -1939,3 +1949,84 @@ Joseph looked at the toast.
 “It is now.”
 
 And, because the plate was there and the work was finished for the moment, he took a piece.
+
+
+## XVI. The Words They Kept
+
+By the end of the week, they had stopped noticing how often they talked about the application.
+
+It had entered the ordinary conversation in pieces. Andrew said a decision was still pending. Tyler said he wanted the source before he agreed to anything. Kirk asked whether someone had actually committed to coming over, or had merely said it might be possible. Joseph complained that people were using technical words incorrectly.
+
+“You know what I mean,” Andrew said.
+
+“I know what you mean. I'm saying it's not the same thing.”
+
+“That's becoming your favourite sentence,” Tyler told him.
+
+“Because you keep confusing things.”
+
+God Daddy came in carrying a bowl. “I have committed to eating this.”
+
+“That's not what committed means,” Joseph said.
+
+“It is in this house.”
+
+Kirk smiled into his tea. “Let him have it.”
+
+The bowl was placed in the middle of the table. Nobody asked who had authorised it. God Daddy took the largest portion and said that the matter had been resolved.
+
+Later, Andrew asked Tyler whether he had spoken to the organiser. Tyler said he had sent a message but hadn't heard back.
+
+“So it's pending,” Andrew said.
+
+“It's a message,” Tyler replied.
+
+“Until they answer.”
+
+Joseph, passing behind them, said, “That's actually correct.”
+
+Tyler looked pleased. “Thank you.”
+
+“Don't make it a thing.”
+
+But it had become a thing. Not a slogan, not a private code, and certainly not a vocabulary list. They had found a few words that helped them distinguish between intention and action, between a promise and a possibility, between what someone remembered and what could be shown. They used them because they were useful. Sometimes they used them to tease Joseph. Sometimes they used them because they had no better words.
+
+Kirk was careful with them. He knew that a record could be accurate and still leave something out. He knew that a person could mean something without having managed to do it. He didn't want the language of the application to become a way of judging everyone by whether they had completed a task.
+
+One evening, Joseph asked if he was coming to dinner.
+
+“I said I'd try.”
+
+“That's not an answer.”
+
+“It's the answer I have.”
+
+Joseph stood by the door, coat already on. “I need to know whether to wait.”
+
+Kirk looked at him. “Then don't wait. I'll come if I can.”
+
+Joseph disliked the answer. It gave him nothing to arrange, no certainty to hold, no hidden promise he could later call in. But Kirk had not said no, and he had not said yes. It was an honest boundary.
+
+“Fine,” Joseph said.
+
+“Fine.”
+
+Joseph left.
+
+Andrew watched him go. “Pending?”
+
+“No,” Kirk said. “Undecided.”
+
+There was a difference. They let it stand.
+
+At dinner, God Daddy asked for the salt. Tyler passed it to him. God Daddy declared the transfer successfully completed and awarded Tyler five points.
+
+“Who approved that?” Andrew asked.
+
+“I did.”
+
+“You can't approve your own claim.”
+
+God Daddy considered this. “Then I appeal to the table.”
+
+The table, having no formal appeals process, gave him the salt and carried on eating.

@@ -11,7 +11,7 @@
   const esc=v=>String(v??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
   const INSCRIPTION_KEY='geehub-inscription-outbox-v1';
-  const INSCRIBABLE_TYPES=new Set(['ARRIVAL','NOTICE','ENCOUNTER','OFFER','TRANSFORM','RETURN','MEMORY','UTTERANCE']);
+  const INSCRIBABLE_TYPES=new Set(['ARRIVAL','NOTICE','ENCOUNTER','OFFER','TRANSFORM','RETURN','MEMORY','UTTERANCE','OBSERVE','MOVE','WRITE','DECISION','ACTION','NAVIGATE','CREATE','EDIT','SELECT','INSPECT']);
   const readInscriptionOutbox=()=>{try{const v=JSON.parse(localStorage.getItem(INSCRIPTION_KEY)||'[]');return Array.isArray(v)?v:[]}catch{return []}};
   const writeInscriptionOutbox=items=>{try{localStorage.setItem(INSCRIPTION_KEY,JSON.stringify(items.slice(-200)))}catch{}};
   const upsertPendingEvent=event=>{
@@ -98,6 +98,20 @@
         return payload;
       },
       inscribe:inscribeInteraction,flush:flushInscriptionOutbox,
+      record(type,details={}) {
+        if(!INSCRIBABLE_TYPES.has(type)) throw new Error('Unsupported interaction event type: '+type);
+        const now=Date.now();
+        const event={
+          id:'interaction-'+type.toLowerCase()+'-'+now+'-'+Math.random().toString(36).slice(2,8),
+          at:now,type,source:'GEEHUB interaction bus',...details
+        };
+        return this.emit(event);
+      },
+      observe(details={}) { return this.record('OBSERVE',details); },
+      move(details={}) { return this.record('MOVE',details); },
+      write(details={}) { return this.record('WRITE',details); },
+      decide(details={}) { return this.record('DECISION',details); },
+      act(details={}) { return this.record('ACTION',details); },
       on(fn){listeners.add(fn);return()=>listeners.delete(fn);}
     };
   })();

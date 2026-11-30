@@ -184,9 +184,12 @@
               const fromP=participant(e.from),toP=participant(e.to);
               const from=fromA?.name||fromP?.repo||e.from||'LOCAL';
               const to=toA?.name||toP?.repo||e.to||'GEEHUB';
+              const receipt=e.inscription_status==='local-only'?'LOCAL ONLY'
+                :e.inscription_status==='pending'?'SENDING'
+                :e.inscription_status==='durable'||e.status==='OCCURRED_AND_INSCRIBED'||e.inscription==='same-event'?'INSCRIBED':'';
               return `<button class="interaction-event ${e.live?'live':''}" data-event="${esc(e.id)}" type="button">
                 <span>${esc(e.type||'EVENT')}</span><strong>${esc(e.title||'Untitled exchange')}</strong>
-                <small>${esc(from)} → ${esc(to)}</small>
+                <small>${esc(from)} → ${esc(to)}${receipt?' · '+receipt:''}</small>
               </button>`
             }).join(''):'<div class="interaction-empty">NO ARRIVALS YET.</div>'}
           </div>

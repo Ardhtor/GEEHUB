@@ -271,6 +271,8 @@ class SharedInteractionContractTests(InscriptionTests):
         self.assertIn("IntersectionObserver", recorder)
         self.assertIn("type:'USER_FOCUS'", recorder)
         self.assertIn("interactionSequence!==sequence", recorder)
+        self.assertIn("document.addEventListener('change'", recorder)
+        self.assertNotIn("el.value", recorder)
 
     def test_character_observation_and_ambulation_use_shared_event_types(self):
         root = Path(__file__).resolve().parents[1]

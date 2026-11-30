@@ -133,7 +133,7 @@ This is the local navigation page for `novel/`. The lists below link to immediat
 
 ## Book III — The Many Open Ends
 
-- [The Many Open Ends — working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Book III source; current narrative reaches Section LI, “A Man in the Room.”
+- [The Many Open Ends — working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Book III source; current narrative reaches Section LVIII, “Lunch for the Archive,” where Tyler insists the record preserve completed observations as well as unresolved work.
 
 ## Book II — Kirk Expedition
 
@@ -149,7 +149,14 @@ The second book follows the living geography of Kirk's extraordinary anatomy, th
 - [Chapter VII — The Contest That Never Ends](./chapters/BOOK_II_CHAPTER_VII_THE_CONTEST_THAT_NEVER_ENDS.md)
 - [Chapter VIII — A Day in the Open Pavilion](./chapters/BOOK_II_CHAPTER_VIII_A_DAY_IN_THE_OPEN_PAVILION.md)
 - [Chapter IX — The Narrow Turn](./chapters/BOOK_II_CHAPTER_IX_THE_NARROW_TURN.md)
+- [Chapter X — The Papers of the New Country](./chapters/BOOK_II_CHAPTER_X_THE_PAPERS_OF_THE_NEW_COUNTRY.md)
+- [Chapter XI — The Man Who Saw God and Said God Damn It](./chapters/BOOK_II_CHAPTER_XI_THE_MAN_WHO_SAW_GOD_AND_SAID_GOD_DAMN_IT.md)
+- [Chapter XII — The Rabbit at Supper](./chapters/BOOK_II_CHAPTER_XII_THE_RABBIT_AT_SUPPER.md)
+- [Chapter XIII — The Second Compass](./chapters/BOOK_II_CHAPTER_XIII_THE_SECOND_COMPASS.md)
 - [The Evermeasure — Competitive Doctrine](./chapters/BOOK_II_COMPETITIVE_DOCTRINE.md)
+
+- [Elias Mchail](./ELIAS_MCHAIL.md) — standalone romance, now through Chapter IV, “Dinner, With Opinions.”
+- [The God Daddies — Production Days](./THE_GOD_DADDIES_TEN_ORDINARY_DAYS.md) — ordinary domestic episodes, now through Episode XVII, “The Portrait.”
 
 ## Cross-book continuity and chapter propagation
 

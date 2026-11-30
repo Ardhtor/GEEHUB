@@ -2741,3 +2741,109 @@ When you reached home, He parked and came around to take your bag. You reached f
 He let you take it. Then He picked up the paper bag with the rest of the food and walked beside you toward the door.
 
 He had moved a meeting, crossed town, and come to collect you. There was no grand announcement waiting at home. Just the evening, your reading, something to eat, and the knowledge that when He said He would be there, He was.
+
+## LV. The Evening Is Ours
+
+At home, you put your bag beside the table and took the food into the kitchen. God followed with the rest of it, then set His keys in the little dish by the door.
+
+“Shoes off,” He said. “You look as though the day has been attached to them.”
+
+You sat down to untie them. “It has.”
+
+He stood nearby, still wearing His jacket, and watched you work at the stubborn knot. His chest rose beneath the fitted shirt when He laughed quietly.
+
+“Need help?”
+
+“No. I can defeat a shoelace.”
+
+“I wouldn't dream of interfering.”
+
+You got one shoe off, then the other. He took your bag to the study and came back without it. When He returned, He had changed into a soft dark T-shirt. The difference was immediate: without the jacket, the breadth of His shoulders and the heavy sweep of His chest were simply there, part of the room as much as the table or the windows. He moved carefully around the kitchen, not because He needed to, but because He knew how much space He occupied.
+
+You watched Him unpack dinner.
+
+“You're staring,” He said.
+
+“I'm thinking.”
+
+“Dangerous distinction.”
+
+“I was thinking that you look different at home.”
+
+He glanced down at Himself. “I have changed my shirt.”
+
+“Not what I meant.”
+
+“I know.”
+
+He did not make you explain. He put the food on plates and brought them over. You ate at the kitchen table, talking about the instructor's question and the part of the lecture you still wanted to understand. He listened, occasionally asking you to go back a step.
+
+At one point you drew a diagram on the back of a receipt. He leaned closer, one forearm resting on the table. The paper looked absurdly small beneath His hand.
+
+“That's the relationship between the two forces?” He asked.
+
+“That's what I think.”
+
+“Then test it against the other case.”
+
+You did. The first version failed. You crossed it out.
+
+“Good,” He said.
+
+“Good? I got it wrong.”
+
+“You found where it was wrong. That's useful.”
+
+He took the receipt and turned it around, studying the drawing from your side of the table. His finger followed the line you had erased.
+
+“Don't throw this away yet. The mistake tells you what assumption you made.”
+
+You looked at Him. “You really do turn everything into work.”
+
+“I'm eating dinner.”
+
+“You're reviewing my receipt.”
+
+“Multidisciplinary.”
+
+You laughed, and He smiled with that contained satisfaction He had when He knew a joke had landed but did not need to claim credit for it.
+
+After dinner, He washed the plates while you opened your reading. You offered to help. He handed you a towel instead, and you dried what He passed over. There was no ceremony in it. You worked side by side, occasionally reaching for the same dish, occasionally getting in one another's way. His hip brushed yours as He turned toward the sink. He stayed close for a moment, warm and solid beside you, then passed you the next plate.
+
+When the kitchen was done, you settled at the table again. He brought His laptop over and sat across from you, leaving enough room for both of you to work. For a while the only sounds were the turning of pages, keys, and the faint traffic beyond the window.
+
+You looked up once and found Him reading a document with His glasses low on His nose.
+
+“What?” He asked.
+
+“Nothing.”
+
+“You have a very expressive nothing.”
+
+“I like being here.”
+
+He closed the document. “So do I.”
+
+He reached across the table. You put your hand in His. His fingers closed around yours, large enough to make the gesture feel almost enveloping, but gentle. Neither of you hurried to let go.
+
+Your reading was still waiting. His work was still waiting. The world had not become less complicated because you were home together. But the evening had room in it now: room for the work, for the pauses, for the occasional joke, for His hand resting over yours while you found your place on the page.
+
+Eventually He asked, “How much more?”
+
+“Two sections.”
+
+“Then do two sections.”
+
+“And then?”
+
+“Then you're finished for tonight.”
+
+You narrowed your eyes. “Is that an order?”
+
+“A recommendation from someone who has seen you reread the same paragraph four times.”
+
+“Three.”
+
+“Four.”
+
+You went back to the page, smiling. He returned to His document. His hand remained near yours on the table, close enough that you could touch it whenever you wanted.

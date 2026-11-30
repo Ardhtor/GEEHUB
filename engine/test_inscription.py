@@ -262,6 +262,7 @@ class SharedInteractionContractTests(InscriptionTests):
         maps_html = (root / "worldspace" / "maps.html").read_text(encoding="utf-8")
         maps_js = (root / "worldspace" / "maps.js").read_text(encoding="utf-8")
         recorder = (root / "engine" / "user-response-loop.js").read_text(encoding="utf-8")
+        interaction = (root / "engine" / "shared-interaction.js").read_text(encoding="utf-8")
         self.assertIn("user-response-loop.js", index)
         self.assertIn("shared-interaction.js", maps_html)
         self.assertIn("recordMapAction('OBSERVE'", maps_js)
@@ -273,6 +274,9 @@ class SharedInteractionContractTests(InscriptionTests):
         self.assertIn("interactionSequence!==sequence", recorder)
         self.assertIn("document.addEventListener('change'", recorder)
         self.assertNotIn("el.value", recorder)
+        self.assertIn("'LOCAL ONLY'", interaction)
+        self.assertIn("'INSCRIBED'", interaction)
+        self.assertIn("geehub:inscription-result',render", interaction)
 
     def test_character_observation_and_ambulation_use_shared_event_types(self):
         root = Path(__file__).resolve().parents[1]

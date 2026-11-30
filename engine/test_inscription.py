@@ -150,6 +150,17 @@ class InscriptionTests(unittest.TestCase):
         self.assertEqual([item["id"] for item in state["history"]], ["prior-world-event", "next-world-event"])
         self.assertEqual(state["current_location"]["id"], "northgate")
 
+
+
+    def test_current_world_projection_recovers_from_corrupt_json(self):
+        self.current_world.write_text('{"partial":', encoding="utf-8")
+        event = self.event()
+        event.update({"id": "projection-recovery-001", "type": "OBSERVE", "section": "atlas"})
+        inscription.inscribe_event(event, "unit-test")
+        state = json.loads(self.current_world.read_text(encoding="utf-8"))
+        self.assertEqual(state["latest_event"]["id"], "projection-recovery-001")
+        self.assertEqual(state["event_count"], 1)
+
     def test_invalid_canon_update_is_downgraded_to_observation(self):
         event = {
             "event_id": "canon-test-invalid",

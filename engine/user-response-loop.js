@@ -1,6 +1,7 @@
 /* GEEHUB / USER RESPONSE LOOP
    Immediate, inspectable adaptation to the user's actual navigation and controls.
-   Signals stay in this browser. No keystrokes, field contents, or private text are collected.
+   The local trail stays inspectable; meaningful actions also use the shared inscription bus.
+   No keystrokes, field contents, or private text are collected.
 */
 (() => {
   const KEY='geehub-user-response-v1';
@@ -10,6 +11,8 @@
   const read=()=>{try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch{return{}}};
   const state=Object.assign({signals:[],weights:{},current:null,lastAction:null},read());
   let lastFocusAt=0;
+  let interactionSequence=0;
+  bus?.on?.(()=>{interactionSequence+=1;});
 
   const labelFor=el=>{
     const section=el.closest('section[id],article[id],main[id]');
@@ -88,7 +91,12 @@
     const el=event.target.closest('button,a,[role="button"],[data-user-response]');
     if(!el||(root&&root.contains(el)))return;
     const detail=labelFor(el);
-    record('ACTION',detail);
+    const sequence=interactionSequence;
+    Promise.resolve().then(()=>{
+      // A control-specific event is already the authoritative record for this click.
+      if(interactionSequence!==sequence)return;
+      record('ACTION',detail);
+    });
   },true);
 
   if('IntersectionObserver'in window){

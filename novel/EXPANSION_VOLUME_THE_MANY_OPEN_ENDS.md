@@ -2847,3 +2847,175 @@ You narrowed your eyes. “Is that an order?”
 “Four.”
 
 You went back to the page, smiling. He returned to His document. His hand remained near yours on the table, close enough that you could touch it whenever you wanted.
+
+## LVI. What the Men Did Next
+
+Andrew was the first one downstairs the next morning. He had slept badly, which made him suspicious of every estimate he had approved the previous day. He carried his coffee into the project room, set it down beside the model, and opened the revised load calculation.
+
+The sphere was still there, suspended in its frame. In the early light it looked almost harmless. Andrew knew better. The support assembly had to carry the weight, accommodate movement, and remain stable when the mechanism was under load. A handsome drawing was not going to save them if they had misunderstood the forces.
+
+He read the calculation again.
+
+Kirk came in wearing yesterday's sweatshirt. “You're arguing with it already?”
+
+“It's wrong.”
+
+“Which part?”
+
+“I don't know yet.”
+
+“Then you're not arguing with it. You're looking for the part you don't trust.”
+
+Andrew looked up. “That's a very irritating way to say the same thing.”
+
+“It's a useful distinction.”
+
+Kirk put his notebook on the table and came around to inspect the frame. He did not touch it immediately. He walked the perimeter, crouched to look at the lower joints, then stood back and watched the sphere from the doorway.
+
+Andrew noticed. “What?”
+
+“I'm checking whether it looks different from here.”
+
+“Does it?”
+
+“Yes.”
+
+“Explain.”
+
+“Not yet.”
+
+Tyler arrived with breakfast in a paper bag and announced that he had brought enough for everyone, which turned out to mean three pastries and a quantity of fruit that nobody had asked him to buy. Joey followed him in, took one look at the table, and claimed the largest pastry.
+
+“You haven't even asked what it is,” Tyler said.
+
+“I can see what it is.”
+
+“You can't see what's inside.”
+
+“I have faith.”
+
+“That's not how breakfast works.”
+
+Joey broke it open. “Custard.”
+
+Tyler pointed at him. “See? Faith.”
+
+Andrew pushed the calculation toward Kirk. “Look at the upper connection. The tolerance is too generous.”
+
+Kirk read it. “Maybe.”
+
+“That's not an answer.”
+
+“It's the answer I have before checking.”
+
+He pulled a chair over and began working through the numbers. Tyler ate standing up, then came around to look over his shoulder. Joey wandered to the other side of the room and examined the physical frame, following the braces with his eyes. He stopped at the rear support.
+
+“Why does this one look heavier?”
+
+“Because it is,” Andrew said.
+
+“Is that deliberate?”
+
+“It was.”
+
+Joey looked at the drawing. “Was?”
+
+Andrew took the pencil from behind his ear. “Show me.”
+
+Joey pointed to the lower brace. “If the load shifts forward, this part takes more of it. But the new drawing moves the attachment point back.”
+
+Kirk stopped writing. “He's right.”
+
+Andrew leaned over the table. “That was supposed to reduce the bending moment.”
+
+“It does,” Kirk said. “But it changes the load path into the lower joint.”
+
+Tyler looked between them. “So we made one number better and another one worse.”
+
+“That's generally what happens when you change a structure,” Andrew said.
+
+“Comforting.”
+
+They took the drawing to the workshop. The route was short, but the men moved at different speeds. Tyler went ahead and held the door. Joey stopped to pick up a dropped washer. Kirk walked slowly, still reading the calculation. Andrew reached the frame first and was already measuring the joint when the others arrived.
+
+They did not agree at once. Andrew wanted to restore the earlier attachment point. Kirk thought they could keep the new geometry if they changed the lower connection. Joey wanted to test the movement before either option was chosen. Tyler suggested that they stop standing around the frame and bring the measurement rig over.
+
+“That,” Andrew said, “is the first useful thing you've said.”
+
+“I brought breakfast.”
+
+“You brought pastries.”
+
+“Useful pastries.”
+
+They set up the rig. The first reading was inconclusive. The second showed a small amount of lateral movement. On the third, the sensor shifted because Tyler had placed it on a surface that was not level.
+
+“Don't blame the instrument,” Andrew said.
+
+“I wasn't.”
+
+“You were looking at it.”
+
+“I was looking at the instrument with disappointment.”
+
+Joey laughed. Kirk moved the sensor himself and checked the base twice. They ran the test again. This time the reading held.
+
+Andrew wrote it down. “We need another measurement at the upper connection.”
+
+“And a check with the frame under the revised load,” Kirk said.
+
+“Not until we know the lower joint is sound.”
+
+Joey rested a hand against the upright. “It feels steady.”
+
+“Your hand is not a calibrated instrument,” Andrew said.
+
+“No, but it's a hand attached to a man who can tell when something is moving.”
+
+“Record the observation if you like. Just don't put it in the calculation.”
+
+Joey took out his phone and made a note. He wrote down where he had stood, which part he had touched, and what he had felt. Then he added that the observation was subjective and needed a measured comparison.
+
+Kirk glanced over. “That's actually useful.”
+
+“I know.”
+
+“Don't ruin it.”
+
+They worked until the room had warmed and the paper cups had gone cold. The frame did not become finished. It became better understood. They identified the uncertain joint, recorded the readings, marked the next test, and agreed not to advance the assembly until the load path had been checked.
+
+When they were done, Tyler sat on the edge of the workbench.
+
+“So what did we accomplish?”
+
+Andrew closed the notebook. “We found the problem before it became expensive.”
+
+“That's not very visible.”
+
+“Neither is a structural failure that doesn't happen.”
+
+Kirk saved the measurements and made a second copy. Joey photographed the revised markings, including the scale and the handwritten notes. Tyler gathered the tools and put them back in the wrong drawer.
+
+Andrew watched him.
+
+“What?”
+
+“Those go in the other drawer.”
+
+“Why?”
+
+“Because that's where they belong.”
+
+Tyler moved them. “A beautiful system.”
+
+“A system that lets the next person find the tool.”
+
+“Even more beautiful.”
+
+They left the workshop together. Kirk was still thinking about the lower connection. Joey was telling Tyler that the custard pastry had been the correct choice. Andrew had already begun composing the message to the fabrication team.
+
+At the door, he stopped and looked back at the frame. It stood quietly beneath the lights, unfinished and no longer quite mysterious.
+
+He took one last photograph.
+
+Not because the work was done, but because this was what it looked like when they had learned something. The image went into the project record with the measurements, the test conditions, and the next question. Their morning had happened. The work had changed. Someone coming after them would be able to tell.

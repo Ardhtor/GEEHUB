@@ -141,7 +141,7 @@ class InscriptionTests(unittest.TestCase):
             "inscription": "same-event",
             "inscription_source": "unit-test",
             "status": "OCCURRED_AND_INSCRIBED",
-        }) + "\\n", encoding="utf-8")
+        }) + "\n", encoding="utf-8")
         next_event = self.event()
         next_event.update({"id": "next-world-event", "type": "OBSERVE", "section": "atlas"})
         inscription.inscribe_event(next_event, "unit-test")

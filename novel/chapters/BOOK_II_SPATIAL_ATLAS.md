@@ -106,6 +106,12 @@ The Tractus World Atlas states that worlds and canons remain distinct. A method 
 **Local cartographic rule:** no invented coordinates, no erased baselines, no presumed access, and no map that treats Kirk as an object rather than a person.
 
 
+## Western shelf observation — provisional
+
+Chapter XIII establishes a repeatable field observation at the western shelf. Two compasses agree on open ground; one shows a local deviation beside a narrow seam in a stone. The instruments' positions, bearings, and photographs are recorded. The seam has not been disturbed, and the cause of the deviation is unknown.
+
+This is a field observation, not yet a surveyed feature or mapped explanation. Do not assign coordinates, name a buried object, or alter the route geometry until the maintenance register has been checked and the observation has been repeated under a documented procedure. The personal-experiences account from Chapter XI remains separate; the atlas carries only the shared location reference needed for navigation and follow-up.
+
 ## State register
 
 ### Known
@@ -153,4 +159,8 @@ The Tractus World Atlas states that worlds and canons remain distinct. A method 
 - [Chapter VII — The Contest That Never Ends](./BOOK_II_CHAPTER_VII_THE_CONTEST_THAT_NEVER_ENDS.md)
 - [Chapter VIII — A Day in the Open Pavilion](./BOOK_II_CHAPTER_VIII_A_DAY_IN_THE_OPEN_PAVILION.md)
 - [Chapter IX — The Narrow Turn](./BOOK_II_CHAPTER_IX_THE_NARROW_TURN.md)
+- [Chapter X — The Papers of the New Country](./BOOK_II_CHAPTER_X_THE_PAPERS_OF_THE_NEW_COUNTRY.md)
+- [Chapter XI — The Man Who Saw God and Said God Damn It](./BOOK_II_CHAPTER_XI_THE_MAN_WHO_SAW_GOD_AND_SAID_GOD_DAMN_IT.md)
+- [Chapter XII — The Rabbit at Supper](./BOOK_II_CHAPTER_XII_THE_RABBIT_AT_SUPPER.md)
+- [Chapter XIII — The Second Compass](./BOOK_II_CHAPTER_XIII_THE_SECOND_COMPASS.md)
 - [The Evermeasure — Competitive Doctrine](./BOOK_II_COMPETITIVE_DOCTRINE.md)

@@ -148,7 +148,7 @@ const server=http.createServer(async(req,res)=>{
       if(typeof event.at!=="string" || !Number.isFinite(Date.parse(event.at))) return send(res,400,{error:"A valid event.at timestamp is required."});
       const sharedEventTypes = new Set([
         "ARRIVAL","NOTICE","ENCOUNTER","OFFER","TRANSFORM","RETURN","MEMORY","UTTERANCE","DESIRE_SIGNAL",
-        "OBSERVE","MOVE","WRITE","DECISION","ACTION","NAVIGATE","CREATE","EDIT","SELECT","INSPECT","USER_ACTION","USER_FOCUS","WORLD_RESPONSE"
+        "OBSERVE","MOVE","WRITE","DECISION","ACTION","NAVIGATE","CREATE","EDIT","SELECT","INSPECT","USER_ACTION","USER_FOCUS","USER_POST","WORLD_RESPONSE"
       ]);
       if(!sharedEventTypes.has(event.type)) return send(res,400,{error:"event.type is not in the shared exchange contract."});
       if(typeof event.title!=="string" || typeof event.body!=="string" || event.title.length>2000 || event.body.length>12000) return send(res,400,{error:"Event title/body are required and must stay within the inscription limits."});

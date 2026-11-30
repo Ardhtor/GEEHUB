@@ -3209,3 +3209,97 @@ Tyler adjusted the envelope beneath his arm.
 “We don't know which chair.”
 
 Tyler smiled. “Then we'll bring an empty one.”
+
+## LVIII. Lunch for the Archive
+
+Tyler had promised to bring lunch, and the promise had become inconveniently specific.
+
+He arrived at the Archive with two bags, a folded cloth, and a list of things he claimed nobody had asked him to buy. The director looked at the bags.
+
+“You've brought enough for a meeting.”
+
+“I've brought enough for people who forget to eat.”
+
+“That's not the same thing.”
+
+“It is when you're the one carrying it.”
+
+They had come back from Bluewater Quay with the photographs copied and the originals returned to the family. The next work was at the Convent, where the drainage inspection had been postponed until the rain stopped. Joey had sent a message about the bench at Northgate. Andrew had confirmed the bridge inspection. Everyone was doing something elsewhere, which was how the Archive preferred to work.
+
+Tyler spread the cloth across a table.
+
+“Sandwiches, fruit, cheese, and something that may be a pastry.”
+
+“May be?” the director asked.
+
+“I didn't make it.”
+
+“Then what is it?”
+
+“A pastry of uncertain provenance.”
+
+The director took one. “Good.”
+
+They ate while the messages arrived. The Convent inspection had found the drain clear at the upper end but slow at the lower bend. No one had removed the grate. The groundskeeper wanted the next inspection done with a second person present, because the access was awkward. Joey's bench position had been approved, but the contractor had asked whether the old paving could be reused. Andrew had found a loose board at the bridge and marked it for repair rather than replacing it without checking the support beneath.
+
+Tyler listened to the messages as the director read them.
+
+“So nothing is finished,” he said.
+
+“Several things are finished for today.”
+
+“That's a very careful way to say nothing is finished.”
+
+“It's accurate.”
+
+Tyler put down his sandwich. “I don't think the Archive should become a place where everybody reports what they haven't done.”
+
+“It isn't. They're reporting what they found.”
+
+“Then we should keep the things they found. Not just the jobs still open.”
+
+The director looked at the messages again. Tyler was right. The records were strong on unresolved work and weak on the small things that had gone well: the drain that had been cleared, the board that had been made safe, the family who had received its photographs, the contractor who had agreed to reuse material rather than discard it.
+
+“Let's add a completed observation,” the director said.
+
+“Not a celebration?”
+
+“No.”
+
+“Good. I don't have banners.”
+
+They made a short list. Each entry named the place, the person who had observed it, the work performed, and what remained to be checked. The list did not award points or imply that a completed task had solved the whole problem.
+
+The director saved it. Tyler looked at the page.
+
+“That's better.”
+
+“Why?”
+
+“Because otherwise the Archive starts to sound as though the world is made of mistakes.”
+
+The director closed the folder.
+
+Outside, the rain had stopped. Tyler folded the cloth and packed the remaining food. He left one pastry on the table.
+
+“For whoever comes back late,” he said.
+
+“You could take it.”
+
+“I could. But then I'd have to decide whether I wanted it more than the person who comes back late.”
+
+The director smiled. “That's a difficult calculation.”
+
+“I'm very generous.”
+
+They carried the bags to the kitchen. The next inspection would happen when the second person was available. The bench would be checked against the paving. The bridge board would be repaired after the support was examined. None of it required a grand announcement.
+
+Before leaving, Tyler went back to the table and put the pastry in a covered dish.
+
+“Now it's properly archived,” he said.
+
+“It's lunch.”
+
+“It's evidence that we were here.”
+
+The director let him have that one.

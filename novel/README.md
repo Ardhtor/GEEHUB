@@ -157,6 +157,8 @@ The second book follows the living geography of Kirk's extraordinary anatomy, th
 
 - [Elias Mchail](./ELIAS_MCHAIL.md) — standalone romance, now through Chapter IV, “Dinner, With Opinions.”
 - [The God Daddies — Production Days](./THE_GOD_DADDIES_TEN_ORDINARY_DAYS.md) — ordinary domestic episodes, now through Episode XVII, “The Portrait.”
+- [The God Daddies — After the Road](./THE_GOD_DADDIES_AFTER_THE_ROAD.md) — post-book domestic and building cycle, now through Chapter IX, “The Footpath.”
+- [The Century Changes Hands](./THE_CENTURY_CHANGES_HANDS.md) — historical novel, now through Section V, “The Price of a Working Day.”
 
 ## Cross-book continuity and chapter propagation
 

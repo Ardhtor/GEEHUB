@@ -324,3 +324,352 @@ From the kitchen came God Daddy's voice.
 
 Joseph put the phone down and, for once, let the interruption stand.
 
+
+
+## IV. The Sorting
+
+God Daddy announced the school had been founded on a lie.
+
+“It's not a lie,” Andrew said. “It's a sorting system.”
+
+“That's what they call it when they want you to accept the lie.”
+
+They were in the common room of a hotel that had been converted, for the weekend, into a school for a charity event. Someone had arranged four coloured banners along the wall. There were wooden badges, a brass bell, a ledger, and a large painted board listing the houses. The whole thing had been designed to make adults behave like children with expensive shoes.
+
+God Daddy was delighted.
+
+He stood beneath the banner of the Lions, arms folded across his chest. “This is ours.”
+
+“You haven't been sorted,” Tyler said.
+
+“I have sorted myself.”
+
+“That's not how it works.”
+
+“That's how leadership works.”
+
+Joseph, who had been examining the rules, looked up. “The system is crude.”
+
+“Of course you think that,” Andrew said.
+
+“It assigns people to fixed categories based on a theatrical interview and then distributes privileges according to an arbitrary points structure.”
+
+God Daddy nodded. “And yet you read the entire rulebook.”
+
+“I wanted to know where the weaknesses were.”
+
+“Ten points to the Snakes.”
+
+Joseph glanced at the banner above him. “I beg your pardon?”
+
+“That's your house. The Snakes. You like secret corridors, complicated plans, and having a little office nobody else can enter.”
+
+“It's a serpent.”
+
+“It's a snake with a publicist.”
+
+Kirk laughed. Joseph gave him a look that was almost fond, which made it worse.
+
+The sorting ceremony began. A woman with a clipboard asked each person a few questions and assigned them to one of the four houses. Andrew went to the Lions. Tyler went to the Stags. Kirk was placed with the Owls, though he objected that he had never been particularly nocturnal. Joseph received the Serpents without surprise.
+
+Then the woman turned to God Daddy.
+
+“I'm already a Lion,” he said.
+
+“We do need to ask the questions.”
+
+“Ask away.”
+
+She asked what he valued most.
+
+“Excellent shoulders.”
+
+She waited.
+
+“Loyalty,” he added. “And excellent shoulders.”
+
+She asked what he would do if a friend were in trouble.
+
+“Go get him.”
+
+“What if it were dangerous?”
+
+“Then I'd go quickly.”
+
+The woman wrote something down. “Lion.”
+
+“Twenty points,” God Daddy said.
+
+“You haven't earned any points yet.”
+
+“I've earned the right to be here.”
+
+The woman looked at the clipboard. “And your companion?”
+
+God Daddy turned toward the narrator, who had been watching from beside the refreshment table.
+
+“Oh, he's with me.”
+
+“That's not one of the answers.”
+
+“It's the correct answer.”
+
+The narrator was asked the same questions. The answers were less tidy than God Daddy's, and the woman seemed to find this reassuring. In the end, the second badge was pinned beside the first.
+
+“Two Lions,” God Daddy declared. “A matched set.”
+
+Joseph examined the result. “An alliance based on proximity.”
+
+“An alliance based on taste,” God Daddy replied.
+
+“Your taste is notoriously poor.”
+
+“And yet here you are, trying to get invited.”
+
+Joseph smiled. “I wouldn't dream of it.”
+
+He had already found the points ledger.
+
+## V. The Points Ledger
+
+By breakfast, Joseph had identified three weaknesses in the house system, two conflicts of interest, and a way to make the bell ring without touching it.
+
+He had also persuaded the event organiser that the points ledger needed a second column for provisional awards.
+
+“Why?” Andrew asked.
+
+“For transparency.”
+
+“You want a second column so you can move points around.”
+
+“I want a second column so people can understand how points are moved around.”
+
+“That's worse.”
+
+Joseph turned the ledger toward him. “It is more honest.”
+
+God Daddy arrived carrying a plate stacked with breakfast. “What's he doing?”
+
+“Improving the school,” Tyler said.
+
+“Is he?”
+
+“No,” Andrew said.
+
+Joseph ignored them. “The current system rewards visible acts of courage but fails to recognise strategic contribution.”
+
+“Ten points for rescuing somebody,” God Daddy said. “Minus fifty for nearly killing Kirk.”
+
+Joseph put down his pen.
+
+“That is not a recognised category,” he said.
+
+“It is now.”
+
+“You cannot simply invent penalties.”
+
+“I'm God Daddy. Watch me.”
+
+The organiser, who had been listening with growing alarm, approached the table. “Perhaps we should keep the scoring light.”
+
+“Absolutely,” Joseph said. “I have drafted a light-touch amendment.”
+
+God Daddy reached for the paper. Joseph moved it out of reach.
+
+“Ah,” God Daddy said. “Secret paperwork. Very Serpent.”
+
+“Confidential paperwork.”
+
+“Same thing with a tie on.”
+
+Kirk had come down for breakfast later than the others. He looked better than he had the previous week, though nobody made a performance of noticing. Joseph moved a chair out for him. It was a small gesture, almost automatic, and Kirk accepted it without comment.
+
+God Daddy watched the exchange. He did not award points.
+
+That was how Joseph knew he had seen it.
+
+A little later, Joseph presented his amendment to the organiser. It was elegant, comprehensive, and designed to give him authority over every disputed score. He had included a paragraph on appeals, another on precedent, and a final clause allowing the ledger's administrator to suspend awards pending review.
+
+“Who is the administrator?” Tyler asked.
+
+Joseph looked at him.
+
+“Oh, come on,” Tyler said.
+
+“The role requires discretion.”
+
+“It requires you.”
+
+“It requires someone with my particular qualifications.”
+
+God Daddy stood. “I have a qualification.”
+
+Joseph closed his eyes briefly. “This should be good.”
+
+“I can count to ten.”
+
+“An extraordinary achievement.”
+
+“And I know when someone's being a pain in the arse.”
+
+“Not a formal qualification.”
+
+“Twenty points to the Lions.”
+
+The organiser took the amendment away and returned ten minutes later with a decision. The ledger would remain as it was. Disputed points would be decided by a rotating panel, and nobody could award points to their own house.
+
+Joseph read the decision twice.
+
+“An imperfect outcome,” he said.
+
+“That's democracy,” Andrew replied.
+
+“It's a committee.”
+
+“Sometimes those are the same thing.”
+
+God Daddy leaned over the table. “Minus five points to Joseph for trying to become the points.”
+
+“You cannot subtract points from a person who has not been awarded any.”
+
+“Minus five for arguing.”
+
+“That's circular.”
+
+“Minus ten for noticing.”
+
+Kirk laughed, and Joseph, against his better judgement, laughed too.
+
+## VI. The House Cup
+
+The final event was a ridiculous obstacle course in the hotel gardens. The Lions had to carry a wooden shield across a shallow stream, the Stags had to solve a series of clues, the Owls had to assemble a map, and the Serpents had to retrieve a brass key from a locked box.
+
+Joseph had studied the course beforehand.
+
+He had also studied the people who had designed it.
+
+By the time the whistle blew, he had arranged for the Serpents to begin thirty seconds early, persuaded one of the marshals that a rule had been amended, and placed a spare key in the pocket of a teammate who did not know it was there.
+
+He was having a wonderful morning.
+
+The Lions reached the stream. God Daddy took the shield, stepped into the water, and carried it across without waiting for the others. He came back for the next person, then the next. The narrator followed him, laughing at the water splashing over their shoes.
+
+“That's not how you're supposed to do it,” Tyler called.
+
+“It's how we're doing it,” God Daddy answered.
+
+“Twenty points!” someone shouted.
+
+“Thirty,” God Daddy said. “I did the heavy lifting.”
+
+“You did all the lifting,” the narrator said.
+
+“Exactly. Thirty.”
+
+The Owls solved their map. The Stags completed their clues. The Serpents opened the box and produced the key.
+
+Joseph held it aloft.
+
+“An excellent result,” he said.
+
+The marshal frowned. “You started early.”
+
+“Did we?”
+
+“Yes.”
+
+“Then the timing mechanism is defective.”
+
+“The whistle was clear.”
+
+“Clear to you, perhaps.”
+
+The marshal looked at the organiser. The organiser looked at the ledger. The rotating panel was called over.
+
+Joseph stood patiently while the evidence was reviewed. He was not embarrassed. He was not even particularly worried. He had expected a challenge and prepared three responses.
+
+God Daddy came over with the wet shield resting on one shoulder.
+
+“Joseph.”
+
+“God Daddy.”
+
+“You cheated.”
+
+“I exploited an ambiguity.”
+
+“You cheated with stationery.”
+
+“Stationery is a tool.”
+
+“Minus fifty points.”
+
+“You have no authority.”
+
+God Daddy looked toward the panel. “Do I?”
+
+The panel had finished its review. The Serpents were disqualified from the event, and the key was returned to the box. The Lions had not won; the Stags had completed their course first. The House Cup went to them.
+
+Joseph accepted the result with a graciousness that suggested he was already planning an appeal.
+
+God Daddy put one enormous hand on the narrator's shoulder. “We came second.”
+
+“We didn't come second.”
+
+“We came second in spirit.”
+
+“We came fourth.”
+
+“Fourth in the official record. First in shoulders.”
+
+Joseph passed them on his way out. “A meaningless consolation.”
+
+“Ten points to the Serpents for leaving with dignity,” God Daddy called.
+
+Joseph stopped. “I don't want your points.”
+
+“That's all right. They're imaginary.”
+
+“Then your entire system is imaginary.”
+
+“That's why it's so hard to beat.”
+
+For a moment Joseph looked as though he might answer. Then Kirk said his name.
+
+Joseph turned.
+
+“Come sit with us,” Kirk said. “You don't have to appeal everything.”
+
+“I wasn't going to appeal.”
+
+Andrew raised an eyebrow.
+
+“I was considering whether an appeal would be worthwhile.”
+
+“That's what he said,” Tyler replied.
+
+Joseph looked at the empty chair beside Kirk. He could have gone back to the organiser. He could have made another argument, found another weakness, and spent the afternoon proving that the result had been reached by an inadequate process.
+
+Instead he sat down.
+
+God Daddy leaned toward the narrator and spoke in a stage whisper.
+
+“Ten points to Gryff—”
+
+“Lions,” Andrew corrected.
+
+“Don't interrupt the ceremony.”
+
+Joseph took the last piece of toast.
+
+“Minus five,” God Daddy said.
+
+“For what?”
+
+“Toast theft.”
+
+“It's communal.”
+
+“Not that toast.”
+
+And for once, the ledger stayed closed.

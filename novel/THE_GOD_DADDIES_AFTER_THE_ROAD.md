@@ -381,3 +381,71 @@ The next morning Luke added one line to the top of the notebook:
 *The first building is the one that makes the next building possible.*
 
 He circled it, then left the page open on the table. Production had moved beyond the house, but the house remained with them. The Mustang stood outside, the garage door was open, and the old orchard was waiting for a path. Nobody needed to announce that the work had begun. They had already measured the ground.
+
+### IX — The Footpath
+
+The first path through the orchard was not where Luke had imagined it.
+
+He had marked a straight line from the workshop to the old trees, but after the rain the ground told them something else. Water collected along the lower edge and ran toward the shallow depression beside the fence. A straight path would have crossed it at the worst point.
+
+Tyler stood with his hands in his pockets, looking down at the wet ground.
+
+“You've drawn a stream.”
+
+“I've drawn a path.”
+
+“It's carrying water.”
+
+Joseph crouched and pressed the soil with the end of a stick. “He's right. The grade is wrong.”
+
+Luke looked at the marks on the plan. “It looked level yesterday.”
+
+“It wasn't,” Joseph said.
+
+Bill came up from the house carrying a thermos. “That's why we look twice.”
+
+They walked the line again. Kirk measured the distance between the trees and the workshop, then checked the proposed turn where a cart would have to pass. Tyler found a shallow ridge that kept its shape even after the rain. It offered a longer route, but the ground was firmer and the path could curve around the wet section without cutting across the roots.
+
+Luke moved one of the stakes.
+
+“Better?” he asked.
+
+Kirk walked the line. “Better for a person. We still need to see what happens with a loaded cart.”
+
+Tyler nodded. “And someone carrying a box who can't see the ground.”
+
+Joseph looked at the slope. “A simple gravel surface will not be enough at the lower turn. We need a cross-drain and a place for the water to go.”
+
+“Can you design it?” Luke asked.
+
+“I can tell you what it needs. Someone who builds paths should check the dimensions.”
+
+Tyler looked at him. “That was almost modest.”
+
+“Don't spread it around.”
+
+Bill poured tea into the cups. They stood beneath the nearest tree and drank while the orchard dripped around them. The work had stopped being a drawing and become a question of where people would put their feet, how a cart would turn, and what the rain would do when nobody was watching.
+
+Luke folded the plan.
+
+“We'll ask someone to look at the drainage before we bring in material.”
+
+“Good,” Bill said.
+
+“And we won't cut the roots.”
+
+“Better.”
+
+They made a new site note. It recorded the original straight alignment as rejected, the ridge route as a candidate, and the lower turn as requiring drainage design. No construction date was assigned. The path did not exist yet, but they knew more about where it could go.
+
+Tyler carried the thermos back. “When it's finished, I want the first walk.”
+
+“You'll have to wait until it's safe,” Kirk said.
+
+“I can wait.”
+
+Joseph looked at him.
+
+“For a while,” Tyler added.
+
+They returned to the house by the existing track. The orchard remained wet, the stakes stood in their new positions, and the path had become a little less imaginary.

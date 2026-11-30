@@ -162,9 +162,10 @@
     }
     const interactionType = type === 'MEMORY' ? 'MEMORY'
       : type === 'ROUTE_OPEN' ? 'ENCOUNTER'
-      : type === 'CROSSING' ? 'RETURN'
+      : type === 'CROSSING' ? 'MOVE'
+      : type === 'ARRIVAL' ? 'ARRIVAL'
       : type === 'INPUT_RESPONSE' ? 'TRANSFORM'
-      : type === 'ATMOSPHERE' ? 'NOTICE'
+      : type === 'ATMOSPHERE' ? 'OBSERVE'
       : type === 'DESIRE_SIGNAL' ? 'DESIRE_SIGNAL'
       : 'WORLD_RESPONSE';
     const interaction = {
@@ -180,6 +181,8 @@
       target:event.target || null,
       desire:event.desire || null,
       category:event.category || null,
+      region_id:(type === 'ARRIVAL' || type === 'CROSSING') ? to : (type === 'ATMOSPHERE' || type === 'MEMORY' ? from : null),
+      previous_region_id:(type === 'ARRIVAL' || type === 'CROSSING') ? from : null,
       at:stamp()
     };
     if (window.GEEHUB_INTERACTION?.emit) {

@@ -113,13 +113,18 @@ def inscribe(event: dict, source: str) -> dict:
     candidate["at"] = candidate.get("timestamp") or candidate.get("at")
     return inscribe_event(candidate, source=source)
 
-def _update_current_world(records: list[dict], event_count: int) -> None:
-    """Rebuild the current-world projection from the canonical activity stream."""
-    state = {
+def _update_current_world(
+    record: dict,
+    event_count: int,
+    prior_records: list[dict],
+    is_new: bool,
+) -> None:
+    """Maintain a small current-world projection; rebuild from the log if missing."""
+    fallback = {
         "version": 1,
         "id": "tractus-current-world",
         "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-        "event_count": int(event_count),
+        "event_count": 0,
         "updated_at": None,
         "current_location": None,
         "focus": None,
@@ -127,48 +132,71 @@ def _update_current_world(records: list[dict], event_count: int) -> None:
         "latest_event": None,
         "history": [],
     }
-    history = []
-    for record in records:
-        event_id = record.get("id")
-        occurred_at = record.get("occurred_at") or record.get("at") or record.get("time")
+    state = _read_json(CURRENT_WORLD, fallback)
+    rebuild = not CURRENT_WORLD.exists() or not isinstance(state, dict) or state.get("id") != "tractus-current-world"
+    if rebuild:
+        state = fallback
+        events = list(prior_records)
+        if is_new:
+            events.append(record)
+    elif is_new:
+        events = [record]
+    else:
+        return
+
+    history = state.get("history")
+    if not isinstance(history, list):
+        history = []
+    actors = state.get("actors")
+    if not isinstance(actors, dict):
+        actors = {}
+    for item in events:
+        event_id = item.get("id")
+        occurred_at = item.get("occurred_at") or item.get("at") or item.get("time")
         if not event_id or not occurred_at:
             continue
-        event_type = record.get("type") or "EVENT"
+        event_type = item.get("type") or "EVENT"
         summary = {
             "id": event_id,
             "type": event_type,
-            "title": record.get("title") or event_id,
-            "body": record.get("body") or record.get("description") or record.get("action") or record.get("text") or "",
+            "title": item.get("title") or event_id,
+            "body": item.get("body") or item.get("description") or item.get("action") or item.get("text") or "",
             "at": occurred_at,
-            "source": record.get("inscription_source") or record.get("source") or "unknown",
+            "source": item.get("inscription_source") or item.get("source") or "unknown",
         }
-        history.append(summary)
+        if not any(saved.get("id") == event_id for saved in history if isinstance(saved, dict)):
+            history.append(summary)
         state["latest_event"] = summary
         state["updated_at"] = occurred_at
 
-        actor = record.get("actor") or record.get("from")
+        actor = item.get("actor") or item.get("from")
         if isinstance(actor, str) and actor.strip():
-            state["actors"][actor] = {"last_event_id": event_id, "type": event_type, "at": occurred_at}
+            actors[actor] = {"last_event_id": event_id, "type": event_type, "at": occurred_at}
 
-        location_id = record.get("region_id") or record.get("regionId") or record.get("location_id")
+        location_id = item.get("region_id") or item.get("regionId") or item.get("location_id")
         if event_type in {"ARRIVAL", "MOVE", "CROSSING", "ENCOUNTER"} and isinstance(location_id, str) and location_id:
             state["current_location"] = {
                 "id": location_id,
-                "name": record.get("region_name") or record.get("location_name") or location_id,
+                "name": item.get("region_name") or item.get("location_name") or location_id,
                 "event_id": event_id,
                 "at": occurred_at,
             }
 
         if event_type in {"OBSERVE", "SELECT", "USER_FOCUS", "USER_ACTION"}:
-            target = location_id or record.get("section") or record.get("to")
+            target = location_id or item.get("section") or item.get("to")
             state["focus"] = {
                 "target": target,
                 "title": summary["title"],
-                "context": record.get("map_scale") or record.get("sectionName") or record.get("section"),
+                "context": item.get("map_scale") or item.get("sectionName") or item.get("section"),
                 "event_id": event_id,
                 "at": occurred_at,
             }
 
+    state["version"] = 1
+    state["id"] = "tractus-current-world"
+    state["description"] = "Derived live view; engine/activity.jsonl remains the canonical event history."
+    state["event_count"] = int(event_count)
+    state["actors"] = actors
     state["history"] = history[-100:]
     _write_json(CURRENT_WORLD, state)
 
@@ -273,10 +301,8 @@ def _inscribe_event_locked(event: dict, source: str) -> dict:
         ledger["artifacts"] = artifacts[-5000:]
         _write_json(ARTIFACT_INDEX, ledger)
 
-    projection_events = list(existing_records.values())
-    if event_id not in existing_records:
-        projection_events.append(record)
-    _update_current_world(projection_events, len(projection_events))
+    is_new_event = event_id not in existing_records
+    _update_current_world(record, len(existing_records) + (1 if is_new_event else 0), list(existing_records.values()), is_new_event)
 
     OUTBOX.mkdir(parents=True, exist_ok=True)
     _ensure_json(OUTBOX / f"{event_id}.json", artifact)

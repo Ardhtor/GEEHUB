@@ -12,6 +12,7 @@ The existing systems retain their responsibilities:
 
 - `engine/inscription.py` gives an occurrence a durable identity.
 - `engine/activity.jsonl` preserves the chronological event stream.
+- `engine/current-world.json` is a recoverable, event-derived view of current location, focus, actors, and recent activity.
 - `engine/state.json` and the world/campus state files preserve current conditions.
 - `scripts/tractus_engine.py` produces bounded narrative continuations from approved canon and queue lanes.
 - `engine/tractus_narrative_queue.json` identifies live narrative pressures and destinations.
@@ -111,7 +112,11 @@ A meaningful change begins from an inherited state, records the encounter or dec
 
 A character's presence in the world is not limited to dialogue or plot milestones. Observation, ambulation, inspection, selection, writing, making, and deliberate action are productive activities. They can generate narrative, alter relationships, reveal environmental facts, and create artifacts. Tractus must therefore treat them as first-class occurrences rather than incidental prose.
 
-The shared browser interaction bus exposes `record(type, details)`, with focused helpers `observe(details)`, `move(details)`, `write(details)`, `decide(details)`, and `act(details)`. These helpers emit event records through the same inscription path as other shared interactions. Supported event types include `OBSERVE`, `MOVE`, `WRITE`, `DECISION`, and `ACTION`, alongside arrival, encounter, offer, transformation, memory, and dialogue events.
+The shared browser interaction bus exposes `record(type, details)`, with focused helpers `observe(details)`, `move(details)`, `write(details)`, `decide(details)`, and `act(details)`. These helpers emit event records through the same inscription path as other shared interactions. The browser and server share one checked event-type contract: it includes `OBSERVE`, `MOVE`, `WRITE`, `DECISION`, `ACTION`, `USER_ACTION`, `USER_FOCUS`, `USER_POST`, and `WORLD_RESPONSE`, alongside arrival, encounter, offer, transformation, memory, dialogue, and desire-signal events.
+
+The main Hub records user-initiated control/link actions and visible-section focus without collecting keystrokes or field contents. The Atlas records territory inspections, scale navigation, and layer changes. These are occurrence records, not a claim that every incidental pointer movement is meaningful. Events that arrive without a body field are normalized from their text, action, description, or utterance before they reach the server.
+
+`engine/current-world.json` is a derived projection of the canonical activity stream, not a second source of truth. It keeps the latest event, a bounded recent history, actor activity, current location when an arrival or crossing supplies a region ID, and current focus when an observation or user action identifies one. If the projection is missing or damaged, the next inscription rebuilds it from `engine/activity.jsonl`.
 
 An observation should say who or what was observed, where it happened when known, and what changed in the observer's understanding. A movement record should capture origin, destination, route or transition, and any encounter that mattered. A writing or making record should identify the resulting artifact or work-in-progress. An action record should describe the chosen action and its consequence. Keep these records proportionate: do not turn every pointer movement or incidental interface redraw into a world event.
 

@@ -2376,3 +2376,323 @@ The application had failed, and the day had gone on. The men had used paper, wai
 He would probably be unbearable about that later.
 
 For now, the incident remained open, the schedule was correct, and God Daddy was looking for somewhere to eat.
+
+## XIX. The Export
+
+The organiser asked for a copy of the event records.
+
+Joseph offered to prepare it.
+
+Kirk asked what she needed it for.
+
+“Accounts,” she said. “And the committee wants a copy of the results.”
+
+“Which records?” Kirk asked.
+
+“All of them, I suppose.”
+
+Joseph turned from his screen. “That's not a sensible export request.”
+
+The organiser looked at him. “Then tell me what I should ask for.”
+
+He began listing tables, relations, event identifiers, revisions, and the difference between a current result and its history. She listened for a while, then put up one hand.
+
+“I need to show the committee what happened. I don't need to learn your database.”
+
+Tyler laughed. Joseph did not.
+
+Andrew pulled a chair beside her. “Let's start with what the committee needs to decide.”
+
+They made a list. Published results, the final schedule, unresolved appeals, and a short record of changes that affected the outcome. The committee did not need private notes, login information, internal diagnostics, or every abandoned draft. The organiser needed the complete audit history available to her, but the committee needed a bounded report.
+
+Joseph built the export. It looked clean and authoritative. Too authoritative, Kirk thought. A page of results could hide the fact that one event had been corrected after an appeal and another had been withdrawn.
+
+“Where are the qualifications?” Kirk asked.
+
+“What qualifications?”
+
+“The report says these are the final results. It doesn't say which were appealed, which were amended, or which were never disputed.”
+
+“The history is available separately.”
+
+“Then the report needs to say that.”
+
+Joseph added a note.
+
+Andrew read it. “This sounds like you're warning them not to trust the report.”
+
+“They shouldn't trust any report without checking the underlying records.”
+
+“That's not what a report is for,” the organiser said. “It's supposed to help people understand the records.”
+
+Joseph leaned back. “You want a simplified version.”
+
+“I want an accurate version that a person can read.”
+
+He looked at Kirk. “You agree with her?”
+
+“Yes.”
+
+“Of course you do.”
+
+Kirk turned the screen toward him. “A summary isn't dishonest because it leaves things out. It's dishonest when it hides what it leaves out.”
+
+They added a scope statement, a generation time, the event version, and links back to the relevant decisions. The export listed unresolved matters separately instead of folding them into the final totals. It included enough history to explain each changed result, but not private commentary unrelated to the committee's task.
+
+The organiser downloaded it and opened it on her own laptop.
+
+“This is usable,” she said.
+
+Joseph watched her scroll. “It's a little plain.”
+
+“It's an accounts report.”
+
+“I know what it is.”
+
+“Then we're finished.”
+
+She sent it to the committee.
+
+God Daddy appeared behind Joseph. “Can I have an export?”
+
+“Of what?” Joseph asked.
+
+“My achievements.”
+
+“That's not a data category.”
+
+“It should be.”
+
+Kirk opened the claims report. “You have seventeen entries.”
+
+“Eighteen now.”
+
+Joseph closed his eyes.
+
+“Have you submitted another one?” Andrew asked.
+
+“Lunch.”
+
+“Lunch isn't an achievement.”
+
+“Not with that attitude.”
+
+## XX. The Table by the Window
+
+The next meeting was held without the application.
+
+This was not a technical decision. The room with the projector had been double-booked, and the smaller room had no reliable network. Andrew found a table by the window. Tyler brought the papers. Kirk brought a notebook. Joseph arrived late with a laptop and discovered there was nowhere to plug it in.
+
+“Tragic,” God Daddy said.
+
+“I can work without power.”
+
+“Can you work without an audience?”
+
+Joseph put the laptop away.
+
+They were meant to decide what to do with the remaining event funds. There were proposals for replacement equipment, a small meal for the volunteers, and a contribution to the hall's maintenance. The organiser had circulated the figures in advance, but the discussion had not yet begun.
+
+Joseph preferred the equipment proposal. It was measurable, defensible, and likely to make the next event easier to run. Andrew wanted to reserve enough for the hall repairs. Tyler wanted the volunteers to have something pleasant after weeks of work.
+
+“You can't buy a new set of equipment if the roof leaks,” Andrew said.
+
+“You can't run the event if the equipment fails,” Joseph replied.
+
+“You can run it in a different way.”
+
+“Not well.”
+
+Tyler tapped the figures. “And we can't keep asking people to give up their weekends and then act as if feeding them is an extravagance.”
+
+Joseph looked at him. “The meal is not an investment.”
+
+“Neither is a leaking roof, until the ceiling comes down.”
+
+Kirk had been quiet. He turned the notebook around. “What happens if we don't spend all of it?”
+
+The organiser explained the deadline and the restrictions. Some of the money could be carried forward; some had to be used for the event. They worked through the figures with a pen. The equipment proposal was reduced. The maintenance contribution was protected. The meal became a modest supper rather than a catered event.
+
+Joseph objected to the word modest.
+
+“You are not paying for it,” Andrew said.
+
+“I am contributing expertise.”
+
+“You're contributing opinions.”
+
+“Expert opinions.”
+
+God Daddy raised a hand. “I contribute shoulders.”
+
+“Not to the budget,” the organiser said.
+
+“Discrimination.”
+
+They wrote down the decision, the amounts, and the reasons. The organiser would enter it into Housebook later, with the paper record attached. Nobody tried to pretend that the application had somehow made the meeting more legitimate. The decision belonged to the people in the room.
+
+Afterward, Joseph stayed by the window while the others gathered their things.
+
+“You could have brought a power bank,” Kirk said.
+
+“I could have.”
+
+“You didn't.”
+
+“I didn't know the room had changed.”
+
+“Now you know.”
+
+Joseph looked at the notebook. “The figures were easier to follow on paper.”
+
+Kirk smiled. “Don't tell anyone.”
+
+“I'll deny it.”
+
+“Obviously.”
+
+They left the room together. In the corridor, God Daddy had stopped to admire a notice about a charity walk.
+
+“I'm entering,” he announced.
+
+“You don't know the route,” Tyler said.
+
+“I know how to walk.”
+
+“It's twelve miles.”
+
+God Daddy considered this. “Then I shall walk magnificently.”
+
+## XXI. Not a Case Study
+
+Kirk found the draft report in the shared folder by accident.
+
+It was titled *Housebook: A Successful Model of Distributed Administration*. The first page described the system's development. The second described the permissions structure. The third used the outage as an example of resilient operations.
+
+The fourth contained a paragraph about Kirk.
+
+Joseph had written that Kirk's insistence on clear records and accountable permissions had been central to the project's success. It was true. It was also too neat. The report turned Kirk into a useful lesson, a character in Joseph's account of how a difficult system had matured.
+
+Kirk read it twice.
+
+When Joseph came in, Kirk had the document open.
+
+“What's this?”
+
+“A draft.”
+
+“I can see that.”
+
+Joseph set down his bag. “The committee asked for a retrospective.”
+
+“They asked for the system's history.”
+
+“This is the system's history.”
+
+“It's your version of it.”
+
+Joseph glanced at the paragraph. “Is anything inaccurate?”
+
+“That's not the only test.”
+
+“What do you want changed?”
+
+“I don't want to be presented as the conscience of your application.”
+
+Joseph's expression tightened. “You were involved.”
+
+“I was involved because I was there. I argued with you. I made mistakes. I got tired. I wanted the records to be clear because I didn't want to have to take your word for what had happened. That's not a role in your development story.”
+
+Joseph said nothing.
+
+Kirk continued. “You can document the decisions. You can say who proposed what, if they agree to be named. But don't turn me into a character who exists to teach you something.”
+
+“I wasn't trying to.”
+
+“I know what you were trying to do. You were trying to make the report coherent.”
+
+“Is that a crime?”
+
+“No. But it isn't permission.”
+
+Joseph looked back at the screen. He could have defended the paragraph. It was complimentary, and the facts beneath it were sound. He could have argued that public work required examples, that the committee needed to understand how the design had changed, that Kirk's contribution deserved recognition.
+
+All of those arguments were available. None answered the question.
+
+“Would you prefer I remove your name?” he asked.
+
+“I'd prefer you ask me before using it.”
+
+Joseph nodded once. “All right.”
+
+He changed the report. The system history remained: the permission review, the audit trail, the interrupted submissions, the service outage, the recovery procedure. The decisions were attributed where attribution was necessary and agreed. Kirk's name was removed from the narrative summary.
+
+Joseph saved the revision and sent Kirk the new link.
+
+“Read it,” he said. “Tell me if I've missed anything.”
+
+Kirk opened it.
+
+“You've left the dates.”
+
+“They're part of the record.”
+
+“And the decisions.”
+
+“Yes.”
+
+“Good.”
+
+Joseph waited.
+
+Kirk closed the document. “Thank you.”
+
+It was not forgiveness for anything else. Joseph knew that. He also knew that the thanks mattered.
+
+God Daddy came in carrying a folded notice for the charity walk.
+
+“I've been accepted.”
+
+“Who accepted you?” Tyler asked.
+
+“The notice.”
+
+“It's a poster.”
+
+“It has welcomed me.”
+
+Andrew looked at the route. “You need to register.”
+
+God Daddy handed the notice to Joseph. “Do the technical part.”
+
+Joseph read the QR code instructions. “You can register yourself.”
+
+“I can. But you enjoy being useful.”
+
+“I enjoy being left alone.”
+
+“Then this will be a growth experience.”
+
+Kirk laughed. Joseph handed the notice back.
+
+“Register yourself,” he said.
+
+God Daddy studied him, then turned to Tyler. “Fine. You can help me.”
+
+“Why me?”
+
+“You look approachable.”
+
+Tyler took the notice. “That's the worst reason anyone's ever given me.”
+
+“Twenty points to the Stags.”
+
+“You can't award those.”
+
+“I'm not awarding them. I'm recognising them.”
+
+Joseph picked up his bag and left the room. The application was still running. The report was accurate enough to send. Kirk had not been made into a symbol, and Joseph had not been praised for respecting a boundary he should have understood already.
+
+It was an ordinary afternoon. They had done some work, irritated one another, and made a plan for a charity walk.
+
+For once, nobody tried to turn it into anything more.

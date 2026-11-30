@@ -1096,3 +1096,376 @@ A pause.
 “That's a software defect.”
 
 Joseph closed the laptop and went to investigate.
+
+
+## X. The Shared Desk
+
+Housebook outgrew the school before anyone agreed that it had.
+
+The organiser wanted to use it for the next event. Andrew wanted a place to keep decisions that had previously been scattered across messages. Tyler wanted the schedule to stop changing without anyone knowing. God Daddy wanted his points button to work from his phone.
+
+Joseph said they were confusing a small application with an institution.
+
+“It's already an institution,” Andrew said. “It has users, rules, arguments, and a man who thinks he owns it.”
+
+“I don't own it.”
+
+“You own the server.”
+
+“That's not the same thing.”
+
+“It is when nobody else can turn it on.”
+
+Joseph gave him a look. “The machine is in my office because I had a spare machine.”
+
+“Then move it.”
+
+They were gathered around the long table. Kirk had brought a notebook and was drawing a simple map of the system: the browser, the server, the records, the files people attached to events. He had marked the points where a user's action became permanent.
+
+“Right now,” Kirk said, “the page remembers some things on the computer where they're entered. The server remembers other things. If the browser closes at the wrong moment, we don't know which version we're looking at.”
+
+“We know the last saved version,” Joseph said.
+
+“Sometimes.”
+
+“Always, if the save completes.”
+
+“And how does the person know it completed?”
+
+“The interface tells them.”
+
+“The interface tells them it started.”
+
+Joseph leaned over the notebook. “You're making a distinction without a practical difference.”
+
+Kirk tapped the page. “Then let's test it.”
+
+They did. Tyler entered a score and closed the tab before the confirmation appeared. Andrew opened the same event on another machine. The score was absent. Tyler reopened his browser and found an unsent draft, stranded on the first computer.
+
+God Daddy peered over his shoulder. “So the points went to heaven?”
+
+“They went nowhere,” Kirk said.
+
+“That's worse.”
+
+Joseph took the keyboard. He could see the fault. The page had treated the local draft as if it were the record, and the server had never received the action. He fixed the confirmation message, then added a visible pending state. It was not enough.
+
+Kirk wanted a single write path. Every action would go through the server, receive a stable identifier, and return a confirmed result. If the connection failed, the interface would say so. If the user retried, the system would recognise the same action rather than create a duplicate.
+
+“That's slower,” Joseph said.
+
+“Sometimes.”
+
+“People don't want to wait.”
+
+“People want to know whether what they did happened.”
+
+God Daddy nodded. “I want my points to happen.”
+
+Joseph looked at the map again. It was not a complicated proposal. That was what annoyed him. Kirk had found a weakness in the structure, not a flaw in the code. Joseph had built the first version to be convenient for himself, and had mistaken that convenience for simplicity.
+
+“Fine,” he said. “One write path.”
+
+Andrew smiled. “Ten points.”
+
+“Don't.”
+
+“Ten provisional points.”
+
+God Daddy stood up. “I am appealing that award.”
+
+The room broke into laughter. Joseph returned to the keyboard and began moving the save operation out of the browser and into the shared service.
+
+## XI. Two Versions of Tuesday
+
+The first conflict happened on Tuesday.
+
+Kirk changed the time of a meeting. Joseph, working from another room, changed it back. Neither saw the other's update immediately. The screen refreshed, and the meeting appeared at the time Joseph had chosen.
+
+Kirk looked at the page.
+
+“That's wrong.”
+
+“It's the latest version,” Joseph said.
+
+“Latest according to whom?”
+
+Joseph opened the event history. Kirk's change was there, followed by Joseph's. The application had preserved both actions, but it had treated the second as a replacement without asking whether the first had been seen.
+
+“I didn't know you'd changed it,” Joseph said.
+
+“Neither did I.”
+
+“Then the system behaved correctly. It accepted the last write.”
+
+“It behaved consistently. That's not the same as correctly.”
+
+Joseph looked at him. “What would you have it do?”
+
+“Tell us there's a conflict. Let us compare the two versions before one replaces the other.”
+
+“Every time two people edit the same record?”
+
+“When their changes overlap.”
+
+“That's a considerable amount of work.”
+
+“Yes.”
+
+Kirk sat beside him. “I don't want to stop you changing things. I want to know when you've changed something that I was also changing.”
+
+Joseph's hands rested on the keyboard. The distinction was obvious once Kirk said it. The system had a record of what happened, but it had no way to protect two people acting in good faith at the same time. It could preserve the history and still produce a bad outcome.
+
+They built a conflict view. It showed the current version beside the proposed change, identified who had made each edit, and asked the user to resolve the overlap. It did not silently choose a winner.
+
+God Daddy tested it by changing the title of an event while Tyler changed the location.
+
+“Conflict!” God Daddy announced.
+
+“That's not a conflict,” Tyler said. “Those are different fields.”
+
+The application accepted both changes.
+
+God Daddy looked disappointed. “I wanted the red warning.”
+
+“You wanted to break it,” Joseph said.
+
+“I wanted to learn.”
+
+“You wanted the red warning.”
+
+“Both can be true.”
+
+Kirk watched the history panel. “That's better.”
+
+Joseph did not answer. He was reading the sequence of actions: Tyler's location change, God Daddy's title change, the server's confirmation, the refreshed record. Each action had its own identifier. The record could be reconstructed. Nothing had disappeared.
+
+“It's slower,” Joseph said again.
+
+“Only when people disagree.”
+
+“People disagree constantly.”
+
+“Then it's good that we can see it.”
+
+Joseph gave a short laugh. “You make disagreement sound like a feature.”
+
+“It is, if you don't erase it.”
+
+For the rest of the afternoon they tested simultaneous edits, interrupted connections, repeated submissions, and a user closing the page before the server responded. Some tests failed. One created a duplicate attachment. Another left a pending action visible after it had already been accepted. They fixed each fault and repeated the test.
+
+God Daddy grew impatient.
+
+“Can we do the points now?”
+
+“Not until the tests pass,” Joseph said.
+
+“Ten points for testing.”
+
+“That's not a category.”
+
+“It's a category now.”
+
+Kirk added a test account for God Daddy. It had permission to submit claims, comment on events, and see the history. It could not change the rules or administer other users.
+
+God Daddy examined the permissions.
+
+“Where's the big button?”
+
+“On the first screen,” Kirk said.
+
+God Daddy smiled. “Ten points to Kirk.”
+
+Joseph looked at the permissions list for a long time. The system was becoming easier for everyone to use. It was also becoming harder for him to control without being noticed.
+
+He could not decide which fact irritated him more.
+
+## XII. The Person Who Wasn't There
+
+The next request came from someone who had not attended the meeting.
+
+They had received a message saying an event had been changed. They wanted to know what it had been before, who had changed it, and whether the change affected them. Andrew forwarded the question to Joseph.
+
+“It's all in the history,” Joseph said.
+
+“Can they see it?”
+
+“They can ask an administrator.”
+
+“Can they see it themselves?”
+
+“Why would they need to?”
+
+“Because it concerns them.”
+
+Joseph opened the permissions panel. The event history was visible to administrators and the people who had edited the record. Other participants could see the current event, but not the sequence that had produced it.
+
+Kirk came in while they were discussing it.
+
+“What's the question?” he asked.
+
+“Whether every participant should be able to see the history.”
+
+“Of the event?”
+
+“Yes.”
+
+“Then yes.”
+
+Joseph looked at him. “Even if it contains private notes?”
+
+“Then separate the private notes. Don't hide the event history.”
+
+Andrew nodded. “People should be able to see what changed around them.”
+
+Joseph began listing the complications. Some changes would involve private information. Some would be corrections to a person's own record. Some would expose details that the person who made the change had not intended to share. A system that revealed everything could be as careless as one that revealed nothing.
+
+Kirk listened, then drew two columns on the whiteboard.
+
+“Shared record,” he said, “and restricted material. The event itself, its time, its participants, and its changes should be visible to the people affected. Private notes stay private, with their own permissions. We don't need one visibility setting for everything.”
+
+Joseph studied the columns.
+
+“That's not a bad distinction.”
+
+“Thank you.”
+
+“Don't look so pleased.”
+
+“I am pleased.”
+
+They changed the application. Each event now had a public-facing history for its participants and a separate area for restricted notes. The history showed the original entry, each correction, the account responsible, and the reason given. A person could see that a change had happened without being granted access to unrelated private material.
+
+The person who had asked the question received a link. They opened it, read the history, and replied that everything was clear.
+
+Andrew forwarded the reply to the group.
+
+God Daddy read it aloud. “Everything is clear. Ten points to the software.”
+
+“Software isn't in a house,” Tyler said.
+
+“Software is in all the houses.”
+
+Joseph was still looking at the permissions model. He had added a small administrative tool that allowed him to inspect restricted records. It was useful for debugging. It was also a door into information that did not belong to him merely because he had built the system.
+
+Kirk noticed the tool.
+
+“Who can use that?”
+
+“Administrators.”
+
+“Which administrators?”
+
+“Me, currently.”
+
+“Does it log access?”
+
+Joseph looked at the screen.
+
+“No,” he said.
+
+“Then it should.”
+
+Joseph added the access log. It recorded the account, the time, the record opened, and the stated reason. It did not make restricted information public. It made the act of looking accountable.
+
+“You really want every little thing recorded,” Joseph said.
+
+“Not every little thing.”
+
+“Just every little thing that matters.”
+
+Kirk smiled. “Now you're getting it.”
+
+Joseph leaned back. “I was getting it before you arrived.”
+
+“Of course.”
+
+God Daddy had been trying to submit a claim from his phone. He held it up.
+
+“Why does this say my session expired?”
+
+“Because you left it open for three hours,” Joseph said.
+
+“I was busy.”
+
+“Doing what?”
+
+“Being available.”
+
+“That's not an event.”
+
+“It is if people need me.”
+
+Joseph reached for the phone, but God Daddy pulled it away.
+
+“No, no. I'll do it. I know how.”
+
+He navigated the form, selected the event, entered the reason, and submitted the claim himself. The server confirmed it. The activity appeared on the shared screen.
+
+God Daddy looked triumphant.
+
+“There. Independent.”
+
+“Ten points,” Tyler said.
+
+“Twenty,” God Daddy replied.
+
+The claim was for helping someone find the right room. It was approved by Andrew, who had witnessed it. The record contained the action, the person who submitted it, the person who reviewed it, and the reason for the award.
+
+Joseph watched the sequence appear.
+
+For the first time, Housebook did not require him to explain what had happened. The people involved could see it, and the record could survive his absence.
+
+He should have been satisfied. In some part of him, he was.
+
+But the system was no longer a clever machine he could operate from a private room. It had become a place where other people could act, disagree, correct one another, and keep the evidence. It could continue when Joseph was elsewhere. It could even tell them when Joseph had done something he should not have done.
+
+He closed the permissions panel.
+
+Kirk noticed. “Are you finished?”
+
+“For today.”
+
+“Good.”
+
+Joseph stood, gathered his things, and paused beside Kirk's chair.
+
+“There's still a great deal to build.”
+
+“I know.”
+
+“I have ideas.”
+
+“I assumed.”
+
+Joseph looked at him. “You could help.”
+
+Kirk glanced at the screen. “I am helping.”
+
+“Yes,” Joseph said. “You are.”
+
+From the doorway, God Daddy called, “And I am supervising.”
+
+“You are not,” Joseph said.
+
+“Ten points to the supervisor.”
+
+“You don't have a supervisor account.”
+
+“I have a presence account.”
+
+Tyler looked at the screen. “That isn't a thing.”
+
+“It is now.”
+
+Joseph picked up his coat. “I'm going home.”
+
+“Tell the software,” God Daddy said.
+
+Joseph stopped.
+
+Then, with great reluctance, he turned back and clicked the status menu. He marked himself away. The system recorded the change, and the shared desk remained open for everyone else.
+
+God Daddy inspected the screen.
+
+“Look at that,” he said. “He's learned to leave.”

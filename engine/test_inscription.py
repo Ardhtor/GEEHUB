@@ -268,7 +268,9 @@ class SharedInteractionContractTests(InscriptionTests):
         self.assertIn("recordMapAction('NAVIGATE'", maps_js)
         self.assertIn("recordMapAction('ACTION'", maps_js)
         self.assertIn("document.addEventListener('click'", recorder)
-        self.assertIn("document.addEventListener('focusin'", recorder)
+        self.assertIn("IntersectionObserver", recorder)
+        self.assertIn("type:'USER_FOCUS'", recorder)
+        self.assertIn("interactionSequence!==sequence", recorder)
 
     def test_character_observation_and_ambulation_use_shared_event_types(self):
         root = Path(__file__).resolve().parents[1]

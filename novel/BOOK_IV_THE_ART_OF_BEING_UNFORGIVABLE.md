@@ -3320,3 +3320,288 @@ Joseph stood beside him. “The notice is doing its job.”
 God Daddy folded his arms. “We shall see.”
 
 Outside, the squirrel ran along the wall and vanished into the dark.
+
+
+## XXVII. The Office
+
+The Office began with a complaint about shoulders.
+
+This was not, strictly speaking, the Office's official origin. The official origin involved a room, a counter, a ledger, and an agreement that requests should be received rather than left circulating among people who had already decided they were somebody else's responsibility. But God Daddy's complaint was the first submission that acquired a life of its own.
+
+He arrived with a folder thick enough to suggest litigation.
+
+Joseph looked at it. “You've brought supporting evidence.”
+
+“Of course.”
+
+“Photographs?”
+
+“Photographs, references, and a statement of impact.”
+
+“Impact on whom?”
+
+“Everyone who has had to read about me without being given a proper account of my shoulders.”
+
+Kirk was already smiling. Andrew pulled out a chair. Tyler took the folder and opened it to the first page.
+
+At the top, in large type, was the heading: FORMAL COMPLAINT CONCERNING INADEQUATE REPRESENTATION.
+
+“Where are you submitting this?” Andrew asked.
+
+“To the Office.”
+
+“What Office?”
+
+God Daddy looked around the room. “This one, apparently.”
+
+There was no Office yet. There was only the folder, the table, and five men who had become accustomed to discovering that a joke could produce paperwork.
+
+Joseph turned the first page. “The complainant requests a fair and proportionate recognition of his physical presence.”
+
+“Correct.”
+
+“Who is the receiving authority?”
+
+“You are.”
+
+Joseph looked up. “Absolutely not.”
+
+“Why not?”
+
+“Because I am named in the complaint.”
+
+“Then recuse yourself.”
+
+Joseph paused. He disliked the fact that this was procedurally sound.
+
+Andrew took the folder. “We need someone to receive it, someone to review it, and a record of what happens next.”
+
+“That's an office,” Tyler said.
+
+“It's a desk,” Joseph replied.
+
+“Every office starts as a desk,” Kirk said.
+
+God Daddy leaned back. “And every desk needs a decent chair.”
+
+They found a spare room down the corridor. It had a window, a filing cabinet, a desk with one short leg, and a telephone nobody remembered ordering. Andrew put the complaint in the top drawer. Tyler found a notebook. Kirk wrote the date on the first page. Joseph inspected the lock and announced that it was inadequate.
+
+God Daddy took the chair.
+
+“That's my office.”
+
+“You haven't been appointed,” Joseph said.
+
+“I've founded it.”
+
+“You've submitted a complaint.”
+
+“Founders can have complaints.”
+
+The first decision was that the complaint had been received. The second was that no one named in it could decide its outcome. The third was that the Office would keep a record of requests, decisions, reasons, and unresolved matters. No one could quietly replace an earlier decision with a newer one and pretend the first had never existed.
+
+Joseph approved the third decision, then looked annoyed when Andrew wrote it down.
+
+“What?” Andrew asked.
+
+“Nothing. It's a sensible rule.”
+
+“You sound disappointed.”
+
+“I am disappointed that you have made it without me.”
+
+The Office opened the following morning.
+
+Its sign was handwritten. Its hours were uncertain. The telephone rang once, though nobody was on the other end. By lunchtime, it had received four requests: God Daddy's complaint, Tyler's request not to be treated as the automatic volunteer, Kirk's request for a quiet room that did not require an explanation, and Joseph's request for an office of his own.
+
+“Denied,” said Andrew.
+
+“You haven't reviewed it.”
+
+“I have. You can use this room when it is free.”
+
+“That is not an office.”
+
+“It is a room with a desk.”
+
+“Exactly.”
+
+God Daddy appeared at the door. “I want a department.”
+
+“You have a complaint,” Kirk said.
+
+“I want both.”
+
+The first departments were created by the requests that kept arriving. Complaints and Grievances handled disputes that could not be settled by simply asking someone to stop. Personal Arrangements recorded practical needs without making private circumstances public. Review and Appeals reconsidered decisions when new information appeared. Records and Continuity maintained the history of what had been requested, decided, changed, and left open.
+
+God Daddy proposed a Department of Physical Recognition. Joseph proposed an Office of Strategic Administration. Tyler proposed that neither of them be allowed to name anything for at least a week.
+
+The proposal passed unanimously.
+
+It lasted eleven minutes.
+
+By Friday, the Office had applicants who were not part of the original group. A man from the workshop wanted a decision about who could use the large table. Two residents disagreed about a shared storage room. Someone had found an old key and wanted to know whether it opened anything. A visitor asked for help locating a person who had left without saying goodbye.
+
+That last request stopped the room.
+
+Kirk read it twice. “We can't promise to find him.”
+
+“No,” Andrew said. “But we can ask what the person wants us to do.”
+
+The visitor wanted a message passed on, if the man returned. No address, no explanation, no demand for an answer. Kirk wrote the message exactly as it had been given. The Office kept it sealed until the person came back.
+
+Joseph watched him file it.
+
+“You're treating a message like an official record.”
+
+“It is a message someone trusted us with.”
+
+“Those are different categories.”
+
+“They can both be true.”
+
+Joseph considered this and said nothing.
+
+The Office began to acquire a reputation. People came because they had a problem, because they wanted something changed, because they needed a decision recorded, or because they had discovered that the people around them were not mind readers. Some came with elaborate submissions. Others arrived with one sentence and stood awkwardly at the counter until somebody invited them to sit down.
+
+The Office did not promise to grant every request. It promised to receive them, identify who had authority to decide, keep the reasons, and say what remained unresolved. It could not turn every wish into an entitlement. It could not make a person return, make a body behave, or make affection arrive on schedule. It could, however, stop a request from disappearing simply because it was inconvenient.
+
+That distinction became important sooner than anyone expected.
+
+Joseph wanted the Office to become efficient. He designed forms, routing rules, categories, and a permissions table. Within two days he had produced a system so elegant that only he could operate it.
+
+Kirk looked at the screen. “Who else can submit a request?”
+
+“Anyone with the correct access.”
+
+“Who grants access?”
+
+“The administrator.”
+
+“Who is the administrator?”
+
+Joseph looked at him.
+
+“No,” Kirk said.
+
+“I haven't said anything.”
+
+“You've built a door and kept the key.”
+
+“Someone has to maintain the system.”
+
+“Then make maintenance a responsibility, not a throne.”
+
+Andrew asked for the current records to be exported. Tyler wanted a way to submit a request without having to understand Joseph's categories. God Daddy wanted a large button labelled COMPLAIN, preferably red. Joseph objected to the colour, the wording, and the proposed placement.
+
+The button was installed anyway.
+
+It did not decide anything. It created a request with a stable reference, a submitter, a timestamp, and a status. The record could be amended by adding a new event, but the original submission remained. Decisions named their author and their reasons. Appeals linked to the decision being challenged. Private material was restricted to people who needed it, and the Office's public status board showed only what applicants were entitled to see.
+
+Joseph examined the implementation.
+
+“It's inelegant.”
+
+“It works,” Andrew said.
+
+“Those are not mutually exclusive.”
+
+“No,” Kirk said. “They aren't.”
+
+The Office expanded into the adjoining room. Then it acquired a waiting area, a small meeting room, and a second filing cabinet. Someone brought in a plant. God Daddy insisted on a larger chair. The receptionist, who had appeared without anyone remembering hiring her, began answering the telephone with, “Office of Requests. What would you like us to look at?”
+
+Nobody knew who had appointed her. She knew where everything was, which was enough to discourage questions.
+
+One afternoon Joseph found a file on his desk.
+
+It bore his name and the heading: REQUEST FOR EXCLUSIVE ADMINISTRATIVE AUTHORITY.
+
+He opened it. The request was complete, properly dated, and supported by a detailed argument. It also contained a review note from Kirk, a governance objection from Andrew, and a short statement from Tyler explaining that he did not want to spend the rest of his life asking Joseph for permission to use a button.
+
+At the bottom was God Daddy's contribution, written in large letters:
+
+NO.
+
+Joseph read the file twice.
+
+“This is a coordinated attack.”
+
+The receptionist looked up. “It's a response to your request.”
+
+“Who authorised the review?”
+
+“The review panel.”
+
+“Who appointed the review panel?”
+
+“The Office.”
+
+“Who authorised the Office?”
+
+She looked at him. “You helped establish it.”
+
+Joseph closed the file.
+
+He could have appealed. He could have challenged the panel's authority, found a flaw in the procedure, or submitted a revised request with a narrower definition of exclusive. He could already see three possible routes.
+
+Instead, he put the file back on the desk.
+
+“Where is the maintenance schedule?”
+
+The receptionist handed it to him.
+
+He read it, marked two errors, and returned it with the corrections visible. He did not take the schedule away.
+
+That evening the Office held its first general meeting. God Daddy arrived late because he had been speaking to the photographer about the size of the reception portrait. Tyler brought food. Andrew brought the current register. Kirk brought the sealed message, still waiting for the person it was meant for. Joseph brought the corrected maintenance schedule.
+
+The receptionist called the meeting to order.
+
+God Daddy raised his hand. “I have a complaint.”
+
+“You always have a complaint,” Joseph said.
+
+“This one concerns the underrepresentation of my shoulders in the proposed portrait.”
+
+The receptionist wrote it down.
+
+“Is there anything else?”
+
+“Yes. I want the Office to have a proper nameplate.”
+
+Andrew looked around the room. “It has a nameplate.”
+
+“That's a piece of card.”
+
+“It's legible.”
+
+“It's temporary.”
+
+Joseph leaned back. “We could establish a procurement procedure.”
+
+“No,” said Tyler.
+
+Kirk laughed. Andrew closed the register. The receptionist added the nameplate request to the list.
+
+Outside, the building continued its ordinary evening. People went home. Someone was still waiting for a reply. The workshop table remained disputed. The old key had not yet been identified. The squirrel had not been apprehended, and God Daddy's sandwich complaint remained open in a separate file.
+
+The Office had not solved the world. It had made a place where the world's requests could arrive, where decisions had to answer to the people affected by them, and where a refusal could be recorded without pretending the request had never mattered.
+
+The receptionist switched off the lights in the meeting room.
+
+“Tomorrow,” she said, “we'll need another cabinet.”
+
+Joseph glanced toward the corridor. “There is a storage room.”
+
+“It's occupied.”
+
+“By whom?”
+
+The receptionist checked the register.
+
+“The squirrel.”
+
+God Daddy stood up.
+
+“This is an outrage.”
+
+And the Office, which had been open for less than a week, received its first request for an emergency hearing.

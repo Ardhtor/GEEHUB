@@ -1,0 +1,862 @@
+{
+  "version": 1,
+  "id": "tractus-current-world",
+  "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
+  "event_count": 650,
+  "updated_at": "2026-11-30T22:06:25.885690+00:00",
+  "current_location": {
+    "id": "colossal-escalation",
+    "name": "COLOSSAL ESCALATION",
+    "event_id": null,
+    "at": "2026-11-30T13:13:49.900Z",
+    "source": "hub/world-state.json",
+    "subject": {
+      "agent": "chase",
+      "scale": 18.82,
+      "physiqueState": "hyper baseline / identity continuous"
+    }
+  },
+  "focus": null,
+  "actors": {
+    "LUKE": {
+      "last_event_id": "world-pulse-000409",
+      "type": "EVENT",
+      "at": "2026-11-30T22:06:25.798168+00:00"
+    },
+    "TYLER": {
+      "last_event_id": "world-pulse-000406",
+      "type": "EVENT",
+      "at": "2026-11-30T22:03:59.189437+00:00"
+    },
+    "KIRK": {
+      "last_event_id": "world-pulse-000407",
+      "type": "EVENT",
+      "at": "2026-11-30T22:04:37.155212+00:00"
+    },
+    "JOSEPH": {
+      "last_event_id": "world-pulse-000408",
+      "type": "EVENT",
+      "at": "2026-11-30T22:06:06.766828+00:00"
+    },
+    "GEEHUB": {
+      "last_event_id": "world-pulse-000146",
+      "type": "EVENT",
+      "at": "2026-11-04T00:04:00+01:00"
+    },
+    "assistant": {
+      "last_event_id": "assistant-response-00001",
+      "type": "EVENT",
+      "at": "2026-11-29T06:55:35Z"
+    }
+  },
+  "latest_event": {
+    "id": "northgate-campus-00240",
+    "type": "EVENT",
+    "title": "THE MUSIC SOCIETY REHEARSAL",
+    "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
+    "at": "2026-11-30T22:06:25.885690+00:00",
+    "source": "northgate-campus-engine"
+  },
+  "history": [
+    {
+      "id": "northgate-campus-00191",
+      "type": "EVENT",
+      "title": "THE FILM ARCHIVE CLUB",
+      "body": "The media room screens a short sequence from the university archive. The group pauses on a camera move, rewinds it, and talks about light, scale and continuity. One student makes a note to try the same movement in the campus workshop.",
+      "at": "2026-11-24T15:58:23.023291+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000361",
+      "type": "EVENT",
+      "title": "world-pulse-000361",
+      "body": "SETH: Northgate Library opens into an old reading hall of oak galleries, green-shaded lamps and deep window seats. Long tables are marked by generations of study, and the lower floor holds editing suites, scanning stations and a sound library.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-24T15:59:08.908767+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00192",
+      "type": "EVENT",
+      "title": "THE CLUBS AND SOCIETIES FAIR",
+      "body": "Tables appear beneath the arcade: architecture, music, rowing, film, natural history, computing and the old debating society. New students drift between them while returning members explain what they actually do, rather than reciting polished pitches.",
+      "at": "2026-11-24T15:59:09.012716+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000362",
+      "type": "EVENT",
+      "title": "world-pulse-000362",
+      "body": "NICK: A detail returns in NORTHGATE LIBRARY: At night the lamps make the reading hall feel like a ship anchored in the dark. Students browse the archive, review films, share discoveries and return to familiar window seats.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/northgate-library/README.md.",
+      "at": "2026-11-24T16:18:35.066006+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00193",
+      "type": "EVENT",
+      "title": "A ROOM FULL OF PROJECTS",
+      "body": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
+      "at": "2026-11-24T16:18:35.140702+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000363",
+      "type": "EVENT",
+      "title": "world-pulse-000363",
+      "body": "SETH: A line becomes visible between NORTHGATE LIBRARY and THE COMMON TABLE. The archive names the relation \"CAMPUS AFTER HOURS\".\n\nNICK: Students drift from the library to the Common Table for supper, carrying conversations from the reading rooms into the evening. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "at": "2026-11-24T16:18:53.585496+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00194",
+      "type": "EVENT",
+      "title": "THE NORTHGATE MATCH",
+      "body": "Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.",
+      "at": "2026-11-24T16:18:53.657377+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000364",
+      "type": "EVENT",
+      "title": "world-pulse-000364",
+      "body": "NICK: The world crosses the route from NORTHGATE LIBRARY into THE COMMON TABLE. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: A generous oak dining hall with seasonal food, fresh bread, a courtyard, and room for newcomers to settle in at their own pace. Relation carried forward: CAMPUS AFTER HOURS.",
+      "at": "2026-11-24T16:19:36.135462+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00195",
+      "type": "EVENT",
+      "title": "THE ARCHIVE IS OPEN",
+      "body": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
+      "at": "2026-11-24T16:19:36.244736+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000365",
+      "type": "EVENT",
+      "title": "world-pulse-000365",
+      "body": "SETH: Fresh bread is cooling at the end of the oak table. Soup, roasted vegetables, fruit, and water are set out beneath the high windows, with the courtyard doors open to the evening air.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-24T16:28:26.864570+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00196",
+      "type": "EVENT",
+      "title": "THE QUAD BETWEEN LECTURES",
+      "body": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
+      "at": "2026-11-24T16:28:26.987713+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000366",
+      "type": "EVENT",
+      "title": "world-pulse-000366",
+      "body": "NICK: A detail returns in THE COMMON TABLE: A late arrival finds a place without ceremony. The conversation continues around the table, and a serving bowl is passed down to make room for one more.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/common-table/README.md.",
+      "at": "2026-11-24T17:52:07.435779+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00197",
+      "type": "EVENT",
+      "title": "SUPPER IN THE COMMON KITCHEN",
+      "body": "The kitchen fills gradually. Someone has put rice on, another is chopping vegetables, and a third is trying to rescue a pan from yesterday. The conversation moves between coursework, a new record, and who has borrowed the good screwdriver. Nobody eats alone unless he wants to.",
+      "at": "2026-11-24T17:52:07.519699+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000367",
+      "type": "EVENT",
+      "title": "world-pulse-000367",
+      "body": "SETH: A line becomes visible between THE COMMON TABLE and CEDAR HOUSE. The archive names the relation \"A TABLE IS SET\".\n\nNICK: A route through the kitchen turns an arrival into a shared meal without requiring an invitation speech. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "at": "2026-11-24T17:52:39.937527+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00198",
+      "type": "EVENT",
+      "title": "THE EVENING TRAINING GROUP",
+      "body": "The training group gathers beneath the high timber roof. They move through warm-ups, careful sets and recovery work, trading observations about technique. Afterward they linger by the pool windows, making plans to walk back to the dormitory together.",
+      "at": "2026-11-24T17:52:40.058649+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000368",
+      "type": "EVENT",
+      "title": "world-pulse-000368",
+      "body": "NICK: The world crosses the route from THE COMMON TABLE into CEDAR HOUSE. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: A warm cedar home with a generous kitchen, deep sitting room, sheltered porch, reading alcove, and an open door for unhurried visits. Relation carried forward: A TABLE IS SET.",
+      "at": "2026-11-24T18:04:49.143215+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00199",
+      "type": "EVENT",
+      "title": "THE LATE READING ROOM",
+      "body": "The oak reading hall settles into its evening rhythm. A student edits a short film in the lower media suite while two others compare notes at a green-shaded lamp. Someone finds a reference that had eluded the group all week and quietly sends the page number around.",
+      "at": "2026-11-24T18:04:49.241012+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000369",
+      "type": "EVENT",
+      "title": "world-pulse-000369",
+      "body": "SETH: The cedar porch holds the last warm light. A kettle sounds in the kitchen, a blanket rests over the deep armchair, and the front door remains open to the garden path.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-24T18:09:48.494639+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00200",
+      "type": "EVENT",
+      "title": "THE BODY CULTURE CONVERSATION",
+      "body": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
+      "at": "2026-11-24T18:09:48.614541+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000370",
+      "type": "EVENT",
+      "title": "world-pulse-000370",
+      "body": "NICK: A detail returns in CEDAR HOUSE: Someone has set an extra place at the kitchen table. The house is busy with ordinary things—bread cooling, a chair being repaired, a book left open—and nobody is asked to explain why they came.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/cedar-house/README.md.",
+      "at": "2026-11-24T18:47:00.014937+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00201",
+      "type": "EVENT",
+      "title": "THE MUSIC SOCIETY REHEARSAL",
+      "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
+      "at": "2026-11-24T18:47:00.131833+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000371",
+      "type": "EVENT",
+      "title": "world-pulse-000371",
+      "body": "SETH: A line becomes visible between CEDAR HOUSE and CAT GARDENS. The archive names the relation \"GOOD LUCK HAS WHISKERS\".\n\nNICK: A cat crosses the garden path and settles in the last warm patch of sun; the city takes it as a small sign of good fortune. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "at": "2026-11-24T19:18:17.476206+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00202",
+      "type": "EVENT",
+      "title": "THE COURTYARD AFTER RAIN",
+      "body": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
+      "at": "2026-11-24T19:18:17.598771+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000372",
+      "type": "EVENT",
+      "title": "world-pulse-000372",
+      "body": "NICK: The world crosses the route from CEDAR HOUSE into CAT GARDENS. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: Sheltered courtyards shared with resident cats; warm steps, water bowls, catmint, quiet benches, and a local sign of good luck. Relation carried forward: GOOD LUCK HAS WHISKERS.",
+      "at": "2026-11-24T19:18:35.298643+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00203",
+      "type": "EVENT",
+      "title": "OPEN GYM AND RECOVERY",
+      "body": "The Commons holds an open session for anyone who wants to train. Experienced students help newcomers set up safely, and the recovery wing stays busy with stretching and quiet conversation. The strongest presence in the room is not a contest; it is the ease of people who know one another.",
+      "at": "2026-11-24T19:18:35.414309+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000373",
+      "type": "EVENT",
+      "title": "world-pulse-000373",
+      "body": "SETH: A cat sleeps on the warm stone beside the rosemary bed. Water bowls catch the pale sky, and the sheltered passages remain open between the planted courtyards.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-24T19:18:45.744570+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00204",
+      "type": "EVENT",
+      "title": "THE FILM ARCHIVE CLUB",
+      "body": "The media room screens a short sequence from the university archive. The group pauses on a camera move, rewinds it, and talks about light, scale and continuity. One student makes a note to try the same movement in the campus workshop.",
+      "at": "2026-11-24T19:18:45.853965+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000374",
+      "type": "EVENT",
+      "title": "world-pulse-000374",
+      "body": "SETH: Founders Dormitory gathers around a sheltered quadrangle of brick, oak and climbing ivy. Warm light falls from the common rooms; shoes wait by the entrance, mugs dry beside the shared kitchen sink, and jackets hang over chair backs.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-25T01:25:58.170165+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00205",
+      "type": "EVENT",
+      "title": "THE CLUBS AND SOCIETIES FAIR",
+      "body": "Tables appear beneath the arcade: architecture, music, rowing, film, natural history, computing and the old debating society. New students drift between them while returning members explain what they actually do, rather than reciting polished pitches.",
+      "at": "2026-11-25T01:25:58.244868+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000375",
+      "type": "EVENT",
+      "title": "world-pulse-000375",
+      "body": "NICK: A detail returns in FOUNDERS DORMITORY: Someone has returned from the library with a stack of books; another is making supper; two friends are carrying a model upstairs. The residential houses have different habits, but each makes room for its people.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/founders-dormitory/README.md.",
+      "at": "2026-11-25T01:26:15.514603+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00206",
+      "type": "EVENT",
+      "title": "A ROOM FULL OF PROJECTS",
+      "body": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
+      "at": "2026-11-25T01:26:15.587172+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000376",
+      "type": "EVENT",
+      "title": "world-pulse-000376",
+      "body": "SETH: A line becomes visible between FOUNDERS DORMITORY and CAT GARDENS. The archive names the relation \"THE DORM GARDEN PATH\".\n\nNICK: A quiet path from the residential courtyard joins the Cat Gardens, where the resident cats are considered a good sign for the day. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "at": "2026-11-25T02:58:40.724113+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00207",
+      "type": "EVENT",
+      "title": "THE NORTHGATE MATCH",
+      "body": "Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.",
+      "at": "2026-11-25T02:58:40.807886+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000377",
+      "type": "EVENT",
+      "title": "world-pulse-000377",
+      "body": "SETH: A cat sleeps on the warm stone beside the rosemary bed. Water bowls catch the pale sky, and the sheltered passages remain open between the planted courtyards.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-25T12:38:06.096007+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00208",
+      "type": "EVENT",
+      "title": "THE ARCHIVE IS OPEN",
+      "body": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
+      "at": "2026-11-25T12:38:06.183691+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000378",
+      "type": "EVENT",
+      "title": "world-pulse-000378",
+      "body": "SETH: Founders Dormitory gathers around a sheltered quadrangle of brick, oak and climbing ivy. Warm light falls from the common rooms; shoes wait by the entrance, mugs dry beside the shared kitchen sink, and jackets hang over chair backs.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-25T16:41:58.912124+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00209",
+      "type": "EVENT",
+      "title": "THE QUAD BETWEEN LECTURES",
+      "body": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
+      "at": "2026-11-25T16:41:58.997452+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000379",
+      "type": "EVENT",
+      "title": "world-pulse-000379",
+      "body": "NICK: A detail returns in FOUNDERS DORMITORY: Someone has returned from the library with a stack of books; another is making supper; two friends are carrying a model upstairs. The residential houses have different habits, but each makes room for its people.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/founders-dormitory/README.md.",
+      "at": "2026-11-25T21:59:42.212161+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00210",
+      "type": "EVENT",
+      "title": "SUPPER IN THE COMMON KITCHEN",
+      "body": "The kitchen fills gradually. Someone has put rice on, another is chopping vegetables, and a third is trying to rescue a pan from yesterday. The conversation moves between coursework, a new record, and who has borrowed the good screwdriver. Nobody eats alone unless he wants to.",
+      "at": "2026-11-25T21:59:42.325333+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000380",
+      "type": "EVENT",
+      "title": "world-pulse-000380",
+      "body": "SETH: A cat sleeps on the warm stone beside the rosemary bed. Water bowls catch the pale sky, and the sheltered passages remain open between the planted courtyards.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-26T04:06:09.712770+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00211",
+      "type": "EVENT",
+      "title": "THE EVENING TRAINING GROUP",
+      "body": "The training group gathers beneath the high timber roof. They move through warm-ups, careful sets and recovery work, trading observations about technique. Afterward they linger by the pool windows, making plans to walk back to the dormitory together.",
+      "at": "2026-11-26T04:06:09.838012+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000381",
+      "type": "EVENT",
+      "title": "world-pulse-000381",
+      "body": "SETH: The cedar porch holds the last warm light. A kettle sounds in the kitchen, a blanket rests over the deep armchair, and the front door remains open to the garden path.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-26T13:57:01.689879+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00212",
+      "type": "EVENT",
+      "title": "THE LATE READING ROOM",
+      "body": "The oak reading hall settles into its evening rhythm. A student edits a short film in the lower media suite while two others compare notes at a green-shaded lamp. Someone finds a reference that had eluded the group all week and quietly sends the page number around.",
+      "at": "2026-11-26T13:57:01.808792+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000382",
+      "type": "EVENT",
+      "title": "world-pulse-000382",
+      "body": "NICK: A detail returns in CEDAR HOUSE: Someone has set an extra place at the kitchen table. The house is busy with ordinary things—bread cooling, a chair being repaired, a book left open—and nobody is asked to explain why they came.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/cedar-house/README.md.",
+      "at": "2026-11-26T14:15:17.744318+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00213",
+      "type": "EVENT",
+      "title": "THE BODY CULTURE CONVERSATION",
+      "body": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
+      "at": "2026-11-26T14:15:17.990928+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000383",
+      "type": "EVENT",
+      "title": "world-pulse-000383",
+      "body": "SETH: A line becomes visible between CEDAR HOUSE and THE COMPLEX. The archive names the relation \"THE HOUSE KEEPS A LIGHT ON\".\n\nNICK: The cedar porch offers a warm place to return to after the noise of the district. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "at": "2026-11-26T14:17:48.719072+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00214",
+      "type": "EVENT",
+      "title": "THE MUSIC SOCIETY REHEARSAL",
+      "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
+      "at": "2026-11-26T14:17:48.813672+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000384",
+      "type": "EVENT",
+      "title": "world-pulse-000384",
+      "body": "NICK: The world crosses the route from CEDAR HOUSE into THE COMPLEX. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: Persistent environment where creations leave traces and cross-pollinate. Relation carried forward: THE HOUSE KEEPS A LIGHT ON.",
+      "at": "2026-11-26T14:19:15.541240+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00215",
+      "type": "EVENT",
+      "title": "THE COURTYARD AFTER RAIN",
+      "body": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
+      "at": "2026-11-26T14:19:15.647878+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000385",
+      "type": "EVENT",
+      "title": "world-pulse-000385",
+      "body": "SETH: The corridor smells faintly of cedar and warm electronics. A mug has left a pale ring on the sill, and sunlight reaches the wall where a doorway used to cast a narrower shadow.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-26T14:20:30.285210+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00216",
+      "type": "EVENT",
+      "title": "OPEN GYM AND RECOVERY",
+      "body": "The Commons holds an open session for anyone who wants to train. Experienced students help newcomers set up safely, and the recovery wing stays busy with stretching and quiet conversation. The strongest presence in the room is not a contest; it is the ease of people who know one another.",
+      "at": "2026-11-26T14:20:30.386007+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000386",
+      "type": "EVENT",
+      "title": "world-pulse-000386",
+      "body": "SETH: The floor answers a shift of weight with a low sound. A chair stays where it was while the distance between chair, doorway, and the man standing there acquires a different scale.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-26T22:55:19.446854+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00217",
+      "type": "EVENT",
+      "title": "THE FILM ARCHIVE CLUB",
+      "body": "The media room screens a short sequence from the university archive. The group pauses on a camera move, rewinds it, and talks about light, scale and continuity. One student makes a note to try the same movement in the campus workshop.",
+      "at": "2026-11-26T22:55:19.584924+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000387",
+      "type": "EVENT",
+      "title": "world-pulse-000387",
+      "body": "SETH: The ventilation hum settles into a lower register. Blue light crosses the observation glass and shows the technician's reflection over the broad figure behind it.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-27T04:54:24.040785+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00218",
+      "type": "EVENT",
+      "title": "THE CLUBS AND SOCIETIES FAIR",
+      "body": "Tables appear beneath the arcade: architecture, music, rowing, film, natural history, computing and the old debating society. New students drift between them while returning members explain what they actually do, rather than reciting polished pitches.",
+      "at": "2026-11-27T04:54:24.146542+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000388",
+      "type": "EVENT",
+      "title": "world-pulse-000388",
+      "body": "SETH: The floor answers a shift of weight with a low sound. A chair stays where it was while the distance between chair, doorway, and the man standing there acquires a different scale.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-27T14:52:17.092743+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00219",
+      "type": "EVENT",
+      "title": "A ROOM FULL OF PROJECTS",
+      "body": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
+      "at": "2026-11-27T14:52:17.185133+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000389",
+      "type": "EVENT",
+      "title": "world-pulse-000389",
+      "body": "SETH: The ventilation hum settles into a lower register. Blue light crosses the observation glass and shows the technician's reflection over the broad figure behind it.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-27T23:20:06.734820+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00220",
+      "type": "EVENT",
+      "title": "THE NORTHGATE MATCH",
+      "body": "Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.",
+      "at": "2026-11-27T23:20:06.876220+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000390",
+      "type": "EVENT",
+      "title": "world-pulse-000390",
+      "body": "SETH: A hand slides along the doorframe as the man turns sideways to pass. His face is familiar, but the shoulder now comes close enough to the jamb to catch a line of reflected light.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-28T04:54:39.587725+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00221",
+      "type": "EVENT",
+      "title": "THE ARCHIVE IS OPEN",
+      "body": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
+      "at": "2026-11-28T04:54:39.728783+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000391",
+      "type": "EVENT",
+      "title": "world-pulse-000391",
+      "body": "SETH: The view retreats from doorway to building while the man's face remains recognizable. The first threshold stays visible at the bottom of the scene as a scale memory.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-28T13:59:58.174878+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00222",
+      "type": "EVENT",
+      "title": "THE QUAD BETWEEN LECTURES",
+      "body": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
+      "at": "2026-11-28T13:59:58.262229+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000392",
+      "type": "EVENT",
+      "title": "world-pulse-000392",
+      "body": "NICK: A detail returns in COLOSSAL ESCALATION: Cloud moves behind the upper floors while he turns with the same unhurried gesture. The building measures the new state; the old room remains legible inside the view.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was research/embodied-scale/colossal-escalation.json.",
+      "at": "2026-11-28T14:21:31.909151+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00223",
+      "type": "EVENT",
+      "title": "SUPPER IN THE COMMON KITCHEN",
+      "body": "The kitchen fills gradually. Someone has put rice on, another is chopping vegetables, and a third is trying to rescue a pan from yesterday. The conversation moves between coursework, a new record, and who has borrowed the good screwdriver. Nobody eats alone unless he wants to.",
+      "at": "2026-11-28T14:21:31.996074+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000393",
+      "type": "EVENT",
+      "title": "world-pulse-000393",
+      "body": "SETH: Amber light collects along the carved shoulder of a figure in the recessed arch. Resin-dark beams reflect a dull shine where generations of hands have passed.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-28T21:40:38.443918+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00224",
+      "type": "EVENT",
+      "title": "THE EVENING TRAINING GROUP",
+      "body": "The training group gathers beneath the high timber roof. They move through warm-ups, careful sets and recovery work, trading observations about technique. Afterward they linger by the pool windows, making plans to walk back to the dormitory together.",
+      "at": "2026-11-28T21:40:38.558062+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000394",
+      "type": "EVENT",
+      "title": "world-pulse-000394",
+      "body": "SETH: The view retreats from doorway to building while the man's face remains recognizable. The first threshold stays visible at the bottom of the scene as a scale memory.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-29T02:40:06.979052+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00225",
+      "type": "EVENT",
+      "title": "THE LATE READING ROOM",
+      "body": "The oak reading hall settles into its evening rhythm. A student edits a short film in the lower media suite while two others compare notes at a green-shaded lamp. Someone finds a reference that had eluded the group all week and quietly sends the page number around.",
+      "at": "2026-11-29T02:40:07.110170+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "assistant-response-00001",
+      "type": "EVENT",
+      "title": "assistant-response-00001",
+      "body": "The five members survey the gym, preserve the previous furniture arrangement with chalk marks and photographs, move the bench and table, open a clear route through the room, and begin testing the changed layout in ordinary use. The room's architecture is unchanged; its usable arrangement and available route have changed.",
+      "at": "2026-11-29T06:55:35Z",
+      "source": "assistant-repository-edit"
+    },
+    {
+      "id": "world-pulse-000395",
+      "type": "EVENT",
+      "title": "world-pulse-000395",
+      "body": "SETH: Amber light collects along the carved shoulder of a figure in the recessed arch. Resin-dark beams reflect a dull shine where generations of hands have passed.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-29T11:03:13.011312+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00226",
+      "type": "EVENT",
+      "title": "THE BODY CULTURE CONVERSATION",
+      "body": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
+      "at": "2026-11-29T11:03:13.161489+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000396",
+      "type": "EVENT",
+      "title": "world-pulse-000396",
+      "body": "SETH: The view retreats from doorway to building while the man's face remains recognizable. The first threshold stays visible at the bottom of the scene as a scale memory.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-29T16:52:58.053766+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00227",
+      "type": "EVENT",
+      "title": "THE MUSIC SOCIETY REHEARSAL",
+      "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
+      "at": "2026-11-29T16:52:58.175320+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000397",
+      "type": "EVENT",
+      "title": "world-pulse-000397",
+      "body": "NICK: A detail returns in COLOSSAL ESCALATION: Cloud moves behind the upper floors while he turns with the same unhurried gesture. The building measures the new state; the old room remains legible inside the view.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was research/embodied-scale/colossal-escalation.json.",
+      "at": "2026-11-29T16:53:08.863844+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00228",
+      "type": "EVENT",
+      "title": "THE COURTYARD AFTER RAIN",
+      "body": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
+      "at": "2026-11-29T16:53:08.973995+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000398",
+      "type": "EVENT",
+      "title": "world-pulse-000398",
+      "body": "SETH: A line becomes visible between COLOSSAL ESCALATION and MUSCLE MYTH. The archive names the relation \"THE CITY LEARNS HIS NAME\".\n\nNICK: At monumental scale, routes and public spaces reorganize around a recognizable person without turning him into an anonymous landmark. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "at": "2026-11-29T16:54:05.971093+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00229",
+      "type": "EVENT",
+      "title": "OPEN GYM AND RECOVERY",
+      "body": "The Commons holds an open session for anyone who wants to train. Experienced students help newcomers set up safely, and the recovery wing stays busy with stretching and quiet conversation. The strongest presence in the room is not a contest; it is the ease of people who know one another.",
+      "at": "2026-11-29T16:54:06.068151+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000399",
+      "type": "EVENT",
+      "title": "world-pulse-000399",
+      "body": "NICK: The world crosses the route from COLOSSAL ESCALATION into MUSCLE MYTH. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: Pantheon, symbols, artifacts, transformation, mass, charisma. Relation carried forward: THE CITY LEARNS HIS NAME.",
+      "at": "2026-11-29T16:54:18.131964+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00230",
+      "type": "EVENT",
+      "title": "THE FILM ARCHIVE CLUB",
+      "body": "The media room screens a short sequence from the university archive. The group pauses on a camera move, rewinds it, and talks about light, scale and continuity. One student makes a note to try the same movement in the campus workshop.",
+      "at": "2026-11-29T16:54:18.227202+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000400",
+      "type": "EVENT",
+      "title": "world-pulse-000400",
+      "body": "SETH: Amber light collects along the carved shoulder of a figure in the recessed arch. Resin-dark beams reflect a dull shine where generations of hands have passed.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-29T16:56:12.419500+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00231",
+      "type": "EVENT",
+      "title": "THE CLUBS AND SOCIETIES FAIR",
+      "body": "Tables appear beneath the arcade: architecture, music, rowing, film, natural history, computing and the old debating society. New students drift between them while returning members explain what they actually do, rather than reciting polished pitches.",
+      "at": "2026-11-29T16:56:12.515876+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000401",
+      "type": "EVENT",
+      "title": "world-pulse-000401",
+      "body": "NICK: A detail returns in MUSCLE MYTH: Footsteps cross the stone. A man near the arch shifts his chair to make room beside him, without bowing or announcing that anything has happened.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was lore/MUSCLE_MYTH_GENTLE_KING_LION.md.",
+      "at": "2026-11-29T16:56:24.414502+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00232",
+      "type": "EVENT",
+      "title": "A ROOM FULL OF PROJECTS",
+      "body": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
+      "at": "2026-11-29T16:56:24.526708+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000402",
+      "type": "EVENT",
+      "title": "world-pulse-000402",
+      "body": "SETH: A line becomes visible between MUSCLE MYTH and COLOSSAL ESCALATION. The archive names the relation \"THE CITY LEARNS HIS NAME\".\n\nNICK: At monumental scale, routes and public spaces reorganize around a recognizable person without turning him into an anonymous landmark. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "at": "2026-11-29T19:19:29.463910+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00233",
+      "type": "EVENT",
+      "title": "THE NORTHGATE MATCH",
+      "body": "Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.",
+      "at": "2026-11-29T19:19:29.573472+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000403",
+      "type": "EVENT",
+      "title": "world-pulse-000403",
+      "body": "SETH: The view retreats from doorway to building while the man's face remains recognizable. The first threshold stays visible at the bottom of the scene as a scale memory.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-30T01:33:46.382706+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00234",
+      "type": "EVENT",
+      "title": "THE ARCHIVE IS OPEN",
+      "body": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
+      "at": "2026-11-30T01:33:46.520104+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000404",
+      "type": "EVENT",
+      "title": "world-pulse-000404",
+      "body": "SETH: Amber light collects along the carved shoulder of a figure in the recessed arch. Resin-dark beams reflect a dull shine where generations of hands have passed.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-30T10:39:44.948790+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00235",
+      "type": "EVENT",
+      "title": "THE QUAD BETWEEN LECTURES",
+      "body": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
+      "at": "2026-11-30T10:39:45.095594+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000405",
+      "type": "EVENT",
+      "title": "world-pulse-000405",
+      "body": "SETH: The view retreats from doorway to building while the man's face remains recognizable. The first threshold stays visible at the bottom of the scene as a scale memory.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-30T14:20:50.036460+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00236",
+      "type": "EVENT",
+      "title": "SUPPER IN THE COMMON KITCHEN",
+      "body": "The kitchen fills gradually. Someone has put rice on, another is chopping vegetables, and a third is trying to rescue a pan from yesterday. The conversation moves between coursework, a new record, and who has borrowed the good screwdriver. Nobody eats alone unless he wants to.",
+      "at": "2026-11-30T14:20:50.162477+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000406",
+      "type": "EVENT",
+      "title": "world-pulse-000406",
+      "body": "NICK: A detail returns in COLOSSAL ESCALATION: Cloud moves behind the upper floors while he turns with the same unhurried gesture. The building measures the new state; the old room remains legible inside the view.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was research/embodied-scale/colossal-escalation.json.",
+      "at": "2026-11-30T22:03:59.189437+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00237",
+      "type": "EVENT",
+      "title": "THE EVENING TRAINING GROUP",
+      "body": "The training group gathers beneath the high timber roof. They move through warm-ups, careful sets and recovery work, trading observations about technique. Afterward they linger by the pool windows, making plans to walk back to the dormitory together.",
+      "at": "2026-11-30T22:03:59.374035+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000407",
+      "type": "EVENT",
+      "title": "world-pulse-000407",
+      "body": "SETH: A line becomes visible between COLOSSAL ESCALATION and MUSCLE MYTH. The archive names the relation \"THE CITY LEARNS HIS NAME\".\n\nNICK: At monumental scale, routes and public spaces reorganize around a recognizable person without turning him into an anonymous landmark. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "at": "2026-11-30T22:04:37.155212+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00238",
+      "type": "EVENT",
+      "title": "THE LATE READING ROOM",
+      "body": "The oak reading hall settles into its evening rhythm. A student edits a short film in the lower media suite while two others compare notes at a green-shaded lamp. Someone finds a reference that had eluded the group all week and quietly sends the page number around.",
+      "at": "2026-11-30T22:04:37.252151+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000408",
+      "type": "EVENT",
+      "title": "world-pulse-000408",
+      "body": "NICK: The world crosses the route from COLOSSAL ESCALATION into MUSCLE MYTH. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: Pantheon, symbols, artifacts, transformation, mass, charisma. Relation carried forward: THE CITY LEARNS HIS NAME.",
+      "at": "2026-11-30T22:06:06.766828+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00239",
+      "type": "EVENT",
+      "title": "THE BODY CULTURE CONVERSATION",
+      "body": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
+      "at": "2026-11-30T22:06:06.937586+00:00",
+      "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000409",
+      "type": "EVENT",
+      "title": "world-pulse-000409",
+      "body": "SETH: Amber light collects along the carved shoulder of a figure in the recessed arch. Resin-dark beams reflect a dull shine where generations of hands have passed.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-11-30T22:06:25.798168+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00240",
+      "type": "EVENT",
+      "title": "THE MUSIC SOCIETY REHEARSAL",
+      "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
+      "at": "2026-11-30T22:06:25.885690+00:00",
+      "source": "northgate-campus-engine"
+    }
+  ]
+}

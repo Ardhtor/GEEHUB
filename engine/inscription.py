@@ -133,6 +133,21 @@ def _update_current_world(
         "history": [],
     }
     try:
+        world_state = _read_json(ROOT / "hub" / "world-state.json", {})
+        encounter = world_state.get("activeEncounter") or {}
+        region_id = encounter.get("regionId")
+        if isinstance(region_id, str) and region_id:
+            fallback["current_location"] = {
+                "id": region_id,
+                "name": encounter.get("regionName") or region_id,
+                "event_id": None,
+                "at": world_state.get("snapshot"),
+                "source": "hub/world-state.json",
+                "subject": encounter.get("subject"),
+            }
+    except (OSError, json.JSONDecodeError, AttributeError):
+        pass
+    try:
         state = _read_json(CURRENT_WORLD, fallback)
     except (OSError, json.JSONDecodeError):
         state = fallback
@@ -183,6 +198,7 @@ def _update_current_world(
                 "name": item.get("region_name") or item.get("location_name") or location_id,
                 "event_id": event_id,
                 "at": occurred_at,
+                "source": "engine/activity.jsonl",
             }
 
         if event_type in {"OBSERVE", "SELECT", "USER_FOCUS", "USER_ACTION"}:

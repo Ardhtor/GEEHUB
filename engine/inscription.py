@@ -147,11 +147,13 @@ def _update_current_world(
             }
     except (OSError, json.JSONDecodeError, AttributeError):
         pass
+    damaged = False
     try:
         state = _read_json(CURRENT_WORLD, fallback)
     except (OSError, json.JSONDecodeError):
         state = fallback
-    rebuild = not CURRENT_WORLD.exists() or not isinstance(state, dict) or state.get("id") != "tractus-current-world"
+        damaged = True
+    rebuild = damaged or not CURRENT_WORLD.exists() or not isinstance(state, dict) or state.get("id") != "tractus-current-world"
     if rebuild:
         state = fallback
         events = list(prior_records)

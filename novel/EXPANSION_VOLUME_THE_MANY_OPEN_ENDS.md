@@ -3019,3 +3019,193 @@ At the door, he stopped and looked back at the frame. It stood quietly beneath t
 He took one last photograph.
 
 Not because the work was done, but because this was what it looked like when they had learned something. The image went into the project record with the measurements, the test conditions, and the next question. Their morning had happened. The work had changed. Someone coming after them would be able to tell.
+
+## LVII. The Things That Came Back
+
+The first report arrived from the Convent before breakfast.
+
+Dan had sent a photograph of the open drain, the removed plate, and the pale line that continued beneath the stone. The water was running freely now. The keeper had asked for another inspection after the next heavy rain, and Dan had agreed to return. He had also recorded the screw positions and kept the small piece of mortar that came out with the leaf.
+
+The director read the report twice.
+
+“That's good work,” he said.
+
+Dan, on the call, shook his head. “It's unfinished work. We know the channel is clear. We don't know what the rain will do to it.”
+
+“Then that's what the report should say.”
+
+“It does.”
+
+“Good.”
+
+A second message came from Bluewater Quay. The foreman had met the storehouse keeper's son and seen the photograph and letter. He had not brought the originals back. The son wanted to look for the chair before deciding what should happen to it.
+
+“Did you tell him we wanted it?” the director asked.
+
+“No.”
+
+“Did you tell him we owned it?”
+
+“No.”
+
+“Good.”
+
+The foreman looked tired. Behind him, the quay was waking: a cart moving over the stones, ropes being carried toward the water, two men arguing over a crate that had been left in the wrong place.
+
+“He asked me to come because I knew his father,” the foreman said. “I went as a person, not as the Archive.”
+
+The director nodded. “Keep it that way.”
+
+When the call ended, the report remained on the screen. The photograph showed the chair upside down, its legs wrapped for transport. The man carrying it had turned his face away. The letter said to keep the holes and not screw the brace down again. None of that established that the chair in the Archive was the same one. It established that someone had once repaired a chair for a man who could no longer manage the stairs.
+
+The director added a note: *Ownership unresolved. Family search ongoing. No transfer requested.*
+
+He did not add a deadline.
+
+By midmorning, the reports had begun to overlap in the ordinary way. The Convent keeper wanted the drain inspected after rain. The quay foreman wanted to know whether the Archive could help identify the chair's maker. The Hrothgar bridge crew had sent a note about a loose board. Northgate had asked whether the courtyard bench could be moved six inches to clear the cart route.
+
+The director read them aloud to the men gathered in the small room.
+
+Tyler leaned back. “We've become a complaints department.”
+
+“People are telling us what happened after we left,” Kirk said.
+
+“That's worse. They have evidence.”
+
+Andrew took the list. “The bench is easy. The bridge needs an inspection. The drain needs weather. The chair needs patience.”
+
+Joey pointed at the chair entry. “And the family gets to decide.”
+
+“Yes,” the director said.
+
+“Even if it's the Archive's chair?”
+
+“Especially then. We don't know that it is.”
+
+Tyler looked at the photographs. “We should go to the quay.”
+
+“You want to see the chair,” Andrew said.
+
+“I want to see the quay.”
+
+“You want to see the chair at the quay.”
+
+“I can have several interests.”
+
+Kirk had already opened the map. “If we go, we can take the north path and look at the bridge on the way back. But we should not turn the visit into an inspection unless the crew asks us.”
+
+Andrew nodded. “And someone should call Northgate about the bench before we move it.”
+
+Joey stood. “I'll do that.”
+
+Tyler looked at him. “You're volunteering for a phone call?”
+
+“I'm growing.”
+
+“Careful. You'll become reliable.”
+
+Joey picked up the receiver and called Northgate. He asked where the cart was catching, listened to the groundskeeper explain the turn, and wrote down the measurements. The bench could be moved, but only after the paving crew marked the new position. He repeated the instruction back to make sure he had it right.
+
+When he put the receiver down, Tyler gave him a solemn nod.
+
+“Professional.”
+
+“Thank you.”
+
+“Almost convincing.”
+
+Joey threw a folded note at him.
+
+The director watched them, then looked again at the reports. Each place had its own people, its own work, and its own reason for contacting the Archive. The men could help, but they could not turn every request into an occasion to take charge. Sometimes the useful thing was to return. Sometimes it was to wait. Sometimes it was to leave a family with the decision.
+
+“Let's split the work,” he said. “Andrew and Kirk, take the bridge route. Joey, keep the Northgate conversation open. Tyler, come with me to the quay. Dan can arrange the Convent inspection after the rain.”
+
+Tyler rose at once. “I knew there was a reason to complain.”
+
+“You haven't complained yet.”
+
+“I was saving it.”
+
+They left in different directions. No one waited for the others to finish before beginning. Andrew and Kirk checked the bridge schedule. Joey called the groundskeeper back with the proposed bench position. Dan put the next inspection in his own calendar. The director and Tyler took the road toward Bluewater Quay.
+
+At the first bend, Tyler asked, “Do you think it's the same chair?”
+
+“I don't know.”
+
+“You've seen it.”
+
+“I've seen a chair.”
+
+“That's not very helpful.”
+
+“It's honest.”
+
+Tyler walked a few paces in silence. “I hope it is.”
+
+“Why?”
+
+“Because somebody cared enough to repair it. I'd like that to be the same object we kept.”
+
+The director glanced at him. “And if it isn't?”
+
+“Then somebody cared enough to repair another chair.”
+
+They continued toward the water.
+
+At the quay, the foreman was waiting beside the storehouse. He greeted them, then led them through the side entrance. The keeper's son had not arrived yet. The photograph and letter remained with him.
+
+Tyler looked at the empty space where the chair had been stored.
+
+“So we wait?”
+
+“We wait,” the director said.
+
+Tyler found a crate and sat on it. “I can do that.”
+
+The director looked at him.
+
+“For a while,” Tyler added.
+
+The foreman laughed. They talked about the tide, the repaired loading ramp, and a shipment that had arrived with the wrong labels. The chair did not come up again until the son arrived. He had brought no chair, only a small envelope with two more photographs inside.
+
+He laid them on the table.
+
+In one, the old man sat beside a window with a blanket over his knees. In the other, the chair stood against a wall. It had broad arms and a repaired brace beneath the seat. The photograph was too soft to show the join clearly.
+
+“That's all I found,” the son said. “I don't know if it belongs here. I just wanted you to see.”
+
+The director moved the photographs into the light. Tyler stood behind him, hands resting on the back of the empty chair beside the table.
+
+“We'll make copies,” the director said. “You keep the originals.”
+
+The son nodded.
+
+“And we'll tell you what we can establish. We won't decide for you what should happen to the chair.”
+
+The son looked relieved. “Thank you.”
+
+On the way back, Tyler was quieter. He carried the copy envelope under his arm, careful not to bend it.
+
+“You wanted the chair to be the same one,” the director said.
+
+“I still do.”
+
+“But?”
+
+“But the photographs are enough for today.”
+
+The road rose from the quay. Beyond the roofs, the water shifted with the tide. Somewhere behind them, a family was looking through a house full of things. At the Convent, a drain would meet its next rain. At Northgate, a bench would be moved by six inches. On the bridge, a loose board would be inspected.
+
+The Archive had not solved any of these places. It had gone out, listened, and brought back what people were willing to share.
+
+Tyler adjusted the envelope beneath his arm.
+
+“Next time,” he said, “we should bring lunch.”
+
+“We can do that.”
+
+“And perhaps a chair.”
+
+“We don't know which chair.”
+
+Tyler smiled. “Then we'll bring an empty one.”

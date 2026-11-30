@@ -24129,6 +24129,96 @@
       "canon": "unclassified",
       "dreamable": true,
       "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "activity-world-pulse-000410",
+      "created_at": "2026-11-30T22:08:00.688281+00:00",
+      "source": "tractus-world-engine",
+      "kind": "activity-event",
+      "title": "MUSCLE MYTH",
+      "content": "NICK: A detail returns in MUSCLE MYTH: Footsteps cross the stone. A man near the arch shifts his chair to make room beside him, without bowing or announcing that anything has happened.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was lore/MUSCLE_MYTH_GENTLE_KING_LION.md.",
+      "lineage": {
+        "event_id": "world-pulse-000410",
+        "event": {
+          "id": "world-pulse-000410",
+          "pulse": 410,
+          "time": "2026-11-30T22:08:00.688281+00:00",
+          "actor": "TYLER",
+          "world": "MUSCLE MYTH",
+          "region_id": "muscle-myth",
+          "previous_region_id": "muscle-myth",
+          "phase": "MEMORY",
+          "source": "lore/MUSCLE_MYTH_GENTLE_KING_LION.md",
+          "desire_state": "recognition",
+          "action": "NICK: A detail returns in MUSCLE MYTH: Footsteps cross the stone. A man near the arch shifts his chair to make room beside him, without bowing or announcing that anything has happened.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was lore/MUSCLE_MYTH_GENTLE_KING_LION.md.",
+          "narrative_rule": "comparison can become differentiation",
+          "relation": null,
+          "next_region": null,
+          "pressure": 0.94,
+          "memory": 1.0,
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-11-30T22:08:00.688281+00:00",
+          "inscription": "same-event",
+          "inscription_source": "tractus-world-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "world-production-000410",
+      "created_at": "2026-11-30T22:08:00.688281+00:00",
+      "source": "GEEHUB autonomous world engine",
+      "kind": "world-production",
+      "title": "MEMORY / MUSCLE MYTH / lore/MUSCLE_MYTH_GENTLE_KING_LION.md",
+      "content": "NICK: A detail returns in MUSCLE MYTH: Footsteps cross the stone. A man near the arch shifts his chair to make room beside him, without bowing or announcing that anything has happened.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was lore/MUSCLE_MYTH_GENTLE_KING_LION.md.",
+      "production_note": "The world resolved its memory rule and retained the earlier state.",
+      "lineage": {
+        "pulse": 410,
+        "actor": "TYLER",
+        "world": "MUSCLE MYTH",
+        "region_id": "muscle-myth",
+        "source": "lore/MUSCLE_MYTH_GENTLE_KING_LION.md",
+        "phase": "MEMORY",
+        "relation": null
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue the retained world state"
+    },
+    {
+      "id": "activity-northgate-campus-00241",
+      "created_at": "2026-11-30T22:08:00.853141+00:00",
+      "source": "northgate-campus-engine",
+      "kind": "activity-event",
+      "title": "THE COURTYARD AFTER RAIN",
+      "content": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
+      "lineage": {
+        "event_id": "northgate-campus-00241",
+        "event": {
+          "id": "northgate-campus-00241",
+          "cycle": 241,
+          "world_pulse": 410,
+          "at": "2026-11-30T22:08:00.853141+00:00",
+          "region": "founders-dormitory",
+          "title": "THE COURTYARD AFTER RAIN",
+          "kind": "social",
+          "participants": [
+            "Marek Ionescu",
+            "Noah Bell",
+            "Adrian Varga"
+          ],
+          "description": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-11-30T22:08:00.853141+00:00",
+          "inscription": "same-event",
+          "inscription_source": "northgate-campus-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
     }
   ]
 }

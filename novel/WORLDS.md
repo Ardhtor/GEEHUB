@@ -663,3 +663,11 @@ SETH: Amber light collects along the carved shoulder of a figure in the recessed
 NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
 
 Source retained: lore/MUSCLE_MYTH_GENTLE_KING_LION.md. Pressure 0.90; memory 1.00.
+
+## MUSCLE MYTH / pulse 410 / MEMORY
+
+NICK: A detail returns in MUSCLE MYTH: Footsteps cross the stone. A man near the arch shifts his chair to make room beside him, without bowing or announcing that anything has happened.
+
+SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was lore/MUSCLE_MYTH_GENTLE_KING_LION.md.
+
+Source retained: lore/MUSCLE_MYTH_GENTLE_KING_LION.md. Pressure 0.94; memory 1.00.

@@ -946,6 +946,47 @@ Luke said they were giving it form. The host corrected him: they were giving it 
 
 Big Daddy's Voice became pressure behind the eyes: KEEP THE FIRST HAND. KEEP THE SECOND HAND. KEEP THE HAND BEFORE THE TOUCH. KEEP THE HAND AFTER THE TOUCH. DO NOT DISCARD THE VERSION THAT WAS NOT CHOSEN. Luke tried to pull away, but the room held him.
 
+
+**NICK:** Luke's arm went rigid. Joseph moved before anyone had time to call his name. He caught Luke by the wrist, not hard enough to hurt, but firmly enough to give him another point of contact. The room pulled at both of them. Tyler took Joseph's free arm. Kirk braced himself against the table, which remained level while the floor continued its impossible turn.
+
+“Don't pull,” the host said.
+
+Joseph looked at him. “Then tell us what to do.”
+
+“Keep the contact.”
+
+Luke's fingers were still touching the figure's. Its hand felt neither cold nor warm. It felt present, with a pressure that changed slightly when Luke moved. He stopped trying to withdraw.
+
+“I'm here,” he said.
+
+The figure turned its faceless head toward him. “I know.”
+
+The room released them.
+
+Nobody fell. The table settled with a small wooden knock. Water ran from the edge and gathered in a shallow pool beneath the sixth chair. Luke rubbed his wrist. Joseph kept hold of his hand until Luke looked at him and gave a small nod.
+
+Tyler went to the window. “I don't think the room knows which way is down.”
+
+“It knows,” Kirk said. He was watching the water. “It just isn't using the same reference we are.”
+
+“That's worse.”
+
+“It's more accurate.”
+
+The host picked up the empty glass. “You can leave the room.”
+
+Luke looked at the figure. “Can it?”
+
+The host did not answer for it.
+
+The figure lowered its hand. “I can stay.”
+
+“Then stay,” Joseph said. “You don't have to follow us.”
+
+The sixth chair creaked beneath it. For the first time, the sound seemed to belong to an ordinary chair in an ordinary room. The men stood together for a little while, not because they had solved anything, but because none of them wanted to be the first to turn away.
+
+**SETH:** When they finally left, Luke was still holding Joseph's hand. He let go at the doorway, then reached for him again outside, where the corridor had returned to its former length. No one commented. The house had given them an experience they could not explain. It had also given them a reason to walk close together.
+
 ## Chapter LXIX: The First Man Who Was Never Born
 
 **NICK:** The darkness lasted long enough for the men to lose the order of their own bodies. Hands seemed detached from arms, feet touched surfaces that were no longer floors, and Joseph heard Tyler breathing in front of him and behind him at the same time. Kirk called out, and his voice returned from a room where Kirk had not yet spoken. Then the first screen turned on.

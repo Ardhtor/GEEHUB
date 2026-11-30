@@ -183,6 +183,10 @@
       category:event.category || null,
       region_id:(type === 'ARRIVAL' || type === 'CROSSING') ? to : (type === 'ATMOSPHERE' || type === 'MEMORY' ? from : null),
       previous_region_id:(type === 'ARRIVAL' || type === 'CROSSING') ? from : null,
+      artifact_kind:type === 'ATMOSPHERE' ? 'character-observation-prose'
+        : type === 'CROSSING' ? 'character-movement-prose'
+        : type === 'ARRIVAL' ? 'character-arrival-prose'
+        : 'world-response',
       at:stamp()
     };
     if (window.GEEHUB_INTERACTION?.emit) {

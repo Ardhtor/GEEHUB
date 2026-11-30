@@ -32,16 +32,20 @@ Narrative word counts exclude the separate continuity record at the end of each 
 - Chapter VII — `BOOK_II_CHAPTER_VII_THE_CONTEST_THAT_NEVER_ENDS.md`
 - Chapter VIII — `BOOK_II_CHAPTER_VIII_A_DAY_IN_THE_OPEN_PAVILION.md`
 - Chapter IX — `BOOK_II_CHAPTER_IX_THE_NARROW_TURN.md`
+- Chapter X — `BOOK_II_CHAPTER_X_THE_PAPERS_OF_THE_NEW_COUNTRY.md`
+- Chapter XI — `BOOK_II_CHAPTER_XI_THE_MAN_WHO_SAW_GOD_AND_SAID_GOD_DAMN_IT.md`
+- Chapter XII — `BOOK_II_CHAPTER_XII_THE_RABBIT_AT_SUPPER.md`
+- Chapter XIII — `BOOK_II_CHAPTER_XIII_THE_SECOND_COMPASS.md`
 
 Chapter IX is now present as a working draft. No concluding chapter is registered; do not invent the final chapter count in advance.
 
 ## Chronology and revision map
 
-- [Book II — Chronology and Open Threads](BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md) records the event order across Chapters I–IX, current relationship and geographic states, open questions, and the canonical revision sequence.
+- [Book II — Chronology and Open Threads](BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md) records the event order across Chapters I–XIII, current relationship and geographic states, open questions, and the canonical revision sequence.
 
 ## Dropbox Paper production mirrors
 
-All nine chapter mirrors were read back after synchronization. Their Markdown bodies match the corresponding GitHub chapter sources. Revisions are current as of 25 November 2026.
+The nine original chapter mirrors were read back after synchronization; their Markdown bodies matched the corresponding GitHub sources as of 25 November 2026. This table does not claim Dropbox mirrors for Chapters X–XIII. Their present source of truth is GitHub until any later transfer is separately performed and read back.
 
 | Chapter | Dropbox Paper mirror | Paper revision | GitHub source blob |
 | --- | --- | ---: | --- |

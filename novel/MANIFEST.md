@@ -26,7 +26,7 @@ The novel is not merely an output of the world engine. It is the accumulated, re
 
 These are separate quotidian continuations after Book I, not numbered chapters silently folded into Book I.
 
-- [The God Daddies — After the Road](THE_GOD_DADDIES_AFTER_THE_ROAD.md) follows the men after the ending through ordinary domestic life, travel, conversation, and continued building.
+- [The God Daddies — After the Road](THE_GOD_DADDIES_AFTER_THE_ROAD.md) follows the men after the ending through ordinary domestic life, travel, conversation, and continued building. Its current continuation reaches Chapter IX, “The Footpath,” where the men revise the proposed orchard path after rain exposes a drainage problem; the route remains a candidate until it has been checked for people, carts, and runoff.
 - [The God Daddies — Production Days](THE_GOD_DADDIES_TEN_ORDINARY_DAYS.md) follows Luke's habit of turning ordinary days into production. Its current sequence reaches Episode XVII, “The Portrait,” in which a hallway photograph crops God Daddy's shoulders and the household conducts an unnecessarily formal retake.
 
 Their domestic scale is essential. Meals, drives, jokes, work, arguments, rest, and familiar company are story, not filler. Do not make every ordinary event carry a supernatural explanation.
@@ -72,7 +72,7 @@ Their domestic scale is essential. Meals, drives, jokes, work, arguments, rest, 
 - It begins in late 1999 and follows the uneven redistribution of power: the post-Soviet transition, China's expanding industrial and geopolitical role, European integration, India's growth, the changing position of the United States, and the consequences of the post-September 11 security era.
 - Treat historical events as the setting and pressure of lived scenes, not as a lecture or a retrospective list. Keep distinctions between states, governments, populations, institutions, and armed groups clear. Track both the measurable rise or decline of national power and the lives affected by it.
 - God Daddy remains a participant with work, relationships, judgement, and limits. His youthful embodied appearance does not require the narrative to explain his nature or turn every historical event into a supernatural allegory.
-- The current opening contains Sections I–IV, ending in Italy in early 2002. Section IV follows the euro's arrival as cash, Italian manufacturing, regional disparities, public institutions, and Italy's place in an integrating Europe. Continue chronologically, with room for time jumps when the intervening changes are shown through their consequences.
+- The manuscript now contains Sections I–V, ending in Italy in early 2002. Section IV follows the euro's arrival as cash, Italian manufacturing, regional disparities, public institutions, and Italy's place in an integrating Europe. Section V follows a small factory as it converts its price list, keeps older parts in production, and explains cost changes to customers without treating the currency transition as a substitute for the working day. Continue chronologically, with room for time jumps when the intervening changes are shown through their consequences.
 
 ## God and the voices
 

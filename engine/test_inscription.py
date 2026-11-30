@@ -161,7 +161,7 @@ class SharedInteractionContractTests(InscriptionTests):
         self.assertEqual(browser_types, server_types)
 
     def test_observation_movement_writing_and_action_events_are_durable(self):
-        for event_type in ("OBSERVE", "MOVE", "WRITE", "DECISION", "ACTION"):
+        for event_type in ("OBSERVE", "MOVE", "WRITE", "DECISION", "ACTION", "USER_ACTION", "USER_FOCUS", "WORLD_RESPONSE"):
             with self.subTest(event_type=event_type):
                 event = self.event()
                 event.update({

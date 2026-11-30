@@ -2030,3 +2030,349 @@ At dinner, God Daddy asked for the salt. Tyler passed it to him. God Daddy decla
 God Daddy considered this. “Then I appeal to the table.”
 
 The table, having no formal appeals process, gave him the salt and carried on eating.
+
+## XVI. A Complaint About the Button
+
+God Daddy had submitted seventeen points claims before lunch.
+
+The first was for carrying three plates from the kitchen. The second was for carrying them without spilling anything. The third was for having carried them while speaking to Andrew. The fourth was for the quality of the conversation.
+
+Joseph read the list on his screen.
+
+“You cannot award yourself points for carrying plates.”
+
+“I didn't. I submitted a claim.”
+
+“You submitted seventeen.”
+
+“I had a productive morning.”
+
+“The panel will reject these.”
+
+“Then the panel will have to explain why it is against carrying plates.”
+
+Kirk leaned over to read the claims. “They're all duplicates.”
+
+“They are distinct achievements.”
+
+“They describe the same event.”
+
+“That's a very narrow interpretation of achievement.”
+
+Joseph opened the review interface. The claims had arrived in the queue with timestamps, submitter identity, event references, and a status of pending. God Daddy had attached a photograph of the plates, though the photograph showed only a corner of one plate and most of his forearm.
+
+“Why is there an image?” Joseph asked.
+
+“Evidence.”
+
+“It's a photograph of your arm.”
+
+“An excellent arm.”
+
+Tyler looked at the screen. “Can we reject them in bulk?”
+
+“No,” Joseph said. “Each claim needs a decision and a reason.”
+
+God Daddy sat back. “You built a bureaucracy.”
+
+“You asked for a points system.”
+
+“I asked for a button.”
+
+“You got a button.”
+
+“And now I have seventeen claims. The system is working.”
+
+Andrew took the laptop and opened the queue. “We can group claims from the same event, but the panel still has to decide whether they represent separate awards.”
+
+“That's sensible,” Kirk said.
+
+Joseph looked mildly disappointed that someone had agreed with Andrew.
+
+They added a review action that allowed the panel to inspect related claims together without merging their records. Each claim kept its own identity and decision. The panel could accept one, reject another, or ask for more information. A bulk action required the reviewer to see the individual outcomes before confirming them.
+
+God Daddy watched the changes.
+
+“Can I appeal?”
+
+“You can appeal a decision,” Kirk said. “You can't appeal before one exists.”
+
+“That's a gap in the service.”
+
+“It's a feature,” Joseph said.
+
+God Daddy pointed at him. “Minus ten for tone.”
+
+“You don't control the points.”
+
+“I control the atmosphere.”
+
+The panel met after lunch. It accepted one claim for carrying the plates, rejected the duplicate claims, and returned the photograph request for clarification. God Daddy read the result in silence.
+
+Then he stood.
+
+“I would like it recorded that I accept the decision under protest.”
+
+Andrew added the note to the meeting record.
+
+Joseph watched the entry appear. “You know that doesn't change the outcome.”
+
+“I know. It changes the record.”
+
+Kirk looked at him. “That's actually correct.”
+
+God Daddy smiled. “Twenty points to the Owls.”
+
+“You can't award points to the reviewers,” Joseph said.
+
+“I'm awarding them to Kirk.”
+
+“Still not allowed.”
+
+“Then put it in the minutes.”
+
+And they did.
+
+## XVII. The Wrong Person to Ask
+
+The organiser was away for two days, and the application continued to receive requests.
+
+Someone wanted a new event added. Someone else wanted an old result corrected. A team captain had forgotten a password. The caretaker had found a box of unused badges and wanted to know whether they belonged in the equipment inventory.
+
+Joseph answered the first request before anyone else had read it.
+
+He answered the second too.
+
+By the third, Andrew took the laptop away from him.
+
+“What's this?”
+
+“A request.”
+
+“I can see that. Why are you answering it?”
+
+“Because I know the answer.”
+
+“Do you have authority to approve it?”
+
+Joseph looked at the screen. “I have the technical permission.”
+
+“That's not what I asked.”
+
+Tyler came in carrying the box of badges. “Are these ours?”
+
+“No idea,” Andrew said. “Ask the organiser.”
+
+“The organiser's away.”
+
+“Then leave them here until she's back.”
+
+Joseph reached for the laptop. Andrew kept it.
+
+“You've confused being able to do something with being the person who should do it,” Andrew said.
+
+“An administrator needs to keep things moving.”
+
+“An administrator needs to know when not to decide.”
+
+Joseph gave him a thin smile. “You make restraint sound like a profession.”
+
+“It is, apparently.”
+
+Kirk had opened the access matrix. He compared the permissions with the actual requests. The system had a technical administrator, an event organiser, a review panel, and ordinary participants. But the requests did not always fit neatly into those categories. The caretaker could report missing equipment but not approve a new competition. A team captain could propose a schedule change but not publish it. The technical administrator could repair a broken record but should not decide whether the result was fair.
+
+“We need to separate the action from the decision,” Kirk said. “And give people a way to route a request when the responsible person isn't available.”
+
+Joseph leaned over his shoulder. “Delegation rules.”
+
+“Not automatic delegation. A named substitute, agreed in advance, with a limited scope and an expiry.”
+
+Andrew nodded. “And the request should stay pending if nobody has authority.”
+
+Tyler put the badges on the table. “What about these?”
+
+“Inventory report,” Kirk said. “No decision required yet.”
+
+“Excellent. I've contributed.”
+
+“You have,” Andrew said.
+
+They built a temporary delegation feature. The organiser could name a substitute for a defined period and choose which decisions that person could make. The system showed the scope and expiry beside the substitute's name. It did not silently transfer every permission. If the substitute lacked authority, the request stayed visible and pending.
+
+Joseph reviewed the implementation. He found a flaw in the expiry check and corrected it.
+
+Andrew watched him work. “Thank you.”
+
+“Don't sound surprised.”
+
+“I wasn't.”
+
+“You were.”
+
+“I was grateful.”
+
+Joseph stopped typing for a moment. “That's worse.”
+
+The organiser returned the next morning and reviewed the pending requests. She approved the equipment inventory, declined the proposed schedule change, and extended the caretaker's access to report missing items. She also removed the temporary delegation.
+
+Joseph had not been asked to approve any of it.
+
+He read the decisions, found no technical error, and closed the page.
+
+Tyler picked up the box of badges. “Where do these go?”
+
+“Storage,” Andrew said.
+
+“Which storage?”
+
+“The cupboard by the hall.”
+
+“There's a cupboard by the hall?”
+
+“There are several.”
+
+Tyler looked at Joseph. “Do you know?”
+
+Joseph did know. He also knew that nobody had asked him because the answer was not especially important.
+
+“Second door on the left,” he said.
+
+“Thank you.”
+
+Tyler carried the box away.
+
+Kirk watched Joseph close the access matrix. “You did all right.”
+
+“I fixed the expiry bug.”
+
+“I meant the rest.”
+
+Joseph considered objecting. He decided not to waste the effort.
+
+## XVIII. A Day Without Joseph
+
+The application went down at nine twelve.
+
+It did not collapse dramatically. The page loaded, the header appeared, and the event list remained visible. The action buttons did nothing. A small notice said that the service could not confirm changes.
+
+Joseph was not there.
+
+Tyler tried the schedule. Andrew tried the equipment list. Kirk checked the status page, then the server logs available to the organiser. God Daddy pressed the points button three times.
+
+“Stop pressing it,” Andrew said.
+
+“I am checking.”
+
+“You're making three requests.”
+
+“Then the system should be able to count.”
+
+“It can't reach the service.”
+
+“That's no excuse.”
+
+Kirk read the notice again. “Nobody should keep retrying until we know whether the requests reached the server.”
+
+Tyler put his phone down. “I only changed one thing.”
+
+“Did it confirm?”
+
+“No.”
+
+“Then leave it as pending. Don't submit another version.”
+
+They used the printed schedule for the morning's events. Andrew took the equipment list from the folder. The organiser put a note on the door saying that results would be entered when the application was available again. Nobody liked it, but the day continued.
+
+God Daddy stood beside the notice.
+
+“Can we award points for coping?”
+
+“No,” Andrew said.
+
+“Can we award points for not complaining?”
+
+“You've already lost those.”
+
+God Daddy nodded thoughtfully. “A harsh but fair system.”
+
+At eleven, Joseph called.
+
+“What's happened?”
+
+“The service is unavailable,” Kirk said. “The interface is showing cached information, but it isn't confirming writes.”
+
+“Have you checked the deployment?”
+
+“We checked the status and the logs we can access.”
+
+“Don't touch anything.”
+
+“We haven't.”
+
+Joseph asked for the error message, the time it began, and whether the organiser had changed anything that morning. Kirk gave him the facts. Joseph went quiet.
+
+“It's the token renewal,” he said. “The service account expired.”
+
+“Can you restore it?”
+
+“Yes.”
+
+“Can the organiser do it?”
+
+Another pause.
+
+“She shouldn't need me to explain the entire deployment.”
+
+“That's not what I asked.”
+
+Joseph exhaled. “I'll send her the procedure.”
+
+He sent a short document with the renewal steps, the account scope, and the checks required after the change. The organiser followed it. Joseph stayed on the call but did not take control of the screen.
+
+The service returned at twelve oh six.
+
+They did not immediately resume editing. Kirk checked the connection, Andrew compared the printed schedule with the last confirmed version, and Tyler inspected his pending change. It had not reached the server. He entered it once, waited, and received confirmation.
+
+The others did the same. The activity history showed the outage window, the service restoration, and the actions submitted afterward. Nothing had been duplicated.
+
+God Daddy approached the laptop.
+
+“I would like to record a service complaint.”
+
+“About the outage?” Kirk asked.
+
+“About the absence of points during the outage.”
+
+“That's not a service failure.”
+
+“It was a failure of imagination.”
+
+Joseph, still on the call, said, “I'm hanging up.”
+
+“Don't you dare. I have a second complaint.”
+
+Joseph ended the call.
+
+The room went quiet for a moment. Then Tyler laughed, and Andrew started putting the printed schedules away.
+
+Kirk stayed at the table, checking the last few records. Joseph had sent a message asking whether the restoration had worked. Kirk replied with the confirmation and the service log.
+
+A minute later Joseph wrote: *Good. Keep the incident open until the organiser closes it.*
+
+Kirk looked at the message, then at the others.
+
+“He's right,” he said.
+
+Andrew nodded. “We'll leave it open.”
+
+God Daddy leaned over the table. “Can we close it after lunch?”
+
+“When the checks are complete,” Kirk said.
+
+“Fine. But lunch is happening regardless.”
+
+The application had failed, and the day had gone on. The men had used paper, waited, checked what was true, and resumed when the service could confirm their actions. Joseph had helped without becoming the only person who could restore it.
+
+He would probably be unbearable about that later.
+
+For now, the incident remained open, the schedule was correct, and God Daddy was looking for somewhere to eat.

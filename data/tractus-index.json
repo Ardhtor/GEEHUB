@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "corpus": "THE TRACTUS",
   "index_state": "expanded",
-  "note": "Expanded source-backed Tractus manifest. Keep uncertain functions and withheld names explicitly unresolved; do not infer unlisted facts.",
+  "note": "Expanded source-backed Tractus manifest. Runtime records identify the canonical activity stream and its recoverable current-world projection. Keep uncertain functions and withheld names explicitly unresolved; do not infer unlisted facts.",
   "records": [
     {
       "id": "TRACTUS.INDEX",
@@ -367,6 +367,36 @@
           "target": "CABIN.BLACK_PEBBLE_JAR"
         }
       ]
+    },
+    {
+      "id": "TRACTUS.ACTIVITY_STREAM",
+      "type": "append_only_event_stream",
+      "title": "Tractus Activity Stream",
+      "path": "engine/activity.jsonl",
+      "status": "active",
+      "relationships": [
+        {
+          "type": "part_of",
+          "target": "TRACTUS.SYSTEM"
+        }
+      ]
+    },
+    {
+      "id": "TRACTUS.CURRENT_WORLD",
+      "type": "runtime_projection",
+      "title": "Tractus Current World",
+      "path": "engine/current-world.json",
+      "status": "active",
+      "relationships": [
+        {
+          "type": "derived_from",
+          "target": "TRACTUS.ACTIVITY_STREAM"
+        },
+        {
+          "type": "projects",
+          "target": "TRACTUS.SYSTEM"
+        }
+      ]
     }
   ],
   "unresolved_addresses": [
@@ -442,7 +472,9 @@
     "brings_together",
     "connects",
     "follows",
-    "introduced_in"
+    "introduced_in",
+    "derived_from",
+    "projects"
   ],
   "rules": {
     "stable_ids": true,

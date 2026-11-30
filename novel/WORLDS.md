@@ -655,3 +655,11 @@ NICK: The world crosses the route from COLOSSAL ESCALATION into MUSCLE MYTH. The
 SETH: Pantheon, symbols, artifacts, transformation, mass, charisma. Relation carried forward: THE CITY LEARNS HIS NAME.
 
 Source retained: lore/MUSCLE_MYTH_GENTLE_KING_LION.md. Pressure 0.88; memory 1.00.
+
+## MUSCLE MYTH / pulse 409 / ATMOSPHERE
+
+SETH: Amber light collects along the carved shoulder of a figure in the recessed arch. Resin-dark beams reflect a dull shine where generations of hands have passed.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Source retained: lore/MUSCLE_MYTH_GENTLE_KING_LION.md. Pressure 0.90; memory 1.00.

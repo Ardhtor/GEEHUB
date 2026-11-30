@@ -240,6 +240,22 @@ class SharedInteractionContractTests(InscriptionTests):
 
 
 
+
+
+    def test_hub_and_atlas_controls_are_connected_to_the_recorder(self):
+        root = Path(__file__).resolve().parents[1]
+        index = (root / "index.html").read_text(encoding="utf-8")
+        maps_html = (root / "worldspace" / "maps.html").read_text(encoding="utf-8")
+        maps_js = (root / "worldspace" / "maps.js").read_text(encoding="utf-8")
+        recorder = (root / "engine" / "user-response-loop.js").read_text(encoding="utf-8")
+        self.assertIn("user-response-loop.js", index)
+        self.assertIn("shared-interaction.js", maps_html)
+        self.assertIn("recordMapAction('OBSERVE'", maps_js)
+        self.assertIn("recordMapAction('NAVIGATE'", maps_js)
+        self.assertIn("recordMapAction('ACTION'", maps_js)
+        self.assertIn("document.addEventListener('click'", recorder)
+        self.assertIn("document.addEventListener('focusin'", recorder)
+
     def test_character_observation_and_ambulation_use_shared_event_types(self):
         root = Path(__file__).resolve().parents[1]
         world_engine = (root / "engine" / "world-autonomy.js").read_text(encoding="utf-8")

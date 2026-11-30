@@ -3165,3 +3165,11 @@ SETH: A line becomes visible between COLOSSAL ESCALATION and MUSCLE MYTH. The ar
 NICK: At monumental scale, routes and public spaces reorganize around a recognizable person without turning him into an anonymous landmark. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Rule: arrival activates aftermath
+
+### Pulse 408 — CROSSING / MUSCLE MYTH / 2026-11-30T22:06:06.766828+00:00
+
+NICK: The world crosses the route from COLOSSAL ESCALATION into MUSCLE MYTH. The earlier place remains in the history; this is a crossing, not a replacement.
+
+SETH: Pantheon, symbols, artifacts, transformation, mass, charisma. Relation carried forward: THE CITY LEARNS HIS NAME.
+
+Rule: meaningful change becomes an outward-facing signal

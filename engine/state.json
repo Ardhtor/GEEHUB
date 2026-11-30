@@ -1,5 +1,5 @@
 {
-  "pulse": 407,
+  "pulse": 408,
   "events": [
     {
       "pulse": 1,
@@ -7971,6 +7971,28 @@
       "occurred_at": "2026-11-30T22:04:37.155212+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000408",
+      "pulse": 408,
+      "time": "2026-11-30T22:06:06.766828+00:00",
+      "actor": "JOSEPH",
+      "world": "MUSCLE MYTH",
+      "region_id": "muscle-myth",
+      "previous_region_id": "colossal-escalation",
+      "phase": "CROSSING",
+      "source": "lore/MUSCLE_MYTH_GENTLE_KING_LION.md",
+      "desire_state": "continuity",
+      "action": "NICK: The world crosses the route from COLOSSAL ESCALATION into MUSCLE MYTH. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: Pantheon, symbols, artifacts, transformation, mass, charisma. Relation carried forward: THE CITY LEARNS HIS NAME.",
+      "narrative_rule": "meaningful change becomes an outward-facing signal",
+      "relation": "THE CITY LEARNS HIS NAME",
+      "next_region": null,
+      "pressure": 0.88,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-11-30T22:06:06.766828+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -7983,7 +8005,7 @@
     "deep-lore": 14,
     "male-harem": 16,
     "colossal-escalation": 18,
-    "muscle-myth": 13,
+    "muscle-myth": 14,
     "discovery": 13,
     "veyrthalis": 13,
     "bodylounger": 11,
@@ -8007,7 +8029,7 @@
     "deep-lore": 157.5,
     "male-harem": 167,
     "colossal-escalation": 404.5,
-    "muscle-myth": 403.5,
+    "muscle-myth": 408,
     "discovery": 155.5,
     "veyrthalis": 156.5,
     "bodylounger": 163,
@@ -8021,7 +8043,7 @@
     "northgate-library": 360,
     "athletic-commons": 336.5
   },
-  "pressure": 1.0,
+  "pressure": 0.88,
   "memory": 1.0,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 10,
@@ -8044,21 +8066,16 @@
     "worlds/lantern-market/README.md": 13,
     "worlds/northgate-library/README.md": 32,
     "worlds/athletic-commons/README.md": 13,
-    "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 7
+    "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 8
   },
-  "next_region": "muscle-myth",
-  "phase": 3,
-  "active_region": "colossal-escalation",
-  "current_phase": "ROUTE_OPEN",
-  "current_desire_state": "tension",
-  "current_question": "Which existing relation now becomes traversable?",
-  "current_narrative_rule": "arrival activates aftermath",
-  "next_relation": {
-    "title": "THE CITY LEARNS HIS NAME",
-    "text": "At monumental scale, routes and public spaces reorganize around a recognizable person without turning him into an anonymous landmark.",
-    "from": "colossal-escalation",
-    "to": "muscle-myth"
-  },
+  "next_region": null,
+  "phase": 0,
+  "active_region": "muscle-myth",
+  "current_phase": "CROSSING",
+  "current_desire_state": "continuity",
+  "current_question": "What can change without erasing where it came from?",
+  "current_narrative_rule": "meaningful change becomes an outward-facing signal",
+  "next_relation": null,
   "long_play": {
     "cycle": 255,
     "agent": "chase",

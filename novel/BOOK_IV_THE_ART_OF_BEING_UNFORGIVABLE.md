@@ -2696,3 +2696,365 @@ Joseph picked up his bag and left the room. The application was still running. T
 It was an ordinary afternoon. They had done some work, irritated one another, and made a plan for a charity walk.
 
 For once, nobody tried to turn it into anything more.
+
+## XXII. The Approachable One
+
+Tyler found out he had been described as approachable when someone asked him to help move a piano.
+
+He was standing by the entrance with a coffee when the caretaker came over and said, “You're the one who helps, aren't you?”
+
+Tyler looked behind him.
+
+“You,” the caretaker said.
+
+“I'm waiting for Andrew.”
+
+“It's only a small piano.”
+
+“Then you won't need me.”
+
+The caretaker laughed, assuming Tyler was joking. Tyler wasn't entirely joking, but he put down his coffee and followed him anyway. The piano was not small. It was an upright instrument with a dark wooden case and a stubborn relationship to the floor.
+
+Andrew arrived halfway through the manoeuvre.
+
+“What are you doing?”
+
+“Apparently I'm approachable.”
+
+Andrew looked at the piano. “That's unfortunate.”
+
+They got it through the doorway with the help of two more people. Tyler scraped his knuckle against the frame and spent the next five minutes being told that he had a good attitude.
+
+“I don't have a good attitude,” he said. “I have a cut.”
+
+The caretaker offered him a plaster.
+
+“Thank you. That's better.”
+
+At lunch, Tyler told the others.
+
+God Daddy nodded. “You do have a welcoming face.”
+
+“I'm going to start looking hostile.”
+
+“You'd have to practise.”
+
+Joseph glanced up. “It's a question of posture.”
+
+Tyler stared at him. “Don't.”
+
+“I haven't said anything.”
+
+“You were about to.”
+
+“I was going to suggest you stop volunteering for things.”
+
+“I didn't volunteer. I was standing there.”
+
+“An avoidable mistake.”
+
+Andrew buttered his bread. “The problem is that people have started assigning roles to you.”
+
+“Thank you, Andrew.”
+
+“I'm not finished. You let them.”
+
+Tyler looked at him. “Sometimes I want to help. Sometimes I don't. I don't want to have to become unpleasant just to make the difference clear.”
+
+Kirk nodded. “Then say no before you're holding the piano.”
+
+“I'll try that next time.”
+
+God Daddy leaned across the table. “You can borrow my expression.”
+
+“Your expression is usually delighted.”
+
+“Exactly. It disarms people.”
+
+“That's not what it does.”
+
+Joseph laughed into his glass.
+
+Tyler pointed at him. “And you. Stop making me the funny one every time you need a line.”
+
+Joseph put the glass down. “I don't.”
+
+“You do. If I'm not carrying something, I'm making a joke. If I'm not making a joke, I'm agreeing with Andrew. I have opinions that aren't there to keep the room moving.”
+
+There was a pause. Andrew looked at Tyler, then at Joseph.
+
+“That's fair,” he said.
+
+Tyler frowned. “I wasn't asking for a ruling.”
+
+“I know.”
+
+“Good.”
+
+Joseph leaned back. “What would you like to be doing?”
+
+“Right now? Eating lunch without being assigned a personality.”
+
+God Daddy raised his glass. “A noble ambition.”
+
+Tyler finished his sandwich. Then he got up, took his coffee, and left the room before anyone could ask him to move anything else.
+
+## XXIII. The Complaint Is Entered
+
+God Daddy arrived the next morning with a printed document.
+
+It had a title page, a summary, three numbered findings, and a photograph.
+
+Joseph took one look. “No.”
+
+“You haven't read it.”
+
+“I recognise the format.”
+
+“It's a formal complaint.”
+
+“About what?”
+
+God Daddy placed the document in the middle of the table. “The repeated underrepresentation of my shoulders in the written record.”
+
+Andrew sat down. “Who wrote this?”
+
+“I dictated. Tyler typed.”
+
+Tyler raised both hands. “I was told it was a joke.”
+
+“It is a joke,” God Daddy said. “It's also a complaint.”
+
+Kirk opened the document. The photograph showed God Daddy standing beside the charity walk poster, arms folded, looking pleased with himself. The framing cut off part of his upper body.
+
+“That's a terrible photograph,” Kirk said.
+
+“Thank you.”
+
+“It's not even a full portrait.”
+
+“Exactly.”
+
+Joseph flipped to the findings. “You have cited three separate instances.”
+
+“Four. The appendix is missing.”
+
+“The appendix is a second photograph,” Tyler said.
+
+“An important second photograph.”
+
+Andrew read the summary aloud. “The complainant notes that descriptions of his participation consistently privilege his interruptions, jokes, and administrative interference, while failing to record the physical presence that makes these interventions possible.”
+
+God Daddy nodded. “At last, someone understands.”
+
+Kirk looked at him. “You want the writing to mention your body more often.”
+
+“I want it to stop pretending I am a disembodied voice with a points button.”
+
+Joseph set the pages down. “You are not a disembodied voice.”
+
+“Then document the shoulders.”
+
+“That's not a meaningful requirement.”
+
+“It's a meaningful shoulder.”
+
+Tyler began laughing. God Daddy turned to him.
+
+“You typed this.”
+
+“I regret everything.”
+
+They entered the complaint in Housebook under feedback, not points. The system asked for a category. God Daddy selected *Representation*. It asked whether the complaint concerned a particular passage. He selected three.
+
+Then it asked what outcome he wanted.
+
+God Daddy typed: *A fair and proportionate recognition of my shoulders.*
+
+Joseph read it over his shoulder. “That is not measurable.”
+
+“Neither is your tone.”
+
+Kirk suggested that the request be recorded as received, with no promise that every description would include a physical inventory. God Daddy accepted this after adding a note that the committee should inspect the photographic evidence.
+
+The organiser replied that the complaint had been received and that the event report would include a group photograph.
+
+God Daddy considered the response.
+
+“Reasonable,” he said.
+
+Joseph looked relieved.
+
+“Provided I'm in the front.”
+
+“There it is,” Tyler said.
+
+“I'm not asking for special treatment. I'm asking for accurate composition.”
+
+Andrew folded the document and put it in the folder.
+
+“Complaint closed?”
+
+“No,” God Daddy said. “Awaiting photograph.”
+
+## XXIV. The Walk
+
+On Saturday morning, God Daddy arrived wearing a sleeveless top, running shorts, and shoes that looked new enough to be untrustworthy.
+
+Tyler looked at him. “Have you walked twelve miles in those?”
+
+“I've walked in shoes before.”
+
+“Those shoes?”
+
+“They're shoes.”
+
+Andrew checked the route sheet. “There are two steep sections.”
+
+God Daddy looked at the map. “Excellent.”
+
+“You said that about the stairs last week,” Joseph said.
+
+“And I was right.”
+
+“You complained for three days.”
+
+“I was right in pain.”
+
+Kirk was not walking the full route. He had agreed to meet them at the halfway point and join for the return to the hall. The arrangement had been made without ceremony. He had his own pace and his own plans for the morning, and nobody treated that as a disappointment.
+
+Joseph checked the weather, then checked it again.
+
+“It's going to rain.”
+
+“It's a walk,” Tyler said.
+
+“Rain makes the ground slippery.”
+
+“Thank you, Joseph.”
+
+“I'm informing you.”
+
+“You've informed us four times.”
+
+“Then the information is secure.”
+
+They started with the crowd. God Daddy moved quickly for the first mile, greeting strangers as if he had personally invited them. At the first water station he stopped to ask whether the volunteers had enough cups. At the second he helped carry a crate, then complained that nobody had recorded the assistance.
+
+“You're not working,” Andrew said.
+
+“I'm participating.”
+
+“Then participate.”
+
+“I am.”
+
+At the steep section, God Daddy's pace slowed. He did not announce it. He simply stopped talking and concentrated on the path. Tyler walked beside him without making a joke. Joseph went ahead, then turned back when he noticed they had fallen behind.
+
+“You all right?”
+
+“Perfect,” God Daddy said.
+
+“You're breathing rather heavily.”
+
+“I'm a large man walking uphill.”
+
+Joseph looked at him. “I had noticed.”
+
+“Good. The complaint is working.”
+
+They reached the halfway point later than planned. Kirk was waiting by the refreshment table with a paper cup and a folded newspaper. He looked at God Daddy's face.
+
+“How was it?”
+
+“Magnificent.”
+
+“Hard?”
+
+“Magnificently hard.”
+
+Tyler took a drink. “He stopped at every water station.”
+
+“Hydration is important,” God Daddy said.
+
+“You also asked one volunteer whether the route had been designed by a sadist.”
+
+“It was a technical question.”
+
+Kirk smiled. “Are you coming back with us?”
+
+“I am.”
+
+They set off again. The rain began before the next turn. It was light at first, then steady enough to darken the path. Andrew tucked the route sheet inside his jacket. Tyler pulled his hood up. Joseph complained about the shoes, the surface, and the lack of shelter, then gave his coat to a volunteer who had forgotten hers.
+
+Nobody remarked on it.
+
+At the last mile, God Daddy stopped beside a low wall. He put his hands on his hips and looked back along the route.
+
+“That's a long way,” he said.
+
+“Yes,” Kirk replied.
+
+“I've done it.”
+
+“You have.”
+
+God Daddy nodded, apparently satisfied that the matter had been properly witnessed. Then he started walking again.
+
+At the hall, the organiser handed them their finish cards. God Daddy inspected his.
+
+“Where are the points?”
+
+“There are no points,” she said.
+
+“Then what is this?”
+
+“Your finish record.”
+
+“Can it be entered?”
+
+“It already has been.”
+
+He looked at Joseph. “You see? A functioning system.”
+
+Joseph took off his wet jacket. “The system has nothing to do with your walking.”
+
+“It recorded the walking.”
+
+“It recorded your finish.”
+
+“Precisely.”
+
+The group photograph was taken outside the hall. God Daddy insisted on standing in the front. Tyler stood beside him, still damp, his hair flattened by the rain. Andrew looked as though he had somewhere else to be. Kirk held the finish cards. Joseph stood at the edge, trying to avoid the camera and failing.
+
+The photograph came out slightly crooked. Everyone was visible. God Daddy's shoulders occupied a substantial part of the frame.
+
+He studied it on the organiser's phone.
+
+“Accepted,” he said.
+
+Tyler looked at the image. “Can we go inside now?”
+
+“Yes,” God Daddy said. “I have earned lunch.”
+
+“You've earned a sandwich,” Andrew replied.
+
+“Don't diminish the achievement.”
+
+They went in together. The wet shoes gathered by the radiator. Someone put the kettle on. Joseph sat beside Kirk and showed him the route map, pointing out the section where the path had flooded. Kirk listened, then told him about the man at the halfway point who had brought his elderly dog along in a little red coat.
+
+Joseph asked what kind of dog.
+
+“A terrier, I think.”
+
+“Small?”
+
+“Very.”
+
+God Daddy called from the kitchen. “I heard that. No one is writing a report about the dog until my shoulders have been properly credited.”
+
+Tyler laughed so hard he nearly dropped his cup.
+
+The complaint had been received. The photograph had been accepted. The walk was over.
+
+For the rest of the afternoon, nobody asked anyone to become an example.

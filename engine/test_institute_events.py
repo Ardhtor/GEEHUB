@@ -15,11 +15,13 @@ class InstituteEventTests(unittest.TestCase):
         self.log = root / "activity.jsonl"
         self.artifacts = root / "activity-events"
         self.index = root / "index.json"
+        self.current_world = root / "current-world.json"
         self.outbox = root / "dropbox_outbox"
         self.patches = [
             patch.object(inscription, "ACTIVITY_LOG", self.log),
             patch.object(inscription, "ARTIFACT_DIR", self.artifacts),
             patch.object(inscription, "ARTIFACT_INDEX", self.index),
+            patch.object(inscription, "CURRENT_WORLD", self.current_world),
             patch.object(inscription, "OUTBOX", self.outbox),
         ]
         for item in self.patches:

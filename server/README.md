@@ -1,6 +1,6 @@
 # GEEHUB live model runtime
 
-This local service serves the repository and exposes three bounded endpoints: `POST /api/geehub/turn` for live dialogue, `POST /api/geehub/inscribe` for durable occurrence writing, and `GET /api/geehub/activity` for the newest inscribed events. The dialogue endpoint adds canonical world and voice context, calls the configured Responses API model, validates the returned speaker, and returns one utterance plus its consequence. The inscription endpoint validates a typed event and passes it to `engine/inscription.py`, the same writer used by the scheduled engines. That writer appends to `engine/activity.jsonl`, updates the artifact ledger and activity-event archive, and writes a Dropbox outbox record. The activity endpoint returns the newest records so the shared room can receive cross-session events.
+This local service serves the repository and exposes three bounded endpoints: `POST /api/geehub/turn` for live dialogue, `POST /api/geehub/inscribe` for durable occurrence writing, and `GET /api/geehub/activity` for the newest inscribed events. The dialogue endpoint adds canonical world and voice context, calls the configured Responses API model, validates the returned speaker, and returns one utterance plus its consequence. The inscription endpoint validates a typed event and passes it to `engine/inscription.py`, the same writer used by the scheduled engines. That writer appends to `engine/activity.jsonl`, updates the recoverable `engine/current-world.json` projection, updates the artifact ledger and activity-event archive, and writes a Dropbox outbox record. The activity endpoint returns the newest records so the shared room can receive cross-session events.
 
 ## Run
 
@@ -22,6 +22,10 @@ Run the durable inscription regression tests with `python -m unittest engine.tes
 ## Boundaries
 
 The dialogue endpoint generates one line per request. No pretend offline dialogue is produced when the model is unavailable.
+
+The main Hub loads the shared interaction bus and user-response recorder. User-initiated links and controls, visible-section focus, Atlas place inspection, map-scale navigation, layer changes, common-feed posts, and world responses use the same inscription endpoint. The browser and server event-type allow-lists are checked for parity by the engine test suite. The recorder does not collect keystrokes or field contents. Events with text/action/description/utterance but no body are normalized before submission.
+
+`engine/current-world.json` is a derived projection, not a competing event log. It is initialized from the existing activity stream and the current Hub world snapshot, then updated incrementally under the same inscription lock. If the projection is missing or malformed, the next successful inscription rebuilds it from the canonical activity stream and `hub/world-state.json`.
 
 The inscription endpoint accepts `{ "event": { "id": "...", "at": "ISO-8601", "type": "...", "title": "...", "description": "..." } }`. The event must include a stable ID, valid occurrence timestamp, and type. The canonical Python writer appends the activity stream, creates the event artifact, updates the artifact ledger, and stages the artifact in `dropbox_outbox/`. Repeated IDs do not append a second activity row or duplicate the ledger entry. The server does not itself push a Git commit or upload to Dropbox; those remain separate persistence/delivery steps.
 

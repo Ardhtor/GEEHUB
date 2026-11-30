@@ -168,3 +168,8 @@ The second book follows the living geography of Kirk's extraordinary anatomy, th
 - [The Three Books Moving at Once](./THREE_BOOKS_IN_MOTION.md) — active book map and influence register, including the provisional Ian/Gabe/Kirk branch.
 - [Relationship Canon](./RELATIONSHIP_CANON.md) — shared relationship rules and established/provisional arcs.
 - [Ian Kistner, Gabe, and Kirk — The Threefold Attraction](../lore/IAN_GABE_KIRK_TRIANGLE.md) — provisional relationship branch, not yet placed as a numbered manuscript chapter.
+
+
+## Book IV — The Office
+
+- [Book IV — The Art of Being Unforgivable](./BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md) — Chapter XXVII, “The Office,” establishes the Office as a growing institution and continuing plot engine for requests, complaints, appeals, personal arrangements, and shared continuity.

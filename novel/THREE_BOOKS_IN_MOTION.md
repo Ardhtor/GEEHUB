@@ -2,7 +2,7 @@
 
 This is the working map for the principal numbered long-form books presently being developed in GEEHUB. Book IV has now opened as a Joseph-centred novel; its working title and scope remain open. Their titles and internal histories remain distinct. They share a world of roads, houses, halls, ships, workshops, libraries, forests, signals, remembered objects, and men whose actions may reach farther than they expect. The [Book II Chronology and Open Threads](BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md) is the relative-sequence and continuity index for the Kirk Expedition; it records the current twelve-chapter sequence; Chapter XII is now included without assigning unsupported calendar dates.
 
-## The three books
+## The four books
 
 | Book | Main manuscript | Present point of attention | Matters still alive |
 |---|---|---|---|

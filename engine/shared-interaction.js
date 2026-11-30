@@ -4,10 +4,8 @@
 */
 (() => {
   const root=document.querySelector('#sharedInteraction');
-  if(!root)return;
-
   const state={manifest:null,agents:null,events:[],active:null};
-  const $=s=>root.querySelector(s);
+  const $=s=>root?.querySelector(s);
   const esc=v=>String(v??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
   const INSCRIPTION_KEY='geehub-inscription-outbox-v1';
@@ -151,7 +149,7 @@
   }
 
   function render(){
-    if(!state.manifest||!state.agents)return;
+    if(!root||!state.manifest||!state.agents)return;
     const people=state.agents.agents||[];
     const events=eventList();
     root.innerHTML=`
@@ -196,6 +194,7 @@
   }
 
   function showAgent(id){
+    if(!root)return;
     const p=person(id);if(!p)return;
     state.active=id;
     const detail=$('#interactionDetail');
@@ -223,6 +222,7 @@
   }
 
   function bind(){
+    if(!root)return;
     root.querySelectorAll('.interaction-node').forEach(n=>n.addEventListener('click',()=>showAgent(n.dataset.peer)));
     root.querySelectorAll('.interaction-event').forEach(n=>n.addEventListener('click',()=>{
       const event=eventList().find(e=>e.id===n.dataset.event);if(!event)return;
@@ -307,5 +307,5 @@
     },8000);
   }
 
-  load();
+  if(root)load();
 })();

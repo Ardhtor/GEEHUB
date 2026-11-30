@@ -141,7 +141,7 @@ if __name__ == "__main__":
     unittest.main()
 
 
-class SharedInteractionContractTests(unittest.TestCase):
+class SharedInteractionContractTests(InscriptionTests):
     def test_browser_and_server_accept_the_same_inscription_types(self):
         root = Path(__file__).resolve().parents[1]
         browser = (root / "engine" / "shared-interaction.js").read_text(encoding="utf-8")

@@ -67,6 +67,14 @@ jobs:
           TRACTUS_DRY_RUN: ${{ inputs.dry_run || 'false' }}
         run: python scripts/tractus_engine.py
 
+      - name: Keep disabled engine runs read-only
+        if: vars.TRACTUS_AUTONOMY_ENABLED != 'true'
+        run: |
+          echo "Autonomous writes are disabled; discard only this ephemeral CI workspace's generated changes."
+          git status --short
+          git reset --hard HEAD
+          git clean -fd
+
       - name: Push the engine's own commit with conflict recovery
         if: success()
         run: |

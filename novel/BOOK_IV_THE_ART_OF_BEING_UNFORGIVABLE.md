@@ -101,3 +101,92 @@ Nobody in the room mistook affection for approval. They knew what Joseph was lik
 That, Joseph privately thought, was the most irritating feature of the arrangement.
 
 It was also why he kept coming back.
+
+## II. The Last Inch
+
+There was a night when Joseph nearly killed Kirk.
+
+It did not begin as a murder attempt. That was the account Joseph preferred, and it was not entirely false. It began as an argument in a locked room, with a door Joseph had arranged to keep shut and a decision he had made before Kirk arrived. Joseph had intended to frighten him, to make him understand that there were limits to how far he could interfere.
+
+Kirk understood the danger before Joseph admitted it.
+
+“Move away from the door,” Kirk said.
+
+“You always did like giving instructions.”
+
+“Joseph.”
+
+There was no cleverness in the way Kirk said his name. No challenge, no performance. He sounded tired, and worried for him.
+
+Joseph moved.
+
+For one suspended moment he still had the means to finish what he had started. He knew exactly what would happen if he continued. His mind was clear; his hand was steady. The terrible thing was not that he had lost control. It was that he had not.
+
+Then Kirk looked at him.
+
+Joseph had seen that expression before: the small crease between Kirk's brows when he was trying to understand a difficult page, the unguarded look he wore when he woke, the patience he offered Joseph even after Joseph had done something that should have exhausted it. It was the face of the man who knew him and had stayed.
+
+Joseph's hand opened.
+
+The instrument struck the floor. Neither man moved to pick it up.
+
+Kirk did not rush toward him. He did not pretend nothing had happened. He stood where he was, breathing carefully, and let the silence remain.
+
+“You nearly did it,” he said.
+
+“Yes.”
+
+“You wanted to.”
+
+Joseph looked at the floor. “Yes.”
+
+Kirk swallowed. “And now?”
+
+“I don't know.”
+
+That was the first honest answer Joseph had given him all evening.
+
+Love did not make Joseph harmless. It did not remove the capacity, the knowledge, or the part of him that had wanted to use them. It took away the final inch. It made the act impossible for him to complete, not because he had suddenly become good, but because the man in front of him was Kirk. The fact was absolute and inconvenient. Joseph could not reason his way around it.
+
+Kirk left the room alive. He did not forgive Joseph that night.
+
+For a while they remained close, though nothing returned to its old position. They spoke with care. Joseph stopped making jokes about the locked room. Kirk did not ask him to promise that he would never feel the impulse again. They both knew a promise would be too easy.
+
+Then health intervened.
+
+There were appointments, restrictions, changes to the ordinary arrangements, and a period in which being together was no longer simple or wise. The details belonged first to the people living through them; the men around them did not turn private medical facts into public explanations. What mattered was that Kirk needed a different kind of care and distance, and Joseph could not be beside him in the way he wanted.
+
+Joseph found the separation intolerable.
+
+He was irritated by the schedule, by the calls that came at the wrong time, by the careful language people used around him, by the limits that could not be argued into submission. He was irritated with Kirk for needing things Joseph could not provide, then more irritated with himself for thinking it. He made the calls shorter. He let messages sit. When Kirk asked him to come, Joseph found a reason not to.
+
+“You're angry,” Kirk said on one of the calls.
+
+“I'm surrounded by arrangements.”
+
+“That wasn't what I said.”
+
+“No. You rarely say what I expect.”
+
+Kirk was quiet for a moment. “I miss you.”
+
+Joseph closed his eyes. He could have said it back. The words were available, simple, and true.
+
+Instead he said, “You should rest.”
+
+“I am resting.”
+
+“Then do it.”
+
+The call ended without a goodbye.
+
+Joseph stood with the phone in his hand, furious at the room, at the day, at the body that had made distance necessary, and at Kirk for being able to reach him with one quiet sentence. His irritation had become another locked door. This time he was the one behind it.
+
+Kirk did not chase him. He had enough to manage without taking responsibility for Joseph's temper.
+
+The others noticed the silence. Tyler asked once whether Joseph intended to behave like an adult. Joseph told him to find a hobby. Andrew did not ask; he simply left the next call time written on Joseph's desk. Joseph looked at it for a long while before putting it in his calendar.
+
+He still loved Kirk. That was not in doubt. But love had stopped his hand once; it had not yet taught him how to stay.
+
+And Kirk, who had survived the worst thing Joseph had almost done, now had to live with the smaller injury of being kept at a distance by the man who loved him.
+

@@ -17,7 +17,7 @@ Then open `http://127.0.0.1:8788` for the main hub, or `http://127.0.0.1:8788/hu
 
 ## Verification
 
-Run the durable inscription regression tests with `python -m unittest engine.test_inscription`. The repository validation workflow also checks the live browser scripts and server syntax on commits.
+Run the durable inscription regression tests with `python -m unittest engine.test_inscription engine.test_inscription_io engine.test_institute_events`. The repository validation workflow also checks the live browser scripts, server syntax, data indexes, and Tractus continuity tests on commits.
 
 ## Boundaries
 

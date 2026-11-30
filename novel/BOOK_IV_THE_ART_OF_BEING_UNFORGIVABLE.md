@@ -1640,3 +1640,302 @@ Kirk smiled. “I am.”
 Joseph closed the laptop.
 
 For once, he left the permissions alone.
+
+
+## XIV. Nobody Asked Joseph
+
+Andrew made the next version of the permissions proposal.
+
+He did it at the kitchen table, with a mug of tea going cold beside the laptop and Tyler complaining that the printer had eaten the page he actually needed. The proposal was not elegant. It had a table, three short explanations, and a list of decisions the organiser would have to make. Andrew had deliberately left the technical details to Joseph.
+
+“That's going to upset him,” Tyler said.
+
+“It's his area.”
+
+“It's his area when he wants it to be.”
+
+Andrew looked at him. “Do you want to write it?”
+
+“No.”
+
+“Then let me.”
+
+Tyler found the missing page under the printer. “I'm just saying. He'll rewrite the whole thing.”
+
+“Probably.”
+
+“And then he'll say the rewrite was necessary.”
+
+“Probably.”
+
+They sent the proposal to the organiser without asking Joseph to review it first.
+
+The reply came ten minutes later. The organiser liked the separation between routine event work and account administration. They wanted two people able to approve claims, but neither should be able to change the rules alone. Changes to membership should require a second approval. Emergency access could remain, provided every use was recorded and reviewed afterwards.
+
+Andrew read it twice.
+
+“That's reasonable,” he said.
+
+Tyler leaned over. “It's also what Kirk said.”
+
+“More or less.”
+
+“Joseph is going to hate it.”
+
+Joseph arrived while they were still looking at the reply. He read the proposal, then the organiser's answer. His expression became still.
+
+“You sent this without me.”
+
+“Yes,” Andrew said.
+
+“I'm the person maintaining the application.”
+
+“You weren't being asked to maintain it. We were asking the organiser how they wanted to run it.”
+
+“You've made technical decisions without technical review.”
+
+“We haven't made them. The organiser has made a policy decision. You can tell us what it takes to implement.”
+
+Joseph looked at Andrew for a moment, then turned to Tyler.
+
+“And you agree with this?”
+
+“I agree that the organiser gets to decide who can approve things.”
+
+“Even if the resulting system is more complicated?”
+
+“Especially if it's more complicated because you don't get to do everything.”
+
+Joseph gave a short, disbelieving laugh. “You make it sound personal.”
+
+“It is personal,” Tyler said. “You keep making it personal and then acting surprised when we notice.”
+
+Andrew closed the laptop halfway. “We don't need to have the argument again. Can you implement the decision?”
+
+Joseph could have refused. He could have explained that the proposal was incomplete, that the emergency account was a risk, that two-person approval would slow down routine work. Some of those objections would have been sound. He had already prepared them in his head.
+
+Instead he asked, “When do they need it?”
+
+“Before the next event.”
+
+“That's not much time.”
+
+“No,” Andrew said. “It isn't.”
+
+Joseph pulled out a chair.
+
+They worked through the requirements together. He explained the difference between an account being able to edit a rule and an account being able to publish it. Andrew asked what happened if one approver was unavailable. Tyler asked whether a person could approve their own claim by using a second account. Joseph said no, then added a test to make sure.
+
+Kirk joined them later. He listened, read the organiser's reply, and pointed out that the emergency access review needed a named reviewer who was not the person who had used it.
+
+Joseph rubbed his forehead.
+
+“Of course it does.”
+
+“Would you rather we didn't review it?”
+
+“I would rather the system didn't need emergency access.”
+
+“Then design it so it rarely does.”
+
+Joseph stared at him. Then he opened the code.
+
+By the end of the evening, routine event administration was separate from rule publication. Claims could be reviewed by either of two authorised people, but a person could not approve their own submission. Membership changes required a second approval. Emergency access produced an alert and an entry in the review queue.
+
+The organiser tested it the next morning.
+
+Andrew watched the test results arrive. Tyler made coffee. Kirk read the activity record and checked that every step had been attributed correctly.
+
+Joseph stood behind them, arms folded.
+
+“It's working,” he said.
+
+“Yes,” Andrew replied.
+
+“It's more complicated than it needed to be.”
+
+“Maybe.”
+
+“It is.”
+
+Andrew turned from the screen. “You built it. We asked for it. The organiser approved it. It works.”
+
+Joseph looked as if he wanted to dispute the sequence.
+
+Then the organiser sent a message: *Thank you. This is what we needed.*
+
+Tyler raised his mug.
+
+“To nobody asking Joseph.”
+
+Joseph left the room.
+
+A minute later, he returned with his own coffee.
+
+“It's a stupid toast,” he said.
+
+“It was a good toast,” Kirk replied.
+
+Joseph sat down.
+
+## XV. The Ordinary Failure
+
+The next failure had nothing to do with Joseph.
+
+Tyler had been asked to update the event schedule. He did it on his phone while waiting for a bus, entering the new times and checking each one against the organiser's message. The connection dropped after the third change. He assumed the application had saved them.
+
+It had not.
+
+When he opened the schedule later, the first two changes were there. The third was missing. The application showed a small warning beside the event, but Tyler had dismissed it while getting on the bus.
+
+He was furious.
+
+“It's not even a difficult thing,” he said. “I changed a time. It said it was saving. Why should I have to inspect the whole schedule afterwards?”
+
+Joseph took the phone. “It says the action wasn't confirmed.”
+
+“After the fact.”
+
+“It was visible.”
+
+“I was getting on a bus.”
+
+Joseph handed the phone back. “Then don't edit the schedule while getting on a bus.”
+
+Tyler stared at him.
+
+Kirk, sitting at the other end of the table, looked up. “That's not a useful answer.”
+
+“It's accurate.”
+
+“It's a reason the application needs to handle interruptions better.”
+
+“It already handles them. It marks the action as pending.”
+
+“Then it should keep the warning somewhere the user will see it.”
+
+Joseph turned back to the phone. The warning was technically correct. It was also easy to miss, especially on a small screen, in a moment when the person had other things to do. The application had been designed around the assumption that a user would remain attentive until a save completed.
+
+Nobody remained attentive all the time. People got on buses. Someone called. A child needed help. The kettle boiled. A doorbell rang. A man became annoyed and closed the page.
+
+Tyler was still annoyed.
+
+“I want the schedule fixed,” he said.
+
+“Send me the organiser's message.”
+
+“You have it.”
+
+“I want the original.”
+
+Tyler forwarded it. Joseph restored the missing time, but he did not mark the action as Tyler's. He recorded it as a correction made by himself, with the original message attached as its source.
+
+“Why did you do that?” Tyler asked.
+
+“Because I made the correction.”
+
+“But I entered it.”
+
+“You entered it locally. It never reached the shared record.”
+
+“So it didn't happen?”
+
+Joseph glanced at him. “It happened. It just wasn't committed.”
+
+Tyler made a face. “That's a horrible distinction.”
+
+“It's an important one.”
+
+Kirk had been watching the activity history. “We should be able to preserve the attempted action too. Not as an accepted change, but as an interrupted submission. Then the person can see what they tried to do.”
+
+Joseph considered it. “That could create a lot of noise.”
+
+“Then label it clearly. Attempted, not committed.”
+
+Andrew came in and read the exchange. “And the person should be able to resume it.”
+
+Joseph opened his notebook. “You want a draft recovery queue.”
+
+“We want Tyler not to have to remember what the third time was.”
+
+Tyler nodded. “I would appreciate that.”
+
+They changed the application. An interrupted submission remained attached to the user's session as a recoverable draft. The shared record did not treat it as an approved change. When the user returned, the application showed what had been entered, what had reached the server, and what still needed confirmation. A retry reused the original action identifier, so it could not accidentally create a second event.
+
+They tested it by disconnecting the network halfway through an edit. Then they closed the browser. Then they reopened it. The draft returned. They submitted it. The server confirmed it. The shared history showed the accepted change and retained the interrupted attempt as part of the record.
+
+Tyler tried again on his phone.
+
+“That's better,” he said.
+
+Joseph watched him complete the edit. “You still shouldn't do it while getting on a bus.”
+
+“I know.”
+
+“I'm just saying.”
+
+“I know, Joseph.”
+
+God Daddy appeared behind them, carrying a plate.
+
+“Can the application recover interrupted dinners?”
+
+“No,” Joseph said.
+
+“Then it's incomplete.”
+
+“It's an event application.”
+
+“Dinner is an event.”
+
+Andrew took a piece of toast from the plate. “He's got a point.”
+
+God Daddy looked pleased. “Thank you.”
+
+Tyler saved the schedule. This time he waited for the confirmation. The new time appeared on Andrew's screen, then Kirk's. Joseph checked the activity record and found the expected identifier, timestamp, account, and source.
+
+Nothing dramatic had happened. No one had tried to take control of anything. The network had simply failed at an inconvenient moment, and a person had trusted a message that was too easy to misunderstand.
+
+Tyler put his phone away.
+
+“I'm going to get the bus.”
+
+“Don't edit anything,” Joseph said.
+
+“I'm not.”
+
+“Good.”
+
+Tyler left.
+
+Kirk stayed at the table, reading through the test results. “You know, most people aren't going to think about any of this.”
+
+“They shouldn't have to.”
+
+“Exactly.”
+
+Joseph looked at the application. It had become more dependable by making its own uncertainty visible. It could say that an action was pending, that a connection had failed, that a record had changed, that someone needed to decide. It could preserve a person's attempt without pretending the attempt had succeeded.
+
+He closed the test report.
+
+God Daddy sat down opposite him. “I have a claim.”
+
+“No.”
+
+“You haven't heard it.”
+
+“I know what it is.”
+
+“Then the system is learning.”
+
+Kirk laughed. Joseph tried not to.
+
+God Daddy placed the plate between them. “Fine. No points. Eat something.”
+
+Joseph looked at the toast.
+
+“Is this part of the application?”
+
+“It is now.”
+
+And, because the plate was there and the work was finished for the moment, he took a piece.

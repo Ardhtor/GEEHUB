@@ -11,7 +11,7 @@
   const esc=v=>String(v??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
   const INSCRIPTION_KEY='geehub-inscription-outbox-v1';
-  const INSCRIBABLE_TYPES=new Set(['ARRIVAL','NOTICE','ENCOUNTER','OFFER','TRANSFORM','RETURN','MEMORY','UTTERANCE','DESIRE_SIGNAL','OBSERVE','MOVE','WRITE','DECISION','ACTION','NAVIGATE','CREATE','EDIT','SELECT','INSPECT']);
+  const INSCRIBABLE_TYPES=new Set(['ARRIVAL','NOTICE','ENCOUNTER','OFFER','TRANSFORM','RETURN','MEMORY','UTTERANCE','DESIRE_SIGNAL','OBSERVE','MOVE','WRITE','DECISION','ACTION','NAVIGATE','CREATE','EDIT','SELECT','INSPECT','USER_ACTION','USER_FOCUS','WORLD_RESPONSE']);
   const readInscriptionOutbox=()=>{try{const v=JSON.parse(localStorage.getItem(INSCRIPTION_KEY)||'[]');return Array.isArray(v)?v:[]}catch{return []}};
   const writeInscriptionOutbox=items=>{try{localStorage.setItem(INSCRIPTION_KEY,JSON.stringify(items.slice(-200)))}catch{}};
   const upsertPendingEvent=event=>{

@@ -2,7 +2,7 @@
 
 **Work:** *The Kirk Expedition*  
 **Status:** working editorial map, 25 November 2026  
-**Scope:** canonical Chapters I–X and the supporting Book II spatial, relationship, Evermeasure, and expansion-paper records.  
+**Scope:** Chapters I–XIII and the supporting Book II spatial, relationship, Evermeasure, and expansion-paper records.  
 **Purpose:** preserve the order of events, distinguish established facts from unresolved questions, and guide the whole-book revision without inventing dates, measurements, or outcomes.
 
 This map is a navigation aid for revision, not a replacement for the chapters. The scenes remain the source of narrative truth. Where the chapters establish sequence but not elapsed time, the map records the sequence and leaves the calendar open. Where a place has been named but not surveyed, it remains named and unmeasured. Promises remain choices renewed through conduct; the chronology records what has happened without deciding in advance how a relationship must develop.
@@ -196,3 +196,11 @@ Chase experiences an overwhelming sense of presence while surveying the western 
 Chase returns from the western shelf with the rabbit he hunted and tells Andrew what he can of the experience recorded in Chapter XI. Andrew listens without turning it into a theory or claiming to share it. They prepare supper together, agree to return to the shelf, and plan to compare two compasses because one drifted near the stones.
 
 **State carried forward:** the personal account remains separate from the survey; the western shelf remains accessible; compass drift near the stones requires a comparative check. Chase and Andrew will return together. No new geographic feature or supernatural explanation is established.
+
+### Movement 12 — the second compass
+
+**Source:** [Chapter XIII — The Second Compass](chapters/BOOK_II_CHAPTER_XIII_THE_SECOND_COMPASS.md)
+
+Chase and Andrew return to the western shelf and compare two instruments. They agree on open ground, while one compass shows a repeatable local deviation beside a narrow seam in a stone. The men record instrument positions, bearings, and photographs without disturbing the seam. Tyler arrives with pastries and suggests checking the old maintenance records before consulting anyone who might identify the feature. At the Measure House, the survey observation is filed separately from Chase's personal-experience account, with a location cross-reference only.
+
+**State carried forward:** the local deviation is repeatable but its cause is unidentified. The stone and seam remain undisturbed. The maintenance register has not yet been searched; the old work records and a knowledgeable survey or grounds worker are the next sources to consult. The personal-experiences register does not become survey evidence.

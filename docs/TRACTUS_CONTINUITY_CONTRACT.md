@@ -105,3 +105,16 @@ Every canon update records a concrete mismatch type (`who`, `where`, `when`, `wh
 The governing principle is specified in [lore/RECIPROCAL_TRANSFORMATION.md](../lore/RECIPROCAL_TRANSFORMATION.md). GEEHUB and its user participate in a continuing exchange: user direction changes the shared environment, while the environment returns developed possibilities, consequences, and connections. The user's decisions govern canon and priorities. Tractus may take grounded initiative within delegated scope, but must not convert unsupported inference into user intent or silently overwrite established history.
 
 A meaningful change begins from an inherited state, records the encounter or decision that prompted it, identifies the resulting difference, and propagates only to supported dependent records. Keep uncertain consequences provisional. Preserve prior versions and provenance. Retrieval alone does not authorize canon revision; the adaptive-memory and versioning requirements above remain in force. A change is integrated when its prior state, cause, resulting state, affected relationships, unresolved elements, and next available passage can be traced.
+
+
+## Observation, movement, and work as productive events
+
+A character's presence in the world is not limited to dialogue or plot milestones. Observation, ambulation, inspection, selection, writing, making, and deliberate action are productive activities. They can generate narrative, alter relationships, reveal environmental facts, and create artifacts. Tractus must therefore treat them as first-class occurrences rather than incidental prose.
+
+The shared browser interaction bus exposes `record(type, details)`, with focused helpers `observe(details)`, `move(details)`, `write(details)`, `decide(details)`, and `act(details)`. These helpers emit event records through the same inscription path as other shared interactions. Supported event types include `OBSERVE`, `MOVE`, `WRITE`, `DECISION`, and `ACTION`, alongside arrival, encounter, offer, transformation, memory, and dialogue events.
+
+An observation should say who or what was observed, where it happened when known, and what changed in the observer's understanding. A movement record should capture origin, destination, route or transition, and any encounter that mattered. A writing or making record should identify the resulting artifact or work-in-progress. An action record should describe the chosen action and its consequence. Keep these records proportionate: do not turn every pointer movement or incidental interface redraw into a world event.
+
+The browser outbox is only a delivery buffer. Events remain explicitly local-only until the server returns a durable inscription receipt. The canonical activity stream, artifact record, and ledger remain the shared record. Repeated delivery uses the same event ID; a retry must never create a second occurrence.
+
+This closes an important continuity gap: characters can now contribute to the living world by looking, moving, noticing, deciding, and making—not only by speaking.

@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ACTIVITY_LOG = ROOT / "engine" / "activity.jsonl"
 ARTIFACT_DIR = ROOT / "artifacts" / "activity-events"
 ARTIFACT_INDEX = ROOT / "artifacts" / "index.json"
+CURRENT_WORLD = ROOT / "engine" / "current-world.json"
 OUTBOX = ROOT / "dropbox_outbox"
 
 
@@ -111,6 +112,70 @@ def inscribe(event: dict, source: str) -> dict:
     candidate["id"] = candidate.get("event_id") or candidate.get("id")
     candidate["at"] = candidate.get("timestamp") or candidate.get("at")
     return inscribe_event(candidate, source=source)
+
+def _update_current_world(record: dict, source: str, event_count: int) -> None:
+    """Refresh the derived current-world view from the canonical inscribed event."""
+    state = _read_json(CURRENT_WORLD, {
+        "version": 1,
+        "id": "tractus-current-world",
+        "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
+        "event_count": 0,
+        "current_location": None,
+        "focus": None,
+        "actors": {},
+        "latest_event": None,
+        "history": [],
+    })
+    summary = {
+        "id": record["id"],
+        "type": record.get("type") or "EVENT",
+        "title": record.get("title") or record["id"],
+        "body": record.get("body") or record.get("description") or record.get("action") or record.get("text") or "",
+        "at": record["occurred_at"],
+        "source": source,
+    }
+    history = state.get("history")
+    if not isinstance(history, list):
+        history = []
+    if not any(item.get("id") == summary["id"] for item in history if isinstance(item, dict)):
+        history.append(summary)
+    state["history"] = history[-100:]
+    state["version"] = 1
+    state["id"] = "tractus-current-world"
+    state["description"] = "Derived live view; engine/activity.jsonl remains the canonical event history."
+    state["updated_at"] = record["occurred_at"]
+    state["event_count"] = max(int(state.get("event_count") or 0), int(event_count))
+    state["latest_event"] = summary
+
+    actor = record.get("actor") or record.get("from")
+    if isinstance(actor, str) and actor.strip():
+        actors = state.get("actors")
+        if not isinstance(actors, dict):
+            actors = {}
+        actors[actor] = {"last_event_id": record["id"], "type": summary["type"], "at": summary["at"]}
+        state["actors"] = actors
+
+    location_id = record.get("region_id") or record.get("regionId") or record.get("location_id")
+    if summary["type"] in {"ARRIVAL", "MOVE", "CROSSING", "ENCOUNTER"} and isinstance(location_id, str) and location_id:
+        state["current_location"] = {
+            "id": location_id,
+            "name": record.get("region_name") or record.get("location_name") or location_id,
+            "event_id": record["id"],
+            "at": summary["at"],
+        }
+
+    if summary["type"] in {"OBSERVE", "SELECT", "USER_FOCUS", "USER_ACTION"}:
+        target = location_id or record.get("section") or record.get("to")
+        state["focus"] = {
+            "target": target,
+            "title": summary["title"],
+            "context": record.get("map_scale") or record.get("sectionName") or record.get("section"),
+            "event_id": record["id"],
+            "at": summary["at"],
+        }
+
+    _write_json(CURRENT_WORLD, state)
+
 
 def _inscribe_event_locked(event: dict, source: str) -> dict:
     """Persist an occurred event once while the activity lock is held."""
@@ -211,6 +276,8 @@ def _inscribe_event_locked(event: dict, source: str) -> dict:
         artifacts.append(artifact)
         ledger["artifacts"] = artifacts[-5000:]
         _write_json(ARTIFACT_INDEX, ledger)
+
+    _update_current_world(record, source, len(existing_records) + (0 if event_id in existing_records else 1))
 
     OUTBOX.mkdir(parents=True, exist_ok=True)
     _ensure_json(OUTBOX / f"{event_id}.json", artifact)

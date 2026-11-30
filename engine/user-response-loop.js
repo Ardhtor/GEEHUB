@@ -17,7 +17,8 @@
   const labelFor=el=>{
     const section=el.closest('section[id],article[id],main[id]');
     const sectionName=section?.getAttribute('aria-label')||section?.querySelector('h1,h2,h3')?.textContent||section?.id||'GEEHUB';
-    const label=el.getAttribute('aria-label')||el.getAttribute('title')||el.dataset?.userResponse||el.textContent||el.getAttribute('href')||el.id||el.tagName;
+    const control=el.matches('input,select,textarea');
+    const label=el.getAttribute('aria-label')||el.getAttribute('title')||el.dataset?.userResponse||el.labels?.[0]?.textContent||(control?(el.id||el.name||el.tagName):(el.textContent||el.getAttribute('href')||el.id||el.tagName));
     return {section:section?.id||'world',sectionName:String(sectionName).trim().slice(0,90),label:String(label).trim().replace(/\s+/g,' ').slice(0,100)};
   };
   const categoryFor=section=>{
@@ -96,6 +97,18 @@
       // A control-specific event is already the authoritative record for this click.
       if(interactionSequence!==sequence)return;
       record('ACTION',detail);
+    });
+  },true);
+
+  document.addEventListener('change',event=>{
+    const el=event.target;
+    if(!el?.matches?.('select,input[type="checkbox"],input[type="radio"],input[type="range"]'))return;
+    if(root&&root.contains(el))return;
+    const detail=labelFor(el);
+    const sequence=interactionSequence;
+    Promise.resolve().then(()=>{
+      if(interactionSequence!==sequence)return;
+      record('ACTION',{...detail,label:'Changed '+detail.label});
     });
   },true);
 

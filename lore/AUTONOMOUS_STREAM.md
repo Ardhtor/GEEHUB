@@ -3157,3 +3157,11 @@ NICK: A detail returns in COLOSSAL ESCALATION: Cloud moves behind the upper floo
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was research/embodied-scale/colossal-escalation.json.
 
 Rule: comparison can become differentiation
+
+### Pulse 407 — ROUTE_OPEN / COLOSSAL ESCALATION / 2026-11-30T22:04:37.155212+00:00
+
+SETH: A line becomes visible between COLOSSAL ESCALATION and MUSCLE MYTH. The archive names the relation "THE CITY LEARNS HIS NAME".
+
+NICK: At monumental scale, routes and public spaces reorganize around a recognizable person without turning him into an anonymous landmark. The current place remains visible; the route is open, but nobody has crossed it yet.
+
+Rule: arrival activates aftermath

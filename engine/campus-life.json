@@ -1,6 +1,25 @@
 {
-  "cycle": 237,
+  "cycle": 238,
   "events": [
+    {
+      "id": "northgate-campus-00238",
+      "cycle": 238,
+      "world_pulse": 407,
+      "at": "2026-11-30T22:04:37.252151+00:00",
+      "region": "northgate-library",
+      "title": "THE LATE READING ROOM",
+      "kind": "research",
+      "participants": [
+        "Marek Ionescu",
+        "Elliot Ward",
+        "Noah Bell"
+      ],
+      "description": "The oak reading hall settles into its evening rhythm. A student edits a short film in the lower media suite while two others compare notes at a green-shaded lamp. Someone finds a reference that had eluded the group all week and quietly sends the page number around.",
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-11-30T22:04:37.252151+00:00",
+      "inscription": "same-event",
+      "inscription_source": "northgate-campus-engine"
+    },
     {
       "id": "northgate-campus-00237",
       "cycle": 237,
@@ -4496,27 +4515,27 @@
   ],
   "attendance": {
     "Dan Roman": 183,
-    "Marek Ionescu": 128,
-    "Elliot Ward": 146,
-    "Noah Bell": 146,
+    "Marek Ionescu": 129,
+    "Elliot Ward": 147,
+    "Noah Bell": 147,
     "Adrian Varga": 145
   },
   "last_event": {
-    "id": "northgate-campus-00237",
-    "cycle": 237,
-    "world_pulse": 406,
-    "at": "2026-11-30T22:03:59.374035+00:00",
-    "region": "athletic-commons",
-    "title": "THE EVENING TRAINING GROUP",
-    "kind": "training",
+    "id": "northgate-campus-00238",
+    "cycle": 238,
+    "world_pulse": 407,
+    "at": "2026-11-30T22:04:37.252151+00:00",
+    "region": "northgate-library",
+    "title": "THE LATE READING ROOM",
+    "kind": "research",
     "participants": [
-      "Dan Roman",
-      "Noah Bell",
-      "Adrian Varga"
+      "Marek Ionescu",
+      "Elliot Ward",
+      "Noah Bell"
     ],
-    "description": "The training group gathers beneath the high timber roof. They move through warm-ups, careful sets and recovery work, trading observations about technique. Afterward they linger by the pool windows, making plans to walk back to the dormitory together.",
+    "description": "The oak reading hall settles into its evening rhythm. A student edits a short film in the lower media suite while two others compare notes at a green-shaded lamp. Someone finds a reference that had eluded the group all week and quietly sends the page number around.",
     "status": "OCCURRED_AND_INSCRIBED",
-    "occurred_at": "2026-11-30T22:03:59.374035+00:00",
+    "occurred_at": "2026-11-30T22:04:37.252151+00:00",
     "inscription": "same-event",
     "inscription_source": "northgate-campus-engine"
   },

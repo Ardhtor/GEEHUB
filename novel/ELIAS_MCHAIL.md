@@ -127,3 +127,101 @@ He leaned down and murmured, “You look happy.”
 “I am.”
 
 “Good,” he said, and kissed me before we went to find dinner.
+
+## IV. Dinner, With Opinions
+
+We found a place that served fish, potatoes, and a salad Elias considered unnecessarily ambitious.
+
+He studied the menu for a long time.
+
+“You said you had standards,” I told him.
+
+“I do.”
+
+“You've been reading the same three lines.”
+
+“I'm comparing.”
+
+The other man sat opposite us, still faintly sunburned from the beach. He had ordered immediately and was now watching Elias with the patience of someone who had seen this performance before.
+
+“You could ask the waiter,” he said.
+
+“I know what I want.”
+
+“Then why are you reading?”
+
+“Because I want to know what I'm rejecting.”
+
+I laughed. Elias looked at me, betrayed.
+
+“You're supposed to be on my side.”
+
+“I am. I want to hear the full argument.”
+
+He ordered grilled fish and potatoes. I chose pasta. The other man had something with rice and vegetables, and when the plates arrived he offered us both a taste. Elias accepted, then spent a moment inspecting the seasoning.
+
+“Good?” I asked.
+
+“Very good.”
+
+“Say it properly.”
+
+He took another forkful. “It's excellent.”
+
+The other man leaned back, satisfied. “There. We can all go home.”
+
+We stayed longer than we had planned. The conversation moved through training, the odd things people said at the gym, the differences between a man who wanted to be strong and a man who wanted everyone to know he was strong. Elias was funny without trying to win the conversation. He had a way of describing a person that made the whole table laugh, then pausing before the joke became cruel.
+
+I watched him while he spoke. His hands were large around the glass. His shoulders filled the back of the chair, and he sat with the ease of someone who knew exactly how much room he occupied. He did not need to prove it to the other man. That was perhaps what I liked most about them together: they could recognise one another without turning the recognition into a contest.
+
+When the meal was over, the other man paid for his own dinner and said he was walking in the opposite direction.
+
+“See you around,” he said.
+
+“Probably,” Elias replied.
+
+There was no awkwardness in it. No promise was made, and no explanation was needed. He shook my hand, then Elias's, and disappeared down the street.
+
+Elias watched him go.
+
+“You like him,” I said.
+
+“I do.”
+
+“Are you going to see him again?”
+
+“Maybe. He seems nice.”
+
+I slipped my hand into his. “You don't have to make it into anything.”
+
+“I know, sweetheart.”
+
+We walked toward the water. Elias asked whether I had enjoyed dinner. I said I had, although the pasta had been too salty. He said that was because I had chosen badly. I reminded him that he had spent twenty minutes reading the menu and still ordered potatoes.
+
+“Potatoes are reliable.”
+
+“So am I.”
+
+He looked down at me. “You are.”
+
+It was a simple answer. He did not dress it up. We walked another block before he squeezed my hand and asked whether I wanted to get something sweet.
+
+“Didn't we just eat?”
+
+“That's why I know we're ready.”
+
+We found a little place still open near the corner. Elias bought two small pastries and gave me the better one without asking which I wanted. I broke it in half and gave some back to him.
+
+He shook his head. “You always do that.”
+
+“Do what?”
+
+“Make sure I get some.”
+
+“It's a pastry.”
+
+“I know.”
+
+He ate it anyway. Then he bent down and kissed me beneath the streetlamp, careful not to crush the paper bag between us.
+
+We went home slowly. The evening had not made a decision about the other man. It had not needed to. Elias was beside me, warm and solid, already asking what we should have for breakfast.

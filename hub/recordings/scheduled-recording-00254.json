@@ -1,0 +1,79 @@
+{
+  "id": "scheduled-recording-00254",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "muscle-myth",
+  "position": {
+    "x": 52,
+    "y": 84,
+    "z": 0
+  },
+  "camera": {
+    "x": 52,
+    "y": 84,
+    "z": 1.7,
+    "heading": 82,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "joseph",
+    "scale": 18.78,
+    "priorScale": 18.66,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 18.78,
+    "clearance": 0.0532,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 1,
+    "relation": "THE CITY LEARNS HIS NAME"
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "colossal-escalation",
+      "name": "COLOSSAL ESCALATION"
+    },
+    {
+      "type": "region",
+      "id": "muscle-myth",
+      "name": "MUSCLE MYTH"
+    },
+    {
+      "type": "relation",
+      "title": "THE CITY LEARNS HIS NAME"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 18.66,
+      "to": 18.78
+    },
+    {
+      "property": "location.regionId",
+      "from": "colossal-escalation",
+      "to": "muscle-myth",
+      "relation": "THE CITY LEARNS HIS NAME"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0536,
+      "to": 0.0532
+    }
+  ],
+  "intent": "LONG PLAY / COLOSSAL ESCALATION → MUSCLE MYTH / JOSEPH",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 254,
+    "previousRegionId": "colossal-escalation",
+    "regionId": "muscle-myth",
+    "relation": "THE CITY LEARNS HIS NAME",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 18.66,
+    "scaleBaselineTo": 18.78
+  },
+  "timestamp": "2026-11-30T02:52:57.253Z"
+}

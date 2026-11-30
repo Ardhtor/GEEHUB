@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00253.json",
+  "activeRecording": "./recordings/scheduled-recording-00254.json",
   "activeEncounter": {
-    "regionId": "colossal-escalation",
-    "regionName": "COLOSSAL ESCALATION",
+    "regionId": "muscle-myth",
+    "regionName": "MUSCLE MYTH",
     "subject": {
-      "agent": "andrew",
-      "scale": 18.66,
+      "agent": "joseph",
+      "scale": 18.78,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / MUSCLE MYTH → COLOSSAL ESCALATION / ANDREW",
+    "intent": "LONG PLAY / COLOSSAL ESCALATION → MUSCLE MYTH / JOSEPH",
     "continuity": [
       "face",
       "identity",
@@ -21,13 +21,13 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 18.58× → 18.66×",
-      "MUSCLE MYTH → COLOSSAL ESCALATION",
+      "scale 18.66× → 18.78×",
+      "COLOSSAL ESCALATION → MUSCLE MYTH",
       "relation: THE CITY LEARNS HIS NAME",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
-    "previousRegionId": "muscle-myth"
+    "previousRegionId": "colossal-escalation"
   },
   "rendererContract": "./renderer-contract.json",
   "rendererQueues": {
@@ -37,18 +37,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-11-29T21:18:56.694Z",
+  "snapshot": "2026-11-30T02:52:57.253Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 253,
-    "agent": "andrew",
-    "previousRegionId": "muscle-myth",
-    "regionId": "colossal-escalation",
+    "cycle": 254,
+    "agent": "joseph",
+    "previousRegionId": "colossal-escalation",
+    "regionId": "muscle-myth",
     "relation": "THE CITY LEARNS HIS NAME",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 18.58,
-    "scale": 18.66,
-    "recording": "scheduled-recording-00253",
-    "at": "2026-11-29T21:18:56.694Z"
+    "previousScale": 18.66,
+    "scale": 18.78,
+    "recording": "scheduled-recording-00254",
+    "at": "2026-11-30T02:52:57.253Z"
   }
 }

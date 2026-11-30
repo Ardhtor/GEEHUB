@@ -50,6 +50,14 @@ Their domestic scale is essential. Meals, drives, jokes, work, arguments, rest, 
 - Its narrative now runs through Section LVII, “The Things That Came Back.” Section LVII follows reports from the Convent, Northgate, and Bluewater Quay, with local decisions and unresolved ownership preserved. Section LIII, “The Morning Meeting,” establishes His business and operational leadership; Section LIV shows Him keeping a personal commitment by picking the narrator up from school. Section LII, “The Number on the Screen,” develops His shared work and communications; Section LIII establishes His active business and operational leadership. Section LI, “A Man in the Room,” establishes God’s embodied presence; Section LII develops His ordinary participation in the men’s work and communications. God appears physically as a white American man; the older Section XXXVII continuation instruction and older index endpoints at XXXVII and XLIV are stale.
 - The Expansion Atlas and People volume are supporting records, not substitute manuscripts.
 
+### Book IV — *The Art of Being Unforgivable* (working title)
+
+- Source manuscript: [Book IV — The Art of Being Unforgivable](BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md).
+- A new Joseph-centred fourth book, opened at the user's direction. Its working title and eventual scope remain open.
+- Joseph is allowed to be genuinely villainous: sardonic, manipulative, ambitious, vain, and entertained by the schemes he devises. Do not reduce his conduct to misunderstood goodness or excuse it because other characters love him.
+- The other men can love Joseph while opposing him, refusing his plans, and holding him accountable. Affection is neither absolution nor a reward for virtue.
+- Chapter I, “A Perfectly Reasonable Proposal,” establishes this tension through a proposed power grab and the others' response. Continue by following the consequences, Joseph's independent aims, and the relationships around him; do not lock the book into a fixed villain-redemption arc.
+
 ### Standalone romance — *Elias Mchail*
 
 - Source manuscript: [Elias Mchail](ELIAS_MCHAIL.md).

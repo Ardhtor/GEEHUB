@@ -131,9 +131,13 @@ This is the local navigation page for `novel/`. The lists below link to immediat
 - [Kirk Expedition Completion Register](./BOOK_II_COMPLETION_REGISTER.md) — current source census covers Chapters I–XIII; only I–IX have the earlier body-level edit pass.
 - [Kirk Expedition Chronology and Open Threads](./BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md) — thirteen-chapter event order, relationship continuity, geographic state, unresolved questions, and canonical revision order.
 
-## Kirk ExpeditionI — The Many Open Ends
+## Book II — The Golden Lion and the Seven Great Houses
 
-- [The Many Open Ends — working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Kirk ExpeditionI source; current narrative reaches Section LVIII, “Lunch for the Archive,” where Tyler insists the record preserve completed observations as well as unresolved work.
+- [The Golden Lion and the Seven Great Houses](../lore/MUSCLE_MYTH_GENTLE_KING_LION.md) — the numbered second book, a distinct long-form saga through Chapter XXXVI, “The Wedge in the Register.”
+
+## Book III — The Many Open Ends
+
+- [The Many Open Ends — working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Book III source; current narrative reaches Section LVIII, “Lunch for the Archive,” where Tyler insists the record preserve completed observations as well as unresolved work.
 
 ## Kirk Expedition — separate long-form narrative
 

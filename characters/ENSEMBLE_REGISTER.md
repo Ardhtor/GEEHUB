@@ -27,11 +27,11 @@ These characters have direct links to the Confluence, the Collegiate Belt, Ridge
 - **Daniel Goebel** — adult man in the Scale Commons, whose growth is registered through footwear, fit, and movement. [Record](records/DANIEL_GOEBEL.md)
 - **Teal Titan** — distinct fictional entity and production lineage; do not collapse it into Marcus or Joey. [Record](records/TEAL_TITAN.md)
 
-## Book II and Kirk's residential world
+## Kirk Expedition and Kirk's residential world
 
 These relationships and residents must be handled with their existing privacy and continuity constraints. They do not become public knowledge merely because a chapter includes them.
 
-- **Kirk** — central to the Book II residential and relationship continuity; consult the relevant novel and relationship records before writing.
+- **Kirk** — central to the Kirk Expedition residential and relationship continuity; consult the relevant novel and relationship records before writing.
 - **Michael Brock** — adult man; his gentle relationship with Kirk is private. [Record](records/MICHAEL_BROCK.md)
 - **Robert Laskin** — resident of Kirk's paired residential country; Laskin Mansion is his established home. [Record](records/ROBERT_LASKIN.md)
 
@@ -75,4 +75,4 @@ These men and figures have their own story homes. Do not transplant them into th
 
 ## Current editorial direction
 
-The next manuscript pass should widen beyond the original six. It should examine the later Confluence material already featuring Marcus, Dan Roman, Mateo and the Mexiancas, Brograntimax and the Dad Convent crew, as well as the baseball team and Northgate connections. It should also check the separate Book II, Grand Meridian, Cabin, Fingerlands, Scale Commons, and Men at the Terminal branches for underdeveloped men and relationships. The aim is not to merge all those stories into one room; it is to give the whole corpus equivalent narrative seriousness.
+The next manuscript pass should widen beyond the original six. It should examine the later Confluence material already featuring Marcus, Dan Roman, Mateo and the Mexiancas, Brograntimax and the Dad Convent crew, as well as the baseball team and Northgate connections. It should also check the separate Kirk Expedition, Book II Golden Lion, Grand Meridian, Cabin, Fingerlands, Scale Commons, and Men at the Terminal branches for underdeveloped men and relationships. The aim is not to merge all those stories into one room; it is to give the whole corpus equivalent narrative seriousness.

@@ -4256,9 +4256,11 @@ He read it, grinned, and called Andrew over.
 
 Andrew glanced at the label. “Don't be a child.”
 
+Tyler gave a low, contemptuous grunt. “You first.”
+
 “I'm not the one who labelled a pipe diaper water.”
 
-Kirk came in, took one look, and barked a laugh. “That's fucking revolting.”
+Kirk came in, took one look, and barked a laugh. “That's fucking revolting.” He made a rough noise in his throat and shook his head. “Who the hell writes that on a pipe?”
 
 “It's a label,” Andrew said.
 
@@ -4290,7 +4292,7 @@ Jerry stared at him. “You said that like you've seen it.”
 
 “I've seen enough of this building to know I don't want to drink anything in it.”
 
-Tyler started laughing. Andrew told him to shut up. Tyler told Andrew to stop acting like a fucking school inspector. The exchange got louder, then more specific, as each man accused the other of having the sort of imagination that would make the label necessary.
+Tyler started laughing, a sharp snort that turned into a low grunt when Andrew shoved his shoulder. Andrew told him to shut up. Tyler told Andrew to stop acting like a fucking school inspector. The exchange got louder, then more specific, as each man accused the other of having the sort of imagination that would make the label necessary.
 
 God Daddy took the clipboard from Andrew.
 
@@ -4302,7 +4304,7 @@ Jerry raised his cup. “There goes my plan for lunch.”
 
 “Look who's talking. You eat like a man who lost a bet.”
 
-Kirk stepped toward him. Jerry didn't move. Tyler made an appreciative noise, as if the two of them were about to perform a public service.
+Kirk stepped toward him with a low growl. Jerry didn't move; he only gave a small, dismissive grunt. Tyler made an appreciative noise, as if the two of them were about to perform a public service.
 
 God Daddy looked up.
 
@@ -4310,7 +4312,7 @@ God Daddy looked up.
 
 Jerry nodded. “Fair.”
 
-Kirk muttered something about the coffee.
+Kirk muttered something about the coffee and gave a disgusted snort.
 
 “What was that?” God Daddy asked.
 
@@ -4354,6 +4356,8 @@ Kirk pointed at Jerry, who was not even in the room yet.
 
 “Very mature,” Andrew said.
 
+Joey grunted. “Didn't ask you to grade it.”
+
 “It's called delegation,” Tyler replied.
 
 God Daddy came in and put the inspection photographs on the table. “The room is safe to enter. The line is isolated. The label is not a diagnosis. Tell people that and stop embellishing it.”
@@ -4362,7 +4366,7 @@ God Daddy came in and put the inspection photographs on the table. “The room i
 
 “You're making it sound as if we have a sewage fountain.”
 
-Joey laughed so hard he had to sit down.
+Joey laughed so hard he had to sit down, still making helpless little grunting sounds as he tried to catch his breath.
 
 Jerry arrived and heard the last sentence. “You do?”
 
@@ -4370,7 +4374,7 @@ Jerry arrived and heard the last sentence. “You do?”
 
 “Shame. It would explain the coffee.”
 
-Kirk threw a balled-up napkin at him. Jerry caught it and dropped it into Andrew's folder.
+Kirk gave a short, hostile grunt and threw a balled-up napkin at him. Jerry caught it and dropped it into Andrew's folder.
 
 “Evidence,” he said.
 
@@ -4388,13 +4392,13 @@ God Daddy nodded to Andrew. “Record the findings exactly. Keep the cap in plac
 
 The plumber finished his report and left. For several seconds the room was quiet.
 
-Then Kirk said, “All that for a pipe that doesn't fucking do anything.”
+Then Kirk exhaled through his nose, gave a gravelly grunt, and said, “All that for a pipe that doesn't fucking do anything.”
 
 “It does one thing,” Andrew said. “It gives us a documented maintenance history.”
 
 “It gives us diaper water,” Tyler said.
 
-Jerry slapped the table. “I move that we establish a committee.”
+Jerry slapped the table. “I move that we establish a committee.” Kirk answered with a low, amused rumble.
 
 “No,” Andrew said.
 
@@ -4404,7 +4408,7 @@ Jerry slapped the table. “I move that we establish a committee.”
 
 “I just did.”
 
-Kirk leaned back. “Put me down as treasurer. I want to know where the money goes.”
+Kirk leaned back with a grunt. “Put me down as treasurer. I want to know where the money goes.”
 
 “There is no money,” Andrew said.
 
@@ -4510,7 +4514,7 @@ Jerry raised a finger. “What about the committee minutes?”
 
 “I'm preventing you from inventing an institution to avoid doing anything useful.”
 
-Kirk laughed. Jerry looked at him.
+Kirk gave a rough, chest-deep laugh. Jerry looked at him.
 
 “You're only laughing because I haven't made you treasurer.”
 
@@ -4542,7 +4546,7 @@ The building opened its first rooms the following week. The staffing rota was co
 
 Joey started calling Kirk's coffee “laundry water.”
 
-Kirk retaliated by telling everyone Joey had been banned from the kitchen.
+Kirk retaliated with a grunt of disgust and told everyone Joey had been banned from the kitchen.
 
 Tyler made a sign and stuck it to the refrigerator:
 
@@ -4550,7 +4554,7 @@ Tyler made a sign and stuck it to the refrigerator:
 
 Andrew tore it down.
 
-Tyler put it back.
+Tyler put it back. Andrew made a strangled noise; Tyler answered with a smug little grunt.
 
 God Daddy watched them do it twice before speaking.
 
@@ -4584,7 +4588,7 @@ Jerry looked down at his cup. A brown drop had landed on his shirt.
 
 Kirk smiled. “Diaper water.”
 
-Jerry stared at him, then at the stain.
+Jerry stared at him, then at the stain. A low grunt escaped him before he found the words.
 
 “I'm going to have all of you investigated.”
 

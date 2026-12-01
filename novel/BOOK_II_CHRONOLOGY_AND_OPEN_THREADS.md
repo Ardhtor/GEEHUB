@@ -1,8 +1,9 @@
-# Book II — Chronology and Open-Thread Map
+# The Kirk Expedition — Chronology and Open-Thread Map
 
 **Work:** *The Kirk Expedition*  
-**Status:** working editorial map, 25 November 2026  
-**Scope:** Chapters I–XIII and the supporting Book II spatial, relationship, Evermeasure, and expansion-paper records.  
+**Status:** working editorial map, reconciled 1 December 2026  
+**Series status:** independent, unnumbered long-form narrative; not Book II.
+**Scope:** Chapters I–XIII and the supporting spatial, relationship, Evermeasure, and expansion-paper records.  
 **Purpose:** preserve the order of events, distinguish established facts from unresolved questions, and guide the whole-book revision without inventing dates, measurements, or outcomes.
 
 This map is a navigation aid for revision, not a replacement for the chapters. The scenes remain the source of narrative truth. Where the chapters establish sequence but not elapsed time, the map records the sequence and leaves the calendar open. Where a place has been named but not surveyed, it remains named and unmeasured. Promises remain choices renewed through conduct; the chronology records what has happened without deciding in advance how a relationship must develop.
@@ -179,7 +180,7 @@ The first body-level line-edit pass is complete. The next operation is the whole
 9. **Chapter IX:** preserve the Narrow Turn's technical progression, teamwork, and Andrew's scheduled conversation with Kirk. Let the physical result and the next appointment close the chapter without another abstract explanation of what the contest means.
 10. **Chapter X:** preserve the six authored roles and the distinction between proposal, observation, and measurement. The Record House remains unbuilt; the western route remains partly unresolved; the cabinet and movement course remain prototypes.
 
-After each line-edit, fetch the committed source again, recalculate the narrative word count excluding the continuity record, update the source hash, and review its influence on the atlas, relationship records, indexes, and later chapters. The final whole-book pass must check chronology, spatial continuity, character agency, repeated motifs, point of view, and the balance between direct observation and interpretation. Book II is not complete until its ending has been earned and the entire manuscript has passed this final continuity and copyedit review.
+After each line-edit, fetch the committed source again, recalculate the narrative word count excluding the continuity record, update the source hash, and review its influence on the atlas, relationship records, indexes, and later chapters. The final whole-book pass must check chronology, spatial continuity, character agency, repeated motifs, point of view, and the balance between direct observation and interpretation. The Kirk Expedition is not complete until its ending has been earned and the entire manuscript has passed this final continuity and copyedit review.
 
 ### Movement 10 — The man who saw God
 

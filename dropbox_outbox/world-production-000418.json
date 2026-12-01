@@ -1,0 +1,21 @@
+{
+  "id": "world-production-000418",
+  "created_at": "2026-12-01T01:24:44.793263+00:00",
+  "source": "GEEHUB autonomous world engine",
+  "kind": "world-production",
+  "title": "MEMORY / DEEP LORE / lore/DEEP_LORE.md",
+  "content": "NICK: A detail returns in DEEP LORE: The old phrase appears again in a different hand. One word has changed, but the spacing remains familiar; the archive keeps both versions without correction.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was lore/DEEP_LORE.md.",
+  "production_note": "The world resolved its memory rule and retained the earlier state.",
+  "lineage": {
+    "pulse": 418,
+    "actor": "TYLER",
+    "world": "DEEP LORE",
+    "region_id": "deep-lore",
+    "source": "lore/DEEP_LORE.md",
+    "phase": "MEMORY",
+    "relation": null
+  },
+  "canon": "unclassified",
+  "dreamable": true,
+  "next_action": "continue the retained world state"
+}

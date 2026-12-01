@@ -3245,3 +3245,11 @@ SETH: Several scratches on the wall resolve into marks made at different times. 
 NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
 
 Rule: approach extends geography
+
+### Pulse 418 — MEMORY / DEEP LORE / 2026-12-01T01:24:44.793263+00:00
+
+NICK: A detail returns in DEEP LORE: The old phrase appears again in a different hand. One word has changed, but the spacing remains familiar; the archive keeps both versions without correction.
+
+SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was lore/DEEP_LORE.md.
+
+Rule: comparison can become differentiation

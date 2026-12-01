@@ -1,5 +1,5 @@
 {
-  "pulse": 417,
+  "pulse": 418,
   "events": [
     {
       "pulse": 1,
@@ -8191,6 +8191,28 @@
       "occurred_at": "2026-12-01T01:24:10.588124+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000418",
+      "pulse": 418,
+      "time": "2026-12-01T01:24:44.793263+00:00",
+      "actor": "TYLER",
+      "world": "DEEP LORE",
+      "region_id": "deep-lore",
+      "previous_region_id": "deep-lore",
+      "phase": "MEMORY",
+      "source": "lore/DEEP_LORE.md",
+      "desire_state": "recognition",
+      "action": "NICK: A detail returns in DEEP LORE: The old phrase appears again in a different hand. One word has changed, but the spacing remains familiar; the archive keeps both versions without correction.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was lore/DEEP_LORE.md.",
+      "narrative_rule": "comparison can become differentiation",
+      "relation": null,
+      "next_region": null,
+      "pressure": 0.94,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-01T01:24:44.793263+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -8241,12 +8263,12 @@
     "northgate-library": 360,
     "athletic-commons": 336.5
   },
-  "pressure": 0.9,
+  "pressure": 0.9400000000000001,
   "memory": 1.0,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 10,
     "creative/luke-bwomph.json": 20,
-    "lore/DEEP_LORE.md": 19,
+    "lore/DEEP_LORE.md": 20,
     "world.json": 20,
     "research/embodied-scale/README.md": 20,
     "archive/male-harem/README.md": 18,
@@ -8267,12 +8289,12 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 1,
+  "phase": 2,
   "active_region": "deep-lore",
-  "current_phase": "ATMOSPHERE",
-  "current_desire_state": "attention",
-  "current_question": "What does this place do while nobody intervenes?",
-  "current_narrative_rule": "approach extends geography",
+  "current_phase": "MEMORY",
+  "current_desire_state": "recognition",
+  "current_question": "Which detail remains from the prior state?",
+  "current_narrative_rule": "comparison can become differentiation",
   "next_relation": null,
   "long_play": {
     "cycle": 255,

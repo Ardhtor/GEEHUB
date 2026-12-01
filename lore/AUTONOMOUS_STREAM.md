@@ -3221,3 +3221,11 @@ NICK: A detail returns in COLOSSAL ESCALATION: Cloud moves behind the upper floo
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was research/embodied-scale/colossal-escalation.json.
 
 Rule: comparison can become differentiation
+
+### Pulse 415 — ROUTE_OPEN / COLOSSAL ESCALATION / 2026-12-01T01:23:46.860700+00:00
+
+SETH: A line becomes visible between COLOSSAL ESCALATION and DEEP LORE. The archive names the relation "THE NAME SURVIVES THE SCALE".
+
+NICK: A changed body remains reachable through name, gesture, bond, place, and memory. The current place remains visible; the route is open, but nobody has crossed it yet.
+
+Rule: arrival activates aftermath

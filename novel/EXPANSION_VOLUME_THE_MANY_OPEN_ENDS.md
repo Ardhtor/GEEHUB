@@ -4243,3 +4243,243 @@ There would be another meeting tomorrow. There would be more changes, more compl
 And, apparently, there would be another discussion about coffee.
 
 He put that on the list too.
+
+## LXIV. Diaper Water
+
+Tyler found the words on a pipe behind the service-room door. They had been written on a strip of old masking tape, the ink faded but legible.
+
+DIAPER WATER.
+
+He called Andrew, who read it twice.
+
+“Don't touch it.”
+
+“I wasn't going to drink it.”
+
+“I didn't say you were.”
+
+Kirk arrived and looked at the label. “That's unfortunate.”
+
+“It's a pipe,” Andrew said. “The label is old.”
+
+“It's still a very specific label.”
+
+God Daddy came in, read the tape, and traced the visible pipe with His eyes. “Do we know where it goes?”
+
+“No,” Andrew said. “The current drawings don't show it.”
+
+“Then it stays closed until we identify it. Photograph the label, mark the valve as unidentified, and have the plumber trace the line. No one reconnects it or removes the label before inspection.”
+
+Tyler folded his arms. “You don't want to know what the water is?”
+
+“I want to know what the line serves, whether it is connected, and whether it is safe. The label is not an answer.”
+
+Jerry arrived while Andrew was entering the maintenance request. He read the words over his shoulder.
+
+“Diaper water?”
+
+“It's on a pipe,” Tyler said.
+
+“That's not the same as having it.”
+
+“That's what we've been saying.”
+
+Jerry studied the request. “Unidentified legacy line. Isolated pending inspection. Very responsible. Also the least interesting possible description of diaper water.”
+
+“We're not writing the maintenance record for your entertainment,” Andrew said.
+
+“No, and that's why the maintenance record is so disappointing.”
+
+God Daddy held out His hand. Jerry returned the clipboard.
+
+“Do not touch the valve,” He said.
+
+“I wasn't going to.”
+
+“Do not taste the water.”
+
+Jerry looked offended. “I wasn't going to do that either.”
+
+Tyler had to leave the room.
+
+The maintenance request was entered under the proper category. Tyler added a private note to the team's working list: *Do not confuse diaper water with drinking water.*
+
+Andrew deleted it.
+
+Tyler restored it.
+
+God Daddy saw both edits. “Leave the note. It is unnecessary, but not harmful.”
+
+Jerry looked impressed. “A ruler who permits an unnecessary note. That's generous.”
+
+“One unnecessary note,” God Daddy said. “Do not mistake it for a policy.”
+
+Tyler wrote beneath it: *One unnecessary note used.*
+
+Andrew closed the clipboard. The pipe remained isolated. The inspection was booked. The label stayed where it was.
+
+The phrase, however, had already escaped.
+
+## LXV. The Water Committee
+
+By the next morning, three people had asked about the pipe. A cleaner wanted to know whether the service room was safe to enter. A contractor had assumed the building possessed a specialist water system. The receptionist had heard Tyler tell Joey not to put his bottle anywhere near the diaper water.
+
+God Daddy dealt with the questions in order. The room was safe to enter; the valve and isolated line were not to be touched. No specialist system had been identified. The phrase was an old label, not the name of a service.
+
+Tyler listened. “You're making it sound very dull.”
+
+“It is dull,” God Daddy said.
+
+“It's called diaper water.”
+
+“An old label is not a public attraction.”
+
+Jerry looked up from the coffee he had brought. “Have you considered a sign?”
+
+“No,” said God Daddy.
+
+“Something tasteful. A little arrow. People like to know where things are.”
+
+“People need to know which facilities are available. They do not need a sign for an unidentified pipe.”
+
+Jerry turned to Tyler. “He's against signage.”
+
+“He's against your signage,” Tyler said.
+
+Andrew arrived with the plumber's appointment confirmation. “The inspection is at two.”
+
+God Daddy asked him to bring the old building plans and the photographs, and to have the plumber trace the line from both ends if possible. He wanted to know whether it was connected to anything, not merely what the tape said.
+
+At two, the plumber arrived with a tracing instrument. The pipe ran down to a capped connection near the former laundry room. It had been disconnected from the active supply during an earlier renovation. The label appeared consistent with a rinse-water branch used by the former nursery laundry. It was not a separate source of water and was not connected to the current drinking-water system.
+
+The plumber could establish the route and disconnection. He could not certify the precise historical use from the pipe alone.
+
+“So we know what it isn't,” Jerry said.
+
+“We know it is an isolated, capped legacy line,” the plumber replied. “The label is consistent with the old laundry use, but I can't verify the original purpose from this inspection.”
+
+God Daddy nodded. “Record it exactly that way. Leave the cap in place. Photograph the final condition.”
+
+Jerry looked disappointed. “It's over?”
+
+“The inspection is over,” Andrew said.
+
+“What about the water?”
+
+“There is no active water in that line.”
+
+“So it's not diaper water.”
+
+“It's a label for a laundry branch,” Kirk said.
+
+“That's much less interesting.”
+
+Tyler pointed at the old tape. “It still says it.”
+
+“Words have consequences,” Jerry said.
+
+God Daddy looked at him. “Not all the consequences you want.”
+
+The label was photographed before being removed and placed in the building's records envelope. Tyler asked to keep it.
+
+“No,” Andrew said. “It's evidence.”
+
+“It's a piece of tape.”
+
+“It's a piece of tape with a documented location and a maintenance history.”
+
+Jerry nodded. “He's right. You can't just take the diaper water.”
+
+Tyler asked for a copy of the photograph instead. God Daddy approved.
+
+Jerry picked up his coffee. “I think we should call the committee the Water Committee.”
+
+“There is no committee,” Andrew said.
+
+“Then who is going to stop me?”
+
+God Daddy looked at him.
+
+Jerry drank his coffee.
+
+## LXVI. A Matter of Public Record
+
+The phrase returned at the end of the week, when the building's first public-use schedule was circulated. Someone had copied the maintenance list into the general update and left the team's working note attached:
+
+*One unnecessary note used.*
+
+Beneath it, in a different hand:
+
+*Diaper water inspection complete.*
+
+The receptionist brought the printout to Andrew.
+
+“Is this meant to be public?”
+
+“No,” Andrew said.
+
+Tyler appeared behind him. “Why not? It's a record of an actual inspection.”
+
+“It's not a public-use instruction.”
+
+Jerry, sitting with God Daddy in the adjoining room, heard the exchange. “I don't see the problem.”
+
+“It's irrelevant to the schedule,” Andrew said.
+
+“That's not the same as being a problem.”
+
+God Daddy read the page. “The public update should contain information the people using the building need. The inspection result belongs in the maintenance record. The joke belongs with the men who made it. Remove the note from this copy, but don't alter the original record.”
+
+The receptionist took the page to correct it. The maintenance record remained intact.
+
+Tyler returned with a small envelope. Inside was a print of the old label photograph, mounted on card. The caption read:
+
+*Former laundry branch. Isolated and capped. Original use not independently verified.*
+
+God Daddy read it. “That's accurate.”
+
+Andrew stared at the mounting. “Why is it on a card?”
+
+“Loose photographs get lost,” Tyler said.
+
+“Put it in the building file.”
+
+“I will.”
+
+Jerry turned the card over. On the back Tyler had written: *The Water Committee, founded and dissolved on the same day.*
+
+Jerry laughed. “That's excellent.”
+
+God Daddy returned the card to its envelope. “File it with the inspection report. And do not establish a committee.”
+
+“Too late,” Jerry said. “I'm the chair.”
+
+“You are not.”
+
+“Then I'm the former chair.”
+
+“You were never the chair.”
+
+“That's a very technical distinction.”
+
+“It is the distinction that matters,” God Daddy said.
+
+The building would open its first rooms the following week. There were still practical matters to settle: the staffing rota, equipment delivery, access route, and final inspection. The old pipe had ceased to be a mystery, though its original use remained only partly established.
+
+At the end of the afternoon, God Daddy reviewed the maintenance record. The line was isolated. The cap was secure. The photograph was filed. The public schedule was clean. He signed the close-out.
+
+Tyler stood beside Him. “Will we ever use the phrase again?”
+
+“Probably.”
+
+“Then the matter isn't closed.”
+
+“The pipe is closed,” God Daddy said. “The matter is closed.”
+
+Jerry, already halfway out the door, turned back.
+
+“That's what they said about the coffee.”
+
+God Daddy shook His head, smiling despite Himself. The phrase followed Jerry into the corridor. By the time he reached the entrance, he had found a new use for it. He did not explain what that use was.
+
+They would hear it again.

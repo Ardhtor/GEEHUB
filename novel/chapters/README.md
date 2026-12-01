@@ -10,7 +10,7 @@ This is the local navigation page for `novel/chapters/`. The lists below link to
 
 - [Kirk Expedition Completion Register](../BOOK_II_COMPLETION_REGISTER.md) — active chapter census and whole-book completion status.
 - [Kirk Expedition Chronology and Open Threads](../BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md) — current sequence, relationship and geography state, open questions, and revision order.
-- [Production Priority](../PRODUCTION_PRIORITY.md) — current user-directed Kirk ExpeditionI writing focus; Kirk Expedition Kirk Expedition continuity remains separately tracked.
+- [Production Priority](../PRODUCTION_PRIORITY.md) — current user-directed Book III writing focus; Kirk Expedition continuity remains separately tracked.
 
 ## Files
 

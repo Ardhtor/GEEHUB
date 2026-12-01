@@ -3670,3 +3670,576 @@ He had arrived as a guest and, without ceremony, become part of the room's argum
 
 God Daddy listened, occasionally intervening, and let the conversation wander. The tablet remained on the table. The expansion plan could wait until morning.
 
+## LXII. The Problem with Leaving
+
+Jerry had intended to stay for an hour. He mentioned this twice, which meant that he was beginning to suspect he would stay considerably longer.
+
+At nine, Tyler brought in a plate of sandwiches. At nine fifteen, Andrew returned with a folder. At nine twenty, Kirk asked Jerry whether he thought a joke could be improved by explaining it.
+
+“No,” Jerry said. “That's the whole problem with explaining it. Now it's not a joke. It's a meeting.”
+
+Kirk sat opposite him. “But sometimes people don't understand.”
+
+“Then you have a different problem. You can explain the situation. You can't explain the joke and still expect it to do the same thing.”
+
+Andrew opened the folder. “What about a joke that changes meaning after someone explains the context?”
+
+“That's not a joke changing meaning. That's you finding out what you were laughing at.”
+
+God Daddy looked up from the papers He had been reviewing. “That's a useful distinction.”
+
+Jerry turned to Him. “You see? He's taking notes. That's dangerous. You say one thing around a man like that and suddenly there's a department.”
+
+“There already is a department,” Tyler said.
+
+“Of what?”
+
+“Distinctions.”
+
+Jerry looked at God Daddy. “You have a department for distinctions?”
+
+“I have men who keep making them.”
+
+“That's worse. You can't close it.”
+
+God Daddy put down His pen. “I have tried.”
+
+The conversation moved to the expansion plan because Andrew had brought the folder, and because the men had a habit of turning any available surface into a working meeting. The proposed building had a central hall, several smaller rooms, a workshop, storage, and an open area that could be rearranged. The drawing was clean. The schedule was not.
+
+Jerry leaned over the page.
+
+“Why is this room so big?”
+
+“Because we don't know what it will need to hold,” Andrew said.
+
+“So it's a room for things you haven't thought of.”
+
+“That's one way to put it.”
+
+“It's a very expensive way to put it.”
+
+God Daddy tapped the plan. “The room is meant to remain useful when the programme changes.”
+
+“Then why are there fixed shelves on that wall?”
+
+Andrew looked. “Those are provisional.”
+
+“That's a wonderful word. It means the mistake hasn't happened yet.”
+
+Tyler laughed. Andrew drew a line through the shelves.
+
+God Daddy watched him. “You agree?”
+
+“I agree the shelves are in the wrong place. I don't agree that Jerry has discovered it.”
+
+Jerry sat back. “I don't need credit. I need the shelves moved.”
+
+“You've been here forty minutes,” Andrew said.
+
+“And already I'm improving the property.”
+
+“You're moving imaginary shelves.”
+
+“That's how all the great improvements begin. Nobody wants to move a real shelf.”
+
+God Daddy took the pencil and marked the wall. “Let's leave it open until we know what equipment is coming in. Andrew, put the question against the next supplier review. No purchase order until the dimensions are confirmed.”
+
+Andrew wrote it down.
+
+Jerry watched the exchange. “You really do run this place.”
+
+“I do.”
+
+“Everybody listens?”
+
+“Not always.”
+
+“That's reassuring.”
+
+“They should not listen merely because I speak. They should understand the decision and know what they're responsible for.”
+
+Jerry considered this. “That's a lot of work.”
+
+“Yes.”
+
+“Wouldn't it be easier to just tell them what to do?”
+
+“It would be easier for Me. It would make the work worse.”
+
+Tyler nodded. “He's tried that. We complain.”
+
+“You complain when I don't,” God Daddy said.
+
+“We're versatile.”
+
+Jerry looked from one to the other. “This is a very unusual workplace.”
+
+“It's a very ordinary workplace,” God Daddy said. “The people are unusual.”
+
+The men accepted this as an accurate description.
+
+By ten, the folder had acquired three corrections, two new questions, and a note from Jerry that read: *Do not build a room that can only be used by people who already know what it is for.* Andrew objected to the wording. Kirk defended it. Tyler said it should be painted over the entrance. God Daddy refused to let him near the sign shop.
+
+Jerry stood and walked toward the windows. Beyond them, the grounds were quiet. A delivery van had stopped near the service entrance. Two men were unloading long packages and arguing about which end should go through the door first.
+
+“Is that part of your operation?” Jerry asked.
+
+“Unfortunately,” said Andrew.
+
+“Why unfortunately?”
+
+“They were told the door measurement yesterday.”
+
+Jerry watched the men rotate the package, then turn it back, then attempt to angle it through the opening.
+
+“Did they measure the package?”
+
+Andrew closed his eyes.
+
+God Daddy stood. “I'll go and see.”
+
+Jerry followed Him. The men in the hall came along because they had no intention of missing an avoidable disaster.
+
+At the service entrance, one of the delivery men was holding a clipboard. The other was trying to persuade the package to become narrower by changing the angle of his shoulders.
+
+God Daddy greeted them and asked what had happened.
+
+“The dimensions are right,” the man with the clipboard said.
+
+“For the package?”
+
+“For the doorway.”
+
+God Daddy looked at the package.
+
+The other man said, “It was supposed to fit.”
+
+Jerry nodded. “That's a very different measurement.”
+
+The delivery man looked at him. “What?”
+
+“Supposed to fit. That's not a measurement. That's a hope.”
+
+Tyler turned away, laughing.
+
+God Daddy took the clipboard and checked the order. The package had been listed at the correct length, but its protective frame had added several inches to the width. The frame was removable. No one had included that in the delivery instructions.
+
+“Can it be removed without damaging the equipment?” He asked.
+
+The delivery man checked. “Yes. We can take it off here.”
+
+“Then do that. Put the frame in storage and record its dimensions. Next time, the order needs to specify the packed size, not only the equipment size.”
+
+The man nodded, relieved that the problem had a solution that did not involve blaming him.
+
+Jerry looked at the door. “So the thing fits. It just doesn't fit the way it arrived.”
+
+“Correct,” God Daddy said.
+
+“That's a lot of life, right there.”
+
+“It's also a lot of deliveries,” Andrew said.
+
+They returned inside. Jerry stopped at the table and picked up the note he had written.
+
+“Do you keep all these things?”
+
+“The decisions that affect the work, yes.”
+
+“What about the stupid ones?”
+
+God Daddy looked at him. “Those are often the ones that cause the most trouble.”
+
+Jerry laughed. “I knew I liked this place.”
+
+A little later, the men began to disperse. Andrew had a call. Kirk wanted to look again at the revised plan. Tyler had been given the task of checking the storage dimensions and was already protesting that he had not been hired as a measuring instrument.
+
+Jerry found his coat.
+
+God Daddy looked up. “Leaving?”
+
+“I said I was staying an hour.”
+
+“You did.”
+
+“It's been several hours. I have to preserve the principle.”
+
+“Of punctual departure?”
+
+“Of being a man who can leave a room.”
+
+God Daddy stood and walked him to the entrance. Jerry put on his coat slowly, still talking.
+
+“You know, the problem with leaving is that everybody makes it so dramatic. You say goodbye, they say goodbye, then somebody remembers something and you're back in the room. At a certain point you haven't left. You've just moved toward the door.”
+
+“You can leave without ceremony,” God Daddy said.
+
+“That's what I'm trying to do.”
+
+They stood there another moment.
+
+Jerry glanced back toward the hall. “They're good men.”
+
+“They are.”
+
+“They argue a lot.”
+
+“They do.”
+
+“Do you enjoy that?”
+
+God Daddy considered the question. “I enjoy that they care enough to argue. I do not enjoy every argument.”
+
+“That's fair.”
+
+Jerry stepped outside, then turned around.
+
+“One more thing.”
+
+God Daddy waited.
+
+“Your coffee is terrible.”
+
+“I know.”
+
+“Why do you keep serving it?”
+
+“Because the men keep drinking it.”
+
+Jerry shook his head. “That's not a defence. That's a hostage situation.”
+
+God Daddy laughed again.
+
+Jerry finally left. The door closed. For several seconds, nobody spoke.
+
+Then Tyler came around the corner.
+
+“So?”
+
+God Daddy picked up His tablet. “So what?”
+
+“Was he handsome?”
+
+God Daddy looked at him.
+
+Tyler grinned. “I'm just checking whether the record needs updating.”
+
+“It does not.”
+
+“Should I note that the coffee was criticised?”
+
+“Put it under supplier performance.”
+
+“It's our coffee.”
+
+“Then put it under internal quality.”
+
+Tyler wrote it down.
+
+The next morning, Jerry sent a message asking whether the coffee had improved. God Daddy replied that the supplier had been notified. Jerry sent back a single question mark.
+
+God Daddy put the phone down, smiling.
+
+## LXIII. A Second Cup
+
+Jerry returned three days later.
+
+He did not announce that he was coming. He sent a message at eleven saying he was nearby, which was not the same thing. God Daddy read it between two calls and answered that the door was open.
+
+At eleven thirty, Jerry appeared in the hall carrying a paper bag.
+
+“I brought coffee.”
+
+Tyler looked at the bag. “From where?”
+
+“Somewhere that understands the assignment.”
+
+God Daddy came out of His office. “You came back.”
+
+“I had a question.”
+
+“About the coffee?”
+
+“About the coffee, the room, the shelves, the men. It's a complicated situation.”
+
+He set the bag on the table. Inside were several cups and a small box of pastries. Tyler began distributing them before anyone had established whether they were meant to be shared.
+
+Jerry watched him. “You don't even ask?”
+
+“I ask with my eyes.”
+
+“Your eyes said take the pastries?”
+
+“They did.”
+
+God Daddy took a cup. “Thank you.”
+
+“Don't thank me yet. I haven't tried yours.”
+
+“You don't have to.”
+
+“I think I do. I have a responsibility now.”
+
+They sat at the table. The expansion plan had changed. The fixed shelves were gone; the open wall had been retained; the workshop had gained a wider access route after the delivery incident. The new drawing was less tidy but more useful.
+
+Jerry examined it.
+
+“That's better.”
+
+Andrew looked up. “You haven't seen the previous version.”
+
+“I saw enough.”
+
+“That's not how review works.”
+
+“It's how opinions work.”
+
+God Daddy handed him the updated sheet. “The measurements are confirmed. The supplier has revised the packed dimensions. The workshop access is clear.”
+
+Jerry followed the route with his finger. “So now the thing gets in.”
+
+“Now the thing gets in.”
+
+“And where does it go?”
+
+“That's what the open wall is for.”
+
+Jerry nodded. “You see, this is why I came back. Last time I left with a question.”
+
+“You left with several,” said Kirk.
+
+“I'm a curious person.”
+
+“You're an intrusive person,” Tyler said.
+
+“That's curiosity with better shoes.”
+
+God Daddy leaned back. “What was the question?”
+
+Jerry tapped the plan. “How do you know when to stop expanding?”
+
+The room quieted a little. It was not a joke, though Jerry had delivered it in the same tone he used for jokes.
+
+God Daddy looked at the drawing.
+
+“You stop when the next addition costs more than it gives, or when it takes something essential away from what already works. But you have to know what the work is for. Otherwise every empty space looks like an opportunity and every limit looks like an insult.”
+
+Jerry nodded. “That's good.”
+
+“It's also difficult.”
+
+“Most good things are.”
+
+Andrew turned the sheet around. “The next phase depends on the operating budget. We can build the shell now, but the equipment and staffing would have to follow later.”
+
+“Would that leave the building half-finished?” Jerry asked.
+
+“Not structurally. But some rooms would remain unused.”
+
+“Then don't call them finished.”
+
+Andrew frowned. “They're finished as rooms.”
+
+“They're not finished as rooms people can use.”
+
+God Daddy glanced at Andrew. “He's right about the wording.”
+
+Andrew looked at Jerry. “I preferred you when you were moving imaginary shelves.”
+
+“I preferred you when you were listening.”
+
+Tyler laughed into his coffee.
+
+The discussion went on. They considered whether the workshop should open before the storage area was complete, whether a temporary route would be safe, and whether the first public use should be limited to a small group. Jerry asked questions that were sometimes helpful and sometimes only made the men explain why they had already decided something.
+
+He was not always right. When he suggested that a corridor could be made narrower to save money, Kirk showed him the equipment trolley measurements. Jerry looked at the figures, then at the corridor.
+
+“Fine. Keep the corridor.”
+
+“Thank you,” Kirk said.
+
+“Don't thank me. I'm disappointed.”
+
+God Daddy smiled. “You can be disappointed and still be corrected.”
+
+“I've built a career on it.”
+
+At lunch, Jerry joined them in the kitchen. He was less interested in the food than in the way the men occupied the room. Tyler reached across Andrew for the salt. Andrew moved it out of reach. Tyler took it anyway. Kirk was reading a printed report while eating. Joey had arrived late and was trying to determine whether anyone had saved him a sandwich.
+
+“Is this how you always eat?” Jerry asked.
+
+“Usually,” said Andrew.
+
+“Standing up?”
+
+“Sometimes.”
+
+“Reading?”
+
+“Sometimes.”
+
+“Arguing?”
+
+“Always,” Tyler said.
+
+Jerry looked at God Daddy. “Do you ever have a quiet meal?”
+
+“I have had quiet meals.”
+
+“When?”
+
+“When everyone else is elsewhere.”
+
+“Do you like them?”
+
+God Daddy considered. “Sometimes.”
+
+Jerry nodded. “That's the trouble with quiet. It's very good until you realise nobody's there.”
+
+No one answered immediately. Joey sat down and passed the bread. The conversation resumed around him.
+
+After lunch, God Daddy had a meeting. Jerry asked if he could sit in.
+
+“You may,” God Daddy said. “But it is a working meeting.”
+
+“I'll try to behave.”
+
+“You don't have to behave. You have to let the others work.”
+
+“That's a much harder condition.”
+
+The meeting concerned the schedule for the next stage of the building. The operations team joined by video. God Daddy sat at the head of the table, His tablet beside the printed plan, His phone face down. He asked for the latest figures and listened as the project lead explained the delay in the electrical work.
+
+Jerry watched the screen. He did not interrupt. The delay was real; the contractor had found an issue behind the existing wall, and the revised work would take another week. The project lead had a proposed solution, but the cost had not yet been confirmed.
+
+God Daddy asked for the cost before approving the change. He asked who would be affected by the delay, whether the temporary rooms could remain in use, and whether the inspection could be brought forward without compromising it. He did not ask anyone to promise what they could not deliver.
+
+When the call ended, Jerry looked at Him.
+
+“You don't do the thing where you say everything is fine?”
+
+“No.”
+
+“Even when people want you to?”
+
+“Especially then.”
+
+Jerry nodded. “That's probably why they keep telling you things.”
+
+God Daddy gathered the papers. “If they think I only want good news, I will receive bad news too late.”
+
+“That's a joke waiting to happen.”
+
+“It may be. But it is also the rule.”
+
+Jerry smiled. “You really are a businessman.”
+
+“I am.”
+
+“And a ruler.”
+
+“Yes.”
+
+“And you make coffee.”
+
+“Bad coffee, apparently.”
+
+“Terrible coffee. We have established that.”
+
+God Daddy stood. “Would you like to see the room now?”
+
+Jerry looked at the plan, then at the door.
+
+“Is it ready?”
+
+“Not yet.”
+
+“Then why would I want to see it?”
+
+“To see what it is becoming.”
+
+Jerry considered this. “All right. But I'm not wearing a hard hat.”
+
+“You will wear the required safety equipment.”
+
+“I knew there was a catch.”
+
+They walked to the new building with Tyler and Kirk. The shell was complete, though several rooms remained unfinished. The open wall was visible from the main hall. The workshop floor had been marked, and the wider access route made the space feel less cramped than the earlier drawing had suggested.
+
+Jerry stood in the middle of the hall.
+
+“It's bigger than it looked on the tablet.”
+
+“Most rooms are,” God Daddy said.
+
+“Not the bad ones.”
+
+He walked toward the open wall and looked at the light coming through the high windows. The room was not yet occupied by anything. It had no fixed purpose beyond being available for work that had not yet arrived.
+
+“That's strange,” he said.
+
+“What is?”
+
+“A room that doesn't know what it is.”
+
+God Daddy stood beside him. “It knows what it can hold.”
+
+Jerry looked at Him. “You have an answer for everything?”
+
+“No.”
+
+“Good. That would be annoying.”
+
+They stood there while the others checked the marked dimensions. Tyler called out a measurement. Kirk corrected him. Jerry watched the argument begin.
+
+“Are they always right?”
+
+“No.”
+
+“Do they know that?”
+
+“Usually.”
+
+“That's a pretty good arrangement.”
+
+“It is not always peaceful.”
+
+Jerry smiled. “Peaceful is overrated.”
+
+God Daddy looked across the unfinished hall. “Not always.”
+
+On the way back, Jerry asked whether he could come again. He asked casually, as if he were asking whether the place served lunch.
+
+“You can,” God Daddy said.
+
+“Even if I don't bring anything?”
+
+“You do not have to bring anything.”
+
+“Even if I complain?”
+
+“You will.”
+
+“Even if I complain about the coffee?”
+
+“Especially then. We need an independent assessment.”
+
+Jerry stopped walking. “You want me to assess the coffee?”
+
+“I want you to stop drinking it.”
+
+Jerry looked offended. “Now you've gone too far.”
+
+The men laughed. Jerry continued toward the door with them, already arguing that a person could not be expected to abandon a long-standing relationship merely because it was bad for him.
+
+God Daddy let him make the case. He did not agree to it.
+
+When Jerry left, the room was quieter, but not empty. The men went back to their work. The plan remained open on the table, marked with the measurements they had confirmed and the questions they had not yet answered.
+
+God Daddy read the latest note, then closed the folder.
+
+There would be another meeting tomorrow. There would be more changes, more complaints, more things that arrived in the wrong shape and had to be made useful without pretending they had arrived correctly.
+
+And, apparently, there would be another discussion about coffee.
+
+He put that on the list too.

@@ -39,7 +39,7 @@ Seth and Nick remain the principal voices who look across the scene with the rea
 
 ## Present working order
 
-**User direction, 28 November 2026:** *The Many Open Ends* is confirmed as Book III. The earlier the Kirk Expedition-first schedule remains part of the project's history, but the user has now explicitly resumed Book III drafting. Continue the Book III manuscript from its current endpoint, Section LVIII, “Lunch for the Archive,” while preserving the independent Kirk Expedition strand. See [Production Priority](PRODUCTION_PRIORITY.md) and [the Kirk Expedition Completion Register](BOOK_II_COMPLETION_REGISTER.md).
+**User direction, 28 November 2026:** *The Many Open Ends* is confirmed as Book III. The earlier sequential-production schedule remains part of the project's history, but the user has now explicitly resumed Book III drafting. Continue the Book III manuscript from its current endpoint, Section LVIII, “Lunch for the Archive,” while preserving the independent Kirk Expedition strand. See [Production Priority](PRODUCTION_PRIORITY.md) and [the Kirk Expedition Completion Register](BOOK_II_COMPLETION_REGISTER.md).
 
 - Preserve each book's own latest point and unresolved events.
 - Keep the Kirk Expedition's completion work and continuity register intact; Book III drafting is now active by the user's latest direction.

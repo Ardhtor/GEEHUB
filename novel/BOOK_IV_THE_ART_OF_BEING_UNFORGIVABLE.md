@@ -4603,3 +4603,214 @@ God Daddy kept walking. They followed him into the evening, still arguing, still
 He knew where they were.
 
 And for the first time, the book knew where to look.
+
+
+## Chapter XXXII — The Voice That Held the Room
+
+God Daddy's voice was lower than Joseph remembered.
+
+That was not quite true. Joseph had heard it plenty of times. He knew the dry amusement in it, the clipped authority, the way a joke could arrive sounding almost like an order. But now that the men had begun watching God Daddy instead of waiting for Joseph to provoke the next event, they were listening too.
+
+The difference became obvious at dinner.
+
+The restaurant had put them in a private room because the Cave's usual crowd was too large for the tables near the windows. God Daddy sat at the end, not because anyone had assigned him the place but because the others had left it open. He was talking to Kirk about the lower gym schedule when the waiter came back to ask whether they needed anything.
+
+“Another bottle of water, please,” God Daddy said. “And could we have the lights turned up a little? We can barely read the menu.”
+
+His voice carried without effort. It was warm at the edges, steady in the middle, and unhurried. The waiter nodded at once.
+
+Across the table, one of the men stopped cutting his food.
+
+Tyler noticed. “You all right?”
+
+“Fine.”
+
+“You've been holding that knife in the same position for a full minute.”
+
+The man put it down. “I was listening.”
+
+“To the menu?”
+
+“Shut up.”
+
+God Daddy glanced over. “What's going on?”
+
+“Nothing,” the man said.
+
+“That's rarely true at this table.”
+
+Kirk laughed. Joseph looked up from his plate.
+
+The man cleared his throat. “You have a very good voice.”
+
+God Daddy blinked. “Thank you.”
+
+“No, I mean—” He stopped, then seemed to decide that retreat would be worse. “It's very attractive.”
+
+Tyler made a small choking noise into his napkin.
+
+God Daddy leaned back. “Well. That's a better compliment than the one I got about my shoulders this morning.”
+
+“Your shoulders are also attractive,” another man said.
+
+“Ten points for consistency,” God Daddy replied.
+
+The table broke up. The first man looked as if he might prefer to be swallowed by the floor, but God Daddy did not tease him further. He asked him about his work, listened to the answer, and brought him back into the conversation without making the compliment the price of admission.
+
+Joseph watched this with narrowed eyes.
+
+“You're collecting admirers,” he said.
+
+“I'm eating dinner.”
+
+“Apparently you're doing both.”
+
+“Try it sometime. You might enjoy the food.”
+
+Kirk snorted. “He enjoys being admired. He just hates admitting it.”
+
+“I don't hate admitting it,” God Daddy said. “I hate having to pretend I haven't noticed.”
+
+That earned another round of laughter. He let it settle, then asked Andrew about the maintenance report. The conversation moved on because he moved it on.
+
+Later, when the plates had been cleared, the men began arguing about the proposed changes to the Cave's entrance and reception area. The existing desk was too low for some of the larger members to use comfortably. The visitor route crossed the busiest training corridor. A proposed reception counter would solve one problem and create another by narrowing the turning space.
+
+Joseph had already prepared a redesign.
+
+God Daddy did not look at it.
+
+“Tell me what happens when three people arrive together,” he said.
+
+Andrew described the bottleneck. Kirk pointed out that deliveries used the same entrance. Tyler said the current desk made him feel as if he were apologising to a child every time he signed in.
+
+“That's because you're too tall,” Joseph said.
+
+“I'm not the one who designed a desk for a dental receptionist.”
+
+God Daddy held out his hand. “Show me the plan.”
+
+Joseph passed over the tablet.
+
+God Daddy studied it. His thumb moved across the drawing, enlarging the entrance and tracing the route from the doors to the desk. He asked about the door swing, the delivery trolley, the space needed for two men to pass without turning sideways. Then he looked at the men.
+
+“We're not moving the desk until we've watched the entrance during the evening rush. Tomorrow, Andrew records the arrivals. Kirk checks the delivery route. Tyler gets measurements from the members who use the desk. Joseph can revise the drawing after that.”
+
+Joseph's eyebrows rose. “You have assigned me the last task.”
+
+“I've assigned you the task that depends on the other three.”
+
+“An elegant way of making me wait.”
+
+“An effective way of making you useful.”
+
+Kirk laughed aloud.
+
+God Daddy handed back the tablet. “And nobody gets to call the design finished because it looks good on a screen. We have to live with it.”
+
+The first man—the one who had complimented his voice—was watching him again. This time he did not look away when God Daddy noticed.
+
+“You have something to add?” God Daddy asked.
+
+“No. I just like hearing you talk.”
+
+The room went quiet for half a beat.
+
+God Daddy's expression softened, but his answer stayed plain. “Then listen when I'm saying something worth hearing. Don't make a religion out of my voice.”
+
+“Wouldn't dream of it.”
+
+“You absolutely would,” Tyler said.
+
+God Daddy pointed at him. “Ten points deducted.”
+
+“For what?”
+
+“Interrupting a private moment.”
+
+The man laughed, and the tension broke. He did not get a special place beside God Daddy or an extra invitation. He got another portion of dinner and an ordinary argument about whether the new entrance needed a second set of doors.
+
+Joseph had been quiet for several minutes. That, more than the compliments, began to bother him.
+
+On the walk back to the Cave, he fell into step beside God Daddy.
+
+“You know they're listening for you now,” he said.
+
+“They were listening before.”
+
+“Not like this.”
+
+God Daddy glanced at him. “Does it make you uncomfortable?”
+
+“It makes me curious.”
+
+“That's usually worse.”
+
+Joseph smiled. “You could use it.”
+
+“I could use almost anything. That doesn't mean I should.”
+
+“You could have them eating out of your hand.”
+
+God Daddy stopped beneath the entrance lights. The others continued a few paces before noticing and turning back.
+
+“Joseph,” he said.
+
+The voice had lost its dinner warmth. It was still quiet. It did not need to become louder.
+
+Joseph looked at him.
+
+“I'm not building a court around myself. I'm responsible for this place. Those men can fancy me, dislike me, challenge me, or ignore me. They still get the same rules, the same access, and the same chance to speak. Don't turn their feelings into leverage.”
+
+Joseph's smile thinned. “I wasn't proposing to.”
+
+“You were considering it.”
+
+Kirk called from the doorway. “Are you two coming, or shall we put your names on the plaque?”
+
+God Daddy turned. “We're coming.”
+
+He walked ahead. The others followed, and Joseph came last, thinking about the difference between a voice that could command attention and a man who knew what to do with it.
+
+Inside, God Daddy asked Andrew for the day's notes. He checked the incident log, signed off on the temporary entrance observation, and told the night staff which route had to remain clear. He spoke to one of the cleaners by name and asked whether the new storage arrangement was working. When a member tried to leave a loaded bar across the aisle, God Daddy told him to move it.
+
+The member moved it.
+
+No one applauded. No one made a speech. The Cave carried on.
+
+Joseph watched from the office threshold. He could hear God Daddy speaking to someone farther down the corridor, the words indistinct but the voice unmistakable. It travelled through the building without chasing anyone.
+
+For the first time, Joseph understood that the attraction was not only to the sound. The men liked the certainty that came with it: a decision made, a boundary held, a question answered without humiliation. They liked the body, too. God Daddy would never pretend otherwise. But the voice belonged to the whole man, and the whole man was harder to possess.
+
+“Stop staring,” Kirk said behind him.
+
+“I am observing.”
+
+“Your face is doing that thing.”
+
+“What thing?”
+
+“Like you've just discovered somebody else is allowed to be interesting.”
+
+Joseph turned. “He's been interesting for some time.”
+
+“Good. You're catching up.”
+
+From the corridor, God Daddy called, “Joseph. If you're finished studying me, bring the revised entrance plan tomorrow.”
+
+Joseph lifted his chin. “You haven't given me the measurements.”
+
+“Then ask Andrew.”
+
+“And if Andrew doesn't have them?”
+
+“Wait until he does.”
+
+Kirk grinned. “There goes your kingdom.”
+
+Joseph gave him a shove with one hand and walked toward the office.
+
+Behind them, God Daddy's voice carried once more: “And somebody put the bloody weights away.”
+
+The weights clanged into their racks.
+
+The men were still in love with him. Some of them were beginning to understand that this would not make their lives easier.

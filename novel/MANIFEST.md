@@ -2,6 +2,14 @@
 
 **Purpose:** This is the reading and continuity manifest for GEEHUB's long-form fiction. It is derived from the manuscripts themselves, not from stale production notes or inherited labels.
 
+## Numbered series
+
+- **Book I:** *The Road of Seven Wells* — the principal source candidate is the rewritten opening; its alternate internal heading *The House of Open Screens* remains a source-title issue, not a competing series number.
+- **Book II:** *The Golden Lion and the Seven Great Houses* — canonical manuscript: `lore/MUSCLE_MYTH_GENTLE_KING_LION.md`.
+- **Book III:** *The Many Open Ends* — canonical manuscript: `novel/EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md`.
+- **Book IV:** *The Art of Being Unforgivable* — working title; canonical manuscript: `novel/BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md`.
+- **Separate narrative:** *The Kirk Expedition* — thirteen chapters in `novel/chapters/`; not assigned a numbered-series position.
+
 ## Authority
 
 The actual narrative text is the primary evidence for what has happened. A scene establishes character knowledge, relationships, places, objects, chronology, and consequences only to the extent that the scene shows or states them. Character files, lore, maps, registers, and editorial directives preserve or organize that material; they do not silently rewrite it.
@@ -31,22 +39,22 @@ These are separate quotidian continuations after Book I, not numbered chapters s
 
 Their domestic scale is essential. Meals, drives, jokes, work, arguments, rest, and familiar company are story, not filler. Do not make every ordinary event carry a supernatural explanation.
 
-### The Kirk Expedition — Book II chapter sequence
+### Kirk Expedition — separate long-form narrative
 
 - The numbered expedition chapters live in [chapters/](chapters/README.md), with Chapters I–XIII currently present.
 - Chapter X, [The Papers of the New Country](chapters/BOOK_II_CHAPTER_X_THE_PAPERS_OF_THE_NEW_COUNTRY.md), is a real manuscript chapter and must appear in the census. Existing completion tables and word-count baselines that stop at IX are incomplete.
 - The expedition's local atlas and Evermeasure doctrine support the narrative; they do not replace the chapters.
 - Chapter XI records Chase's personal experience; Chapter XII follows him and Andrew at supper; Chapter XIII carries their two-compass return to the western shelf and establishes a repeatable local deviation near a stone seam. The chronology now includes Chapter XIII. The deviation remains unexplained, the stone is undisturbed, and the old maintenance register is the next source to check. The completion register still needs its chapter census and revision baseline reconciled; do not imply Chapters X–XIII have received the earlier line-edit pass.
 
-### *The Golden Lion and the Seven Great Houses*
+### Book II — *The Golden Lion and the Seven Great Houses*
 
 - The [Golden Lion saga](../lore/MUSCLE_MYTH_GENTLE_KING_LION.md) is a distinct long-form narrative with its own characters, geography, and continuity.
-- Its placement in the overall numbered series is not settled by the current records. Do not conflate it with the Kirk Expedition merely because both have been called Book II in different maps. The saga now continues through Chapter XXXVI, “The Wedge in the Register.” The Master, the Lion, Kareth, and the water crew return after a cooling period, compare the channel readings, and find an old maintenance entry that may relate to the timber wedge. The entry is treated as a lead rather than proof; the wedge remains in place and the silent tower remains unanswered.
+- Its placement in the overall numbered series is not settled by the current records. Do not conflate it with the Kirk Expedition merely because both have been called Kirk Expedition in different maps. The saga now continues through Chapter XXXVI, “The Wedge in the Register.” The Master, the Lion, Kareth, and the water crew return after a cooling period, compare the channel readings, and find an old maintenance entry that may relate to the timber wedge. The entry is treated as a lead rather than proof; the wedge remains in place and the silent tower remains unanswered.
 
-### Book III — *The Many Open Ends*
+### Kirk ExpeditionI — *The Many Open Ends*
 
 - Source manuscript: [The Many Open Ends](EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md).
-- This is the user-confirmed numbered Book III source.
+- This is the user-confirmed numbered Kirk ExpeditionI source.
 - Its narrative now runs through Section LVIII, “Lunch for the Archive.” Section LVII follows reports from the Convent, Northgate, and Bluewater Quay, with local decisions and unresolved ownership preserved. Section LVIII has Tyler insist that the archive record successful observations and completed work as carefully as unresolved problems; the Convent drain, Northgate bench, and bridge inspection continue on their own schedules. Section LIII, “The Morning Meeting,” establishes His business and operational leadership; Section LIV shows Him keeping a personal commitment by picking the narrator up from school. Section LII, “The Number on the Screen,” develops His shared work and communications; Section LIII establishes His active business and operational leadership. Section LI, “A Man in the Room,” establishes God’s embodied presence; Section LII develops His ordinary participation in the men’s work and communications. God appears physically as a white American man; the older Section XXXVII continuation instruction and older index endpoints at XXXVII and XLIV are stale.
 - The Expansion Atlas and People volume are supporting records, not substitute manuscripts.
 
@@ -79,11 +87,16 @@ Their domestic scale is essential. Meals, drives, jokes, work, arguments, rest, 
 
 ## God and the voices
 
+## God Daddy as ruler
+
+The God Daddy in Book III is a very intense ruler. His authority is not merely affectionate, comic, or advisory. His attention can still a room; His decisions carry weight; He gives orders expecting them to be taken seriously. He can be demanding, severe, protective, and decisive without raising His voice or explaining Himself at length. His shoulder vanity and teasing are real, but they are not the measure of His presence. Do not write Him as merely a friendly coach or therapist. The men retain their minds and may question Him, but disagreement does not make His authority decorative. Do not retroactively identify Him with the disputed Book I voice or the Golden Lion.
+
+
 Keep these narrative layers distinct unless a later scene explicitly joins them:
 
 - **Big Daddy's Voice:** the ambiguous, recurring voice in Book I. Its source remains disputed in the text.
 - **The God Daddies:** the post-book cycles' name and domestic frame for the continuing group of men. The title alone does not establish a supernatural identity.
-- **God in Book III:** the direct speaking presence introduced in Section L, “God Daddy,” and physically present from Section LI, “A Man in the Room.” He appears as a very youthful white American man, with a sharply angled face, high cheekbones, defined jaw, and an enormous, sharply separated chest. His physique is massively muscled, with elite heavyweight bodybuilder proportions, but his face and overall appearance retain the freshness of youth. He uses a tablet, smartphone, and desktop computer as ordinary practical tools. The tablet supports shared, in-person plans and measurements; the phone handles messages and calls; the desktop supports heavier work and the shared project records. Their data and work should connect coherently. These devices are part of His ongoing characterization, not one-off novelties. Preserve the distinction between His embodied form and His identity. Let it develop through actual exchanges, consequences, questions, affection, humour, and disagreement. Do not retroactively declare that every earlier voice was the same being.
+- **God in Kirk ExpeditionI:** the direct speaking presence introduced in Section L, “God Daddy,” and physically present from Section LI, “A Man in the Room.” He appears as a very youthful white American man, with a sharply angled face, high cheekbones, defined jaw, and an enormous, sharply separated chest. His physique is massively muscled, with elite heavyweight bodybuilder proportions, but his face and overall appearance retain the freshness of youth. He uses a tablet, smartphone, and desktop computer as ordinary practical tools. The tablet supports shared, in-person plans and measurements; the phone handles messages and calls; the desktop supports heavier work and the shared project records. Their data and work should connect coherently. These devices are part of His ongoing characterization, not one-off novelties. Preserve the distinction between His embodied form and His identity. Let it develop through actual exchanges, consequences, questions, affection, humour, and disagreement. Do not retroactively declare that every earlier voice was the same being.
 
 God's unifying presence must not erase the men's separate minds or agency. He may address their immediate thoughts, but he does not turn them into one mind, make them agree, or replace their own judgement. The men remain rough with one another.
 
@@ -101,7 +114,7 @@ God's unifying presence must not erase the men's separate minds or agency. He ma
 ## Known reconciliation work
 
 - Resolve Book I's title and overlapping chapter sources before calling it a consolidated manuscript.
-- Update the Kirk Expedition census to include Chapter X; recalculate word counts and revision status from the actual ten chapter files.
-- Correct stale references to Book III's earlier endpoint and continuation cursor.
-- Clarify the numbering relationship between the Kirk Expedition and the Golden Lion saga without inventing a series order.
-- Keep the Book III God Daddy dialogue connected to the established but distinct Book I voice and post-book domestic cycles.
+- Update the Kirk Expedition census and revision status from all thirteen chapter files; preserve the legacy filenames as paths only.
+- Correct stale references to Kirk ExpeditionI's earlier endpoint and continuation cursor.
+- Record the user-confirmed series order: Book II is the Golden Lion saga; the Kirk Expedition is unnumbered and separate.
+- Keep the Kirk ExpeditionI God Daddy dialogue connected to the established but distinct Book I voice and post-book domestic cycles.

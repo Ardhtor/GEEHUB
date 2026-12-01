@@ -2,13 +2,15 @@
 
 This is the local navigation page for `novel/chapters/`. The lists below link to immediate files and child folders; use a child folder's own README to continue deeper.
 
+**Series position:** The Kirk Expedition is an independent, unnumbered narrative. The `BOOK_II_*` filenames below are legacy paths retained to preserve source history and existing links; they do not designate Book II.
+
 **Up:** [parent directory](../README.md) · [repository root](../../README.md) · [full directory map](../../docs/REPOSITORY_NAVIGATION.md)
 
 ## Manuscript index and production order
 
-- [Book II Completion Register](../BOOK_II_COMPLETION_REGISTER.md) — active chapter census and whole-book completion status.
-- [Book II Chronology and Open Threads](../BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md) — current sequence, relationship and geography state, open questions, and revision order.
-- [Production Priority](../PRODUCTION_PRIORITY.md) — current user-directed Book III writing focus; Book II Kirk Expedition continuity remains separately tracked.
+- [Kirk Expedition Completion Register](../BOOK_II_COMPLETION_REGISTER.md) — active chapter census and whole-book completion status.
+- [Kirk Expedition Chronology and Open Threads](../BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md) — current sequence, relationship and geography state, open questions, and revision order.
+- [Production Priority](../PRODUCTION_PRIORITY.md) — current user-directed Kirk ExpeditionI writing focus; Kirk Expedition Kirk Expedition continuity remains separately tracked.
 
 ## Files
 
@@ -44,25 +46,25 @@ This is the local navigation page for `novel/chapters/`. The lists below link to
 - [Chapter XCIV — The Seat He Left Behind](./CHAPTER_XCIV_THE_SEAT_HE_LEFT_BEHIND.md) — the Redwood household carries those changes through winter and welcomes the Lion back for a spring visit.
 - [Chapter XCV — The Untranslated](./CHAPTER_XCV_THE_UNTRANSLATED.md) — the boys discover three unexplained traces in the house and learn to preserve what they cannot yet interpret.
 
-- [Book II, Chapter I — The Lost Country](./BOOK_II_CHAPTER_I_THE_LOST_COUNTRY.md) — the first expedition establishes its camp below the ridge and discovers the old trail.
-- [Book II, Chapter II — The Keepers of the Old Trail](./BOOK_II_CHAPTER_II_THE_KEEPERS_OF_THE_OLD_TRAIL.md) — Oren, Vale, and Senn introduce the Measure House and its dated map archive.
-- [Book II, Chapter III — The Place That Moved](./BOOK_II_CHAPTER_III_THE_PLACE_THAT_MOVED.md) — the Long Fold and Warm Table change shape; the expedition preserves successive maps and leaves the lower opening unentered.
-- [Book II, Chapter IV — The Promises That Keep](./BOOK_II_CHAPTER_IV_THE_PROMISES_THAT_KEEP.md) — Andrew Sim and Kirk restore their familiar chemistry and renew their promises through shared work and play.
-- [Book II, Chapter V — Four Mansions](./BOOK_II_CHAPTER_V_FOUR_MANSIONS.md) — Robert, Chase, Gabe, and Joseph establish separate homes in Kirk's paired residential country; Andrew's need for attention begins to crowd Joseph out.
-- [Book II, Chapter VI — The Game Between the Houses](./BOOK_II_CHAPTER_VI_THE_GAME_BETWEEN_THE_HOUSES.md) — the four residents establish the Long Return across the Twin Grounds; Andrew's need for Kirk's attention causes Joseph to withdraw, and Andrew begins to recognize the cost.
-- [Book II, Chapter VII — The Contest That Never Ends](./BOOK_II_CHAPTER_VII_THE_CONTEST_THAT_NEVER_ENDS.md) — the men turn their one-upmanship into the Evermeasure, an exhibition culture whose records create new challenges; Michael Brock appears with his very large muscular presence while his gentle relationship with Kirk remains secret.
-- [Book II, Chapter VIII — A Day in the Open Pavilion](./BOOK_II_CHAPTER_VIII_A_DAY_IN_THE_OPEN_PAVILION.md) — Michael spends a full day in the residential country, showing controlled strength, helping with the Evermeasure frame and Cedar Span bench, sharing ordinary company, and keeping his private exchange with Kirk separate from the public exhibition.
-- [Book II, Chapter IX — The Narrow Turn](./BOOK_II_CHAPTER_IX_THE_NARROW_TURN.md) — Andrew's longer-carry challenge becomes a temporary pavilion test; Joseph's corner cradle improves the method, and the Evermeasure separates clean control from speed.
-- [Book II, Chapter X — The Papers of the New Country](./BOOK_II_CHAPTER_X_THE_PAPERS_OF_THE_NEW_COUNTRY.md) — the men begin authored expansions: route surveys, architecture, workshop systems, movement studies, cooperative challenges, and Kirk's first-person country reports.
-- [Book II, Chapter XI — The Man Who Saw God and Said God Damn It](./BOOK_II_CHAPTER_XI_THE_MAN_WHO_SAW_GOD_AND_SAID_GOD_DAMN_IT.md) — Chase records an overwhelming experience of presence without confusing personal testimony with survey evidence.
-- [Book II, Chapter XII — The Rabbit at Supper](./BOOK_II_CHAPTER_XII_THE_RABBIT_AT_SUPPER.md) — Chase and Andrew share supper after the western-shelf experience, preserve the distinction between personal testimony and survey work, and plan a two-compass return.
-- [Book II, Chapter XIII — The Second Compass](./BOOK_II_CHAPTER_XIII_THE_SECOND_COMPASS.md) — Chase and Andrew compare two instruments at the western shelf, record a repeatable local deviation without disturbing the stone, and leave the cause open pending a maintenance-record search.
+- [Kirk Expedition, Chapter I — The Lost Country](./BOOK_II_CHAPTER_I_THE_LOST_COUNTRY.md) — the first expedition establishes its camp below the ridge and discovers the old trail.
+- [Kirk Expedition, Chapter II — The Keepers of the Old Trail](./BOOK_II_CHAPTER_II_THE_KEEPERS_OF_THE_OLD_TRAIL.md) — Oren, Vale, and Senn introduce the Measure House and its dated map archive.
+- [Kirk Expedition, Chapter III — The Place That Moved](./BOOK_II_CHAPTER_III_THE_PLACE_THAT_MOVED.md) — the Long Fold and Warm Table change shape; the expedition preserves successive maps and leaves the lower opening unentered.
+- [Kirk Expedition, Chapter IV — The Promises That Keep](./BOOK_II_CHAPTER_IV_THE_PROMISES_THAT_KEEP.md) — Andrew Sim and Kirk restore their familiar chemistry and renew their promises through shared work and play.
+- [Kirk Expedition, Chapter V — Four Mansions](./BOOK_II_CHAPTER_V_FOUR_MANSIONS.md) — Robert, Chase, Gabe, and Joseph establish separate homes in Kirk's paired residential country; Andrew's need for attention begins to crowd Joseph out.
+- [Kirk Expedition, Chapter VI — The Game Between the Houses](./BOOK_II_CHAPTER_VI_THE_GAME_BETWEEN_THE_HOUSES.md) — the four residents establish the Long Return across the Twin Grounds; Andrew's need for Kirk's attention causes Joseph to withdraw, and Andrew begins to recognize the cost.
+- [Kirk Expedition, Chapter VII — The Contest That Never Ends](./BOOK_II_CHAPTER_VII_THE_CONTEST_THAT_NEVER_ENDS.md) — the men turn their one-upmanship into the Evermeasure, an exhibition culture whose records create new challenges; Michael Brock appears with his very large muscular presence while his gentle relationship with Kirk remains secret.
+- [Kirk Expedition, Chapter VIII — A Day in the Open Pavilion](./BOOK_II_CHAPTER_VIII_A_DAY_IN_THE_OPEN_PAVILION.md) — Michael spends a full day in the residential country, showing controlled strength, helping with the Evermeasure frame and Cedar Span bench, sharing ordinary company, and keeping his private exchange with Kirk separate from the public exhibition.
+- [Kirk Expedition, Chapter IX — The Narrow Turn](./BOOK_II_CHAPTER_IX_THE_NARROW_TURN.md) — Andrew's longer-carry challenge becomes a temporary pavilion test; Joseph's corner cradle improves the method, and the Evermeasure separates clean control from speed.
+- [Kirk Expedition, Chapter X — The Papers of the New Country](./BOOK_II_CHAPTER_X_THE_PAPERS_OF_THE_NEW_COUNTRY.md) — the men begin authored expansions: route surveys, architecture, workshop systems, movement studies, cooperative challenges, and Kirk's first-person country reports.
+- [Kirk Expedition, Chapter XI — The Man Who Saw God and Said God Damn It](./BOOK_II_CHAPTER_XI_THE_MAN_WHO_SAW_GOD_AND_SAID_GOD_DAMN_IT.md) — Chase records an overwhelming experience of presence without confusing personal testimony with survey evidence.
+- [Kirk Expedition, Chapter XII — The Rabbit at Supper](./BOOK_II_CHAPTER_XII_THE_RABBIT_AT_SUPPER.md) — Chase and Andrew share supper after the western-shelf experience, preserve the distinction between personal testimony and survey work, and plan a two-compass return.
+- [Kirk Expedition, Chapter XIII — The Second Compass](./BOOK_II_CHAPTER_XIII_THE_SECOND_COMPASS.md) — Chase and Andrew compare two instruments at the western shelf, record a repeatable local deviation without disturbing the stone, and leave the cause open pending a maintenance-record search.
 - [The First Expansion Papers](../expansions/THE_FIRST_EXPANSION_PAPERS.md) — seven initial authored papers and their evidence/status rules.
 - [The Evermeasure — Competitive Doctrine](./BOOK_II_COMPETITIVE_DOCTRINE.md) — the governing rule that competition, display, and one-upmanship continue indefinitely across changing forms.
-- [Book II — Local Spatial Atlas](./BOOK_II_SPATIAL_ATLAS.md) — the Measure House, lower routes, Twin Grounds, four estates, Cedar Span, and Long Return, with coordinates held open until surveyed.
+- [Kirk Expedition — Local Spatial Atlas](./BOOK_II_SPATIAL_ATLAS.md) — the Measure House, lower routes, Twin Grounds, four estates, Cedar Span, and Long Return, with coordinates held open until surveyed.
 
 ## Unnumbered relationship branch — cross-book continuity
 
-- [Ian Kistner, Gabe, and Kirk — The Threefold Attraction](../../lore/IAN_GABE_KIRK_TRIANGLE.md) — provisional relationship branch under review for Book II continuity. It is not yet a numbered chapter; placement must account for Gabe's Dorian connection, Andrew's attention to Kirk, and Joseph's established relationship with Kirk. See [The Three Books Moving at Once](../THREE_BOOKS_IN_MOTION.md) for the cross-book influence map.
+- [Ian Kistner, Gabe, and Kirk — The Threefold Attraction](../../lore/IAN_GABE_KIRK_TRIANGLE.md) — provisional relationship branch under review for Kirk Expedition continuity. It is not yet a numbered chapter; placement must account for Gabe's Dorian connection, Andrew's attention to Kirk, and Joseph's established relationship with Kirk. See [The Three Books Moving at Once](../THREE_BOOKS_IN_MOTION.md) for the cross-book influence map.
 
 - [Chapter XCVI — The Map That Needed Three Hands](./CHAPTER_XCVI_THE_MAP_THAT_NEEDED_THREE_HANDS.md) — a coordinated survey turns three unexplained traces into a careful, multi-layer investigation without forcing a premature solution.

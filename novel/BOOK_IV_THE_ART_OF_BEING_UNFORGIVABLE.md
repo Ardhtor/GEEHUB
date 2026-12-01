@@ -1,6 +1,6 @@
-# Book IV — The Art of Being Unforgivable
+# Book IV — Class Action
 
-*Working title. A Joseph-centred novel.*
+*A Joseph-centred novel.*
 
 ## I. A Perfectly Reasonable Proposal
 

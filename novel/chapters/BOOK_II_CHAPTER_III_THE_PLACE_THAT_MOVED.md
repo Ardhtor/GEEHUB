@@ -1,4 +1,4 @@
-# Book II — Chapter III: The Place That Moved
+# The Kirk Expedition — Chapter III: The Place That Moved
 
 Oren read the report twice, first for the route and signals, then for what the newcomers had left uncertain. He asked how long the opening had remained visible, whether the men had heard a change before seeing it, and when Kirk had answered. The leader said they had seen a pale line before the opening appeared and noticed warmth, though they had not measured it. Oren added the details to a narrow strip beside the older map, preserving the original marks.
 
@@ -125,7 +125,7 @@ Oren read the note and placed it beside the first map. The survey was complete; 
 
 ## Continuity record
 
-- **Book:** II — the Kirk expedition.
+- **Work:** The Kirk Expedition.
 - **New location:** The Long Fold and the Warm Table, the lower route beneath the Measure House.
 - **New character development:** Oren's caution is grounded in accumulated expedition history; Vale returns to a route he had once surveyed and recognizes the old markers; Senn becomes the keeper of successive map states.
 - **Major geographical change:** The Long Fold has divided into a raised shelf and a new upper gallery. The Warm Table has tilted, and a narrow opening has appeared behind it.
@@ -139,4 +139,4 @@ Oren read the note and placed it beside the first map. The survey was complete; 
 
 ## Next chapter — The Promises That Keep
 
-[Book II, Chapter IV — The Promises That Keep](./BOOK_II_CHAPTER_IV_THE_PROMISES_THAT_KEEP.md) returns to Andrew Sim and Kirk's established chemistry after the Long Fold survey, carrying their familiar humour, careful listening, and renewable promises into the next stage of the expedition.
+[The Kirk Expedition, Chapter IV — The Promises That Keep](./BOOK_II_CHAPTER_IV_THE_PROMISES_THAT_KEEP.md) returns to Andrew Sim and Kirk's established chemistry after the Long Fold survey, carrying their familiar humour, careful listening, and renewable promises into the next stage of the expedition.

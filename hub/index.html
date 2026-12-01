@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GEEHUB — Narrative Jammer</title>
+<title>GEEHUB</title>
 <style>
 body{margin:0;background:#0b0d10;color:#eee;font:15px system-ui}.wrap{max-width:1000px;margin:auto;padding:30px}.hero{display:flex;gap:8px;flex-wrap:wrap}.btn{padding:12px 16px;border:1px solid #454d58;border-radius:8px;background:#171b20;color:#eee;cursor:pointer}.primary{background:#eee;color:#111}.jam{margin:18px 0;padding:20px;border:1px solid #39414b;border-radius:12px;background:#14181d}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.card{padding:16px;border:1px solid #2d333b;border-radius:10px;background:#12161a}.muted{color:#929aa6;font-size:12px}.tags{color:#aab1ba;font-size:12px;margin-top:10px}.repo-link{display:inline-block;margin-top:12px;color:#d7e7ff;text-decoration:none}.repo-link:hover{text-decoration:underline}.filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .growth-engine{border-color:#47665b;background:linear-gradient(145deg,#111b19,#14181d)}
@@ -34,36 +34,36 @@ body{margin:0;background:#0b0d10;color:#eee;font:15px system-ui}.wrap{max-width:
 </head>
 <body>
 <main class="wrap">
-<div class="muted">GEEHUB / NARRATIVE JAMMER</div>
-<h1>Pick a door. Kick it open.</h1>
-<p class="muted">Press a button. Get a collision. Make the tiny version.</p>
-<p class="muted"><a class="repo-link" href="../worldspace/maps.html">OPEN THE LIVING ATLAS</a> · <a class="repo-link" href="../hub/WORLD_ATLAS.md">WORLD RECORDS</a> · <a class="repo-link" href="../docs/INFORMATION_PORTABILITY.md">MEMORY CONTRACT / INFORMATION PORTABILITY</a> · <a class="repo-link" href="memory-bridge.html">CHAT ↔ WORLD ASSET MEMORY</a> · <a class="repo-link" href="../docs/ANTICIPATORY_PRESENCE.md">ANTICIPATORY PRESENCE</a> · <a class="repo-link" href="#growth-engine">UNIVERSAL GROWTH ENGINE</a></p>
+<div class="muted">GEEHUB</div>
+<h1>Projects and encounters</h1>
+
+<p class="muted"><a class="repo-link" href="../worldspace/maps.html">Atlas</a> · <a class="repo-link" href="../hub/WORLD_ATLAS.md">World records</a> · <a class="repo-link" href="memory-bridge.html">Asset memory</a></p>
 <div class="hero">
-<button id="surprise" class="btn">SURPRISE ME</button>
-<button id="prophecy" class="btn primary">PROPHETIC RUN</button>
-<button id="body" class="btn">FOCUS: BODY</button>
-<button id="luke" class="btn">LOVE POTION 11: LUKE</button>
-<button id="saved" class="btn">SHOW SAVED</button>
-<button id="synthesis" class="btn">LIVING SYNTHESIS</button>
-<button id="drive" class="btn">DRIVE THROUGH</button>
-<button id="export" class="btn">EXPORT SAVED</button>
-<button id="import" class="btn">IMPORT SAVED</button>
+<button id="surprise" class="btn">Surprise</button>
+<button id="prophecy" class="btn primary">Run</button>
+<button id="body" class="btn">Body</button>
+<button id="luke" class="btn">Luke</button>
+<button id="saved" class="btn">Saved</button>
+<button id="synthesis" class="btn">Synthesis</button>
+<button id="drive" class="btn">Drive</button>
+<button id="export" class="btn">Export</button>
+<button id="import" class="btn">Import</button>
 <input id="importFile" type="file" accept="application/json,.json" hidden>
 </div>
 <section class="jam" aria-live="polite">
-<div id="text">Press SURPRISE ME.</div>
-<div id="meta" class="muted">Curiosity first.</div>
+<div id="text">Choose an action.</div>
+<div id="meta" class="muted"></div>
 <div id="actions" class="actions"></div>
 <div id="artifact" class="jam" hidden></div>
 </section>
 <section id="growth-engine" class="jam growth-engine">
   <div class="ge-head">
-    <div><div class="muted">GEEHUB / UNIVERSAL GROWTH ENGINE</div><h2>Continue from the inherited state.</h2>
-    <p class="muted">Record an encounter, preserve direct evidence, distinguish interpretation, and propose one bounded change. A proposal is not automatically a completed transformation or canon.</p></div>
+    <div><h2>Continue a project</h2>
+    <p class="muted">Record an encounter, separate evidence from interpretation, and define one bounded change.</p></div>
     <div class="muted"><strong id="ge-count">0</strong> saved passes</div>
   </div>
   <div class="ge-cycle" aria-label="Growth cycle">
-    <span class="ge-step">01 ENCOUNTER</span><span class="ge-step">02 RECOGNITION</span><span class="ge-step">03 ASSIMILATION</span><span class="ge-step">04 GROWTH</span><span class="ge-step">05 DIFFERENTIATION</span><span class="ge-step">06 CONTINUITY</span>
+    <span class="ge-step">Encounter</span><span class="ge-step">Recognition</span><span class="ge-step">Assimilation</span><span class="ge-step">Change</span><span class="ge-step">Review</span><span class="ge-step">Continuity</span>
   </div>
   <div class="ge-layout">
     <div class="ge-form">
@@ -77,24 +77,24 @@ body{margin:0;background:#0b0d10;color:#eee;font:15px system-ui}.wrap{max-width:
       <div class="ge-field"><label for="ge-interpretation">Interpretation / hypothesis (optional)</label><textarea id="ge-interpretation" placeholder="What might it mean? Keep uncertainty visible."></textarea></div>
       <div class="ge-field"><label for="ge-change">Bounded growth change</label><textarea id="ge-change" placeholder="What single addition, adjustment, or experiment should the next pass make?" required></textarea></div>
       <div class="ge-field"><label for="ge-next">Next action</label><input id="ge-next" value="Review the proposed change against its source and inherited state." required></div>
-      <div class="ge-actions"><button id="ge-run" class="btn primary" type="button">RECORD GROWTH PASS</button><button id="ge-export" class="btn" type="button">EXPORT PASS HISTORY</button></div>
+      <div class="ge-actions"><button id="ge-run" class="btn primary" type="button">Record pass</button><button id="ge-export" class="btn" type="button">Export history</button></div>
       <div id="ge-status" class="ge-status" role="status" aria-live="polite">Loading project registry…</div>
     </div>
     <aside>
-      <div class="muted">LATEST PASS / STRUCTURED RECORD</div>
+      <div class="muted">Latest pass</div>
       <pre id="ge-preview" class="ge-preview" hidden></pre>
-      <div class="muted" style="margin-top:14px">RECENT INHERITANCE HISTORY</div>
+      <div class="muted" style="margin-top:14px">Recent history</div>
       <div id="ge-history" class="ge-history"><p class="muted">Loading saved passes…</p></div>
       <p class="muted" style="margin-top:12px">Passes are saved locally first. When the existing GEEHUB server is running, proposals are also inscribed through the shared event, artifact, and outbox pipeline. Local browser storage is not a substitute for repository persistence.</p>
     </aside>
   </div>
 </section>
 <div class="filters">
-<label class="sr-only" for="search">Find a project</label>
+<label class="sr-only" for="search">Search projects</label>
 <input id="search" class="btn" style="flex:1;min-width:220px;" placeholder="Find a project…">
 <label class="sr-only" for="statusFilter">Filter by project status</label>
 <select id="statusFilter" class="btn" aria-label="Filter by project status">
-<option value="all">ALL STATUS</option>
+<option value="all">All statuses</option>
 <option value="active">ACTIVE</option>
 <option value="incubating">INCUBATING</option>
 <option value="dormant">DORMANT</option>
@@ -103,9 +103,9 @@ body{margin:0;background:#0b0d10;color:#eee;font:15px system-ui}.wrap{max-width:
 </div>
 <div id="stats" class="muted"></div>
 <section id="constellation" class="jam" style="margin-top:18px">
-<div class="muted">CONSTELLATION / ENCYCLOPEDIA</div>
-<h2 style="margin:8px 0">The Labyrinth</h2>
-<p class="muted">Every node is an entry. Shared tags become corridors. Enter a node, then follow the nearest meanings.</p>
+<div class="muted">Projects</div>
+<h2 style="margin:8px 0">Related projects</h2>
+<p class="muted">Open a project to view its related entries.</p>
 <div id="trail" class="tags"></div>
 <div id="atlas" style="margin-top:14px;min-height:120px"></div>
 <div id="entry" class="card" hidden style="margin-top:12px"></div>

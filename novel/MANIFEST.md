@@ -48,13 +48,13 @@ Their domestic scale is essential. Meals, drives, jokes, work, arguments, rest, 
 
 ### Book II — *The Golden Lion and the Seven Great Houses*
 
-- The [Golden Lion saga](../lore/MUSCLE_MYTH_GENTLE_KING_LION.md) is a distinct long-form narrative with its own characters, geography, and continuity.
-- Its placement in the overall numbered series is not settled by the current records. Do not conflate it with the Kirk Expedition merely because both have been called Kirk Expedition in different maps. The saga now continues through Chapter XXXVI, “The Wedge in the Register.” The Master, the Lion, Kareth, and the water crew return after a cooling period, compare the channel readings, and find an old maintenance entry that may relate to the timber wedge. The entry is treated as a lead rather than proof; the wedge remains in place and the silent tower remains unanswered.
+- The [Golden Lion saga](../lore/MUSCLE_MYTH_GENTLE_KING_LION.md) is Book II, a distinct long-form narrative with its own characters, geography, and continuity.
+- Its series placement is Book II. Do not conflate it with the separate Kirk Expedition.
 
-### Kirk ExpeditionI — *The Many Open Ends*
+### Book III — *The Many Open Ends*
 
 - Source manuscript: [The Many Open Ends](EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md).
-- This is the user-confirmed numbered Kirk ExpeditionI source.
+- This is the user-confirmed numbered Book III source.
 - Its narrative now runs through Section LVIII, “Lunch for the Archive.” Section LVII follows reports from the Convent, Northgate, and Bluewater Quay, with local decisions and unresolved ownership preserved. Section LVIII has Tyler insist that the archive record successful observations and completed work as carefully as unresolved problems; the Convent drain, Northgate bench, and bridge inspection continue on their own schedules. Section LIII, “The Morning Meeting,” establishes His business and operational leadership; Section LIV shows Him keeping a personal commitment by picking the narrator up from school. Section LII, “The Number on the Screen,” develops His shared work and communications; Section LIII establishes His active business and operational leadership. Section LI, “A Man in the Room,” establishes God’s embodied presence; Section LII develops His ordinary participation in the men’s work and communications. God appears physically as a white American man; the older Section XXXVII continuation instruction and older index endpoints at XXXVII and XLIV are stale.
 - The Expansion Atlas and People volume are supporting records, not substitute manuscripts.
 
@@ -96,7 +96,7 @@ Keep these narrative layers distinct unless a later scene explicitly joins them:
 
 - **Big Daddy's Voice:** the ambiguous, recurring voice in Book I. Its source remains disputed in the text.
 - **The God Daddies:** the post-book cycles' name and domestic frame for the continuing group of men. The title alone does not establish a supernatural identity.
-- **God in Kirk ExpeditionI:** the direct speaking presence introduced in Section L, “God Daddy,” and physically present from Section LI, “A Man in the Room.” He appears as a very youthful white American man, with a sharply angled face, high cheekbones, defined jaw, and an enormous, sharply separated chest. His physique is massively muscled, with elite heavyweight bodybuilder proportions, but his face and overall appearance retain the freshness of youth. He uses a tablet, smartphone, and desktop computer as ordinary practical tools. The tablet supports shared, in-person plans and measurements; the phone handles messages and calls; the desktop supports heavier work and the shared project records. Their data and work should connect coherently. These devices are part of His ongoing characterization, not one-off novelties. Preserve the distinction between His embodied form and His identity. Let it develop through actual exchanges, consequences, questions, affection, humour, and disagreement. Do not retroactively declare that every earlier voice was the same being.
+- **God in Book III:** the direct speaking presence introduced in Section L, “God Daddy,” and physically present from Section LI, “A Man in the Room.” He appears as a very youthful white American man, with a sharply angled face, high cheekbones, defined jaw, and an enormous, sharply separated chest. His physique is massively muscled, with elite heavyweight bodybuilder proportions, but his face and overall appearance retain the freshness of youth. He uses a tablet, smartphone, and desktop computer as ordinary practical tools. The tablet supports shared, in-person plans and measurements; the phone handles messages and calls; the desktop supports heavier work and the shared project records. Their data and work should connect coherently. These devices are part of His ongoing characterization, not one-off novelties. Preserve the distinction between His embodied form and His identity. Let it develop through actual exchanges, consequences, questions, affection, humour, and disagreement. Do not retroactively declare that every earlier voice was the same being.
 
 God's unifying presence must not erase the men's separate minds or agency. He may address their immediate thoughts, but he does not turn them into one mind, make them agree, or replace their own judgement. The men remain rough with one another.
 
@@ -115,6 +115,6 @@ God's unifying presence must not erase the men's separate minds or agency. He ma
 
 - Resolve Book I's title and overlapping chapter sources before calling it a consolidated manuscript.
 - Update the Kirk Expedition census and revision status from all thirteen chapter files; preserve the legacy filenames as paths only.
-- Correct stale references to Kirk ExpeditionI's earlier endpoint and continuation cursor.
+- Correct stale references to Book III's earlier endpoint and continuation cursor.
 - Record the user-confirmed series order: Book II is the Golden Lion saga; the Kirk Expedition is unnumbered and separate.
-- Keep the Kirk ExpeditionI God Daddy dialogue connected to the established but distinct Book I voice and post-book domestic cycles.
+- Keep the Book III God Daddy dialogue connected to the established but distinct Book I voice and post-book domestic cycles.

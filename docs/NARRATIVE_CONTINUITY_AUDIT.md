@@ -1,7 +1,7 @@
 # Narrative Continuity Audit
 
 **Started:** 24 November 2026  
-**Status:** active whole-book continuity sweep; first-pass corrections and Book II body-level line edits are complete, but the full corpus is not yet clean.  
+**Status:** active whole-book continuity sweep; first-pass corrections and the Kirk Expedition Chapters I–IX body-level line edits are complete, but the full corpus is not yet clean.  
 **Working rule:** correct demonstrable contradictions; preserve separate books and local geographies; record unresolved questions rather than filling them with invented canon.
 
 ## The naming boundary
@@ -17,23 +17,23 @@ The term **Tractus** appears in repository continuity and lore records. Until a 
 | Area | Error | Correction |
 |---|---|---|
 | Character identity | The reaction interface displayed the agent ID `joseph` as “Joey,” despite the character records explicitly distinguishing Joseph from Joey. | The display name is now Joseph. Joey remains the separate Grand Meridian character. |
-| Story interaction | Book II scene actions were emitted as `UTTERANCE` events with `from: 'you'`. The reaction handler treats that event type as dialogue spoken by a named agent, so it discarded these events rather than responding to the visitor's action. | Scene actions and exhibition contributions now emit `ENCOUNTER` events, which the shared interaction and character-reaction systems accept. |
+| Story interaction | Kirk Expedition scene actions were emitted as `UTTERANCE` events with `from: 'you'`. The reaction handler treats that event type as dialogue spoken by a named agent, so it discarded these events rather than responding to the visitor's action. | Scene actions and exhibition contributions now emit `ENCOUNTER` events, which the shared interaction and character-reaction systems accept. |
 | Navigation | The chapter index listed Chapter XC — The Image I Could Not See twice. | Removed the duplicate entry. |
-| Book II production handoff | The register and chronology map retained stale chapter counts, Dropbox revisions, and a Chapter VI handoff after the nine chapter line edits were complete. | Reconciled all nine narrative counts and source hashes against GitHub, verified all nine Dropbox Paper bodies against their current sources, and advanced the next operation to the whole-book continuity sweep. |
+| Kirk Expedition production handoff | The former Kirk Expedition register and chronology retained stale counts and handoff information. | Reconciled the thirteen chapter source counts and hashes against GitHub. The nine Dropbox Paper bodies were read back on 25 November, before the subsequent chapter-heading and continuity-metadata changes; those Paper copies are now historical snapshots and require a fresh read-back after transfer. Chapters X–XIII have no verified Paper mirrors. |
 | Editorial language | The AI narrative specification described the fiction as “GEEHUB” as though the product name were the world. | Reworded the passage to refer to the fiction, not the repository brand. |
 | In-world naming | The editorial directive did not explicitly distinguish the production-workshop name from the names used by inhabitants. | Added a naming boundary: no externally assigned umbrella name; let characters name things through use and conversation. |
 | Book I diegetic branding and age framing | The environmental rewrite gave the future city a sign reading “GEEHUB,” repeated the word across its surfaces, used “the Hub” as an established in-world name, and included several child-coded characters. | Removed the imposed brand and unearned proper name. An unmarked sign remains; Luke and Joseph defer naming the place until they understand it. The rewrite's child-coded roles are now adult residents or travelers. |
 | Narrative register | `novel/WORLDS.md` used “the Hub,” “the system,” “world-engine,” “FOMO engine,” and “world graph” inside passages presented as story prose. | Recast the identified passages in terms of rooms, roads, maps, gatherings, and actions. |
 
-## Book II line-edit completion snapshot
+## Kirk Expedition line-edit and census snapshot — 1 December 2026
 
-All nine chapters of *The Kirk Expedition* have now received a first body-level line-edit pass. The current narrative census is 36,319 words, excluding continuity records. All nine Dropbox Paper mirrors have been read back and verified against their current GitHub Markdown sources. GitHub remains canonical; Dropbox Paper is the production and reading surface. The chapter-by-chapter expansion and line-edit work is not a declaration of manuscript completion: the next step is a whole-book continuity sweep, followed by a final copyedit and an earned ending. The authoritative counts, Paper revisions, and source fingerprints are maintained in `novel/BOOK_II_COMPLETION_REGISTER.md`.
+The independent, unnumbered Kirk Expedition currently has thirteen chapter sources and 38,066 narrative words, excluding continuity records, by a consistent whitespace count of the GitHub files. Chapters I–IX have received the earlier focused body-level line-edit/compression pass. Chapters X–XIII are counted but still need expansion where the scene requires it and a full continuity review. The nine Dropbox Paper bodies were read back against their GitHub sources on 25 November 2026; later title and continuity-metadata edits have made those copies historical snapshots. They are not claimed to match the current sources. Chapters X–XIII have no verified Paper mirrors. GitHub remains canonical; Dropbox Paper is the production and reading surface. The expedition is unfinished: the next stages are the whole-work continuity sweep, final copyedit, and an earned ending. The detailed source counts and hashes are maintained in the [Kirk Expedition Completion Register](../novel/BOOK_II_COMPLETION_REGISTER.md).
 
 ## Manuscript-source correction
 
-The three-book map originally linked `novel/BOOK_I.md` as if it were the consolidated manuscript for *The Road of Seven Wells*. On inspection it was an empty file. Its replacement is now an explicit source map. The candidate text is distributed across `REWRITTEN_OPENING.md`, `BOOK_I_FINAL_MOVEMENT.md`, `BOOK_I_CONTINUATION_02.md`, `BOOK_I_CONTINUATION_03.md`, and `BOOK_I_CONTINUITY_CHAPTERS.md`; the latter files contain overlapping chapter numbers and cannot be appended in sequence without comparison.
+The numbered-series map originally linked `novel/BOOK_I.md` as if it were the consolidated manuscript for *The Road of Seven Wells*. On inspection it was an empty file. Its replacement is now an explicit source map. The candidate text is distributed across `REWRITTEN_OPENING.md`, `BOOK_I_FINAL_MOVEMENT.md`, `BOOK_I_CONTINUATION_02.md`, `BOOK_I_CONTINUATION_03.md`, and `BOOK_I_CONTINUITY_CHAPTERS.md`; the latter files contain overlapping chapter numbers and cannot be appended in sequence without comparison.
 
-The environmental rewrite identifies itself as *The House of Open Screens*, while the three-book index calls the work *The Road of Seven Wells*. The source map preserves both titles and marks the decision open. No title has been silently chosen. The earlier 162,974-word Book I estimate is now marked as an unverified historical repository-level figure, not a count of a consolidated manuscript.
+The series title is *The Road of Seven Wells*, as established in the Book I source map and numbered-series index. *The House of Open Screens* remains the legacy heading of the environmental rewrite branch and the name of the central house in Chapter V; it is not a competing series title. The earlier 162,974-word Book I estimate is now marked as an unverified historical repository-level figure, not a count of a consolidated manuscript.
 
 ## Book I register correction
 
@@ -78,7 +78,7 @@ The Joseph/Kirk direction, Andrew/Kirk's established history, Michael/Kirk's sec
 
 ### Andrew and Kirk — established affectionate bond; exact status still open
 
-Book II, Chapter IV — *The Promises That Keep* explicitly establishes that Andrew and Kirk share an affectionate bond older than the expedition. Their familiarity, chemistry, ordinary affection, and reciprocal promises are now stated in the chapter's continuity note; this should not be described as a newly formed attachment or as mere one-sided pursuit. Chapter VI continues the attention-pressure thread, while Chapter IX leaves a later conversation scheduled but unresolved. The precise status of the earlier bond—friendship, romance, former partnership, or another mutually understood arrangement—is still not named. Preserve the established affection without inventing exclusivity, a breakup, or a new disclosure. Future chapters should let the men clarify what the bond means to them where that distinction matters, while keeping Joseph and Kirk's chosen relationship continuity separate and intact.
+Kirk Expedition, Chapter IV — *The Promises That Keep* explicitly establishes that Andrew and Kirk share an affectionate bond older than the expedition. Their familiarity, chemistry, ordinary affection, and reciprocal promises are now stated in the chapter's continuity note; this should not be described as a newly formed attachment or as mere one-sided pursuit. Chapter VI continues the attention-pressure thread, while Chapter IX leaves a later conversation scheduled but unresolved. The precise status of the earlier bond—friendship, romance, former partnership, or another mutually understood arrangement—is still not named. Preserve the established affection without inventing exclusivity, a breakup, or a new disclosure. Future chapters should let the men clarify what the bond means to them where that distinction matters, while keeping Joseph and Kirk's chosen relationship continuity separate and intact.
 
 ## Additional first-pass corrections and open items
 
@@ -99,11 +99,11 @@ These edits do not make the alternate sources canonical. Their repeated chapter 
 - `MUSCLE_MYTH_GENTLE_KING_LION.md`: changed “primary GEEHUB name” to “primary story name”; changed children measuring their height to former residents' marks; described the procession's apprentices as adult; and changed the mountain guide's “childhood” familiarity to having known the route for many years.
 - `THE_GOD_DADDIES_AFTER_THE_ROAD.md`: removed the repository brand from the post-book cycle heading.
 
-### Book II relationship knowledge and privacy
+### Kirk Expedition relationship knowledge and privacy
 
-The current Book II chapters distinguish the public Evermeasure exhibition from private relationships. Chapter VII explicitly records that the other residents do not know about Michael Brock and Kirk; Chapter VIII keeps their conversation on a private channel and outside the public record. Chapter IX does not turn Michael's absence into a vacancy or reveal the relationship. Preserve this knowledge boundary in later scenes: no resident may act on a secret they have not been told.
+The current Kirk Expedition chapters distinguish the public Evermeasure exhibition from private relationships. Chapter VII explicitly records that the other residents do not know about Michael Brock and Kirk; Chapter VIII keeps their conversation on a private channel and outside the public record. Chapter IX does not turn Michael's absence into a vacancy or reveal the relationship. Preserve this knowledge boundary in later scenes: no resident may act on a secret they have not been told.
 
-The nine current Book II chapters contain no GEEHUB/Geehub setting label, no “the Hub” world-name, and no child/children references in the main chapter text. Their local geography remains the Kirk expedition's own atlas. This is a checked property of those nine chapter files, not a claim about every Book II supporting document.
+The first nine Kirk Expedition chapters contain no GEEHUB/Geehub setting label, no “the Hub” world-name, and no child/children references in the main chapter text. Their local geography remains the Kirk expedition's own atlas. This is a checked property of those nine chapter files, not a claim about every Book II supporting document.
 
 ### The Hub is a machine/presence, not the wider world
 
@@ -204,7 +204,7 @@ The titles **DUH!** (`CHAPTER_LXXXVIII_DUH.md`) and **DUH DUH!** (`CHAPTER_LXXXI
 - `novel/CONTINUATION_REGISTER_2026-11-20.md` now links the renamed adult Redwood chapter and describes the father reunion without the retired child framing.
 - `novel/CHAPTER_XXXII_THE_MEMORY_THAT_LOOKED_BACK.md` now labels the found artifact “a small, careful drawing,” without assigning an unsupported child maker.
 
-In the 37-file `novel/chapters/` directory, the nine Book II story chapters and the later Northgate chapters were rechecked for child/teenage cast terms and GEEHUB/Geehub used as a place-name. The Book II chapters are clear. The Northgate checks found the LXXXIV and XCIII regressions above; the other age-word hits were “minor detail/repair” used as an adjective, not a reference to a minor person, and the adult coach's son's remembered childhood. The GEEHUB appearances in the Book II Spatial Atlas identify the external project atlas, not the local country.
+In the 37-file `novel/chapters/` directory, the first nine Kirk Expedition story chapters and the later Northgate chapters were rechecked for child/teenage cast terms and GEEHUB/Geehub used as a place-name. The checked Kirk Expedition chapters are clear. The Northgate checks found the LXXXIV and XCIII regressions above; the other age-word hits were “minor detail/repair” used as an adjective, not a reference to a minor person, and the adult coach's son's remembered childhood. The GEEHUB appearances in the Kirk Expedition Spatial Atlas identify the external project atlas, not the local country.
 
 ## Audit method for subsequent passes
 

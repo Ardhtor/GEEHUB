@@ -74,7 +74,7 @@ These may belong to different books or parallel continuities, because the reposi
 
 ### Cross-book relationships
 
-The Joseph/Kirk direction, Andrew/Kirk's established history, Michael/Kirk's secret and gentle relationship, and the provisional Ian/Gabe/Kirk branch must remain distinct. The provisional triangle is not yet placed on the Book II chronology. Do not collapse these relationships into one rivalry or assume disclosure, exclusivity, or a shared timeline that the scenes have not established.
+The Joseph/Kirk direction, Andrew/Kirk's established history, Michael/Kirk's secret and gentle relationship, and the provisional Ian/Gabe/Kirk branch must remain distinct. The provisional triangle is not yet placed on the Kirk Expedition chronology. Do not collapse these relationships into one rivalry or assume disclosure, exclusivity, or a shared timeline that the scenes have not established.
 
 ### Andrew and Kirk — established affectionate bond; exact status still open
 
@@ -103,7 +103,7 @@ These edits do not make the alternate sources canonical. Their repeated chapter 
 
 The current Kirk Expedition chapters distinguish the public Evermeasure exhibition from private relationships. Chapter VII explicitly records that the other residents do not know about Michael Brock and Kirk; Chapter VIII keeps their conversation on a private channel and outside the public record. Chapter IX does not turn Michael's absence into a vacancy or reveal the relationship. Preserve this knowledge boundary in later scenes: no resident may act on a secret they have not been told.
 
-The first nine Kirk Expedition chapters contain no GEEHUB/Geehub setting label, no “the Hub” world-name, and no child/children references in the main chapter text. Their local geography remains the Kirk expedition's own atlas. This is a checked property of those nine chapter files, not a claim about every Book II supporting document.
+The first nine Kirk Expedition chapters contain no GEEHUB/Geehub setting label, no “the Hub” world-name, and no child/children references in the main chapter text. Their local geography remains the Kirk expedition's own atlas. This is a checked property of those nine chapter files, not a claim about every Kirk Expedition supporting document.
 
 ### The Hub is a machine/presence, not the wider world
 

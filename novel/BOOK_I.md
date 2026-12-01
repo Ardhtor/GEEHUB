@@ -1,7 +1,7 @@
 # Book I — The Road of Seven Wells
 
 **Status:** source map for an un-consolidated manuscript; not a complete reader-facing text.  
-**Working title:** *The Road of Seven Wells*, as named in [The Three Books Moving at Once](THREE_BOOKS_IN_MOTION.md). The current environmental rewrite calls itself *The House of Open Screens* in its file heading. That title discrepancy remains open until the intended book title is confirmed.
+**Series title:** *The Road of Seven Wells*. The heading *The House of Open Screens* is retained as the historical internal title of the environmental rewrite file and as the name of the central house in Chapter V; it is not a competing series title.
 
 ## Why this file is an index
 
@@ -9,7 +9,7 @@ This file was an empty placeholder when inspected on 24 November 2026, despite b
 
 ## Current principal text candidates
 
-- [Rewritten Opening — Book I, Chapters I–LXXII](REWRITTEN_OPENING.md) — the full environmental rewrite, currently the strongest reader-facing text candidate for the first seventy-two chapters. Its heading uses the alternate title *The House of Open Screens*. Chapter LXVIII now includes an expanded response to the unnamed figure; the source register has been refreshed, but the chapter remains queued for continuity review.
+- [Rewritten Opening — Book I, Chapters I–LXXII](REWRITTEN_OPENING.md) — the full environmental rewrite, currently the strongest reader-facing text candidate for the first seventy-two chapters. Its legacy file heading reads *The House of Open Screens*; this identifies the environmental rewrite branch and central house, not a competing series title. Chapter LXVIII now includes an expanded response to the unnamed figure; the source register has been refreshed, but the chapter remains queued for continuity review.
 - [Book I Expansion Register](BOOK_I_EXPANSION_REGISTER.json) — current source map for the rewritten opening: 72 headings, about 38,150 words, all queued for continuity review. Legacy completion claims are retained separately as unverified.
 - [Book I Final Movement](BOOK_I_FINAL_MOVEMENT.md) — Chapters LXXIII–LXXVIII. Treat as the current continuation candidate after Chapter LXXII, pending review against other files carrying the same numbers.
 - [Book I Continuation 02](BOOK_I_CONTINUATION_02.md) — an earlier or alternate set of Chapters LXIII–LXVI. These chapter numbers overlap the rewritten opening and are not to be appended automatically.
@@ -55,7 +55,7 @@ This list is a location register, not a declaration that every file belongs to B
 1. Preserve every source file and its version history.
 2. Choose one accepted text for each chapter only after comparing overlapping versions and their chronology.
 3. Maintain the distinction between the current reader-facing text, alternate drafts, continuity supplements, and experimental branches.
-4. Resolve the book title discrepancy between *The Road of Seven Wells* and *The House of Open Screens*.
+4. Preserve *The Road of Seven Wells* as the series title; retain *The House of Open Screens* as the historical heading of the environmental rewrite branch.
 5. Recalculate the Book I word count only after a canonical chapter sequence exists. A prior repository-level estimate is not the word count of a consolidated file.
 6. Update the table of contents, chapter index, continuation register, and three-book map together when a chapter is accepted.
 

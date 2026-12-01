@@ -1,4 +1,4 @@
-# Book II — Chapter IV: The Promises That Keep
+# The Kirk Expedition — Chapter IV: The Promises That Keep
 
 After the party returned from the Long Fold, the Measure House had begun to feel less like a place they had found and more like a place that had agreed to keep them. The cedar post still stood beside the entrance, though its base had shifted again during the night. The pale line along the far wall had lengthened into a narrow passage, and the floor had settled into a shallow curve that made the eastern side of the chamber easier to cross. The men recorded each change before breakfast. They had learned not to call a place stable merely because it had been quiet for a few hours.
 
@@ -278,8 +278,8 @@ Before the next expedition set out, Andrew took the ball and walked to the mouth
 
 ## Continuity record
 
-- **Book:** II — the Kirk expedition, Chapter IV.
-- **Relationship:** Andrew Sim and Kirk share an established, affectionate bond. Book II restores their familiar chemistry and develops it through new choices and shared work; it does not present them as strangers or reduce their connection to a single declaration.
+- **Work:** The Kirk Expedition.
+- **Relationship:** Andrew Sim and Kirk share an established, affectionate bond. the Kirk Expedition restores their familiar chemistry and develops it through new choices and shared work; it does not present them as strangers or reduce their connection to a single declaration.
 - **Andrew:** remains a large, muscular Italian baseball player with blue eyes, an eccentric associative mind, practical athletic coordination, playful initiative, and a growing ability to make room for Kirk's pace and decisions.
 - **Kirk:** remains an adult person with agency, boundaries, perception, humour, and the right to describe his own bodily experience. His extraordinary scale does not make him an inert landscape.
 - **Chemistry:** grows through complementary temperaments, quick teasing, precise listening, shared experiments, mutual correction, ordinary affection, and the ease of moving between play and seriousness.
@@ -289,4 +289,4 @@ Before the next expedition set out, Andrew took the ball and walked to the mouth
 - **Next movement:** return to the Measure House records and the lower residential approaches; preserve the distinction between measured terrain, Kirk's felt experience, and Andrew's hypotheses.
 
 
-**Local map:** [Book II — Local Spatial Atlas](./BOOK_II_SPATIAL_ATLAS.md) records the surveyed routes and the still-unmeasured residential approaches.
+**Local map:** [the Kirk Expedition — Local Spatial Atlas](./BOOK_II_SPATIAL_ATLAS.md) records the surveyed routes and the still-unmeasured residential approaches.

@@ -128,18 +128,20 @@ This is the local navigation page for `novel/`. The lists below link to immediat
 ## Current production priority
 
 - [Production Priority](./PRODUCTION_PRIORITY.md) — current writing order and continuity obligations; subordinate to the manuscript-first Novel Manifest.
-- [Book II Completion Register](./BOOK_II_COMPLETION_REGISTER.md) — measured baseline for Chapters I–IX; Chapters X–XIII are present in the manuscript and remain to be incorporated into the census.
-- [Book II Chronology and Open Threads](./BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md) — thirteen-chapter event order, relationship continuity, geographic state, unresolved questions, and canonical revision order.
+- [Kirk Expedition Completion Register](./BOOK_II_COMPLETION_REGISTER.md) — current source census covers Chapters I–XIII; only I–IX have the earlier body-level edit pass.
+- [Kirk Expedition Chronology and Open Threads](./BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md) — thirteen-chapter event order, relationship continuity, geographic state, unresolved questions, and canonical revision order.
 
-## Book III — The Many Open Ends
+## Kirk ExpeditionI — The Many Open Ends
 
-- [The Many Open Ends — working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Book III source; current narrative reaches Section LVIII, “Lunch for the Archive,” where Tyler insists the record preserve completed observations as well as unresolved work.
+- [The Many Open Ends — working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Kirk ExpeditionI source; current narrative reaches Section LVIII, “Lunch for the Archive,” where Tyler insists the record preserve completed observations as well as unresolved work.
 
-## Book II — Kirk Expedition
+## Kirk Expedition — separate long-form narrative
+
+The chapter source paths still use the early `BOOK_II_*` prefix. This is a retained path convention for backward compatibility only; the Kirk Expedition is not the numbered second book.
 
 The second book follows the living geography of Kirk's extraordinary anatomy, the older settlement at the Measure House, and the relationships that develop as the country changes. Its central social engine is the men's enduring competitiveness: they enjoy showing off, one-upping one another, and carrying every achievement into the next challenge. The Evermeasure makes this recursive culture permanent without turning affection or Kirk's bodily autonomy into a score. Its local atlas is deliberately separate from the Veyrthalis and Colossus world maps.
 
-- [Book II — Local Spatial Atlas](./chapters/BOOK_II_SPATIAL_ATLAS.md)
+- [Kirk Expedition — Local Spatial Atlas](./chapters/BOOK_II_SPATIAL_ATLAS.md)
 - [Chapter I — The Lost Country](./chapters/BOOK_II_CHAPTER_I_THE_LOST_COUNTRY.md)
 - [Chapter II — The Keepers of the Old Trail](./chapters/BOOK_II_CHAPTER_II_THE_KEEPERS_OF_THE_OLD_TRAIL.md)
 - [Chapter III — The Place That Moved](./chapters/BOOK_II_CHAPTER_III_THE_PLACE_THAT_MOVED.md)

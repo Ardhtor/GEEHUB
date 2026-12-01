@@ -1,6 +1,6 @@
-# Book II — Local Spatial Atlas: Kirk's Country
+# The Kirk Expedition — Local Spatial Atlas: Kirk's Country
 
-**Scope:** The local geography of Book II's Kirk expedition. This map is subordinate to the GEEHUB Project Atlas and the Tractus World Atlas; it is not a new independent world and does not merge Book II with Veyrthalis, the Colossus Chronicles, or the Tractus itself.
+**Scope:** The local geography of Kirk Expedition's Kirk expedition. This map is subordinate to the GEEHUB Project Atlas and the Tractus World Atlas; it is not a new independent world and does not merge Kirk Expedition with Veyrthalis, the Colossus Chronicles, or the Tractus itself.
 
 ## Mapping rule
 
@@ -90,9 +90,9 @@ Michael Brock and Kirk share a secret, gentle relationship. At this stage it is 
 
 ## Boundary with other GEEHUB atlases
 
-Kirk's physical country is not the same place as Kirk's mental house in [Kirk's Mental Space — The Marked](../../lore/veyrthalis/KIRK_MENTAL_SPACE_THE_MARKED.md). The mental house has the Hearth, Gallery of Faces, Long Room, Workshop, and a private Quiet Chamber; a physical mansion in Book II does not automatically grant access to those rooms or confer Marked status. Joseph is Joseph, not Joey. The Digitorium and the Second Heart remain their own Veyrthalis continuities.
+Kirk's physical country is not the same place as Kirk's mental house in [Kirk's Mental Space — The Marked](../../lore/veyrthalis/KIRK_MENTAL_SPACE_THE_MARKED.md). The mental house has the Hearth, Gallery of Faces, Long Room, Workshop, and a private Quiet Chamber; a physical mansion in Kirk Expedition does not automatically grant access to those rooms or confer Marked status. Joseph is Joseph, not Joey. The Digitorium and the Second Heart remain their own Veyrthalis continuities.
 
-The Tractus World Atlas states that worlds and canons remain distinct. A method or artifact may cross a threshold with its provenance; local history does not silently merge. Accordingly, this atlas records Book II's own geography and does not add the Measure House or paired residential country as landmarks in the existing Veyrthalis/Complex map until a deliberate, sourced cartographic integration is made.
+The Tractus World Atlas states that worlds and canons remain distinct. A method or artifact may cross a threshold with its provenance; local history does not silently merge. Accordingly, this atlas records Kirk Expedition's own geography and does not add the Measure House or paired residential country as landmarks in the existing Veyrthalis/Complex map until a deliberate, sourced cartographic integration is made.
 
 ## Open survey questions
 

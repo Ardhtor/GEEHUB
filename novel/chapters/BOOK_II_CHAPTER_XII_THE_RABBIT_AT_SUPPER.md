@@ -1,4 +1,4 @@
-# Book II — Chapter XII: The Rabbit at Supper
+# The Kirk Expedition — Chapter XII: The Rabbit at Supper
 
 Andrew had already put the kettle on when Chase came back through the covered walk.
 
@@ -138,7 +138,7 @@ For now, the country was quiet. Tomorrow it would be there again.
 
 ## Continuity record
 
-- **Book:** II — the Kirk Expedition, Chapter XII.
+- **Work:** The Kirk Expedition.
 - **Immediate continuity:** follows Chapter XI, after Chase's account has been preserved in the personal-experiences register.
 - **Chase:** returns to ordinary work and intends to resume the western shelf survey. He does not turn the experience into a theory or survey datum.
 - **Andrew:** listens without claiming the experience, offers company for the next day's survey, and helps prepare supper.

@@ -12,7 +12,7 @@ Write forward from the characters' present attention. Let them notice things, mo
 
 Revise the entire manuscript as a continuous environmental broadcast. Seth Feroce and Nick Mercx are the default co-narrators, speaking from a clear vantage across the scene toward the viewer. The audience receives the scene from the other side of the room or landscape; the narrators share the view, point out details, and occasionally address the viewer directly.
 
-The global rule is documented in [../docs/GLOBAL_ENVIRONMENTAL_BROADCAST_REVISION.md](../docs/GLOBAL_ENVIRONMENTAL_BROADCAST_REVISION.md). The active long-form coordination map is [The Three Books Moving at Once](./THREE_BOOKS_IN_MOTION.md).
+The global rule is documented in [../docs/GLOBAL_ENVIRONMENTAL_BROADCAST_REVISION.md](../docs/GLOBAL_ENVIRONMENTAL_BROADCAST_REVISION.md). The active long-form coordination map is [The Books Moving at Once](./THREE_BOOKS_IN_MOTION.md).
 
 ## Governing gentleness
 
@@ -165,7 +165,7 @@ For production and cross-medium continuity, follow [the Clothing and Flesh Syste
 A broad request to update the story authorizes development across every existing chapter in the selected book, including chapters near the beginning and middle, not just the most recent material. Work from a chapter census and persistent progress register, revise existing chapters in place, and check continuity in both directions across the manuscript. The chapter expansion protocol and Book I register define this operation. New chapters may be written where the story needs them, but must not substitute for expanding existing chapters.
 
 
-## The three books in one living present
+## The numbered books in one living present
 
 The active long-form works are *The Road of Seven Wells*, *The Golden Lion and the Seven Great Houses*, and *The Many Open Ends*. Keep their distinct places, casts, histories, and local names. They do not have to share a single plot or become one book. They do inhabit a world in which a letter, a tool, a rumour, a weather front, a road repair, a remembered phrase, or a visitor can carry a consequence from one place into another.
 
@@ -225,7 +225,7 @@ The prose should remain generous but not inflated. Stay with the physical experi
 
 ## Shared wit across the whole series
 
-The three books share a lively comic intelligence. Wit is not confined to occasional comic chapters, narrator asides, or a designated funny character. It belongs throughout the books wherever people meet, work, compete, misunderstand one another, show off, become affectionate, or discover that reality has not quite followed their plans. The target is the social wit of the recent Kirk attention-and-blocking scene: quick, specific, affectionate when possible, sharp when earned, and rooted in what these particular men know about one another.
+The four numbered books share a lively comic intelligence. Wit is not confined to occasional comic chapters, narrator asides, or a designated funny character. It belongs throughout the books wherever people meet, work, compete, misunderstand one another, show off, become affectionate, or discover that reality has not quite followed their plans. The target is the social wit of the recent Kirk attention-and-blocking scene: quick, specific, affectionate when possible, sharp when earned, and rooted in what these particular men know about one another.
 
 Make the humour arise from character and circumstance. Let a boast invite a correction; let a precise man be undone by his own precision; let a confident man discover that everyone saw through his strategy; let a small practical inconvenience acquire an absurd social importance. Use understatement, timing, callbacks, reversals, teasing, unexpected candour, and dialogue that moves. A joke should reveal a relationship, expose a motive, change the balance of a scene, or make the men more recognisably alive. Do not add quips merely to decorate a paragraph.
 

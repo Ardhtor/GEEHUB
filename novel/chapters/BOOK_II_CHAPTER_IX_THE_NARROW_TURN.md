@@ -1,4 +1,4 @@
-# Book II — Chapter IX: The Narrow Turn
+# The Kirk Expedition — Chapter IX: The Narrow Turn
 
 The proposed challenge had been written beneath the last entry on the Evermeasure Board in Andrew's largest handwriting: **A LONGER PASSAGE. A NARROWER TURN. NO SCRAPES.**
 
@@ -295,7 +295,7 @@ At the Record House, Chase placed the morning's failed and successful attempts s
 
 ## Continuity record
 
-- **Book:** II — the Kirk expedition, Chapter IX.
+- **Work:** The Kirk Expedition.
 - **Central development:** the Evermeasure gains a new technical challenge, the **Narrow Turn**, based on moving the removable display frame through a temporary, adjustable mock-up.
 - **Geography:** no permanent feature or coordinate is added to the Twin Grounds. The mock-up is assembled inside the common pavilion and does not alter the Cedar Span, eastern hollow, or Kirk's body.
 - **Object continuity:** Joseph's removable oak corner cradle is revised with a durable outward-facing mark. The first version is preserved in his workshop drawer; the revised version remains with the display frame.
@@ -308,5 +308,5 @@ At the Record House, Chase placed the morning's failed and successful attempts s
 - **Robert:** develops the temporary test apparatus and a miniature-theatre model with two distinct views of the turn. The model is labelled as a reconstruction, not footage of the actual passage.
 - **Kirk:** independently confirms an already arranged conversation with Andrew. No bodily movement is requested or performed for the challenge.
 - **Michael Brock:** remains a visitor; his absence is ordinary and does not create a vacancy in the residents' group. His private relationship with Kirk remains secret and untouched by the public exhibition.
-- **Cross-book status:** direct development belongs to Book II. No event, message, travelling object, or encounter links this chapter to *The Road of Seven Wells* or *The Golden Lion and the Seven Great Houses*. The Many Open Ends retains its separate local chronology.
+- **Cross-book status:** direct development belongs to the Kirk Expedition. No event, message, travelling object, or encounter links this chapter to *The Road of Seven Wells* or *The Golden Lion and the Seven Great Houses*. The Many Open Ends retains its separate local chronology.
 - **Next movement:** repeat the Narrow Turn on a later day with a fresh pair and recheck the temporary apparatus. The conversation between Andrew and Kirk remains scheduled but unresolved.

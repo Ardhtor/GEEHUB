@@ -4814,3 +4814,236 @@ Behind them, God Daddy's voice carried once more: “And somebody put the bloody
 The weights clanged into their racks.
 
 The men were still in love with him. Some of them were beginning to understand that this would not make their lives easier.
+
+
+## Chapter XXXIII — The Men Who Came Together
+
+The entrance observation lasted eleven minutes before somebody started an argument.
+
+Andrew had a clipboard. Kirk had the delivery schedule. Tyler had persuaded six members to stand where they usually stood when they arrived, which meant that two were blocking the door, one was leaning against the reception desk, and another was trying to carry a gym bag, a protein shake, and a folded jacket through the same narrow gap.
+
+“That's exactly what happens,” Tyler said.
+
+“That's not what happens,” Joseph replied. “That's what happens when you arrange a demonstration.”
+
+The man with the shake turned. “I do that every day.”
+
+“Then every day you are a hazard.”
+
+“Come and carry it, then.”
+
+God Daddy stood just inside the entrance, watching the traffic. “Nobody move for a second.”
+
+They stopped.
+
+He looked at the door, the desk, the men, then the delivery trolley waiting outside. “All right. Start again. This time nobody performs. Come in as you normally would.”
+
+The first two entered together. The third waited. The trolley arrived and forced everyone toward the wall. One of the largest men tried to turn with his bag and clipped the corner of the desk.
+
+“That's the problem,” Kirk said.
+
+“That's one of them,” God Daddy replied. “Keep going.”
+
+They repeated the sequence. Andrew wrote down the times. Tyler measured the clear width. Joseph took photographs and marked the points where the flow narrowed. God Daddy asked the men who used the entrance most often what they avoided, what annoyed them, and what they had stopped bothering to report.
+
+That last question changed the morning.
+
+A man named Marco said he no longer asked for help with the desk because the answer was always that the building had been designed before he joined. Another said the accessible route was technically available but regularly obstructed by deliveries. A third said the evening members got the worst of the schedule changes because nobody on the committee trained at that hour.
+
+“Have you put that in a request?” God Daddy asked.
+
+“Twice.”
+
+“Where did it go?”
+
+The man looked toward the Office.
+
+The clerk, who had been listening from the doorway, brought up the register. Both requests were there. One had been marked resolved after a temporary sign was installed. The other had been closed because no measurements were attached.
+
+God Daddy read the entries. “Who closed this?”
+
+Joseph checked the record. “I did.”
+
+“Why?”
+
+“Because the request was incomplete.”
+
+“It described a blocked route.”
+
+“It did not quantify the frequency.”
+
+God Daddy looked at him. “A blocked route doesn't become less blocked because nobody counted it.”
+
+Joseph's jaw shifted. “The Office needs evidence.”
+
+“It has evidence. It has a man telling us what happens to him every evening.”
+
+“That's testimony, not measurement.”
+
+“Then record both. Don't use the missing measurement to erase the testimony.”
+
+The clerk reopened the request. Andrew added the observation notes. Tyler attached the measurements. Kirk entered the delivery conflicts. The man who had submitted the original complaint watched the screen as the status changed.
+
+“Does that mean it's fixed?” he asked.
+
+“No,” God Daddy said. “It means we're no longer pretending it disappeared.”
+
+The man nodded once.
+
+By noon, four more members had come forward. Their complaints were not identical. One concerned training slots, another the cost of replacement equipment, another the way the strongest and most popular members seemed to get first choice of everything. The last was about a shower that had been out of service for weeks while a less-used room was being refurbished.
+
+Joseph read the list. “These are separate matters.”
+
+“They are,” Andrew said.
+
+“They shouldn't be bundled.”
+
+“They aren't,” Tyler replied. “They're being brought together because the same people keep getting told to wait.”
+
+Kirk folded his arms. “And because nobody's been looking at the pattern.”
+
+God Daddy pulled out a chair. “Then let's look at it.”
+
+They spent the afternoon in the meeting room. The men who had submitted complaints sat together on one side of the table. The managers sat opposite. Joseph had prepared a response that treated each item separately, with a proposed timetable and a note about available funds. It was thorough, neat, and inadequate.
+
+God Daddy read it without interruption.
+
+When he finished, he placed it on the table. “Who decided the evening members could absorb the schedule changes?”
+
+Nobody answered.
+
+“Who decided the shower repair could wait?”
+
+A manager began to explain the refurbishment budget.
+
+“That's not what I asked.”
+
+The explanation stopped.
+
+God Daddy leaned back. “You have a budget. You have priorities. You also have people who pay the same membership and get less use of the place. I want the decisions, the reasons, and the dates. Not a paragraph about how complicated it is.”
+
+One of the managers looked uncomfortable. “We can't promise every request will be met.”
+
+“I haven't asked you to.”
+
+“Then what are you asking?”
+
+“An honest account of what we chose, who chose it, and what we're going to do now.”
+
+Joseph tapped his pen. “That is already the purpose of the register.”
+
+“Then let it do its job.”
+
+The room stayed quiet.
+
+The members began speaking one at a time. They were not polished. One was angry enough to repeat himself. Another forgot his point halfway through and swore at the paper in front of him. Marco described the embarrassment of having to ask a stranger to move a delivery crate every evening. The man who had complained about the shower said he had stopped bringing his training partner because there was nowhere reliable to wash after the session.
+
+God Daddy listened. He did not turn their words into a speech of his own. When a manager interrupted, he stopped him. When one member exaggerated, he asked for the exact detail. When another apologised for taking up time, he told him to finish.
+
+The first man who had complimented God Daddy's voice sat near the end of the table. He had barely spoken. At last he leaned forward.
+
+“You always sound like you know what you're doing,” he said.
+
+God Daddy looked at him. “I don't always know. I do know when I need to find out.”
+
+The man smiled, almost despite himself.
+
+“That's worse,” Tyler murmured. “Now he's modest as well.”
+
+“I'm not modest,” God Daddy said. “I'm busy.”
+
+The meeting laughed, but the complaints remained on the table.
+
+By the end, they had agreed to keep every request separate while opening a shared review of the decisions that affected evening access. The shower repair received a named owner and a date for inspection. The delivery route would be kept clear during peak arrival times. The equipment allocation would be reviewed using actual booking records, not informal claims about who deserved priority. The budget decision would be published with its assumptions and the names of those responsible.
+
+No one got everything they wanted.
+
+That was why the men trusted the record more than a promise.
+
+When the meeting broke up, Marco caught God Daddy by the door. “Thank you for hearing us.”
+
+“I should have heard it sooner.”
+
+Marco glanced at the others, then back at him. “You don't have to say that.”
+
+“I know.”
+
+The two men held each other's gaze for a moment. Marco's attraction was plain now, but so was his irritation. God Daddy did not ask him to choose between them.
+
+“Keep the pressure on,” he said. “If the work slips, come back.”
+
+“I will.”
+
+“Good.”
+
+Joseph waited until the members had left. “You have turned a collection of complaints into a political constituency.”
+
+“They were already a group of people with the same problem.”
+
+“You gave them a common hearing.”
+
+“They asked for one.”
+
+“And now they like you.”
+
+God Daddy gathered the papers. “Some of them did before.”
+
+“Now they have a reason.”
+
+“They had a reason before. I hadn't listened properly.”
+
+Joseph looked at him, searching for the satisfaction that usually followed a successful manoeuvre. There was none. God Daddy seemed tired, and more concerned with the unfinished work than with the number of men who had stayed behind to speak to him.
+
+“You could have made this easier,” Joseph said.
+
+“I could have made it quieter.”
+
+“There's a difference?”
+
+“Usually.”
+
+Kirk came back into the room carrying two abandoned water bottles. “Are you both finished being political?”
+
+“No,” Joseph said.
+
+“Shame. I was hoping to go home.”
+
+God Daddy took one of the bottles from him. “You can go. Tomorrow you're checking the shower inspection.”
+
+Kirk groaned. “I knew there'd be a catch.”
+
+“There's always a catch.”
+
+“Do I at least get to inspect the inspector?”
+
+“If he annoys you.”
+
+Kirk laughed and headed out.
+
+Joseph remained. “You're changing the way this place works.”
+
+“That's the idea.”
+
+“And the way the book works?”
+
+God Daddy looked at him. “You tell me.”
+
+Joseph glanced toward the open door. Beyond it, the Cave was loud again: weights striking racks, men calling to one another, someone laughing too hard, someone else swearing about a missing belt. The members who had filed together were still there, talking in pairs and arguing about whether the meeting had achieved anything.
+
+“I don't know,” Joseph said.
+
+It was not a confession he enjoyed making.
+
+God Daddy stacked the papers and handed half to him. “Then start by entering the decisions correctly.”
+
+Joseph took them.
+
+Outside, Marco was waiting near the entrance with two other men. They were arguing over dinner plans. When God Daddy appeared, all three looked up. One of them smiled. Another pretended he had not been waiting.
+
+God Daddy nodded to them and kept walking.
+
+The men fell into step beside him, not quite a procession, not quite an accident. He asked what they were eating. They began arguing about that too.
+
+Joseph watched them go, then looked down at the papers in his hands.
+
+For once, he had been given work that mattered and no authority to turn it into a throne.

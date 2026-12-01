@@ -116,7 +116,7 @@ This is the local navigation page for `novel/`. The lists below link to immediat
 
 ## Low bar and new chapter
 
-- [The Low Bar — Ordinary Men Belong](../lore/LOW_BAR_ORDINARY_MEN.md) — low standards for physique, status, polish, ability, and social performance across the three books, while preserving consent and safety.
+- [The Low Bar — Ordinary Men Belong](../lore/LOW_BAR_ORDINARY_MEN.md) — low standards for physique, status, polish, ability, and social performance across the four numbered books, while preserving consent and safety.
 - [Chapter XCI — The Lowest Bar in Northgate](./chapters/CHAPTER_XCI_THE_LOWEST_BAR_IN_NORTHGATE.md) — the first scene to dramatize the rule.
 - [Chapter XCII — The Can Opener](./chapters/CHAPTER_XCII_THE_CAN_OPENER.md) — the second open table turns a misplaced kitchen tool into a small, stubborn dispute.
 - [Chapter XCIII — The Lion's Stint](./chapters/CHAPTER_XCIII_THE_LIONS_STINT.md) — the Golden Lion spends the autumn term with the Redwood boys as their prophesied temporary familiar; his visit reshapes the covered court, training culture, and the boys' separate friendships.
@@ -171,7 +171,7 @@ The Kirk Expedition is an independent, unnumbered narrative. It follows the chan
 - [Narrative Continuity Audit](../docs/NARRATIVE_CONTINUITY_AUDIT.md) — active register of naming, point-of-view, character, chronology, and manuscript-boundary corrections.
 
 - [Whole-Manuscript Chapter Expansion](./CHAPTER_EXPANSION_PROTOCOL.md) — mandatory new-chapter influence sweep across manuscripts, character and relationship records, indexes, and mirrors.
-- [The Three Books Moving at Once](./THREE_BOOKS_IN_MOTION.md) — active book map and influence register, including the provisional Ian/Gabe/Kirk branch.
+- [The Books Moving at Once](./THREE_BOOKS_IN_MOTION.md) — active book map and influence register, including the provisional Ian/Gabe/Kirk branch.
 - [Relationship Canon](./RELATIONSHIP_CANON.md) — shared relationship rules and established/provisional arcs.
 - [Ian Kistner, Gabe, and Kirk — The Threefold Attraction](../lore/IAN_GABE_KIRK_TRIANGLE.md) — provisional relationship branch, not yet placed as a numbered manuscript chapter.
 

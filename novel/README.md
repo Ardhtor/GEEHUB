@@ -137,13 +137,13 @@ This is the local navigation page for `novel/`. The lists below link to immediat
 
 ## Book III — The Many Open Ends
 
-- [The Many Open Ends — working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Book III source; current narrative reaches Section LVIII, “Lunch for the Archive,” where Tyler insists the record preserve completed observations as well as unresolved work.
+- [The Many Open Ends — working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Book III source; current narrative reaches Section LIX, “A Ruling,” where God Daddy closes a bridge pending inspection, assigns responsibilities, and later reopens it after verified repair.
 
 ## Kirk Expedition — separate long-form narrative
 
 The chapter source paths still use the early `BOOK_II_*` prefix. This is a retained path convention for backward compatibility only; the Kirk Expedition is not the numbered second book.
 
-The second book follows the living geography of Kirk's extraordinary anatomy, the older settlement at the Measure House, and the relationships that develop as the country changes. Its central social engine is the men's enduring competitiveness: they enjoy showing off, one-upping one another, and carrying every achievement into the next challenge. The Evermeasure makes this recursive culture permanent without turning affection or Kirk's bodily autonomy into a score. Its local atlas is deliberately separate from the Veyrthalis and Colossus world maps.
+The Kirk Expedition is an independent, unnumbered narrative. It follows the changing country around Kirk, the older settlement at the Measure House, and the relationships that develop as the country changes. Its central social engine is the men's enduring competitiveness: they enjoy showing off, one-upping one another, and carrying every achievement into the next challenge. The Evermeasure makes this recursive culture permanent without turning affection or Kirk's bodily autonomy into a score. Its local atlas is deliberately separate from the Veyrthalis and Colossus world maps.
 
 - [Kirk Expedition — Local Spatial Atlas](./chapters/BOOK_II_SPATIAL_ATLAS.md)
 - [Chapter I — The Lost Country](./chapters/BOOK_II_CHAPTER_I_THE_LOST_COUNTRY.md)

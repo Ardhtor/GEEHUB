@@ -2303,3 +2303,158 @@ Matteo's grin widened. “Then I shall have to become more persuasive.”
 “I can manage both.”
 
 The table carried on around them. Outside, the last drops fell from the eaves. The bank would be checked again when it had dried; the men had a clear task and no permission to invent a result. Enzo was content with that. For once, the next day did not need to be larger than the work it contained.
+
+
+## Chapter XLI — The Man Who Had Actually Been on the Boat
+
+Luca heard the story of his boat before he had finished breakfast. One of the court men had already improved it: the rudder had come away, the mast had split, and Luca had steered the vessel home by standing at the stern and shouting at the sea.
+
+“I was not shouting at the sea,” Luca said.
+
+“You were shouting.”
+
+“At Paolo. He had tied the line badly.”
+
+Paolo looked up from the bread. “I wasn't on the boat.”
+
+“Exactly. You were not there, and still you have become responsible.”
+
+Matteo laughed into his cup. Enzo, seated beside him, kept eating. Luca had noticed that Enzo listened more carefully than he looked. He wanted to see whether the engineer would ask about the boat or leave it as a joke.
+
+The Master entered with the road book and asked for the lower-bank measurements. Enzo said the ground had dried enough for a repeat observation. The mason had agreed to meet them after breakfast. Luca volunteered to carry the second measuring rod.
+
+“You know the site?” Enzo asked.
+
+“I know how to carry a straight thing without dropping it.”
+
+“That will be useful.”
+
+Luca took the rod. He did not mind being useful, but he disliked being assigned a role because someone had decided what sort of man he was. The others seemed to think he was the storyteller. He could tell a story. He could also splice a line, judge a swell, and find a leak by sound. The boat had not come home by shouting.
+
+At the lower path, the mason checked the marks Enzo had made after the rain. The depression was still there. Its edges had dried and softened, but its dimensions had changed very little. The loose stone remained in place. The outlet continued to carry water through the intended channel.
+
+Enzo repeated the measurements. Luca held the rod while he worked, keeping it vertical against the uneven ground. The watchman pointed out a shallow groove farther along the path.
+
+“That was there before the rain,” he said. “Cart wheels make it.”
+
+The mason looked at it. “Not this one. This is older.”
+
+“How much older?” Luca asked.
+
+The mason shrugged. “Older than yesterday.”
+
+“An exact answer.”
+
+“It is the answer I have.”
+
+Luca crouched to look at the groove. It ran toward the depression, then disappeared beneath a patch of hard ground. It might have been a wheel track. It might have been runoff following an old rut. It did not connect clearly to the lower bank.
+
+Enzo measured it separately and marked it on the sketch. He did not join the lines merely because they seemed to point in the same direction.
+
+“Could be related,” Luca said.
+
+“Could be,” Enzo answered. “But we don't have enough to draw it as one feature.”
+
+Luca nodded. He liked that answer. It left room for the ground to be more complicated than the men wanted.
+
+They repeated the three runoff measurements. The first had faded. The second remained visible around the loose stone. The third, at the depression, was shallower than it had appeared while wet. The mason proposed resetting the stone now that the surface had dried. Enzo asked whether moving it would destroy the evidence of the flow around it.
+
+“It might,” the mason said. “We can mark its present position first.”
+
+The Master arrived before they began. He looked at the sketch, then at the stone.
+
+“Will moving it answer a question?” he asked.
+
+The mason considered. “It will let us see whether the water takes the same route without it.”
+
+“Then record the present condition before you move it. If the result is unclear, put it back as it was.”
+
+Enzo marked the stone's position against two fixed points. Luca set the rod beside it and held it steady while the mason and one of the court workers eased the stone aside. Beneath it the soil was darker, but there was no cavity, no hidden channel, no sign of a larger collapse. Water had passed around the stone and carried a small amount of grit with it.
+
+They left the stone out for a short observation. The channel continued to flow. A little water spread across the exposed patch, then followed the same shallow route toward the lower outlet. The stone had diverted part of the surface flow, but it had not created the entire problem.
+
+“Now we know one thing,” Enzo said.
+
+Matteo, who had arrived late with a basket of food, looked down at the exposed patch. “That the stone is guilty?”
+
+“That it changes the flow locally.”
+
+“Less satisfying.”
+
+“More useful.”
+
+The mason agreed to reset the stone in a slightly altered bed, with the position and change recorded. The depression would remain under observation. The old groove would be entered as a separate feature, with its origin unknown. The lower platform was still not approved. Nobody went near the timber.
+
+On the walk back, Luca fell into step with the watchman. He asked about the carts that used the path and learned that most came from the orchard, not the quarry. The watchman showed him where their wheels usually turned. Luca saw a second groove there, broader and more regular than the first.
+
+“That one is a cart,” he said.
+
+“You sound certain.”
+
+“I have spent enough time watching wheels slip.”
+
+The watchman asked about the boat. Luca told him what had actually happened: a line had fouled the rudder, the stern had swung, and the crew had taken too long to cut the line because each man believed another had tied it. No one had steered by shouting at the sea. They had come home because Luca had gone over the side, cut the line, and climbed back aboard before the next swell.
+
+The watchman listened. “That is a better story.”
+
+“It is a worse story. Nobody gets to be a hero except me.”
+
+“Perhaps that is why they changed it.”
+
+Luca considered that, then laughed. “Perhaps.”
+
+At the kitchen, Paolo had made a mess of the bread again. The cook had given him a second task, which seemed to involve carrying a pot from one end of the room to the other without spilling it. Paolo was treating this as a test of character.
+
+“You've been promoted,” Luca told him.
+
+“To what?”
+
+“Pot carrier.”
+
+Paolo looked at the cook. “I want it recorded that I was given no training.”
+
+“You were given two hands,” the cook said.
+
+Matteo took the basket from the table and set it down beside Enzo. “The stone has been moved, the water has been watched, and Paolo has entered public service. A productive morning.”
+
+Enzo showed Luca the updated sketch. The old groove was separate from the depression; the altered stone bed had its own note; the outlet had held through the observation. Luca pointed to the cart turn he had seen with the watchman.
+
+“Add that as a possible source of the regular groove,” he said. “Not the other one.”
+
+Enzo looked at him, then added the note with Luca's name beside it. Luca felt a small satisfaction. He had not needed to tell a better story. He had needed to notice something and say exactly where he had seen it.
+
+That evening Matteo found him by the courtyard fountain.
+
+“You've become useful,” Matteo said.
+
+“I was useful before.”
+
+“I know. I was being generous.”
+
+“Try being accurate.”
+
+Matteo put a hand to his chest. “You wound me.”
+
+“You'll recover.”
+
+They watched Paolo cross the courtyard with an empty pot held out in front of him. He was walking carefully, with the concentration of a man carrying something far more valuable than cookware.
+
+“Do you think he'll spill it?” Luca asked.
+
+“I hope so,” Matteo said. “He needs a story of his own.”
+
+Luca shook his head. “You are all terrible.”
+
+“Not all of us.”
+
+“Name one.”
+
+Matteo glanced toward Enzo, who was speaking with the mason by the door. “Not yet.”
+
+Luca followed his look and understood enough not to ask. He had his own work to do, and his own reasons for staying another day. The court was beginning to feel less like a place where he had been invited to perform and more like a place where his judgement might be wanted.
+
+The Master entered the measurements before supper. The stone had been reset and its altered bed recorded. The water's route had changed locally but continued toward the outlet. The depression remained unexplained; the old groove remained separate; the cart turn was noted as a possible source of the regular track. The bank still required observation before any platform decision. The timber remained unidentified and untouched.
+
+Luca read the entry once. It did not mention the boat, or the shouting, or the story that had been told about him. It recorded the thing he had actually contributed.
+
+He found that he preferred it that way.

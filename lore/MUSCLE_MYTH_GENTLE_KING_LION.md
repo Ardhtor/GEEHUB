@@ -4,6 +4,8 @@
 
 Status: active canon and continuing novel. The source artwork, its interpretation, and all later narrative developments remain distinct and traceable.
 
+**Numbered series position:** Book II — *The Golden Lion and the Seven Great Houses*. This is the second numbered book, separate from the unnumbered Kirk Expedition. The manuscript's location under `lore/` is retained from its development history and does not demote it to a supporting lore document.
+
 ## Visual authority — the artwork governs
 
 The original artwork is the controlling visual source for the Golden Lion. Faithfulness to that image is the aim, not loose inspiration from it. The written interpretation, this novel, character prose, later portraits, generated studies, and three-dimensional assets are secondary records and must not redesign the source.

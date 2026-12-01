@@ -3534,3 +3534,139 @@ Then he noticed that Tyler had written *first crossing* at the top of the page i
 “No one,” Tyler said. “It seemed important.”
 
 “It is. The lettering is not.”
+
+
+## LXI. The Evening Jerry Seinfeld Came Over
+
+Jerry arrived twenty minutes late and behaved as though the delay had been caused by everyone else's expectations.
+
+“I was here,” he said, taking off his coat. “I was just not here yet.”
+
+God Daddy looked up from His tablet. “That's an interesting distinction.”
+
+“It's an important distinction. People are always trying to make arrival into an event. You arrive, suddenly everybody has to acknowledge that you're there. What happened to the room before I got here? Wasn't it doing anything?”
+
+“It was,” God Daddy said. “They were arguing about you.”
+
+Jerry looked around. “Already? I haven't even done anything.”
+
+“That hasn't stopped you before.”
+
+Jerry smiled. God Daddy noticed the hair, the quick smile, and the ease with which Jerry seemed to take possession of a room without asking anyone to move.
+
+One of the men leaned over. “You think he's handsome?”
+
+God Daddy didn't look away from Jerry. “I think he's handsome.”
+
+Jerry pointed at Him. “See? That's a good answer. No committee meeting. No qualifications. Just handsome.”
+
+“Don't get carried away,” God Daddy said.
+
+“Too late. I've been handsome for years. It's a difficult responsibility.”
+
+The men laughed. Jerry seemed pleased, but not surprised. He had spent decades examining the tiny absurdities of ordinary life and discovering that people would pay to hear about them.
+
+He sat down. Someone offered him coffee.
+
+“Is it good?”
+
+“It's coffee,” the man said.
+
+“That's not an answer. That's a category.”
+
+God Daddy put His tablet aside. “Jerry, you're going to get along with these men.”
+
+“Why?”
+
+“They're very particular.”
+
+“About coffee?”
+
+“About everything.”
+
+Jerry considered the room: the enormous men, the equipment, the diagrams, the number of opinions being expressed simultaneously.
+
+“Good,” he said. “I've always felt that the problem with most people is that they don't have enough opinions about things that don't matter.”
+
+“That's not quite what we're doing,” God Daddy said.
+
+“No, I can see that. You're doing it with enormous shoulders.”
+
+There was a pause. Then God Daddy laughed—not politely, but hard enough that the men turned to see what had happened.
+
+Jerry looked pleased with himself. “Now, that's what I'm talking about.”
+
+God Daddy stood to get another chair. Jerry watched Him move.
+
+“Do you work out?”
+
+The room went quiet.
+
+God Daddy turned.
+
+Jerry held up both hands. “I'm asking because I don't want to make assumptions. You look like you could carry the entire building, but I don't know if that's a hobby or a professional obligation.”
+
+“Both,” Tyler said.
+
+“See, that's the kind of answer I appreciate.”
+
+God Daddy brought the chair over and set it beside His own. Jerry sat down. For a while they talked about television, business, the strange persistence of certain jokes, and why people sometimes preferred a familiar irritation to an unfamiliar improvement. Jerry could make a serious observation sound as though he'd stumbled into it while looking for something else. God Daddy recognised the method. He used it Himself, although with considerably more paperwork.
+
+Eventually Jerry glanced at the tablet. “What's that?”
+
+“An expansion plan.”
+
+“How big?”
+
+“Bigger than we originally expected.”
+
+Jerry nodded. “That's how it starts. You think you're getting a little more room. Next thing you know, somebody's built a second building and you're expected to have an opinion about the parking.”
+
+“Would you like to see it?”
+
+“Absolutely not.”
+
+God Daddy raised an eyebrow.
+
+“I'd rather hear about it. If you show me the plan, I have to look at it. If you tell me about it, I can interrupt.”
+
+The men approved of this immediately.
+
+God Daddy handed him the tablet anyway. Jerry looked at the drawing.
+
+“Oh, this is serious.”
+
+“Yes.”
+
+“There's a lot of space here.”
+
+“We're going to need it.”
+
+“For what?”
+
+God Daddy glanced across the room at the men, who were already beginning another argument.
+
+“Apparently, for everything.”
+
+Jerry handed the tablet back. “Well, I like it.”
+
+“You haven't read the figures.”
+
+“I like the ambition. The figures are between you and your accountant.”
+
+“That's probably wise,” God Daddy said.
+
+Jerry stayed. Nobody had planned the evening around him, and he objected when someone suggested otherwise.
+
+“Planned? You think I would agree to a planned evening?”
+
+God Daddy poured him another coffee.
+
+“No. I thought you might appreciate an evening that had got out of hand.”
+
+Jerry took the cup. “Now that's a good evening.”
+
+He had arrived as a guest and, without ceremony, become part of the room's argument. Tyler was already trying to persuade him that the coffee was better than it was. Andrew wanted to know whether Jerry had ever regretted a joke after seeing what people made of it. Kirk had a question about the difference between an observation and a complaint. Jerry answered all three, not necessarily in the order they had been asked.
+
+God Daddy listened, occasionally intervening, and let the conversation wander. The tablet remained on the table. The expansion plan could wait until morning.
+

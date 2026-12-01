@@ -5232,3 +5232,257 @@ God Daddy lifted his glass last.
 
 Nobody argued with that. Not even Joseph.
 
+## XXXV. The Men Who Arrived Together
+
+Marco brought them on a Thursday.
+
+He had mentioned them twice before, once as friends and once as a warning. God Daddy had asked what the warning was for.
+
+“They're big,” Marco had said.
+
+“So are we.”
+
+“They're loud.”
+
+“So are we.”
+
+“They'll all want the same things.”
+
+“Then we'll find out what those things are.”
+
+Now the entrance doors opened and four men came through, one after another, carrying gym bags and looking around as if they had been promised a place worth inspecting.
+
+The first was Rafael, broad through the chest and thick through the waist, with heavy arms and a calm, assessing expression. Mateo followed, taller, his shoulders almost filling the doorway, already smiling at something Marco had said. Luis came in behind him, dense and compact, with a thick neck and the look of a man who regarded most instructions as opening offers. Nico was last. He had an enormous back, powerful legs, and a grin that suggested he had already found three things to complain about.
+
+All four were adult men, heavily muscled, and plainly accustomed to being noticed. None seemed especially interested in making the first move.
+
+Marco spread his hands. “These are the men I told you about.”
+
+“We gathered,” Tyler said. “The doorway gave it away.”
+
+Mateo laughed. “You must be Tyler.”
+
+“Depends who's asking.”
+
+“Someone who heard you were difficult.”
+
+“Good. My reputation's travelling.”
+
+God Daddy came over from the far side of the room. The conversation thinned without anyone being told to stop. He looked at each newcomer, taking them in without turning the inspection into a performance.
+
+“Welcome. I'm God Daddy.”
+
+“We know,” Nico said.
+
+“Do you?”
+
+“Marco talks about you.”
+
+Marco gave him a warning look. Nico ignored it.
+
+“Mostly good things,” Rafael added.
+
+“Mostly?” God Daddy asked.
+
+“Some discussion of your shoulders.”
+
+God Daddy glanced at Marco. “You've been discussing my shoulders?”
+
+“I was providing context.”
+
+“An important public service.”
+
+Mateo stepped forward and offered his hand. God Daddy took it. The handshake was firm, brief, and neither man tried to turn it into a contest. Rafael greeted him next, then Luis. Nico waited until the others had finished.
+
+“I'm told you run this place,” Luis said.
+
+“I do.”
+
+“Properly?”
+
+“When people tell me what isn't working.”
+
+Luis nodded once. “Good. We've got things to tell you.”
+
+“Then you're in the right place.”
+
+Joseph, watching from the desk, looked up. “You might want to establish whether they're members before inviting them to reorganise the facility.”
+
+“Joseph,” God Daddy said, “they've only just arrived. Let them put their bags down before you give them paperwork.”
+
+“I was being welcoming.”
+
+“You were being Joseph.”
+
+The new men laughed. Joseph looked offended, though not enough to stop listening.
+
+They were shown around. Rafael examined the benches and asked about their load ratings. Mateo wanted to know whether the evening sessions were as crowded as Marco claimed. Luis checked the shower access and found the temporary repair notice. Nico stopped in front of the largest rack and asked who had chosen the height.
+
+“I did,” Andrew said.
+
+Nico looked at him. “Why?”
+
+“Because the previous one was too low.”
+
+“It's still too low.”
+
+“Then show me.”
+
+Nico stepped under the bar, tested the clearance, and pointed out where the hooks interfered with his preferred setup. Andrew listened, then asked him to repeat the measurement. Nico did. Andrew wrote it down.
+
+“That's how you get things changed,” God Daddy said. “Not by announcing that everything is terrible.”
+
+“I hadn't announced everything,” Nico replied.
+
+“You were warming up.”
+
+“I've got more.”
+
+“Save some for tomorrow.”
+
+By the time they reached the common room, the newcomers had begun to separate into their own conversations. Rafael was comparing training schedules with Kirk. Mateo had found Tyler and was trying to establish whether his reputation for being difficult was deserved. Luis was asking Andrew about the shower repair. Nico had taken Joseph's chair.
+
+Joseph stopped beside him.
+
+“That's my chair.”
+
+“Is your name on it?”
+
+“It was.”
+
+“Where?”
+
+Joseph looked at the chair, then at Nico. “You have a very irritating way of asking questions.”
+
+“I've been told.”
+
+“Move.”
+
+“Ask nicely.”
+
+God Daddy, passing with a tray, put a hand on Joseph's shoulder. “Find another chair.”
+
+Joseph stared at him. “You cannot keep giving away my furniture.”
+
+“Apparently I can.”
+
+Nico leaned back, satisfied. Joseph found another chair and made a note of the incident in his head, where it would remain for several weeks.
+
+The newcomers did not take long to notice the atmosphere of the room. Men were sitting close, passing food, exchanging complaints about sore backs and shoulders, and making a determined effort not to turn every ache into a competition. Mateo watched Tyler accept a cushion from Andrew.
+
+“Is this a regular thing?” he asked.
+
+“Apparently,” Tyler said. “We've been defeated by chairs.”
+
+“Looks comfortable.”
+
+“Don't let them hear you say that. They'll give you a blanket.”
+
+Mateo looked at the blanket folded beside him. “I wouldn't object.”
+
+“That's how it starts.”
+
+Rafael had been listening to Kirk describe the previous evening. “You all look after each other?”
+
+“We're learning,” Kirk said.
+
+“Some of us learn slower,” Joseph called.
+
+“Some of us require supervision,” Andrew replied.
+
+“Some of us are surrounded by ungrateful people.”
+
+God Daddy set the tray down. “And some of us are going to eat before the food gets cold.”
+
+The men gathered around. There was no formal welcome speech. They ate, interrupted one another, and discovered that Luis disliked tomatoes, Nico took too much bread, Mateo had an alarming capacity for dessert, and Rafael would quietly move the heavy serving dishes closer to whoever had difficulty reaching them.
+
+God Daddy sat at the end of the table. The newcomers kept looking his way, each with a different degree of discretion.
+
+At last Mateo said, “Marco didn't explain how handsome you are.”
+
+Marco groaned. “I knew you were going to do this.”
+
+“Do what?” Mateo asked. “Notice?”
+
+God Daddy raised an eyebrow. “You can notice. Just don't let it interfere with dinner.”
+
+“Wouldn't dream of it.”
+
+Nico leaned toward Rafael. “He's worse in person.”
+
+“I can hear you,” God Daddy said.
+
+“That's part of it,” Nico replied.
+
+The table broke into laughter. God Daddy shook his head, but he was smiling.
+
+Later, when the others had drifted toward the lounge, Rafael stayed behind to help carry the dishes. Luis joined him, then Mateo, who had been told twice that he was not required to help and had decided that was precisely why he should.
+
+God Daddy watched them stack the plates.
+
+“You don't have to earn your place by doing the washing up,” he said.
+
+Rafael shrugged. “We know.”
+
+“Do you?”
+
+“We can help because we want to.”
+
+God Daddy accepted that. “Fair enough.”
+
+Nico appeared in the doorway. “They're making us look domesticated.”
+
+“Come and help, then,” Luis said.
+
+“I am supervising.”
+
+“You're blocking the door.”
+
+“Leadership takes many forms.”
+
+God Daddy pointed toward the kitchen. “Your leadership can start with those glasses.”
+
+Nico gave a theatrical sigh and went to collect them.
+
+The evening ended with the four newcomers still there. They had not been absorbed into the group, and nobody expected them to be. Mateo had already arranged a rematch with Tyler over a disputed training claim. Luis wanted the shower repair date in writing. Rafael had offered to help test the revised rack clearance. Nico had challenged Joseph to find a chair he could not steal.
+
+And all four had found reasons to speak to God Daddy again before leaving.
+
+At the entrance, Mateo turned back. “Same time tomorrow?”
+
+“If you want to come.”
+
+“We do.”
+
+“Then come.”
+
+Nico lifted a hand. “And tell Joseph to label his chair.”
+
+“I heard that,” Joseph called from inside.
+
+“Good,” Nico said.
+
+The doors closed behind them. Marco looked pleased with himself.
+
+“You brought four men into a room that was already full,” Tyler said.
+
+“There's room.”
+
+“Where?”
+
+Marco glanced toward the common room, where God Daddy was already discussing tomorrow's work with Andrew and Kirk.
+
+“Apparently,” he said, “we'll make some.”
+
+God Daddy looked over. “That's the idea. And tomorrow, somebody is measuring that doorway again.”
+
+Joseph sighed. “I knew there would be paperwork.”
+
+“There will be,” God Daddy said. “And breakfast.”
+
+“Ten points,” Tyler announced, “for the first sensible thing Joseph has said all evening.”
+
+“I didn't say it.”
+
+“Exactly. That's why you get the points.”
+

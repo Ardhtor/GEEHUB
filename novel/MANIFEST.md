@@ -109,6 +109,7 @@ God's unifying presence must not erase the men's separate minds or agency. He ma
 - Write from the men's own attention and agency: what they see, where they go, what they try, what they misunderstand, and what they do next.
 - Preserve established voices and relationships. Do not homogenize the bookish, analytical men with the polished, competitive jocks.
 - Keep dialogue responsive. A character's line should change what another character knows, feels, chooses, or says.
+- Give the men more physical vocal texture where it suits them: low grunts, snorts, growls, breathy laughs, scoffs, and wordless challenges. Vary the sounds by character and situation; use them as part of action and social pressure, not as repetitive decoration.
 - Keep prose terse enough to carry the action. Do not explain a scene after its action and emotional turn have already made the point.
 - Ordinary life and shared wit belong throughout the books, not only in designated comic scenes. Let disproportionate indignation, stubborn grudges, absurd campaigns, and small acts of defiance recur where character earns them. A trivial grievance may stay trivial and still matter to the person carrying it; do not force it into a moral lesson, a reconciliation, or a tidy resolution. Keep the stakes legible and the comedy grounded in the men's real temperaments.
 - Record uncertainty honestly. Distinguish observation, character belief, interpretation, proposal, and established event.

@@ -3303,3 +3303,155 @@ Before leaving, Tyler went back to the table and put the pastry in a covered dis
 “It's evidence that we were here.”
 
 The director let him have that one.
+
+## LIX. A Ruling
+
+The message from the bridge crew arrived before the second pot of coffee.
+
+A board had lifted underfoot during the morning inspection. The support beneath it was still being examined, and the crew had stopped people crossing. The keeper wanted to know whether the Archive would support a temporary closure or whether a warning notice would be sufficient until the repair team arrived.
+
+Andrew read the message twice.
+
+“A notice might be enough,” he said. “If the board is the only issue.”
+
+“You don't know that,” Kirk replied.
+
+“I know they haven't found a failure in the support.”
+
+“They haven't finished looking.”
+
+Tyler set his cup down. “We can send someone to check the approach and put a barrier across the near end.”
+
+Joey had the map open. “There's another path, but it adds distance. The people who use the bridge every day won't be pleased.”
+
+The director looked from one man to another. “We need the crew's full report before we recommend anything.”
+
+The door opened.
+
+God Daddy entered without hurry. His jacket was dark, his shirt plain, his phone in one hand. He listened while the director read the message aloud. He did not take the chair immediately. He stood beside the table, looking at the map.
+
+Andrew began to explain the difference between a damaged board and a compromised support. Tyler added what the warning might say. Joey pointed out the alternate route. The director asked whether the keeper had authority to close the bridge for the day.
+
+They began speaking over one another.
+
+“Enough.”
+
+The word was quiet. It stopped them.
+
+God Daddy laid His phone on the table and took the chair at its head. His expression had lost the amusement that usually met their arguments. The room seemed smaller around the stillness of Him.
+
+“The bridge is closed until the inspection is complete.”
+
+Andrew looked up. “We don't know that the support has failed.”
+
+“I did not say it had.”
+
+“Then why close it?”
+
+“Because we do not know that it has not.”
+
+Tyler glanced at Kirk. Neither moved.
+
+God Daddy turned the map toward Himself. “A warning asks a man to judge a danger he cannot see. A barrier takes that responsibility away from him. The bridge will remain closed. The alternate route will be marked. The keeper will be told why, and the inspection team will report when the support has been checked.”
+
+The director said, “That's a ruling?”
+
+“Yes.”
+
+There was no flourish in the answer. No smile to soften it.
+
+Andrew folded his arms. “You told us to bring You our judgement.”
+
+“I did.”
+
+“And now?”
+
+“Now I am giving Mine.”
+
+Andrew held His gaze. “We can disagree.”
+
+“You can. You may tell Me why you think I am wrong. You may bring better evidence. You may ask Me to review the decision when the inspection is finished. But you will not use disagreement as a reason to leave people walking over a bridge whose condition we have not established.”
+
+He turned to the map.
+
+“Andrew, speak to the keeper. Kirk, walk the alternate route and record its actual condition. Tyler, make the notice clear enough that nobody mistakes the closure for a suggestion. Joey, make certain the people who use the bridge hear about it before they reach the approach. The director will keep the crew's report with the decision. No one removes the barrier until the inspection is signed.”
+
+They looked at one another. The assignments were plain. Each man knew what he had been given.
+
+Tyler rose first.
+
+“Understood.”
+
+Andrew gathered the keeper's number. Kirk folded the map. Joey was already writing the message. The director opened a new page in the register.
+
+When they had all begun moving, Andrew paused beside God Daddy's chair.
+
+“You could have asked us to vote.”
+
+“I could have.”
+
+“You didn't.”
+
+“No.”
+
+“Why?”
+
+God Daddy looked at him. “Because I am responsible for this decision. I did not gather you here to make responsibility disappear among six opinions.”
+
+Andrew considered that. “And if the crew finds the support is sound?”
+
+“Then I will reopen the bridge.”
+
+“You'll reverse the ruling?”
+
+“I will change it when the facts change. A ruler who cannot correct himself is only a man defending his pride.”
+
+Andrew nodded once and left.
+
+The work took most of the day. Kirk found that the alternate path was passable but muddy at the lower turn. Tyler's notice went up at both approaches, with the reason and the expected time of the next update. Joey sent the message to the residents who used the bridge regularly. The keeper confirmed the closure and thanked them for making the decision clear.
+
+The inspection found no failure in the main support, but one fixing had loosened beneath the lifted board. The repair crew secured it, tested the load, and signed the result. God Daddy read the report Himself. He asked one question about the fixing, another about the test, and then authorised the bridge to reopen.
+
+The register preserved both decisions: closure before inspection, reopening after repair. Neither was erased by the other.
+
+At the end of the day, the men gathered in the kitchen. God Daddy had changed into a plain shirt. His jacket hung over the back of a chair, and His phone lay beside the bread.
+
+Tyler came in carrying the folded notice.
+
+“Can I take this down?”
+
+“Not until the keeper has replaced it with the reopening notice.”
+
+“Of course.”
+
+God Daddy looked at him. “You sound disappointed.”
+
+“I was hoping the ruler might grant me a small act of public service.”
+
+“You have already been granted several.”
+
+“Then I request a larger grant.”
+
+“Denied.”
+
+Tyler grinned and went to find the keeper.
+
+Kirk remained at the table. “You knew they would listen.”
+
+“I expected them to.”
+
+“Even when you don't ask?”
+
+God Daddy looked at Him—not at the question, but at Kirk.
+
+“You are allowed to question My judgement. You are not entitled to pretend that I have no authority.”
+
+Kirk held His gaze. Then he nodded.
+
+God Daddy reached for the bread and began cutting it. The ruling had been made; the bridge had been repaired; the record held both the order and its reversal. He did not need to remind them again.
+
+When Tyler returned, he found a place at the table. Andrew passed him the butter. Joey was telling the director about a resident who had taken the alternate path and arrived at the hall with mud up to his knees.
+
+God Daddy listened, smiling again.
+
+The room had relaxed. His authority had not.

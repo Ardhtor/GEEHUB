@@ -7,7 +7,7 @@
 - **Book I:** *The Road of Seven Wells* — the principal source candidate is the rewritten opening. Its legacy file heading *The House of Open Screens* identifies the environmental rewrite branch and central house introduced in Chapter V; it is not a competing series title.
 - **Book II:** *The Golden Lion and the Seven Great Houses* — canonical manuscript: `lore/MUSCLE_MYTH_GENTLE_KING_LION.md`.
 - **Book III:** *The Many Open Ends* — canonical manuscript: `novel/EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md`.
-- **Book IV:** *The Art of Being Unforgivable* — working title; canonical manuscript: `novel/BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md`.
+- **Book IV:** *Class Action* — canonical manuscript: `novel/BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md`.
 - **Separate narrative:** *The Kirk Expedition* — thirteen chapters in `novel/chapters/`; not assigned a numbered-series position.
 
 ## Authority

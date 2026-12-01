@@ -4246,240 +4246,348 @@ He put that on the list too.
 
 ## LXIV. Diaper Water
 
-Tyler found the words on a pipe behind the service-room door. They had been written on a strip of old masking tape, the ink faded but legible.
+Tyler found the words on a strip of masking tape behind the service-room door.
 
 DIAPER WATER.
 
-He called Andrew, who read it twice.
+He read it, grinned, and called Andrew over.
 
-“Don't touch it.”
+“Come and have a look at this. Someone's been pissing in the plumbing.”
 
-“I wasn't going to drink it.”
+Andrew glanced at the label. “Don't be a child.”
 
-“I didn't say you were.”
+“I'm not the one who labelled a pipe diaper water.”
 
-Kirk arrived and looked at the label. “That's unfortunate.”
+Kirk came in, took one look, and barked a laugh. “That's fucking revolting.”
 
-“It's a pipe,” Andrew said. “The label is old.”
+“It's a label,” Andrew said.
 
-“It's still a very specific label.”
+“It's a confession,” Tyler said. “Some bastard has put something through here.”
 
-God Daddy came in, read the tape, and traced the visible pipe with His eyes. “Do we know where it goes?”
+God Daddy entered behind them. He read the tape without changing expression.
 
-“No,” Andrew said. “The current drawings don't show it.”
+“Who touched the valve?”
 
-“Then it stays closed until we identify it. Photograph the label, mark the valve as unidentified, and have the plumber trace the line. No one reconnects it or removes the label before inspection.”
+“No one,” Andrew said.
 
-Tyler folded his arms. “You don't want to know what the water is?”
+“Good. Photograph it. Keep the line isolated. Find out where it goes.”
 
-“I want to know what the line serves, whether it is connected, and whether it is safe. The label is not an answer.”
+Tyler leaned closer. “You don't even want to know whose diapers?”
 
-Jerry arrived while Andrew was entering the maintenance request. He read the words over his shoulder.
+“I want to know whether the pipe is connected.”
 
-“Diaper water?”
+“Boring answer.”
 
-“It's on a pipe,” Tyler said.
+“Useful answer.”
 
-“That's not the same as having it.”
+Jerry arrived carrying coffee. He saw the label and stopped.
 
-“That's what we've been saying.”
+“I'm sorry. What the hell is diaper water?”
 
-Jerry studied the request. “Unidentified legacy line. Isolated pending inspection. Very responsible. Also the least interesting possible description of diaper water.”
+“Apparently a plumbing designation,” Kirk said.
 
-“We're not writing the maintenance record for your entertainment,” Andrew said.
+Jerry stared at him. “You said that like you've seen it.”
 
-“No, and that's why the maintenance record is so disappointing.”
+“I've seen enough of this building to know I don't want to drink anything in it.”
 
-God Daddy held out His hand. Jerry returned the clipboard.
+Tyler started laughing. Andrew told him to shut up. Tyler told Andrew to stop acting like a fucking school inspector. The exchange got louder, then more specific, as each man accused the other of having the sort of imagination that would make the label necessary.
 
-“Do not touch the valve,” He said.
+God Daddy took the clipboard from Andrew.
 
-“I wasn't going to.”
+“The line stays closed. Nobody opens it, drains it, tastes it, or tries to be funny with the valve. The plumber traces it this afternoon.”
 
-“Do not taste the water.”
+Jerry raised his cup. “There goes my plan for lunch.”
 
-Jerry looked offended. “I wasn't going to do that either.”
+“Your lunch was already a bad idea,” Kirk said.
 
-Tyler had to leave the room.
+“Look who's talking. You eat like a man who lost a bet.”
 
-The maintenance request was entered under the proper category. Tyler added a private note to the team's working list: *Do not confuse diaper water with drinking water.*
+Kirk stepped toward him. Jerry didn't move. Tyler made an appreciative noise, as if the two of them were about to perform a public service.
+
+God Daddy looked up.
+
+“Enough. If either of you damages the pipe, you'll pay for the repair and explain it to the people who use this building.”
+
+Jerry nodded. “Fair.”
+
+Kirk muttered something about the coffee.
+
+“What was that?” God Daddy asked.
+
+“Nothing.”
+
+“Then keep it that way.”
+
+Andrew entered the maintenance request. Tyler added a note: *Do not drink the diaper water.*
 
 Andrew deleted it.
 
 Tyler restored it.
 
-God Daddy saw both edits. “Leave the note. It is unnecessary, but not harmful.”
+Kirk added: *Especially Jerry.*
 
-Jerry looked impressed. “A ruler who permits an unnecessary note. That's generous.”
+Jerry reached for the keyboard. God Daddy moved it out of reach.
 
-“One unnecessary note,” God Daddy said. “Do not mistake it for a policy.”
+“One unnecessary note,” He said. “That's all you're getting.”
 
-Tyler wrote beneath it: *One unnecessary note used.*
+Tyler looked delighted. “It's official.”
 
-Andrew closed the clipboard. The pipe remained isolated. The inspection was booked. The label stayed where it was.
+“It's not official,” Andrew said.
 
-The phrase, however, had already escaped.
+“It's more official than your face.”
+
+The inspection was booked. The valve remained untouched. The label stayed in place, and the phrase had already become the dirtiest thing in the building.
 
 ## LXV. The Water Committee
 
-By the next morning, three people had asked about the pipe. A cleaner wanted to know whether the service room was safe to enter. A contractor had assumed the building possessed a specialist water system. The receptionist had heard Tyler tell Joey not to put his bottle anywhere near the diaper water.
+By morning, the phrase had spread beyond the service room. Joey had told two contractors. One of them had asked whether the building had a specialist waste-water system. The receptionist had heard Tyler warn a visitor not to fill his bottle near the old laundry corridor.
 
-God Daddy dealt with the questions in order. The room was safe to enter; the valve and isolated line were not to be touched. No specialist system had been identified. The phrase was an old label, not the name of a service.
+Andrew was furious.
 
-Tyler listened. “You're making it sound very dull.”
+“Who the fuck told the contractors?”
 
-“It is dull,” God Daddy said.
+Tyler pointed at Joey.
 
-“It's called diaper water.”
+Joey pointed at Kirk.
 
-“An old label is not a public attraction.”
+Kirk pointed at Jerry, who was not even in the room yet.
 
-Jerry looked up from the coffee he had brought. “Have you considered a sign?”
+“Very mature,” Andrew said.
 
-“No,” said God Daddy.
+“It's called delegation,” Tyler replied.
 
-“Something tasteful. A little arrow. People like to know where things are.”
+God Daddy came in and put the inspection photographs on the table. “The room is safe to enter. The line is isolated. The label is not a diagnosis. Tell people that and stop embellishing it.”
 
-“People need to know which facilities are available. They do not need a sign for an unidentified pipe.”
+“I'm not embellishing,” Tyler said. “I'm preserving the history.”
 
-Jerry turned to Tyler. “He's against signage.”
+“You're making it sound as if we have a sewage fountain.”
 
-“He's against your signage,” Tyler said.
+Joey laughed so hard he had to sit down.
 
-Andrew arrived with the plumber's appointment confirmation. “The inspection is at two.”
-
-God Daddy asked him to bring the old building plans and the photographs, and to have the plumber trace the line from both ends if possible. He wanted to know whether it was connected to anything, not merely what the tape said.
-
-At two, the plumber arrived with a tracing instrument. The pipe ran down to a capped connection near the former laundry room. It had been disconnected from the active supply during an earlier renovation. The label appeared consistent with a rinse-water branch used by the former nursery laundry. It was not a separate source of water and was not connected to the current drinking-water system.
-
-The plumber could establish the route and disconnection. He could not certify the precise historical use from the pipe alone.
-
-“So we know what it isn't,” Jerry said.
-
-“We know it is an isolated, capped legacy line,” the plumber replied. “The label is consistent with the old laundry use, but I can't verify the original purpose from this inspection.”
-
-God Daddy nodded. “Record it exactly that way. Leave the cap in place. Photograph the final condition.”
-
-Jerry looked disappointed. “It's over?”
-
-“The inspection is over,” Andrew said.
-
-“What about the water?”
-
-“There is no active water in that line.”
-
-“So it's not diaper water.”
-
-“It's a label for a laundry branch,” Kirk said.
-
-“That's much less interesting.”
-
-Tyler pointed at the old tape. “It still says it.”
-
-“Words have consequences,” Jerry said.
-
-God Daddy looked at him. “Not all the consequences you want.”
-
-The label was photographed before being removed and placed in the building's records envelope. Tyler asked to keep it.
-
-“No,” Andrew said. “It's evidence.”
-
-“It's a piece of tape.”
-
-“It's a piece of tape with a documented location and a maintenance history.”
-
-Jerry nodded. “He's right. You can't just take the diaper water.”
-
-Tyler asked for a copy of the photograph instead. God Daddy approved.
-
-Jerry picked up his coffee. “I think we should call the committee the Water Committee.”
-
-“There is no committee,” Andrew said.
-
-“Then who is going to stop me?”
-
-God Daddy looked at him.
-
-Jerry drank his coffee.
-
-## LXVI. A Matter of Public Record
-
-The phrase returned at the end of the week, when the building's first public-use schedule was circulated. Someone had copied the maintenance list into the general update and left the team's working note attached:
-
-*One unnecessary note used.*
-
-Beneath it, in a different hand:
-
-*Diaper water inspection complete.*
-
-The receptionist brought the printout to Andrew.
-
-“Is this meant to be public?”
+Jerry arrived and heard the last sentence. “You do?”
 
 “No,” Andrew said.
 
-Tyler appeared behind him. “Why not? It's a record of an actual inspection.”
+“Shame. It would explain the coffee.”
 
-“It's not a public-use instruction.”
+Kirk threw a balled-up napkin at him. Jerry caught it and dropped it into Andrew's folder.
 
-Jerry, sitting with God Daddy in the adjoining room, heard the exchange. “I don't see the problem.”
+“Evidence,” he said.
 
-“It's irrelevant to the schedule,” Andrew said.
+“Get that out of there,” Andrew snapped.
 
-“That's not the same as being a problem.”
+At two, the plumber traced the pipe from the service room to a capped connection near the former laundry. It had been disconnected from the active supply during an earlier renovation. The old label was consistent with a rinse-water branch serving the former nursery laundry, but the plumber could not establish the precise historical use from the pipe alone. The line was isolated, capped, and not connected to the current drinking-water system.
 
-God Daddy read the page. “The public update should contain information the people using the building need. The inspection result belongs in the maintenance record. The joke belongs with the men who made it. Remove the note from this copy, but don't alter the original record.”
+“So nobody's been drinking it?” Tyler asked.
 
-The receptionist took the page to correct it. The maintenance record remained intact.
+“Not through this line,” the plumber said.
 
-Tyler returned with a small envelope. Inside was a print of the old label photograph, mounted on card. The caption read:
+Jerry looked at the men. “That's a very narrow victory.”
 
-*Former laundry branch. Isolated and capped. Original use not independently verified.*
+God Daddy nodded to Andrew. “Record the findings exactly. Keep the cap in place. Photograph the final condition.”
 
-God Daddy read it. “That's accurate.”
+The plumber finished his report and left. For several seconds the room was quiet.
 
-Andrew stared at the mounting. “Why is it on a card?”
+Then Kirk said, “All that for a pipe that doesn't fucking do anything.”
 
-“Loose photographs get lost,” Tyler said.
+“It does one thing,” Andrew said. “It gives us a documented maintenance history.”
 
-“Put it in the building file.”
+“It gives us diaper water,” Tyler said.
 
-“I will.”
+Jerry slapped the table. “I move that we establish a committee.”
 
-Jerry turned the card over. On the back Tyler had written: *The Water Committee, founded and dissolved on the same day.*
+“No,” Andrew said.
 
-Jerry laughed. “That's excellent.”
+“I second it,” Joey said.
 
-God Daddy returned the card to its envelope. “File it with the inspection report. And do not establish a committee.”
+“You can't second a motion that hasn't been made,” Andrew replied.
 
-“Too late,” Jerry said. “I'm the chair.”
+“I just did.”
 
-“You are not.”
+Kirk leaned back. “Put me down as treasurer. I want to know where the money goes.”
 
-“Then I'm the former chair.”
+“There is no money,” Andrew said.
 
-“You were never the chair.”
+“Then you're already mismanaging it.”
 
-“That's a very technical distinction.”
+Jerry stood and held out his hand to God Daddy. “Chairman?”
 
-“It is the distinction that matters,” God Daddy said.
+God Daddy ignored the hand. “There is no committee.”
 
-The building would open its first rooms the following week. There were still practical matters to settle: the staffing rota, equipment delivery, access route, and final inspection. The old pipe had ceased to be a mystery, though its original use remained only partly established.
+“Strong opening statement,” Jerry said. “Very authoritarian. I respect it.”
 
-At the end of the afternoon, God Daddy reviewed the maintenance record. The line was isolated. The cap was secure. The photograph was filed. The public schedule was clean. He signed the close-out.
+Tyler asked whether he could keep the label.
 
-Tyler stood beside Him. “Will we ever use the phrase again?”
+“No,” Andrew said. “It's evidence.”
 
-“Probably.”
+“It's a filthy old bit of tape.”
 
-“Then the matter isn't closed.”
+“It's a filthy old bit of tape with a location, a photograph, and a maintenance record.”
 
-“The pipe is closed,” God Daddy said. “The matter is closed.”
+Jerry nodded. “He's right. You can't take the historical artefact home and stick it on your bathroom door.”
 
-Jerry, already halfway out the door, turned back.
+Tyler looked at him. “I wasn't going to.”
 
-“That's what they said about the coffee.”
+“You absolutely were,” Kirk said.
 
-God Daddy shook His head, smiling despite Himself. The phrase followed Jerry into the corridor. By the time he reached the entrance, he had found a new use for it. He did not explain what that use was.
+Tyler didn't answer.
 
-They would hear it again.
+The photograph was filed. The label went into the building records envelope. The line remained capped. No one was permitted to turn the inspection into an excuse to poke around the old laundry fittings.
+
+Jerry left the room calling himself chairman.
+
+God Daddy let him get as far as the corridor.
+
+“Jerry.”
+
+He turned.
+
+“You are not the chairman.”
+
+“Former chairman?”
+
+“You were never chairman.”
+
+Jerry considered this. “I'll appeal.”
+
+“To whom?”
+
+Jerry pointed at Him. “You, apparently.”
+
+God Daddy closed the door.
+
+## LXVI. A Matter of Public Record
+
+The trouble started when the public-use schedule went out with an attachment from the maintenance folder. Someone had copied the working notes along with the inspection summary.
+
+*Do not drink the diaper water.*
+
+*Especially Jerry.*
+
+*The Water Committee — founded and dissolved on the same day.*
+
+The receptionist brought the printout to Andrew.
+
+“Is this supposed to be in the public update?”
+
+Andrew read it. His expression hardened.
+
+“Who the fuck sent this?”
+
+Tyler appeared at the door. “It's a joke.”
+
+“It's a maintenance record.”
+
+“It's both.”
+
+Kirk leaned over Andrew's shoulder. “I think the committee deserves recognition.”
+
+“You're not helping.”
+
+“I'm not trying to.”
+
+Jerry, seated across the room with God Daddy, took the page and read it.
+
+“Especially Jerry. That's a nice touch.”
+
+“Give it back,” Andrew said.
+
+“I've been named in an official document. I have rights.”
+
+“You've been named in a note written by an idiot.”
+
+Tyler put a hand to his chest. “I feel seen.”
+
+God Daddy took the page. He read it once, then looked at Andrew.
+
+“Separate the records. The public schedule gets the information people need. The inspection report keeps the findings. The men's jokes stay out of both.”
+
+Jerry raised a finger. “What about the committee minutes?”
+
+“There are no committee minutes.”
+
+“That's because you're suppressing them.”
+
+“I'm preventing you from inventing an institution to avoid doing anything useful.”
+
+Kirk laughed. Jerry looked at him.
+
+“You're only laughing because I haven't made you treasurer.”
+
+“I'd rather drink the water.”
+
+“That's the spirit,” Tyler said.
+
+Andrew corrected the public copy without altering the original maintenance record. The inspection result remained intact: an isolated, capped legacy line; likely associated with the former nursery laundry; original use not independently verified; no connection to the current drinking-water system. The photograph and plumber's report were filed together.
+
+Tyler brought in a mounted copy of the label photograph. On the back he had written: *The Water Committee. No refunds.*
+
+Andrew stared at it.
+
+“Why?”
+
+“Because loose photographs get lost.”
+
+“Put it in the file.”
+
+“Already did.”
+
+Jerry turned it over. “No refunds is good. It suggests a scandal.”
+
+“It suggests you should stop touching things,” God Daddy said.
+
+Jerry put the card down.
+
+The building opened its first rooms the following week. The staffing rota was complete, the equipment delivery had been checked, and the access route had passed inspection. The old pipe was no longer an active problem. The men still referred to it whenever one of them brought a questionable drink into the room.
+
+Joey started calling Kirk's coffee “laundry water.”
+
+Kirk retaliated by telling everyone Joey had been banned from the kitchen.
+
+Tyler made a sign and stuck it to the refrigerator:
+
+*DRINKING WATER — PROBABLY.*
+
+Andrew tore it down.
+
+Tyler put it back.
+
+God Daddy watched them do it twice before speaking.
+
+“Put the sign on the inside of the cupboard. It is not going on the public door.”
+
+Tyler grinned. “So it stays?”
+
+“It stays where it belongs.”
+
+Jerry took a sip of his coffee. “That's how all great institutions begin.”
+
+“Yours lasted six minutes,” Andrew said.
+
+“Six historic minutes.”
+
+“Five of which were spent arguing.”
+
+“That's why it was historic.”
+
+God Daddy signed the maintenance close-out and put the folder away. The pipe was capped, the record was accurate, and the building was ready. The men had found a new way to irritate one another, which meant the phrase would probably survive longer than the plumbing.
+
+Jerry stood to leave.
+
+“Chairman,” Tyler called.
+
+Jerry turned, pleased.
+
+“Your coffee's leaking.”
+
+Jerry looked down at his cup. A brown drop had landed on his shirt.
+
+Kirk smiled. “Diaper water.”
+
+Jerry stared at him, then at the stain.
+
+“I'm going to have all of you investigated.”
+
+God Daddy opened the door for him.
+
+“Get in line.”

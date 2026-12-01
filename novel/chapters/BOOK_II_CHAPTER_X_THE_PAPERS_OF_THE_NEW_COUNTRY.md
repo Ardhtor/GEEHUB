@@ -1,4 +1,4 @@
-# Book II — Chapter X: The Papers of the New Country
+# The Kirk Expedition — Chapter X: The Papers of the New Country
 
 The Record House had run out of room on its first shelf.
 
@@ -142,7 +142,7 @@ They left the papers on the table. The country had acquired six new accounts and
 
 ## Continuity record
 
-- **Book:** II — the Kirk expedition, Chapter X.
+- **Work:** The Kirk Expedition.
 - **Central development:** the men establish a distinct body of authored expansion papers. Their work now produces maps, building plans, technical studies, field accounts, workshop standards, and first-person records of the changing country.
 - **Chase:** authors the western route survey. Measured, uncertain, and unvisited sections remain distinct.
 - **Robert:** proposes a new Record House beside the covered walk. The site and plan require further review; construction has not begun.

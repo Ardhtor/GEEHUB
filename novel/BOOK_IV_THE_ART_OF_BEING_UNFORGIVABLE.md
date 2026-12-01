@@ -3605,3 +3605,106 @@ God Daddy stood up.
 “This is an outrage.”
 
 And the Office, which had been open for less than a week, received its first request for an emergency hearing.
+
+
+## Chapter XXVIII — The Squirrel's Application
+
+The emergency hearing began at nine. God Daddy took the chair at the end of the table, not because the Office had appointed Him to it, but because everyone else had already moved their chairs away from it. The receptionist sat to His right with the register. Andrew sat opposite, prepared to keep the record. Joseph arrived last and looked irritated to discover that the room had been arranged without consulting him.
+
+“The applicant is absent,” the receptionist said.
+
+God Daddy looked at the empty chair. “The applicant has a history of failing to attend.”
+
+“The applicant is a squirrel,” Andrew said.
+
+“That does not excuse discourtesy.”
+
+Tyler put a folded sheet on the table. “It came through the slot.”
+
+Joseph picked it up. The handwriting was not handwriting at all. It was a series of small marks, a smear of something dark, and what appeared to be a fragment of bread crust attached to the corner.
+
+“Is this meant to be evidence?” he asked.
+
+“It was delivered,” said the receptionist. “We have to decide whether it is a request.”
+
+“It's rubbish.”
+
+“Then the Office can reject it properly.”
+
+Kirk leaned back. “What does it want?”
+
+Tyler unfolded the page. “Storage access. It says the room is dry, quiet, and has good prospects for food acquisition.”
+
+“Those are not the approved uses of the storage room,” Andrew said.
+
+“Neither is keeping it empty for Joseph's future empire,” Tyler replied.
+
+Joseph smiled. “My empire would have better security.”
+
+God Daddy raised one hand. The room settled.
+
+“The room is not available. It contains maintenance equipment, archived notices, and materials needed by the Office. The request is refused.”
+
+The receptionist began to write.
+
+“However,” God Daddy continued, “the refusal does not settle the question of the squirrel's access to the building. We have had repeated incidents involving food, and we have not established whether the animal is entering through the courtyard or the roof.”
+
+Joseph glanced at Him. “You are proposing an investigation?”
+
+“I am ordering the building checked. No traps. No harm. Secure the food stores, inspect the roofline, and leave the courtyard passage clear.”
+
+Tyler looked at the empty chair. “And the applicant?”
+
+“The applicant may appeal when it learns to submit a legible request.”
+
+Kirk laughed. Even Andrew had to look down at the register.
+
+Joseph did not laugh. “You have just created a procedure for an animal that cannot read.”
+
+“I have created a procedure for the people who keep blaming one another for the animal's behaviour.”
+
+That stopped him. The receptionist entered the decision, including the refusal, the inspection order, the prohibition on traps, and the right of review. She read it aloud. God Daddy listened, then signed beneath it.
+
+Joseph watched the pen leave the page. “You could have delegated that.”
+
+“I did delegate the inspection. I made the ruling.”
+
+“You're making a great deal of yourself over a squirrel.”
+
+God Daddy looked at him. “You are making a great deal of yourself over a room you hoped to control.”
+
+For once, Joseph had no immediate answer.
+
+The hearing ended. Tyler took the empty chair and put it back against the wall. The receptionist filed the application in the ordinary register, not in a joke folder. Andrew took the inspection order to the maintenance team. Kirk stayed behind to help clear the table.
+
+Joseph remained seated.
+
+“You're enjoying this,” he said to God Daddy.
+
+“I am not enjoying the work. I am enjoying the fact that the work is being done.”
+
+“You could have let me handle the Office.”
+
+“No.”
+
+The answer was quiet and final.
+
+Joseph stood. “You don't trust me.”
+
+“I know what you do when no one can review you.”
+
+He left without slamming the door. That was almost more unsettling.
+
+At noon, the maintenance team found a gap behind the old downpipe. It was large enough for a squirrel and small enough to have escaped notice for years. They photographed it, measured it, and proposed a repair that would not block the drainage channel. The Office received the report before lunch.
+
+The squirrel was not present for the inspection. Its application remained on file. God Daddy read the report, approved the repair, and asked that the courtyard be checked again after the next rain.
+
+“Is the case closed?” the receptionist asked.
+
+“No. The storage request is refused. The access problem remains under review.”
+
+She marked the two matters separately.
+
+Joseph passed the open door on his way out. He saw the register, the maintenance report, and the empty chair. He understood that the Office had become something he could influence but not own.
+
+He disliked it more than he had expected.

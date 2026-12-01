@@ -88,9 +88,9 @@ This is the local navigation page for `novel/`. The lists below link to immediat
 
 - [The Unplanned Convergence — Character Development Register](./CYBER_BLACK_HOLE_CHARACTER_DEVELOPMENT.md) — identifies what the six-person ensemble still needs to acquire in scenes, beyond their current character roles and profile descriptions.
 
-## The three books in motion
+## Numbered books and separate stories
 
-- [The Three Books Moving at Once](./THREE_BOOKS_IN_MOTION.md) — identifies the three principal long-form works and their shared braided-present writing direction.
+- [The Books Moving at Once](./THREE_BOOKS_IN_MOTION.md) — identifies the four numbered books and independent narrative strands, with their continuity and shared braided-present direction.
 
 ## Local manuscript production
 

@@ -294,3 +294,7 @@ The Growth Video Studio now has a manifest-bound, file-backed camera-registratio
 
 
 The file-backed complete-frame compositor now distinguishes legacy scene plates with externally asserted camera identity from plates built through the manifest-bound file intake. It validates the latter's source-evidence record and camera artifact/receipt digests, then carries the independently measured camera status into each frame and the sequence receipt. This does not upgrade anatomical mask semantics or replace the batch's separate source-video derivation verification.
+
+## Camera-to-sequence integration
+
+A synthetic integration test now carries one registered manifest, source-frame index, segmentation sidecar, source PNG set, and mask set through file-backed camera measurement, temporal scene-plate construction, and sequence composition. It verifies that the measured camera evidence reaches each frame and the sequence receipt, protected-face pixels remain identical to the source, all indexed frames are accounted for, and a mask changed after plate construction is refused before output creation. The body layers and batch receipt are synthetic test fixtures; this is not a real-footage or FFmpeg extraction run. See the Growth Video Studio README for the evidence boundaries.

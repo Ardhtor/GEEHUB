@@ -82,7 +82,7 @@ The three novels retain their separate histories and local points of view. The i
 
 ## Low bar for men throughout the four numbered books
 
-Apply [The Low Bar — Ordinary Men Belong](../lore/LOW_BAR_ORDINARY_MEN.md) in all three works and their connected settlements. No man needs exceptional physique, status, intelligence, competence, eloquence, grooming, ambition, or emotional polish to belong or matter. Let ordinary men remain ordinary; do not make every shortcoming a disguised virtue or every introduction a résumé. Attraction and friendship may arise from small, unremarkable qualities. Keep consent, bodily autonomy, honesty where it matters, and safety-critical competence intact. This principle is not confined to Northgate; the Northgate chapter is simply its first dramatization.
+Apply [The Low Bar — Ordinary Men Belong](../lore/LOW_BAR_ORDINARY_MEN.md) across the four numbered books and their connected settlements, while preserving the distinct rules of independent narratives. No man needs exceptional physique, status, intelligence, competence, eloquence, grooming, ambition, or emotional polish to belong or matter. Let ordinary men remain ordinary; do not make every shortcoming a disguised virtue or every introduction a résumé. Attraction and friendship may arise from small, unremarkable qualities. Keep consent, bodily autonomy, honesty where it matters, and safety-critical competence intact. This principle is not confined to Northgate; the Northgate chapter is simply its first dramatization.
 
 
 ## Cross-book influence entry — Ian Kistner, Gabe, and Kirk

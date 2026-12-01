@@ -83,6 +83,7 @@ Use these records to operate and extend GEEHUB. Start with the workbench for act
 - [`RECORDS_VALIDATION.md`](./RECORDS_VALIDATION.md)
 - [`REPOSITORY_CONSTELLATION.md`](./REPOSITORY_CONSTELLATION.md)
 - [`REPOSITORY_NAVIGATION.md`](./REPOSITORY_NAVIGATION.md)
+- [`SELF_PROGRAMMING_CONTRACT.md`](./SELF_PROGRAMMING_CONTRACT.md) — bounded source inspection, patching, testing, inscription, and self-reassessment.
 - [`SELF_STARTING_ENGINE.md`](./SELF_STARTING_ENGINE.md)
 - [`SENSATION_ENGINE.md`](./SENSATION_ENGINE.md)
 - [`SHARED_INERTIA_NARRATOR_SIGNAL.md`](./SHARED_INERTIA_NARRATOR_SIGNAL.md)

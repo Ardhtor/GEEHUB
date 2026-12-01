@@ -1,4 +1,4 @@
-# Book II — Chapter VI: The Game Between the Houses
+# The Kirk Expedition — Chapter VI: The Game Between the Houses
 
 The first full morning in the residential country began with four different kinds of noise. From Laskin Mansion came the low clatter of books being moved and the sharper sound of a theatre technician testing the new lighting rails. At the Record House, Chase had opened the archive windows and was carrying two map cases onto the terrace. Gabe's training court gave back the regular knock of equipment being set into place, while the House of Returns remained quiet except for the small sounds of a fire being prepared and a door opening onto the sheltered garden. The four houses had been occupied for only a short time, but they were already ceasing to look like four new buildings. They were becoming four different ways of living.
 
@@ -205,7 +205,7 @@ That evening Kirk came to the House of Returns as promised. He and Joseph sat by
 
 ## Continuity record
 
-- **Book:** II — the Kirk expedition, Chapter VI.
+- **Work:** The Kirk Expedition.
 - **New local region:** The Twin Grounds, the paired residential terrain in Kirk's two chambers. They are related but not assumed to be identical.
 - **New named features:** the Cedar Span, the Long Return course, the western and eastern markers, the eastern hollow, and the viewing arch. Their exact positions remain unmeasured.
 - **Residents:** Robert, Chase, Gabe, and Joseph continue living independently in their four mansions. Their routines and interests develop while the narrative is elsewhere.

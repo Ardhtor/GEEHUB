@@ -1,7 +1,8 @@
-# Book II — The Evermeasure: Competitive Nature and the Forever One-Up
+# The Kirk Expedition — The Evermeasure: Competitive Nature and the Forever One-Up
 
-**Status:** governing Book II thematic doctrine  
-**Scope:** the Kirk expedition, its residential country, the men who gather there, and the long future implied by their recurring contests.
+**Status:** governing Kirk Expedition thematic doctrine
+**Series status:** independent, unnumbered narrative; not Book II.  
+**Scope:** the Kirk Expedition, its residential country, the men who gather there, and the long future implied by their recurring contests.
 
 ## The central premise
 
@@ -58,7 +59,7 @@ A user-supplied thematic line, retained verbatim for later scene development:
 
 > "the adults had said that video games would ruin our behavior. so we took them up on that offer. and our behavior was ruined all the way. and then? It started to get better."
 
-This is not yet assigned to a Book II character, and it does not establish video games as an in-world object in the Kirk expedition. It is a thematic source to preserve. It offers a pattern for the men's play: games can expose vanity, impatience, exclusion, compulsive comparison, and careless treatment of one another. The story should not pretend that excess is harmless. But it need not condemn the game or abandon it. Shared experience can teach the men to notice the consequences, devise fairer rules, repair hurt, distinguish a win from a man's worth, stop and resume voluntarily, and turn excess into something more generous. The culture improves through participation, feedback, and changed conduct, not through the loss of play. Let the men earn that improvement; do not grant it as an automatic moral lesson.
+This is not yet assigned to a Kirk Expedition character, and it does not establish video games as an in-world object in the Kirk expedition. It is a thematic source to preserve. It offers a pattern for the men's play: games can expose vanity, impatience, exclusion, compulsive comparison, and careless treatment of one another. The story should not pretend that excess is harmless. But it need not condemn the game or abandon it. Shared experience can teach the men to notice the consequences, devise fairer rules, repair hurt, distinguish a win from a man's worth, stop and resume voluntarily, and turn excess into something more generous. The culture improves through participation, feedback, and changed conduct, not through the loss of play. Let the men earn that improvement; do not grant it as an automatic moral lesson.
 
 ## The limit: affection is not a scoreboard
 
@@ -74,4 +75,4 @@ The Twin Grounds, Cedar Span, common green, pavilion, four mansions, training co
 
 The **Long Return** remains cooperative in its original form. Later variations may become competitive events, but they must preserve voluntary participation, alternate routes, recovery points, and the right to stop. The men can compete against one another without treating Kirk's anatomy as equipment or his movements as a performance schedule.
 
-Book II should therefore keep two truths in view at once: the men are almost incapable of leaving a challenge unanswered, and they are capable of deep loyalty, private gentleness, and ordinary care. The same man can boast in the pavilion, demand a rematch at dinner, and later speak softly to someone he loves. The contrast is not a contradiction. It is the life of the book.
+Kirk Expedition should therefore keep two truths in view at once: the men are almost incapable of leaving a challenge unanswered, and they are capable of deep loyalty, private gentleness, and ordinary care. The same man can boast in the pavilion, demand a rematch at dinner, and later speak softly to someone he loves. The contrast is not a contradiction. It is the life of the book.

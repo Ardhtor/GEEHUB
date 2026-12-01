@@ -121,3 +121,12 @@ God's unifying presence must not erase the men's separate minds or agency. He ma
 - Correct stale references to Book III's earlier endpoint and continuation cursor.
 - Record the user-confirmed series order: Book II is the Golden Lion saga; the Kirk Expedition is unnumbered and separate.
 - Keep the Book III God Daddy dialogue connected to the established but distinct Book I voice and post-book domestic cycles.
+
+
+## Latest continuation endpoints — 1 December 2026
+
+- Book II, *The Golden Lion and the Seven Great Houses*: Chapter XXXVII, “The Water at the Lower Gate.” The crew has a bounded inspection plan; the timber remains undisturbed and the register entry remains a lead, not proof.
+- Book III, *The Many Open Ends*: Section LX, “The First Crossing.” The bridge is reopened after inspection; the missed approach-path check is assigned, and the closure's practical cost to a resident is entered into the record.
+- Book IV, *The Art of Being Unforgivable*: Chapter XXVIII, “The Squirrel's Application.” The Office refuses the storage request, orders a humane building inspection, and keeps the access problem open for review. Joseph's attempt to own the institution is refused.
+
+These are current manuscript endpoints, not declarations that any book is complete.

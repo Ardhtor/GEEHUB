@@ -191,7 +191,7 @@ Use precise, ample English. Choose the exact material, tool, joint, garment, sou
 
 Seth and Nick remain the principal environmental announcers. Mang0 and Arin may be heard as a separate, occasional commentary pair, especially when an incidental sound interrupts the room: a radiator knocking, a chair squealing across stone, a press coughing, a distant thump, a microphone brushing fabric, or an unexplained little noise nobody can identify. Their interjections may be abrupt, funny, speculative, and only loosely related to the principal action. Let them react to the sound itself, disagree about what made it, and sometimes wander into an amusing tangent before the scene carries on. They are not required to explain the story, solve its mysteries, or speak in every chapter. Keep their commentary original and grounded in the moment; do not reproduce real broadcasts, catchphrases, or a recognisable imitation of either person's exact voice. Their names may be used as the men know them, while the words remain newly written for GEEHUB.
 
-These rules apply across all three works, their older chapters, companion passages, and future additions. A book should feel more complicated because more lives are genuinely happening, not because the narrator has added more labels.
+These rules apply across all four numbered books, the Kirk Expedition, their older chapters, companion passages, and future additions. A book should feel more complicated because more lives are genuinely happening, not because the narrator has added more labels.
 
 
 

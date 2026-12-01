@@ -1819,3 +1819,60 @@ For now, that was enough.
 ## Provenance and custody
 
 This record captures a prior user-led artwork interpretation from August 2026. The source artwork's binary is not asserted to be stored in the project archive. The interpretation is preserved as text; the original image remains a separate asset until its file is verifiably archived and linked. This follows the recognition–custody principle: an artwork can be meaningfully interpreted before its image file has entered durable custody.
+
+
+## Chapter XXXVII — The Water at the Lower Gate
+
+The next water reading was taken before the sun reached the quarry wall. Kareth arrived with the gauge, the Master with the road book, and the crewman who had found the timber wedge with a coil of line over his shoulder. The Lion came last, carrying nothing. He had been asked to observe, and saw no reason to turn observation into a performance.
+
+The water had risen overnight, but not enough to cover the lower shelf. The crew fixed the gauge against the stone and waited until the surface settled. Kareth read the mark twice.
+
+“Higher than yesterday,” he said.
+
+“How much?” asked the Master.
+
+“Enough to record. Not enough to explain anything.”
+
+They entered the measurement beside the earlier readings. The Master added the weather, the time, and the condition of the channel. He did not write that the wedge had moved. Nobody had seen it move.
+
+The side passage was narrow. From its entrance they could see the dark end of the timber beneath the bank, but the angle was poor. The crewman secured the line to a fixed ring and lowered a small inspection mirror. It caught the pale edge of the stone, then the water, then a shape that might have been the wedge's upper face.
+
+Kareth asked him to withdraw it.
+
+“That's all?” the Master said.
+
+“That's all we can see safely from here.”
+
+The Lion looked down the passage. “Then we do not ask the men to become smaller than the space allows.”
+
+The Master closed the book. “We need a platform.”
+
+“And a second opinion on the bank,” Kareth said. “If the stone is carrying load, we must know before anyone touches the timber.”
+
+A mason was sent for. The crew marked the proposed platform position without fixing anything to the old wall. By midday they had a drawing, a list of materials, and a new question about the bank's construction. The wedge remained where it was.
+
+At lunch, the Master asked the Lion whether he was disappointed.
+
+“No.”
+
+“We have learned very little.”
+
+“We have learned where our sight ends.”
+
+The Master considered that. “It feels like a poor day's work.”
+
+“Only if you count work by how much it lets you claim.”
+
+Kareth, who had been listening, set the inspection slate on the table. “The next step is clear. The result isn't.”
+
+“Good,” said the Lion. “Keep those two things separate.”
+
+In the afternoon the mason examined the bank from the upper path. He found an old repair seam, but no sign that it belonged to the gate work in the register. He would need to inspect it from below before offering an opinion. The Master entered the finding as a separate observation, not as confirmation of the timber note.
+
+The tower remained silent. The water continued through the channel. Before leaving, the Lion walked to the edge of the quarry and watched the current pass the lower stones.
+
+“Tomorrow?” the Master asked.
+
+“Tomorrow we can prepare the platform. We will not hurry the answer.”
+
+They returned by the upper road, carrying a drawing, two measurements, and an uncertainty that had become more exact.

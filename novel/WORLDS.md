@@ -735,3 +735,11 @@ NICK: A detail returns in DEEP LORE: The old phrase appears again in a different
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was lore/DEEP_LORE.md.
 
 Source retained: lore/DEEP_LORE.md. Pressure 0.94; memory 1.00.
+
+## DEEP LORE / pulse 419 / ROUTE_OPEN
+
+SETH: A line becomes visible between DEEP LORE and LUKE // BWOMPH. The archive names the relation "THE FACE REMAINS".
+
+NICK: Scale can change radically while Luke's recognizable identity remains the continuity anchor. The current place remains visible; the route is open, but nobody has crossed it yet.
+
+Source retained: lore/DEEP_LORE.md. Pressure 1.00; memory 1.00.

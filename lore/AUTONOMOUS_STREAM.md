@@ -3253,3 +3253,11 @@ NICK: A detail returns in DEEP LORE: The old phrase appears again in a different
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was lore/DEEP_LORE.md.
 
 Rule: comparison can become differentiation
+
+### Pulse 419 — ROUTE_OPEN / DEEP LORE / 2026-12-01T01:25:07.217140+00:00
+
+SETH: A line becomes visible between DEEP LORE and LUKE // BWOMPH. The archive names the relation "THE FACE REMAINS".
+
+NICK: Scale can change radically while Luke's recognizable identity remains the continuity anchor. The current place remains visible; the route is open, but nobody has crossed it yet.
+
+Rule: arrival activates aftermath

@@ -1,5 +1,5 @@
 {
-  "pulse": 418,
+  "pulse": 419,
   "events": [
     {
       "pulse": 1,
@@ -8213,6 +8213,28 @@
       "occurred_at": "2026-12-01T01:24:44.793263+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000419",
+      "pulse": 419,
+      "time": "2026-12-01T01:25:07.217140+00:00",
+      "actor": "KIRK",
+      "world": "DEEP LORE",
+      "region_id": "deep-lore",
+      "previous_region_id": "deep-lore",
+      "phase": "ROUTE_OPEN",
+      "source": "lore/DEEP_LORE.md",
+      "desire_state": "tension",
+      "action": "SETH: A line becomes visible between DEEP LORE and LUKE // BWOMPH. The archive names the relation \"THE FACE REMAINS\".\n\nNICK: Scale can change radically while Luke's recognizable identity remains the continuity anchor. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "narrative_rule": "arrival activates aftermath",
+      "relation": "THE FACE REMAINS",
+      "next_region": "luke-bwomph",
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-01T01:25:07.217140+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -8263,12 +8285,12 @@
     "northgate-library": 360,
     "athletic-commons": 336.5
   },
-  "pressure": 0.9400000000000001,
+  "pressure": 1.0,
   "memory": 1.0,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 10,
     "creative/luke-bwomph.json": 20,
-    "lore/DEEP_LORE.md": 20,
+    "lore/DEEP_LORE.md": 21,
     "world.json": 20,
     "research/embodied-scale/README.md": 20,
     "archive/male-harem/README.md": 18,
@@ -8288,14 +8310,19 @@
     "worlds/athletic-commons/README.md": 13,
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
-  "next_region": null,
-  "phase": 2,
+  "next_region": "luke-bwomph",
+  "phase": 3,
   "active_region": "deep-lore",
-  "current_phase": "MEMORY",
-  "current_desire_state": "recognition",
-  "current_question": "Which detail remains from the prior state?",
-  "current_narrative_rule": "comparison can become differentiation",
-  "next_relation": null,
+  "current_phase": "ROUTE_OPEN",
+  "current_desire_state": "tension",
+  "current_question": "Which existing relation now becomes traversable?",
+  "current_narrative_rule": "arrival activates aftermath",
+  "next_relation": {
+    "title": "THE FACE REMAINS",
+    "text": "Scale can change radically while Luke's recognizable identity remains the continuity anchor.",
+    "from": "luke-bwomph",
+    "to": "deep-lore"
+  },
   "long_play": {
     "cycle": 255,
     "agent": "chase",

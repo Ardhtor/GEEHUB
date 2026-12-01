@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-01T03:58:05.544Z",
+  "generated": "2026-12-01T22:28:25.577Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00257",
+      "at": "2026-12-01T22:28:25.577Z",
+      "from": "geehub-long-play",
+      "to": "tyler",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / LUKE // BWOMPH → GROWTH CANVAS / TYLER",
+      "body": "The world crossed the existing relation \"HYPEER BASELINE\" from LUKE // BWOMPH into GROWTH CANVAS. Scale increased from 18.85× to 18.90×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00257",
+      "live": true,
+      "regionId": "growth",
+      "previousRegionId": "luke-bwomph",
+      "relation": "HYPEER BASELINE"
+    },
     {
       "id": "scheduled-long-play-00256",
       "at": "2026-12-01T03:58:05.544Z",
@@ -1482,21 +1497,6 @@
       "regionId": "embodied-scale",
       "previousRegionId": "luke-bwomph",
       "relation": "THE BAR GYM REMEMBERS"
-    },
-    {
-      "id": "scheduled-long-play-00160",
-      "at": "2026-11-05T08:26:38.585Z",
-      "from": "geehub-long-play",
-      "to": "chase",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / GROWTH CANVAS → LUKE // BWOMPH / CHASE",
-      "body": "The world crossed the existing relation \"HYPEER BASELINE\" from GROWTH CANVAS into LUKE // BWOMPH. Scale increased from 12.70× to 12.74×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00160",
-      "live": true,
-      "regionId": "luke-bwomph",
-      "previousRegionId": "growth",
-      "relation": "HYPEER BASELINE"
     }
   ]
 }

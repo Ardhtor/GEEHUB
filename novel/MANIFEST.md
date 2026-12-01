@@ -4,7 +4,7 @@
 
 ## Numbered series
 
-- **Book I:** *The Road of Seven Wells* — the principal source candidate is the rewritten opening; its alternate internal heading *The House of Open Screens* remains a source-title issue, not a competing series number.
+- **Book I:** *The Road of Seven Wells* — the principal source candidate is the rewritten opening. Its legacy file heading *The House of Open Screens* identifies the environmental rewrite branch and central house introduced in Chapter V; it is not a competing series title.
 - **Book II:** *The Golden Lion and the Seven Great Houses* — canonical manuscript: `lore/MUSCLE_MYTH_GENTLE_KING_LION.md`.
 - **Book III:** *The Many Open Ends* — canonical manuscript: `novel/EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md`.
 - **Book IV:** *The Art of Being Unforgivable* — working title; canonical manuscript: `novel/BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md`.
@@ -20,11 +20,11 @@ The novel is not merely an output of the world engine. It is the accumulated, re
 
 ## Manuscript map
 
-### Book I — *The Road of Seven Wells* / *The House of Open Screens*
+### Book I — *The Road of Seven Wells*
 
 - Entry point: [Book I source map](BOOK_I.md).
-- Principal text candidate: [Rewritten Opening](REWRITTEN_OPENING.md), whose own heading uses *The House of Open Screens* and contains Chapters I–LXXII. Chapter LXVIII has received a new scene expansion in which Luke, Joseph, Tyler, and Kirk respond to the unnamed figure's contact; it remains part of the un-consolidated candidate and is queued for continuity review.
-- The title discrepancy is unresolved. Do not silently choose one title.
+- Principal text candidate: [Rewritten Opening](REWRITTEN_OPENING.md), whose legacy heading uses *The House of Open Screens* and contains Chapters I–LXXII. Chapter LXVIII has received a new scene expansion in which Luke, Joseph, Tyler, and Kirk respond to the unnamed figure's contact; it remains part of the un-consolidated candidate and is queued for continuity review.
+- *The Road of Seven Wells* is the numbered series title. Preserve the rewrite's legacy heading as source-branch metadata; do not treat it as a rival title.
 - [Book I Final Movement](BOOK_I_FINAL_MOVEMENT.md), [Continuation 02](BOOK_I_CONTINUATION_02.md), [Continuation 03](BOOK_I_CONTINUATION_03.md), and the continuity supplement contain overlapping or alternate chapter material. They are not automatically appendable.
 - The Book I Expansion Register is a review queue, not proof that all listed chapters are complete or consolidated.
 

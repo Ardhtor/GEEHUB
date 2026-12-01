@@ -1,5 +1,5 @@
 {
-  "pulse": 416,
+  "pulse": 417,
   "events": [
     {
       "pulse": 1,
@@ -8169,6 +8169,28 @@
       "occurred_at": "2026-12-01T01:23:59.247501+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000417",
+      "pulse": 417,
+      "time": "2026-12-01T01:24:10.588124+00:00",
+      "actor": "LUKE",
+      "world": "DEEP LORE",
+      "region_id": "deep-lore",
+      "previous_region_id": "deep-lore",
+      "phase": "ATMOSPHERE",
+      "source": "lore/DEEP_LORE.md",
+      "desire_state": "attention",
+      "action": "SETH: Several scratches on the wall resolve into marks made at different times. Dust sits in the baseboard groove beside a small object someone left and did not retrieve.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "narrative_rule": "approach extends geography",
+      "relation": null,
+      "next_region": null,
+      "pressure": 0.9,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-01T01:24:10.588124+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -8219,12 +8241,12 @@
     "northgate-library": 360,
     "athletic-commons": 336.5
   },
-  "pressure": 0.88,
+  "pressure": 0.9,
   "memory": 1.0,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 10,
     "creative/luke-bwomph.json": 20,
-    "lore/DEEP_LORE.md": 18,
+    "lore/DEEP_LORE.md": 19,
     "world.json": 20,
     "research/embodied-scale/README.md": 20,
     "archive/male-harem/README.md": 18,
@@ -8245,12 +8267,12 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 0,
+  "phase": 1,
   "active_region": "deep-lore",
-  "current_phase": "CROSSING",
-  "current_desire_state": "continuity",
-  "current_question": "What can change without erasing where it came from?",
-  "current_narrative_rule": "meaningful change becomes an outward-facing signal",
+  "current_phase": "ATMOSPHERE",
+  "current_desire_state": "attention",
+  "current_question": "What does this place do while nobody intervenes?",
+  "current_narrative_rule": "approach extends geography",
   "next_relation": null,
   "long_play": {
     "cycle": 255,

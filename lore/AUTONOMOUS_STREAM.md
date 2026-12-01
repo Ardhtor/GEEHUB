@@ -3237,3 +3237,11 @@ NICK: The world crosses the route from COLOSSAL ESCALATION into DEEP LORE. The e
 SETH: The world speaking through residue: recurring laws, poetic traces, returns, witnesses, thresholds, names, and things the archive cannot say directly. Relation carried forward: THE NAME SURVIVES THE SCALE.
 
 Rule: meaningful change becomes an outward-facing signal
+
+### Pulse 417 — ATMOSPHERE / DEEP LORE / 2026-12-01T01:24:10.588124+00:00
+
+SETH: Several scratches on the wall resolve into marks made at different times. Dust sits in the baseboard groove beside a small object someone left and did not retrieve.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Rule: approach extends geography

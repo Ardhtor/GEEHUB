@@ -719,3 +719,11 @@ NICK: The world crosses the route from COLOSSAL ESCALATION into DEEP LORE. The e
 SETH: The world speaking through residue: recurring laws, poetic traces, returns, witnesses, thresholds, names, and things the archive cannot say directly. Relation carried forward: THE NAME SURVIVES THE SCALE.
 
 Source retained: lore/DEEP_LORE.md. Pressure 0.88; memory 1.00.
+
+## DEEP LORE / pulse 417 / ATMOSPHERE
+
+SETH: Several scratches on the wall resolve into marks made at different times. Dust sits in the baseboard groove beside a small object someone left and did not retrieve.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Source retained: lore/DEEP_LORE.md. Pressure 0.90; memory 1.00.

@@ -1,4 +1,4 @@
-# Book II — Chapter VIII: A Day in the Open Pavilion
+# The Kirk Expedition — Chapter VIII: A Day in the Open Pavilion
 
 Michael Brock arrived at the common green before the pavilion had filled. The morning was still cool, and a narrow band of sunlight lay across the grass between the fountain and the playing field. He crossed the green in faded cut-off denim shorts, bare-chested, his broad shoulders and enormous arms moving with a controlled heaviness that made the pavilion posts seem narrower than they had the day before. His light-brown hair was short and slightly untidy. A close beard followed the line of his jaw, and his expression, serious when he was thinking, gave way to an easier look when he saw Joseph setting out the day's tools.
 
@@ -241,7 +241,7 @@ Michael left the board as it was. Tomorrow another man would bring a different i
 
 ## Continuity record
 
-- **Book:** II — the Kirk expedition, Chapter VIII.
+- **Work:** The Kirk Expedition.
 - **Central character:** Michael Brock, an adult visitor with an exceptionally large, heavily muscled physique. His short light-brown hair, close beard, stern but responsive expression, and cut-off denim shorts provide the visual basis for this chapter.
 - **Day's movement:** Michael arrives at the common green, joins Gabe's warm-up, carries the removable Evermeasure display frame with Gabe and later Andrew, shares lunch at the pavilion, helps Joseph adjust the Cedar Span bench, and takes part in a coordination-focused repeat of the carry.
 - **Evermeasure consequence:** the record now distinguishes a controlled solo/paired carry from a coordinated carry requiring matched pace. The next proposed challenge is a longer route with a narrower turn, subject to survey.
@@ -252,5 +252,5 @@ Michael left the board as it was. Tomorrow another man would bring a different i
 - **Chase and Robert:** preserve the distinction between measured results and proposed improvements, and develop the pavilion's removable display frame.
 - **Kirk and Michael:** their private, gentle relationship remains secret. The evening exchange occurs through the private channel; no other resident is given knowledge of it.
 - **Residence:** Michael remains a visitor. This chapter does not assign him a mansion or settle where he lives.
-- **Geography:** all named routes and structures are already established in the Book II Spatial Atlas. No coordinates or new geographic connections are invented.
-- **Cross-book status:** direct development belongs to Book II. No meeting or communication with the other two principal books is established.
+- **Geography:** all named routes and structures are already established in the the Kirk Expedition Spatial Atlas. No coordinates or new geographic connections are invented.
+- **Cross-book status:** direct development belongs to the Kirk Expedition. No meeting or communication with the other two principal books is established.

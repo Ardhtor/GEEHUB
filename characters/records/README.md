@@ -6,7 +6,7 @@ This is the local navigation page for `characters/records/`. The lists below lin
 
 ## Files
 
-### MD (23)
+### MD (24)
 
 - [`ANDREW.md`](./ANDREW.md)
 - [`ARTHUR.md`](./ARTHUR.md)
@@ -17,6 +17,7 @@ This is the local navigation page for `characters/records/`. The lists below lin
 - [`DONGUS.md`](./DONGUS.md)
 - [`DORIAN_VALE.md`](./DORIAN_VALE.md)
 - [`GABE.md`](./GABE.md)
+- [`GOD_DADDY_BOOK_III.md`](./GOD_DADDY_BOOK_III.md) — the embodied, intensely sovereign God Daddy in Book III.
 - [`JOEY.md`](./JOEY.md)
 - [`JOSEPH.md`](./JOSEPH.md) — distinct adult character; music, memory, return, and Joseph–Kirk continuity.
 - [`LEXOR.md`](./LEXOR.md)

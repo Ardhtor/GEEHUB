@@ -8,12 +8,14 @@ import {
 import os from "node:os";
 import path from "node:path";
 import { addBridgeFrameSet, createBridgeManifest } from "./bridge-manifest.js";
-import { encodeRgbaPng } from "./rgba-png.js";
+import { decodeRgbaPng, encodeRgbaPng } from "./rgba-png.js";
+import { decodeBinaryMaskPng } from "./mask-pixels.js";
 import {
   estimateFixedCameraRegistrationFromFiles,
   readCameraRegistrationArtifact
 } from "./camera-registration-files.js";
 import { buildTemporalScenePlateFromFiles } from "./scene-plate-files.js";
+import { composeGrowthFrameSequenceFiles } from "./sequence-file-compositor.js";
 import { cameraRegistrationChecksum } from "./camera-registration.js";
 
 const WIDTH = 128;
@@ -485,4 +487,284 @@ test("refuses a measured moving camera before creating a scene plate", async () 
       outputDirectory: path.join(fixture.directory, "moving-camera-plate")
     }), { code: "scene-plate-camera-evidence-mismatch" });
   }, { movingCamera: true });
+});
+
+
+async function writeSyntheticBodyLayerBatch(fixture) {
+  const batchDirectory = path.join(fixture.directory, "batch");
+  await mkdir(batchDirectory);
+  const indexBytes = await readFile(fixture.indexPath);
+  const sidecarBytes = await readFile(fixture.sidecarPath);
+  const index = JSON.parse(indexBytes.toString("utf8"));
+  const sidecar = JSON.parse(sidecarBytes.toString("utf8"));
+  const batchFrames = [];
+
+  for (let offset = 0; offset < index.frames.length; offset += 1) {
+    const indexed = index.frames[offset];
+    const segmented = sidecar.frames[offset];
+    const bodyMaskPath = path.join(
+      fixture.dropboxRoot,
+      decodeURIComponent(segmented.bodyMask.uri.slice("dropbox://".length))
+    );
+    const faceMaskPath = path.join(
+      fixture.dropboxRoot,
+      decodeURIComponent(segmented.faceMask.uri.slice("dropbox://".length))
+    );
+    const bodyMaskBytes = await readFile(bodyMaskPath);
+    const faceMaskBytes = await readFile(faceMaskPath);
+    const bodyMask = decodeBinaryMaskPng(bodyMaskBytes);
+    const faceMask = decodeBinaryMaskPng(faceMaskBytes);
+    const bodyData = new Uint8Array(index.format.width * index.format.height * 4);
+    let coveredPixels = 0;
+
+    for (let pixel = 0; pixel < bodyMask.pixels.length; pixel += 1) {
+      if (bodyMask.pixels[pixel] !== 255) continue;
+      assert.notEqual(faceMask.pixels[pixel], 255);
+      bodyData.set([126, 146, 176, 255], pixel * 4);
+      coveredPixels += 1;
+    }
+    assert.ok(coveredPixels > 0);
+
+    const bodyLayerName = "frame-" + indexed.frame + ".body.png";
+    const bodyReceiptName = bodyLayerName + ".receipt.json";
+    const bodyLayerPath = path.join(batchDirectory, bodyLayerName);
+    const bodyLayerBytes = encodeRgbaPng({
+      width: index.format.width,
+      height: index.format.height,
+      data: bodyData
+    });
+    await writeFile(bodyLayerPath, bodyLayerBytes, { flag: "wx" });
+    const bodyLayerSha256 = digest(bodyLayerBytes);
+    const planName = "frame-" + indexed.frame + ".plan.json";
+    const planSha256 = digest(Buffer.from("synthetic-deformation-plan:" + indexed.frame));
+    const bodyReceipt = {
+      schema: "geehub.growth-frame-file-receipt.v1",
+      status: "written",
+      frame: indexed.frame,
+      timeSeconds: indexed.timeSeconds,
+      topologyId: "synthetic-e2e-topology",
+      vertexCount: 3,
+      triangleCount: 1,
+      inputs: {
+        sourceFrame: { file: indexed.file, sha256: indexed.sha256 },
+        bodyMask: { file: path.basename(bodyMaskPath), sha256: digest(bodyMaskBytes) },
+        protectedFaceMask: { file: path.basename(faceMaskPath), sha256: digest(faceMaskBytes) },
+        deformationPlan: { file: planName, sha256: planSha256 }
+      },
+      output: {
+        file: bodyLayerName,
+        path: bodyLayerPath,
+        sha256: bodyLayerSha256,
+        byteLength: bodyLayerBytes.length,
+        encoding: "png/rgba8"
+      },
+      raster: {
+        coveredPixels,
+        renderedTriangles: 1,
+        interpolation: "synthetic-opaque-mask-fill",
+        pixelSemanticsVerified: false
+      },
+      sourceFrameUnmodified: true,
+      outputCreatedExclusively: true
+    };
+    const bodyReceiptBytes = Buffer.from(JSON.stringify(bodyReceipt, null, 2) + "\n");
+    await writeFile(path.join(batchDirectory, bodyReceiptName), bodyReceiptBytes, { flag: "wx" });
+    batchFrames.push({
+      frame: indexed.frame,
+      timeSeconds: indexed.timeSeconds,
+      sourceFrame: { file: indexed.file, sha256: indexed.sha256 },
+      bodyMaskSha256: digest(bodyMaskBytes),
+      protectedFaceMaskSha256: digest(faceMaskBytes),
+      deformationPlanSha256: planSha256,
+      output: {
+        file: bodyLayerName,
+        sha256: bodyLayerSha256,
+        byteLength: bodyLayerBytes.length
+      },
+      receipt: { file: bodyReceiptName, sha256: digest(bodyReceiptBytes) },
+      coveredPixels,
+      renderedTriangles: 1
+    });
+  }
+
+  const tools = {
+    ffmpeg: "synthetic fixture; no source extraction executed",
+    ffprobe: "synthetic fixture; no source probe executed"
+  };
+  const batchReceipt = {
+    schema: "geehub.growth-frame-batch-receipt.v1",
+    status: "complete",
+    jobId: "synthetic-e2e-" + index.sequenceId,
+    manifestId: fixture.manifest.id,
+    manifestRevision: fixture.manifest.revision,
+    sourceAssetId: index.sourceAssetId,
+    sourceChecksum: index.sourceChecksum,
+    sequenceId: index.sequenceId,
+    sourceFrameIndex: {
+      file: path.basename(fixture.indexPath),
+      sha256: digest(indexBytes)
+    },
+    firstFrame: index.firstFrame,
+    lastFrame: index.lastFrame,
+    frameCount: index.frames.length,
+    allFramesAccountedFor: true,
+    sourceFramesUnmodified: true,
+    sourceFrameDerivationVerified: true,
+    sourceFramePixelsRevalidated: true,
+    sourceFrameDerivationVerification: {
+      schema: "geehub.source-frame-derivation-verification.v1",
+      status: "verified",
+      sourceChecksum: index.sourceChecksum,
+      streamIndex: 0,
+      timestampBasis: index.derivation.timestampBasis,
+      timestampOriginSeconds: index.derivation.timestampOriginSeconds,
+      probedFrameCount: index.derivation.probedFrameCount,
+      extractedFrameCount: index.frames.length,
+      pixelMatchedFrameCount: index.frames.length,
+      extractionTools: tools,
+      verificationTools: tools
+    },
+    registeredSidecars: {
+      segmentation: {
+        frameSetId: "frame-sequence-" + index.sequenceId + "-segmentation",
+        checksum: digest(sidecarBytes)
+      }
+    },
+    pixelSemanticsVerified: false,
+    frames: batchFrames
+  };
+  const batchReceiptPath = path.join(batchDirectory, "sequence.receipt.json");
+  await writeFile(batchReceiptPath, JSON.stringify(batchReceipt, null, 2) + "\n", { flag: "wx" });
+  return { batchReceiptPath, batchDirectory };
+}
+
+test("carries one measured camera record through file-backed plate construction and sequence composition", async () => {
+  await withFixture(async fixture => {
+    const sourceBefore = await Promise.all(fixture.index.frames.map(item =>
+      readFile(path.join(fixture.frameDirectory, item.file))
+    ));
+    const maskPaths = fixture.sidecar.frames.flatMap(item => [
+      path.join(fixture.dropboxRoot, decodeURIComponent(item.bodyMask.uri.slice("dropbox://".length))),
+      path.join(fixture.dropboxRoot, decodeURIComponent(item.faceMask.uri.slice("dropbox://".length)))
+    ]);
+    const masksBefore = await Promise.all(maskPaths.map(file => readFile(file)));
+
+    const camera = await runRegistration(fixture);
+    assert.equal(camera.registration.status, "verified");
+    assert.equal(camera.cameraRegistrationIndependentlyVerified, true);
+
+    const plate = await buildTemporalScenePlateFromFiles({
+      manifestPath: fixture.manifestPath,
+      segmentationFrameSetId: "segmentation-camera-file-test",
+      sourceFrameIndexPath: fixture.indexPath,
+      cameraRegistrationPath: fixture.outputPath,
+      dropboxRoot: fixture.dropboxRoot,
+      outputDirectory: path.join(fixture.directory, "scene-plate")
+    });
+    assert.equal(plate.readyForComposite, true);
+    assert.equal(plate.cameraRegistrationIndependentlyVerified, true);
+    assert.equal(plate.sourceFrameDerivationVerified, false);
+    assert.equal(plate.pixelSemanticsVerified, false);
+
+    const batch = await writeSyntheticBodyLayerBatch(fixture);
+    const outputDirectory = path.join(fixture.directory, "composited-sequence");
+    const result = await composeGrowthFrameSequenceFiles({
+      batchReceiptPath: batch.batchReceiptPath,
+      sourceFrameIndexPath: fixture.indexPath,
+      segmentationSidecarPath: fixture.sidecarPath,
+      scenePlateDirectory: plate.outputDirectory,
+      outputDirectory,
+      dropboxRoot: fixture.dropboxRoot
+    });
+
+    assert.equal(result.status, "complete");
+    assert.equal(result.compositionStatus, "complete-sequence");
+    assert.equal(result.frameCount, fixture.index.frames.length);
+    assert.equal(result.allFramesAccountedFor, true);
+    assert.equal(result.readyForAssembly, true);
+    assert.equal(result.readyForExport, false);
+    assert.equal(result.sourceFrameDerivationVerified, true);
+    assert.equal(result.sourceFramePixelsRevalidated, true);
+    assert.equal(result.cameraRegistrationIndependentlyVerified, true);
+    assert.equal(result.cameraRegistrationVerificationInheritedFromScenePlateReceipt, true);
+    assert.equal(result.pixelSemanticsVerified, false);
+    assert.equal(result.protectedFacePixelsPreserved, true);
+    assert.equal(result.counts.unresolvedPixels, 0);
+
+    for (let offset = 0; offset < result.frames.length; offset += 1) {
+      const item = result.frames[offset];
+      assert.equal(item.readyForAssembly, true);
+      assert.equal(item.counts.unresolvedPixels, 0);
+      const source = decodeRgbaPng(sourceBefore[offset]);
+      const outputBytes = await readFile(path.join(outputDirectory, item.file));
+      const output = decodeRgbaPng(outputBytes);
+      assert.equal(digest(outputBytes), item.sha256);
+      const bodyMaskPath = path.join(
+        fixture.dropboxRoot,
+        decodeURIComponent(fixture.sidecar.frames[offset].bodyMask.uri.slice("dropbox://".length))
+      );
+      const faceMaskPath = path.join(
+        fixture.dropboxRoot,
+        decodeURIComponent(fixture.sidecar.frames[offset].faceMask.uri.slice("dropbox://".length))
+      );
+      const bodyMask = decodeBinaryMaskPng(await readFile(bodyMaskPath));
+      const faceMask = decodeBinaryMaskPng(await readFile(faceMaskPath));
+      for (let pixel = 0; pixel < bodyMask.pixels.length; pixel += 1) {
+        const start = pixel * 4;
+        if (faceMask.pixels[pixel] === 255) {
+          assert.deepEqual(
+            Array.from(output.data.subarray(start, start + 4)),
+            Array.from(source.data.subarray(start, start + 4))
+          );
+        } else if (bodyMask.pixels[pixel] === 255) {
+          assert.deepEqual(Array.from(output.data.subarray(start, start + 4)), [126, 146, 176, 255]);
+        }
+      }
+      const frameReceipt = JSON.parse((await readFile(
+        path.join(outputDirectory, item.receiptFile)
+      )).toString("utf8"));
+      assert.equal(frameReceipt.cameraRegistrationIndependentlyVerified, true);
+      assert.equal(frameReceipt.sourceFrameDerivationVerified, true);
+      assert.equal(frameReceipt.pixelSemanticsVerified, false);
+    }
+
+    const sequenceBytes = await readFile(result.receiptPath);
+    assert.equal(digest(sequenceBytes), result.receiptSha256);
+    assert.deepEqual(await Promise.all(fixture.index.frames.map(item =>
+      readFile(path.join(fixture.frameDirectory, item.file))
+    )), sourceBefore);
+    assert.deepEqual(await Promise.all(maskPaths.map(file => readFile(file))), masksBefore);
+  });
+});
+
+test("rejects a mask changed after camera measurement and scene-plate construction before sequence output", async () => {
+  await withFixture(async fixture => {
+    await runRegistration(fixture);
+    const plate = await buildTemporalScenePlateFromFiles({
+      manifestPath: fixture.manifestPath,
+      segmentationFrameSetId: "segmentation-camera-file-test",
+      sourceFrameIndexPath: fixture.indexPath,
+      cameraRegistrationPath: fixture.outputPath,
+      dropboxRoot: fixture.dropboxRoot,
+      outputDirectory: path.join(fixture.directory, "scene-plate")
+    });
+    const batch = await writeSyntheticBodyLayerBatch(fixture);
+    const changedMask = path.join(
+      fixture.dropboxRoot,
+      decodeURIComponent(fixture.sidecar.frames[2].bodyMask.uri.slice("dropbox://".length))
+    );
+    const bytes = await readFile(changedMask);
+    bytes[bytes.length - 1] ^= 1;
+    await writeFile(changedMask, bytes);
+    const outputDirectory = path.join(fixture.directory, "rejected-sequence");
+    await assert.rejects(composeGrowthFrameSequenceFiles({
+      batchReceiptPath: batch.batchReceiptPath,
+      sourceFrameIndexPath: fixture.indexPath,
+      segmentationSidecarPath: fixture.sidecarPath,
+      scenePlateDirectory: plate.outputDirectory,
+      outputDirectory,
+      dropboxRoot: fixture.dropboxRoot
+    }), { code: "sequence-composite-mask-digest-mismatch" });
+    await assert.rejects(readFile(outputDirectory), { code: "ENOENT" });
+  });
 });

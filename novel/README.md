@@ -133,7 +133,7 @@ This is the local navigation page for `novel/`. The lists below link to immediat
 
 ## Book II — The Golden Lion and the Seven Great Houses
 
-- [The Golden Lion and the Seven Great Houses](../lore/MUSCLE_MYTH_GENTLE_KING_LION.md) — the numbered second book, a distinct long-form saga through Chapter XXXVI, “The Wedge in the Register.”
+- [The Golden Lion and the Seven Great Houses](../lore/MUSCLE_MYTH_GENTLE_KING_LION.md) — the numbered second book, a distinct long-form saga through Chapter XXXVIII, “The Horde of Hot and Horny Italian Men.”
 
 ## Book III — The Many Open Ends
 

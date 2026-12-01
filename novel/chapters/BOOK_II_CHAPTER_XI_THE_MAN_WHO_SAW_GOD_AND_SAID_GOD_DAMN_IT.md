@@ -1,4 +1,4 @@
-# Book II — Chapter XI: The Man Who Saw God and Said God Damn It
+# The Kirk Expedition — Chapter XI: The Man Who Saw God and Said God Damn It
 
 Chase was hunting rabbits along the western route when the country opened.
 
@@ -148,7 +148,7 @@ They went together.
 
 ## Continuity record
 
-- **Book:** II — the Kirk expedition, Chapter XI.
+- **Work:** The Kirk Expedition.
 - **Central development:** Chase has an intense, personally meaningful experience of presence that he interprets as possibly encountering God. The narrative does not establish an objective supernatural event or impose a shared religious explanation on the other characters.
 - **Chase:** hunts rabbits along the western route and brings one back for supper. During the return walk he has an intense experience of presence, records it in his own words, including “God damn it,” and remains uncertain about its source. He does not convert it into survey evidence.
 - **Andrew:** listens without ridicule or pressure to explain. He offers company and leaves Chase free to continue or change the subject.

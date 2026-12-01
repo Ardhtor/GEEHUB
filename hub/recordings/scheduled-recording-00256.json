@@ -1,0 +1,79 @@
+{
+  "id": "scheduled-recording-00256",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "luke-bwomph",
+  "position": {
+    "x": 36,
+    "y": 38,
+    "z": 0
+  },
+  "camera": {
+    "x": 36,
+    "y": 38,
+    "z": 1.7,
+    "heading": 128,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "luke",
+    "scale": 18.85,
+    "priorScale": 18.82,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 18.85,
+    "clearance": 0.0531,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 1,
+    "relation": "THE FACE REMAINS"
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "deep-lore",
+      "name": "DEEP LORE"
+    },
+    {
+      "type": "region",
+      "id": "luke-bwomph",
+      "name": "LUKE // BWOMPH"
+    },
+    {
+      "type": "relation",
+      "title": "THE FACE REMAINS"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 18.82,
+      "to": 18.85
+    },
+    {
+      "property": "location.regionId",
+      "from": "deep-lore",
+      "to": "luke-bwomph",
+      "relation": "THE FACE REMAINS"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0531,
+      "to": 0.0531
+    }
+  ],
+  "intent": "LONG PLAY / DEEP LORE → LUKE // BWOMPH / LUKE",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 256,
+    "previousRegionId": "deep-lore",
+    "regionId": "luke-bwomph",
+    "relation": "THE FACE REMAINS",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 18.82,
+    "scaleBaselineTo": 18.85
+  },
+  "timestamp": "2026-12-01T03:58:05.544Z"
+}

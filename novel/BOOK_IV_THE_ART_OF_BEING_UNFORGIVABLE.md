@@ -3708,3 +3708,352 @@ She marked the two matters separately.
 Joseph passed the open door on his way out. He saw the register, the maintenance report, and the empty chair. He understood that the Office had become something he could influence but not own.
 
 He disliked it more than he had expected.
+
+## Chapter XXIX — The Men Who Had Outgrown the Room
+
+Kirk found Joseph in the lower gym, standing in front of a mirror that had been replaced twice and was now showing a hairline fracture at the lower corner.
+
+Joseph was not looking at the fracture. He was looking at himself.
+
+His shoulders had widened again. The change was obvious even to someone who saw him every day: the thickened deltoids, the immense upper back, the chest that made his shirt hang forward as if it had been tailored for another man. His arms were folded, and the movement pulled the fabric tight across them. He turned a fraction, inspected the line from shoulder to waist, then gave a small, satisfied grunt.
+
+Kirk came in carrying two coffees.
+
+“You've been here long?”
+
+“Long enough.”
+
+“Long enough to break another mirror?”
+
+Joseph glanced at the fracture. “That was already there.”
+
+“Of course.”
+
+Kirk set one coffee on the bench. He had to move a pair of enormous training shoes to make room. They belonged to him. They had been delivered three days earlier and were already too small.
+
+Joseph picked up the cup. “You ordered the wrong size.”
+
+“I ordered the largest size they make.”
+
+“Then you ordered the wrong size.”
+
+Kirk gave him a low, irritated grunt. “You are exhausting.”
+
+“I'm accurate.”
+
+“You're vain.”
+
+“I'm also accurate about that.”
+
+They drank in silence. Around them, the Cave was waking properly. A shower ran behind the changing-room wall. Someone shouted for a towel. Two men argued over a rack that had been moved six inches and apparently ruined an entire training plan. The building's ventilation pushed cool air through the high ducts, but the room still held the heat of bodies, rubber flooring, metal, and yesterday's work.
+
+The Cave had never been designed for men of this size. It had adapted in stages: reinforced floors, wider doors, longer benches, higher shower fittings, custom equipment, and a steady procession of things that had seemed large when ordered and inadequate when delivered. The changes were not decorative. A door that caught a shoulder could bruise it. A bench that shifted under a man could injure him. A corridor that forced two men to turn sideways became a daily argument.
+
+Joseph had once called the place an engineering failure.
+
+Kirk had replied that Joseph was welcome to leave.
+
+Neither had forgotten it.
+
+A sharp bang sounded from the far end of the room. Then a man's voice: “Who the hell put that there?”
+
+“It's been there all week,” somebody answered.
+
+“Then it's been in the wrong place all week.”
+
+Joseph set down his coffee. “The new storage racks are blocking the turn.”
+
+“I know.”
+
+“Then why haven't you moved them?”
+
+“Because the men who use them keep putting things back.”
+
+“That's not an answer.”
+
+“It's the answer you're getting.”
+
+Joseph's mouth tightened. He walked over, ducking beneath a suspended cable tray. Kirk followed. They found three men crowded around a wheeled rack loaded with plates. The rack had been pushed into the corner at an angle, leaving too little room to turn it out. One man had his hands on the frame; another was telling him to pull; the third was standing there with his arms folded, contributing nothing except a deep, contemptuous grunt.
+
+Joseph looked at the arrangement.
+
+“Who moved it?”
+
+“Me,” said the man with folded arms.
+
+“Why?”
+
+“Because I wanted the space.”
+
+“You've taken the turning space.”
+
+“Then make a bigger turn.”
+
+Kirk snorted. “Brilliant. We'll move the walls for you.”
+
+The man turned toward him. “You got a problem?”
+
+“I've got eyes.”
+
+The first man pulled the rack. One wheel caught. The frame lurched, plates clanged, and all four men moved at once. Kirk caught the upper rail before it tipped. Joseph seized the other side. The rack stopped with a hard metallic shudder.
+
+For a moment nobody spoke.
+
+Then Joseph looked at the man who had moved it. “You nearly dropped several hundred kilos on someone's foot.”
+
+“He caught it.”
+
+“He shouldn't have had to.”
+
+The man muttered something.
+
+“What was that?” Joseph asked.
+
+“Nothing.”
+
+“Then keep it that way.”
+
+Kirk gave a rough laugh. “You sound like God Daddy.”
+
+Joseph released the rack. “Don't insult me.”
+
+“God Daddy would have had you written up.”
+
+“He can try.”
+
+“He has an office.”
+
+“He has a receptionist.”
+
+“And a complaint button.”
+
+Joseph looked at him. “You are enjoying this far too much.”
+
+“I'm enjoying you being useful.”
+
+They moved the rack together. It took six minutes, two arguments about clearance, and one further interruption from a man who insisted the plates were now arranged incorrectly. Joseph made him demonstrate the problem. He did. Joseph listened, then shifted the rack another few inches.
+
+It was the right adjustment.
+
+Kirk noticed. Joseph noticed him noticing.
+
+“Don't,” Joseph said.
+
+“I didn't say anything.”
+
+“You were about to.”
+
+“I was about to say you can occasionally be useful.”
+
+“Keep your praise.”
+
+“Gladly.”
+
+By the time they returned to the mirror, God Daddy had arrived. He filled the doorway with that immense, composed presence of his, the kind that made men look up before they had decided whether they meant to. He wore a fitted shirt that did very little to disguise the breadth of his chest and shoulders. His eyes went from the rack to the men, then to the fractured mirror.
+
+“What's happened?”
+
+“Nothing,” Joseph said.
+
+“That's rarely true when you say it.”
+
+Kirk made a low noise into his coffee.
+
+God Daddy looked at the mirror. “That needs replacing.”
+
+“It was already cracked,” Joseph said.
+
+“I didn't ask who cracked it. I said it needs replacing.”
+
+“The supplier's dimensions were wrong.”
+
+“Then give them the correct dimensions.”
+
+“They were given the correct dimensions.”
+
+“Then find a supplier who can read.”
+
+Kirk laughed outright. Joseph gave him a filthy look.
+
+God Daddy stepped into the room. “And the rack?”
+
+“Moved,” Kirk said.
+
+“Safely?”
+
+“Eventually.”
+
+God Daddy's gaze settled on Joseph. “Did you write down the clearance measurements?”
+
+Joseph paused.
+
+Kirk's grin widened.
+
+“No,” Joseph said.
+
+“Then do it now. I want the measurements, the load rating, and the turning radius. Not a guess. We are not going to keep discovering the building's limits by nearly dropping equipment on one another.”
+
+Joseph's expression hardened. “I know how to measure a room.”
+
+“Then this should be easy.”
+
+The men nearby became very interested in their own business.
+
+God Daddy turned to Kirk. “You caught the rack?”
+
+“Yes.”
+
+“Any pain?”
+
+“No.”
+
+“Check your hand anyway.”
+
+Kirk rolled his eyes. “I'm not made of glass.”
+
+“No. You're made of an unreasonable amount of muscle and a questionable attitude. Check it.”
+
+Kirk flexed his fingers. Nothing hurt. He showed him.
+
+“Good,” God Daddy said. “Now both of you can stop behaving as though the building is personally responsible for your tempers.”
+
+Joseph picked up his coffee. “The building is poorly designed.”
+
+“The building is being improved. You are not the building.”
+
+Kirk made a choking sound.
+
+God Daddy pointed at him. “And you. Don't encourage him.”
+
+“Wouldn't dream of it.”
+
+“You're doing it now.”
+
+A few men laughed. Joseph did not. He was looking at God Daddy with that cold, bright attention that meant he was deciding whether to challenge the order or remember it for later.
+
+God Daddy held his gaze.
+
+“Measurements,” he said.
+
+Joseph gave a short grunt and went to fetch the tablet.
+
+Kirk watched him go. “He hates being told what to do.”
+
+“So do you.”
+
+“I'm better at it.”
+
+“You're louder about it.”
+
+“That's because I'm bigger.”
+
+God Daddy looked him over, then smiled without warmth. “Not in every room.”
+
+Kirk's grin disappeared. “We'll see.”
+
+“I'm sure we will.”
+
+The day continued. The mirror was measured, the rack clearance recorded, and the supplier contacted. The men trained around one another, arguing over equipment, claiming space, borrowing things without asking, and returning them in the wrong place. One man complained that another's back blocked the television. The other told him to grow up. A third said he had grown up and was now waiting for the television to catch up.
+
+At lunch, Joseph sat opposite Kirk at the long table. Their knees touched beneath it because the table had been built for smaller men. Neither moved.
+
+“You could have let me handle the rack,” Joseph said.
+
+“You were handling it.”
+
+“You made a spectacle of it.”
+
+“You nearly let it fall.”
+
+“I had it.”
+
+“You had half of it. I had the other half.”
+
+Joseph chewed, watching him.
+
+Kirk leaned forward. “That's the trouble with you. You think needing somebody makes you smaller.”
+
+Joseph's jaw shifted. For a second the room seemed to recede around them: the clatter of plates, the men shouting across the table, the heavy ordinary life of the Cave.
+
+“Don't start,” Joseph said.
+
+“I'm not starting anything.”
+
+“You always say that just before you do.”
+
+Kirk's expression changed. Not softened; sharpened. “You know I can hold my own weight. You know I can hold yours if I have to. Stop acting as if that's an insult.”
+
+Joseph looked down at his plate.
+
+Then, very quietly, he said, “I know.”
+
+It was not an apology. Kirk did not ask for one.
+
+A man at the next table reached across them for the salt and knocked Joseph's glass over. Water spread across the table and ran into Kirk's lap.
+
+Kirk stared at him.
+
+The man stared back.
+
+“Sorry,” he said, not sounding sorry.
+
+Kirk stood. His chair scraped hard against the floor.
+
+Joseph caught his wrist. “Leave it.”
+
+“He did that deliberately.”
+
+“I know.”
+
+“Then let go.”
+
+Joseph held him for another second, then released him. “Make him clean it up. Don't give him the satisfaction of making you stupid.”
+
+Kirk's chest rose. A low growl escaped him. He looked at the man, who had already found something fascinating in his food.
+
+“Cloth,” Kirk said.
+
+The man hesitated.
+
+“Now.”
+
+He got up.
+
+Joseph returned to his meal. Kirk sat down, still glaring.
+
+“You're welcome,” Joseph said.
+
+“Didn't thank you.”
+
+“I noticed.”
+
+God Daddy passed behind them with his own lunch. He glanced at the wet table, the cloth, and the man wiping it down.
+
+“Good,” he said. “A dispute resolved without a broken chair. Ten points.”
+
+“Who gets the points?” Kirk asked.
+
+“Not you. You were about to throw a man through a wall.”
+
+“He deserved it.”
+
+“Probably. Still not the procedure.”
+
+Joseph looked up. “You have a procedure for everything.”
+
+God Daddy stopped. “Only the things that keep ending in broken furniture.”
+
+He continued toward the far end of the table.
+
+Kirk watched him go, then looked at Joseph. “You know, he's getting better at this.”
+
+“Don't tell him.”
+
+“I won't. It'll go to his head.”
+
+“Too late.”
+
+The Cave carried on around them. It was too warm, too loud, too crowded, and full of men who took up more space than the building had ever intended to give them. They would need another round of alterations. They would argue about the cost. Joseph would object to the contractor. Kirk would call him a miserable bastard. God Daddy would make the decision and insist that the work be recorded.
+
+And tomorrow, someone would move the rack again.
+

@@ -1,26 +1,33 @@
-# Book II Completion Register — The Kirk Expedition
+# Kirk Expedition Completion Register
 
-**Role:** Book II continuity and completion register. The current user-directed writing focus is Book III; this register preserves the separate Kirk Expedition's unfinished state and does not set the active writing order.  
-**Status as of 30 November 2026:** In progress; twelve numbered chapter files are present. Only Chapters I–IX have the measured baseline and recorded first body-level edit pass. Chapters X–XII are present but not yet incorporated into the census; whole-book completion not achieved.  
-**Source of truth:** `novel/chapters/BOOK_II_CHAPTER_*.md`; supporting records in this directory and `characters/`.
+**Role:** continuity and completion register for the independent, unnumbered Kirk Expedition. The `BOOK_II_*` file prefix is historical and does not make this the numbered second book.  
+**Status as of 1 December 2026:** In progress; thirteen chapter files are present. All thirteen now have a consistent source count. Chapters I–IX have the earlier focused body-level edit/compression pass; Chapters X–XIII remain new drafts awaiting expansion and full continuity review. Whole-work completion has not been achieved.  
+**Source of truth:** the thirteen current chapter files in `novel/chapters/`; the `BOOK_II_*` filenames are retained legacy paths. Supporting records remain in this directory and `characters/`.
 
 ## Census baseline
 
-Narrative word counts exclude the separate continuity record at the end of each chapter. Counts are whitespace-based and should be treated as a consistent baseline, not as a publishing proof.
+Narrative words are counted by whitespace from the chapter heading through the end of the story text, excluding the separate continuity record. The same method is used across all thirteen sources. Each source SHA fingerprints the exact GitHub version counted on 1 December 2026.
 
-| Chapter | Title | Narrative words | Status |
-| --- | --- | ---: | --- |
-| I | The Lost Country | 4,056 | Focused in-chapter compression complete; whole-book continuity and final edit pending |
-| II | The Keepers of the Old Trail | 3,927 | Focused in-chapter compression complete; whole-book continuity and final edit pending |
-| III | The Place That Moved | 3,180 | Second compression pass complete; whole-book continuity and final edit pending |
-| IV | The Promises That Keep | 3,413 | Focused in-chapter compression complete; relationship continuity and final edit pending |
-| V | Four Mansions | 4,412 | Focused in-chapter compression complete; residential and relationship continuity review pending |
-| VI | The Game Between the Houses | 3,716 | Focused in-chapter compression complete; geography and relationship continuity review pending |
-| VII | The Contest That Never Ends | 3,581 | Focused in-chapter compression complete; Evermeasure and relationship continuity review pending |
-| VIII | A Day in the Open Pavilion | 3,679 | Focused in-chapter compression complete; relationship continuity and final edit pending |
-| IX | The Narrow Turn | 3,744 | Focused in-chapter compression complete; scene clarity and repeatability continuity review pending |
+| Chapter | Title | Narrative words | Source blob SHA | Status |
+| --- | --- | ---: | --- | --- |
+| I | The Lost Country | 4,056 | `0a27c8c54313d8720bc87e3336a36fff095c7eb7` | Earlier focused compression pass recorded; whole-work continuity and final edit pending |
+| II | The Keepers of the Old Trail | 3,927 | `74e5c5c8410f27f8e07a538f3488c03f85d74dee` | Earlier focused compression pass recorded; whole-work continuity and final edit pending |
+| III | The Place That Moved | 3,180 | `55ea61234a225260bd9508f10b116df0bb523f00` | Second compression pass recorded; whole-work continuity and final edit pending |
+| IV | The Promises That Keep | 3,413 | `e08bea7104c5e840445d64e503c7a9fef4dd43b1` | Focused compression pass recorded; relationship continuity and final edit pending |
+| V | Four Mansions | 4,412 | `f696621e7ad33cb2c7159f53b958a83dfb669a81` | Focused compression pass recorded; residential and relationship continuity review pending |
+| VI | The Game Between the Houses | 3,716 | `1138ae9971a6ef33e86c3ded804d53c37ad7e098` | Focused compression pass recorded; geography and relationship continuity review pending |
+| VII | The Contest That Never Ends | 3,581 | `65aa8168b060286d6e7744c5fce23844b3636089` | Focused compression pass recorded; Evermeasure and relationship continuity review pending |
+| VIII | A Day in the Open Pavilion | 3,679 | `ab49d81b33ea2284eafb887fdb2317c3d1b01a87` | Focused compression pass recorded; relationship continuity and final edit pending |
+| IX | The Narrow Turn | 3,756 | `81d001d7eaa1b5ffeda5241cb6977690409cef97` | Focused compression pass recorded; scene clarity and repeatability continuity review pending |
+| X | The Papers of the New Country | 1,536 | `2dd774235c1b602aba43c76cf2388211cb54f2f8` | Counted; expansion and full review pending |
+| XI | The Man Who Saw God and Said God Damn It | 1,068 | `4b8fae9bfe73637b9b27c482c38b91121a5e30ec` | Counted; preserve the distinction between personal testimony and survey evidence; expansion and full review pending |
+| XII | The Rabbit at Supper | 760 | `5e02b0a6f89cfc72e5a496c2131b67e82e07397a` | Counted; short connective chapter; assess development in sequence |
+| XIII | The Second Compass | 969 | `c6fda82aec4b156f8f3a587157ea1b50f2a8886d` | Counted; local compass deviation is provisional; maintenance-record check and full review pending |
 
-**Historical narrative baseline:** 33,708 narrative words across Chapters I–IX after the focused in-chapter compression pass. This is not the current whole-manuscript word count: Chapters X–XII are now present and remain uncounted. Counts exclude continuity records and use the same whitespace-based method for each chapter. Chapter I reached 4,609 words during its first expansion pass and was subsequently ending-compressed to 4,444. The publishing guide recommends 4,000–7,000 words for a standard full chapter and 6,000–9,000 for a major turning point only when the material sustains that length. These ranges are guidance, not quotas; do not pad.
+**Current narrative baseline:** 38,053 words across Chapters I–XIII. Chapters I–IX account for 33,720 words in their current source versions. This is a reproducible source snapshot, not a publication count or a completion claim.
+
+The earlier focused in-chapter compression pass across Chapters I–IX is recorded as complete. Its historical reductions remain part of the revision history, but the present census uses the current source text and current blob hashes. Chapters X–XIII were not part of that earlier edit pass. No chapter is to be padded merely to reach the publishing guide's typical 4,000–7,000-word range; develop it only where the scene and its role in the whole manuscript need it.
+
 ## Sequence and sources
 
 - Chapter I — `BOOK_II_CHAPTER_I_THE_LOST_COUNTRY.md`
@@ -37,15 +44,15 @@ Narrative word counts exclude the separate continuity record at the end of each 
 - Chapter XII — `BOOK_II_CHAPTER_XII_THE_RABBIT_AT_SUPPER.md`
 - Chapter XIII — `BOOK_II_CHAPTER_XIII_THE_SECOND_COMPASS.md`
 
-Chapter IX is now present as a working draft. No concluding chapter is registered; do not invent the final chapter count in advance.
+Thirteen chapter sources are currently registered. No concluding chapter is registered; do not invent the final chapter count in advance.
 
 ## Chronology and revision map
 
-- [Book II — Chronology and Open Threads](BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md) records the event order across Chapters I–XIII, current relationship and geographic states, open questions, and the canonical revision sequence.
+- [Kirk Expedition — Chronology and Open Threads](BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md) records the event order across Chapters I–XIII, current relationship and geographic states, open questions, and the canonical revision sequence.
 
 ## Dropbox Paper production mirrors
 
-The nine original chapter mirrors were read back after synchronization; their Markdown bodies matched the corresponding GitHub sources as of 25 November 2026. This table does not claim Dropbox mirrors for Chapters X–XIII. Their present source of truth is GitHub until any later transfer is separately performed and read back.
+The nine original chapter mirrors were read back as of 25 November 2026. The current source hashes for Chapters I–VIII still match the recorded mirrors. Chapter IX has since changed to blob `81d001d7eaa1b5ffeda5241cb6977690409cef97`; its Paper mirror is marked refresh-required and is not claimed to match the current source. Chapters X–XIII have no verified Paper mirrors. GitHub remains canonical; any later transfer must be read back before being marked complete.
 
 | Chapter | Dropbox Paper mirror | Paper revision | GitHub source blob |
 | --- | --- | ---: | --- |
@@ -57,7 +64,7 @@ The nine original chapter mirrors were read back after synchronization; their Ma
 | VI — The Game Between the Houses | [Open in Dropbox](https://www.dropbox.com/scl/fi/eakqhvj3umson5vqvbiz2/Book-II-Chapter-VI_-The-Game-Between-the-Houses-1.paper?rlkey=ys3jabjo22qumf94pc8hkldc5&dl=0) | 4 | `1138ae9971a6ef33e86c3ded804d53c37ad7e098` |
 | VII — The Contest That Never Ends | [Open in Dropbox](https://www.dropbox.com/scl/fi/hcjkee5qazq4fghe1b5nj/Book-II-Chapter-VII_-The-Contest-That-Never-Ends.paper?rlkey=ndsz2zhqjx8jidfd157ksvfut&dl=0) | 7 | `65aa8168b060286d6e7744c5fce23844b3636089` |
 | VIII — A Day in the Open Pavilion | [Open in Dropbox](https://www.dropbox.com/scl/fi/01ob51oqn637f1kekwqu4/Book-II-Chapter-VIII_-A-Day-in-the-Open-Pavilion.paper?dl=0) | 7 | `ab49d81b33ea2284eafb887fdb2317c3d1b01a87` |
-| IX — The Narrow Turn | [Open in Dropbox](https://www.dropbox.com/scl/fi/l0mu87ykjjvzt7eq2h5ck/Book-II-Chapter-IX_-The-Narrow-Turn.paper?dl=0) | 5 | `8f59c7e2970fb99a4665affa02b9292fc38632af` |
+| IX — The Narrow Turn | [Open in Dropbox](https://www.dropbox.com/scl/fi/l0mu87ykjjvzt7eq2h5ck/Book-II-Chapter-IX_-The-Narrow-Turn.paper?dl=0) | 5 | `8f59c7e2970fb99a4665affa02b9292fc38632af` — historical mirror source; current GitHub blob `81d001d7eaa1b5ffeda5241cb6977690409cef97` requires refresh |
 
 GitHub remains the canonical source; Dropbox Paper is the production and reading surface. Refresh and verify a mirror after every subsequent source edit. For Chapter VI, the suffixed `(1)` Paper file linked above is the canonical mirror because its revision 2 body matches GitHub; the unsuffixed variant is stale and is retained as an alternate, not deleted.
 
@@ -78,12 +85,12 @@ GitHub remains the canonical source; Dropbox Paper is the production and reading
 
 Each chapter must be revised in place, read back, continuity checked, and recorded with a new source hash and narrative word count. The ending must resolve or deliberately carry the major threads. The complete book must then pass the publishing-standard copyedit, contents/index check, and final source verification.
 
-Book II is not complete merely because Chapter IX has been drafted or because the atlas is detailed. Chapter I now has a first expansion pass, but that is not a final whole-book review. It is complete when the book has an earned ending and the entire manuscript has been revised and verified.
+Kirk Expedition is not complete merely because Chapter IX has been drafted or because the atlas is detailed. Chapter I now has a first expansion pass, but that is not a final whole-book review. It is complete when the book has an earned ending and the entire manuscript has been revised and verified.
 
 ## Next operation
 
-The [Book II Chronology and Open Threads](BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md) now records the relative sequence, geography, relationships, Evermeasure development, and unresolved consequences through Chapter XIII. Chapters X–XIII are present, but none has been incorporated into the measured census baseline. Count and review all four before claiming a current whole-book word count. Chapter XIII adds a repeatable local compass deviation at the western shelf; its cause remains unidentified, and the stone has not been disturbed. The first body-level line-edit pass is complete across Chapters I–IX. The ending-compression passes removed 1,518 words across the book. The in-chapter pass across Chapters V–VIII removed 627 words: 225 from Chapter V, 170 from Chapter VI, 155 from Chapter VII, and 77 from Chapter VIII. A further pass across Chapters I, II, IV, and IX removed 451 words: 107, 101, 167, and 76 respectively. A further 19-word correction in Chapter VII removes a premature reference to a later event, bringing the combined reduction to 2,615 words. The focused in-chapter compression pass is now complete across Chapters I–IX. The next operation is the whole-book continuity sweep, followed by final copyedit and source verification. Do not treat this register as closed. Chapters X–XIII must be counted, continuity-reviewed, and reconciled with the chronology, atlas, and character records. The new two-compass observation must be checked against the western route map and the Measure House maintenance record before any physical explanation is accepted. The current user-directed writing focus is Book III; this register remains the separate Book II continuity and completion record.
+The [Kirk Expedition Chronology and Open Threads](BOOK_II_CHRONOLOGY_AND_OPEN_THREADS.md) now records the relative sequence, geography, relationships, Evermeasure development, and unresolved consequences through Chapter XIII. Chapters X–XIII are now included in the measured census baseline at 4,333 combined narrative words. Their editorial review remains open. Chapter XIII adds a repeatable local compass deviation at the western shelf; its cause remains unidentified, and the stone has not been disturbed. The earlier focused body-level line-edit/compression pass is complete across Chapters I–IX. The ending-compression passes removed 1,518 words across the book. The in-chapter pass across Chapters V–VIII removed 627 words: 225 from Chapter V, 170 from Chapter VI, 155 from Chapter VII, and 77 from Chapter VIII. A further pass across Chapters I, II, IV, and IX removed 451 words: 107, 101, 167, and 76 respectively. A further 19-word correction in Chapter VII removes a premature reference to a later event, bringing the combined reduction to 2,615 words. The focused in-chapter compression pass is now complete across Chapters I–IX. The next operation is the whole-book continuity sweep, followed by final copyedit and source verification. Do not treat this register as closed. Chapters X–XIII must be expanded where needed, continuity-reviewed, and reconciled with the chronology, atlas, and character records. The new two-compass observation must be checked against the western route map and the Measure House maintenance record before any physical explanation is accepted. The current user direction is broad expansion across active strands; this register remains the separate Kirk Expedition continuity and completion record.
 
 ## Motif held for scene development
 
-The user supplied the following line on 24 November 2026: “the adults had said that video games would ruin our behavior. so we took them up on that offer. and our behavior was ruined all the way. and then? It started to get better.” Preserve it verbatim as a thematic source. Its possible Book II connection is the movement from excessive competition through consequences and self-correction to a better culture of play. It is not assigned to a character or treated as literal in-world video-game history. See the Play, Excess, and Recovery section in the Evermeasure doctrine.
+The user supplied the following line on 24 November 2026: “the adults had said that video games would ruin our behavior. so we took them up on that offer. and our behavior was ruined all the way. and then? It started to get better.” Preserve it verbatim as a thematic source. Its possible Kirk Expedition connection is the movement from excessive competition through consequences and self-correction to a better culture of play. It is not assigned to a character or treated as literal in-world video-game history. See the Play, Excess, and Recovery section in the Evermeasure doctrine.

@@ -1,0 +1,36 @@
+{
+  "id": "activity-world-pulse-000420",
+  "created_at": "2026-12-01T12:22:17.046258+00:00",
+  "source": "tractus-world-engine",
+  "kind": "activity-event",
+  "title": "LUKE // BWOMPH",
+  "content": "SETH: Luke stands in familiar bar-gym light, mirrors clouded at their edges and chalk pressed into the rubber floor. His shoulders fill more of the tank top, while his face remains his own.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+  "lineage": {
+    "event_id": "world-pulse-000420",
+    "event": {
+      "id": "world-pulse-000420",
+      "pulse": 420,
+      "time": "2026-12-01T12:22:17.046258+00:00",
+      "actor": "LUKE",
+      "world": "LUKE // BWOMPH",
+      "region_id": "luke-bwomph",
+      "previous_region_id": "luke-bwomph",
+      "phase": "ATMOSPHERE",
+      "source": "creative/luke-bwomph.json",
+      "desire_state": "attention",
+      "action": "SETH: Luke stands in familiar bar-gym light, mirrors clouded at their edges and chalk pressed into the rubber floor. His shoulders fill more of the tank top, while his face remains his own.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "narrative_rule": "approach extends geography",
+      "relation": null,
+      "next_region": null,
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-01T12:22:17.046258+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
+    }
+  },
+  "canon": "unclassified",
+  "dreamable": true,
+  "next_action": "continue from this event's changed world state"
+}

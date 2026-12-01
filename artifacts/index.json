@@ -25031,6 +25031,96 @@
       "canon": "unclassified",
       "dreamable": true,
       "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "activity-world-pulse-000420",
+      "created_at": "2026-12-01T12:22:17.046258+00:00",
+      "source": "tractus-world-engine",
+      "kind": "activity-event",
+      "title": "LUKE // BWOMPH",
+      "content": "SETH: Luke stands in familiar bar-gym light, mirrors clouded at their edges and chalk pressed into the rubber floor. His shoulders fill more of the tank top, while his face remains his own.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "lineage": {
+        "event_id": "world-pulse-000420",
+        "event": {
+          "id": "world-pulse-000420",
+          "pulse": 420,
+          "time": "2026-12-01T12:22:17.046258+00:00",
+          "actor": "LUKE",
+          "world": "LUKE // BWOMPH",
+          "region_id": "luke-bwomph",
+          "previous_region_id": "luke-bwomph",
+          "phase": "ATMOSPHERE",
+          "source": "creative/luke-bwomph.json",
+          "desire_state": "attention",
+          "action": "SETH: Luke stands in familiar bar-gym light, mirrors clouded at their edges and chalk pressed into the rubber floor. His shoulders fill more of the tank top, while his face remains his own.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+          "narrative_rule": "approach extends geography",
+          "relation": null,
+          "next_region": null,
+          "pressure": 1.0,
+          "memory": 1.0,
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-01T12:22:17.046258+00:00",
+          "inscription": "same-event",
+          "inscription_source": "tractus-world-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "world-production-000420",
+      "created_at": "2026-12-01T12:22:17.046258+00:00",
+      "source": "GEEHUB autonomous world engine",
+      "kind": "world-production",
+      "title": "ATMOSPHERE / LUKE // BWOMPH / creative/luke-bwomph.json",
+      "content": "SETH: Luke stands in familiar bar-gym light, mirrors clouded at their edges and chalk pressed into the rubber floor. His shoulders fill more of the tank top, while his face remains his own.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "production_note": "The world resolved its atmosphere rule and retained the earlier state.",
+      "lineage": {
+        "pulse": 420,
+        "actor": "LUKE",
+        "world": "LUKE // BWOMPH",
+        "region_id": "luke-bwomph",
+        "source": "creative/luke-bwomph.json",
+        "phase": "ATMOSPHERE",
+        "relation": null
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue the retained world state"
+    },
+    {
+      "id": "activity-northgate-campus-00251",
+      "created_at": "2026-12-01T12:22:17.185393+00:00",
+      "source": "northgate-campus-engine",
+      "kind": "activity-event",
+      "title": "THE LATE READING ROOM",
+      "content": "The oak reading hall settles into its evening rhythm. A student edits a short film in the lower media suite while two others compare notes at a green-shaded lamp. Someone finds a reference that had eluded the group all week and quietly sends the page number around.",
+      "lineage": {
+        "event_id": "northgate-campus-00251",
+        "event": {
+          "id": "northgate-campus-00251",
+          "cycle": 251,
+          "world_pulse": 420,
+          "at": "2026-12-01T12:22:17.185393+00:00",
+          "region": "northgate-library",
+          "title": "THE LATE READING ROOM",
+          "kind": "research",
+          "participants": [
+            "Marek Ionescu",
+            "Elliot Ward",
+            "Noah Bell"
+          ],
+          "description": "The oak reading hall settles into its evening rhythm. A student edits a short film in the lower media suite while two others compare notes at a green-shaded lamp. Someone finds a reference that had eluded the group all week and quietly sends the page number around.",
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-01T12:22:17.185393+00:00",
+          "inscription": "same-event",
+          "inscription_source": "northgate-campus-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
     }
   ]
 }

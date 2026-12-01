@@ -5,13 +5,13 @@
 **Progress register:** [BOOK_I_EXPANSION_REGISTER.json](BOOK_I_EXPANSION_REGISTER.json).  
 **Length authority:** [PUBLISHING_STANDARD.md](PUBLISHING_STANDARD.md).
 
-## User-directed production priority — 24 November 2026
+## User-directed series and production status — 1 December 2026
 
-The active production order is **finish Book II first, then Book III**. This instruction takes precedence over the earlier default to continue books in rotation. The current Book II is the Kirk Expedition sequence in `novel/chapters/`; its latest numbered chapter is VIII. The dedicated [Book II Completion Register](BOOK_II_COMPLETION_REGISTER.md) tracks the current census and open work, and [Production Priority — Book II, then Book III](PRODUCTION_PRIORITY.md) governs the production order.
+The numbered series is: Book I, *The Road of Seven Wells*; Book II, *The Golden Lion and the Seven Great Houses*; Book III, *The Many Open Ends*; Book IV, *The Art of Being Unforgivable* (working title).
 
-While Book II remains incomplete, do not begin parallel Book III narrative drafting or broad expansion of another manuscript. Continue to consult the wider corpus for continuity, preserve directly relevant discoveries, and perform required cross-book influence checks. The sequence of full editorial production remains Book II followed by Book III.
+The Kirk Expedition is a separate, unnumbered narrative. Its chapter and support files retain the historical `BOOK_II_*` filename prefix for provenance and link stability only. That prefix must not be used to call the expedition Book II. See [Production Priority](PRODUCTION_PRIORITY.md), [Kirk Expedition Completion Register](BOOK_II_COMPLETION_REGISTER.md), and [Novel Manifest](MANIFEST.md).
 
-The current repository and Dropbox search did not locate a canonical manuscript explicitly labelled Book III. The three named works in `THREE_BOOKS_IN_MOTION.md` and the separate Expansion Atlas Volume III are not silently interchangeable with the user's Book III. After Book II reaches its completion gate, identify the intended Book III source, then create its own census, continuity map, and progress register before beginning its full revision.
+**Latest broad direction:** continue expanding the active work across the corpus. Do not treat the completion of one narrative as a prerequisite to all work on another unless the user explicitly sets that order. Each manuscript advances from its own actual endpoint, with its own census, continuity, relationships, geography, and revision history.
 
 ## Meaning of “update the story”
 
@@ -115,7 +115,7 @@ For each new chapter, create an influence record and perform these passes:
 7. **Indexes and mirrors:** update the relevant book map, character and relationship records, chapter register, repository atlas, and Dropbox counterpart. Keep GitHub and Dropbox paths linked so the same chapter is not mistaken for two independent canon sources.
 8. **Verification:** fetch every changed source again. Record resulting revision identifiers, changed files, unresolved conflicts, and the next uncompleted action. Never label a whole-book sweep complete when only its index or continuity notes have changed.
 
-The influence radius is global; the edit radius is evidence-led. A new chapter must be considered against every book, but only genuinely affected manuscripts should be changed. The three principal books retain their distinct histories, clocks, settings, and points of view. The same rule applies to spinoffs and numbered Book II sequences.
+The influence radius is global; the edit radius is evidence-led. A new chapter must be considered against every book, but only genuinely affected manuscripts should be changed. The three principal books retain their distinct histories, clocks, settings, and points of view. The same rule applies to independent expedition sequences and spinoffs.
 
 **Standing rule:** every new chapter changes the corpus's available understanding. It may change one book directly, several books indirectly, or none of their present scenes; the decision must be made and recorded rather than assumed.
 

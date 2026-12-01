@@ -55,3 +55,10 @@ This information may live in a design note, source comment, decision record, REA
 The final state of an autonomous run should be a useful opening, not a declaration of completion. A good run leaves a clearer next move: an experiment to perform, an artifact to make, a connection to inspect, a failed path to revisit, or a new capability that can now be pushed further.
 
 In the language of the project, downtime is another kind of visitor. It should leave a trace.
+
+
+## Self-programming is a separate capability
+
+The autonomous build loop includes improvement of GEEHUB's own software, not only narrative continuation or world-state advancement. Its programming contract is defined in [SELF_PROGRAMMING_CONTRACT.md](SELF_PROGRAMMING_CONTRACT.md). The code-writing cycle must inspect source, diagnose a testable limitation, choose a bounded allowlisted patch, run relevant checks, inscribe the attempt and result, and read the committed change back.
+
+Do not confuse the existing self-builder's offer with a completed build. Do not confuse the scheduled narrative writer with a code-maintenance agent. The narrative runner remains restricted to its approved manuscript destinations; a future programming runner must have its own task queue, path allowlist, isolated validation, failure behavior, and permission boundary. Until a real end-to-end programming run passes, the system's self-programming capability remains partial.

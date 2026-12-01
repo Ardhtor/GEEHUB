@@ -1877,6 +1877,152 @@ The tower remained silent. The water continued through the channel. Before leavi
 
 They returned by the upper road, carrying a drawing, two measurements, and an uncertainty that had become more exact.
 
+## Chapter XXXVIII — The Horde of Hot and Horny Italian Men
+
+The first of them arrived before the breakfast bell, carrying a rolled drawing under one arm and wearing the expression of a man who had been told there would be work, food, and interesting company and intended to claim all three.
+
+His name was Enzo. He was broad through the shoulders, dark-haired, and quiet until he had something worth saying. Behind him came Matteo, who seemed to regard silence as an invitation to improve the atmosphere; Paolo, whose smile arrived before the rest of him; Luca, leaner than the others but built with the practical strength of a man accustomed to boats and heavy lines; and two cousins, Raffaele and Bruno, who had travelled with them from the southern road.
+
+They were not a delegation. They had no banner, no formal speech, and no wish to be mistaken for one. They were a working party from the Italian quarter, invited to help prepare the lower-gate platform once the bank had been surveyed. The invitation had specified that no timber was to be moved and no structure fixed to the old wall. They had read the conditions. Matteo had even repeated them aloud, in a tone that made it sound as though the conditions were a personal challenge.
+
+“We have come to build nothing,” he told the gatekeeper. “It is a very unusual way to begin a building job.”
+
+“You have come to measure and prepare,” Kareth replied.
+
+“Then we shall measure beautifully.”
+
+“You will measure accurately.”
+
+Matteo looked at Enzo. “He has already taken against me.”
+
+“He has met you,” Enzo said. “That is different.”
+
+Paolo laughed. Raffaele set down the tool chest, and Bruno began unloading the timber lengths they had brought for temporary supports. They laid everything in the designated yard, counted the pieces, checked the labels, and waited for Kareth to show them where the materials could be kept. Their good humour did not make them careless. They had travelled too far to spoil the welcome by pretending that an invitation was permission to do whatever they pleased.
+
+The Golden Lion watched from the western arcade. His great head turned as each man entered the yard. He had seen work parties arrive in solemn order and in noisy confusion, but rarely one that managed both at once. The Italians greeted him with a mixture of admiration and familiarity, as though they had been discussing him for days and had now discovered that the real figure was even more impressive than the stories.
+
+Matteo bowed with exaggerated care. “Your Majesty.”
+
+The Lion lowered his head. “You may call me the Lion.”
+
+“Then I shall try not to make a fool of myself in front of you.”
+
+“That would deprive the rest of us of a great deal of entertainment.”
+
+Matteo looked delighted. “He has a sense of humour. Enzo, you neglected to mention this.”
+
+“I was waiting to see whether you would notice.”
+
+The Lion's eyes moved over the men, taking in their tools and travel-worn clothes. “You have come a long way.”
+
+“Not so far that we cannot come back,” Luca said.
+
+“Good. The road is better when people use it.”
+
+The greeting ended without ceremony. The Lion did not ask them to admire the court, and they did not make him stand there while they found more elaborate compliments. He returned to the shade of the arcade as Kareth led the party toward the lower gate.
+
+The bank was cool in the morning. The water moved through the channel with a low, steady sound, and the old timber remained visible only at the angle from which the previous inspection had been made. Enzo unrolled his drawing on a flat stone. Kareth set the inspection slate beside it and explained the limits again: the proposed platform could be measured and its independent supports considered, but no one was to touch the old wall, the bank, or the timber wedge. The mason would make the final assessment after the next inspection.
+
+Matteo listened with his hands on his hips. “So we are here to make a platform that does not yet exist, for a place we are not allowed to touch, beside a piece of wood nobody can identify.”
+
+“That is correct,” said Kareth.
+
+Matteo turned to the others. “I have worked for less welcoming men.”
+
+“You have worked for men who sent you home,” Enzo said.
+
+“Only because they could not afford me.”
+
+Paolo crouched to examine the marked ground. He was still smiling, but his attention had settled on the drawing. “If the supports stand here, the walking surface can stay clear of the inspection line.”
+
+“Show me,” Enzo said.
+
+Paolo took a length of cord and laid it along the proposed edge. Raffaele checked the distance from the upper path. Bruno measured the space required for the temporary staging. Luca walked the route a worker would take carrying a tool chest and pointed out a turn where the load would catch against the bank if the approach were too narrow.
+
+The work became quieter. They tested the proposed dimensions against the ground, marked the points with removable pegs, and wrote down the measurements. Enzo asked each man to repeat his reading before it went on the slate. Nobody objected. The Italians liked to tease one another, but they had no interest in being remembered for a careless figure.
+
+Matteo stayed beside Enzo, close enough that their shoulders touched whenever they leaned over the drawing. He had a habit of looking at Enzo just after making a joke, as though the joke had been intended for him alone. Enzo had noticed it on the road. He had noticed it again at breakfast. He was not certain whether Matteo meant to be discreet or had simply never considered discretion a necessary virtue.
+
+“You are staring,” Matteo said.
+
+“I am checking the line.”
+
+“The line is on the ground.”
+
+“I know where it is.”
+
+“Then you have found something more interesting.”
+
+Enzo kept his pencil on the drawing. “I have found that you talk more when you are tired.”
+
+“I talk more when I am happy.”
+
+“That is worse.”
+
+Matteo smiled. “You are welcome.”
+
+By midday, the proposed platform had a clear outline, a list of possible support positions, and a separate note identifying the places where the bank still required examination. The men had not fixed a single piece of timber. Kareth inspected the marks with Enzo and asked the mason to review the measurements before any material was cut. The Italian party accepted the delay without complaint, though Matteo announced that he would be filing a formal grievance against the concept of waiting.
+
+The Lion joined them on the upper path. He looked down at the marked ground and then at the drawing.
+
+“You have made the shape clear,” he said.
+
+“We have made a proposal,” Enzo replied. “The bank still has to be checked.”
+
+“Then the proposal has done its work.”
+
+Matteo glanced at the Lion. “You see? This is a good court. A man can spend half a day measuring a thing he is forbidden to build and still be praised.”
+
+“You have not been praised,” Enzo said.
+
+“I was speaking of the Lion.”
+
+The Lion laughed. “You may have your lunch before you begin your grievance.”
+
+The dining room was already busy when they returned. The Italian party brought its own noise into the room, but not its own little kingdom. They made space for the court workers, asked names, passed dishes, and learned who had been involved in the earlier inspections. Paolo discovered that the cook needed another pair of hands and offered his services with such confidence that the cook gave him a basket of vegetables and told him to begin by washing them properly.
+
+“I have been assigned,” Paolo announced, “a position of great responsibility.”
+
+“You have been given a basket,” Luca said.
+
+“A beginning is a beginning.”
+
+Raffaele and Bruno found seats beside two of the masons. Their conversation moved from the platform to the road, then to the tools used in the different houses. Luca was asked about his boat. He described the work without embellishment, explaining how a fouled line had pulled the rudder out of position and how the crew had brought the vessel home. Matteo interrupted twice to improve the story. Luca corrected him twice. By the third attempt, the table had become more interested in the argument than in the boat.
+
+The Lion listened from his place near the open doors. He liked the way a group became itself around a table. The Italians admired him openly, and he enjoyed their admiration, but they did not spend the meal speaking about him. They had opinions about the food, the road, the tools, the weather, and one another. Their attention moved freely. It made the room feel occupied rather than arranged.
+
+After lunch, Enzo returned to the drawing with the mason. They found that one of the proposed support points sat too close to the shallow runnel in the bank. It would have been easy to shift the mark and call the matter settled, but the mason wanted to know whether the runnel was active and whether its route changed after rain. The support position was removed from the proposal and entered as unresolved.
+
+Matteo watched Enzo make the correction.
+
+“You could have left the mark,” he said quietly. “No one would have noticed.”
+
+“You noticed.”
+
+“I notice you.”
+
+Enzo looked at him. Matteo's expression had lost its performance. For a moment he seemed almost uncertain what to do with his own honesty.
+
+“I know,” Enzo said.
+
+Matteo nodded and turned back toward the others. He did not press the matter. Enzo was grateful for that, though he was not sure whether gratitude was the only thing he felt.
+
+By late afternoon, the tools had been counted and returned to the yard. The temporary pegs were removed from the bank, leaving the ground as it had been. The drawing remained with the Master, marked with the proposed dimensions, the excluded support point, and the inspections still required. The platform was not approved. The old timber had not been touched.
+
+The Italians had done useful work, and they had made the court considerably louder.
+
+At supper, Paolo arrived carrying a tray of bread. The cook had decided he could be trusted with a task that did not involve a knife. Luca was telling Raffaele about the boat again, this time with Matteo forbidden to interrupt. Bruno had found a local carpenter who wanted to compare tool designs. Enzo sat beside Matteo, close enough that neither needed to pretend the choice was accidental.
+
+The Master entered the day's measurements in the road book. Kareth checked the wording, and the mason confirmed the remaining inspection points. The Italian party's contribution was recorded beside the work, not as a completed platform but as a measured proposal awaiting review.
+
+The Lion looked around the table. The men were still talking over one another. Matteo had begun another story. Paolo was laughing before the punchline. Luca was threatening to tell the boat story properly, which everyone understood to mean that he would tell it again.
+
+The Lion settled more comfortably beside the table.
+
+The court had gained no platform that day. It had gained six workers, several new friendships, a drawing that could be trusted, and a reason for the kitchen to prepare more bread tomorrow.
+
+He considered this a sound beginning.
+
 ## Chapter XXXIX — The Lower Seam
 
 Enzo woke before the bell because the room was unfamiliar and because Matteo had spent half the night talking.

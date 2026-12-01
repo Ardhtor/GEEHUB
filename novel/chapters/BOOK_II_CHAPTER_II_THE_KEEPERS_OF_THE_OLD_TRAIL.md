@@ -1,4 +1,4 @@
-# Book II — Chapter II: The Keepers of the Old Trail
+# The Kirk Expedition — Chapter II: The Keepers of the Old Trail
 
 The second expedition left the First Shelter after the morning measurements had been entered twice.
 
@@ -235,7 +235,7 @@ The next morning, the men would return to the First Shelter with a copy of the o
 
 ## Continuity record
 
-- **Book:** II — the Kirk expedition.
+- **Work:** The Kirk Expedition.
 - **New location:** The Measure House, an established settlement on the old trail.
 - **New characters:** Oren, Vale, and Senn; adult members of the earlier expedition.
 - **Population:** Twenty-three residents at the time of the visit, with additional members travelling on the routes.

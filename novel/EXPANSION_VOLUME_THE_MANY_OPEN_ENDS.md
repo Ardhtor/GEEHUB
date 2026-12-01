@@ -3455,3 +3455,82 @@ When Tyler returned, he found a place at the table. Andrew passed him the butter
 God Daddy listened, smiling again.
 
 The room had relaxed. His authority had not.
+
+
+## LX. The First Crossing
+
+The bridge reopened the following morning. The keeper had replaced the closure notice with the inspection record and left the signed repair sheet in its case. God Daddy arrived before the first cart. He read the sheet, checked the fastenings himself, and asked the keeper to walk the length of the bridge with him.
+
+“You've already inspected it,” the keeper said.
+
+“I know. Walk with Me anyway.”
+
+They crossed slowly. At the repaired section, God Daddy stopped and looked beneath the rail. The new brace sat flush against the old timber. There was no visible shift under their weight.
+
+On the far side, a woman was waiting with a handcart loaded with folded linens. She had taken the long route during the closure and had arrived late at the residence beyond the stream. She did not look pleased to see the bridge open.
+
+“You could have told us how long,” she said.
+
+God Daddy turned toward her. “We could not tell you what we did not know.”
+
+“You could have told us when you would decide.”
+
+“That is fair.” He looked to the keeper. “The next closure notice will include the time of the next review, even if the reopening time is unknown.”
+
+The woman adjusted the cart handle. “And someone should have checked the lower path. It was mud all the way down.”
+
+God Daddy looked at Andrew. “Was that assigned?”
+
+“No. We checked the bridge approaches, not the alternate path.”
+
+“Then it was missed. Put it on today's work list. Not as a complaint against the keeper. As work we failed to include.”
+
+The woman nodded, not quite satisfied. “I still lost half a morning.”
+
+“I know.”
+
+He did not tell her the closure had been necessary. She knew that already. He asked whether the residence had received the linens, and she said they had, though the kitchen had been waiting. He told her the next cart would be given priority on the crossing if the lower path remained poor. She said she would rather have a usable path than special treatment.
+
+“Then that is what we will arrange.”
+
+The keeper wrote the request down. God Daddy read the wording before it was entered: lower approach inspection, drainage and surface condition, report back before the next heavy delivery. He changed nothing.
+
+When the woman crossed, the cart wheels made a brief sound against the repaired boards. Everyone watched until she reached the other side. Then the keeper looked at God Daddy.
+
+“You could have reopened it yesterday.”
+
+“No.”
+
+“You knew the repair was sound.”
+
+“I knew the inspection had passed. I did not know the notice had been replaced, the route checked, or the keeper ready to receive traffic.”
+
+The keeper accepted that. “And now?”
+
+“Now it is open. If something changes, you close it and call Me. You do not wait for permission to prevent an accident.”
+
+Andrew wrote that into the operating record. It was not a retreat from the ruling. It was the authority being made usable by the people who had to act under it.
+
+At the house, Tyler asked whether the bridge had survived its first crossing.
+
+“It has,” said God Daddy.
+
+“And the ruler?”
+
+God Daddy gave him a look.
+
+“Also intact,” Tyler said. “I was checking.”
+
+“You were testing.”
+
+“That's how I check.”
+
+God Daddy took the report from Andrew and placed it beside the morning's work list. The bridge was open, the missed path inspection had an owner, and the woman with the linens had been heard without being asked to praise the decision. He considered the record complete for the day.
+
+Then he noticed that Tyler had written *first crossing* at the top of the page in letters too large for the space.
+
+“Who authorised that heading?”
+
+“No one,” Tyler said. “It seemed important.”
+
+“It is. The lettering is not.”

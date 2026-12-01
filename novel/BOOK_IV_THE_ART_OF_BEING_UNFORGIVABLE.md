@@ -5047,3 +5047,188 @@ The men fell into step beside him, not quite a procession, not quite an accident
 Joseph watched them go, then looked down at the papers in his hands.
 
 For once, he had been given work that mattered and no authority to turn it into a throne.
+
+## XXXIV. The Honeymoon
+
+The trouble began with a chair.
+
+Not a broken chair. Not a chair that had been ordered incorrectly, delivered upside down, or found to have been designed by somebody who had never sat in one. It was simply a chair that God Daddy had dragged into the middle of the room because Kirk was standing with one hand pressed against his lower back and insisting that he was perfectly fine.
+
+“Sit down.”
+
+“I am standing.”
+
+“I can see that. It's the problem.”
+
+“I've been standing all morning.”
+
+“And now you've been standing all morning and complaining about your back. Sit.”
+
+Kirk looked around for support. There was none. Andrew was already grinning. Tyler made a low, appreciative noise that sounded suspiciously like a laugh. Joseph, who had been nursing his own shoulder for the better part of an hour, suddenly found the ceiling fascinating.
+
+God Daddy pointed at the chair again.
+
+Kirk sat.
+
+“Ten points,” God Daddy announced. “For the first man in this room to recognise a chair's intended purpose.”
+
+“I'm not playing your game.”
+
+“You're playing it sitting down.”
+
+The room laughed, and the laugh loosened something. The men had been carrying their complaints for weeks: pain that had become ordinary, soreness they had learned to conceal, injuries they had dismissed because somebody else was bigger, stronger, louder, or apparently more deserving of attention. They had made a sport of enduring things. A man could barely turn his neck and still be expected to move a bench, settle an argument, and make a joke about it.
+
+God Daddy looked around.
+
+“Right. New rule. Nobody gets to impress me by suffering in silence.”
+
+“That eliminates half the room,” Tyler said.
+
+“Then half the room can start developing a personality.”
+
+Andrew snorted.
+
+God Daddy pulled another chair over and sat opposite Kirk. He did not make a ceremony of it. He asked where the pain was, when it had started, what made it worse, and whether Kirk had actually told anyone. Kirk answered the first three questions and tried to evade the fourth.
+
+“That's a no,” God Daddy said.
+
+“That's a complicated no.”
+
+“It's a no wearing a little hat.”
+
+Joseph laughed into his hand. Kirk gave him a look.
+
+“You're next,” God Daddy said to Joseph.
+
+“My shoulder is fine.”
+
+“Marvelous. It can explain that to the physiotherapist.”
+
+That stopped him.
+
+The room changed. Not dramatically. Nobody gasped. Nobody stood to deliver a speech about the importance of vulnerability. Andrew simply moved a bag off the neighbouring chair. Tyler fetched water. Someone found a cushion. Kirk, having been ordered to sit, began ordering other people to sit as well.
+
+Within twenty minutes, the great assembly of formidable men had become an astonishingly inefficient recovery ward.
+
+One man was lying on his side with a cushion between his knees. Another had surrendered his place on the sofa to somebody whose hip was bothering him. Two men were arguing about whether a warm compress was better than an ice pack, neither of them possessing the qualifications to settle the question. Joseph was attempting to look dignified while Andrew inspected the way he was holding his arm.
+
+“Stop looking at me.”
+
+“Stop holding it like that.”
+
+“Like what?”
+
+“Like you're trying to carry the whole building with one shoulder.”
+
+Joseph scowled. Andrew adjusted the cushion behind him anyway.
+
+God Daddy watched the room with an expression that was almost severe.
+
+“Care is not a competition,” he said. “You don't get more of it by being the most injured, and you don't lose it by being the least injured. Nobody here has to make a case for being treated like a person.”
+
+There was a pause.
+
+Then Kirk said, “Does that include him?”
+
+He pointed at Joseph.
+
+“Especially him.”
+
+“Terrible precedent,” Joseph muttered.
+
+“Ten points,” God Daddy said. “For asking the question you already knew the answer to.”
+
+By late afternoon, the men had begun to behave as though somebody had quietly declared a holiday. They brought food into the room. They made room for one another without being asked. The usual arguments continued, but their edges had changed. A man who got up to fetch something returned with two drinks. Someone complained about the temperature and found three people adjusting blankets. Tyler, who had spent years treating assistance as an insult, accepted a hand getting up from the sofa and then pretended he had merely been testing the other man's grip.
+
+“Very convincing,” Andrew said.
+
+“Shut up.”
+
+“Of course.”
+
+God Daddy was not exempt. His shoulders had attracted their usual attention, particularly when he reached across the table for a glass.
+
+“Careful,” one of the men said. “Those things have their own postcode.”
+
+God Daddy glanced down at himself.
+
+“They're doing very well, thank you.”
+
+“Are they sore?”
+
+“Not especially.”
+
+“Then perhaps you should sit down too.”
+
+The room went quiet in anticipation.
+
+God Daddy looked at the man. Then at the chair. Then back at the man.
+
+“You're getting bold.”
+
+“You said nobody has to earn care.”
+
+A slow smile appeared on God Daddy's face.
+
+“That's a very good point.”
+
+He sat.
+
+The response was immediate and entirely disproportionate. Somebody applauded. Kirk laughed so hard that he had to stop and hold his back. Joseph leaned against Andrew, laughing, and for once neither man pretended it had happened accidentally.
+
+“Look at us,” Tyler said. “A room full of giants, defeated by furniture.”
+
+“Not defeated,” God Daddy corrected. “Recovering.”
+
+He reached for the blanket that had fallen from the sofa and tossed it toward Kirk. Kirk caught it against his chest.
+
+“Thank you.”
+
+“Don't get sentimental. It's a blanket.”
+
+“It's a very nice blanket.”
+
+“Ten points deducted for excessive attachment to household textiles.”
+
+The evening settled around them. There were sore muscles, tired joints, old grievances, and a great deal of food. Nobody was required to turn the gathering into a lesson. The men were allowed to be ridiculous. They were allowed to flirt, to complain, to lean against each other, to ask for another pillow, to admit that something hurt. They could be enormous and vain and difficult and still need somebody to pull a blanket over their legs.
+
+At one point Joseph looked across the room at God Daddy.
+
+“You've taken over the whole place.”
+
+God Daddy was listening to three men argue about dinner while simultaneously keeping an eye on Kirk, who had begun to look uncomfortable again.
+
+“I've taken responsibility for it,” he replied.
+
+“That's what I said.”
+
+“No. It isn't.”
+
+Joseph considered this, then smiled.
+
+The room had become soft around him. Not weak. Not subdued. The men were still themselves: loud, proud, competitive, occasionally unbearable. But they had stopped treating tenderness as something that had to be smuggled into the room under cover of a joke.
+
+God Daddy finally looked at them all.
+
+“Tomorrow, we deal with the complaints, the repairs, and the things that still need fixing. Tonight, you eat, you rest, and you let somebody look after you.”
+
+“And what do you do?” Andrew asked.
+
+God Daddy settled back into his chair, his expression composed.
+
+“Apparently, I run a honeymoon resort.”
+
+Kirk raised his glass.
+
+“To the honeymoon resort.”
+
+“To the chairs,” Tyler added.
+
+“To the shoulders,” somebody called.
+
+God Daddy lifted his glass last.
+
+“To all of you. And to the extraordinary discovery that being looked after does not make a man any smaller.”
+
+Nobody argued with that. Not even Joseph.
+

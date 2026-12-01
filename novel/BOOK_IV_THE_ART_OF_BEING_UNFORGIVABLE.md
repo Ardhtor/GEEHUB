@@ -4057,3 +4057,232 @@ The Cave carried on around them. It was too warm, too loud, too crowded, and ful
 
 And tomorrow, someone would move the rack again.
 
+
+
+## Chapter XXX — The Art of Knowing Where to Be
+
+The Cave had a way of making every entrance look like a decision.
+
+A man could come through the main doors and announce himself without speaking. He could take the centre of the room, claim a bench, stop beside the mirror, or stand in the narrow strip between the racks and wait for somebody to move. At their size, even an ordinary change of position had consequences. Two men passing each other could turn a corridor into a negotiation. A man standing behind another could be offering company, watching for weakness, or simply refusing to give up the better view.
+
+Joseph understood all of this. He had made a study of it. He knew where the strongest men stood, who yielded space, who demanded it, who pretended not to notice a challenge. He could read a room before most people had finished entering it.
+
+What he was less good at was knowing where he ought to stand.
+
+Kirk was already at the far end of the gym when Joseph arrived. He was talking to a new member, a huge, broad-backed man called Rafe, whose first week had consisted largely of offending people and then looking surprised when they objected. Rafe had taken the platform without asking, used another man's belt, and told the staff that the equipment layout was stupid.
+
+Kirk had apparently decided to deal with him.
+
+Joseph stopped near the water station. He could hear every word.
+
+“You don't get to take whatever you want,” Kirk said.
+
+Rafe shrugged. “I put it back.”
+
+“After I asked.”
+
+“What's the difference?”
+
+“The difference is that you were asked.”
+
+Rafe gave a dismissive grunt. He was big enough to make the exchange interesting, though not big enough to make Kirk cautious. Kirk's arms hung loose at his sides. His shoulders were high and thick, his chest broad, his expression almost bored.
+
+Joseph could have stepped in. He could have ended it with a sentence, made Rafe answer to the management, or turned the dispute into a formal complaint. He could also have stayed where he was and let Kirk handle a conversation that belonged to him.
+
+He stayed.
+
+Rafe moved closer. “You think you run this place?”
+
+“No,” Kirk said. “I think you know how to behave and are choosing not to.”
+
+“Maybe I don't like being told what to do.”
+
+“Then you're going to have a difficult time here.”
+
+Rafe shoved him.
+
+It was not a particularly hard shove. It was enough.
+
+Kirk took one step back, looked down at the hand that had struck his chest, and then looked at Rafe. The room began to quiet. A man at the cable station stopped mid-repetition. Someone put down a dumbbell. The air seemed to tighten around the two men.
+
+Joseph moved.
+
+He did not rush. He crossed the floor and stopped beside Kirk, close enough that Rafe had to look at both of them.
+
+“Don't,” Kirk said without turning his head.
+
+Joseph looked at him. “I haven't done anything.”
+
+“You're about to.”
+
+Rafe gave a short laugh. “You need your friend to help you?”
+
+Joseph's attention returned to him. “You have been told the rules. You have been given more patience than you earned. You're finished training for today.”
+
+“Who says?”
+
+“I do.”
+
+Rafe's face changed. He looked from Joseph to Kirk, calculating the distance between them and the likelihood that either would move. Joseph could see the calculation. He disliked it because he recognised it.
+
+Kirk stepped forward.
+
+Joseph put one hand against Kirk's chest. Not to restrain him; just enough to make him register the contact.
+
+“Let me,” Joseph said.
+
+Kirk's eyes cut toward him. “You don't get to own this.”
+
+“I know.”
+
+“Do you?”
+
+Joseph kept his hand there for a moment, then lowered it. “I'm standing with you. I'm not taking it from you.”
+
+Kirk looked at him, breathing hard through his nose. His jaw worked once. Then he turned back to Rafe.
+
+“Get your things,” he said. “You're leaving.”
+
+Rafe muttered something about both of them being self-important bastards.
+
+“That's possible,” Kirk said. “Get your things.”
+
+Rafe left. Nobody followed him. The room resumed its noise in uneven stages: a plate shifted, a cable rattled, somebody let out a breath that sounded suspiciously like a laugh.
+
+Kirk turned on Joseph.
+
+“You always do that.”
+
+“Do what?”
+
+“Arrive at the exact moment you think you can take over.”
+
+“I arrived when he shoved you.”
+
+“I had it handled.”
+
+“You did.”
+
+“Then why were you there?”
+
+Joseph glanced toward the door Rafe had used. “Because I wanted to be.”
+
+Kirk gave a low, disbelieving grunt. “That's your explanation?”
+
+“Yes.”
+
+“Christ. You're a difficult bastard.”
+
+“I've been told.”
+
+Kirk went back to the bench. He sat heavily, elbows on his knees, and rubbed the place where Rafe had shoved him. Joseph remained standing for a few seconds, then sat beside him. The bench dipped under their combined weight.
+
+“You didn't need to come over,” Kirk said.
+
+“I know.”
+
+“You came anyway.”
+
+“Yes.”
+
+Kirk looked at him. “You could have stayed where you were.”
+
+Joseph stared across the gym. “I could have.”
+
+The answer sat between them, more honest than either liked.
+
+Later, in the corridor, God Daddy found them arguing over the new access route to the showers. The route had been marked out with tape, but the tape ran too close to a support column. Kirk said it was obvious. Joseph said the measurements were wrong. Both were right about different things, which made the argument last longer.
+
+God Daddy listened for perhaps twenty seconds.
+
+“Move the line.”
+
+Joseph looked at him. “The drawing says—”
+
+“The drawing is wrong.”
+
+“I checked it.”
+
+“Then check it again.”
+
+Kirk made a rough, satisfied noise.
+
+God Daddy turned to him. “Don't start celebrating. You missed the obstruction on the other side.”
+
+Kirk's expression fell.
+
+“Ten points deducted,” Joseph said.
+
+“From both of you,” God Daddy replied. “You were standing there arguing while people had to squeeze past.”
+
+He took the tablet from Joseph, marked the revised route, and handed it back. “The point of measuring a space is to make it usable. Not to win an argument about whose number is prettier.”
+
+Joseph looked at the screen. “You changed the turn.”
+
+“I did.”
+
+“It's better.”
+
+“I know.”
+
+Kirk laughed. “There he is.”
+
+God Daddy gave him a look. “And you. Stop leaning on the column. It's not a person.”
+
+Kirk pushed away from it with a grunt.
+
+The corridor was busy again. Men passed in both directions, carrying towels, bags, bottles, and the accumulated evidence of a day spent taking up more room than the building could comfortably offer. Joseph stepped aside for one man, then another. Kirk remained beside him.
+
+“You're blocking the route,” Joseph said.
+
+“So are you.”
+
+Joseph moved half a step. Kirk did the same, deliberately matching him.
+
+“Childish,” Joseph said.
+
+“Accurate.”
+
+They walked on.
+
+That evening, the Cave emptied slowly. The last men showered, dressed, and left in groups. The gym lights dimmed in sections. Joseph was still in the lower room, checking the day's incident record, when Kirk returned from the changing area.
+
+“You coming?”
+
+“In a minute.”
+
+Kirk waited.
+
+Joseph finished the entry, saved it, and put the tablet away. He looked up to find Kirk still standing there, broad and impatient, one shoulder resting against the doorframe.
+
+“You could have gone,” Joseph said.
+
+“I could have.”
+
+“Why didn't you?”
+
+Kirk shrugged. “Wanted to be here.”
+
+Joseph stood. They left together, moving through the wide central passage where the walls had recently been opened and reinforced. Their shoulders nearly touched. Neither made room.
+
+At the doors, Kirk stopped and looked back into the Cave.
+
+“You know what your problem is?”
+
+“I imagine you're going to tell me.”
+
+“You think knowing where everybody stands means you know where you stand.”
+
+Joseph looked at him.
+
+Kirk pushed the door open. “Come on, then.”
+
+Joseph followed.
+
+He had spent years learning how to enter a room, how to command it, how to make other men adjust themselves around him. He was still learning the more difficult skill: to recognise when the place beside someone was not a position to be claimed, but one he had been invited to occupy.
+
+He did not say that aloud.
+
+Kirk would have made a nuisance of it.
+
+So Joseph walked beside him, and for once did not try to get ahead.

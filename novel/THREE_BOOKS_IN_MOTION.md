@@ -56,7 +56,7 @@ The user confirmed *The Many Open Ends* as numbered Book III and directed contin
 
 ## First braided revision pass — 20 November 2026
 
-The first book-wide pass has begun in all three works. It is a first pass, not a claim that every chapter has already been revised.
+The first book-wide pass is active across the manuscripts currently under review. It is a first pass, not a claim that every chapter in all four numbered books has already been revised.
 
 - *The Road of Seven Wells*: Chapter LXV now lets the Sacred Fountain, the old house, the Blue Hall, and the eyes beneath the seventh well move during the same stretch of time. The chapter was fetched again and verified at 4,897 words. Its progress entry and source fingerprint have been updated.
 - *The Golden Lion and the Seven Great Houses*: the tower's unanswered signal now unfolds beside Halven's quarry-water inspection. A runner carries the new finding back to the lower hall; the men at the tower do not know it until the message arrives. The book's former editorial movement headings have been replaced with names drawn from the places themselves.

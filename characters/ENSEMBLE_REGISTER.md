@@ -44,6 +44,11 @@ These relationships and residents must be handled with their existing privacy an
 - **Travis** — adult athlete and son of Mr. Kaufman. [Record](records/TRAVIS.md)
 - **Mr. Kaufman** — Travis's father and coach; the dual role shapes their relationship. [Record](records/MR_KAUFMAN.md)
 
+## God Daddy — Book III
+
+- **God Daddy:** the embodied ruler in *The Many Open Ends*. He is an intensely sovereign presence whose decisions carry force and responsibility; he can stop a room, issue a ruling, and expect the assigned work to proceed. His humour and shoulder vanity remain genuine parts of his character, not a reduction of his authority. The men retain their own judgement and can question him. [Character record](records/GOD_DADDY_BOOK_III.md).
+- Keep Him distinct from Big Daddy's disputed voice in Book I, the collective post-book title *The God Daddies*, and the Golden Lion of Book II unless a future scene establishes a connection.
+
 ## Other established or developing branches
 
 These men and figures have their own story homes. Do not transplant them into the Confluence simply because they have a character record.

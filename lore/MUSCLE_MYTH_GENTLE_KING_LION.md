@@ -1876,3 +1876,161 @@ The tower remained silent. The water continued through the channel. Before leavi
 “Tomorrow we can prepare the platform. We will not hurry the answer.”
 
 They returned by the upper road, carrying a drawing, two measurements, and an uncertainty that had become more exact.
+
+## Chapter XXXVIII — The Horde of Hot and Horny Italian Men
+
+They arrived just after the mason had finished marking the platform's outer edge. At first the Master thought a market procession was coming up the road. Then he heard the singing, saw the sun flash from a dozen buckles, and counted men: twelve, perhaps fourteen, all walking abreast as though the road had been built for their entrance and not the other way around.
+
+They were Italian, from the western ports beyond the southern reach of the Seven Houses. Sailors, stoneworkers, a cook, two brothers who claimed not to be brothers, and a man called Matteo who appeared to have appointed himself spokesman without asking anybody. They had been invited by the mason, who had worked with them on a sea wall several years earlier. Their boat was tied below the orchard landing. Their provisions were being carried by three men who had already begun arguing about who was strongest.
+
+The Master watched them approach.
+
+“How many did you invite?” he asked the mason.
+
+“Six.”
+
+“This is not six.”
+
+“I invited six. They brought friends.”
+
+Matteo reached them first. He was broad, dark-haired, handsome in a way that seemed to have made him permanently cheerful, and wore his shirt open at the throat. He greeted the mason with both hands, kissed his cheeks, and then looked over the assembled company with frank appreciation.
+
+“Beautiful place,” he said. “Beautiful men, too. We have come to work, naturally.”
+
+“Have you?” said Kareth.
+
+“Of course. We are very serious workers.” Matteo glanced at the crewman holding the inspection line. “And you are?”
+
+“Working.”
+
+“Excellent. A man with priorities.”
+
+The others had spread through the yard. One was already asking where the kitchen stood. Another had discovered the bathhouse. Two had begun a loud disagreement about whether the western road was long enough for a proper run. A tall man with a neat beard leaned against the stone trough and watched the mason as though the platform were not the only thing he had come to inspect.
+
+The Lion stood in the shade of the gallery. The noise reached him, but did not disturb him. He watched the visitors with the calm attention he gave the water, the orchard, and the people who lived there.
+
+Matteo saw him and stopped speaking.
+
+For a moment the entire company seemed to lose its words. The Golden Lion was not a figure one could casually accommodate into an afternoon. His presence filled the court without crowding it. His golden form rested in the shade, immense and peaceful, his attention neither demanding nor withdrawn.
+
+Matteo lowered his voice. “Ah. So this is the Lion.”
+
+“It is,” said the Master.
+
+Matteo looked again, then smiled. “We have brought enough food for him.”
+
+“He does not require feeding.”
+
+“Then we shall eat it ourselves.”
+
+“That seems more likely.”
+
+By the time the platform drawings were laid out, the Italians had introduced themselves to nearly everyone and complimented most of them. They were not subtle. Their interest in the handsome men of the court was obvious, their jokes were unrestrained, and their capacity for turning an ordinary exchange into a flirtation was considerable. One asked Kareth whether he always looked so severe. Another told the Master that a man who kept such careful records deserved a less lonely lunch. The cook had begun bargaining for kitchen space with a woman who had not yet agreed to give it to him.
+
+“Are they always like this?” the Master asked the mason.
+
+“Worse when they are hungry.”
+
+“They have been here twenty minutes.”
+
+“Yes.”
+
+The tall man by the trough approached the platform. His name was Enzo. He examined the drawing, crouched to look at the marked stone, and asked the mason three exact questions about load, drainage, and the old wall's joints. His manner changed completely when the work began. The flirting did not disappear, but it made room for concentration.
+
+“We should not anchor into that face,” he said, pointing to the drawing. “The stone is old, and the seam may be carrying more than it shows. Build the support from the bank. Let the platform stand independently.”
+
+Kareth nodded. “That is what we proposed.”
+
+“Good. Then we agree before anyone has had to be heroic.”
+
+The crew laughed. Enzo smiled, pleased with himself, and returned to the measurements.
+
+The afternoon acquired a new rhythm. The visitors took turns examining the bank, discussing the platform, and carrying materials from the upper path. They had strong opinions about tools, rope, the best way to cut bread, and the proper amount of olive oil. They also had strong opinions about one another. A man called Paolo accused Matteo of flirting with every person who had a pulse. Matteo replied that Paolo was jealous because he had been flirting with the cook for half an hour and had not yet secured a dinner invitation.
+
+“I am negotiating,” Paolo said.
+
+“You are blushing.”
+
+“I am Italian.”
+
+“That is not a defence.”
+
+At the table, the cook produced bread, tomatoes, olives, grilled fish, and a dish of beans with rosemary. The visitors had brought cheese wrapped in cloth and a bottle of oil they guarded as if it were a family heirloom. Lunch became an occupation. Men sat close, passed plates, stole olives from one another, and spoke over the top of the conversation. Compliments travelled as freely as the food. A hand rested briefly on a shoulder; a man leaned close to hear something he could plainly have heard from where he stood. Nobody mistook the atmosphere for restraint.
+
+The Master found himself seated between Matteo and Kareth.
+
+“Do you always invite this many people to inspect a platform?” he asked.
+
+“No,” said Kareth.
+
+Matteo raised his glass. “Then today is special.”
+
+“It is an inspection,” the Master said.
+
+“And a very handsome inspection.”
+
+Kareth looked at him. “You are going to be exhausting.”
+
+“Only if you are lucky.”
+
+Across the table, Enzo had begun discussing the lower bank with the mason. He was still smiling, but he had stopped performing. He drew a small correction on the plan and explained how the platform could be braced without loading the old wall. The mason listened, then asked him to repeat the measurements. The two men bent over the drawing until their shoulders touched.
+
+The Lion watched them from the gallery. His tail moved once against the stone.
+
+“Are they useful?” he asked.
+
+“Some of them,” said the Master.
+
+“More than some,” Kareth replied. “The tall one has seen this kind of bank before.”
+
+“And the others?”
+
+“They have carried half the materials up the hill, repaired a broken wheel, and fed the entire yard. One of them is currently trying to persuade the cook to move to Italy.”
+
+The Lion considered this. “A productive visit.”
+
+The Master looked across the courtyard, where Matteo was demonstrating a dance step to two men who had sworn they did not dance. “A loud one.”
+
+“Those are not opposites.”
+
+In the late afternoon the work party finished the revised platform plan. The support would stand on the bank, clear of the old wall. The mason would inspect the lower seam before construction began, and Enzo would remain for that examination. The timber wedge was still untouched. No one had been allowed to turn enthusiasm into permission.
+
+The Italians were told that rooms could be made available for two nights. This produced a brief argument over who would share with whom, followed by several offers that were not entirely about saving space. Paolo asked the cook whether he preferred company at breakfast or after midnight. The cook said he preferred men who washed their own plates. Paolo declared this a challenge.
+
+Matteo approached the Master as the others carried their belongings toward the guest rooms.
+
+“We will stay for the inspection,” he said. “Enzo should see the lower seam. And perhaps we can help with the orchard wall tomorrow.”
+
+“You were invited for the platform.”
+
+“We have seen the orchard. It is difficult to leave a place like this without finding another reason to remain.”
+
+The Master gave him a level look. “Work first.”
+
+Matteo placed a hand over his heart. “Naturally.”
+
+He waited until the Master had turned away, then added, “But not only work.”
+
+The Master heard him. Kareth heard him. The mason laughed so hard he nearly dropped the drawing.
+
+That evening the court remained noisy long after the tools had been put away. Someone sang from the upper gallery. Someone else objected to the song and began another. The cook's kitchen was full. Two of the visitors had found the bathhouse, three were walking the orchard path, and Matteo had somehow acquired an invitation to breakfast from a man who had spent the afternoon insisting that he disliked Italians.
+
+The Golden Lion lay near the open doors, listening. The men came and went around him without fear. Their desire did not threaten his peace; his peace did not require their desire to become quiet. The court held both easily.
+
+The Master closed the road book. Tomorrow there would be a lower-bank inspection, a platform to build, and a dozen men who would probably argue about breakfast before they had finished waking.
+
+He looked toward the gallery, where the singing had become louder.
+
+“Six,” he said to the mason.
+
+The mason shrugged. “I did invite six.”
+
+From somewhere above them Matteo called, “There are more of us now!”
+
+The Lion purred. The sound travelled through the court, and for a moment even the Italians fell silent.
+
+Then Paolo said, softly, “Madonna. Even the Lion likes us.”
+
+“No,” said Enzo. “He likes the food.”
+
+And the singing began again.

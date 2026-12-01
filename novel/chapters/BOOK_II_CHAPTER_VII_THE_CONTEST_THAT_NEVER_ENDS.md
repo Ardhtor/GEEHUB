@@ -1,4 +1,4 @@
-# Book II — Chapter VII: The Contest That Never Ends
+# The Kirk Expedition — Chapter VII: The Contest That Never Ends
 
 The men had not finished talking about the Long Return. They had finished playing it for the day, put the ball away, checked the eastern hollow, and returned to their separate houses, but the game had followed them indoors. Andrew had drawn three new versions on the back of a breakfast sheet. Chase had measured the route again from the archived positions and found a way to make the first report more exact. Gabe had thought of a training circuit that would let a player approach the course from either side. Robert had spent an hour in the miniature theatre testing how the route might be projected at a larger scale. Joseph had taken the lower line twice in his mind and found a more graceful return.
 
@@ -240,7 +240,7 @@ Joseph left the pavilion with Andrew. They walked together as far as the covered
 
 ## Continuity record
 
-- **Book:** II — the Kirk expedition, Chapter VII.
+- **Work:** The Kirk Expedition.
 - **Governing theme:** the men are inherently competitive and enjoy showing off. One-upmanship is an enduring, recursive culture, not a phase that ends with one final champion.
 - **New tradition:** the **Evermeasure**, a continuing exhibition and challenge cycle in which each achievement becomes the next baseline.
 - **New feature:** the **Evermeasure Board** in the common pavilion; it preserves dated achievements, methods, prior marks, and next challenges rather than ranking men's worth or erasing earlier records.
@@ -254,4 +254,4 @@ Joseph left the pavilion with Andrew. They walked together as far as the covered
 
 ## Next chapter — A Day in the Open Pavilion
 
-[Book II, Chapter VIII — A Day in the Open Pavilion](./BOOK_II_CHAPTER_VIII_A_DAY_IN_THE_OPEN_PAVILION.md) follows Michael Brock through a full day in the residential country: the Evermeasure frame carry, shared lunch, the Cedar Span bench, and a private evening exchange with Kirk that remains outside the public record.
+[The Kirk Expedition, Chapter VIII — A Day in the Open Pavilion](./BOOK_II_CHAPTER_VIII_A_DAY_IN_THE_OPEN_PAVILION.md) follows Michael Brock through a full day in the residential country: the Evermeasure frame carry, shared lunch, the Cedar Span bench, and a private evening exchange with Kirk that remains outside the public record.

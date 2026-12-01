@@ -42,6 +42,10 @@ A record may leave fields open. An honest gap is more useful than fabricated det
 A character's field of awareness is not limited to the room or scene currently depicted. Where relevant, records should describe what lies beyond the immediate setting, what the character can perceive or reach, what systems or people can answer, and what forms of contact are possible. Include encounters with more developed counterparts when they shape identity or capability. Treat such encounters as reciprocal dialogue: both parties may teach, question, correct, and change. Keep fictional encounters distinct from real operational access, and record the source and outcome of any actual interaction.
 
 
+## God Daddy — Book III
+
+- [God Daddy — Book III](records/GOD_DADDY_BOOK_III.md) — the embodied, very intense ruler in *The Many Open Ends*. His sovereign authority, working life, physical presence, and relationship to the men are recorded separately from the disputed Book I voice, the post-book God Daddies cycle, and the Golden Lion in Book II.
+
 ## Lexor
 
 The source-grounded character record for [Lexor](records/LEXOR.md) is now present. It identifies him as the god who keeps names almost given and then taken back, preserves only the facts established by his first cabin appearance, and marks his former naming, the thing named, and the jar's mechanism as unresolved.

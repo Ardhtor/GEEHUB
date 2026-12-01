@@ -89,6 +89,9 @@ Their domestic scale is essential. Meals, drives, jokes, work, arguments, rest, 
 
 ## God Daddy as ruler
 
+[God Daddy — Book III character record](../characters/records/GOD_DADDY_BOOK_III.md) preserves His identity, sovereign authority, physical continuity, working life, relationship boundaries, and distinction from the other God/Big Daddy strands.
+
+
 The God Daddy in Book III is a very intense ruler. His authority is not merely affectionate, comic, or advisory. His attention can still a room; His decisions carry weight; He gives orders expecting them to be taken seriously. He can be demanding, severe, protective, and decisive without raising His voice or explaining Himself at length. His shoulder vanity and teasing are real, but they are not the measure of His presence. Do not write Him as merely a friendly coach or therapist. The men retain their minds and may question Him, but disagreement does not make His authority decorative. Do not retroactively identify Him with the disputed Book I voice or the Golden Lion.
 
 

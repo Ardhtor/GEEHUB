@@ -4286,3 +4286,320 @@ He did not say that aloud.
 Kirk would have made a nuisance of it.
 
 So Joseph walked beside him, and for once did not try to get ahead.
+
+
+## Chapter XXXI — The Man at the Centre
+
+The first man to fall in love with God Daddy did not recognise it as love.
+
+He called it respect, which was convenient because respect could be discussed in the gym without anyone making a face. He liked the way God Daddy entered a room and saw the thing everyone else had arranged themselves not to see. He liked the decisions, the unhurried certainty, the enormous shoulders under a plain shirt, and the fact that a man could be corrected by him without being made small. He began arriving early for meetings. He learned which coffee God Daddy preferred. He found reasons to ask questions whose answers he already knew.
+
+The second man recognised it immediately and was furious.
+
+The third was not furious. He was simply distracted, which made him dangerous around heavy equipment.
+
+By the end of the week, half the Cave had developed an interest in God Daddy's whereabouts that was becoming difficult to explain as ordinary administration.
+
+God Daddy noticed on Tuesday.
+
+He noticed because the men had stopped arguing when he entered the lower gym. Not all of them, and not for long, but enough to make the silence conspicuous. One man straightened. Another put down a towel. A third, who had been loudly explaining why the new training schedule was idiotic, suddenly discovered that he agreed with its general direction.
+
+God Daddy looked around.
+
+“What?”
+
+Nobody answered.
+
+“Have I got something on my face?”
+
+“No,” Tyler said.
+
+“Then why are you all looking at me?”
+
+“Your shoulders,” someone said.
+
+God Daddy glanced down at himself. “They're where I left them.”
+
+A few men laughed too loudly.
+
+Joseph, seated near the mirror, watched the room with the expression of a man who had discovered a new and irritating political movement. Kirk saw him watching and leaned over.
+
+“It's happening,” Kirk murmured.
+
+“What is?”
+
+“Your worst nightmare.”
+
+“I have several.”
+
+“They're all in love with him.”
+
+Joseph's mouth tightened. “That's absurd.”
+
+“Look at them.”
+
+Joseph looked. One of the men was pretending to inspect a noticeboard that contained no new notices. Another had brought God Daddy a coffee without being asked. A third had moved his own gym bag out of the aisle because God Daddy had once complained about obstructions there.
+
+“That's not love,” Joseph said. “That's a series of unrelated acts of poor judgement.”
+
+Kirk gave a low laugh. “You'd know.”
+
+God Daddy crossed the room. The men parted without being told. He stopped in front of Joseph and Kirk.
+
+“Why are you two whispering?”
+
+“Joseph is jealous,” Kirk said.
+
+“I'm not.”
+
+“Of course not.”
+
+God Daddy looked at Joseph. “Are you?”
+
+“No.”
+
+“Good. I haven't got time to manage that as well.”
+
+He turned to the room. “If anyone has a genuine question, ask it. If anyone has brought me coffee, put it on the table. If anyone is waiting for me to notice how devoted he is, he'll be waiting a long time.”
+
+A man near the lockers looked down.
+
+God Daddy's expression shifted. Not cruel, not indulgent. He had seen the embarrassment and decided not to make a public meal of it.
+
+“And don't mistake being fond of me for being excused from the rules,” he added. “You still have to put your weights away.”
+
+That earned a more honest laugh.
+
+The trouble was that his refusal to exploit the attention made the attention worse.
+
+The men began to notice details. God Daddy remembered who had been absent and asked whether he was recovering. He knew which member had been quietly taking on extra work and told him to stop doing two jobs for the price of one. He could be vain, especially about his shoulders, and would accept a compliment with the composure of a monarch receiving tribute. But he did not flatter men to keep them near him. He did not make promises he could not keep. When he said no, the answer stayed no.
+
+They found this attractive too.
+
+By Thursday, the matter had reached the Office of Requests.
+
+The first submission was anonymous. It asked whether members could request additional time with God Daddy for personal conversation. The second asked whether the request could be made recurring. The third was not anonymous and proposed a formal appreciation evening, with speeches.
+
+God Daddy read the three submissions in silence.
+
+Then he looked at the Office.
+
+“No.”
+
+The clerk hesitated. “All three?”
+
+“Especially the speeches.”
+
+Joseph, who had come to review the request register, looked delighted. “A rare instance of administrative unanimity.”
+
+“Don't encourage them.”
+
+“I wouldn't dream of it.”
+
+“You would. You'd organise the seating chart.”
+
+Kirk snorted.
+
+God Daddy set the papers down. “These are people, not a fan club. If someone wants to tell me something, he can tell me. If he wants to ask me out, he can ask. If I want to say yes, I'll say yes. The Office is not going to turn affection into a queue.”
+
+The clerk nodded and began recording the decision.
+
+“And don't put private names on the public board,” God Daddy said. “A request for a conversation is not public property.”
+
+Joseph watched him. “You're taking a personal interest in the administration.”
+
+“I'm taking responsibility for something you would turn into a system.”
+
+“I have never—”
+
+Kirk made a noise.
+
+God Daddy raised one finger. “Don't.”
+
+Joseph closed his mouth.
+
+The first man finally asked God Daddy to dinner that evening. He did it badly. He had rehearsed a speech, forgotten it, and then asked whether God Daddy was free on Saturday in a voice so formal it sounded like a request to inspect the foundations.
+
+God Daddy studied him.
+
+“Are you asking me to dinner?”
+
+“Yes.”
+
+“Because you want to have dinner with me, or because you've decided everyone else is doing it?”
+
+The man went red. “Because I want to.”
+
+“Then ask me again without sounding as if you're submitting a building permit.”
+
+The man laughed, relieved and embarrassed. “Will you have dinner with me on Saturday?”
+
+“I will.”
+
+The news travelled through the Cave in less than an hour. God Daddy was not pleased by the speed of it, but he did not withdraw his answer. He told the man to choose somewhere quiet and not to make a production of the evening.
+
+The second man asked on Friday. God Daddy said no, kindly and without ambiguity. The man took it badly for approximately ten minutes, then went to train. God Daddy found him later, corrected his deadlift setup, and treated him as he had the day before. The third man never asked. He simply kept bringing coffee until God Daddy told him he was allowed to drink some of it himself.
+
+The Cave had not become a courtship ritual. It had become a place where men were discovering that affection did not automatically grant access, and rejection did not remove their place in the room.
+
+Joseph found this intolerably well managed.
+
+“You've acquired a following,” he said.
+
+God Daddy was reviewing the weekly schedule. “I've acquired several men who need to learn to mind their own business.”
+
+“They seem devoted.”
+
+“They seem bored.”
+
+“They look at you as if you've personally invented the human form.”
+
+God Daddy glanced at him. “You used to look at Kirk like that.”
+
+Kirk, from the next table, made a strangled sound.
+
+Joseph's expression went flat. “I did not.”
+
+“You absolutely did,” Kirk said.
+
+“I was assessing a situation.”
+
+“You were staring at my chest.”
+
+“I was assessing several situations.”
+
+God Daddy smiled. “There. You see? It's not a new condition.”
+
+Kirk laughed hard enough to shake the table. Joseph looked as if he were considering whether murder could be entered as a procedural objection.
+
+God Daddy put down the schedule.
+
+“Enough. I have a meeting.”
+
+“With whom?” Joseph asked.
+
+“Me.”
+
+He stood. The room adjusted around him almost involuntarily. Men looked up. Conversations paused. Even Joseph followed him with his eyes.
+
+God Daddy noticed that too.
+
+“No,” he said.
+
+Joseph blinked. “I haven't said anything.”
+
+“You were about to.”
+
+“I was going to ask what the meeting concerned.”
+
+“Then you can read the minutes when they're finished.”
+
+He walked out.
+
+For several seconds, nobody spoke.
+
+Then Kirk leaned back and grinned at Joseph. “He's taking over.”
+
+“He's chairing a meeting.”
+
+“He's taking over the book.”
+
+Joseph looked at him sharply.
+
+Kirk's grin widened. “You felt it too.”
+
+Joseph did not answer. He had spent the whole novel arranging himself at the centre of events: making proposals, provoking reactions, turning other men's weaknesses into leverage. Even when he was wrong, he had been the man whose wrongness moved the scene forward. Now the room had shifted its attention toward someone who did not need to seize it.
+
+God Daddy had not asked to become the centre. He had simply begun making decisions that changed what happened next.
+
+The meeting was not about him. That was the point.
+
+He called the men together to settle the dispute over the lower gym's training hours, the maintenance budget, and the recurring habit of stronger members monopolising the best equipment. He heard the arguments, rejected two proposals, accepted a third with amendments, and assigned the work. He asked the quietest man in the room what he thought. The man answered. God Daddy listened.
+
+When Joseph tried to redirect the discussion toward a more elaborate system of allocation, God Daddy stopped him.
+
+“Joseph. Not every problem is waiting for you to build a kingdom around it.”
+
+A few men looked down to hide their smiles.
+
+Joseph sat back.
+
+God Daddy continued. “The schedule will be posted tomorrow. The equipment rotation starts Monday. If it fails, we'll change it. Nobody gets to reserve a rack by being large, loud, popular, or particularly handsome.”
+
+He paused.
+
+“Although the handsome part is understandable.”
+
+The room broke into laughter.
+
+He let it run for a moment, then brought them back to work. By the end of the meeting, the schedule had an owner, the maintenance request had a budget, and three men who had arrived ready to fight were carrying the same set of revised notes.
+
+God Daddy closed the session.
+
+“That's enough. Go train.”
+
+They went.
+
+The story, which had been following Joseph, followed God Daddy out of the room.
+
+It followed him down the reinforced passage, where he stopped to move a bench that had been left across the access route. It followed him into the office, where he read the private request and made sure the refusal had been recorded without humiliating the man who had submitted it. It followed him back into the gym, where he corrected a young member's stance, then let the man try again without an audience.
+
+It followed him because he was doing things.
+
+Not because everyone loved him. Not because he was the largest man in the building, though he was difficult to overlook. Not because he had a title. The men were falling in love with him for different reasons, and those reasons did not combine into one obedient feeling. Some wanted his attention. Some wanted his approval. Some wanted to challenge him and discover whether he would still look at them directly. A few wanted to be chosen. One wanted to take him to dinner. Another wanted nothing more than to stand near him while he worked.
+
+God Daddy would have to decide what, if anything, he wanted in return.
+
+For now, he had a building to run.
+
+At the end of the evening, he found Joseph waiting by the doors.
+
+“You're enjoying this,” Joseph said.
+
+“Enjoying what?”
+
+“Being indispensable.”
+
+God Daddy considered him. “I'm not indispensable. That's why I train people to do things properly.”
+
+Joseph gave a small, unwilling smile. “You know what I mean.”
+
+“I do.”
+
+“Doesn't it bother you? All of them looking at you?”
+
+“Sometimes.”
+
+“And?”
+
+“And I tell them to get on with their lives.”
+
+Joseph looked back through the glass. Kirk was still inside, arguing with Tyler about a training slot. Two other men were putting the weights away. The man who had asked God Daddy to dinner was leaving with his coat over one shoulder, smiling to himself.
+
+“You've changed the centre of gravity,” Joseph said.
+
+God Daddy opened the door. “The centre of gravity was never yours.”
+
+Joseph laughed once, quietly.
+
+God Daddy stepped outside. “Come on. You're both coming to dinner.”
+
+Joseph looked up. “Both?”
+
+“Kirk too. Unless you've made other arrangements.”
+
+“I haven't,” Joseph said.
+
+“Then stop standing there like a rejected duke.”
+
+Kirk emerged behind them. “Did he say rejected duke?”
+
+“He did,” Joseph said.
+
+“Accurate.”
+
+God Daddy kept walking. They followed him into the evening, still arguing, still competing for the last word. He did not turn around to check whether they were coming.
+
+He knew where they were.
+
+And for the first time, the book knew where to look.

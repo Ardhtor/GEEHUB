@@ -2144,3 +2144,162 @@ Later, when the singing began, Enzo stayed at the table with Kareth and the maso
 The bank would be watched. The platform would wait. The timber would remain where it was.
 
 For tonight, the work was finished, the water was going where it should, and nobody had to pretend that this was more than it was.
+
+
+## Chapter XL — After the Rain
+
+Enzo woke before the others because the rain had stopped and the courtyard had gone quiet. He could hear water dripping from the roof tiles into the stone trough. The first thing he thought of was the lower bank.
+
+He dressed, took the measuring line and his slate, and went down before breakfast. The gate watchman let him through after a brief exchange about the weather. The path was slick. At the channel, the water was moving steadily through the cleared outlet, but the bank looked different after the rain: darker, heavier, and marked by little runs of grit where the surface had carried water downhill.
+
+He did not step onto the proposed platform site. That ground had not been approved for access. Instead he walked the upper edge with the watchman and marked three places where the runoff had crossed the path. One was ordinary surface flow. The second had collected behind a stone and spread sideways. The third ended in a shallow depression that had not been there the day before.
+
+He crouched beside it. The depression was small, no deeper than his thumb, but its edge was clean. He could not tell whether it had formed from the night's rain or had merely become visible because the soil was wet.
+
+“Don't fill it,” he told the watchman.
+
+“I wasn't going to.”
+
+“I know. I'm saying it before somebody decides it looks untidy.”
+
+The watchman gave him a look. “You have met this place for one day and already think we fill every hole.”
+
+“I have met builders for longer than that.”
+
+By the time Matteo arrived, Enzo had made a rough sketch and taken the first measurements. Matteo came down carrying two cups and wearing the expression of a man who had been told not to come and had decided the instruction did not apply to him.
+
+“You're becoming predictable,” Enzo said.
+
+“I brought coffee. Predictability is a virtue when properly supplied.”
+
+Matteo handed him a cup and looked at the sketch. He did not immediately ask what the marks meant. That was one of the things Enzo was beginning to like about him: the jokes came quickly, but Matteo could recognise when a question needed to wait.
+
+“Something changed?” he asked.
+
+“Something is visible that wasn't visible yesterday. I don't know whether it changed overnight.”
+
+“Can we tell?”
+
+“Not from here. We need the mason, the same measurements, and another look after the surface dries.”
+
+Matteo nodded. “Then we wait.”
+
+“You say that as though it costs you nothing.”
+
+“It costs me the pleasure of watching you argue with a wall.”
+
+“I don't argue with walls.”
+
+“You argue with everyone who wants to touch one.”
+
+“That is different.”
+
+“It is. The wall usually has better manners.”
+
+Enzo laughed despite himself. Matteo looked pleased, but did not press the moment. They drank the coffee and waited for the others.
+
+The mason arrived with Kareth and two of the Italian workers. He listened while Enzo explained the three runoff marks. They walked the upper edge together. The mason recognised the stone that had diverted the second stream and said it had been loose for some time. He did not know how long the depression had been there. Nobody pretended otherwise.
+
+They agreed to photograph neither the place nor the conclusion as if it were settled; instead they drew its position against fixed stones, measured its width and depth, and marked the time. The loose stone would be reset only after the runoff had been observed again. The proposed platform remained out of bounds.
+
+Matteo stood with his hands on his hips. “So the rain has given us another job.”
+
+“The rain has shown us a place that needs watching,” Enzo said.
+
+“Another job, then.”
+
+“A smaller one than rebuilding a bank.”
+
+“Your optimism is becoming infectious.”
+
+The mason pointed at the channel. “The outlet held. That's worth recording too.”
+
+“It is,” Enzo said. He added it to the slate: the cleared outlet continued to carry water through the intended channel; no fresh erosion was visible at its mouth; runoff had crossed the upper path in three places; one shallow depression required repeat measurement; the cause and age of that depression were unknown. The timber and lower seam had not been approached.
+
+When they returned to the courtyard, Paolo was arguing with the cook about whether a man who had carried breakfast ingredients was entitled to choose the menu.
+
+“You carried onions,” the cook said.
+
+“I carried them with devotion.”
+
+“You carried them because I put them in your arms.”
+
+“A beginning is a beginning.”
+
+“You can begin by chopping them.”
+
+Paolo took the knife. The cook watched him for a moment, then moved away to tend the pot. Paolo looked across the room at the others as if he had just won a military campaign.
+
+“You have been given an onion,” Matteo told him. “Try not to let power change you.”
+
+“I'm already changed.”
+
+“Then we must all be very careful.”
+
+The laughter was loud enough to bring the Master in from the passage. He asked what had happened at the bank. Enzo gave the report without embellishment and showed him the sketch. The Master asked two questions about the measurements, then one about the boundary of the permitted path.
+
+“You stayed above it?”
+
+“Yes.”
+
+“And the platform?”
+
+“Still not approved.”
+
+“Good. Keep the access restriction in place until the mason and I have reviewed the repeat measurements.”
+
+Matteo leaned against the table. “You have a remarkable talent for making a man wait.”
+
+The Master looked at him. “You are welcome to leave.”
+
+“I didn't say I wanted to.”
+
+“No. You said you wanted to complain.”
+
+“I can do both.”
+
+“Then do the useful one first.”
+
+Matteo smiled and went to help Paolo with the onions. Enzo saw the Master notice the exchange, but he made no comment. The room belonged to the men in it; nobody needed to turn every interest into an announcement.
+
+Later, Enzo walked the upper path with the Golden Lion. The Lion moved without hurry, his great body quiet beneath the open sky. Enzo had expected the size to dominate his attention. Instead, he found himself noticing the Lion's patience: the way he stopped at the same place the men had stopped, looked at the same marks, and did not reach for an answer that the ground had not given.
+
+“The water held,” Enzo said.
+
+“Yes.”
+
+“The bank still needs watching.”
+
+“Yes.”
+
+Enzo glanced at him. “You don't mind that we have so little to report?”
+
+The Lion looked back toward the channel. “You have reported what happened.”
+
+It was enough. Enzo had spent years around men who wanted a discovery to justify the effort that preceded it. Here, the work could be worthwhile without becoming a revelation.
+
+At supper, Matteo took the place beside him. Paolo had chopped the onions, though the cook had apparently corrected his technique twice. Luca was telling one of the court men about a boat that had lost its rudder near the southern inlet. The story grew with every telling, and by the end the boat had nearly crossed the sea sideways.
+
+Enzo listened, ate, and let the conversation move around him. He was not obliged to be the engineer at every moment. Matteo's knee touched his under the table once, then again. The second time Enzo left it there.
+
+Across the room, the Master entered the day's measurements into the road book. He read the entry to the mason, who confirmed the wording. The next inspection would repeat the measurements after the ground dried. The loose stone would remain where it was until then. The platform was still unbuilt. The timber remained unidentified and untouched.
+
+Matteo lifted his glass. “To the rain, which has given us a hole and denied us a platform.”
+
+“To the measurements,” Enzo said.
+
+“To the measurements,” Matteo agreed. “And to the man who refuses to let me improve a wall.”
+
+“I have never refused you anything.”
+
+“You refuse me constantly.”
+
+“Usually for good reason.”
+
+Matteo's grin widened. “Then I shall have to become more persuasive.”
+
+“Become more useful first.”
+
+“I can manage both.”
+
+The table carried on around them. Outside, the last drops fell from the eaves. The bank would be checked again when it had dried; the men had a clear task and no permission to invent a result. Enzo was content with that. For once, the next day did not need to be larger than the work it contained.

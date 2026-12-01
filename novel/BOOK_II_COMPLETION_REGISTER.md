@@ -85,7 +85,7 @@ GitHub remains the canonical source; Dropbox Paper is the production and reading
 
 Each chapter must be revised in place, read back, continuity checked, and recorded with a new source hash and narrative word count. The ending must resolve or deliberately carry the major threads. The complete book must then pass the publishing-standard copyedit, contents/index check, and final source verification.
 
-Kirk Expedition is not complete merely because Chapter IX has been drafted or because the atlas is detailed. Chapter I now has a first expansion pass, but that is not a final whole-book review. It is complete when the book has an earned ending and the entire manuscript has been revised and verified.
+The Kirk Expedition is not complete merely because Chapter XIII has been drafted or because the atlas is detailed. Chapter I now has a first expansion pass, but that is not a final whole-book review. It is complete when the book has an earned ending and the entire manuscript has been revised and verified.
 
 ## Next operation
 

@@ -711,3 +711,11 @@ SETH: A line becomes visible between COLOSSAL ESCALATION and DEEP LORE. The arch
 NICK: A changed body remains reachable through name, gesture, bond, place, and memory. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Source retained: research/embodied-scale/colossal-escalation.json. Pressure 1.00; memory 1.00.
+
+## DEEP LORE / pulse 416 / CROSSING
+
+NICK: The world crosses the route from COLOSSAL ESCALATION into DEEP LORE. The earlier place remains in the history; this is a crossing, not a replacement.
+
+SETH: The world speaking through residue: recurring laws, poetic traces, returns, witnesses, thresholds, names, and things the archive cannot say directly. Relation carried forward: THE NAME SURVIVES THE SCALE.
+
+Source retained: lore/DEEP_LORE.md. Pressure 0.88; memory 1.00.

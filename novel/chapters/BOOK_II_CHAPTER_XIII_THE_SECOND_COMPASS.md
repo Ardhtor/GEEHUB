@@ -1,4 +1,4 @@
-# Book II — Chapter XIII: The Second Compass
+# The Kirk Expedition — Chapter XIII: The Second Compass
 
 The western shelf looked ordinary in the morning.
 
@@ -162,7 +162,7 @@ They had enough to continue.
 
 ## Continuity record
 
-- **Book:** II — The Kirk Expedition, Chapter XIII.
+- **Work:** The Kirk Expedition.
 - **Immediate continuity:** follows Chapter XII and the agreed return to the western shelf with two compasses.
 - **Chase and Andrew:** compare instruments on open ground and at the shelf. Both agree on the open-ground bearing; one shows a repeatable local deviation near a stone seam.
 - **Tyler:** arrives with pastries, contributes a possible line of inquiry, and is not allowed to turn the survey into a committee.

@@ -128,6 +128,7 @@ God's unifying presence must not erase the men's separate minds or agency. He ma
 - Book II, *The Golden Lion and the Seven Great Houses*: Chapter XXXVII, “The Water at the Lower Gate.” The crew has a bounded inspection plan; the timber remains undisturbed and the register entry remains a lead, not proof.
 - Book III, *The Many Open Ends*: Section LX, “The First Crossing.” The bridge is reopened after inspection; the missed approach-path check is assigned, and the closure's practical cost to a resident is entered into the record.
 - Book III continuation: Section LXI, “The Evening Jerry Seinfeld Came Over.” Jerry joins God Daddy and the men for an unplanned evening of observational humour, attraction, coffee, and an argument about an expansion plan. The scene is a fictional encounter, not a claim about a real meeting.
+- Book III continuation: Section LXIII, “A Second Cup.” Jerry returns, challenges the expansion plan, joins a working meeting and a site visit, and becomes a recurring guest whose questions expose practical assumptions. Section LXII, “The Problem with Leaving,” carries the first visit into the next morning. These are fictional scenes, not claims about real meetings.
 - Book IV, *The Art of Being Unforgivable*: Chapter XXVIII, “The Squirrel's Application.” The Office refuses the storage request, orders a humane building inspection, and keeps the access problem open for review. Joseph's attempt to own the institution is refused.
 
 These are current manuscript endpoints, not declarations that any book is complete.

@@ -1,4 +1,4 @@
-# Book IV — Class Action
+# Book IV — Knowing What to Do Given the Situation
 
 *A Joseph-centred novel.*
 

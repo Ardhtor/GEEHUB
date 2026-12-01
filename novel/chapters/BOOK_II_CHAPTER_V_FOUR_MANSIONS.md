@@ -1,4 +1,4 @@
-# Book II — Chapter V: Four Mansions
+# The Kirk Expedition — Chapter V: Four Mansions
 
 The invitation arrived at the Measure House on a folded sheet of heavy paper. Kirk had dictated it through the receiver, and the expedition leader had written it down without shortening the terms. He wanted the men who had been travelling through his country to have somewhere permanent to stay, if they wished. The new residential ground lay beyond the lower route, in a region that had begun to open within the paired chambers of his anatomy. The ground had been examined from the safe approach; it was broad, sheltered, and capable of supporting several separate estates. Kirk had not asked the expedition to settle there. He had offered the possibility, and each man would decide for himself.
 
@@ -185,7 +185,7 @@ Andrew laughed. “I might need a map.”
 
 ## Continuity record
 
-- **Book:** II — the Kirk expedition, Chapter V.
+- **Work:** The Kirk Expedition.
 - **New residential district:** Four independent mansions stand around a shared green within the paired chambers of Kirk's anatomy.
 - **Robert Laskin:** His earlier residency proposal becomes Laskin Mansion, with library, recreation hall, miniature theatre, gardens, and viewing gallery.
 - **Chase:** Resides in the Record House, built around separate first-account and revision spaces, maps, and observation.
@@ -200,9 +200,9 @@ Andrew laughed. “I might need a map.”
 - **Open questions:** The route from the Warm Table to the paired residential country; the exact location and orientation of each mansion; how the district adapts after Kirk's next significant movement; how Andrew's attention-seeking develops.
 
 
-**Local map:** [Book II — Local Spatial Atlas](./BOOK_II_SPATIAL_ATLAS.md) records the four estates and keeps their exact chamber positions provisional until surveyed.
+**Local map:** [the Kirk Expedition — Local Spatial Atlas](./BOOK_II_SPATIAL_ATLAS.md) records the four estates and keeps their exact chamber positions provisional until surveyed.
 
 
 ## Next chapter — The Game Between the Houses
 
-[Book II, Chapter VI — The Game Between the Houses](./BOOK_II_CHAPTER_VI_THE_GAME_BETWEEN_THE_HOUSES.md) establishes the Long Return across the Twin Grounds. The residents turn their new district into a shared recreational landscape while Andrew's growing need for Kirk's attention begins to displace Joseph from group moments.
+[The Kirk Expedition, Chapter VI — The Game Between the Houses](./BOOK_II_CHAPTER_VI_THE_GAME_BETWEEN_THE_HOUSES.md) establishes the Long Return across the Twin Grounds. The residents turn their new district into a shared recreational landscape while Andrew's growing need for Kirk's attention begins to displace Joseph from group moments.

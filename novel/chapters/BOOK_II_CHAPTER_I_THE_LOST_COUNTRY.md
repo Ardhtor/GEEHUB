@@ -1,4 +1,4 @@
-# Book II — Chapter I: The Lost Country
+# The Kirk Expedition — Chapter I: The Lost Country
 
 The first mistake was assuming that Kirk's body had an edge.
 
@@ -181,7 +181,7 @@ By morning, the cedar post at the entrance had moved several inches. The chamber
 
 ## Continuity record
 
-- **Book:** II — the Kirk expedition.
+- **Work:** The Kirk Expedition.
 - **Premise:** A company of adult men becomes lost while exploring the impossible scale of Kirk's enormous penis, with Kirk's knowledge and permission.
 - **Opening location:** The ridge, the concealed old trail, and the First Shelter.
 - **Growth rule:** Changes in Kirk's body alter the geography; each return must inherit and extend the previous state rather than repeat it.
@@ -191,4 +191,4 @@ By morning, the cedar post at the entrance had moved several inches. The chamber
 
 ## Next chapter — The Keepers of the Old Trail
 
-[Book II, Chapter II — The Keepers of the Old Trail](./BOOK_II_CHAPTER_II_THE_KEEPERS_OF_THE_OLD_TRAIL.md) follows the old route to the Measure House, where an earlier company has built a settlement and a living map archive.
+[The Kirk Expedition, Chapter II — The Keepers of the Old Trail](./BOOK_II_CHAPTER_II_THE_KEEPERS_OF_THE_OLD_TRAIL.md) follows the old route to the Measure House, where an earlier company has built a settlement and a living map archive.

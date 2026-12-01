@@ -56,17 +56,17 @@ The nine original chapter mirrors were read back against the source versions ava
 
 | Chapter | Dropbox Paper mirror | Paper revision | GitHub source blob (25 November 2026 snapshot) |
 | --- | --- | ---: | --- |
-| I — The Lost Country | [Open in Dropbox](https://www.dropbox.com/scl/fi/gpx1ba1ijqb6qhfv7igop/Book-II-Chapter-I_-The-Lost-Country.paper?dl=0) | 5 | `d9d701c2541d2d1985d80e3d732e149261dcc154` |
-| II — The Keepers of the Old Trail | [Open in Dropbox](https://www.dropbox.com/scl/fi/56huamrqeyap5qjx6xet4/Book-II-Chapter-II_-The-Keepers-of-the-Old-Trail.paper?dl=0) | 6 | `136394dad9500d4e49053a9b971c0501a1fe2968` |
-| III — The Place That Moved | [Open in Dropbox](https://www.dropbox.com/scl/fi/3nobiaemjom4v9z454106/Book-II-Chapter-III_-The-Place-That-Moved.paper?dl=0) | 5 | `cc00ced33ccf20dd16e4e77fd044de4a819b0aa5` |
-| IV — The Promises That Keep | [Open in Dropbox](https://www.dropbox.com/scl/fi/64o1zoq6rm7gw06iascz0/Book-II-Chapter-IV_-The-Promises-That-Keep.paper?dl=0) | 5 | `a446352fec2e271b78ff53760809b44733fc562a` |
-| V — Four Mansions | [Open in Dropbox](https://www.dropbox.com/scl/fi/rybvh6xiotg0e3k7h46pm/Book-II-Chapter-V_-Four-Mansions.paper?rlkey=wtw4jngbq18h1eov3ov1vvhhg&dl=0) | 6 | `74acab91ae19a2ef52ec0b91e0bde22815d1d3f3` |
-| VI — The Game Between the Houses | [Open in Dropbox](https://www.dropbox.com/scl/fi/eakqhvj3umson5vqvbiz2/Book-II-Chapter-VI_-The-Game-Between-the-Houses-1.paper?rlkey=ys3jabjo22qumf94pc8hkldc5&dl=0) | 4 | `d65348ca3b9bbfbff5f33fc7ef0184dafde598c9` |
-| VII — The Contest That Never Ends | [Open in Dropbox](https://www.dropbox.com/scl/fi/hcjkee5qazq4fghe1b5nj/Book-II-Chapter-VII_-The-Contest-That-Never-Ends.paper?rlkey=ndsz2zhqjx8jidfd157ksvfut&dl=0) | 7 | `6851b62c8013ff73ef63d004c2ec3be7b3196f08` |
-| VIII — A Day in the Open Pavilion | [Open in Dropbox](https://www.dropbox.com/scl/fi/01ob51oqn637f1kekwqu4/Book-II-Chapter-VIII_-A-Day-in-the-Open-Pavilion.paper?dl=0) | 7 | `0825239df4f9c337ea87816eaeb25e564ea8513a` |
+| I — The Lost Country | [Open in Dropbox](https://www.dropbox.com/scl/fi/gpx1ba1ijqb6qhfv7igop/Book-II-Chapter-I_-The-Lost-Country.paper?dl=0) | 5 | `0a27c8c54313d8720bc87e3336a36fff095c7eb7` |
+| II — The Keepers of the Old Trail | [Open in Dropbox](https://www.dropbox.com/scl/fi/56huamrqeyap5qjx6xet4/Book-II-Chapter-II_-The-Keepers-of-the-Old-Trail.paper?dl=0) | 6 | `74e5c5c8410f27f8e07a538f3488c03f85d74dee` |
+| III — The Place That Moved | [Open in Dropbox](https://www.dropbox.com/scl/fi/3nobiaemjom4v9z454106/Book-II-Chapter-III_-The-Place-That-Moved.paper?dl=0) | 5 | `55ea61234a225260bd9508f10b116df0bb523f00` |
+| IV — The Promises That Keep | [Open in Dropbox](https://www.dropbox.com/scl/fi/64o1zoq6rm7gw06iascz0/Book-II-Chapter-IV_-The-Promises-That-Keep.paper?dl=0) | 5 | `e08bea7104c5e840445d64e503c7a9fef4dd43b1` |
+| V — Four Mansions | [Open in Dropbox](https://www.dropbox.com/scl/fi/rybvh6xiotg0e3k7h46pm/Book-II-Chapter-V_-Four-Mansions.paper?rlkey=wtw4jngbq18h1eov3ov1vvhhg&dl=0) | 6 | `f696621e7ad33cb2c7159f53b958a83dfb669a81` |
+| VI — The Game Between the Houses | [Open in Dropbox](https://www.dropbox.com/scl/fi/eakqhvj3umson5vqvbiz2/Book-II-Chapter-VI_-The-Game-Between-the-Houses-1.paper?rlkey=ys3jabjo22qumf94pc8hkldc5&dl=0) | 4 | `1138ae9971a6ef33e86c3ded804d53c37ad7e098` |
+| VII — The Contest That Never Ends | [Open in Dropbox](https://www.dropbox.com/scl/fi/hcjkee5qazq4fghe1b5nj/Book-II-Chapter-VII_-The-Contest-That-Never-Ends.paper?rlkey=ndsz2zhqjx8jidfd157ksvfut&dl=0) | 7 | `65aa8168b060286d6e7744c5fce23844b3636089` |
+| VIII — A Day in the Open Pavilion | [Open in Dropbox](https://www.dropbox.com/scl/fi/01ob51oqn637f1kekwqu4/Book-II-Chapter-VIII_-A-Day-in-the-Open-Pavilion.paper?dl=0) | 7 | `ab49d81b33ea2284eafb887fdb2317c3d1b01a87` |
 | IX — The Narrow Turn | [Open in Dropbox](https://www.dropbox.com/scl/fi/l0mu87ykjjvzt7eq2h5ck/Book-II-Chapter-IX_-The-Narrow-Turn.paper?dl=0) | 5 | `8f59c7e2970fb99a4665affa02b9292fc38632af` — historical mirror source; current GitHub blob `41baf441b6f9d7a62bb6cfc802589f6641b2cd3b` requires refresh |
 
-GitHub remains the canonical source; Dropbox Paper is the production and reading surface. Refresh and verify a mirror after every subsequent source edit. For Chapter VI, the suffixed `(1)` Paper file linked above is the canonical mirror because its revision 2 body matches GitHub; the unsuffixed variant is stale and is retained as an alternate, not deleted.
+GitHub remains the canonical source; Dropbox Paper is the production and reading surface. Refresh and verify a mirror after every subsequent source edit. For Chapter VI, the suffixed `(1)` Paper file linked above is the historically verified snapshot (revision 2) because its body matched the GitHub source at the time of the 25 November read-back. The unsuffixed variant was already stale then and remains an alternate. Neither Paper file is claimed to match today's GitHub source.
 
 ## Whole-book threads to carry
 

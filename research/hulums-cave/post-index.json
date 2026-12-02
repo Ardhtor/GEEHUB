@@ -102,6 +102,21 @@
       "extracts": [
         "Archive includes year navigation for 2023–2026 and titles for WIPs, final videos, remakes, archive collections, and technical updates."
       ]
+    },
+    {
+      "id": "post-multiple-video-update-2026-12",
+      "title": "Multiple Video Update — works 84–86",
+      "date": null,
+      "role": "creator-technical-update",
+      "url": "https://www.patreon.com/hulumscave/posts/multiple-video-173400472",
+      "evidence": "public-post-text",
+      "retrieved": "2026-12-02",
+      "extracts": [
+        "Work 86 describes an LTX LoRA trained for a specific growth effect and used across several videos.",
+        "Work 85 compares an earlier LTX version of After Glow Growth with a MiniMax experiment; creator says reference images were used to improve fluidity.",
+        "Work 84 is Camping Growth WIP1, an alien-triggered growth scenario with a nod to the old forest video, explicitly not a reboot.",
+        "Creator says MiniMax experimentation was paused because acceptable results could be achieved without it."
+      ]
     }
   ]
 }

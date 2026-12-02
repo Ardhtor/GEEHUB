@@ -35,7 +35,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,310px);gap:12
 #status{min-height:18px;color:var(--muted);font:10px ui-monospace,monospace;letter-spacing:.08em}
 footer{display:flex;justify-content:space-between;gap:12px;color:#75847e;font:10px ui-monospace,monospace;letter-spacing:.08em;border-top:1px solid var(--line);padding-top:10px}
 svg text{font-family:ui-monospace,monospace;user-select:none}
-.map-node{cursor:pointer}.map-node:focus{outline:none}.map-node:focus circle,.map-node:focus path{stroke:#fff;stroke-width:3}
+.map-node{cursor:pointer;touch-action:manipulation}.map-node circle,.map-node path{transition:stroke var(--gh-motion-base) var(--gh-ease),filter var(--gh-motion-base) var(--gh-ease),opacity var(--gh-motion-base) var(--gh-ease)}.map-node:hover circle{filter:drop-shadow(0 0 7px var(--gh-presence))}.map-node.selected circle{stroke:var(--gh-accent);stroke-width:2.2}.map-node:focus{outline:none}.map-node:focus circle,.map-node:focus path{stroke:#fff;stroke-width:3}
 @media(max-width:800px){body{grid-template-rows:auto auto auto auto}header{align-items:flex-start;flex-direction:column}main{grid-template-columns:1fr}#side{min-height:220px}#mapPanel,#mapSvg{min-height:380px}footer{flex-direction:column}}
 </style>
 <link rel="stylesheet" href="../engine/design-tokens.css">

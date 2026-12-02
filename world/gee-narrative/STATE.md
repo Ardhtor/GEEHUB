@@ -1,6 +1,6 @@
 # GEEHUB construction state
 
-Updated: 2026-11-29
+Updated: 2026-12-02
 
 ## File-backed temporal scene-plate construction added — 2026-11-28
 - `core/camera-registration-files.js` now exports `readCameraRegistrationFrameInputsFromFiles()`. It reopens the exact manifest, segmentation sidecar, source-frame index, source PNGs, body masks, protected-face masks, persisted camera-registration JSON, and adjacent camera receipt. It rechecks every digest and confirms the camera artifact was measured against the same manifest revision, sequence, frame timestamps, and file identities.
@@ -357,3 +357,16 @@ Each item changes status only when evidence exists.
 - readyForExport and pixelSemanticsVerified remain false. No personal footage, local Mac, Dropbox mirror, or Resolve session was accessed.
 - Package workflow 46735072925 was still in progress at the last check, held at dependency installation (apt-get); no test pass is claimed yet. Repository-data workflow 46735073025 passed its world, Python, UI-regression, persistent-world, Long Play, and constellation checks but failed browser repository-link validation for the four stale embedded project tuples information-portability, lineage-pantheon, hubby, and media-tools.
 - Next: replace the synthetic body-layer/batch fixture with an actual render:batch output, and separately exercise FFmpeg extraction against a synthetic source video so the source-derivation claim is produced rather than fixture-supplied. Then continue into clothing/depth response and Resolve assembly.
+
+
+## Actual batch-render output reaches sequence composition — 2026-12-02
+
+- sequence-file-compositor.js no longer assumes that a segmentation frame-set id must be named frame-sequence-<sequenceId>-segmentation. The bridge manifest already assigns frame-set ids; the sequence reader now requires a non-empty recorded id and the exact registered sidecar SHA-256. This preserves the byte-level lineage check without imposing a second naming scheme.
+- frame-batch-renderer.test.js adds a real-media integration path. It creates a two-frame lossless FFV1 Matroska clip from a still PNG, updates the immutable source checksum in the manifest and render job, runs extractSourceFrames(), then runs renderGrowthFrameBatchFiles() with real FFmpeg/FFprobe. The resulting batch receipt and actual body-layer PNGs are passed into composeGrowthFrameSequenceFiles().
+- A neutral no-body-holes plate isolates the batch-to-compositor boundary. Its camera record is measured in memory from the extracted frames with empty masks, and the artifact is written without file-backed source evidence. Consequently cameraRegistrationIndependentlyVerified=false remains explicit; this test does not upgrade the camera claim.
+- The existing deformation mesh does not cover every pixel in the registered body mask. The expected sequence is therefore partial-sequence: every frame is accounted for, source derivation and pixel revalidation are true from the actual batch receipt, protected-face preservation is retained, but readyForAssembly=false, readyForExport=false, and pixelSemanticsVerified=false.
+- Package workflow [46961539604](https://github.com/Ardhtor/GEEHUB/actions/runs/46961539604) reached the Node suite but failed before running the new test because the first committed test draft ended with a stray literal newline escape at line 812. Commit a5655c2becc19cf97cf19a37651b508190ad631e removes that syntax error. The new test block passes an isolated Node syntax check. The corrected branch revision has not yet returned a package workflow result.
+- The FFmpeg fixture command was independently exercised in the available container: FFprobe reported two frames at 0.0 and 0.5 seconds with 2/1 average frame rate; FFmpeg extracted two identical 8x8 PNGs from the lossless source. This checks the media-generation portion only, not the repository test or renderer.
+- Repository-data workflow [46961539739](https://github.com/Ardhtor/GEEHUB/actions/runs/46961539739) failed at browser repository-link validation; browser syntax, world/map coverage, portable jam, UI-registry, persistent-world, Long Play, and constellation checks passed. It is separate from the Studio package test.
+- No local Mac, personal footage, Dropbox mirror, or Resolve session was accessed. The repository could not be cloned in the container because github.com DNS resolution failed.
+- Next: obtain a passing package run for the corrected revision, then join the file-backed camera/scene-plate path to the actual batch receipt in one fixture. That will require a three-frame source with independently moving subject masks so the donor plate has at least two visible donor frames per repaired pixel. Clothing/depth response and Resolve export remain open.

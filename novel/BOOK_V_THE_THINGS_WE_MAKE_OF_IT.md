@@ -4043,7 +4043,7 @@ Joseph closed the notebook. “And after that?”
 
 &emsp;&emsp;The plans on the wall recorded the route that still needed work. The notebooks held measurements and corrections. Nothing there recorded the way Rowan had delayed putting his pencil away, or Beast's request that Ellis stay, or Andrew's wish to be sought, or Santa's quiet satisfaction when God Daddy stood beside him. Those things were not less real because no one had written them down. They were simply still being lived.
 
-## Chapter XXIII — The Man Who Chose to Serve
+## Chapter XXIII — A Man's Own Terms
 
 &emsp;&emsp;Micah arrived carrying Kirk's coat over one arm and a small case of tools in the other hand. He was a large man, broad through the shoulders and chest, thickly built through the legs, with the unhurried physical confidence of someone accustomed to taking up space without apologising for it. His clothes fitted him closely. His manner was quieter than his size suggested, attentive without being timid, and his eyes went first to Kirk.
 
@@ -4189,7 +4189,7 @@ Joseph closed the notebook. “And after that?”
 
 
 
-# Chapter XXIV — The Things a Deck Reveals
+# Chapter XXIV — The Duelists' Table
 
 &emsp;&emsp;Andrew brought the first deck into the common room in a biscuit tin, which was how Kirk knew he had been planning something for longer than he intended to admit.
 
@@ -4453,7 +4453,7 @@ Joseph closed the notebook. “And after that?”
 
 &emsp;&emsp;The cards were gathered into their separate tins. Nobody's deck had been declared the best. The game had begun to show them what each man was prepared to risk, what he would protect, and how quickly he could change his mind when the field changed. They would return to it because they wanted to know what happened next.
 
-## Chapter XXV — The Men Who Took the Work
+## Chapter XXV — The Crew Takes Command
 
 &emsp;&emsp;The shipping crew arrived before the meeting had been called. They came together but did not move as one body: Sandta carried the route sheets, Ellis had a tablet under one arm, and the others brought notebooks, gloves, a coil of measuring tape and a list that had plainly been argued over several times. Rowan had expected a request for more hours. Sandta put the papers on the table and said, “We want the work.”
 
@@ -4746,7 +4746,7 @@ Joseph closed the notebook. “And after that?”
 &emsp;&emsp;And somewhere beyond the room, the men were already beginning the next day's work.
 
 
-# Chapter XXV — After the Last Card
+# Chapter XXVI — The Test of Defeat
 
 &emsp;&emsp;Andrew put a second sheet beside the rules. It was headed **AFTER THE MATCH**. Underneath he had written: *The result is final. The person is not.*
 
@@ -4879,7 +4879,7 @@ Joseph closed the notebook. “And after that?”
 &emsp;&emsp;Andrew revised the sheet: *A player may be disappointed without being unsporting. A winner may be pleased without demanding submission. A rematch is an invitation, never an obligation. Do not console a man by telling him the loss did not matter. Ask what it mattered to him.*
 
 
-# Chapter XXVI — The House Always Knows
+# Chapter XXVII — The Cheating Machine
 
 &emsp;&emsp;The first computer opponent was called House. Andrew had made it to test the rules when nobody else was available, and had given it three difficulty settings: Courteous, Competitive, and Unfair. The last was meant as a joke. God Daddy selected it before Andrew could explain.
 

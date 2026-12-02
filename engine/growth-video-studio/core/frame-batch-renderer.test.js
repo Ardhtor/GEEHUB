@@ -16,6 +16,7 @@ import { estimateFixedCameraRegistration } from "./camera-registration.js";
 import { buildTemporalScenePlate } from "./temporal-scene-plate.js";
 import { writeTemporalScenePlateArtifact } from "./scene-plate-artifact.js";
 import { composeGrowthFrameSequenceFiles } from "./sequence-file-compositor.js";
+import { decodeBinaryMaskPng } from "./mask-pixels.js";
 
 const SIGNATURE = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
 const sha256 = value => createHash("sha256").update(value).digest("hex");
@@ -733,8 +734,14 @@ test("composes actual batch-renderer files after FFmpeg source revalidation", { 
   assert.equal(batch.sourceFramePixelsRevalidated, true);
   assert.equal(batch.registeredSidecars.segmentation.frameSetId, "segmentation-001");
 
+  const segmentationSidecarPath = path.join(
+    input.dropboxRoot, "GEEHUB", "Bridge", "registered", "segmentation.json"
+  );
+  const segmentation = JSON.parse(await readFile(segmentationSidecarPath, "utf8"));
   const cameraFrames = [];
-  for (const indexed of extraction.index.frames) {
+  const plateFrames = [];
+  for (let offset = 0; offset < extraction.index.frames.length; offset += 1) {
+    const indexed = extraction.index.frames[offset];
     const source = decodeRgbaPng(await readFile(path.join(extractedDirectory, indexed.file)));
     const emptyMask = new Uint8Array(source.width * source.height);
     cameraFrames.push({
@@ -743,6 +750,22 @@ test("composes actual batch-renderer files after FFmpeg source revalidation", { 
       source,
       bodyMask: { width: source.width, height: source.height, pixels: emptyMask },
       faceMask: { width: source.width, height: source.height, pixels: new Uint8Array(emptyMask) }
+    });
+    const segmented = segmentation.frames[offset];
+    const bodyRelative = decodeURIComponent(segmented.bodyMask.uri.slice("dropbox://GEEHUB/".length));
+    const faceRelative = decodeURIComponent(segmented.faceMask.uri.slice("dropbox://GEEHUB/".length));
+    const bodyMask = decodeBinaryMaskPng(await readFile(
+      path.join(input.dropboxRoot, "GEEHUB", ...bodyRelative.split("/"))
+    ));
+    const faceMask = decodeBinaryMaskPng(await readFile(
+      path.join(input.dropboxRoot, "GEEHUB", ...faceRelative.split("/"))
+    ));
+    plateFrames.push({
+      frame: indexed.frame,
+      timeSeconds: indexed.timeSeconds,
+      source,
+      bodyMask,
+      faceMask
     });
   }
   const camera = estimateFixedCameraRegistration(cameraFrames, {
@@ -762,21 +785,19 @@ test("composes actual batch-renderer files after FFmpeg source revalidation", { 
   });
   assert.equal(camera.status, "verified");
 
-  // This neutral no-hole plate isolates the real batch-to-compositor handoff.
-  // It deliberately carries no file-backed source-evidence claim.
-  const plate = buildTemporalScenePlate(cameraFrames, camera);
-  assert.equal(plate.status, "no-body-holes");
+  // The legacy plate uses the registered masks but has no donor pixels.
+  // Every hidden pixel remains unresolved; no file-backed camera claim is made.
+  const plate = buildTemporalScenePlate(plateFrames, camera);
+  assert.equal(plate.status, "partial");
   const sceneArtifact = await writeTemporalScenePlateArtifact({
     plate,
     cameraRegistration: camera,
-    outputDirectory: path.join(input.root, "neutral-scene-plate")
+    outputDirectory: path.join(input.root, "partial-scene-plate")
   });
   const composed = await composeGrowthFrameSequenceFiles({
     batchReceiptPath: batch.receiptPath,
     sourceFrameIndexPath: extraction.indexPath,
-    segmentationSidecarPath: path.join(
-      input.dropboxRoot, "GEEHUB", "Bridge", "registered", "segmentation.json"
-    ),
+    segmentationSidecarPath,
     scenePlateDirectory: sceneArtifact.outputDirectory,
     outputDirectory: path.join(input.root, "composited-sequence"),
     dropboxRoot: input.dropboxRoot

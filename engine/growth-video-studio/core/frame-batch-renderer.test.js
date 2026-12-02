@@ -12,6 +12,10 @@ import { createBridgeManifest, addBridgeFrameSet, queueBridgeRenderJob } from ".
 import { encodeRgbaPng, decodeRgbaPng } from "./rgba-png.js";
 import { renderGrowthFrameBatchFiles } from "./frame-batch-renderer.js";
 import { extractSourceFrames } from "./source-frame-extractor.js";
+import { estimateFixedCameraRegistration } from "./camera-registration.js";
+import { buildTemporalScenePlate } from "./temporal-scene-plate.js";
+import { writeTemporalScenePlateArtifact } from "./scene-plate-artifact.js";
+import { composeGrowthFrameSequenceFiles } from "./sequence-file-compositor.js";
 
 const SIGNATURE = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
 const sha256 = value => createHash("sha256").update(value).digest("hex");
@@ -680,3 +684,129 @@ test("independently revalidates a real extracted sequence against its source vid
   assert.deepEqual(await readFile(input.sourcePath), sourceBytes);
 });
 
+test("composes actual batch-renderer files after FFmpeg source revalidation", { skip: !hasFfmpegTools }, async t => {
+  const input = await fixture(t);
+  const stillPath = path.join(input.root, "static-source.png");
+  const sourcePath = input.sourcePath.replace(/\\.mp4$/, ".mkv");
+  await writeFile(stillPath, makeSource(0));
+  await rm(input.sourcePath);
+
+  const manifest = JSON.parse(await readFile(input.manifestPath, "utf8"));
+  const job = JSON.parse(await readFile(input.renderJobPath, "utf8"));
+  manifest.source.name = "portrait-source.mkv";
+  manifest.source.uri = "dropbox://GEEHUB/Sources/portrait-source.mkv";
+  job.source.name = manifest.source.name;
+  job.source.uri = manifest.source.uri;
+
+  execFileSync("ffmpeg", [
+    "-hide_banner", "-loglevel", "error",
+    "-loop", "1", "-framerate", "2", "-i", stillPath,
+    "-frames:v", "2", "-c:v", "ffv1", "-level", "3",
+    "-pix_fmt", "bgra", "-f", "matroska", sourcePath
+  ], { stdio: "pipe" });
+  const sourceBytes = await readFile(sourcePath);
+  manifest.source.checksum = sha256(sourceBytes);
+  job.source.checksum = manifest.source.checksum;
+  await Promise.all([
+    writeFile(input.manifestPath, JSON.stringify(manifest, null, 2) + "\\n"),
+    writeFile(input.renderJobPath, JSON.stringify(job, null, 2) + "\\n")
+  ]);
+  input.sourcePath = sourcePath;
+
+  const extractedDirectory = path.join(input.root, "real-composed-extracted-frames");
+  const extraction = await extractSourceFrames({
+    manifestPath: input.manifestPath,
+    segmentationFrameSetId: "segmentation-001",
+    outputDirectory: extractedDirectory,
+    dropboxRoot: input.dropboxRoot
+  });
+  const batch = await renderGrowthFrameBatchFiles({
+    manifestPath: input.manifestPath,
+    renderJobPath: input.renderJobPath,
+    deformationPlansPath: input.deformationPlansPath,
+    sourceFrameIndexPath: extraction.indexPath,
+    outputDirectory: path.join(input.root, "rendered-composition-body-layers"),
+    dropboxRoot: input.dropboxRoot
+  });
+  assert.equal(batch.status, "complete");
+  assert.equal(batch.sourceFrameDerivationVerified, true);
+  assert.equal(batch.sourceFramePixelsRevalidated, true);
+  assert.equal(batch.registeredSidecars.segmentation.frameSetId, "segmentation-001");
+
+  const cameraFrames = [];
+  for (const indexed of extraction.index.frames) {
+    const source = decodeRgbaPng(await readFile(path.join(extractedDirectory, indexed.file)));
+    const emptyMask = new Uint8Array(source.width * source.height);
+    cameraFrames.push({
+      frame: indexed.frame,
+      timeSeconds: indexed.timeSeconds,
+      source,
+      bodyMask: { width: source.width, height: source.height, pixels: emptyMask },
+      faceMask: { width: source.width, height: source.height, pixels: new Uint8Array(emptyMask) }
+    });
+  }
+  const camera = estimateFixedCameraRegistration(cameraFrames, {
+    maxPixels: 64,
+    maxFrames: 2,
+    maxMaskSamples: 128,
+    maxComparisons: 5000,
+    maxSamples: 16,
+    maxTranslationPx: 1,
+    sampleStep: 1,
+    minSamples: 4,
+    minPatchStd: 1,
+    minValidSampleRatio: 0.5,
+    maxMedianDescriptorError: 0.5,
+    minTranslationImprovement: 0.04,
+    minTranslationImprovementRatio: 0.15
+  });
+  assert.equal(camera.status, "verified");
+
+  // This neutral no-hole plate isolates the real batch-to-compositor handoff.
+  // It deliberately carries no file-backed source-evidence claim.
+  const plate = buildTemporalScenePlate(cameraFrames, camera);
+  assert.equal(plate.status, "no-body-holes");
+  const sceneArtifact = await writeTemporalScenePlateArtifact({
+    plate,
+    cameraRegistration: camera,
+    outputDirectory: path.join(input.root, "neutral-scene-plate")
+  });
+  const composed = await composeGrowthFrameSequenceFiles({
+    batchReceiptPath: batch.receiptPath,
+    sourceFrameIndexPath: extraction.indexPath,
+    segmentationSidecarPath: path.join(
+      input.dropboxRoot, "GEEHUB", "Bridge", "registered", "segmentation.json"
+    ),
+    scenePlateDirectory: sceneArtifact.outputDirectory,
+    outputDirectory: path.join(input.root, "composited-sequence"),
+    dropboxRoot: input.dropboxRoot
+  });
+
+  assert.equal(composed.status, "complete");
+  assert.equal(composed.compositionStatus, "partial-sequence");
+  assert.equal(composed.allFramesAccountedFor, true);
+  assert.equal(composed.frameCount, 2);
+  assert.equal(composed.sourceFrameDerivationVerified, true);
+  assert.equal(composed.sourceFramePixelsRevalidated, true);
+  assert.equal(composed.cameraRegistrationIndependentlyVerified, false);
+  assert.equal(composed.pixelSemanticsVerified, false);
+  assert.equal(composed.protectedFacePixelsPreserved, true);
+  assert.equal(composed.readyForAssembly, false);
+  assert.equal(composed.readyForExport, false);
+  assert.ok(composed.counts.transformedBodyPixels > 0);
+  assert.ok(composed.counts.unresolvedPixels > 0);
+
+  for (const frame of composed.frames) {
+    assert.equal(frame.readyForAssembly, false);
+    assert.ok(frame.counts.unresolvedPixels > 0);
+    const outputBytes = await readFile(path.join(composed.outputDirectory, frame.file));
+    assert.equal(sha256(outputBytes), frame.sha256);
+    const frameReceipt = JSON.parse(await readFile(
+      path.join(composed.outputDirectory, frame.receiptFile), "utf8"
+    ));
+    assert.equal(frameReceipt.sourceFrameDerivationVerified, true);
+    assert.equal(frameReceipt.cameraRegistrationIndependentlyVerified, false);
+  }
+  assert.deepEqual(await readFile(input.sourcePath), sourceBytes);
+});
+\n

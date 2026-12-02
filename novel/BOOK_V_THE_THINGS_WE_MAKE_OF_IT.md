@@ -1798,7 +1798,7 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;When the others dispersed, Kirk remained beside the new statement. Joseph came to stand with him. Their shoulders touched.
 
-&emsp;“Do you believe it?” Joseph asked.
+&emsp;&emsp;“Do you believe it?” Joseph asked.
 
 &emsp;&emsp;“Yes.”
 

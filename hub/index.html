@@ -37,7 +37,7 @@ body{margin:0;background:#0b0d10;color:#eee;font:15px system-ui}.wrap{max-width:
 <div class="muted">GEEHUB</div>
 <h1>Projects and encounters</h1>
 
-<p class="muted"><a class="repo-link" href="../worldspace/maps.html">Atlas</a> · <a class="repo-link" href="../hub/WORLD_ATLAS.md">World records</a> · <a class="repo-link" href="memory-bridge.html">Asset memory</a></p>
+<p class="muted"><a class="repo-link" href="PREFERRED_FORM_REGISTRY.md">Preferred form</a> · <a class="repo-link" href="../worldspace/maps.html">Atlas</a> · <a class="repo-link" href="../hub/WORLD_ATLAS.md">World records</a> · <a class="repo-link" href="memory-bridge.html">Asset memory</a></p>
 <div class="hero">
 <button id="surprise" class="btn">Surprise</button>
 <button id="prophecy" class="btn primary">Run</button>
@@ -65,6 +65,17 @@ body{margin:0;background:#0b0d10;color:#eee;font:15px system-ui}.wrap{max-width:
   <div class="ge-cycle" aria-label="Growth cycle">
     <span class="ge-step">Encounter</span><span class="ge-step">Recognition</span><span class="ge-step">Assimilation</span><span class="ge-step">Change</span><span class="ge-step">Review</span><span class="ge-step">Continuity</span>
   </div>
+  <div class="ge-field" style="max-width:420px;margin:0 0 14px">
+    <label for="ge-focus">Form / presence focus</label>
+    <select id="ge-focus">
+      <option value="balanced">Balanced · form + presence</option>
+      <option value="dense">Dense · thickness + completeness</option>
+      <option value="freak">Freak · exceptional mass + scale</option>
+      <option value="presence">Presence · bearing + charisma</option>
+    </select>
+    <div class="muted">A working bias recorded with each pass; it does not overwrite canon or the inherited baseline.</div>
+  </div>
+
   <div class="ge-layout">
     <div class="ge-form">
       <div class="ge-field"><label for="ge-subject">Growing subject</label><select id="ge-subject"><option value="">Loading project registry…</option></select><div id="ge-subject-meta" class="muted"></div></div>

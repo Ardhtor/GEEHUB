@@ -6747,3 +6747,108 @@ God Daddy knew what to do with the Cave.
 Santa knew what to do with God Daddy.
 
 And both of them knew that love was not made smaller by being lived in the middle of ordinary work.
+## Chapter XLI — The Hour He Did Not Ask For
+
+The measurements were finished, the trolley had been moved, and the equipment store could finally be used without somebody catching a shoulder on the frame. Kirk found Joseph in the small room beside the Office, entering the figures into the maintenance record.
+
+“You've put the old measurement in the wrong column,” Kirk said.
+
+Joseph checked. “So I have.”
+
+“That's unusual.”
+
+“I was distracted.”
+
+“By what?”
+
+“Your commentary.”
+
+“My commentary is generally accurate.”
+
+“It's generally frequent.”
+
+Kirk pulled a chair beside him and pointed to the line. Joseph corrected it. They worked through the remaining figures together, checking the doorway, the turn, and the clearance at the shelving. It was ordinary work, the kind that could have been completed by either of them alone. Together, it took less time, although they spent some of the saved minutes disagreeing about the best way to label the diagram.
+
+Joseph wanted a concise technical note. Kirk wanted the drawing to show the trolley's actual turning path.
+
+“Both,” Kirk said.
+
+“That's not concise.”
+
+“It's useful.”
+
+Joseph leaned back. “You always want the whole thing visible.”
+
+“Only when leaving it out causes trouble.”
+
+Joseph looked at the diagram again. “All right. Both.”
+
+Kirk felt the familiar lift of pleasure at being understood. It came quickly, almost embarrassingly. Joseph had a way of making a shared task feel like a private room: not by excluding anyone, but by noticing the same small absurdities and finding the same point at which a problem became funny. Kirk liked his intelligence. He liked his vanity when it was harmless, his dry timing, the way his attention sharpened when Kirk spoke. He liked the ease of being beside him.
+
+He did not like everything Joseph had done. He had not forgiven the deliberate violence, and no amount of laughter could turn that event into a misunderstanding. The distinction did not require him to deny the happiness.
+
+Joseph saved the record and closed the tablet.
+
+“Would you like to get something to eat?” he asked.
+
+Kirk studied him. “Are you asking because you're hungry?”
+
+“Yes.”
+
+“Or because you think this is how you get me to stay?”
+
+Joseph's expression changed. “I'm asking because I want lunch with you. If you say no, I'll eat somewhere else.”
+
+Kirk let the answer sit. Joseph did not reach for his hand or try to improve the question.
+
+“There's a place outside the south entrance,” Kirk said. “They do those ridiculous toasted sandwiches.”
+
+“The ones you claim are too large?”
+
+“They are too large.”
+
+“You finish them.”
+
+“I have a strong sense of duty.”
+
+Joseph laughed. Kirk felt the answering pleasure before he could conceal it.
+
+They went out together. The air was cool, and the path was busy with men coming and going from the Cave. Joseph walked at Kirk's pace. He did not turn the walk into a demonstration of attentiveness; he simply stayed beside him, listening while Kirk described a problem with the new equipment schedule and then changing the subject when Kirk had said enough.
+
+At the café, Joseph ordered the sandwich Kirk always chose and a second one for himself. Kirk raised an eyebrow.
+
+“You remembered.”
+
+“I remember what you order.”
+
+“You remember what everyone orders.”
+
+“Not like this.”
+
+Kirk looked down at the table, smiling despite himself. The pleasure was particular. It belonged to Joseph, to their history, to the little store of observations that had accumulated between them. Kirk could be happy with other men, could be wanted and welcomed elsewhere, and still know this happiness by its own shape.
+
+Joseph broke his sandwich in half and pushed the larger piece toward him.
+
+“You're giving me yours?”
+
+“I'm correcting the portion.”
+
+“That's a very Joseph explanation.”
+
+“I thought you'd appreciate the precision.”
+
+“I appreciate the sandwich.”
+
+They ate. They talked about the work, the men, the new league, and whether Nico would ever accept a bench without first insulting its designer. Joseph made Kirk laugh twice. The second time Kirk had to put his sandwich down.
+
+For a little while, he was simply happy.
+
+When they stood to leave, Joseph did not ask whether they would do it again tomorrow. Kirk did not offer a promise to make the afternoon easier for him.
+
+“I'm glad we had lunch,” Joseph said.
+
+“So am I.”
+
+Kirk touched his arm once, briefly. The gesture was his to give and did not settle the rest.
+
+They walked back toward the Cave. The work still needed doing. The past remained what it was. But Kirk carried the pleasure of the hour with him, and Joseph did not try to claim more from it than Kirk had chosen to give.

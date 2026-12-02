@@ -1,8 +1,6 @@
 # GEEHUB Narrative Jammer
 
-This is the easiest door into the constellation.
-
-Open `index.html`. Press **SURPRISE ME** when you do not know what to work on. Press **FOCUS: BODY** when you want a concrete visual anchor. When a collision feels alive, press **MAKE IT** and the jammer turns the thought into a tiny artifact brief.
+The Atlas is the spatial entry point to the constellation. Open `../worldspace/maps.html` to enter the territories and follow authored routes. Open `index.html` for the creative workbench. Press **SURPRISE ME** when you do not know what to work on. Press **FOCUS: BODY** when you want a concrete visual anchor. When a collision feels alive, press **MAKE IT** and the jammer turns the thought into a tiny artifact brief.
 
 The design intentionally borrows lessons already present in the wider repository family. The older Stable Diffusion work demonstrates the value of immediate controls, visible variation, saved generation parameters, and the ability to move from one result to another without rebuilding the whole context. The writing/research work emphasizes practice as recursive: act, examine the action, examine the examination, and let the resulting conclusions feed the next action. GEEHUB combines those instincts into a small creative loop.
 

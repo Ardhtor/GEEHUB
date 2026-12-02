@@ -1,4 +1,4 @@
-# Book IV — Knowing What to Do Given the Situation
+# Book IV — Knowing What to Do in the Situation
 
 *A Joseph-centred novel.*
 

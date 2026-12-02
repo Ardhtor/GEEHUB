@@ -137,7 +137,7 @@ This is the local navigation page for `novel/`. The lists below link to immediat
 
 ## Book III — The Many Open Ends
 
-- [The Many Open Ends — working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Book III source; current narrative reaches Section LIX, “A Ruling,” where God Daddy closes a bridge pending inspection, assigns responsibilities, and later reopens it after verified repair.
+- [The Many Open Ends — working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Book III source; current narrative reaches Section LXVII, “The Cup Without a Claim,” where Kirk and Joseph repair a cabinet hinge and share coffee without confusing happiness with forgiveness.
 
 ## Kirk Expedition — separate long-form narrative
 
@@ -178,4 +178,9 @@ The Kirk Expedition is an independent, unnumbered narrative. It follows the chan
 
 ## Book IV — The Office
 
-- [Book IV — The Art of Being Unforgivable](./BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md) — Chapter XXVII, “The Office,” establishes the Office as a growing institution and continuing plot engine for requests, complaints, appeals, personal arrangements, and shared continuity.
+- [Book IV — The Art of Being Unforgivable](./BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md) — Chapter XLI, “The Hour He Did Not Ask For,” continues the Cave's practical work and develops Kirk and Joseph's chosen companionship without treating it as forgiveness.
+
+
+## Book V — The Things We Make of It
+
+- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — Chapter VI, “The Joke That Kept Its Shape,” follows Kirk and Joseph repairing the eastern-room frame; their happiness is allowed to be real without erasing the past.

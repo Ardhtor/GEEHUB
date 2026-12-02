@@ -183,4 +183,4 @@ The Kirk Expedition is an independent, unnumbered narrative. It follows the chan
 
 ## Book V — The Things We Make of It
 
-- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter XVI, “The Reference Wall.” Chapter XIII, “The Corps,” develops the men's shared organisation; Chapter XV, “The Work That Followed,” begins a paid refurbishment proposal; Chapter XVI makes bodybuilding references part of the men's research and workshop design, keeping Eric Janicki, Ian Valliere, James Hollingshead, and Ryan Humiston distinct as real people and source influences. Kirk's reference method separates provenance, observation, interpretation, and design implications.
+- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter XXI, “The Western Loop.” The men's ensemble perspective continues through the corps' practical work, reference research, shipping community, and the visitor's integration into the grounds. Chapter XXI records a user-led route survey, with measurements, observations, interpretations, proposals, and unresolved checks kept distinct.

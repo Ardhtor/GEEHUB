@@ -1,8 +1,9 @@
+import '../engine/geehub-core.js';
 const $=id=>document.getElementById(id);
 const NS='http://www.w3.org/2000/svg', W=1000,H=700;
 const svg=$('mapSvg');
-const state={scale:'WORLD',layers:new Set(['ROUTES','PLACES','MEMORY']),selected:null};
-let data={world:null,spatial:null,detailed:null,current:null,worldState:null};
+const state={scale:'WORLD',layers:new Set(['ROUTES','PLACES','MEMORY']),selected:null,projectTerritory:'all',projectQuery:''};
+let data={world:null,spatial:null,detailed:null,current:null,worldState:null,currentWorld:null,projects:[],territories:[],unmappedTerritories:[],actors:[]};
 function recordMapAction(type,details){
  try{window.GEEHUB_INTERACTION?.record(type,{source:'TRACTUS ATLAS',section:'atlas',...details});}catch(error){console.warn('Atlas event was not queued',error);}
 }
@@ -16,6 +17,8 @@ function baseMap(title){clear();node('rect',{x:0,y:0,width:W,height:H,fill:'#091
 function detail(item,kind,scale,coords,path){$('detailName').textContent=item.name||item.id;$('detailText').textContent=item.description||item.lore||'No descriptive passage has been attached to this record yet.';$('detailId').textContent=item.id||'—';$('detailType').textContent=kind||item.kind||item.type||'PLACE';$('detailCoords').textContent=coords||'—';$('detailScale').textContent=scale||state.scale;$('detailState').textContent=item.id===data.current?.regionId?'CURRENT WORLD LOCATION':'Repository record';$('detailLink').replaceChildren();if(path&&path!=='#'){const a=document.createElement('a');a.href=path.startsWith('./')?'../'+path.slice(2):path.startsWith('../')?path:path.startsWith('/')?'..'+path:'../'+path;a.textContent='OPEN SOURCE RECORD ↗';$('detailLink').appendChild(a)}}
 function selectNode(item,kind,scale,coords,path){
  state.selected=item.id;detail(item,kind,scale,coords,path);renderSelection();
+ if((data.world.regions||[]).some(region=>region.id===item.id)){state.projectTerritory=item.id;const filter=$('projectTerritory');if(filter)filter.value=item.id;renderProjectList();}
+ window.GEEHUB_CORE?.publish('atlas:selection',{id:item.id,name:item.name||item.id,scale});
  recordMapAction('OBSERVE',{title:'Observed '+(item.name||item.id),body:'Inspected '+kind+' '+(item.name||item.id)+' at '+(coords||'unrecorded coordinates')+' on the '+scale+' map.',to:item.id,region_id:item.id,map_kind:kind,map_scale:scale,coordinates:coords});
  window.GEEHUB_ENVIRONMENT?.transition('NOTICE','The Atlas settles around '+(item.name||item.id)+'. Its map record remains intact while the selected place enters view.');
 }
@@ -57,15 +60,76 @@ function renderScales(){
  for(const item of items){const b=htmlNode('button',{type:'button',text:item.label},host);b.classList.toggle('active',state.scale===item.id);b.setAttribute('aria-pressed',String(state.scale===item.id));b.onclick=()=>{const previous=state.scale;state.scale=item.id;state.layers=new Set(item.id==='WORLD'?['ROUTES','PLACES','MEMORY']:['ELEVATION','STONE','LICHEN','WATER','PASSAGES','SETTLEMENTS','MEMORY']);recordMapAction('NAVIGATE',{title:'Entered '+item.label,body:'Changed Atlas scale from '+previous+' to '+item.id+'.',from:previous,to:item.id,map_scale:item.id});window.GEEHUB_ENVIRONMENT?.transition('NOTICE','The Atlas enters '+item.label+'. The new scale inherits only authored coordinates and relationships.');render()};}
 }
 function renderStoryPin(){const pin=data.current;if(!pin){$('storyPinName').textContent='NO ACTIVE ENCOUNTER';$('storyPinStatus').textContent='The shared world-state has no active encounter.';$('storyPinText').textContent='';$('storyPinSource').textContent='';return}const region=(data.world.regions||[]).find(r=>r.id===pin.regionId);$('storyPinName').textContent=pin.regionName||pin.regionId;$('storyPinStatus').textContent=region?'PLACED · CANONICAL WORLD COORDINATES':'UNPLACED · A GEOGRAPHIC SURVEY IS REQUIRED';$('storyPinText').textContent=(pin.intent||'Active encounter')+' / '+(pin.subject?.agent||'unknown subject')+' / scale '+(pin.subject?.scale??'not recorded')+'. '+(pin.delta||[]).join(' · ');$('storyPinSource').textContent='RECORDING / '+(data.worldState?.activeRecording||'not specified')+' / SNAPSHOT '+(data.worldState?.snapshot||'not specified');const link=$('storyPinLink'),source=data.worldState?.activeRecording||'';if(source.startsWith('./')){link.href='../hub/'+source.slice(2);link.hidden=false}else{link.hidden=true}}
+function resolveProjectPath(path){
+ if(!path||path==='#')return '';
+ if(path.startsWith('../'))return path;
+ if(path.startsWith('./'))return '../hub/'+path.slice(2);
+ return '../'+path.replace(/^\//,'');
+}
+function renderProjectList(){
+ const host=$('projectNodes');if(!host)return;
+ const q=state.projectQuery.trim().toLowerCase();
+ const rows=data.projects.filter(project=>{
+  const territoryMatch=state.projectTerritory==='all'||project.territoryIds.includes(state.projectTerritory);
+  const textMatch=!q||[project.name,project.summary,project.description,project.id,...(project.tags||[])].filter(Boolean).join(' ').toLowerCase().includes(q);
+  return territoryMatch&&textMatch;
+ }).sort((a,b)=>String(a.name||a.id).localeCompare(String(b.name||b.id)));
+ host.replaceChildren();
+ for(const project of rows.slice(0,18)){
+  const a=htmlNode('a',{class:'project-node',href:resolveProjectPath(project.path)||'#'},host);
+  a.setAttribute('role','listitem');
+  const title=htmlNode('strong',{text:project.name||project.id},a);
+  const meta=htmlNode('small',{text:(project.status||'status unrecorded')+' · '+(project.territoryIds.length?project.territoryIds.join(', '):'no territory link')},a);
+  if(!project.path||project.path==='#'){a.removeAttribute('href');a.setAttribute('aria-disabled','true');}
+ }
+ $('projectCount').textContent=rows.length+' linked records'+(rows.length>18?' · showing first 18':'');
+}
+function renderConstellation(){
+ const select=$('projectTerritory');if(!select)return;
+ select.replaceChildren();
+ const all=htmlNode('option',{value:'all',text:'All territories'},select);
+ for(const region of data.territories){
+  const option=htmlNode('option',{value:region.id,text:region.name||region.id},select);
+ }
+ select.value=state.projectTerritory;
+ select.addEventListener('change',()=>{state.projectTerritory=select.value;renderProjectList();});
+ $('projectSearch').addEventListener('input',event=>{state.projectQuery=event.target.value;renderProjectList();});
+ const presence=$('presenceNodes');presence.replaceChildren();
+ for(const actor of data.actors){
+  const row=htmlNode('div',{class:'presence-node'},presence);
+  htmlNode('strong',{text:actor.id},row);
+  htmlNode('span',{text:(actor.locationStatus==='located'?'LOCATION RECORDED':'LOCATION UNRESOLVED')+' · '+(actor.last_event_id||'no event')},row);
+ }
+ $('unmappedList').textContent=data.unmappedTerritories.length
+  ? data.unmappedTerritories.length+' territories need authored coordinates: '+data.unmappedTerritories.map(x=>x.name||x.id).join(', ')
+  : 'All '+data.territories.length+' world territories have authored map coordinates.';
+ renderProjectList();
+}
 function render(){renderScales();renderLayers();if(state.scale==='WORLD')drawMacro();else drawLocal(state.scale);renderSelection();if(!$('status').textContent.startsWith('WATER LAYER'))$('status').textContent='DATA LOADED / '+(data.world.regions||[]).length+' WORLD TERRITORIES / '+(data.spatial.routes||[]).length+' WORLD ROUTES';}
 async function load(){
  try{
-  const files=await Promise.all(['../world.json','../hub/spatial-world.json','../geo-cyberspace/detailed-maps.json','../hub/world-state.json'].map(async path=>{const r=await fetch(path,{cache:'no-store'});if(!r.ok)throw new Error(path+' returned '+r.status);return r.json()}));
-  [data.world,data.spatial,data.detailed,data.current]=files;
-  data.worldState=data.current;data.current=data.worldState?.activeEncounter||null;renderStoryPin();
+  const [snapshot,detailedResponse]=await Promise.all([
+   window.GEEHUB_CORE.loadConstellation(),
+   fetch('../geo-cyberspace/detailed-maps.json',{cache:'no-store'}).then(response=>{if(!response.ok)throw new Error('Detailed maps returned '+response.status);return response.json();})
+  ]);
+  data.world=snapshot.world;data.spatial=snapshot.spatial;data.detailed=detailedResponse;
+  data.worldState=snapshot.worldState;data.current=data.worldState?.activeEncounter||null;
+  data.currentWorld=snapshot.currentWorld;data.projects=snapshot.projects;
+  data.territories=snapshot.territories;data.unmappedTerritories=snapshot.unmappedTerritories;data.actors=snapshot.actors;
+  renderStoryPin();renderConstellation();
   state.layers=new Set(['ROUTES','PLACES','MEMORY']);
   render();
-  $('detailText').textContent='The World Survey is the repository-wide geography. Select a territory to open its source record; use the local scales to enter Kingdom Land, Veyrthalis, and the Complex.';
+  $('detailText').textContent='The World Survey is joined to the project registry and durable actor records by explicit IDs. Select a territory to inspect its projects; unresolved character locations remain unresolved until an event records them.';
+  window.GEEHUB_CORE.subscribe(message=>{
+   if(message?.type==='atlas:selection'&&message.detail?.id){
+    const region=data.world.regions.find(item=>item.id===message.detail.id);
+    if(region&&state.selected!==region.id){
+     state.selected=region.id;detail(region,region.kind,'WORLD',region.x+', '+region.y,region.path);renderSelection();
+     state.projectTerritory=region.id;$('projectTerritory').value=region.id;renderProjectList();
+    }
+   }
+  });
+  $('status').textContent='DATA LOADED / '+data.territories.length+' TERRITORIES / '+data.projects.length+' PROJECT RECORDS / '+data.actors.length+' ACTOR RECORDS';
  }catch(error){$('status').textContent='ATLAS DATA COULD NOT LOAD';$('detailText').textContent='Run a local web server from the repository root, then open /worldspace/maps.html. '+error.message;}
 }
 load();

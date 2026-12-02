@@ -1829,3 +1829,303 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 &emsp;&emsp;The principle had not made the world simple. It had made room for more of it: for desire spoken plainly, for restraint chosen freely, for affection without ownership, for work that could be joyful, for privacy that did not have to apologise for itself. The men would still have difficult days. They would still argue, make mistakes, and sometimes fail to recognise what another person needed. But they would no longer mistake endurance for the highest form of virtue.
 
 &emsp;&emsp;They had made a place for ecstasy. Now they would have to live in it.
+
+## Chapter XIII — The Corps
+
+&emsp;&emsp;The first thing Rowan noticed was that the floor plan had become useless.
+
+&emsp;&emsp;He had spent the morning arranging the demonstration space. The eastern hall was cleared, the benches moved to the walls, and a broad central lane left open for the men who wanted to show what they could do. There were places to sit, water at both ends, a quieter room beyond the side doors, and enough room for people to watch without crowding the participants. The plan had been measured twice. Tyler had checked the supports. Kirk had walked the route with Beast, who had approved it with the proviso that nobody call the event a test.
+
+&emsp;&emsp;Then the men began arriving.
+
+&emsp;&emsp;They came in twos and threes, carrying bags, towels, notebooks, food, spare clothes, and the sort of opinions that made a quiet morning impossible. Ellis arrived with Beast. Andrew came back from his few days away and was immediately asked to settle a dispute about the sign-in table. Marco, Rafael, Mateo, Luis, and Nico entered together, already arguing about who had parked where. Tyler had brought two men from the equipment room. Rowan's community team followed with drawings and a stack of printed schedules. By the time God Daddy and Santa came through the doors, the hall sounded less like an organised event and more like a family discovering that it had invited everyone.
+
+&emsp;&emsp;“This is not a demonstration,” Tyler said, looking at the crowd.
+
+&emsp;&emsp;“It is a gathering,” Santa replied.
+
+&emsp;&emsp;“It has a schedule.”
+
+&emsp;&emsp;“A gathering can have a schedule.”
+
+&emsp;&emsp;God Daddy surveyed the hall. “And it has an audience. I see no reason to pretend otherwise.”
+
+&emsp;&emsp;Beast stood near the centre, broad enough now that the space seemed to have been designed around his proportions. He watched the men come in, pleased by the noise and the attention, but he did not mistake the gathering for something arranged on his behalf. They had come to move, to look, to talk, to see one another, and perhaps to find out what their bodies might do when they stopped treating the limits they knew as permanent.
+
+&emsp;&emsp;Kirk stood beside Joseph at the edge of the lane. “How many do you think will take part?”
+
+&emsp;&emsp;“More than the schedule allows.”
+
+&emsp;&emsp;“Then the schedule is wrong.”
+
+&emsp;&emsp;Joseph smiled. “You sound like Andrew.”
+
+&emsp;&emsp;“Andrew is often right about schedules.”
+
+&emsp;&emsp;“He'll be insufferable when he hears that.”
+
+&emsp;&emsp;“He already is.”
+
+&emsp;&emsp;They watched Andrew take the clipboard from Rowan and begin correcting the order. Their shoulders touched. Neither moved away.
+
+&emsp;&emsp;The first demonstrations were ordinary. A man showed a controlled lift. Another crossed the floor with a balance that made the movement look effortless. Mateo and Rafael argued over a sequence, then performed it together to prove that both versions worked. Nico made the room laugh by treating a warm-up as though it were a championship final. Beast moved through a set of poses with deliberate care, letting the men see how his new size changed his stance and the space around him. He was not trying to outdo anyone. He was enjoying the fact that his body had become something he could keep learning.
+
+&emsp;&emsp;Ellis watched from the side. When Beast finished, he offered him water.
+
+&emsp;&emsp;“You look pleased,” Ellis said.
+
+&emsp;&emsp;“I am.”
+
+&emsp;&emsp;“Good.”
+
+&emsp;&emsp;Beast took the bottle. “You don't have to keep checking.”
+
+&emsp;&emsp;“I know. I like checking.”
+
+&emsp;&emsp;“Then I shall allow it.”
+
+&emsp;&emsp;“How generous.”
+
+&emsp;&emsp;“I am known for it.”
+
+&emsp;&emsp;They grinned at one another. Beast drank, then returned the bottle. He liked Ellis's attention, especially because it did not ask him to remain in any particular mood. Ellis could admire him when he was magnificent and sit with him when he was tired. That distinction was becoming important.
+
+&emsp;&emsp;The change began at the far end of the hall.
+
+&emsp;&emsp;No one announced it. There was no flash, no sound from the ceiling, no sudden declaration from God. A man named Peter had been standing with Dev and Jules, listening to an argument about whether the floor markings should be moved. He stopped speaking. His hands opened at his sides. His shoulders rose, not in a shrug but as though a larger frame were finding its place beneath the skin.
+
+&emsp;&emsp;Dev noticed first. “Peter?”
+
+&emsp;&emsp;Peter looked down at himself. “Something's happening.”
+
+&emsp;&emsp;The words travelled across the hall. People stepped back, leaving space. Peter's height increased in a smooth, forceful surge. His chest broadened; his back thickened; his arms and legs gained mass together, the change moving through him as one continuous event. His shirt tightened, then split at the seams. He caught the fabric before it fell and stared at his hands, which had become so much larger that his fingers seemed unfamiliar for a moment.
+
+&emsp;&emsp;He was not hurt. His breathing was deep but steady. His expression had changed from surprise to astonishment, and then to an almost disbelieving grin.
+
+&emsp;&emsp;“I'm still me,” he said.
+
+&emsp;&emsp;“Yes,” Dev answered. “You are.”
+
+&emsp;&emsp;Peter took one careful step. The floor held. He took another. His balance adjusted with him, and his grin widened.
+
+&emsp;&emsp;Then Dev began to grow.
+
+&emsp;&emsp;Jules swore and moved clear. Dev's body expanded in a single gathering movement: shoulders spreading, chest lifting, arms thickening, legs lengthening and strengthening beneath him. His shirt gave way across the upper back. He laughed once, startled by the sound of his own voice, and put a hand against his chest as if checking that the man inside the change had come through intact.
+
+&emsp;&emsp;“I can feel all of it,” he said. “Not pain. Just—everything arriving.”
+
+&emsp;&emsp;Jules looked at him. “Are you all right?”
+
+&emsp;&emsp;“I think I'm better than all right.”
+
+&emsp;&emsp;The third man changed before anyone could answer. Then a fourth, several paces away. A low murmur passed through the hall. It was not panic. The men were recognising the pattern as it spread, though no one yet understood what connected one event to another.
+
+&emsp;&emsp;Across the room, the same force reached the group beside the benches. Mark's frame widened. Rowan, who had been holding the schedule, set it down as his own shoulders began to press against his shirt. He looked at the paper, then at his hands, and gave a short laugh.
+
+&emsp;&emsp;“I suppose the schedule needs another revision.”
+
+&emsp;&emsp;“Rowan,” Kirk called, already moving toward him. “Don't worry about the schedule.”
+
+&emsp;&emsp;“I wasn't worried.”
+
+&emsp;&emsp;“You were holding it like a life raft.”
+
+&emsp;&emsp;“It was a very good schedule.”
+
+&emsp;&emsp;His laugh deepened as the transformation continued. He grew through his shoulders, chest, back, arms, and legs, the increase arriving together rather than in a sequence of isolated changes. His height carried him above the men around him. His face remained unmistakably his own: the same quick eyes, the same alert expression, now framed by a body of extraordinary scale.
+
+&emsp;&emsp;More men were changing. Not all of them. Some stood untouched, watching with their hands raised or resting against their own chests, waiting to see whether anything would happen. Others felt a pressure gathering through their bodies and chose to sit down. One man shook his head and stepped out of the lane. Nobody questioned him.
+
+&emsp;&emsp;God Daddy had moved to the centre of the hall. His voice cut through the noise without becoming a shout.
+
+&emsp;&emsp;“Make room. No crowding. Anyone changing gets space. Anyone not changing stays where he is unless he wants to move. We are not going to turn surprise into a competition.”
+
+&emsp;&emsp;Santa was already guiding two men toward the quiet room. “Water here. Benches clear. Let them decide when they want help.”
+
+&emsp;&emsp;Kirk reached Peter first. “Can you hear me?”
+
+&emsp;&emsp;“Of course.”
+
+&emsp;&emsp;“Any pain?”
+
+&emsp;&emsp;“No. Heat. Pressure. A lot of new weight.”
+
+&emsp;&emsp;“Dizziness?”
+
+&emsp;&emsp;“No.”
+
+&emsp;&emsp;“Do you want to sit?”
+
+&emsp;&emsp;Peter considered. “Not yet.”
+
+&emsp;&emsp;“Then don't. Take your time.”
+
+&emsp;&emsp;Joseph had joined Kirk. He was watching the changing men without trying to make the events fit a theory. There were too many differences: some changes were rapid, others took longer; some men grew by a remarkable amount, others by so much that the room itself seemed to shrink around them. A few stopped at a new scale and stood quietly. Others continued for several breaths, their bodies expanding in broad, coordinated waves.
+
+&emsp;&emsp;Beast watched from the centre lane. His expression had gone still with recognition. He knew the sensation: the body arriving all at once, the old dimensions giving way, the mind remaining present through every second. But this was not his event repeated. Each man was having his own.
+
+&emsp;&emsp;“It's happening to the corps,” he said.
+
+&emsp;&emsp;Tyler looked at him. “The corps?”
+
+&emsp;&emsp;Beast gestured toward the hall. “All of them. Not one man being made an exception. A whole body of men, changing together.”
+
+&emsp;&emsp;God Daddy heard him. “Then let the name stand, provided nobody thinks it means they have to move as one.”
+
+&emsp;&emsp;“They don't,” Beast said. “They can be a corps and still be themselves.”
+
+&emsp;&emsp;“Ten points,” God Daddy said. “For once, an excellent distinction made before lunch.”
+
+&emsp;&emsp;Santa glanced at Him. “You have no idea what time it is.”
+
+&emsp;&emsp;“I know when a distinction deserves points.”
+
+&emsp;&emsp;The laughter that followed broke the tension. A few of the men laughed while still growing. One of them had to stop and lean forward, hands on his thighs, because the sudden increase in his legs had changed the way his weight settled. Another looked at his enormous shoulders and said, with genuine wonder, “I am going to need a different jacket.”
+
+&emsp;&emsp;“Several,” Tyler said.
+
+&emsp;&emsp;“I was hoping for one.”
+
+&emsp;&emsp;“You have become unreasonable.”
+
+&emsp;&emsp;“I was unreasonable before.”
+
+&emsp;&emsp;“True.”
+
+&emsp;&emsp;The changes continued, then began to settle. Some men stood taller than Beast had been before his own breakthrough. Others were broader, heavier, or more densely built, their proportions distinct rather than copied from a common template. One man's shoulders seemed almost architectural, while another had gained an immense chest and back without losing the quickness in his feet. There was no single ideal body emerging from the event. The corps was becoming larger, not more uniform.
+
+&emsp;&emsp;When the last of the changes quieted, the hall was full of men who had to look twice at one another. Their clothes were in disarray. The benches had been pushed back. The schedule lay abandoned on the floor, and the water station had become the busiest place in the building.
+
+&emsp;&emsp;Rowan looked down at himself. “I can't believe I was trying to organise this by time slot.”
+
+&emsp;&emsp;“You did organise it,” Andrew said. “It gave us a place to be when it happened.”
+
+&emsp;&emsp;“That's a generous interpretation.”
+
+&emsp;&emsp;“It's also true.”
+
+&emsp;&emsp;Peter was still smiling. Dev had taken a seat, not because he was unwell but because he wanted to feel the new balance of his body before trying to walk again. Jules stood beside him, talking quietly. Mark had discovered that his hands could span the width of a water bottle in a way that made him laugh every time he looked down.
+
+&emsp;&emsp;Kirk moved between them with a notebook. He recorded what each man wanted recorded: approximate changes in height and proportions, the order in which sensations had appeared, whether the event had been sudden or extended, and what the men wanted to test later. He did not call the measurements proof of a mechanism. Joseph made a separate record of what they had observed and what remained unknown.
+
+&emsp;&emsp;“We should not write that the corps caused it,” Joseph said. “We know the changes occurred together. We don't know why.”
+
+&emsp;&emsp;“Agreed,” Kirk said. “And we shouldn't write that every man changed. Some didn't.”
+
+&emsp;&emsp;“Some chose not to move closer.”
+
+&emsp;&emsp;“That belongs in the record too.”
+
+&emsp;&emsp;Beast approached Peter. The two men stood facing one another, both immense, though in different ways. Peter's new height made him tower over the benches; Beast's frame carried a heavier breadth through the chest and shoulders. They looked each other over with frank appreciation.
+
+&emsp;&emsp;“How does it feel?” Beast asked.
+
+&emsp;&emsp;Peter considered. “Like I have been waiting for a room large enough to stand in.”
+
+&emsp;&emsp;“And now?”
+
+&emsp;&emsp;“Now I need a larger room.”
+
+&emsp;&emsp;Beast laughed. “That part doesn't stop.”
+
+&emsp;&emsp;“Does it frighten you?”
+
+&emsp;&emsp;“Sometimes. Not because I dislike being large. Because I don't yet know what the next change will ask of me.”
+
+&emsp;&emsp;Peter nodded. “I know what you mean.”
+
+&emsp;&emsp;“You don't have to decide today.”
+
+&emsp;&emsp;“Neither do you.”
+
+&emsp;&emsp;They shook hands. Their grip was careful, but the pleasure in it was unmistakable. Neither man had to diminish the other to enjoy the meeting.
+
+&emsp;&emsp;Ellis came to stand beside Beast. “You look happy.”
+
+&emsp;&emsp;“I am. Look at them.”
+
+&emsp;&emsp;“I am.”
+
+&emsp;&emsp;“You have that expression again.”
+
+&emsp;&emsp;“What expression?”
+
+&emsp;&emsp;“The one where you're trying to decide whether to say something outrageous.”
+
+&emsp;&emsp;Ellis smiled. “I was going to say that the hall has become considerably more attractive.”
+
+&emsp;&emsp;“That's not outrageous. It's an accurate observation.”
+
+&emsp;&emsp;“I thought you'd appreciate accuracy.”
+
+&emsp;&emsp;“I do. Especially when it is complimentary.”
+
+&emsp;&emsp;Across the hall, God Daddy had climbed onto the low platform. He waited until the conversations quieted.
+
+&emsp;&emsp;“Look at yourselves,” He said. “Not because I require admiration, though I am always available to receive it. Look because you have just experienced something none of you planned, and you are still here. You are not obliged to repeat it, explain it, or make it happen for somebody else. You may enjoy what has happened. You may be uncertain. You may want to go home and sleep for twelve hours. All of those are acceptable responses.”
+
+&emsp;&emsp;“What about wanting to get bigger?” Mark called.
+
+&emsp;&emsp;God Daddy smiled. “Also acceptable. But wanting is not a timetable.”
+
+&emsp;&emsp;“Could it happen again?” Peter asked.
+
+&emsp;&emsp;“It could,” Joseph said. “We have no basis for promising that it will, or for saying how much further it could go.”
+
+&emsp;&emsp;Beast looked around the hall. “Then we make room for it without pretending we know its limits.”
+
+&emsp;&emsp;“Exactly,” Kirk said.
+
+&emsp;&emsp;Santa brought the conversation back to the practical. “First we find clothes. Then we arrange somewhere comfortable for everyone to rest. Then, if you still want to, we can plan what comes next.”
+
+&emsp;&emsp;“And the event?” Rowan asked.
+
+&emsp;&emsp;“The event happened,” Andrew said. “The next one can be planned after we've listened to the people who were here.”
+
+&emsp;&emsp;Rowan looked at the abandoned schedule. “I suppose that's fair.”
+
+&emsp;&emsp;“It's more than fair,” Tyler said. “It's the first sensible thing you've said all morning.”
+
+&emsp;&emsp;“I organised the whole hall.”
+
+&emsp;&emsp;“And then the hall outgrew your plan.”
+
+&emsp;&emsp;“I hate that you're right.”
+
+&emsp;&emsp;“You'll recover.”
+
+&emsp;&emsp;The men began to move in smaller groups. Some wanted to test their new balance. Others preferred to sit, eat, and talk. A few stood before the long mirrors, studying the changes with open delight. Nobody was required to perform. The men who had not changed were not treated as unfinished, and the men who had changed were not treated as public property.
+
+&emsp;&emsp;Kirk found Joseph beside the doorway. “What do you make of it?”
+
+&emsp;&emsp;Joseph looked back into the hall. “That we need a much larger building.”
+
+&emsp;&emsp;“That's the practical answer.”
+
+&emsp;&emsp;“I am trying to learn from you.”
+
+&emsp;&emsp;Kirk leaned his shoulder against Joseph's. “And the other answer?”
+
+&emsp;&emsp;“That the world has become larger than our expectations again.”
+
+&emsp;&emsp;“It does that.”
+
+&emsp;&emsp;“You seem pleased.”
+
+&emsp;&emsp;“I am. I like seeing people discover that they have room to become more than they expected.”
+
+&emsp;&emsp;Joseph looked at him. “Do you want that for yourself?”
+
+&emsp;&emsp;“I don't know yet. I want to see what happens. I want to keep my choices. And I want to be here with you while we find out.”
+
+&emsp;&emsp;Joseph took his hand. “Then that's enough for today.”
+
+&emsp;&emsp;“It is.”
+
+&emsp;&emsp;Behind them, Beast was helping Peter work out how to turn without knocking into the bench. Ellis was laughing at something Dev had said. Rowan had found a blank page and was writing down the names of everyone who wanted new clothes, while Andrew insisted that the list include sizes only after the men had settled. God Daddy and Santa were arguing over whether lunch should be brought into the hall or whether the hall should be cleared first. Their argument was affectionate, practical, and unresolved.
+
+&emsp;&emsp;The corps had not become a single man, nor a single mind, nor a procession of identical bodies. It was a gathering of men whose bodies had changed together and whose choices remained their own. Some were ready for more. Some wanted to understand what had happened. Some wanted only to eat. The growth had been enormous, and the consequences would take time to measure.
+
+&emsp;&emsp;For now, the hall was full. The old floor plan lay useless on the table. Someone had already begun drawing a larger one.
+
+&emsp;&emsp;Nobody suggested going back.

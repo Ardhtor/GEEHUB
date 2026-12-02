@@ -683,3 +683,8 @@ A second integration path now uses the output of renderGrowthFrameBatchFiles() r
 The test then passes that batch receipt and its body-layer directory to composeGrowthFrameSequenceFiles(). It uses a partial, zero-donor scene plate built from the actual registered segmentation masks. Hidden pixels are explicitly unresolved, allowing the compositor to reject missing repair coverage rather than silently treating it as background. The plate is legacy/in-memory and has no file-backed source-evidence record; the composed sequence therefore keeps cameraRegistrationIndependentlyVerified=false. The existing mesh leaves some registered body-mask pixels uncovered, so the expected result is an accounted-for partial sequence, not an assembly-ready or export-ready sequence.
 
 The sequence compositor now accepts any non-empty segmentation frame-set id recorded by the batch receipt, instead of imposing a derived frame-sequence naming convention that the bridge manifest does not require. It still requires the registered segmentation-sidecar digest to match the actual sidecar bytes.
+
+
+### Verification
+
+Package workflow [46962219113](https://github.com/Ardhtor/GEEHUB/actions/runs/46962219113) passed 221 Node tests, 14 Resolve Free Lua tests, Lua syntax validation, the Resolve bridge consumer check, portable package construction, and artifact upload. The new actual batch-to-sequence test passes while preserving partial status and keeping export readiness false.

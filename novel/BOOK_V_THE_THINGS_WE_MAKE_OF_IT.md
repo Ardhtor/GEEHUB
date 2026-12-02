@@ -1042,3 +1042,112 @@ He did not have to become less Beast to belong. He only had to learn the shape o
 &emsp;&emsp;“Too late.”
 
 &emsp;&emsp;Kirk shook his head, smiling, and went ahead. Joseph followed, leaving the notice board behind him with its neat distinctions between requests, offers, commitments, and completed work. The men were beginning to be known for what they could do. They were also becoming known for whom they loved. The two facts travelled together, but neither explained the other.
+## Chapter VI — The Joke That Kept Its Shape
+
+The frame had begun to lean.
+
+Kirk noticed it when he came into the eastern room with a stack of notices. The lower corner had slipped away from the wall, leaving a narrow shadow behind the wood. He set the papers down and pressed the frame back into place. It held for a moment, then tilted again.
+
+“Don't,” Joseph said from the doorway.
+
+Kirk looked over. “Don't what?”
+
+“Pretend that pressing it harder will repair the fixing.”
+
+“I was testing it.”
+
+“You were threatening it.”
+
+Joseph came over and examined the back. The hook had loosened, and one of the small wooden spacers had split. He fetched a tool case while Kirk lifted the frame away from the wall. The notice inside it was the current work record, a plain sheet listing decisions and the people responsible for them. It had been replaced often enough that the edges of the paper were beginning to curl.
+
+“Could use a new frame,” Joseph said.
+
+“Could repair this one.”
+
+“It's not a particularly good frame.”
+
+“It's the one we have.”
+
+Joseph gave him a look. “You have a remarkable attachment to objects that are nearly falling apart.”
+
+“I'm attached to things that still work.”
+
+“That's not what you said about the coffee machine.”
+
+“The coffee machine has never worked.”
+
+They both laughed. Kirk held the frame while Joseph removed the damaged spacer. The repair was fiddly. The screw was too short, the replacement piece needed trimming, and Joseph's first attempt left the frame sitting at an angle.
+
+Kirk tilted his head.
+
+“Don't say it,” Joseph said.
+
+“I haven't said anything.”
+
+“You're thinking it loudly.”
+
+“It's crooked.”
+
+Joseph stared at him, then laughed. “There it is.”
+
+Kirk took the frame and showed him the gap. Joseph adjusted the spacer. This time the wood sat flush. Kirk held it against the wall while Joseph marked the fixing point, then they changed places and checked the level from the doorway.
+
+“Straight,” Kirk said.
+
+“Acceptable.”
+
+“That's not the same thing.”
+
+“It's the word I use when I don't want to encourage you.”
+
+Kirk grinned. The old joke had survived another small repair. It had changed in the telling, but its shape remained recognisable: Joseph's careful qualification, Kirk's refusal to let him hide behind it, the shared pleasure of knowing exactly how far to push.
+
+They fixed the frame and put the notice back. Joseph stepped away to inspect it. Kirk watched him, aware of the ease that had settled between them during the work. He liked the way Joseph became absorbed in a practical problem. He liked that Joseph could make a task amusing without making it trivial. He liked the small, unforced happiness of having him there.
+
+“What's that look?” Joseph asked.
+
+“I'm deciding whether you've done a good job.”
+
+“And?”
+
+“You've done a passable job.”
+
+Joseph put a hand to his chest. “Cruel.”
+
+“Accurate.”
+
+“I'm beginning to think you enjoy this.”
+
+“I do.”
+
+Joseph's smile softened. He did not turn the admission into a claim. He knew there were things he could not ask Kirk to overlook, and Kirk knew that his pleasure in Joseph did not make those things disappear.
+
+They returned the tools to the case. Kirk checked that the notice was legible and that the frame did not move when the door closed. Joseph wrote the repair in the room log, then turned the tablet toward Kirk.
+
+“Anything to add?”
+
+Kirk read the entry. “You forgot who noticed it.”
+
+Joseph added his name.
+
+“And who held the frame.”
+
+Joseph added Kirk's name.
+
+“And who corrected the angle.”
+
+Joseph looked up. “Would you like a separate line?”
+
+“Yes.”
+
+Joseph made one.
+
+Kirk laughed. “You really would.”
+
+“I really did.”
+
+The record was accurate now. They left it on the table for Andrew to review, then went out to join the others. Kirk reached for Joseph's hand as they crossed the threshold. Joseph took it without tightening his grip or slowing him down.
+
+The moment was simple. It belonged to them because Kirk had chosen it, not because the repaired frame or the shared joke had decided anything on his behalf.
+
+Behind them, the notice stayed level on the wall.

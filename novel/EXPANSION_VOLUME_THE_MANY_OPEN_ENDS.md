@@ -4696,3 +4696,126 @@ Jerry stared at him, then at the stain. A low grunt escaped him before he found 
 God Daddy opened the door for him.
 
 “Get in line.”
+## LXVII. The Cup Without a Claim
+
+The coffee had gone cold because Kirk and Joseph had spent twenty minutes arguing about a hinge.
+
+It was not an important hinge. It belonged to the small cabinet beside the eastern workroom, and it had begun to sag just enough for the door to scrape the frame. Kirk had noticed it while putting away a folder. Joseph had fetched a screwdriver. Neither had intended to make an afternoon of it.
+
+“You're holding it crooked,” Kirk said.
+
+“I'm holding it exactly where you told me.”
+
+“You misunderstood.”
+
+“I followed the instruction you gave me.”
+
+“That's not the same as understanding.”
+
+Joseph looked at him over the cabinet door. “You have become very difficult to assist.”
+
+“I was difficult before. You just used to find it charming.”
+
+“I still do.”
+
+Kirk tried not to smile. He failed, and Joseph saw it. The screwdriver paused in his hand.
+
+“There,” Joseph said. “That's the expression.”
+
+“What expression?”
+
+“The one you make when you're about to tell me I'm wrong and have already decided to enjoy it.”
+
+“I'm not enjoying it.”
+
+“Of course not.”
+
+Kirk held the door steady while Joseph adjusted the hinge. The screw caught, slipped, and caught again. Joseph swore under his breath. Kirk laughed, a sudden full sound that surprised him more than it surprised Joseph.
+
+They looked at one another.
+
+It was not that Kirk had forgotten how to laugh. He laughed with Tyler, with Joey, with men who could make an ordinary dispute ridiculous. But with Joseph the laughter arrived from somewhere less guarded. A small remark could reach him before he had decided whether to let it. He knew the rhythm of Joseph's pauses, the turn of his mouth before a clever answer, the particular satisfaction he took in being understood without having to explain himself.
+
+That happiness was real. It had never been the whole truth.
+
+Joseph tightened the screw and tested the door. It moved cleanly.
+
+“Fixed,” he said.
+
+“Mostly.”
+
+“Mostly?”
+
+“The cabinet is still ugly.”
+
+“I can't be responsible for its entire life.”
+
+“You've taken responsibility for stranger things.”
+
+Joseph set the screwdriver down. The joke had come too close to something neither of them could treat lightly. He did not answer with another one.
+
+Kirk picked up the cold coffee and took a sip. His face tightened.
+
+“That's dreadful.”
+
+“You left it there.”
+
+“You could have reminded me.”
+
+“I could have.”
+
+Kirk glanced at him. “You didn't.”
+
+“No.”
+
+The silence was brief, but Joseph did not fill it. That mattered. He had once treated every silence as a space he was entitled to occupy. He had used certainty, attention, and force as if they were interchangeable. Kirk remembered what he had done. He did not need the memory to be summoned in every conversation; it was present without being invited.
+
+Joseph took his own cup to the sink.
+
+“I can make another,” he said.
+
+“You don't have to.”
+
+“I know.”
+
+Kirk considered him, then handed over the empty cup. “Make two.”
+
+Joseph did not smile as if he had won something. He rinsed both cups and started again.
+
+They stood at the counter while the kettle heated. Outside, the men were moving equipment through the courtyard. Tyler called for someone to lift the far end. Joey objected to the way he was being addressed. A trolley rattled over the paving, then stopped. The workroom continued around them, indifferent to the private adjustment taking place beside the sink.
+
+Joseph set a fresh cup in front of Kirk.
+
+“Thank you,” Kirk said.
+
+“You're welcome.”
+
+The coffee was better. Kirk took a sip and leaned his hip against the counter. Joseph stood beside him, close enough to share the warmth from the kettle, not close enough to presume anything.
+
+“You make me happy,” Kirk said.
+
+Joseph looked at him. He did not ask how much, or whether that meant the past had changed.
+
+“I'm glad,” he said.
+
+“Not in a way that settles anything.”
+
+“I know.”
+
+“And don't turn it into an argument for yourself.”
+
+“I won't.”
+
+Kirk watched him for a moment. “Good.”
+
+Joseph picked up his cup. “The hinge should hold now.”
+
+“That's what you're going with?”
+
+“It's the only claim I can currently prove.”
+
+Kirk laughed again. Joseph's answering smile was small and unguarded. They drank their coffee beside the counter, with the cabinet repaired and the afternoon still waiting for them.
+
+When Kirk went back to the workroom, he did not feel that he had promised anything. He felt lighter. Joseph had made him laugh, had listened when the boundary was stated, and had left the next choice where it belonged.
+
+That was not forgiveness. It was not nothing, either.

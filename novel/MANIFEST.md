@@ -17,6 +17,17 @@
 - Soundtrack continuity applies across the novels, post-book cycles, journeys, transformations, work sequences, maps, and gatherings. Character motifs and recurring arrangements should evolve with events; each important scene receives a composed cue, motif, environmental sound decision, or intentional silence.
 - Book V has a fifteen-cue map aligned to its current chapter sequence. The suite should feel like one continuous album, with Kirk's light motif, Joey's darker register, Beast's expanding orchestral presence, Santa and God Daddy's familiar grandeur, and the corps' interlocking ensemble groove retained as distinct musical identities.
 
+## Bodybuilding references and physical influences
+
+The current reference collection includes **Eric Janicki, Ian Valliere, James Hollingshead, and Ryan Humiston**. These are distinct real-world reference subjects, not automatically fictional characters, cast members, canon authorities, or instructions to reproduce any person's identity. Their inclusion records the user's sustained interest and gives future visual, descriptive, and training-related work a grounded set of influences.
+
+- **Eric Janicki:** retain as an independent physique and presentation reference. Do not assign him a single definitive role or reduce his appeal to a generic list of measurements; specific traits should be tied to source images or material the user selects.
+- **Ian Valliere:** a major heavyweight-structure reference, particularly for overall mass, broad upper-body architecture, chest, shoulders, arms, traps, and developed legs. Use multiple career stages where useful rather than treating one contest condition as his only form.
+- **James Hollingshead:** a major reference for dense, thick, rugged muscularity and full-body weight. Keep his proportions and bearing distinct from Valliere's rather than merging both into one template.
+- **Ryan Humiston:** retain both the physical reference and the training/communication influence. His experimental approach to exercise, explanations of muscle development, and irreverent humour contribute a growth-minded way of thinking, not merely a physique target.
+
+Use these references selectively. A fictional man's physique may draw on one or several clearly distinguished influences, but should not become a disguised copy of a real person. Preserve each man's own presence, proportions, presentation, and personality as separate evidence. Where the user has not specified what they like about a particular image or stage, leave that interpretation open instead of inventing a definitive profile. Source imagery, dates, captions, and observations should be recorded with provenance before being treated as detailed reference evidence.
+
 ## Authority
 
 The actual narrative text is the primary evidence for what has happened. A scene establishes character knowledge, relationships, places, objects, chronology, and consequences only to the extent that the scene shows or states them. Character files, lore, maps, registers, and editorial directives preserve or organize that material; they do not silently rewrite it.

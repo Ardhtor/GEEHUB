@@ -5742,3 +5742,1008 @@ Joseph considered giving him an answer fit for the occasion. Instead he said, �
 “Ten points for confidence. Minus five for accuracy.”
 
 From the corridor, Andrew laughed. God Daddy turned back to his work, entirely satisfied, and Joseph finally stopped trying to turn their love into a system he could diagram.
+
+
+## Chapter XXXVIII — The Name He Chose
+
+Santa found God Daddy in the upper gallery, where the windows looked down over the Cave's eastern court. God Daddy had taken his tablet with him but was not using it. He was watching two of the new men argue over the placement of a bench.
+
+“They're going to move it,” Santa said.
+
+“They've been discussing moving it for twenty minutes.”
+
+“Perhaps they need another twenty.”
+
+“They need a tape measure.”
+
+Santa came to stand beside him. “You could tell them.”
+
+“I could. But Luis is about to discover that the bench won't clear the pillar. I want to see his face.”
+
+Santa laughed. God Daddy glanced at him, pleased to have caused it, then returned his attention to the court.
+
+The bench struck the pillar with a hollow knock. Luis stopped. Nico, who had been pushing from the other end, made a noise of disgust.
+
+“I told you,” Rafael said.
+
+“You told me it would fit,” Luis replied.
+
+“I told you to measure it.”
+
+“You said it would fit.”
+
+“I said it would fit if you measured it.”
+
+Mateo leaned against the wall, grinning. “That's a very different sentence.”
+
+God Daddy did not intervene. Santa rested a hand against his back, just below the enormous slope of his shoulders.
+
+“You enjoy watching them learn.”
+
+“I enjoy watching them do things themselves.”
+
+“You enjoy being right.”
+
+“Also that.”
+
+Santa's hand moved once, a small affectionate stroke. God Daddy covered it with his own.
+
+“You've been quiet today,” God Daddy said.
+
+“I've been thinking.”
+
+“Dangerous.”
+
+“About names.”
+
+God Daddy turned toward him. “Yours?”
+
+“Mine. Yours. The names they use when they think they understand us.”
+
+God Daddy waited. He had learned that Santa often needed a little room before the thought arrived in its proper shape.
+
+“They call me a servant,” Santa said. “Some mean it as an insult. Some mean it as an explanation. Others think it makes me an extension of you.”
+
+“Does it bother you?”
+
+“Not when you say it. Not when I am doing what I love. It bothers me when they imagine that I have no preference of my own.”
+
+God Daddy's expression changed. The teasing left it.
+
+“You have more preferences than anyone I know.”
+
+“I do.”
+
+“You have a whole list.”
+
+“I have several.”
+
+“And you revise them.”
+
+“Constantly.”
+
+God Daddy smiled. “I know.”
+
+Santa looked through the glass. In the court, Luis had fetched the tape measure. Nico was holding the bench still, though he continued to complain. Rafael had begun measuring the clearance himself.
+
+“I like being Santa,” Santa said. “I like the red suit. I like the bells. I like the lists and the journeys and the absurd quantity of wrapping paper. I like that people know what I mean when I arrive. I like being recognised as Santa. I don't want to be translated into something else every time someone sees me beside you.”
+
+“You don't have to be.”
+
+“I know. But I want you to know that I know.”
+
+God Daddy turned fully toward him. “You are Santa because you are Santa. Not because I gave you the name, and not because you stand beside me. I don't need to make you smaller to make myself larger.”
+
+Santa's face softened. “I know that too.”
+
+“Good. Because I would have to listen to a very long complaint if I tried.”
+
+“You would.”
+
+“And you'd bring supporting documents.”
+
+“Three copies.”
+
+“Colour-coded?”
+
+“Obviously.”
+
+God Daddy laughed and drew him closer. For a moment the gallery was quiet except for the muffled argument below.
+
+Santa said, “There is another thing.”
+
+“Go on.”
+
+“I like serving you.”
+
+“I know.”
+
+“I like anticipating what you need. I like arranging things for you. I like knowing that when you come into a room, there is something waiting that will make your day easier. It gives me pleasure. I don't want people to turn that into a story about obedience.”
+
+God Daddy's arm settled around his waist. “Then let them be wrong. You don't owe everyone an explanation.”
+
+“I know. But I wanted to tell you.”
+
+“I'm glad you did.”
+
+God Daddy looked down at him with an attention that did not hurry. Santa could feel the whole force of that attention, and the tenderness inside it. There was no audience, no ceremony, no requirement that either of them perform the meaning of the moment.
+
+“You look after me,” God Daddy said. “And I look after you. That's the arrangement.”
+
+“An arrangement?”
+
+“A very old one.”
+
+“Not a contract?”
+
+“No.”
+
+“Not a chain of command?”
+
+“Santa.”
+
+“I'm checking.”
+
+God Daddy kissed his forehead. “It's love. You can call it whatever you like, but don't make it sound like paperwork.”
+
+Santa smiled. “I do like paperwork.”
+
+“I know. That's why I keep you away from my filing cabinets.”
+
+“You don't.”
+
+“No. I keep trying.”
+
+Below them, the bench finally cleared the pillar. Luis raised both hands in triumph.
+
+“It fits,” Nico said.
+
+“It fits because I measured it,” Luis replied.
+
+Rafael shook his head. Mateo applauded slowly.
+
+God Daddy called down, “Ten points to Luis for using the tape measure. Minus five to everyone for taking so long.”
+
+“Who made you judge?” Nico shouted.
+
+“I did.”
+
+“That's not how judging works.”
+
+“It's how this judging works.”
+
+Santa leaned into him. “You see? You like being your own thing too.”
+
+God Daddy looked at him. “I have never claimed otherwise.”
+
+“No. You merely expect the world to notice.”
+
+“Ten points to Santa.”
+
+“For what?”
+
+“Excellent judgement.”
+
+Santa kissed his cheek. “I'll accept them.”
+
+They stayed at the window until the men had moved the bench into its proper place. God Daddy asked whether the new position left enough turning room for the equipment trolley. Luis checked. It did not. The argument began again.
+
+Santa watched God Daddy's face as he listened. He loved the way attention changed him: the teasing ruler becoming exact, the exact ruler becoming patient, the man who could command the whole place choosing to let another man finish measuring. God Daddy loved him not as a symbol, nor as a subordinate, nor as an ornament to a divine identity. He loved the person who stood beside him and chose, every day, to be Santa.
+
+When they left the gallery, Santa took God Daddy's hand.
+
+“Come with me,” he said.
+
+“Where?”
+
+“I have something for you.”
+
+“Is it wrapped?”
+
+“Of course.”
+
+“Should I be concerned?”
+
+“Only if you dislike surprises.”
+
+“I dislike bad surprises.”
+
+“Then you'll be fine.”
+
+God Daddy went with him. He did not ask for the destination. He trusted Santa to take him somewhere worth being.
+
+## Chapter XXXIX — The League at the Long Table
+
+The Pokémon tournament had been scheduled for Saturday. It had not been scheduled as a Cave event, a diversity exercise, a bonding activity, or an attempt to introduce the men to something new. It was a tournament because several of them played, several more had opinions about how the others played, and Tyler had finally become tired of hearing Nico claim that his team was unbeatable.
+
+The sign-up sheet had been on the common-room table for four days.
+
+Joseph had added a column for preferred format. Kirk had added a note that the format should be agreed before anyone entered. Andrew had crossed out Joseph's proposed seeding method. Someone had drawn a small, unmistakable Pikachu beside God Daddy's name.
+
+God Daddy examined it.
+
+“Is this my official portrait?”
+
+“No,” Tyler said. “It's a warning.”
+
+“I look very handsome.”
+
+“You look yellow.”
+
+“Still handsome.”
+
+Nico came in carrying his Switch. “Who's playing?”
+
+“Everyone who signed up,” Andrew said.
+
+“That's not what I asked. Who's actually good?”
+
+Rafael looked up from his phone. “You keep asking that as if the answer changes.”
+
+“It might.”
+
+“It won't.”
+
+Mateo dropped into the chair beside him. “You lost to me last week.”
+
+“Your connection dropped.”
+
+“Your strategy dropped.”
+
+Luis snorted. Nico turned on him.
+
+“You're not even in the tournament.”
+
+“I don't need to be in it to know you're annoying.”
+
+“Then enter.”
+
+“I'd rather watch you lose.”
+
+The room filled gradually. Men arrived with consoles, controllers, phones, drinks, and the particular concentration of people who had already decided that a casual game was not going to remain casual. They compared teams and formats. One wanted singles. Another preferred doubles. Someone objected to a restricted legendary. Joseph had a spreadsheet open before anyone had agreed on the rules.
+
+“Close that,” Kirk said.
+
+“It's a bracket.”
+
+“It's an argument with cells.”
+
+“It is an efficient way to prevent disputes.”
+
+“You've put yourself in charge of resolving disputes.”
+
+“I am particularly qualified.”
+
+“No,” Andrew said. “You're particularly interested.”
+
+Joseph looked offended. “I can be both.”
+
+God Daddy took the empty chair at the head of the table. “What are we playing?”
+
+“Singles,” said Rafael.
+
+“Doubles,” said Mateo.
+
+“Whatever Nico is worst at,” Luis said.
+
+Nico gave a low growl. “You keep talking.”
+
+“I'm trying to help you choose.”
+
+God Daddy raised one hand. The room quieted, though not completely. A few men were still arguing under their breath.
+
+“First, decide the rules. Then decide the bracket. Then play. I don't want to hear anyone complaining about a rule they agreed to.”
+
+Joseph leaned forward. “We need a neutral administrator.”
+
+“You have one.”
+
+“Who?”
+
+God Daddy looked at him.
+
+Joseph sat back. “Of course.”
+
+“Ten points for understanding the situation.”
+
+“Do I get to award points?”
+
+“No.”
+
+“Then I understand less than I thought.”
+
+They settled on a format after a further twenty minutes of objections. The tournament would use agreed team rules, with a short practice round for anyone who had not played that format recently. No one would be allowed to change the rules after seeing an opponent's team. Joseph was given responsibility for recording results, but Andrew retained the bracket and Kirk would handle disputes. God Daddy would play if there was room.
+
+“There is room,” Tyler said.
+
+“Then I'm in.”
+
+“Have you got a team?”
+
+God Daddy looked at him. “Do you think I arrived unprepared?”
+
+“I think you arrived wearing that shirt.”
+
+God Daddy glanced down at his broad chest, then back at Tyler. “This shirt is doing excellent work.”
+
+“It's not a Pokémon.”
+
+“Neither are your manners.”
+
+Santa came through with a tray of food. He looked at the table, the devices, and the bracket.
+
+“Are you all playing?”
+
+“Apparently,” God Daddy said.
+
+Santa put the tray down beside him. “Good. I brought enough for the spectators.”
+
+“There are no spectators,” Nico said.
+
+Santa looked at him. “Then I brought enough for the people who lose first.”
+
+Mateo laughed. Nico opened his mouth, shut it, and took a sandwich.
+
+The first match was Rafael against Tyler. Rafael played patiently, keeping his options open and refusing to be hurried. Tyler tried to force a decisive exchange too early. He lost a key Pokémon and then spent the next several turns attempting to recover the position with a plan Rafael had already read.
+
+“You're rushing,” Rafael said.
+
+“I'm not rushing.”
+
+“You've made three moves as if the game is going to end if you wait.”
+
+Tyler made another move.
+
+Rafael looked at the screen. “Four.”
+
+Tyler lost. He set the console down and stared at the result.
+
+“Again,” he said.
+
+“After the bracket,” Andrew replied.
+
+“I wasn't asking you.”
+
+“You were asking the room.”
+
+Rafael offered him the controller back. “We'll play again later.”
+
+Tyler took it. “You'd better hope you win the next one.”
+
+“I don't need to hope.”
+
+Across the table, Mateo and Nico were already arguing over a damage calculation. Nico insisted the result was impossible. Mateo showed him the move history. Nico leaned closer, checked it, and swore.
+
+“You counted the item wrong,” Mateo said.
+
+“I didn't.”
+
+“You did.”
+
+“Show me.”
+
+Mateo showed him. Nico stared at the screen, then sat back with a hard exhale.
+
+“Fine.”
+
+“Say it properly.”
+
+“Don't push it.”
+
+God Daddy watched them. “That's a beautiful friendship.”
+
+“It's not friendship,” Nico said.
+
+“Ten points for honesty. Minus ten for denial.”
+
+Joseph's first match was against Luis. He had prepared a careful team with layered options and a plan for several likely openings. Luis chose a less fashionable team and played it with blunt efficiency. Joseph tried to draw him into a predictable exchange. Luis refused, made an ugly but effective switch, and took the advantage.
+
+Joseph's mouth tightened.
+
+“You didn't expect that,” Luis said.
+
+“I had considered it.”
+
+“You didn't expect it.”
+
+“I had assigned it a low probability.”
+
+“That's what I said.”
+
+Joseph lost. He looked at the recorded result.
+
+“Your team is inelegant.”
+
+Luis shrugged. “It won.”
+
+Kirk made a small noise of satisfaction. Joseph turned toward him.
+
+“Don't.”
+
+“I haven't said anything.”
+
+“You were about to.”
+
+“I was about to say the result is accurate.”
+
+“That's worse.”
+
+The matches continued. The men knew the game. They argued over matchups, move choices, timing, team construction, and the difference between a risky line and a bad one. Nobody explained the premise to them. Nobody praised them for having a hobby. They did not need a lesson in how to enjoy themselves. They had arrived with years of preferences, remembered battles, favourite Pokémon, old grievances, and strong opinions about what counted as good play.
+
+A disagreement over a move became loud enough to draw God Daddy's attention.
+
+“Pause.”
+
+Both players looked up.
+
+“What's the problem?”
+
+“He says I changed my team,” one said.
+
+“I changed one move before the match,” the other replied. “He saw the team.”
+
+“Did you agree to lock teams before the match?” God Daddy asked.
+
+“Yes,” Andrew said from the bracket.
+
+“Was the move changed after the lock?”
+
+There was a pause.
+
+“No,” Kirk said, checking the record. “It was changed before the lock.”
+
+God Daddy looked at the complainant. “Then you knew what you were agreeing to.”
+
+“He shouldn't have used that move.”
+
+“That's not a rule.”
+
+“It should be.”
+
+“Then propose it before the next tournament.”
+
+The man muttered something.
+
+God Daddy leaned back. “You can lose a match without making a new law.”
+
+Santa, beside him, said, “A useful principle for the whole building.”
+
+“Ten points to Santa.”
+
+Joseph looked up from the results. “You can't award points for unrelated commentary.”
+
+“I just did.”
+
+The tournament narrowed to four players: Rafael, Mateo, Luis, and God Daddy. Nico had been eliminated by Mateo and was now acting as an unsolicited analyst. Tyler had lost to Rafael and was demanding a rematch. Joseph was recording results with a degree of restraint that suggested he was composing several complaints internally.
+
+God Daddy's first match was against Luis.
+
+Luis looked at the teams and nodded once. “All right.”
+
+“Don't sound so pleased,” God Daddy said.
+
+“I'm not.”
+
+“You're about to be.”
+
+The match was close. God Daddy played with a confidence that initially looked reckless, but his choices were measured. He had not built a team around the obvious favourites. He had selected Pokémon he liked and knew well, then built a plan around what they could actually do. Luis pressed him hard. God Daddy gave ground, preserved one option, and waited for the moment Luis committed.
+
+When it came, God Daddy took it.
+
+Luis watched the screen. “That's irritating.”
+
+“Thank you.”
+
+“It's not a compliment.”
+
+“I accept it as one.”
+
+God Daddy won. Luis stood, stretched his shoulders, and gave him a short nod.
+
+“Good game.”
+
+“Good game.”
+
+Mateo beat Rafael in the other semi-final after a long match that left both of them leaning forward, silent except for occasional sharp breaths. Rafael had been ahead. Mateo found a way through by refusing to protect the advantage he had already earned. When the result appeared, Rafael stared at it for a moment.
+
+“You kept that back?”
+
+Mateo smiled. “You kept looking for it.”
+
+Rafael gave a low laugh. “All right.”
+
+The final was God Daddy against Mateo.
+
+Nico pulled his chair closer. Tyler sat on the table edge. Santa stood behind God Daddy, one hand resting lightly on his shoulder. Joseph checked the rules again.
+
+“Do not start,” Kirk told him.
+
+“I am verifying.”
+
+“You have verified.”
+
+“I am verifying the verification.”
+
+God Daddy selected his team. Mateo did the same.
+
+“You ready?” Mateo asked.
+
+“I'm always ready.”
+
+“That's what worries me.”
+
+They played. Mateo was quicker than Luis and less predictable than Rafael. He had a good instinct for when to press and when to let a turn pass without forcing a result. God Daddy enjoyed that. He smiled when Mateo made a sharp switch and laughed when a prediction went wrong.
+
+“Good,” God Daddy said. “Do that again.”
+
+“I'm not here to entertain you.”
+
+“You're doing a very good job.”
+
+Mateo shook his head, grinning.
+
+The final came down to one Pokémon on each side. Mateo had a narrow advantage. God Daddy had a move available that could turn the match, but using it would leave him exposed if Mateo had preserved the counter he suspected.
+
+He looked at the screen for a long moment.
+
+“Don't overthink it,” Tyler said.
+
+“I'm not.”
+
+“You are.”
+
+God Daddy glanced up. “Do you want to play?”
+
+“No.”
+
+“Then let me think.”
+
+He made the move. Mateo had the counter. The match ended.
+
+For half a second nobody spoke. Then Nico slapped the table.
+
+“That's it!”
+
+Mateo dropped his head back and laughed. God Daddy stared at the result, then at Mateo.
+
+“You kept it.”
+
+“You knew I might.”
+
+“I did.”
+
+“And you went for it anyway.”
+
+“I wanted to see if you had the nerve.”
+
+Mateo grinned. “I did.”
+
+God Daddy stood and offered his hand. Mateo took it. God Daddy pulled him into a brief, firm embrace.
+
+“Good match.”
+
+“Good match.”
+
+Nico began explaining how he would have won. Luis told him he had already lost. Tyler demanded his rematch with Rafael. Joseph announced that the recorded bracket was final, then discovered he had entered one score backwards. Andrew made him correct it. Kirk insisted the original entry remain visible in the history.
+
+The room grew noisy again.
+
+Santa leaned toward God Daddy. “You enjoyed that.”
+
+“I did.”
+
+“You lost.”
+
+“I noticed.”
+
+“Are you upset?”
+
+God Daddy looked across the table at Mateo, who was still discussing the final with Rafael and Nico. “No. He played well.”
+
+Santa smiled. “You like seeing them become good at things.”
+
+“I like seeing them take things seriously without making themselves miserable.”
+
+“Even when they lose?”
+
+“Especially then. Losing tells you something, if you can stand to look.”
+
+Santa brushed his thumb over God Daddy's shoulder. “You are very handsome when you lose.”
+
+God Daddy turned to him. “I'm handsome all the time.”
+
+“Of course.”
+
+“Ten points for Santa.”
+
+“Another ten?”
+
+“I'm feeling generous.”
+
+At the far end of the table, Nico had begun demanding a rematch against Mateo. Mateo refused until Nico admitted that the previous loss had been fair. Nico said he would rather eat the Switch. Luis told him not to, because the replacement would be expensive. Rafael suggested they all go outside before someone broke something.
+
+God Daddy watched the men gather their things.
+
+“Next Saturday?” Tyler asked.
+
+“Next Saturday,” Mateo said.
+
+“Different format,” Joseph added.
+
+“Same format,” Andrew replied. “We just agreed to it.”
+
+“Then a second tournament.”
+
+Kirk looked at him. “You want another chance to change the rules.”
+
+“I want another chance to win.”
+
+“That,” God Daddy said, “is at least honest.”
+
+The men began to leave in small groups, still arguing. Nobody had been introduced to Pokémon. Nobody had been given a special activity. They had played a game they knew, challenged each other, lost, won, and made plans to do it again.
+
+God Daddy stayed behind with Santa, gathering the empty plates.
+
+“You don't have to do that,” Santa said.
+
+“I know.”
+
+“Let them clear up.”
+
+“They're arguing about the rematch.”
+
+“They can argue while carrying plates.”
+
+God Daddy looked toward the door. “That's true.”
+
+He stacked the plates. Santa took the glasses. They carried everything into the kitchen together, shoulder to shoulder, while the men continued their dispute in the corridor.
+
+## Chapter XL — The Part That Wasn't a Game
+
+The next morning, the bracket was still on the table.
+
+Joseph had printed it. Andrew had written the correction beside the reversed score. Kirk had added the date and the format. Nico had drawn a line through his name and written *unfairly eliminated* in the margin.
+
+Luis had crossed out *unfairly*.
+
+Nico had restored it.
+
+By the time God Daddy came in, the paper had acquired the authority of a disputed historical document.
+
+“What's happened here?”
+
+“Revisionism,” Joseph said.
+
+“It's a bracket.”
+
+“That's how it begins.”
+
+God Daddy picked it up. “Why is Nico's name crossed out?”
+
+“Because he lost,” Luis said.
+
+“Unfairly,” Nico added.
+
+“Fairly,” Mateo said.
+
+“Your opinion is compromised.”
+
+“Your performance was compromised.”
+
+God Daddy set the paper down. “You can settle it next Saturday.”
+
+Nico looked at him. “You're not giving me a rematch?”
+
+“I'm giving you another tournament. You can earn your way through.”
+
+“That's not the same.”
+
+“Correct.”
+
+Nico grunted and went to find coffee.
+
+The morning had a different purpose. God Daddy had asked the newcomers to walk the lower rooms with him and identify anything that still felt awkward after their first week. He did not want a formal inspection report written by people who had learned the building from a plan. He wanted to know what a man carrying a gym bag, a drink, and a phone actually encountered as he moved through the place.
+
+Rafael noticed the narrow turn outside the equipment store. Luis found a door closer that pulled too hard. Mateo said the changing-room hooks were placed for men who had never owned a towel large enough to cover their shoulders. Nico objected to a bench that he said had been designed by someone who hated thighs.
+
+“That's a serious allegation,” God Daddy said.
+
+“Look at it.”
+
+God Daddy looked. “It's a bench.”
+
+“It's a bad bench.”
+
+“Ten points for specificity.”
+
+Joseph followed with his tablet. “I can consolidate these into a single facilities ticket.”
+
+“No,” God Daddy said.
+
+Joseph looked up. “No?”
+
+“Separate problems. Separate owners. If the door closer needs adjustment, it doesn't belong in the same ticket as the bench.”
+
+“I can structure it.”
+
+“You can record it. Luis owns the door closer. Nico and Andrew will identify a replacement bench that fits the space. Rafael checks the turn clearance. Mateo measures the hooks against the towels people actually use.”
+
+Mateo looked pleased. “Finally, a task worthy of me.”
+
+“Don't become insufferable.”
+
+“Too late,” Santa said from behind them.
+
+God Daddy turned. “You're supposed to be resting.”
+
+“I am walking.”
+
+“You've been walking around with a notebook.”
+
+“That's how I rest.”
+
+God Daddy held out his hand. Santa gave him the notebook. He glanced at the page, then handed it back.
+
+“Fine. But you're eating before lunch.”
+
+“I had breakfast.”
+
+“You had coffee.”
+
+“And toast.”
+
+“One piece.”
+
+“Two.”
+
+God Daddy narrowed his eyes.
+
+Santa smiled. “You see? I remember.”
+
+The men had noticed the exchange. They had also noticed that God Daddy did not command Santa's time as he commanded the Cave's work. He could insist on lunch, and Santa could tease him, negotiate, or ignore him. Their intimacy had its own grammar. The men were beginning to recognise it.
+
+Kirk walked beside Joseph at the rear of the group.
+
+“You're watching them again,” Kirk said.
+
+“I'm observing.”
+
+“Same thing.”
+
+Joseph looked toward Santa. “He can refuse him.”
+
+“Yes.”
+
+“And God Daddy doesn't treat that as disloyalty.”
+
+“No.”
+
+Joseph was quiet for a few steps. “I think I used to believe that being loved meant being allowed to remain close.”
+
+Kirk looked at him. “Sometimes it does.”
+
+“But not if you make the other person pay for the distance.”
+
+“No.”
+
+Joseph nodded. He did not turn the exchange into an apology. It was not one. Kirk did not reward him for reaching the thought. They continued walking.
+
+At the equipment store, Rafael tested the turn with a loaded trolley. The front wheel caught the edge of the door frame. He stopped rather than forcing it.
+
+“That's the problem,” he said.
+
+God Daddy came over. “Show me.”
+
+Rafael repeated the movement. The trolley caught again.
+
+“Could widen the opening,” Luis said.
+
+“Could move the shelving,” Andrew replied.
+
+“Could use a smaller trolley,” Joseph offered.
+
+Nico gave him a look. “Or we could fix the doorway.”
+
+Joseph lifted one hand. “I merely proposed an option.”
+
+“Your options always involve everyone else putting up with something.”
+
+“That's not true.”
+
+“It's often true,” Kirk said.
+
+God Daddy crouched to inspect the wheel and the frame. “We measure the full route. Not just the doorway. If we widen this and create a pinch point at the turn, we've moved the problem.”
+
+Rafael nodded. “I'll take the measurements.”
+
+“Good. Don't order anything yet.”
+
+Nico leaned against the wall. “Can we get a bench that doesn't hate my thighs while we're at it?”
+
+“Yes.”
+
+“Good.”
+
+“And you can help choose it.”
+
+Nico looked suspicious. “Why?”
+
+“Because you keep complaining about it.”
+
+“That's not a qualification.”
+
+“It's a reason to involve you.”
+
+Santa laughed quietly. God Daddy looked back at him.
+
+“What?”
+
+“Nothing, darling.”
+
+“That's never true.”
+
+“It is sometimes.”
+
+The men returned to their work. Measurements were taken. The door closer was photographed. The hook height was recorded. The bench was not ordered. The trolley remained where it was, and the doorway stayed open while the group tested the route from both directions.
+
+At lunch, the Pokémon tournament came up again. Nico had found a new team. Mateo said it was worse than the last one. Rafael asked to see it. Luis said he was not playing next week unless the rules were fixed in advance. Tyler wanted a rematch. Joseph proposed a proper seasonal league.
+
+“No,” Andrew said.
+
+“Why not?”
+
+“Because you will make it a department.”
+
+“It could be a league.”
+
+“It could also be lunch.”
+
+God Daddy took his seat. “We can have both.”
+
+Joseph looked delighted.
+
+“Not a department,” God Daddy added.
+
+Joseph's expression fell.
+
+“Just a league,” God Daddy said. “People who want to play can play. People who don't can eat lunch without being recruited.”
+
+“Reasonable,” Kirk said.
+
+“Ten points to Kirk.”
+
+Joseph tapped the table. “I would like to propose a calendar.”
+
+“Submit it to Andrew.”
+
+“Why Andrew?”
+
+“Because he organises the room.”
+
+“I can organise the league.”
+
+“You can play in it.”
+
+There was a short silence. Then Tyler laughed.
+
+Joseph gave him a cold look. “I hope you lose every match.”
+
+“That's the spirit,” Mateo said.
+
+God Daddy looked around the table. “There. We have a league.”
+
+“We do?” Nico asked.
+
+“We have people who want to play again. That's enough to start.”
+
+Santa reached across and took a piece of bread from God Daddy's plate.
+
+“You're stealing my lunch,” God Daddy said.
+
+“I'm serving you.”
+
+“By taking my food?”
+
+“I'm checking it for quality.”
+
+God Daddy watched him eat it. “And?”
+
+“Acceptable.”
+
+“Ten points.”
+
+Santa leaned closer. “You give away points very easily.”
+
+“Not to everyone.”
+
+“I know.”
+
+Their eyes met for a moment. It was quiet and private, though they were sitting among a dozen men. God Daddy moved his plate nearer to Santa without making a show of it. Santa took another piece.
+
+Nico watched. “Does he always get your food?”
+
+God Daddy answered without looking away from Santa. “He can have whatever he wants.”
+
+Santa raised an eyebrow. “Careful.”
+
+“Why?”
+
+“You'll encourage me.”
+
+“I've been encouraging you for centuries.”
+
+The table broke into laughter. God Daddy looked perfectly pleased with himself.
+
+After lunch, the men dispersed to their own rooms and tasks. Rafael took the measurements to the Office. Luis went to adjust the door closer with the maintenance lead. Nico and Andrew went to look at benches. Mateo stayed with Tyler to review the next tournament format. Joseph began a calendar, then stopped when Andrew reminded him that a proposal was not an approved schedule.
+
+Santa remained with God Daddy in the dining room.
+
+“You have been looking after everyone,” Santa said.
+
+“That's my job.”
+
+“And who looks after you?”
+
+God Daddy leaned back. “You do.”
+
+“I do.”
+
+“And I look after you.”
+
+“Yes.”
+
+“Then we're covered.”
+
+Santa studied him. “You say that as if it's very simple.”
+
+“It is simple. It isn't always easy.”
+
+Santa reached across the table. God Daddy took his hand.
+
+“I like when you let me look after you,” Santa said.
+
+“I know.”
+
+“I like when you need something from me.”
+
+“I know that too.”
+
+“And I like when you don't need me, but choose me anyway.”
+
+God Daddy's expression softened. “That's my favourite part.”
+
+Santa looked down at their joined hands. “Mine too.”
+
+God Daddy stood, came around the table, and drew him up into an embrace. Santa rested against him, comfortable in the red coat and the familiar strength beneath it.
+
+“You're not going to make me explain this to the others, are you?” Santa asked.
+
+“No.”
+
+“Good.”
+
+“They can watch.”
+
+“That's worse.”
+
+God Daddy laughed. “They'll survive.”
+
+He kissed Santa, slowly and without embarrassment. When they separated, Santa straightened the front of God Daddy's shirt and brushed a small crumb from it.
+
+“There,” he said. “Perfect.”
+
+“Was I imperfect?”
+
+“Briefly.”
+
+“Ten points for honesty.”
+
+Santa took his hand again. They left the dining room together, while the Cave continued around them: a door being adjusted, a bench being debated, a league being proposed, a match being argued over before it had even been played.
+
+The situation did not require one grand answer. It required people who noticed what was happening, understood what mattered, and chose the next useful thing without pretending that every choice belonged to them.
+
+God Daddy knew what to do with the Cave.
+
+Santa knew what to do with God Daddy.
+
+And both of them knew that love was not made smaller by being lived in the middle of ordinary work.

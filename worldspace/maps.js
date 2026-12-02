@@ -4,6 +4,19 @@ const NS='http://www.w3.org/2000/svg', W=1000,H=700;
 const svg=$('mapSvg');
 const state={scale:'WORLD',layers:new Set(['ROUTES','PLACES','MEMORY']),selected:null,projectTerritory:'all',projectQuery:''};
 let data={world:null,spatial:null,detailed:null,current:null,worldState:null,currentWorld:null,projects:[],territories:[],unmappedTerritories:[],actors:[]};
+function initTheme(){
+ const body=document.body,button=$('themeToggle');
+ let saved='dark';try{saved=localStorage.getItem('geehub-theme')||'dark';}catch{}
+ body.dataset.theme=saved==='light'?'light':'dark';
+ const sync=()=>{const light=body.dataset.theme==='light';button.textContent=light?'DARK THEME':'LIGHT THEME';button.setAttribute('aria-label',light?'Switch to dark theme':'Switch to light theme');};
+ sync();
+ button.addEventListener('click',()=>{
+  body.dataset.theme=body.dataset.theme==='light'?'dark':'light';
+  try{localStorage.setItem('geehub-theme',body.dataset.theme);}catch{}
+  sync();window.GEEHUB_CORE?.publish('theme:changed',{theme:body.dataset.theme});
+ });
+ return sync;
+}
 function recordMapAction(type,details){
  try{window.GEEHUB_INTERACTION?.record(type,{source:'TRACTUS ATLAS',section:'atlas',...details});}catch(error){console.warn('Atlas event was not queued',error);}
 }
@@ -108,6 +121,7 @@ function renderConstellation(){
 function render(){renderScales();renderLayers();if(state.scale==='WORLD')drawMacro();else drawLocal(state.scale);renderSelection();if(!$('status').textContent.startsWith('WATER LAYER'))$('status').textContent='DATA LOADED / '+(data.world.regions||[]).length+' WORLD TERRITORIES / '+(data.spatial.routes||[]).length+' WORLD ROUTES';}
 async function load(){
  try{
+  const syncTheme=initTheme();
   const [snapshot,detailedResponse]=await Promise.all([
    window.GEEHUB_CORE.loadConstellation(),
    fetch('../geo-cyberspace/detailed-maps.json',{cache:'no-store'}).then(response=>{if(!response.ok)throw new Error('Detailed maps returned '+response.status);return response.json();})
@@ -121,6 +135,7 @@ async function load(){
   render();
   $('detailText').textContent='The World Survey is joined to the project registry and durable actor records by explicit IDs. Select a territory to inspect its projects; unresolved character locations remain unresolved until an event records them.';
   window.GEEHUB_CORE.subscribe(message=>{
+   if(message?.type==='theme:changed'&&['dark','light'].includes(message.detail?.theme)){document.body.dataset.theme=message.detail.theme;const button=$('themeToggle');const light=message.detail.theme==='light';button.textContent=light?'DARK THEME':'LIGHT THEME';button.setAttribute('aria-label',light?'Switch to dark theme':'Switch to light theme');}
    if(message?.type==='atlas:selection'&&message.detail?.id){
     const region=data.world.regions.find(item=>item.id===message.detail.id);
     if(region&&state.selected!==region.id){

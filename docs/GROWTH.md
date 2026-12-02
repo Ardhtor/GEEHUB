@@ -190,3 +190,12 @@ The existing hub's creative-brief inscription now uses the server's accepted eve
 **Different things develop in different ways.** Preserve each subject's identity, evidence, pace, and local rules while allowing its discoveries and outputs to become useful elsewhere.
 
 Research, making, and keeping a useful history can sit alongside one another. What is learned or made today can give tomorrow's work somewhere to begin.
+
+
+## Preferred form as a reusable growth profile
+
+Use the [Preferred Form Registry](PREFERRED_FORM_REGISTRY.md) when a visual or narrative pass concerns adult male bodybuilding, muscular development, size escalation, or physical presence. It provides concrete dimensions for mass, density, structure, condition, bearing, charisma, and growth consequences.
+
+The registry is a preference profile, not a universal requirement for every project or character. A pass may select a working focus—**Dense**, **Freak**, **Presence**, or **Balanced**—and should record that selection alongside its other dimensions. The selected focus biases the pass; it does not silently change canon or override a newer explicit instruction.
+
+Keep the observed source, user preference, interpretation, fictional character data, and accepted generated result separate. Growth without a depicted training process is permitted as a fictional transformation path when requested, but must not be represented as real physiology. Preserve identity, structural coherence, agency, and the accepted parent state.

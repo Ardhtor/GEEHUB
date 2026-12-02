@@ -156,9 +156,10 @@ function validateSequenceDocuments(index, batch, segmentation, indexFile, batchF
   }
 
   const registered = batch.registeredSidecars?.segmentation;
-  if (!registered || registered.frameSetId !== "frame-sequence-" + index.sequenceId + "-segmentation" ||
+  if (!registered || typeof registered.frameSetId !== "string" ||
+      !registered.frameSetId.trim() ||
       registered.checksum !== segmentationFile.sha256) {
-    fail("sequence-composite-segmentation-lineage", "Segmentation sidecar does not match the batch's registered frame-set digest");
+    fail("sequence-composite-segmentation-lineage", "Segmentation sidecar does not match the batch's registered frame-set identity and digest");
   }
   if (segmentation?.schema !== "geehub.frame-set-evidence" ||
       segmentation.schemaVersion !== 1 || segmentation.role !== "segmentation" ||

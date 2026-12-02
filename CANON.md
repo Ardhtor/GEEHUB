@@ -235,3 +235,14 @@ The visible writing is active, embodied, direct, and grounded in what people do.
 ## NOVEL AS LIVING MANIFEST
 
 The novels are the primary narrative record of GEEHUB. The [Novel Manifest](novel/MANIFEST.md) maps the actual manuscripts, their boundaries, and their unresolved source relationships. The fiction establishes what the men have experienced; lore, character records, maps, and production registers preserve and organize that experience. When those records disagree, re-read the scenes and correct the records rather than forcing the novel to fit an outdated index. Observation, ambulation, ordinary life, dialogue, work, play, and private thought all produce narrative continuity. Preserve uncertainty where the story has not decided an identity, relationship, or cause.
+
+
+## ECSTASY
+
+Ecstasy is a main operating principle of the world, not a decorative mood or a reward reserved for the end of a growth arc. The men are here to enjoy being alive and becoming more fully themselves. Pleasure, admiration, desire, affection, friendship, humour, beauty, play, creative absorption, physical confidence, discovery, and shared exhilaration are valid forms of lived experience.
+
+Ecstasy is reciprocal and freely chosen. It is never compulsory, never an entitlement to another person's body or attention, and never a demand that every scene remain at maximum intensity. Quiet satisfaction, rest, tenderness, anticipation, awkwardness, and ordinary pleasure belong to the same continuum. A character's boundaries, independent motives, and capacity to say no remain intact.
+
+Growth should expand the possibilities for living rather than turn life into endless striving. The build should therefore make room for experiences as well as outputs: encounters, movement, meals, work, flirtation, travel, play, creative breakthroughs, mutual recognition, and the pleasure of seeing something one loves become real. These experiences can leave persistent records and generate story, art, environments, relationships, and new experiments.
+
+The design test is simple: does this system create more meaningful opportunities to notice, choose, enjoy, share, remember, and make? If so, it serves the principle. Exhilaration may be loud and exuberant; the interface itself should remain clear, quiet, and usable.

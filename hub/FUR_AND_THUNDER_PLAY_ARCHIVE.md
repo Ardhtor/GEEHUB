@@ -3829,6 +3829,82 @@ Coach's voice came back at once. "Tomorrow, we eat breakfast first."
 
 And the cabin, with its widened passage and familiar hearth, held the sound of them.
 
+### Cabin Interlude — The Footprints at the Door
+
+The footprints came from the trees in a single uneven line. Kirk watched them through the window while the others settled around the table. They were too deep for an ordinary visitor, but not wide enough to suggest one of the larger gods. Whoever had made them had stopped twice, once near the old boundary stone and again where the path bent toward the porch.
+
+Ursalon followed Kirk's gaze. “Someone's taking their time.”
+
+“Do you know who?”
+
+“Not yet.”
+
+Grokthar had come in without ceremony. The storm had left him damp at the shoulders, and he stood near the hearth as though the thunder outside had been an incidental part of his journey. He glanced at the window.
+
+“Those aren't mine,” he said.
+
+“No,” Kirk replied. “You'd have made more noise.”
+
+Grokthar gave him a pleased look. “He's learning.”
+
+“I'm standing right here,” Ursalon said, setting the stew pot down.
+
+“That's generally where you stand.”
+
+BORKUFT had placed the wooden duck on the table. Jockkaulthaa was still objecting to its proportions, though he had now turned it around so that everyone could appreciate the allegedly defective side. PEMDAS sat beside them, considering whether the duck's beak constituted an opening bracket. Brograntimax was trying to persuade Privathor to take the larger chair. Luminar had quietly moved a lamp closer to him. Pipethor was explaining that the pipe running beneath the floor had developed a second voice, which was apparently Brutorak's and not a plumbing fault.
+
+It was an ordinary evening by the cabin's standards. That was what made the footprints interesting.
+
+Kirk rose.
+
+Ursalon looked over. “You don't have to answer it.”
+
+“I know.”
+
+“I can.”
+
+“I know that too.”
+
+Ursalon let the moment stand. His instinct was to reach the door first, to put himself between the house and whatever waited outside. Kirk had come to recognize the impulse. It was care, but it could become a habit that left no room for anyone else to act.
+
+“I'll look,” Kirk said. “Come with me if you like.”
+
+Ursalon's expression softened. “All right.”
+
+They crossed the room together. Grokthar did not follow, though Kirk felt his attention settle on the door. The others quietened by degrees. Even PEMDAS stopped arranging the duck's imaginary brackets.
+
+At the threshold, Kirk paused and listened. There was no knock. Only the faint shift of weight on the porch, then a careful breath.
+
+He opened the door.
+
+The cold entered first. Beyond it stood a figure partly obscured by falling snow. The visitor had come a long way; snow clung to his clothes, and one hand rested against the porch post as if he were deciding whether he had enough strength left to let go. He looked past Kirk into the warm room, taking in the crowded table, the fire, the gods who had stopped talking, and Ursalon beside him.
+
+“I was told there was room here,” the stranger said.
+
+Kirk glanced back at the cabin. There were already too many people for the chairs, a duck under aesthetic review, a pipe arguing with itself, and a pot of stew that Ursalon had made large enough for an unreasonable number of guests.
+
+“There is,” Kirk said. “Come in.”
+
+Ursalon moved aside, not to take over the welcome but to make it real. He reached for the visitor's wet coat while Kirk stepped back and gave him space to cross the threshold.
+
+The stranger hesitated only once. Then he entered.
+
+Behind them, the door closed against the snow. BORKUFT immediately offered him the wooden duck. Jockkaulthaa objected. PEMDAS said, “Parentheses,” with the solemnity of a formal greeting.
+
+Kirk watched the visitor's face change. Not into happiness, exactly. Relief came first, then the uncertain expression of someone who had expected to be tolerated and had instead been included in the argument.
+
+Ursalon brought another bowl to the table. “Stew's ready.”
+
+Kirk took the bowl from him and passed it to the newcomer. It was a small act, but it made the arrangement clear: the cabin was not only Ursalon's refuge, nor a place where Kirk was permitted to stay. It was becoming a home in which he could welcome someone himself.
+
+Grokthar raised his cup from beside the hearth. “To the path bringing people back.”
+
+“And to people deciding whether to use it,” Kirk said.
+
+Ursalon looked at him, warm and quietly proud. He did not say anything that would turn the moment into a lesson. He simply sat beside Kirk, close enough for their shoulders to touch, while the room resumed its noise around them.
+
+Outside, the footprints began to disappear beneath the snow. Inside, the table made room.
+
 ### Future development — Daddy
 
 Use the current Fur and Thunder assets as the foundation for Daddy's next stages: the cabin, porch, kitchen, pantry terminal, gym room, oak platform and chair, market, custom canvas clothing, and the existing cast. Do not introduce a new facility or a new supporting cast merely to make the growth feel larger. Let the current locations evolve through practical modifications and recurring use.

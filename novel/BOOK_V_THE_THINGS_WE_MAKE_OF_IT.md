@@ -1637,3 +1637,195 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 &emsp;&emsp;“Then we find out how much bigger you can get.”
 
 &emsp;&emsp;Beast grinned. “That's what I wanted to hear.”
+
+## Chapter XII — The Practice of Ecstasy
+
+&emsp;&emsp;The new office had been open for six days before anyone admitted that its best work was not being done at the filing cabinet.
+
+&emsp;&emsp;It happened in the long room beyond the outer hall, where the men had moved the camera equipment and cleared a broad stretch of floor for Beast. He wanted to understand the sudden growth that had overtaken him, but he did not want every visit to become an examination. Some afternoons he worked on balance and movement. Others he simply stood beneath the high windows and enjoyed the fact that he could take up so much space without being asked to apologise for it.
+
+&emsp;&emsp;That afternoon, the room had become a gathering place. Tyler was adjusting the camera. Kirk had brought a notebook, though he had promised not to turn every movement into a measurement. Rowan and Ellis had come from the Relationship and Fanworks Office with a folder of drawings and a question about the next community event. God Daddy was leaning against the wall with Santa beside him, making no attempt to conceal how much he enjoyed watching Beast move.
+
+&emsp;&emsp;“You keep looking at the camera,” Beast told Tyler. “You could look at me.”
+
+&emsp;&emsp;“I'm making sure the camera can keep up with you.”
+
+&emsp;&emsp;“It can. I am not moving that quickly.”
+
+&emsp;&emsp;“You say that now. Last week you turned around and moved the chalk line without touching it.”
+
+&emsp;&emsp;“I moved the floor.”
+
+&emsp;&emsp;“You did not.”
+
+&emsp;&emsp;“Then the floor moved itself. I am not responsible for its decisions.”
+
+&emsp;&emsp;Kirk laughed. Beast smiled and rolled his shoulders, enjoying the sound of the room answering him. The change in his body had brought a new kind of attention, but he was beginning to recognise the difference between being watched and being welcomed. Tyler wanted the movement recorded. Kirk wanted Beast to remain comfortable. Rowan wanted to know what the community could make from the event. Ellis looked at him as though the sight of him was its own sufficient reason to have come.
+
+&emsp;&emsp;The drawings were laid out on a broad table. Some were studies of Beast's changing silhouette; others caught him in ordinary moments: sitting beside the repaired planter, laughing with Santa, arguing with Tyler, holding a cup in one enormous hand. One artist had drawn the moment he chose to remain at his new size. Another had made a sequence of the whole-body breakthrough, not as a diagram but as a series of increasingly confident poses.
+
+&emsp;&emsp;Beast took his time looking through them. “This one understands the weight,” he said, tapping the drawing of his stance. “And this one understands that I am having a good time.”
+
+&emsp;&emsp;“Which matters more?” Rowan asked.
+
+&emsp;&emsp;“They both matter. I don't want to be reduced to a measurement. I also don't want people pretending the size isn't part of what they admire.”
+
+&emsp;&emsp;“That's useful,” Rowan said. “We've been discussing what belongs in the community guidelines. We have plenty about attribution, continuity, consent, and distinguishing a story from a source. But the writing that people love most is often the writing where somebody is visibly enjoying himself. Not merely succeeding. Enjoying.”
+
+&emsp;&emsp;“Then write that down,” God Daddy said. “A man is allowed to enjoy the result of being magnificent.”
+
+&emsp;&emsp;Santa looked at Him. “And the process.”
+
+&emsp;&emsp;“Especially the process.”
+
+&emsp;&emsp;Kirk had been studying one of the drawings. It showed two men standing close after a difficult day, one with his hand resting on the other's shoulder. Nothing dramatic was happening. Their expressions were open, their bodies relaxed, and the light from the window fell across them as if the room itself had settled.
+
+&emsp;&emsp;“I think we keep making pleasure sound like a reward,” he said. “Something you get after you've finished the work, or proved yourself, or become impressive enough. But some of the best things happen because the men are enjoying what they are doing while they do it.”
+
+&emsp;&emsp;“The work can be pleasurable,” Joseph said from the doorway. He had come in quietly and was carrying the latest version of the measurement record. “Making something. Learning a movement. Being good at a difficult job. Being looked at by someone you want to impress.”
+
+&emsp;&emsp;Joey followed him in. “Or having somewhere private enough that you don't have to perform at all.”
+
+&emsp;&emsp;Kirk glanced at him. “Those aren't opposites.”
+
+&emsp;&emsp;“No,” Joey said. “But people often write as though they are. They make public confidence the opposite of private depth. A man can enjoy being seen and still want a door he can close.”
+
+&emsp;&emsp;“Quite right,” Santa said. “Pleasure is not one shape.”
+
+&emsp;&emsp;Rowan opened his notebook. “So what are we actually proposing?”
+
+&emsp;&emsp;Kirk thought for a moment. “Ecstasy.”
+
+&emsp;&emsp;The word was larger than the room, and for a moment nobody spoke. Then God Daddy stood upright.
+
+&emsp;&emsp;“Well,” He said, “that's a better word than the committee was going to come up with.”
+
+&emsp;&emsp;“I don't mean that everyone has to be ecstatic all the time,” Kirk continued. “That would be another kind of demand. I mean ecstasy as a main principle: the freedom to feel pleasure fully, to be delighted by another man, to enjoy your own body, to make beautiful things, to laugh, to be wanted, to want someone back. The work matters. The relationships matter. But we shouldn't write as though the point of living is to endure until we're finally allowed to enjoy it.”
+
+&emsp;&emsp;“And ecstasy can be quiet,” Joey said. “A man alone with music. A good meal. A room where nobody asks him to explain himself.”
+
+&emsp;&emsp;“Or very loud,” Tyler added. “I have seen God Daddy arrive at lunch.”
+
+&emsp;&emsp;“That was a celebration,” God Daddy replied. “The lunch had been poorly organised.”
+
+&emsp;&emsp;Santa took His hand. “It can also be shared. It can pass between people without becoming something one person owns.”
+
+&emsp;&emsp;Rowan wrote the sentence at the top of a clean page. “Ecstasy as a main principle. Not a compulsory mood. Not a performance. A real permission to enjoy being alive and being together.”
+
+&emsp;&emsp;“And a reason to create,” Joseph said. “Not just a reaction to something already made.”
+
+&emsp;&emsp;That was the point at which the discussion stopped being theoretical. Rowan asked the artists to consider what they would draw if they were not trying to prove anything. Ellis asked whether the next event could include a movement display, with each man choosing whether to demonstrate strength, grace, humour, or simply the way he liked to carry himself. Beast suggested a large open floor with room to move and places to sit, because not everyone wanted to be in the centre. Joey asked for a quieter room nearby. Santa insisted on food. God Daddy demanded music and then objected to the first playlist on the grounds that it had no sense of occasion.
+
+&emsp;&emsp;They were still arguing about the music when Ellis approached Beast with one of the drawings in his hand. It was a portrait, not an idealised one. Beast stood in the high room, his weight settled comfortably through his legs, his arms loose at his sides. His shoulders and chest were immense, his mane swept back from his face, and his expression held an amused awareness of the person looking at him.
+
+&emsp;&emsp;“You drew this?” Beast asked.
+
+&emsp;&emsp;“I did.”
+
+&emsp;&emsp;“You have made me look pleased with myself.”
+
+&emsp;&emsp;“You were pleased with yourself.”
+
+&emsp;&emsp;“I was.”
+
+&emsp;&emsp;“I liked seeing it.”
+
+&emsp;&emsp;Beast looked from the drawing to Ellis. “You have been looking at me quite a lot.”
+
+&emsp;&emsp;“I have.”
+
+&emsp;&emsp;“Because of the work?”
+
+&emsp;&emsp;Ellis smiled. “Not only.”
+
+&emsp;&emsp;There was no need for either of them to make a public announcement. The others were occupied with the event plan, and the space between them had become private without requiring them to leave the room. Beast held the drawing by its edges. Ellis stood near enough to show interest but did not reach for him.
+
+&emsp;&emsp;“I want to suck that long dick of yours,” Ellis said.
+
+&emsp;&emsp;Beast looked at him. The directness startled him, then pleased him. A low, warm current of excitement moved through his chest. He did not hide the smile that followed.
+
+&emsp;&emsp;“That's an unusually specific compliment.”
+
+&emsp;&emsp;“It wasn't meant as a compliment. It was meant as an honest statement of desire.”
+
+&emsp;&emsp;“I know the difference.”
+
+&emsp;&emsp;“Good.”
+
+&emsp;&emsp;Beast let the silence sit between them for a moment. He enjoyed being wanted. He enjoyed that Ellis had not wrapped the words in embarrassment or pretended that admiration was purely artistic. But he also wanted the man to see the whole of him, and he wanted to know whether the attraction could survive an ordinary conversation.
+
+&emsp;&emsp;“I like hearing you say you want me,” Beast said. “I also like that you drew my face properly. Those things belong together.”
+
+&emsp;&emsp;“They do for me.”
+
+&emsp;&emsp;“Then take me to dinner. We can find out whether we like talking as much as we like looking.”
+
+&emsp;&emsp;Ellis's expression opened. “I'd like that.”
+
+&emsp;&emsp;“And we will decide the rest when we're there.”
+
+&emsp;&emsp;“Of course.”
+
+&emsp;&emsp;“You don't have to sound so well behaved. I haven't asked you to join a monastery.”
+
+&emsp;&emsp;Ellis laughed. “I was trying not to presume.”
+
+&emsp;&emsp;“You can be direct without presuming. I rather like direct.”
+
+&emsp;&emsp;From the other side of the room, God Daddy looked up. “Has someone just arranged a dinner date?”
+
+&emsp;&emsp;Beast turned. “Yes.”
+
+&emsp;&emsp;“Excellent. Ten points for clarity.”
+
+&emsp;&emsp;Santa shook His head. “Let them have their conversation.”
+
+&emsp;&emsp;“I am celebrating the conversation.”
+
+&emsp;&emsp;“You're auditing it.”
+
+&emsp;&emsp;“A very different department.”
+
+&emsp;&emsp;Ellis lowered his eyes, laughing. Beast did not. He was pleased that the room could hear the invitation without turning it into a spectacle. When Ellis moved away to help Rowan with the event plan, Beast returned to the drawings. He found that he was looking at the portrait differently now. It was still a record of his body, but it also held the beginning of a connection that might become something more.
+
+&emsp;&emsp;Later, the men gathered around the long table to write the first principle of the new programme. They argued over every phrase. Rowan wanted it concise. Joseph wanted it to distinguish enjoyment from proof. Joey wanted a sentence about privacy. Santa wanted to make sure nobody mistook ecstasy for constant excitement. God Daddy wanted the word magnificent included at least once. Beast asked that pleasure be allowed to include the physical without being confined to it.
+
+&emsp;&emsp;They finally settled on a short statement:
+
+&emsp;&emsp;**ECSTASY IS A MAIN PRINCIPLE.** The men are allowed to enjoy their lives, their bodies, their work, their art, their friendships, their attraction, and their chosen intimacy. Pleasure is not a prize for becoming worthy, nor a duty to perform for an audience. It is a creative force in its own right. No one is required to feel it on command, and no invitation overrides another man's choice.
+
+&emsp;&emsp;Kirk read it aloud. The words did not make the room brighter, but the men seemed more willing to use the light that was already there. Tyler suggested a demonstration day. Luke offered to organise the space. Rowan began drafting an event notice. Ellis asked Beast whether Friday suited him for dinner. Beast said it did, then asked what sort of food Ellis liked. The conversation moved easily from desire to practical details, which Beast found more reassuring than any grand declaration.
+
+&emsp;&emsp;When the others dispersed, Kirk remained beside the new statement. Joseph came to stand with him. Their shoulders touched.
+
+&emsp;“Do you believe it?” Joseph asked.
+
+&emsp;&emsp;“Yes.”
+
+&emsp;&emsp;“Even when things are difficult?”
+
+&emsp;&emsp;“Especially then. It doesn't mean we have to be happy about everything. It means difficulty doesn't get to claim the whole of life.”
+
+&emsp;&emsp;Joseph considered that. “And the things we make?”
+
+&emsp;&emsp;“They should contain some evidence that we wanted to make them.”
+
+&emsp;&emsp;Joseph smiled. “I think I can manage that.”
+
+&emsp;&emsp;Joey passed behind them and paused at the door. “Don't make it another standard people can fail.”
+
+&emsp;&emsp;Kirk turned. “We won't.”
+
+&emsp;&emsp;“Good. Some days the most ecstatic thing a man can do is close the door, take off his shoes, and have nobody ask him for anything.”
+
+&emsp;&emsp;“I shall put that in the handbook,” God Daddy called from the corridor.
+
+&emsp;&emsp;“You shall not,” Santa replied.
+
+&emsp;&emsp;“I shall put it in the margin.”
+
+&emsp;&emsp;Their laughter carried down the hall. The office remained open, the drawings stayed on the table, and the event plan grew by another page. Beast left with Ellis to discuss Friday's dinner. He was still smiling when they reached the outer door. Nothing had been promised beyond the next meeting, and neither man seemed disappointed by that.
+
+&emsp;&emsp;The principle had not made the world simple. It had made room for more of it: for desire spoken plainly, for restraint chosen freely, for affection without ownership, for work that could be joyful, for privacy that did not have to apologise for itself. The men would still have difficult days. They would still argue, make mistakes, and sometimes fail to recognise what another person needed. But they would no longer mistake endurance for the highest form of virtue.
+
+&emsp;&emsp;They had made a place for ecstasy. Now they would have to live in it.

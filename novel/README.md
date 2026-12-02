@@ -183,4 +183,4 @@ The Kirk Expedition is an independent, unnumbered narrative. It follows the chan
 
 ## Book V — The Things We Make of It
 
-- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter VIII, “Where the Light Ends.” Chapter VII, “The Joke That Kept Its Shape,” follows Kirk and Joseph repairing the eastern-room frame; Chapter VIII develops Kirk's separate relationship with Joey. Joey is not Joseph.
+- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter X, “The People Who Read Between Them.” Chapter IX follows Kirk's spirit travelling with Santa and God Daddy and returning to Joseph by choice. Chapter X gives the shipping community substantial production roles while keeping fanfiction and alternate pairings distinct from mainline canon. Chapter VII, “The Joke That Kept Its Shape,” follows Kirk and Joseph repairing the eastern-room frame; Chapter VIII develops Kirk's separate relationship with Joey. Joey is not Joseph.

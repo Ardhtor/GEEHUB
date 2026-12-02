@@ -246,3 +246,8 @@ Ecstasy is reciprocal and freely chosen. It is never compulsory, never an entitl
 Growth should expand the possibilities for living rather than turn life into endless striving. The build should therefore make room for experiences as well as outputs: encounters, movement, meals, work, flirtation, travel, play, creative breakthroughs, mutual recognition, and the pleasure of seeing something one loves become real. These experiences can leave persistent records and generate story, art, environments, relationships, and new experiments.
 
 The design test is simple: does this system create more meaningful opportunities to notice, choose, enjoy, share, remember, and make? If so, it serves the principle. Exhilaration may be loud and exuberant; the interface itself should remain clear, quiet, and usable.
+
+
+## EMBODIED MASCULINE PRESENCE
+
+The adult men of GEEHUB may be exceptionally muscular, physically imposing, and notably well-endowed. This is a recurring aesthetic preference, not a universal measurement or a requirement that every man look alike. Muscular development and genital endowment are separate dimensions of character design; neither should be inferred automatically from the other. Preserve individual variation in proportions, silhouette, bearing, movement, grooming, clothing, confidence, and manner. A man's physical presence should feel like part of his whole person—his self-possession, humour, relationships, work, and ordinary life—not a substitute for them. Keep real-world reference subjects distinct from fictional characters, and ground detailed visual interpretation in identified source material.

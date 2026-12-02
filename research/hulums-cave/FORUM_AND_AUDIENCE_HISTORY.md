@@ -115,3 +115,37 @@ Sources:
 - Bluesky profile: https://bsky.app/profile/hulumscave.bsky.social
 - Reddit lost-media post: https://www.reddit.com/r/u_girthandpower/comments/bu5s3o/
 - Third-party Telegram channel index: https://telemetr.io/en/channels/2247363601-muscle_growth
+
+
+## 2026-12-02 — Recovered 2009 creator activity and current production notes
+
+### Evolution Forum archive: direct creator posts
+
+The archived Evolution Forum identifies itself as a directly downloaded archive of the 2004–2014 forum. Page 7 of the nine-page thread “a little video” preserves a run of posts by the creator account hulumulu in October and November 2009. This is stronger than a later fan recollection because the posts are attributed to the creator account within the archived forum thread.
+
+The sequence provides several dated leads:
+
+- **9 October 2009:** Hulumulu announces the first chapter of *Ultrasize* on the blog and says chapters 2 and 3 will follow.
+- **25 October 2009:** Hulumulu announces two new videos on the blog, linking *t-quickie* and *d-i-think*.
+- **27 October 2009:** *Ultrasize Chapter 2* is announced.
+- **31 October 2009:** another forum member posts a video made using Hulumulu's “Quickie” animation. Hulumulu approves the derivative on the condition that the animation credit is retained, offers to make further animations for the collaborator, and asks permission to repost the derivative on the blog. This is a documented example of creator-approved reuse and attribution, not a blanket licence for other reuse.
+- **2 November 2009:** Hulumulu announces *Ultrasize Chapter 3* and says several videos are coming after a ten-hour render. The render duration is a creator statement; software, hardware, settings, and whether the figure describes active render time remain unknown.
+- **3 November 2009:** a short video is announced with the reconstructed Blogspot URL http://hulumscave.blogspot.com/2009/11/n-sometin.html.
+
+The same thread preserves audience response to the *Ultrasize* chapters and specific critique of facial presentation: commenters mention teeth and whether the character's expression communicates enjoyment. These are individual comments, not a representative survey, but they give concrete questions for frame-level review. Record facial identity, teeth/mouth, gaze, expression, and body deformation as separate annotation tracks.
+
+**Source:** Evolution Forum archive, “a little video,” page 7: https://archive.musclegrowth.net/threads/11751-p7.html. The forum page is the primary source for the chronology and creator-account posts. Blogspot destinations are reconstructed links and have not yet been independently recovered or inspected.
+
+### Current creator-controlled production update
+
+The public Patreon post **Multiple Video Update** describes three numbered works: 86 *Cock Growth Training*, 85 *After Glow Growth MM*, and 84 *Camping Growth WIP1*. The creator says an LTX LoRA was trained for a specific growth effect and used in several videos; experiments with MiniMax were explored and then paused because acceptable results could be obtained without that approach. The creator compares the original *After Glow Growth* (LTX) with the MiniMax experiment, says good reference images were used to improve fluidity, and describes *Camping Growth* as an alien-triggered growth scenario with a deliberate nod to the older forest video but not a reboot.
+
+This post is particularly useful because it links technique decisions to named works and gives a clear creator-authored distinction between thematic lineage and remake status. It does not reveal the model weights, node graph, prompts, reference images, or full source videos. The locked media remains uninspected.
+
+Source: https://www.patreon.com/hulumscave/posts/multiple-video-173400472 (public text visible at retrieval on 2026-12-02; post body is partially locked).
+
+### Identity and archive count snapshot
+
+The public Patreon About page describes Hulum's Cave as a 15-year CG growth-image and animation practice. The opened page showed 231 posts and 413 paid members at retrieval; a separate search-index snapshot showed a different post/member count. These are volatile platform counters and must not be used as a precise growth series without dated, method-consistent captures.
+
+Source: https://www.patreon.com/hulumscave/about (retrieved 2026-12-02).

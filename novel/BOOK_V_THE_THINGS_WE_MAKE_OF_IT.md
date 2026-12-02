@@ -1521,3 +1521,119 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;The toast was accepted. By evening, the first schedule was on the wall, the first set of stories had been registered, and the filing cabinet had already proved too small. The shipping community had not taken over the men's lives. It had taken on a share of the work, and in doing so had made a larger world for all of them.
 
+
+
+
+## Chapter XI — All at Once
+
+&emsp;&emsp;The first warning was that the measuring tape had become useless.
+
+&emsp;&emsp;Beast was standing in the outer hall with Tyler and Kirk, testing a new movement pattern they had worked out on the open floor. The room had been cleared of furniture. Chalk marks showed the distances between the pillars, and Luke had set a camera on a tripod to record the sequence. It was meant to be a practical test: how far Beast could turn without striking the wall, how quickly he could stop, whether the floor would take his weight without complaint.
+
+&emsp;&emsp;“Again,” Tyler said.
+
+&emsp;&emsp;Beast returned to the starting mark. He rolled his shoulders, drew a breath, and moved.
+
+&emsp;&emsp;Halfway through the turn, the air tightened.
+
+&emsp;&emsp;He stopped. Not because he had lost his balance, but because his body had begun to change beneath him. His shoulders widened first, then his chest deepened with a force that seemed to arrive from the centre of him. His back spread. His arms thickened. The muscles along his thighs and hips grew in the same instant, not one after another but as parts of a single decision. His height increased; the floor gave a low complaint beneath his feet.
+
+&emsp;&emsp;“Beast?” Kirk said.
+
+&emsp;&emsp;“I'm here.”
+
+&emsp;&emsp;His voice was deeper. He looked down at his hands as they grew broader, the claws lengthening with them. The mane shifted over a much larger frame. His clothes pulled tight and then gave way at the seams. Nothing about his face became unfamiliar. The same eyes, the same heavy brow, the same expression of startled concentration looked out from a head now set higher above the room.
+
+&emsp;&emsp;The change did not pause to ask permission from one muscle group at a time. It arrived whole. Beast grew through several degrees of size in a few breaths, his body reorganising around a scale that had not existed when he stepped onto the chalk mark. The hall seemed to contract around him.
+
+&emsp;&emsp;Tyler took one step back. “That was not the movement we were testing.”
+
+&emsp;&emsp;“I noticed.”
+
+&emsp;&emsp;Beast was breathing hard. He planted his feet and waited. The growth stopped as abruptly as it had begun.
+
+&emsp;&emsp;Kirk approached, keeping his eyes on Beast's face. “Any pain?”
+
+&emsp;&emsp;“Pressure. Heat. No pain.” Beast flexed one hand, then the other. “I can feel all of it. I haven't lost anything.”
+
+&emsp;&emsp;Luke checked the camera, then looked up at him. “You grew everywhere.”
+
+&emsp;&emsp;“A useful observation.”
+
+&emsp;&emsp;“I mean all at once. Height, shoulders, chest, back, arms, legs. There wasn't a lag between them.”
+
+&emsp;&emsp;Beast looked at the chalk marks. His feet now stood beyond the outer edges. “How much?”
+
+&emsp;&emsp;“We don't know yet,” Kirk said. “The old measurements won't describe you accurately. We'll start again when you're ready.”
+
+&emsp;&emsp;God Daddy entered with Santa beside him. He took in the cracked chalk line, the camera, and Beast's new proportions. His expression brightened, though he did not approach until Beast looked directly at him.
+
+&emsp;&emsp;“That,” God Daddy said, “was a considerable breakthrough.”
+
+&emsp;&emsp;“I didn't plan it.”
+
+&emsp;&emsp;“You don't have to have planned a thing for it to be yours.”
+
+&emsp;&emsp;Santa came nearer. “How do you feel?”
+
+&emsp;&emsp;“Like I have been given a larger version of the same body. Everything is where I expect it to be. It just takes up considerably more room.”
+
+&emsp;&emsp;Tyler glanced at the doorway. “We're going to need a wider route out.”
+
+&emsp;&emsp;“We are not widening the building before we know whether he wants to keep this size,” Kirk said.
+
+&emsp;&emsp;Beast looked at him. “I do.”
+
+&emsp;&emsp;Nobody argued. Luke moved the camera farther back. Tyler checked the doorway and found a route through the loading entrance. Kirk brought the measuring equipment, then put it down again when Beast asked for a moment to stand without being examined.
+
+&emsp;&emsp;“Thank you,” Beast said.
+
+&emsp;&emsp;“Of course,” Kirk replied.
+
+&emsp;&emsp;God Daddy walked a slow circle around him, openly admiring the scale of the result. “You have gone from imposing to architectural.”
+
+&emsp;&emsp;“Is that a compliment?”
+
+&emsp;&emsp;“A very high one.”
+
+&emsp;&emsp;Santa touched God Daddy's arm. “Let him enjoy it before you start inventing titles.”
+
+&emsp;&emsp;“I had several ready.”
+
+&emsp;&emsp;“Keep them for the next meeting.”
+
+&emsp;&emsp;Beast laughed, and the sound filled the hall. He looked at his reflection in the dark window: the familiar face, the familiar mane, the same alertness in his eyes, carried by a body that had become almost absurdly large. He turned sideways, testing the new balance. Then he took one careful step. The floor held.
+
+&emsp;&emsp;“I want to try the full movement again,” he said.
+
+&emsp;&emsp;“Not until we've checked the floor and cleared the route,” Kirk replied.
+
+&emsp;&emsp;Beast nodded. He did not mistake caution for refusal. “Then we'll do that first.”
+
+&emsp;&emsp;By the time they had finished the checks, two more men had arrived to see what had happened. They stopped in the doorway, stared, and then began asking questions over one another. Beast answered what he could. He did not pretend to know why the change had happened, or whether it would happen again. He let them admire him without letting their astonishment decide what he should do next.
+
+&emsp;&emsp;Joseph came in with his notebook. He looked at Beast, then at the measurements waiting on the table.
+
+&emsp;&emsp;“May I record it?”
+
+&emsp;&emsp;“Record what happened,” Beast said. “Not what you think it proves.”
+
+&emsp;&emsp;Joseph wrote that down first.
+
+&emsp;&emsp;Then he recorded the sequence: the movement, the sudden pressure, the simultaneous expansion, the stop, the absence of pain, the preserved face and identity, and Beast's decision to remain at his new scale. He left the cause blank.
+
+&emsp;&emsp;The men had a name for it by supper. Tyler called it a breakthrough because it was the first word that described both the suddenness and the result. God Daddy preferred “a rather decisive growth spurt,” but was outvoted. The name stayed.
+
+&emsp;&emsp;It was not a rule that every man would grow in the same way, or that every change would be safe to attempt. It was a newly observed possibility: a whole body could cross a great distance in one event. Growth did not have to be rationed into tiny increments to remain continuous or recognisable. A man could become vastly larger all at once and still be entirely himself.
+
+&emsp;&emsp;Beast looked around the room, pleased by the attention and more pleased that nobody had tried to turn his choice into a general command.
+
+&emsp;&emsp;“Next time,” he said, “I want a room built for this.”
+
+&emsp;&emsp;“Next time,” Kirk replied, “we measure the room first.”
+
+&emsp;&emsp;“And then?”
+
+&emsp;&emsp;“Then we find out how much bigger you can get.”
+
+&emsp;&emsp;Beast grinned. “That's what I wanted to hear.”

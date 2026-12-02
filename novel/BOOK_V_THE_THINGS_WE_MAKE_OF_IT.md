@@ -3964,3 +3964,147 @@ Joseph closed the notebook. “And after that?”
 
 &emsp;&emsp;The plans on the wall recorded the route that still needed work. The notebooks held measurements and corrections. Nothing there recorded the way Rowan had delayed putting his pencil away, or Beast's request that Ellis stay, or Andrew's wish to be sought, or Santa's quiet satisfaction when God Daddy stood beside him. Those things were not less real because no one had written them down. They were simply still being lived.
 
+## Chapter XXIII — The Man Who Chose to Serve
+
+&emsp;&emsp;Micah arrived carrying Kirk's coat over one arm and a small case of tools in the other hand. He was a large man, broad through the shoulders and chest, thickly built through the legs, with the unhurried physical confidence of someone accustomed to taking up space without apologising for it. His clothes fitted him closely. His manner was quieter than his size suggested, attentive without being timid, and his eyes went first to Kirk.
+
+&emsp;&emsp;“You're late,” Kirk said.
+
+&emsp;&emsp;“You changed the time.”
+
+&emsp;&emsp;“I changed it by ten minutes.”
+
+&emsp;&emsp;“And I arrived eleven minutes after the new time. So I'm one minute late.”
+
+&emsp;&emsp;Kirk looked at him. “You have become very precise.”
+
+&emsp;&emsp;“I have always been precise. You have only recently started checking.”
+
+&emsp;&emsp;Micah set the case down and offered him the coat. Kirk took it, but did not put it on. There was something practiced in the exchange, a familiar sequence that the others had not seen before. Micah waited while Kirk checked the inside pocket, then held out the small case.
+
+&emsp;&emsp;“The clasp was loose,” Micah said. “I've repaired it. The spare key is still where you keep it.”
+
+&emsp;&emsp;“You didn't need to do that.”
+
+&emsp;&emsp;“I know. You asked me to look at it yesterday.”
+
+&emsp;&emsp;Kirk opened the case and inspected the repair. “Good work.”
+
+&emsp;&emsp;Micah's expression warmed. The praise mattered to him, though he did not seem to need an audience for it. He stood close enough to be available and far enough away to leave Kirk room. When Kirk moved toward the table, Micah followed at an easy distance.
+
+&emsp;&emsp;Andrew watched them for a moment. “Are we being introduced?”
+
+&emsp;&emsp;Kirk glanced back. “This is Micah. He helps me.”
+
+&emsp;&emsp;Micah gave a small, amused look. “That is one way to put it.”
+
+&emsp;&emsp;“What would you call it?” Andrew asked.
+
+&emsp;&emsp;“I serve Kirk,” Micah said. “By choice. I take care of the things he asks me to take care of, and I pay attention to the things he shouldn't have to remember twice.”
+
+&emsp;&emsp;There was no embarrassment in his answer. Nor did he make it sound like a title that entitled him to anything. He spoke as a man describing work he valued.
+
+&emsp;&emsp;Kirk set the repaired case on the table. “Micah has his own work, his own money, and his own place. He isn't employed by me, and he isn't available to everyone just because he helps me.”
+
+&emsp;&emsp;“I can speak for myself,” Micah said mildly.
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;“Then let me.” Micah turned to the others. “I like service. I like having a person whose preferences I learn properly, whose day I can make easier, and whose trust I can earn through small things done well. Kirk is the person I have chosen. That doesn't make me less my own man.”
+
+&emsp;&emsp;Tyler leaned back in his chair. “And what happens when he asks you to do something you don't want to do?”
+
+&emsp;&emsp;“I tell him.”
+
+&emsp;&emsp;“Just like that?”
+
+&emsp;&emsp;“Just like that. He can ask. I can refuse. We can discuss it. If I say yes, I mean yes.”
+
+&emsp;&emsp;Kirk's mouth shifted, almost a smile. “He is also very good at telling me when I've forgotten something.”
+
+&emsp;&emsp;“You forget lunch,” Micah said.
+
+&emsp;&emsp;“I do not.”
+
+&emsp;&emsp;“You call coffee lunch when you're busy.”
+
+&emsp;&emsp;“That is a technical disagreement.”
+
+&emsp;&emsp;“It is a nutritional one.”
+
+&emsp;&emsp;God Daddy, passing the doorway, stopped. “Ten points to Micah. A man who can identify a false lunch is already performing a public service.”
+
+&emsp;&emsp;“I accept the points,” Micah said.
+
+&emsp;&emsp;“You may redeem them for a proper meal.”
+
+&emsp;&emsp;“Then I shall.”
+
+&emsp;&emsp;Kirk shook his head, but he was smiling now. The room took Micah in through the ordinary exchange rather than through a formal declaration. He asked where the tools belonged, listened to the answer, and placed them exactly there. He noticed that the chair beside Kirk's usual place had a rough edge and ran a thumb along it.
+
+&emsp;&emsp;“I'll sand that later,” he said.
+
+&emsp;&emsp;“You don't have to maintain the whole room,” Kirk replied.
+
+&emsp;&emsp;“I wasn't offering to. I noticed one chair.”
+
+&emsp;&emsp;That distinction pleased Kirk. Micah's attention was generous, but it did not spread into a claim over every task or every person. He did not mistake being useful to Kirk for being responsible for the entire household.
+
+&emsp;&emsp;Joseph entered with the route folder and stopped when he saw them. Kirk introduced Micah again, this time with a little more care. Joseph greeted him without turning the moment into an assessment. He noticed the ease between them, the small shorthand, the way Micah knew when Kirk wanted something brought closer and when he wanted to be left alone. It was a form of familiarity Joseph recognised, though it was not his.
+
+&emsp;&emsp;“How long have you known each other?” Joseph asked.
+
+&emsp;&emsp;“Long enough to know he doesn't like people answering questions for him,” Micah said.
+
+&emsp;&emsp;Kirk looked over. “You are learning.”
+
+&emsp;&emsp;“I am attentive.”
+
+&emsp;&emsp;“You are occasionally insufferable.”
+
+&emsp;&emsp;“That too.”
+
+&emsp;&emsp;Micah was plainly well endowed, and the confidence with which he occupied his body was part of what Kirk found attractive. The others noticed his size and the unmistakable outline beneath his clothes; nobody needed to turn that observation into a public inventory. Micah was comfortable with his body, but he was not offering it for inspection. His appeal was also in his composure, his exact memory, and the pleasure he took in serving someone he admired.
+
+&emsp;&emsp;Later, when the room had emptied, Kirk found Micah checking the coat's repaired clasp once more.
+
+&emsp;&emsp;“You can leave it,” Kirk said.
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;“You keep checking.”
+
+&emsp;&emsp;“I like knowing it will hold.”
+
+&emsp;&emsp;Kirk leaned against the table. “You don't have to prove your place here by anticipating every need.”
+
+&emsp;&emsp;Micah stopped. “I don't think I do.”
+
+&emsp;&emsp;“Good.”
+
+&emsp;&emsp;“I do it because I enjoy it. Sometimes I get carried away. You can tell me when I do.”
+
+&emsp;&emsp;“I will.”
+
+&emsp;&emsp;Micah set the coat down. “And you can ask me for things without pretending you aren't asking. I would rather know what you want than spend the day guessing.”
+
+&emsp;&emsp;Kirk considered that. He was used to people reading his silences as instructions, or treating his independence as a reason not to offer help. Micah did neither. He made service available, then waited for it to be chosen.
+
+&emsp;&emsp;“Stay for dinner,” Kirk said.
+
+&emsp;&emsp;“Are you asking because you want my company, or because you think I should make sure you eat?”
+
+&emsp;&emsp;“Both.”
+
+&emsp;&emsp;“Then I'll stay.”
+
+&emsp;&emsp;Kirk reached for the coat and placed it over the back of his chair. “You can sit beside me. You don't have to stand by the door.”
+
+&emsp;&emsp;Micah took the offered seat. The gesture was small, but it changed the arrangement between them. He could serve Kirk without remaining on his feet; he could be attentive without disappearing into the role. Kirk wanted his company, not merely his efficiency.
+
+&emsp;&emsp;When the others returned, Micah was laughing at something Kirk had said. The sound was low and full, and Kirk looked unusually pleased with himself. Joseph noticed, then went on with the folder. There was room for another bond in the house. It did not erase the ones already there.
+
+&emsp;&emsp;Micah would learn the house by living in it, not by being assigned to it. He would decide which requests he wished to accept, what work he wanted to keep for himself, and how much of his private life he wanted to share. For now, he had chosen to sit beside Kirk, remember the meal, and make sure the repaired clasp held. Kirk had chosen to let him.
+
+&emsp;&emsp;It was a beginning, and neither man needed it to be anything more than that.
+

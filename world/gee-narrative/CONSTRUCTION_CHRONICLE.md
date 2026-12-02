@@ -422,3 +422,20 @@ A second passage changes one registered body mask after the camera and plate hav
 The package workflow for commit 9291545e8afd30a37bccf336849b08e39de87292 was still installing FFmpeg and Lua at the time this entry was written, so the new tests are committed but not yet reported as passing. The separate data validator passed its other checks and still reports four stale project links: information-portability, lineage-pantheon, hubby, and media-tools. No local Dropbox, Resolve, Mac footage, or real video was used.
 
 The next work is to replace the synthetic body-layer stand-in with files produced by the actual batch renderer, and to make a synthetic MP4 travel through FFmpeg extraction so that the source-derivation record is produced by the extractor and verifier rather than supplied by the fixture. Only then should the workshop claim a complete source-to-sequence run. The room has been measured, rebuilt, and returned to the same sequence; the figure actual deformation and the final film remain ahead.
+
+
+## 2026-12-02 — The rendered layers reach the assembly bench
+
+The batch bench now hands the sequence compositor the files it actually produced, not a hand-built body-layer receipt. The test begins with a small still image encoded into a lossless FFV1 Matroska clip. FFmpeg extracts the registered frames; the batch worker then asks FFprobe for the source timeline again, extracts the same range again, and compares the decoded pixels against the indexed PNGs before it writes its transparent body layers and per-frame receipts.
+
+The compositor accepts those exact files and the batch sequence receipt. During this handoff, the reader's old naming rule proved too narrow: it expected the segmentation frame-set id to be manufactured from the sequence id, even though the bridge manifest had already assigned a valid id. The reader now accepts the recorded non-empty id while still requiring the sidecar's actual SHA-256 to match the batch receipt.
+
+For this integration, the scene plate is intentionally neutral: it has no body holes and no reconstructed pixels. It isolates the real batch-to-compositor boundary without pretending that the file-backed camera and donor-plate stages have been joined to this batch run. The camera record used to satisfy the plate format is measured in memory from the static extracted frames with empty masks; the plate has no file-backed source-evidence record, and its receipt correctly leaves independent camera verification false.
+
+The existing mesh covers only part of the registered body mask. The compositor therefore writes and accounts for both output frames, but marks the sequence partial. Uncovered pixels remain explicit; assembly and export readiness stay false. This is the expected result, not a defect to conceal.
+
+The first package workflow, [46961539604](https://github.com/Ardhtor/GEEHUB/actions/runs/46961539604), reached the Node suite and found a syntax error at the end of the newly added test: a literal newline escape had been left outside the final test block. The correction is committed as [a5655c2](https://github.com/Ardhtor/GEEHUB/commit/a5655c2becc19cf97cf19a37651b508190ad631e). The new test block passes an isolated syntax check, and the FFV1 fixture command was exercised separately with FFprobe and FFmpeg. The corrected package workflow has not yet returned, so no full-suite pass is claimed.
+
+The separate repository-data run [46961539739](https://github.com/Ardhtor/GEEHUB/actions/runs/46961539739) passed browser syntax, world/map coverage, and several world and registry checks before failing at browser repository-link validation. No local Mac, Dropbox mirror, Resolve session, or personal footage was used.
+
+The next construction is to join this actual batch output to the file-backed camera and scene-plate path. That requires three source frames and subject masks that move across a stationary textured room, so every repaired pixel can draw from at least two visible donor frames. The workshop can now carry verified extracted pixels into actual rendered layers and on into a partial composite; the complete room-and-figure assembly is still ahead.

@@ -59,6 +59,16 @@
       });
     });
   }
+  function focusProfile(){
+    const value=$("ge-focus")?.value || "balanced";
+    const profiles={
+      balanced:{label:"Balanced",dimensions:["mass","structure","presence"],instruction:"Balance muscular development, coherent structure, and personal presence."},
+      dense:{label:"Dense",dimensions:["thickness","muscular completeness","torso depth","limb mass"],instruction:"Prioritize dense muscular thickness and completeness while preserving proportion and connected anatomy."},
+      freak:{label:"Freak",dimensions:["exceptional total mass","scale contrast","environmental consequence"],instruction:"Push exceptional total mass and scale, showing concrete consequences in clothing, movement, and environment without losing structural coherence."},
+      presence:{label:"Presence",dimensions:["bearing","expression","movement","charisma"],instruction:"Prioritize bearing, expression, movement, confidence, and distinctive charisma; physique supports rather than replaces personhood."}
+    };
+    return {mode:value,...profiles[value]||profiles.balanced};
+  }
   function makePass(){
     const subject=projects.find(p=>p.id===$("ge-subject").value);
     const source=$("ge-source").value.trim();
@@ -71,7 +81,7 @@
       setStatus("Choose a subject and complete source, encounter, observation, change, and next action.",false);
       return;
     }
-    const createdAt=new Date().toISOString();
+    const createdAt=new Date().toISOString();\n    const preferenceProfile=focusProfile();
     const id="growth-pass-"+Date.now()+"-"+Math.random().toString(36).slice(2,8);
     const record={
       id,
@@ -124,7 +134,7 @@
       "Encounter: "+record.encounter,
       "Observed evidence: "+record.observations[0].observed_text,
       record.hypotheses.length ? "Interpretation (unassessed): "+record.hypotheses[0].statement : "Interpretation: none supplied",
-      "Proposed change: "+record.change,
+      "Proposed change: "+record.change,\n      "Form/presence focus: "+record.preference_profile.label+" — "+record.preference_profile.instruction,
       "Parent state: "+(record.parent_state_id||"not specified"),
       "Next action: "+record.next_action,
       "Growth-pass record: "+JSON.stringify(record)

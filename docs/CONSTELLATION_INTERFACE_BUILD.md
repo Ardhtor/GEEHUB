@@ -102,6 +102,8 @@ Export should produce a portable bundle with a manifest and referenced payloads.
 
 ## Current implementation boundary
 
-The Atlas already draws the authored world regions and routes. The root navigation now exposes it first. The project registry, artifact contracts, and current-world snapshot exist, but they are not yet joined into one live view. Character locations are not yet available for every named actor. The next implementation step is the explicit registry-to-territory join and a visible unmapped/unlocated index, followed by artifact linkage.
+The Atlas already draws the authored world regions and routes, and the root navigation exposes it first. The first joined view now loads `world.json`, `hub/spatial-world.json`, `hub/projects.json`, `engine/current-world.json`, and `hub/world-state.json` through `engine/geehub-core.js`. Territory joins use stable IDs; project links use only explicit `territory_id` or `related` IDs. The Atlas exposes project filtering, actor event references, unresolved character locations, and an explicit unmapped-territory count. The current registry has 24 world territories with authored coordinates and 22 projects explicitly related to at least one territory.
 
-This document is a build sequence, not a claim that the later phases are implemented.
+The runtime caches repository snapshots in IndexedDB when available and falls back to the last cached snapshot when offline. BroadcastChannel carries Atlas selection and theme changes between open tabs. The Atlas also consumes shared semantic design tokens and supports a persistent light/dark theme. These are progressive enhancements: repository JSON remains authoritative and the page still loads directly from its source files when browser storage APIs are unavailable.
+
+The joined view is an initial implementation, not completion of the full build. Project-to-artifact linkage, durable location resolution, route traversal state, portable artifact bundles, and baseline/HIT comparison remain subsequent work. Character locations are never inferred from their last event reference.

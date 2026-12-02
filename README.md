@@ -298,3 +298,10 @@ The file-backed complete-frame compositor now distinguishes legacy scene plates 
 ## Camera-to-sequence integration
 
 A synthetic integration test now carries one registered manifest, source-frame index, segmentation sidecar, source PNG set, and mask set through file-backed camera measurement, temporal scene-plate construction, and sequence composition. It verifies that the measured camera evidence reaches each frame and the sequence receipt, protected-face pixels remain identical to the source, all indexed frames are accounted for, and a mask changed after plate construction is refused before output creation. The body layers and batch receipt are synthetic test fixtures; this is not a real-footage or FFmpeg extraction run. See the Growth Video Studio README for the evidence boundaries.
+
+
+## Real batch-to-sequence handoff
+
+The Growth Video Studio test suite now includes a production-shaped handoff that creates a small lossless FFV1 clip, extracts its registered frames with FFmpeg, and passes the resulting source index through the actual batch renderer. The batch renderer re-probes the source and pixel-compares a fresh decode before publishing body-layer PNGs and receipts. Those actual files are then passed to the sequence compositor.
+
+The test uses a neutral no-body-holes scene plate to isolate the batch-to-compositor boundary. It deliberately retains partial-frame status when the body mesh does not cover every pixel in the registered segmentation mask. The neutral plate is a legacy in-memory artifact, so the test does not claim independently verified file-backed camera evidence, background reconstruction, anatomical correctness, or video export.

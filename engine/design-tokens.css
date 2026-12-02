@@ -12,6 +12,9 @@
   --gh-dim:#65746e;
   --gh-accent:#d2bd8a;
   --gh-presence:#80c9c0;
+  --gh-map-canvas:#09120f;
+  --gh-map-grid:#a0b4a5;
+  --gh-map-glow:#294237;
   --gh-focus:#e7d39f;
   --gh-space-1:4px;
   --gh-space-2:8px;
@@ -39,6 +42,9 @@
   --gh-dim:#718076;
   --gh-accent:#80652b;
   --gh-presence:#236f67;
+  --gh-map-canvas:#e7eee8;
+  --gh-map-grid:#607a69;
+  --gh-map-glow:#a9c7b0;
   --gh-focus:#795b19;
   --gh-shadow:0 12px 28px rgba(25,45,33,.10);
 }

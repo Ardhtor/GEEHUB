@@ -43,3 +43,14 @@ Gabe's existing Dorian connection and Andrew's separate attention to Kirk are al
 ## Parallel private relationship — Michael Brock and Kirk
 
 Michael Brock and Kirk share a secret, gentle relationship. Michael is a very heavily muscled adult man; his physical presence may be conspicuous in the public Evermeasure culture, but his relationship with Kirk is private and is not used to compete with Joseph or to claim a superior position. At the current Book II point, do not assume Joseph knows of the relationship or stage a disclosure without a later scene establishing it. Also do not presume the exact exclusivity agreement or recast the private bond as betrayal without explicit development. Joseph and Kirk's established long-range partnership remains an active continuity direction, earned through their own choices, disagreements, distance, and repair. Kirk retains agency in every relationship.
+
+
+## The happiness Joseph uniquely brings Kirk — cross-book canon
+
+Joseph makes Kirk uniquely happy. This is not a claim that Joseph is the only person Kirk can love, desire, trust, or enjoy; nor does it make Kirk's other relationships false. It names a particular happiness that belongs to the two of them: the ease, delight, recognition, and private pleasure Kirk experiences with Joseph, in Joseph's presence and in the small habits they develop together. It should be visible in Kirk's own behaviour and point of view, not merely asserted by Joseph or by a narrator.
+
+Carry this quality across every manuscript in which either man appears. Let it surface differently according to the book's circumstances: a look Kirk gives Joseph before answering anyone else; an unexpected laugh; a practical task made enjoyable by doing it together; the particular way Kirk welcomes his voice, attention, or return; a remembered joke that still works; or the quiet lift in Kirk's mood after Joseph has been near him. Do not repeat a single signature gesture mechanically. Let the happiness mature and acquire history.
+
+This happiness survives conflict as a real feeling, not as absolution. Joseph's deliberate violence and the damage he caused remain fully consequential. Kirk is allowed to miss him, want him, feel uniquely happy with him, and still refuse contact, refuse forgiveness, or choose distance. Joseph must not use Kirk's happiness as leverage or treat it as proof that he is entitled to return. Reconciliation, when it comes, must be chosen by Kirk as freely as by Joseph and must be earned in conduct over time.
+
+When Joseph is absent, do not make Kirk's life empty or suspend his agency. The happiness may be remembered, anticipated, mourned, or unexpectedly recalled; Kirk continues to have a full life and other meaningful bonds. The eventual shared life should feel especially joyful because it is theirs, not because every other possibility has been diminished.

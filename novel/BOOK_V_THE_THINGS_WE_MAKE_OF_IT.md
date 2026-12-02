@@ -378,3 +378,140 @@ He wrote:
 He closed the notebook.
 
 The frame held the page. The chair still complained. Andrew was leaving on Friday. All three facts remained true, and none of them required a grand conclusion.
+
+
+## Chapter III — The Space He Left
+
+Andrew woke before the others and nearly changed his mind.
+
+The room was quiet. His bag stood beside the door, not packed with much: two changes of clothes, a notebook, a charger, and the small tin of tools he had been meaning to return to his brother. He had expected the decision to feel larger on the morning itself. Instead it looked like a bag.
+
+He sat on the edge of the bed and considered the familiar arguments. The corridor still needed work. Kirk had measurements to finish. The notice board had only just begun to be useful. Joseph would miss him, and Andrew would miss Joseph. None of these things had become less true overnight.
+
+He did not want to turn leaving into proof of independence. That would make the journey another obligation. He wanted a few days away because he wanted them. He wanted to see a different place, eat somewhere nobody knew his name, walk until his thoughts stopped arranging themselves around the needs of the room.
+
+He picked up the bag.
+
+In the eastern room, Tyler was already awake and trying to make the chair stop complaining.
+
+“It's not the chair,” Kirk said without looking up.
+
+Tyler sat down. The chair gave a long, wooden groan.
+
+“It's absolutely the chair.”
+
+“You keep sitting in the same place.”
+
+“Because that's where the seat is.”
+
+Kirk put down his pencil. He had spent part of the morning examining the joint and had found the source of the noise. The repair was simple, but he did not want to do it merely to end the argument. Tyler had asked for the chair to be fixed; he had not asked Kirk to decide whether the chair was worth keeping.
+
+“Do you want it repaired,” Kirk asked, “or do you want a different chair?”
+
+Tyler stood. “I want this one to stop announcing me.”
+
+“That's not one of the options.”
+
+“It should be.”
+
+Kirk turned the chair over. “Then hold this end.”
+
+Tyler crouched beside him. He was still irritated, but he held the chair steady while Kirk tightened the joint. They worked without talking for a few minutes. Tyler noticed the small wedge Kirk had cut and asked why he had chosen that shape. Kirk explained. Tyler suggested a broader piece. Kirk tested it, frowned, and admitted it sat better.
+
+“Don't look so pleased,” Tyler said.
+
+“I've been improved.”
+
+“It's a difficult thing to witness.”
+
+Andrew came in while they were setting the chair upright. He watched Tyler sit. The chair held its peace.
+
+“Finally,” Tyler said. “A chair with manners.”
+
+Andrew smiled. He had come to leave the handover on the board, but seeing the two of them bent over the chair changed what he wanted to say. He had assumed the room would need him to distribute the remaining work. The men had already begun doing that themselves.
+
+He pinned up his list. The corridor measurements were with Kirk. Tyler had the clear passage and furniture moves. The notice board needed someone to check it each evening, but Andrew had deliberately left that unassigned. It could be shared, or someone could volunteer, or the board could prove unnecessary. He wrote that last possibility down too.
+
+Joseph arrived carrying coffee. He saw the bag and stopped.
+
+“Today, then.”
+
+“Today.”
+
+Joseph handed him a cup. “I won't ask you to stay.”
+
+“I know.”
+
+“I might ask where you're going.”
+
+“That's allowed.” Andrew told him the town and the name of the small inn where he had booked a room. He did not offer a daily report. He would call if he wanted to, and he would be back when he meant to be back.
+
+Joseph nodded. He had prepared himself to be gracious. He was relieved to discover that he did not need to perform it. He was sad. He was glad Andrew was going. The feelings did not cancel each other.
+
+“Have a good few days,” he said.
+
+“I intend to.”
+
+Andrew looked around the room. “Don't keep the place exactly as I left it.”
+
+Tyler snorted. “We were planning to improve it.”
+
+“That's what worries me.”
+
+Kirk lifted the repaired chair by its back. “This stays.”
+
+“Keep it, then.”
+
+Andrew left the room without waiting for anyone to accompany him. At the door he turned once, not because he needed permission to go, but because he wanted to see the place. Tyler was already moving the table. Kirk had gone back to his measurements. Joseph stood with the coffee in his hand, watching the corridor rather than watching Andrew.
+
+That pleased him.
+
+Outside, Andrew chose the longer route to the gate. He had no need to hurry. The air was cool, and the street was beginning to fill. He passed a bakery, doubled back, and bought a roll he had not planned to eat. He sat on a low wall and let the morning belong to him.
+
+He thought of Joseph, and of the way Joseph had resisted asking for reassurance. He thought of Kirk's frame and Tyler's chair, both improved by disagreement. He wondered whether he had made the right choice. The question did not trouble him. A choice did not have to silence every other possibility to be worth making.
+
+He opened his notebook.
+
+*I left. The room continued. I am glad of both facts.*
+
+He looked at the sentence, then added:
+
+*I miss them already. That does not mean I should have stayed.*
+
+Back at the Cave, Tyler had moved the table too far.
+
+“It's blocking the light,” Kirk said.
+
+“You said the passage was the priority.”
+
+“It is. The light is also a fact.”
+
+Joseph approached the board. He saw Andrew's handover, the blank space beside the evening check, and the note that the board itself might prove unnecessary. He felt the familiar urge to fill the gap. He could volunteer, establish a rotation, make the small uncertainty disappear.
+
+Instead he asked, “Does anyone actually want to check it each evening?”
+
+Tyler shook his head. “Not as a job.”
+
+Kirk considered. “I'll look when I'm here. That isn't a promise to be here every evening.”
+
+“Then we leave it open,” Joseph said.
+
+They did. The blank space remained blank.
+
+By afternoon, the room had changed again. The table was nearer the window but not where Tyler had first put it. The chair no longer complained. Kirk had cut a second wedge for another joint, though he had not yet decided whether it needed fitting. Joseph had written a note about the corridor and then crossed out the part that assumed Andrew would return to finish it.
+
+Nobody appointed a replacement Andrew. Nobody had to.
+
+That evening, Andrew sent no message. Joseph noticed the absence and did not interpret it. He ate with the others, listened to Tyler describe the chair's recovery as a triumph of engineering, and heard Kirk point out that the engineering had been his. Their argument continued through supper.
+
+Later, Joseph opened his notebook.
+
+*We did not preserve the room by preserving the arrangement. Andrew left because he wanted to. We stayed because we wanted to. The work changed hands without turning into a claim on the person who had done it before.*
+
+He paused, then wrote one more line.
+
+*Agency is not everyone doing everything alone. It is each man remaining present in his own decisions, including the decision to help.*
+
+He closed the book. The eastern room was untidy. The board had a blank space. Andrew was somewhere else, eating his roll or walking through a town where nobody knew him.
+
+For once, Joseph let the distance remain a distance. It did not need to be repaired.

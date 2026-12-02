@@ -183,4 +183,4 @@ The Kirk Expedition is an independent, unnumbered narrative. It follows the chan
 
 ## Book V — The Things We Make of It
 
-- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter XXV, “The Men Who Took the Work.” The ensemble's private motives continue to shape practical decisions: the shipping crew takes operational leadership of daily logistics, Micah contributes without taking over another man's work, and Kirk's music-led journey with Santa and God Daddy explores belonging without indispensability.
+- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter XXVII, “The Cheating Machine.” Recent chapters give the men stronger, more direct titles as their choices sharpen: Micah's own terms, the duelists' table, the crew taking command, the test of defeat, and the computer's cheating.

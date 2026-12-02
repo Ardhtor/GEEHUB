@@ -883,3 +883,162 @@ God Daddy smiled. “Ten points to Santa.”
 Beast laughed with them. He had arrived expecting to be either feared or admired from a distance. Instead, he was being invited into the ordinary work of a place: repairing what he had damaged, learning how to move, finding a field large enough for his stride, and discovering which men he wanted beside him when he ran.
 
 He did not have to become less Beast to belong. He only had to learn the shape of his own strength, and let the others learn it with him.
+
+
+## Chapter V — The Men They Couldn't Stop Talking About
+
+&emsp;&emsp;Beast's first morning at the Cave began with a practical question. He stood in the eastern room, looking at the notice board and the men gathered around it, and asked whether anybody knew what work was available. He did not mean a task to keep his hands occupied. He meant work that mattered, work with a result, a wage, a reputation attached to it. He had spent enough of his existence being discussed as an idea. He wanted to make something, earn something, and be judged by what he could do.
+
+&emsp;&emsp;Joseph looked up from the board. “What are you good at?”
+
+&emsp;&emsp;“I learn quickly. I can work with my hands. I can handle people when they are being difficult. I have a better memory than most people give me credit for.” Beast paused. “And I am very strong.”
+
+&emsp;&emsp;Tyler glanced at the door. “We have a delivery coming. You can demonstrate the last part.”
+
+&emsp;&emsp;“I was hoping for something more ambitious.”
+
+&emsp;&emsp;“So was I. The delivery is still coming.”
+
+&emsp;&emsp;Kirk laughed and pulled a chair out for Beast. “Don't let Tyler recruit you into doing the work nobody else wants.”
+
+&emsp;&emsp;“I heard that,” Tyler said.
+
+&emsp;&emsp;“It was intended to be heard.”
+
+&emsp;&emsp;The conversation moved from Beast's immediate question to the work the men already did beyond the Cave. Their lives were not organised around one shared occupation, and none of them wanted to be treated as though the Cave were a company that had hired them all into interchangeable positions. Some ran businesses; some built things, managed teams, advised clients, designed systems, taught, trained, negotiated, or made work that other people depended on. A few had become so good at their particular trades that the question was no longer whether they could find work, but which invitations they would accept. They had learned to recognise the difference between being busy and being sought after. The latter gave a man choices.
+
+&emsp;&emsp;God Daddy came in while Joseph was trying to make a list of the opportunities Beast might investigate. He read the page over Joseph's shoulder, then took the pencil and added a column.
+
+&emsp;&emsp;“What is the pay?” He asked. “Who makes the decision? What authority comes with the responsibility? And what happens when the work is finished?”
+
+&emsp;&emsp;Joseph looked at the additions. “You make it sound like an appointment.”
+
+&emsp;&emsp;“If a man is doing valuable work, he should know what he is agreeing to. Admiration does not pay him. Nor does a flattering title.”
+
+&emsp;&emsp;“Ten points to God Daddy,” Santa said from the doorway. “For remembering that employment is not a personality test.”
+
+&emsp;&emsp;“Twenty,” God Daddy replied. “I am feeling generous.”
+
+&emsp;&emsp;Beast considered the page. He liked the questions. They did not presume that he would be grateful for whatever was offered, or that his unusual appearance should become the centre of his working life. He wanted to be paid for competence, not novelty. He said so, and God Daddy nodded as if that were the only sensible answer.
+
+&emsp;&emsp;The delivery arrived before they had finished. It was a heavy load of timber and fittings for the workshop, and the driver had been given an awkward unloading point that left the passage partly blocked. Tyler began directing the movement. Kirk checked the measurements against the order. Beast lifted the first length with an ease that made the driver stop speaking. Then he waited for instructions rather than taking over. He moved the load where Kirk indicated, adjusted his grip when Tyler asked, and caught a slipping bundle before it struck the ground. By the time the last piece was inside, the driver had asked whether Beast was available for a contract.
+
+&emsp;&emsp;“That,” Tyler said, “is what happens when you let a man see you work.”
+
+&emsp;&emsp;Beast brushed dust from his hands. “I would still like something more ambitious.”
+
+&emsp;&emsp;“Good,” Kirk said. “Then don't accept the first offer just because it arrived.”
+
+&emsp;&emsp;The afternoon brought a different kind of opportunity. A message had arrived for Joseph and Kirk from a professional network that had followed their work for some time. It was an invitation to speak at a major gathering about the systems they had helped develop: how people could share responsibility without surrendering ownership, how a record could remain trustworthy when several people were acting at once, and how a useful institution could be built without turning its founder into an unquestionable authority. The organisers wanted both men. They had also, with rather less subtlety, described them as “the partnership everyone is talking about.”
+
+&emsp;&emsp;Joseph read that phrase twice. “Everyone?”
+
+&emsp;&emsp;Kirk leaned over his shoulder. “Apparently.”
+
+&emsp;&emsp;“I dislike being turned into a public category.”
+
+&emsp;&emsp;“You dislike it when the category isn't yours.”
+
+&emsp;&emsp;Joseph looked at him. “That's unkind.”
+
+&emsp;&emsp;“It's also accurate.”
+
+&emsp;&emsp;The invitation had travelled beyond the professional network. People who followed their work had begun making affectionate edits, drawings, running jokes, and elaborate accounts of the small ways Joseph and Kirk looked for one another in a room. Some called them inevitable; others argued over which of them had fallen first. A few treated every exchange as evidence in a case they had been building for months. The men had seen enough of it to recognise the difference between affection and intrusion. Much of it was funny. Some of it was unexpectedly perceptive. The community had noticed habits that the men themselves had never thought to name: Kirk's glance toward Joseph before answering a difficult question, Joseph's habit of leaving the better chair free when Kirk was working late, the way an argument could end with one of them silently bringing the other a cup.
+
+&emsp;&emsp;“They've made a whole language out of us,” Joseph said.
+
+&emsp;&emsp;“They've made a whole language out of watching us,” Kirk replied. “That's not quite the same thing.”
+
+&emsp;&emsp;Joseph turned the message around so Kirk could read the rest. The organisers were offering a substantial fee, travel, and a choice of format. They wanted a joint presentation, but had left room for each man to speak independently. Joseph's first instinct was to accept immediately. His second was to wonder whether the attention would distort the work. His third, less noble and much more honest, was that he liked being wanted.
+
+&emsp;&emsp;Kirk read the terms carefully. “We should accept if the work is worth presenting. Not because people want a photograph of us standing together.”
+
+&emsp;&emsp;“And if they want both?”
+
+&emsp;&emsp;“Then they can have both. We're not obliged to pretend we aren't together.”
+
+&emsp;&emsp;Joseph smiled. “You make that sound very simple.”
+
+&emsp;&emsp;“It is simple. The work is ours. The relationship is ours. Their enthusiasm belongs to them.”
+
+&emsp;&emsp;They accepted the invitation on those terms. Joseph would present the design and its failures, including the occasions when his own appetite for control had made the system worse. Kirk would speak about the difference between a record that merely stored actions and one that allowed people to understand who had acted, under what authority, and with what consequences. They would answer questions together, but neither would be made to speak for the other.
+
+&emsp;&emsp;The news travelled quickly. Their followers celebrated the invitation, then celebrated the fact that they had accepted it together. The shipping accounts were delighted. Someone posted a comparison of their earliest public appearances with a recent photograph in which Kirk was leaning against Joseph's shoulder. Another person pointed out that Joseph had stopped looking toward the camera whenever Kirk spoke; he looked at Kirk instead. The comments filled with jokes, affection, and the familiar argument about who was more obviously besotted.
+
+&emsp;&emsp;Joseph read more than he intended to. Kirk caught him doing it.
+
+&emsp;&emsp;“You're enjoying this.”
+
+&emsp;&emsp;“I am reviewing public response.”
+
+&emsp;&emsp;“Of course.”
+
+&emsp;&emsp;“There are useful observations.”
+
+&emsp;&emsp;“And?”
+
+&emsp;&emsp;Joseph put the device down. “And it is rather nice that people are happy for us.”
+
+&emsp;&emsp;Kirk's expression softened. “It is.”
+
+&emsp;&emsp;He reached for Joseph's hand, not as a performance and not to give the community another image to interpret. It was simply where his hand wanted to be. Joseph held it. Their private happiness did not become less private because other people could see its outline, and the attention did not make the relationship more real than it already was. It did, however, give them another source of amusement. They began to recognise recurring names, familiar jokes, and the people who consistently understood that the affection between them was not a contest.
+
+&emsp;&emsp;The professional response was no less enthusiastic. The organisers announced the session, colleagues shared the invitation, and several organisations approached them separately about consulting work. Joseph received an offer to advise on a major systems programme. Kirk was invited to lead a design review for a project whose previous team had become stuck in a cycle of attractive prototypes and unreliable records. Both offers came with real authority and substantial compensation. Neither man needed the other to accept, and neither treated the other's success as a threat.
+
+&emsp;&emsp;At supper, the news became a source of competition. Tyler had secured a contract to oversee a substantial refurbishment. Andrew, back from his time away, had accepted a role that gave him control over a difficult programme of work and the freedom to build his own team. Santa's seasonal operation had expanded enough that he was negotiating with suppliers rather than simply asking them for favours. God Daddy had been offered a place on a board whose members were accustomed to getting their way; he had accepted only after making clear that he would not lend his name to decisions he could not inspect. Kirk's design review was already being described as the intervention that might rescue the project. Joseph's consulting offer had been increased before he had even replied.
+
+&emsp;&emsp;“You're all becoming expensive,” Tyler said.
+
+&emsp;&emsp;“We were always expensive,” God Daddy replied. “You are only now learning to invoice properly.”
+
+&emsp;&emsp;The table broke into laughter. Beast, who had been listening with a thoughtful expression, asked whether the men were always this successful.
+
+&emsp;&emsp;“No,” Andrew said. “We have all been rejected, underpaid, ignored, and wrong.”
+
+&emsp;&emsp;“Some of us have been wrong in public,” Joseph added.
+
+&emsp;&emsp;“Some of us have made a career of it,” Kirk said.
+
+&emsp;&emsp;God Daddy lifted his glass. “The point is not that every door opens. It is that you become good enough to choose which doors deserve your time. You build a reputation by doing the work, and you protect it by refusing work that asks you to become smaller than the responsibility.”
+
+&emsp;&emsp;Beast listened, then looked at the delivery contract the driver had left. He would not take it. It was useful work, honestly offered, but it was not the work he wanted. He asked Kirk whether he could spend the next week in the workshop learning the equipment and helping with a larger commission. Kirk said yes, provided Beast understood that the work would be measured and that he would be expected to learn the craft rather than merely supply strength. Beast agreed. He wanted a skill that would remain his when nobody was watching.
+
+&emsp;&emsp;Later, Joseph and Kirk walked back through the eastern room. The notice board had acquired a new sheet for professional commitments, but Andrew had insisted that it distinguish confirmed work from enquiries and offers. Tyler had added a space for deadlines. Kirk had written the names of the people responsible for each project. Joseph looked at the board and saw how easily the men's private ambitions had become part of the shared life of the Cave without being absorbed by it.
+
+&emsp;&emsp;“You know,” he said, “the community will probably decide this means we're building an empire.”
+
+&emsp;&emsp;“Are we?”
+
+&emsp;&emsp;“I hadn't planned to.”
+
+&emsp;&emsp;“Then don't call it one.”
+
+&emsp;&emsp;Joseph laughed. “You make everything sound so manageable.”
+
+&emsp;&emsp;“No. I make the next decision manageable. The rest can wait.”
+
+&emsp;&emsp;They stopped beside the frame Kirk had repaired. The notice inside it had been replaced twice, and the wood now bore small marks from being handled. Joseph touched one corner. It had held up better than he expected.
+
+&emsp;&emsp;“We should keep that,” he said.
+
+&emsp;&emsp;“The frame?”
+
+&emsp;&emsp;“The record of what we're doing. Not every offer, not every compliment. The decisions. The work. The things that actually change.”
+
+&emsp;&emsp;Kirk nodded. “And the people who do it.”
+
+&emsp;&emsp;“Yes.”
+
+&emsp;&emsp;Outside, the men were still arguing about who had received the most lucrative offer and whether God Daddy's board appointment counted as a job or a conquest. Beast was showing Tyler how easily he could lift the new timber, while Tyler insisted that lifting it was not the same as knowing where it belonged. Santa was on the phone with a supplier. Andrew had opened his notebook and was making a list of people he wanted on his team. God Daddy stood at the centre of the conversation, enjoying the noise without needing to control every word.
+
+&emsp;&emsp;Joseph watched them and felt a familiar pleasure, but this time he did not turn it into a theory. They were ambitious men. They wanted recognition, money, influence, good work, and the satisfaction of being very good at what they did. They loved one another, competed with one another, and had no intention of making themselves modest for the comfort of people who preferred them less capable. Their admirers could celebrate them. Their critics could test them. Their employers could negotiate with them. None of those people owned the lives they were making.
+
+&emsp;&emsp;Kirk slipped his hand into Joseph's. “Coming?”
+
+&emsp;&emsp;“In a moment.”
+
+&emsp;&emsp;“Don't turn it into a chapter.”
+
+&emsp;&emsp;“Too late.”
+
+&emsp;&emsp;Kirk shook his head, smiling, and went ahead. Joseph followed, leaving the notice board behind him with its neat distinctions between requests, offers, commitments, and completed work. The men were beginning to be known for what they could do. They were also becoming known for whom they loved. The two facts travelled together, but neither explained the other.

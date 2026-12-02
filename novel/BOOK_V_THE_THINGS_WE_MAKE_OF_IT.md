@@ -3459,3 +3459,250 @@ Joseph closed the notebook. “And after that?”
 
 &emsp;&emsp;That night Beast returned to the fountain alone. He did not need to test whether it still ran; he could hear it from the path. He stood beside the basin until the sound stopped being a memory and became simply part of the evening. Then he went back inside and told the others the western walk should include a place to sit where a man could see the water without having to join a conversation. Rowan added it to the route notes as a request, not a decision.
 
+
+
+## Chapter XXI — The Western Loop
+
+&emsp;&emsp;Rowan had walked the western loop often enough to know where it became inconvenient. He had never thought of the route as difficult. The path was familiar, the turns ordinary, and the low branch beside the rose hedge had been trimmed twice that year. Familiarity concealed how many small adjustments a person made without noticing: a shoulder turned, a step shortened, a hand lifted to avoid a branch. Rowan wanted to know which adjustments the visitor had been making, and which the grounds themselves could remove.
+
+&emsp;&emsp;He spread the plan across the worktable before breakfast. Dev arrived with the measuring wheel and a notebook. Two other members of the shipping crew came in behind him, carrying a level, a folding rule, and a thermos. They had been asked to help with a route survey, not to move anything. Rowan had made that distinction clear. There would be no improvised lifting, no demonstration of strength, and no treating the visitor's body as a measuring instrument. The question was whether the path served the people who used it.
+
+&emsp;&emsp;“We should record the route as it is,” Dev said, “then record what people actually need from it.”
+
+&emsp;&emsp;“Width, turning space, surface, gradients, places to stop,” Rowan replied. “And sightlines. A path can be wide enough and still feel awkward if you can't see where it goes.”
+
+&emsp;&emsp;One of the crew tapped the plan. “There's a pinch point here. The hedge has grown over the stone edge.”
+
+&emsp;&emsp;“It has. But don't write down that it needs cutting until we've checked whether the hedge is meant to screen the service yard.”
+
+&emsp;&emsp;“You do enjoy making a simple job complicated.”
+
+&emsp;&emsp;“I enjoy not creating a second job by doing the first one badly.”
+
+&emsp;&emsp;Dev grinned and wrote that down too, though Rowan suspected he was recording it for the pleasure of reading it aloud later.
+
+&emsp;&emsp;Beast joined them at the door. He had put on a dark shirt that fitted him less closely than his old clothes had, and he moved with the careful ease he had been developing since his transformation. The increased scale had changed the ordinary geometry of his day: doorways, chairs, the distance between a table and a wall. He no longer treated every inconvenience as a personal failure. Some things were simply built for a different range of bodies. He had begun to find that distinction useful.
+
+&emsp;&emsp;“Are we walking or conducting an inquiry?” he asked.
+
+&emsp;&emsp;“Both,” Rowan said.
+
+&emsp;&emsp;“Then I should have brought a witness.”
+
+&emsp;&emsp;“You have four.”
+
+&emsp;&emsp;“I meant a competent one.”
+
+&emsp;&emsp;Dev handed him the thermos. “Start by carrying this. We need to know whether the lid leaks.”
+
+&emsp;&emsp;Beast examined it. “At last, a responsibility worthy of me.”
+
+&emsp;&emsp;They waited until the visitor came out. Rowan greeted him and explained the walk, the measurements, and the option to stop or change direction whenever he wished. The visitor listened, then asked whether he could see the route before they began recording it.
+
+&emsp;&emsp;“Of course,” Rowan said. “We'll walk it once without stopping. Then we'll go back over the places you want to discuss.”
+
+&emsp;&emsp;That was the right order. Rowan had nearly started with the measuring wheel because it was the instrument he knew how to use. The visitor's request reminded him that the first account of a place belonged to the person moving through it. Numbers could follow.
+
+&emsp;&emsp;They set off at an easy pace. Dev and the others walked ahead far enough to avoid crowding, while Rowan stayed beside the visitor. Beast took the outer side of the path, partly to give them room and partly because he liked the view from there. The morning was cool. Water remained in the joints between the paving stones, and the air carried the smell of damp leaves from the hedge.
+
+&emsp;&emsp;At the first turn, the path narrowed. The visitor slowed and angled his shoulders to pass the climbing rose. Rowan saw the movement clearly. It was not dramatic; that was what made it important. The visitor had learned to make the adjustment automatically. If Rowan had asked whether the path was passable, the answer might have been yes. If he asked whether it was comfortable, the answer could be different.
+
+&emsp;&emsp;“Would you use this turn every day?” Rowan asked.
+
+&emsp;&emsp;“I could,” the visitor said. “But I'd have to remember it.”
+
+&emsp;&emsp;Rowan wrote that down exactly. He did not translate it into a judgement. The path was usable, but it required attention that other people did not have to spend.
+
+&emsp;&emsp;Beast looked at the branch. “I caught that yesterday.”
+
+&emsp;&emsp;“You caught it?” Dev asked.
+
+&emsp;&emsp;“With my shoulder.”
+
+&emsp;&emsp;“And did you report it?”
+
+&emsp;&emsp;“I was busy being offended.”
+
+&emsp;&emsp;“An established maintenance procedure,” Rowan said.
+
+&emsp;&emsp;The visitor laughed. Beast smiled, but he was looking at the branch with a practical expression. “It needs a proper trim, not a butcher's job. If you cut the whole screen back, everyone in the service yard will be visible from the path.”
+
+&emsp;&emsp;Rowan nodded. “We'll mark the clearance and ask the grounds team to shape it. No one cuts it today.”
+
+&emsp;&emsp;They continued to the next section, where the path ran beside a low stone wall. The visitor could walk without turning, but the wall reduced the space available when another person approached from the opposite direction. Rowan asked what he would do if a cart came through. The visitor pointed to a recess where the wall stepped back.
+
+&emsp;&emsp;“I'd wait there,” he said. “If the cart could get past.”
+
+&emsp;&emsp;“It can,” Dev said. “But the driver would have to know to keep left.”
+
+&emsp;&emsp;“Then the route depends on somebody knowing a rule that isn't marked,” Rowan said.
+
+&emsp;&emsp;The crew considered the wall. One suggested a painted line. Another thought a sign would be clearer. Beast asked whether either would make the recess feel like a waiting bay rather than a place where someone had been put out of the way.
+
+&emsp;&emsp;“That's fair,” Rowan said. “We need to know whether the recess is useful to everyone or only convenient for the cart.”
+
+&emsp;&emsp;The visitor stood in the recess and looked back along the path. “I don't mind waiting here. I wouldn't want it to be the only place I could stop.”
+
+&emsp;&emsp;Rowan wrote that down too. A route could offer a resting place without making the person who needed it disappear from the main path.
+
+&emsp;&emsp;At the fountain, they stopped. The water was running steadily. Dev crouched to inspect the valve housing and found no sign of a leak. Beast stood with his hands on his hips, looking at the stone figure above the basin.
+
+&emsp;&emsp;“It sounds better,” he said.
+
+&emsp;&emsp;“It sounds as if someone has finally let it finish speaking,” the visitor replied.
+
+&emsp;&emsp;Beast glanced at him. “You remember that.”
+
+&emsp;&emsp;“I liked it.”
+
+&emsp;&emsp;Rowan left them to the exchange and measured the turning area around the basin. It was tighter than he remembered. A bench occupied one side, and the hedge narrowed the other. The visitor could reach the water, but if another person stood beside him there was little room to pass. Rowan asked whether the bench should move.
+
+&emsp;&emsp;“Not without asking the people who use it,” Beast said. “Somebody chose that position for a reason.”
+
+&emsp;&emsp;“We can ask,” Rowan replied.
+
+&emsp;&emsp;“And if it has to move, I'd rather it moved somewhere with the same view.”
+
+&emsp;&emsp;The visitor looked toward the water. “I like sitting here. I don't need the whole space to myself.”
+
+&emsp;&emsp;“Then we need a layout that lets two people sit and another pass,” Rowan said. “Not a private enclosure.”
+
+&emsp;&emsp;Dev measured the gap. “We might turn the bench a little and trim the hedge at the corner. That gives us more clearance without losing the view.”
+
+&emsp;&emsp;“Put it down as an option,” Rowan said. “Not a decision.”
+
+&emsp;&emsp;They took a short rest beside the fountain. The visitor accepted water from Santa, who had joined them halfway through the walk. Santa listened while Rowan explained the pinch points and the proposed changes. He asked who had been consulted about the bench, whether the service yard still needed screening, and whether the western path was the only route to the fountain.
+
+&emsp;&emsp;“It isn't,” Rowan said. “But it is the easiest route from the hall.”
+
+&emsp;&emsp;“Then it matters,” Santa replied. “A place should not become technically accessible by making the ordinary way there unpleasant.”
+
+&emsp;&emsp;God Daddy arrived a few minutes later, walking with the deliberate pace that made people clear space without being asked. He took the plan from Rowan and studied the marks.
+
+&emsp;&emsp;“How many decisions have you made?” He asked.
+
+&emsp;&emsp;“None.”
+
+&emsp;&emsp;“Good. You have been busy.”
+
+&emsp;&emsp;Rowan pointed out the narrowed turn, the recess, and the fountain. God Daddy listened without interrupting. When Rowan finished, He asked the visitor which part of the walk he would change first.
+
+&emsp;&emsp;“The rose branch,” the visitor said. “It's a small thing, but I have to think about it every time.”
+
+&emsp;&emsp;“Then the small thing has earned its place at the top of the list,” God Daddy said. “We shall not confuse the size of a task with the size of its effect.”
+
+&emsp;&emsp;“Ten points,” Santa said.
+
+&emsp;&emsp;“For noticing?”
+
+&emsp;&emsp;“For not turning it into a speech.”
+
+&emsp;&emsp;God Daddy looked at him. “I am capable of restraint.”
+
+&emsp;&emsp;“We have all seen you demonstrate it.”
+
+&emsp;&emsp;The crew laughed. God Daddy handed the plan back to Rowan. “Record the request. Ask the grounds team about the hedge. Nothing is to be cut until they have agreed the shape.”
+
+&emsp;&emsp;Rowan marked it as the first action, with the visitor's wording preserved. He was glad of the instruction. A lesser process would have translated the request into a maintenance order and lost the reason behind it.
+
+&emsp;&emsp;They finished the loop at the upper gate. The visitor had slowed twice, once to look at the fountain and once to test the turning space near the wall. He said he was comfortable continuing, but did not want to repeat the route immediately. Rowan accepted that. The survey had enough information for one morning. More walking would not necessarily produce better evidence.
+
+&emsp;&emsp;The men returned to the hall together. Dev and the crew began transferring the measurements to a clean plan. Rowan checked every dimension against the field notes. He marked confirmed measurements in one line, estimates in another, and proposals in pencil. The visitor's comments remained in his own words. Nobody turned them into a general claim about what all large men needed.
+
+&emsp;&emsp;Beast stayed beside the table. “You have a habit of making a map look as if the work is finished.”
+
+&emsp;&emsp;“It is a map of what we know.”
+
+&emsp;&emsp;“Then show what we don't know.”
+
+&emsp;&emsp;Rowan looked at the sheet. Beast was right. The proposed bench position had no confirmed clearance. The hedge trim depended on the grounds team's advice. The recess might work for a cart, but the crew had not tested it with one. Rowan added a separate layer for unresolved questions.
+
+&emsp;&emsp;“Better?” he asked.
+
+&emsp;&emsp;“More honest.”
+
+&emsp;&emsp;Joseph came in carrying the reference notebook. Kirk followed with a folder of the measurements taken after the corps' breakthrough. They had not been asked to lead the survey. Joseph wanted to compare the new route notes with the earlier room and doorway measurements, while Kirk had offered to check the plan's scale.
+
+&emsp;&emsp;Kirk studied the drawing. “You have the wall thickness wrong.”
+
+&emsp;&emsp;Rowan checked. “By how much?”
+
+&emsp;&emsp;“Enough to make the recess look more generous than it is.”
+
+&emsp;&emsp;Dev leaned over. “We measured from the face of the stone.”
+
+&emsp;&emsp;“The face is uneven. Use the narrowest point, not the average.”
+
+&emsp;&emsp;There was a brief silence. Rowan took the plan back and checked the field measurement. Kirk was right. The error was small, but it changed the turning space.
+
+&emsp;&emsp;“Good catch,” Rowan said.
+
+&emsp;&emsp;“I wasn't trying to catch you.”
+
+&emsp;&emsp;“I know. That's why it was useful.”
+
+&emsp;&emsp;Joseph placed his notebook beside the plan. He had recorded the visitor's account separately from the measured dimensions. “We should keep the source of each note visible. The measurements are ours. The experience is his. The design proposal is still ours to test with him and the people who use the route.”
+
+&emsp;&emsp;“And the interpretation?” Kirk asked.
+
+&emsp;&emsp;“Not a measurement,” Joseph said. “We can write what we think it means, but it stays labelled as our interpretation.”
+
+&emsp;&emsp;Rowan looked from one man to the other. He had expected the records to be useful. He had not expected them to change the way the team discussed the work. The separation made disagreement easier. A person could challenge an interpretation without pretending the measurement was wrong, and a measurement could be corrected without dismissing the person who had described the difficulty.
+
+&emsp;&emsp;Kirk took the pencil and corrected the scale. “There. Now the drawing is less flattering.”
+
+&emsp;&emsp;“To the wall?” Dev asked.
+
+&emsp;&emsp;“To everyone.”
+
+&emsp;&emsp;Joseph smiled. “That is usually how accuracy feels.”
+
+&emsp;&emsp;The visitor had gone to rest. Rowan made sure the plan did not become a list of work assigned to him. His part in the survey was complete unless he chose to return to it. The next steps belonged to the team: confirm the hedge treatment, test the recess with a cart, develop two bench layouts, and check the route with other users. Rowan added owners and dates only where someone had agreed to take them.
+
+&emsp;&emsp;Later, Beast found the visitor in the eastern room. He was sitting comfortably, looking through the open doorway toward the courtyard. Beast brought him a glass of water and sat in the chair opposite.
+
+&emsp;&emsp;“They've already started drawing,” Beast said.
+
+&emsp;&emsp;“I saw.”
+
+&emsp;&emsp;“Rowan likes a plan.”
+
+&emsp;&emsp;“He listens before he makes one.”
+
+&emsp;&emsp;Beast nodded. “He does. I used to think being accommodated meant somebody had decided what was best for me and then arranged the room around it. This is different. They ask, and then they still have to do the work.”
+
+&emsp;&emsp;“You had to learn to ask too?”
+
+&emsp;&emsp;“I had to learn that I could. And that I could say no after someone had gone to the trouble of offering.”
+
+&emsp;&emsp;The visitor looked at him. “That seems important.”
+
+&emsp;&emsp;“It is. I don't want the place to become a monument to my size. I want a workshop that works, a path I can walk, a chair I can sit in, and people who don't make every ordinary thing into a ceremony.”
+
+&emsp;&emsp;“You have the chair.”
+
+&emsp;&emsp;“And the fountain.”
+
+&emsp;&emsp;“And the maintenance list.”
+
+&emsp;&emsp;Beast groaned. “Don't remind me.”
+
+&emsp;&emsp;They laughed. The visitor asked whether Beast would show him the workshop when it was ready. Beast said he would, but it was not ready yet, and he did not intend to invite anyone into a room full of loose tools and unfinished benches merely to prove that progress had been made.
+
+&emsp;&emsp;“I'll wait,” the visitor said.
+
+&emsp;&emsp;“Good. It will be better when you see it.”
+
+&emsp;&emsp;Outside, Rowan pinned the revised route plan beside the reference wall. The measurements, observations, interpretations, and proposals occupied separate layers. A small note at the top read: *Western loop — first walk complete; design not approved.* Beneath it he listed the next checks. The wall did not make the work finished. It made the unfinished work visible to the people who would decide what happened next.
+
+&emsp;&emsp;Kirk stood beside him for a moment. “You have left room for another version.”
+
+&emsp;&emsp;“We'll need one.”
+
+&emsp;&emsp;“You always do.”
+
+&emsp;&emsp;“So do you.”
+
+&emsp;&emsp;Kirk looked at the plan, then at the men returning their tools. “I suppose that's why we keep making things.”
+
+&emsp;&emsp;Rowan rolled the measuring wheel back to the store. The western loop was still the same path. The hedge had not yet been trimmed, the bench had not moved, and the recess had not been tested with a cart. But the men knew more about it than they had that morning, and the next work had names beside them only where those names had been freely given. Rowan considered that a sound day's progress.

@@ -6,45 +6,46 @@
 <meta name="theme-color" content="#050708">
 <title>THE TRACTUS // THE ATLAS</title>
 <style>
-:root{color-scheme:dark;--ink:#dce5e2;--muted:#8c9b97;--line:#263633;--panel:#0a1110;--gold:#d2bd8a;--cyan:#80c9c0}
+:root{--ink:var(--gh-ink);--muted:var(--gh-muted);--line:var(--gh-line);--panel:var(--gh-panel);--gold:var(--gh-accent);--cyan:var(--gh-presence)}
 *{box-sizing:border-box}
-html,body{margin:0;min-height:100%;background:#050708;color:var(--ink);font:13px/1.45 ui-sans-serif,system-ui,sans-serif}
+html,body{margin:0;min-height:100%;background:var(--gh-canvas);color:var(--ink);font:13px/1.45 ui-sans-serif,system-ui,sans-serif}
 body{padding:clamp(12px,2vw,28px);display:grid;grid-template-rows:auto auto minmax(420px,1fr) auto;gap:12px;min-height:100vh}
 a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}
-header{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;border-bottom:1px solid var(--line);padding:4px 0 14px}
+header{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;border-bottom:1px solid var(--line);padding:4px 0 14px}.header-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .eyebrow,.micro{font:10px/1.4 ui-monospace,monospace;letter-spacing:.18em;color:var(--muted)}
 h1{font-size:clamp(24px,4vw,42px);font-weight:500;letter-spacing:.04em;margin:5px 0 0}
 header p{margin:5px 0 0;color:var(--muted);max-width:680px}
 .controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:4px 0}
 .control-group{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
 .control-label{font:10px ui-monospace,monospace;letter-spacing:.14em;color:var(--muted);margin-right:5px}
-button{font:11px ui-monospace,monospace;letter-spacing:.04em;color:#c8d4d0;background:#0d1513;border:1px solid #2c3b37;padding:8px 11px;cursor:pointer}
-button:hover,button.active{color:#07100e;background:#c9d8cf;border-color:#c9d8cf}
+button{font:11px ui-monospace,monospace;letter-spacing:.04em;color:#c8d4d0;background:var(--gh-panel-raised);border:1px solid var(--gh-line);padding:8px 11px;cursor:pointer}
+button:hover,button.active{color:#07100e;background:var(--gh-accent);border-color:var(--gh-accent)}
 button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 main{display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,310px);gap:12px;min-height:0}
 #mapPanel{position:relative;min-height:420px;overflow:hidden;border:1px solid var(--line);background:radial-gradient(ellipse at 50% 46%,#1a2b25 0%,#0a1210 58%,#050908 100%);box-shadow:inset 0 0 80px #0008}
 #mapSvg{display:block;width:100%;height:100%;min-height:420px}
 .map-caption{position:absolute;left:14px;top:12px;pointer-events:none;color:#8ea29b;font:10px ui-monospace,monospace;letter-spacing:.13em}
-#side{border:1px solid var(--line);background:linear-gradient(160deg,#0d1513,#080d0c);padding:16px;display:flex;flex-direction:column;gap:12px;min-height:420px}
+#side{border:1px solid var(--line);background:var(--gh-panel);padding:16px;display:flex;flex-direction:column;gap:12px;min-height:420px}
 #side h2{font-size:19px;font-weight:500;margin:0;color:#e4e9e4}
 #side p{margin:0;color:#aab8b2;line-height:1.65}
 #side dl{display:grid;grid-template-columns:82px 1fr;gap:7px 10px;margin:0;font:11px ui-monospace,monospace}
 #side dt{color:#71817b}#side dd{margin:0;color:#d3ddd8;overflow-wrap:anywhere}
 #side .detail-link{margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
-#constellation{border-top:1px solid var(--line);padding-top:12px;display:grid;gap:8px}#constellation h3{font-size:13px;font-weight:500;margin:0}#projectTerritory,#projectSearch{width:100%;min-width:0;background:#0d1513;color:var(--ink);border:1px solid #2c3b37;padding:8px;font:11px ui-monospace,monospace}#projectNodes{display:grid;gap:5px;max-height:260px;overflow:auto} .project-node{display:grid;gap:3px;text-align:left;padding:8px 9px;background:#0b1210;border:1px solid #263633;color:var(--ink);text-decoration:none;font:11px/1.4 ui-sans-serif,system-ui}.project-node:hover{border-color:#78988a;text-decoration:none}.project-node small{color:var(--muted);font:10px ui-monospace,monospace}.constellation-meta{font:10px ui-monospace,monospace;color:var(--muted)}#presenceNodes{display:grid;gap:5px}.presence-node{display:flex;justify-content:space-between;gap:8px;font:10px ui-monospace,monospace;color:var(--muted)}.presence-node strong{color:var(--ink);font-weight:500}#unmappedList{font-size:10px;color:var(--muted)}
+#constellation{border-top:1px solid var(--line);padding-top:12px;display:grid;gap:8px}#constellation h3{font-size:13px;font-weight:500;margin:0}#projectTerritory,#projectSearch{width:100%;min-width:0;background:var(--gh-panel-raised);color:var(--ink);border:1px solid var(--gh-line);padding:8px;font:11px ui-monospace,monospace}#projectNodes{display:grid;gap:5px;max-height:260px;overflow:auto} .project-node{display:grid;gap:3px;text-align:left;padding:8px 9px;background:var(--gh-panel-raised);border:1px solid var(--gh-line);color:var(--ink);text-decoration:none;font:11px/1.4 ui-sans-serif,system-ui}.project-node:hover{border-color:#78988a;text-decoration:none}.project-node small{color:var(--muted);font:10px ui-monospace,monospace}.constellation-meta{font:10px ui-monospace,monospace;color:var(--muted)}#presenceNodes{display:grid;gap:5px}.presence-node{display:flex;justify-content:space-between;gap:8px;font:10px ui-monospace,monospace;color:var(--muted)}.presence-node strong{color:var(--ink);font-weight:500}#unmappedList{font-size:10px;color:var(--muted)}
 #status{min-height:18px;color:var(--muted);font:10px ui-monospace,monospace;letter-spacing:.08em}
 footer{display:flex;justify-content:space-between;gap:12px;color:#75847e;font:10px ui-monospace,monospace;letter-spacing:.08em;border-top:1px solid var(--line);padding-top:10px}
 svg text{font-family:ui-monospace,monospace;user-select:none}
 .map-node{cursor:pointer}.map-node:focus{outline:none}.map-node:focus circle,.map-node:focus path{stroke:#fff;stroke-width:3}
 @media(max-width:800px){body{grid-template-rows:auto auto auto auto}header{align-items:flex-start;flex-direction:column}main{grid-template-columns:1fr}#side{min-height:220px}#mapPanel,#mapSvg{min-height:380px}footer{flex-direction:column}}
 </style>
+<link rel="stylesheet" href="../engine/design-tokens.css">
 <link rel="stylesheet" href="../engine/environmental-transitions.css">
 <style>#environmentalTransition{grid-column:1/-1}</style>
 </head>
-<body>
+<body data-theme="dark">
 <header>
   <div><div class="eyebrow">THE TRACTUS / SPATIAL OPERATING ENVIRONMENT</div><h1>THE ATLAS</h1><p>One navigable geography, with distinct worlds and local maps. Select a territory, inspect its record, and follow the connections that have actually been authored.</p></div>
-  <a href="../index.html">← RETURN TO THE BLACK CONSOLE</a>
+  <div class="header-actions"><button id="themeToggle" class="gh-button" type="button" aria-label="Switch to light theme">LIGHT THEME</button><a href="../index.html">← RETURN TO THE BLACK CONSOLE</a></div>
 </header>
 <nav class="controls" aria-label="Atlas controls">
   <div class="control-group"><span class="control-label">SCALE</span><div id="scaleControls"></div></div>

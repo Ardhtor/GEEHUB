@@ -183,4 +183,4 @@ The Kirk Expedition is an independent, unnumbered narrative. It follows the chan
 
 ## Book V — The Things We Make of It
 
-- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — Chapter VI, “The Joke That Kept Its Shape,” follows Kirk and Joseph repairing the eastern-room frame; their happiness is allowed to be real without erasing the past.
+- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter VIII, “Where the Light Ends.” Chapter VII, “The Joke That Kept Its Shape,” follows Kirk and Joseph repairing the eastern-room frame; Chapter VIII develops Kirk's separate relationship with Joey. Joey is not Joseph.

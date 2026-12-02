@@ -2170,6 +2170,107 @@ They took their places. God pushed when they pushed, adjusted when they adjusted
 
 And they did.
 
+Santa arrived while they were still arguing over the sphere's next position.
+
+He came through the gym door carrying a paper bag and wearing a dark coat over the familiar red. He did not announce himself. He looked first at the men, then at the tablet in God's hand, and finally at the sphere.
+
+“Have you eaten?” he asked.
+
+Tyler glanced at the bag. “Is that for us?”
+
+“Some of it.”
+
+“That's not an answer.”
+
+“It's the answer you're getting until you've washed your hands.”
+
+God looked up. The change in His face was immediate and unguarded. The authority did not leave Him; something private simply came forward through it. He set the tablet down.
+
+“You came.”
+
+“I said I would.”
+
+“You had other things to do.”
+
+“I still do. I decided to come here first.”
+
+Santa put the bag on the table. God crossed the room and touched his cheek with the backs of His fingers, a small gesture made without asking the room to witness it. Santa leaned into the touch for half a second, then caught God's wrist.
+
+“You've been working.”
+
+“So have you.”
+
+“I know. That's why I brought food.”
+
+God smiled. “You always think of that.”
+
+“I think of you. Food is one of the ways it becomes practical.”
+
+Luke looked at Kirk. Kirk looked determined not to look at Luke. Joey had stopped pretending to write.
+
+God noticed them noticing. “You may continue your work.”
+
+“We weren't watching,” Tyler said.
+
+“You were watching very carefully.”
+
+Santa laughed. “Leave them alone. They're allowed to find it interesting.”
+
+“I'm not stopping them.”
+
+“No. You're enjoying it.”
+
+God turned back to him. “I am.”
+
+There was no embarrassment in the admission. Santa opened the bag and began taking out wrapped sandwiches. He knew who preferred which filling, who would claim not to be hungry and take one anyway, and which of the men needed to be reminded to eat before another experiment. He moved among them with the ease of someone who had made his own place in their company.
+
+Andrew accepted a sandwich. “Are you staying?”
+
+“For a little while.”
+
+“Do you work with Him?”
+
+Santa glanced at God. “Sometimes. I also work when He isn't there.”
+
+God's mouth curved. “He does.”
+
+“I have my own responsibilities,” Santa continued. “My own promises. I like being Santa. I don't need to stop being myself to love Him.”
+
+The room settled around that answer. God had not introduced him as an office, an aspect, or an explanation. He had simply made space for the man he loved.
+
+“And you?” Joey asked God. “You like him being Santa?”
+
+“I love that he is Santa.”
+
+Santa looked at Him. “You love me when I'm being difficult, too?”
+
+“Especially then.”
+
+“That's unfortunate. I was hoping to improve.”
+
+“Don't overexert yourself.”
+
+Santa shook his head, smiling. “You see what I live with.”
+
+God took his hand. “You stay because you choose to.”
+
+“Every time.”
+
+The words were quiet. They did not ask the men to admire them, and the men did not turn them into a spectacle. But something in the room altered. Kirk saw it in the way God waited for Santa to finish speaking before answering. Joseph, watching from the doorway, saw that Santa could interrupt Him without fear and that God could be corrected without becoming smaller. Their affection did not weaken His authority. It made the man carrying it more completely present.
+
+Santa squeezed God's hand once and let go. “Now show me what you've been doing.”
+
+God returned to the tablet. “Tyler thinks the angle is wrong.”
+
+“It is wrong,” Tyler said.
+
+“Then show us.”
+
+Santa took a sandwich and leaned beside God to study the plan. Their shoulders touched. Neither made anything of it. The men gathered around the screen, and the work resumed.
+
+Later, Joey would remember the way God had looked when Santa entered: not as though help had arrived, or a duty had been fulfilled, but as though someone beloved had come home. He would remember it without needing to name it. When he saw two other men make room for one another in the weeks that followed, he would recognise the gesture before he understood why it mattered.
+
+
 ## LII. The Number on the Screen
 
 They had been at the computer for twenty minutes when the first disagreement became useful.

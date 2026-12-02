@@ -11,6 +11,12 @@
 - **Book V:** *The Things We Make of It* — developing manuscript: `novel/BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md`; its developing chapters follow the men's interior reasoning as it changes what they notice, choose, build, and record; Beast's independent transformation and welcome now form part of that lived continuity.
 - **Separate narrative:** *The Kirk Expedition* — thirteen chapters in `novel/chapters/`; not assigned a numbered-series position.
 
+## Soundtrack
+
+- The shared musical direction is documented in [The GEEHUB Soundtrack Bible](../soundtrack/SOUNDTRACK_BIBLE.md). The governing reference is Arthur Verocai's warm Brazilian orchestral soul and jazz-funk atmosphere: expressive strings and horns, melodic bass, electric piano, supple percussion, rich harmony, and a living groove. This is a tonal compass for original music, not a direction to copy existing compositions or recordings.
+- Soundtrack continuity applies across the novels, post-book cycles, journeys, transformations, work sequences, maps, and gatherings. Character motifs and recurring arrangements should evolve with events; each important scene receives a composed cue, motif, environmental sound decision, or intentional silence.
+- Book V has a fifteen-cue map aligned to its current chapter sequence. The suite should feel like one continuous album, with Kirk's light motif, Joey's darker register, Beast's expanding orchestral presence, Santa and God Daddy's familiar grandeur, and the corps' interlocking ensemble groove retained as distinct musical identities.
+
 ## Authority
 
 The actual narrative text is the primary evidence for what has happened. A scene establishes character knowledge, relationships, places, objects, chronology, and consequences only to the extent that the scene shows or states them. Character files, lore, maps, registers, and editorial directives preserve or organize that material; they do not silently rewrite it.

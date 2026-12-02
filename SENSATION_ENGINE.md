@@ -114,3 +114,12 @@ The preset gives the user's latest correction priority, treats the latest accept
 The Low Bar applies to visual output as well as prose. Do not make every man look like a fitness model, a polished hero, or a perfected render. Include ordinary and uneven bodies when appropriate: softer middles, narrow shoulders, modest muscle, varied height, imperfect posture, aging features, ordinary faces, patchy facial hair, thinning hair, tired expressions, awkward clothing, and clothes that are simply clean enough for the occasion. Some men train seriously; many do not. Do not quietly turn every ordinary figure into an exceptional physique through idealized proportions, lighting, grooming, or pose.
 
 A man may still be attractive without looking optimized. Preserve each man's particular identity and let the image show what is actually distinctive about him, including features that are not conventionally impressive. The point is variety and easy acceptance, not deliberate uglification. Extraordinary giants and highly developed physiques remain available, but they are not the minimum standard for a man to belong in the frame.
+
+
+## Preferred Form and Presence
+
+The active visual preference contract is [Preferred Form Registry](docs/PREFERRED_FORM_REGISTRY.md). It gives user-directed work a concrete vocabulary for muscular mass, density, structure, condition, presence, charisma, and progressive growth. Use it alongside the source-specific continuity rules above.
+
+The registry describes an adult male bodybuilding aesthetic, not a universal population filter. Named athletes are reference points for distinct qualities, not templates to copy or identities to impersonate. Preserve the distinction between source observation, user-authored preference, interpretation, fictional canon, and generated experiment.
+
+The growth loop should now evaluate two outcomes separately: **form** (the body's visible development and structural coherence) and **presence** (the man's bearing, expression, movement, confidence, and effect on the scene). A result that improves one while flattening the other is not automatically an improvement.

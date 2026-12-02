@@ -687,7 +687,7 @@ test("independently revalidates a real extracted sequence against its source vid
 test("composes actual batch-renderer files after FFmpeg source revalidation", { skip: !hasFfmpegTools }, async t => {
   const input = await fixture(t);
   const stillPath = path.join(input.root, "static-source.png");
-  const sourcePath = input.sourcePath.replace(/\\.mp4$/, ".mkv");
+  const sourcePath = input.sourcePath.replace(/\.mp4$/, ".mkv");
   await writeFile(stillPath, makeSource(0));
   await rm(input.sourcePath);
 
@@ -708,8 +708,8 @@ test("composes actual batch-renderer files after FFmpeg source revalidation", { 
   manifest.source.checksum = sha256(sourceBytes);
   job.source.checksum = manifest.source.checksum;
   await Promise.all([
-    writeFile(input.manifestPath, JSON.stringify(manifest, null, 2) + "\\n"),
-    writeFile(input.renderJobPath, JSON.stringify(job, null, 2) + "\\n")
+    writeFile(input.manifestPath, JSON.stringify(manifest, null, 2) + "\n"),
+    writeFile(input.renderJobPath, JSON.stringify(job, null, 2) + "\n")
   ]);
   input.sourcePath = sourcePath;
 

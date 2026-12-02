@@ -104,3 +104,12 @@ Do not make Ian and Gabe interchangeable. Preserve their separate voices, motive
 ## Michael Brock — Chapter VIII continuity
 
 Book II, Chapter VIII, **A Day in the Open Pavilion**, develops Michael's public participation and his private relationship with Kirk in separate registers. Michael works with Gabe, Joseph, Andrew, Chase, and Robert on the Evermeasure frame and Cedar Span bench; the residents know him as a very large, capable visitor. His evening exchange with Kirk takes place only through their private channel. No other resident learns of the relationship, and the chapter does not assign Michael a residence or define the reason for the secrecy. Keep public admiration for Michael's physique distinct from the private gentleness between him and Kirk.
+
+
+## Joseph and Kirk — the particular happiness
+
+Joseph makes Kirk uniquely happy. Across every book and related narrative in which they appear, preserve the specific delight and recognition Kirk experiences with Joseph. Show it through Kirk's own responses, choices, humour, ease, attention, and remembered intimacies; do not reduce it to Joseph's opinion of himself or to a narrator's declaration.
+
+This is compatible with Kirk's agency and with the full consequences of Joseph's past actions. Kirk can be uniquely happy with Joseph and still be hurt, angry, unwilling to see him, or unwilling to forgive him. The happiness is not consent, absolution, exclusivity by default, or a claim on Kirk. Joseph cannot invoke it to demand access. Their eventual partnership remains an earned direction, not an inevitability that cancels the difficult history.
+
+Keep this distinction active when revising existing scenes as well as writing new ones: other men may bring Kirk real affection and happiness, but do not flatten the particular quality of his connection with Joseph into a generic romance.

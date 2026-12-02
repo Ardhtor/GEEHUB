@@ -327,3 +327,21 @@ Source: https://www.patreon.com/hulumscave/posts/forest-archive-85070066
 ### Access boundary
 
 The public archive now exposes several direct external archive URLs, but the MEGA viewer did not open them in this research environment. The Patreon post text and link targets are evidence of archive existence only. No downloads, page images, SWFs, or video frames have been recovered in this pass. Continue through creator-authorized access and keep all media inspection pending until the actual files are available.
+
+
+## 2026-12-02 — Early creator chronology recovered from the forum archive
+
+The archived Evolution Forum thread “a little video,” page 7, preserves creator-account posts by hulumulu dated 9 October–3 November 2009. The creator announces *Ultrasize* chapters 1, 2, and 3; two new blog videos on 25 October; a further short video on 3 November; and a ten-hour render wait before several new videos. The thread also documents a derivative video made from the creator's “Quickie” animation. Hulumulu approves the reuse with explicit credit, offers further animation collaboration, and asks permission to repost the derivative. This is a concrete early example of attributed, creator-approved collaborative reuse.
+
+The thread supplies exact or near-exact Blogspot leads for *Ultrasize* chapters 1–3, *Quickie*, an unpublished video, and the 3 November short. These URLs remain retrieval leads, not recovered media. The forum archive identifies itself as a directly downloaded 2004–2014 archive, making it a valuable historical primary source for creator activity and audience response. Audience comments on the same page praise the *Ultrasize* chapters while also identifying facial expression and teeth as points of critique. Treat those as individual reception records, not consensus.
+
+A current Patreon creator update links works 84–86 and documents a later generative/hybrid phase: an LTX LoRA used across several videos; a MiniMax comparison experiment for *After Glow Growth*; reference images selected to improve motion fluidity; and *Camping Growth* as an alien-triggered forest-adjacent scenario that the creator explicitly says is not a reboot of the old forest work. The same update distinguishes experiments that were paused from methods retained in production. The post's full media is locked; only the visible creator text is currently evidence.
+
+This extends the chronology from the 2009 Blogspot/forum period to the current numbered Patreon sequence. It also establishes two recurring research axes that should be traced across the full catalogue: (1) how character expression and facial continuity are maintained during extreme physical change; (2) how a creator revisits earlier settings or ideas without necessarily remaking the original work.
+
+Sources:
+- Evolution Forum archive, “a little video,” page 7: https://archive.musclegrowth.net/threads/11751-p7.html
+- *Multiple Video Update*: https://www.patreon.com/hulumscave/posts/multiple-video-173400472
+- Patreon About: https://www.patreon.com/hulumscave/about
+
+**Access boundary:** no old Blogspot video, forum attachment, Patreon-locked media, or original project file was downloaded or inspected in this pass. The ten-hour render and LTX/MiniMax/LoRA statements are attributed creator statements, not independently measured production facts.

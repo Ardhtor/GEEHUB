@@ -885,7 +885,7 @@ Beast laughed with them. He had arrived expecting to be either feared or admired
 He did not have to become less Beast to belong. He only had to learn the shape of his own strength, and let the others learn it with him.
 
 
-## Chapter V — The Men They Couldn't Stop Talking About
+## Chapter VI — The Men They Couldn't Stop Talking About
 
 &emsp;&emsp;Beast's first morning at the Cave began with a practical question. He stood in the eastern room, looking at the notice board and the men gathered around it, and asked whether anybody knew what work was available. He did not mean a task to keep his hands occupied. He meant work that mattered, work with a result, a wage, a reputation attached to it. He had spent enough of his existence being discussed as an idea. He wanted to make something, earn something, and be judged by what he could do.
 
@@ -1042,7 +1042,7 @@ He did not have to become less Beast to belong. He only had to learn the shape o
 &emsp;&emsp;“Too late.”
 
 &emsp;&emsp;Kirk shook his head, smiling, and went ahead. Joseph followed, leaving the notice board behind him with its neat distinctions between requests, offers, commitments, and completed work. The men were beginning to be known for what they could do. They were also becoming known for whom they loved. The two facts travelled together, but neither explained the other.
-## Chapter VI — The Joke That Kept Its Shape
+## Chapter VII — The Joke That Kept Its Shape
 
 The frame had begun to lean.
 
@@ -1151,3 +1151,94 @@ The record was accurate now. They left it on the table for Andrew to review, the
 The moment was simple. It belonged to them because Kirk had chosen it, not because the repaired frame or the shared joke had decided anything on his behalf.
 
 Behind them, the notice stayed level on the wall.
+
+
+## Chapter VIII — Where the Light Ends
+
+The gym was almost empty when Kirk found Joey.
+
+The main lights had been switched off, leaving only the lamps above the far mirrors and the narrow strip of illumination that came through the high windows from the corridor. Joey sat on the low bench with his phone face down beside him. He was not hiding. He simply preferred the room after its activity had withdrawn.
+
+Kirk stopped at the edge of the light.
+
+“You've disappeared.”
+
+“I've been here.”
+
+“That's not the same thing.”
+
+Joey looked up. “You always know where the light is.”
+
+Kirk glanced at the lamps. “Someone has to turn them on.”
+
+“No. I mean you seem to find it. People look for you when they want something made clear. You walk into a room and it becomes easier to see what everyone is doing.”
+
+“And you?”
+
+Joey considered. “I notice what people leave out. What they don't say. The part of the room they don't look at.”
+
+Kirk came closer, but did not switch on the remaining lights. “You make it sound rather sinister.”
+
+“It's useful.”
+
+“I know.”
+
+Joey moved his phone to make room on the bench. Kirk sat beside him. The darkness gathered behind them without swallowing either man. It softened the edges of the mirrors and made the few lit surfaces more distinct.
+
+“I used to think you wanted me to be more like you,” Kirk said.
+
+Joey turned. “Why?”
+
+“Because I keep bringing things into the open. You keep finding reasons to wait.”
+
+“I don't want you darker.”
+
+“And I don't want you brighter.”
+
+Joey smiled faintly. “You say that as if there's a fixed amount.”
+
+“There isn't.”
+
+“Good.”
+
+Kirk rested his hand on the bench between them. Joey covered it with his own. The gesture was almost invisible from the doorway, but neither of them needed an audience to make it real.
+
+Kirk's light was not innocence, and Joey's darkness was not corruption. Kirk could be stubborn, severe, and entirely unwilling to let a convenient answer pass for a true one. Joey could be warm, funny, and generous, even when he preferred to keep his thoughts in shadow until he had decided what they meant. One brought things into view; the other noticed what visibility could miss. They did not cancel each other out. Their differences gave their attention somewhere to meet.
+
+“You know what I like about you?” Kirk asked.
+
+Joey looked wary. “This sounds dangerous.”
+
+“You don't ask me to dim myself so you can be comfortable.”
+
+Joey's expression changed. “You don't ask me to explain every dark corner.”
+
+“I might ask what's in one.”
+
+“You do.”
+
+“And you tell me.”
+
+“When I want to.”
+
+Kirk squeezed his hand. “That's enough.”
+
+Joey leaned his shoulder against Kirk's. For a while they watched the last strip of light move across the floor as someone passed in the corridor. Neither reached for the switch.
+
+When they finally stood, Kirk left the lamps as they were. Joey walked beside him toward the door, not behind him and not ahead. They crossed the threshold together, carrying neither light nor darkness as a burden the other had to fix.
+
+Outside, the corridor was bright. Joey squinted.
+
+“I told you,” he said.
+
+Kirk laughed. “You did.”
+
+“And you still turned them on.”
+
+“People needed to see.”
+
+“People always need to see something.”
+
+Kirk held the door for him. “And sometimes they need somewhere quiet to look.”
+
+Joey followed him out. The room behind them remained dim, not abandoned, simply waiting for the next person who preferred it that way.

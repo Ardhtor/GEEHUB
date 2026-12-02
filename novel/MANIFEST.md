@@ -186,3 +186,7 @@ These are current manuscript endpoints, not declarations that Book V is complete
 
 These chapters carry one relationship current through different circumstances. They do not make Kirk's happiness proof of forgiveness, exclusivity, or Joseph's entitlement. Kirk retains the choice of distance, contact, and any future reconciliation.
 - Book V, Chapter IX, “The Road the Spirit Took.” Kirk's spirit voluntarily travels with Santa and God Daddy while his body rests safely in the eastern room. Their journey through a winter country, across a bridge of memories and possibilities, and into their shared companionship expands Kirk's sense of himself without severing his bond with Joseph or the Cave. He returns by choice and remains open to travelling with them again.
+
+
+- Book V, Chapter XI, “All at Once.” Beast undergoes a sudden, whole-body breakthrough transformation, becoming dramatically larger in one event rather than through incremental stages. Height, shoulders, chest, back, arms, and legs expand together; his face, identity, awareness, and agency remain intact. The change is recorded as an observed possibility, not a universal rule or a proven mechanism. Beast chooses to keep his new scale, and the men establish practical checks before further movement or expansion.
+

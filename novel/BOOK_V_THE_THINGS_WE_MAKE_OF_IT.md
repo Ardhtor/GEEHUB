@@ -3081,3 +3081,153 @@ Joseph closed the notebook. “And after that?”
 &emsp;&emsp;“Don't encourage him,” Rowan called.
 
 &emsp;&emsp;You followed Beast toward the fountain, smiling. For the first time since the changes began, the next thing waiting for you was not another change in your body. It was a place you had not yet seen, and the chance to become part of its life.
+
+&emsp;&emsp;The fountain stood in a shallow circular basin at the end of the path. Its centrepiece was a stone figure of a man holding a shallow bowl above his head. Time had softened the face and rounded the edges of the hands. A narrow stream of water fell from the bowl when the fountain worked. At present, it produced a tired intermittent cough.
+
+&emsp;&emsp;“There,” Beast said. “Character.”
+
+&emsp;&emsp;The fountain gave a hollow clunk, spat a little water, and fell silent.
+
+&emsp;&emsp;“A distinguished character,” you said.
+
+&emsp;&emsp;“It used to be beautiful.”
+
+&emsp;&emsp;“It still is,” you replied. “It just sounds as if it has something to say and can't quite get the words out.”
+
+&emsp;&emsp;Beast looked at you, then laughed. “You may be the first person to defend it.”
+
+&emsp;&emsp;You walked around the basin. The path narrowed where the stone rim approached a low hedge, and you had to turn slightly to pass. From the other side, the fountain looked different: the figure's shoulders were broad beneath the weathered drapery, and the bowl rested above him with an awkward, almost stubborn determination. You found yourself recognising something in that posture. It was not a likeness, exactly. It was the effort of holding something aloft because you had decided it mattered.
+
+&emsp;&emsp;“Who looks after it?” you asked.
+
+&emsp;&emsp;“At the moment? Whoever notices it has stopped working.”
+
+&emsp;&emsp;“That sounds familiar.”
+
+&emsp;&emsp;“It is a very old arrangement.”
+
+&emsp;&emsp;You crouched beside the basin, slowly enough to feel how your weight travelled through your hips and legs. The stone edge was lower than it had appeared while standing. You rested one hand against it. The water left a cool film on your fingertips. Beneath the intermittent noise, you could hear a faint vibration in the pipework.
+
+&emsp;&emsp;“Does it always do that?”
+
+&emsp;&emsp;“Only when it is supposed to be running,” Beast said.
+
+&emsp;&emsp;“I mean the vibration.”
+
+&emsp;&emsp;Beast leaned down beside you. “I don't know.”
+
+&emsp;&emsp;You listened again. The vibration came, stopped, and returned in a weak pulse. It was not enough to tell you what was wrong, but it gave you something more useful than a guess. You stood and called toward the courtyard. Rowan was still there with Dev, folding the lifting straps.
+
+&emsp;&emsp;“Could one of you come and listen to this?”
+
+&emsp;&emsp;Rowan approached with the expression of a man who had learned not to assume that a call meant an emergency. Dev followed him. You showed them where you had felt the vibration. Rowan crouched, listened, and asked Dev to check the valve housing. They did not immediately take the fountain apart. Dev fetched a small tool case while Rowan asked whether anyone knew when it had last been serviced.
+
+&emsp;&emsp;“I remember it working,” Beast said. “I don't remember when it stopped.”
+
+&emsp;&emsp;“That's a start,” Rowan replied. “Not a date, but a start.”
+
+&emsp;&emsp;While Dev checked the housing, you moved to the other side of the basin. Your reflection appeared in the water between the ripples: shoulders wide enough to break the image into pieces, your face recognisable above them. You leaned closer. The reflection shifted with you, and for a moment the sheer size of your upper body seemed almost comic. You smiled at it.
+
+&emsp;&emsp;Beast caught the expression. “What?”
+
+&emsp;&emsp;“I'm getting used to seeing myself in unexpected places.”
+
+&emsp;&emsp;“Water is an unreliable mirror.”
+
+&emsp;&emsp;“So are some of the others.”
+
+&emsp;&emsp;“I heard that,” God Daddy called from the path.
+
+&emsp;&emsp;“You were meant to,” you replied.
+
+&emsp;&emsp;He approached with Santa beside Him. God Daddy inspected the fountain as if it had personally disappointed Him. “This is the celebrated landmark?”
+
+&emsp;&emsp;“It has character,” Beast said.
+
+&emsp;&emsp;“It has a plumbing problem.”
+
+&emsp;&emsp;“Both can be true,” Santa said. He rested a hand on the stone rim. “Perhaps it has been waiting for a little attention.”
+
+&emsp;&emsp;“Most things are,” God Daddy replied. “The trick is knowing which attention is welcome.”
+
+&emsp;&emsp;Dev opened the valve housing and found a small obstruction caught near the intake. He showed it to Rowan before removing it. They checked the fitting, cleared the obstruction, and ran the water briefly while watching for leaks. The first stream rose unevenly, faltered, then settled into a steady fall from the bowl. Water struck the basin in a soft, continuous rhythm.
+
+&emsp;&emsp;Nobody applauded. Rowan checked the housing again. Dev wiped his hands. Beast stood with his arms folded, listening. The fountain was not grander than it had been a few minutes earlier. It was simply working.
+
+&emsp;&emsp;“There,” you said. “Now it can finish its sentence.”
+
+&emsp;&emsp;Beast's expression softened. “I had forgotten the sound.”
+
+&emsp;&emsp;You stayed beside him. The water made a small bright noise against the stone, filling the pause without asking anyone to speak. You noticed how Beast's attention changed. He was no longer looking at the fountain as a neglected object or a joke. He was remembering it, and allowing the memory to arrive without explaining it away.
+
+&emsp;&emsp;“Did you come here often?” you asked.
+
+&emsp;&emsp;“When I wanted to be alone. Before there were so many people who knew where to find me.”
+
+&emsp;&emsp;“And now?”
+
+&emsp;&emsp;He considered that. “Now I come here when I want company that doesn't require conversation.”
+
+&emsp;&emsp;“I can do that.”
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;You stood together while the water ran. Your body made a broad shadow across the paving, and Beast's fell beside it. Neither shadow swallowed the other. You liked that. You were still discovering how to be seen, but you were also discovering that you could stand beside someone without turning the moment into a comparison.
+
+&emsp;&emsp;After a while, Beast nudged your arm. “You know, the fountain has survived several generations of people deciding they could improve it.”
+
+&emsp;&emsp;“And now it has survived us.”
+
+&emsp;&emsp;“We haven't improved it. We have restored its ability to make a noise.”
+
+&emsp;&emsp;“A very good noise.”
+
+&emsp;&emsp;Rowan came over with the tool case. “The fitting needs a proper service later. We cleared the obstruction, but I'm putting it on the maintenance list.”
+
+&emsp;&emsp;“Put it on the list,” you said. “I want to see what else is on there.”
+
+&emsp;&emsp;Rowan raised an eyebrow. “You may regret saying that.”
+
+&emsp;&emsp;“I doubt it.”
+
+&emsp;&emsp;“There's a bench with a loose slat, a gate that catches, two drains that need clearing, and a stretch of path that turns into a puddle every time it rains.”
+
+&emsp;&emsp;“That sounds like a proper afternoon.”
+
+&emsp;&emsp;“It sounds like several afternoons,” Dev said.
+
+&emsp;&emsp;“Even better.”
+
+&emsp;&emsp;God Daddy looked at you with measured approval. “A man who volunteers for the maintenance list. There is hope for the world.”
+
+&emsp;&emsp;“Don't overstate it,” Santa said. “He hasn't met the gate.”
+
+&emsp;&emsp;“The gate and I will come to an understanding,” you said.
+
+&emsp;&emsp;Beast shook his head. “You have been here one afternoon and already you're making promises on behalf of the grounds.”
+
+&emsp;&emsp;“Only the reasonable ones.”
+
+&emsp;&emsp;“That is how it begins,” Rowan said.
+
+&emsp;&emsp;The sun had lowered while you stood by the fountain. The water caught the remaining light and sent it moving across the basin wall. You could have stayed there longer, but you were beginning to feel the ordinary tiredness of a day spent learning new movements and paying attention to unfamiliar spaces. It was not a warning or a failure. It was information.
+
+&emsp;&emsp;“I'm ready to sit for a while,” you said.
+
+&emsp;&emsp;Beast looked toward the bench beyond the hedge. “That one is sound. I checked it last week.”
+
+&emsp;&emsp;“Of course you did.”
+
+&emsp;&emsp;“I have standards.”
+
+&emsp;&emsp;You walked over together. The bench was broad, with enough space for both of you, though you chose to sit at an angle so your shoulders did not press against the hedge. Beast lowered himself beside you. The wood held. Across the courtyard, Rowan and Dev packed their tools while Santa spoke with God Daddy. The fountain continued behind you, steady now, its small sound threading through the evening.
+
+&emsp;&emsp;You rested your hands on your thighs. The day had given you no new inches, no sudden surge of strength, no spectacle to describe. It had given you a planter moved without damage, a fountain returned to service, and a place on a maintenance walk tomorrow. You had been useful without being tested, admired without being displayed, and included without being assigned a role you had not chosen.
+
+&emsp;&emsp;“A good first day outside,” Beast said.
+
+&emsp;&emsp;“A good first day here,” you corrected.
+
+&emsp;&emsp;He nodded, accepting the distinction. “Yes. Here.”
+
+&emsp;&emsp;You watched the water catch the last of the light. Tomorrow the western loop would show you where the grounds needed to change. Tonight, the fountain could keep running. You could sit beside Beast, feel the weight of your own body resting comfortably on the bench, and let the place become familiar one sound at a time.

@@ -2,7 +2,7 @@
 
 A GEEHUB novel
 
-**Status:** Opening manuscript  
+**Status:** In progress  
 **Location:** `novel/THE_ADULATION_OF_THE_GODS.md`  
 **Continuity:** GEEHUB mythic canon; connected to the travelling company of Kirk, Sandta, and God Daddy  
 **Narrative position:** A new, independent novel within the shared world. It may cross-reference established characters and places without replacing their existing stories.
@@ -168,6 +168,162 @@ Kirk drifted between them, smiling. "Somewhere they might learn something."
 "That's the same place," God Daddy said. "We simply have to arrive before the speeches begin."
 
 They continued into the evening, and the light travelled with them.
+
+---
+
+## Chapter Two — The Bell That Would Not Listen
+
+The road out of the procession city climbed through a country of pale grass and dark stone. Sandta chose it because the old divine routes were still visible there, pressed into the hills by centuries of travelling feet. God Daddy chose it because, as he explained, the road had fewer official welcomes. Kirk chose nothing. He went where the other two went, his spirit keeping pace with them, sometimes ahead in the wind and sometimes close enough that the light gathered along Sandta's sleeve.
+
+They passed shrines built into the sides of the hills. Some were no bigger than a cupboard; others had columns and painted ceilings, though their offerings were modest. A little oil, a cup of clean water, a strip of blue cloth tied to a nail. Sandta knew the names of the gods who belonged to those places. He greeted a few of them in passing, and each answered in its own fashion: a gust through the grass, a warmth beneath the stone, a brief shimmer in the air. God Daddy greeted every shrine as though he had been invited to dinner and was politely declining because he had already eaten.
+
+Near sunset, the road descended towards a city built around a tower. The tower held a bell so large that its bronze mouth could have sheltered a house. Its surface was covered in inscriptions, each one a declaration of gratitude. The sound from it travelled farther than the eye could follow. Even before the travellers reached the gates, Kirk felt the bell's note moving through his spirit.
+
+The city was quiet when they entered. Not peaceful: quiet. People walked with their heads slightly lowered, and the streets were swept clean of anything that might make an untidy noise. At the foot of the tower, a broad square had been arranged with rows of benches. The people were gathering there in their best clothes, though no festival had been announced. A group of attendants carried polished boards on which phrases had been painted in gold.
+
+God Daddy read one as it passed. “‘Our lord is beyond all comparison.’ Bit of a conversation stopper, that. What happens after you say it?”
+
+The attendant stiffened. “It is the approved response.”
+
+“Ah. I see. No follow-up questions.”
+
+Sandta watched the tower. “This is the domain of Otheryn. He was once the keeper of the flood bell. When the river broke its banks, he rang it until the valley heard and climbed to safety. The people made him their protector afterwards.”
+
+“And now?” Kirk asked.
+
+“Now the bell rings whenever the city praises him.”
+
+As if summoned by the explanation, the great bell sounded. Its note rolled through the square, and the people raised their hands in unison. They spoke the approved phrases. The words were strong, polished, and strangely alike. The bell answered each line with a smaller vibration, taking the praise into its bronze body. Kirk felt it settle there, layer upon layer, until the tower seemed to be holding a thousand voices in its ribs.
+
+The god appeared at the top of the tower. Otheryn was tall and broad, with a face made solemn by long practice. His mantle was the colour of river water under a storm, and a circlet of bronze rested above his brow. When the people called his name, he opened his arms. The bell rang again. The sound struck the square, and everyone applauded.
+
+Otheryn smiled.
+
+Then the applause stopped, and his expression changed so quickly that only Kirk seemed to notice. For one unguarded instant the god looked down at the crowd as a person might look into an empty room after hearing the last guest leave.
+
+God Daddy leaned towards Sandta. “That one is starving.”
+
+“He has the whole city praising him.”
+
+“That's not what I said.”
+
+The gathering broke into smaller groups. The attendants began arranging the people for the next ceremony, directing them towards the painted boards. Kirk drifted away from the square and followed the sound of a different bell: a small, uneven note coming from behind a workshop. Inside, an older man was repairing a handbell. His name was Ilyan. He had made bells for the tower for forty years, and his hands moved with the certainty of someone who understood metal better than most people understood speech.
+
+Ilyan looked up when Sandta entered. “Visitors?”
+
+“Travellers,” Sandta said.
+
+“Then you have arrived on a quiet day.”
+
+God Daddy glanced through the open door towards the square. “I would hate to see a loud one.”
+
+Ilyan gave a dry smile. “You would hear it from the next valley. The ceremonies have become very regular. Three praises at dawn, five at midday, seven at dusk. On the first day of each month, the city gives him a full hour.”
+
+“Does he ask for it?” Kirk said.
+
+Ilyan looked towards the place where Kirk's spirit hovered. He did not appear surprised to hear him. “Not in those words.”
+
+The bell-maker set down his tool. He told them that the city had once been full of ordinary sounds. Bargaining in the market, arguments over the price of fruit, songs from the river boats, the hammering of bronze. Otheryn had loved those sounds. He had walked among the people after the flood, and they had welcomed him into their homes. He had eaten with them, listened to their quarrels, and laughed when the river left fish stranded in the public fountain. The bell had been a warning then, not an instrument of ceremony.
+
+But the people wanted to thank him. They began with one day of praise each year, then a week, then an appointed place where they could bring their gratitude. Otheryn accepted it because the gratitude was sincere. Later, his attendants decided that the ceremonies should be more dignified. The phrases were standardised. The square was cleared. The noisy market moved to the far side of the city. A complaint was judged unsuitable for the god's hearing, even when it concerned a broken water channel or a roof leaking in the rain.
+
+“People still love him,” Ilyan said. “Some of them love him very much. But they have learned to speak as though he is already leaving the room.”
+
+Kirk looked at the handbell on the bench. It had a small crack near the lip. “Why are you repairing that one?”
+
+“It belongs to the river ward. They ring it when the water is rising. The tower attendants said it was too rough a sound for the city, but a bell doesn't have to be beautiful to be useful.”
+
+God Daddy picked it up carefully. “And this one still works?”
+
+“Not yet.”
+
+“Then we'll have to do something about that.”
+
+Sandta gave him a look. “You are not a bell-maker.”
+
+“I am a guest with opinions.”
+
+“You are a guest who has already picked up the tools.”
+
+God Daddy returned the bell. Ilyan laughed, and the sound seemed to surprise him. Kirk felt the small workshop loosen around it. There was dust in the window light, a kettle on the stove, and a second cup already set out for someone who had not yet arrived. It was a room where nobody had been instructed how to behave.
+
+Ilyan asked them to stay for the evening. The travellers accepted. They ate bread and onions with him, and the bell-maker spoke of the river as it used to run. Kirk listened to the stories, not because they explained Otheryn but because they belonged to the people who had lived beside him. Sandta added details from older journeys. God Daddy asked whether the flood had at least washed away the city's worst bureaucrats. Ilyan said that it had not, and the three of them agreed that this was a regrettable failure of the waters.
+
+Later, when the square had emptied, Sandta led them up the tower by a side stair. The attendants had gone, but Otheryn remained beside the great bell. He had removed his circlet and was pressing one hand against the bronze. He did not turn when they arrived.
+
+“You came to observe,” he said.
+
+“We came to listen,” Kirk replied.
+
+Otheryn looked at him. “The city has given me its voice.”
+
+“It has given you the words it believes you want.”
+
+The god's face tightened. “They praise me freely.”
+
+“Some do,” Sandta said. “Some praise you because they remember what you did. Some because their parents taught them. Some because the ceremony has become part of the day. And some because they are afraid to be the only person who stays silent.”
+
+Otheryn looked back at the bell. “I never commanded them to be afraid.”
+
+“No,” God Daddy said. “But you have allowed the fear to become part of the furniture. A very impressive piece of furniture, admittedly. Bronze. Excellent craftsmanship. Terrible for the knees.”
+
+The god almost smiled. It did not last.
+
+“I saved them,” he said. “When the river came, I rang until my hands bled. I heard them running. I heard them calling to one another. Afterwards, they came to me and said I had saved the city. I wanted to remember that sound.”
+
+Kirk moved closer. The great bell held the echoes of thousands of ceremonies, but beneath them he could sense older sounds: rain, river water, footsteps on wet stone, people calling names across the dark. The bell had not been made to preserve praise. It had been made to carry a warning far enough for someone to hear it.
+
+“You remembered their gratitude,” Kirk said. “Then you built a place where they could repeat it. But you stopped hearing what came after.”
+
+Otheryn was silent for a long time. “What came after?”
+
+“Their lives.”
+
+The god withdrew his hand from the bronze. He looked down towards the streets. Beyond the square, a cart rattled over uneven paving. Someone called to a neighbour. A door closed. From the far side of the city came the faint, unsteady note of a handbell.
+
+Otheryn turned sharply. “What is that?”
+
+“Ilyan is repairing a river bell,” Sandta said. “The one the ward uses when the water rises.”
+
+“That bell was removed from the public square.”
+
+“It was never meant for the public square,” Kirk said.
+
+The god left the tower without his circlet. The travellers followed him through the narrow streets, and the people stepped aside as he passed. At the river ward, Ilyan stood outside the workshop with the repaired bell in his hands. The metal still bore its crack, but the sound was clear. He rang it once. Its note travelled across the rooftops, plain and practical.
+
+Otheryn listened. “That is the sound I remember.”
+
+“It is the sound you told us to stop making,” Ilyan replied.
+
+The words were not loud. They did not need to be.
+
+Otheryn lowered his head. No one applauded. The people who had come to the street watched him with the wary patience of those who had seen powerful beings make promises before. The god looked at Ilyan, then at the faces around him.
+
+“I thought I was preserving what you gave me,” he said.
+
+“You were preserving the part that praised you,” Ilyan answered. “The rest kept happening without you.”
+
+God Daddy folded his arms. “A useful distinction. Ten points to the river ward.”
+
+Otheryn did not ask what the points meant. He asked Ilyan to show him the bell's repair, and then asked the people what else had been silenced. They did not answer all at once. A woman described a blocked channel. A man spoke about the market being moved. Someone else said the bell ceremonies had taken the place of the annual river supper, where the whole city used to meet without a platform or an appointed speaker. The complaints came slowly, with long pauses between them. Otheryn stayed for every one.
+
+When they left the river ward, the night had settled over the roofs. The god had gone back to the tower, not to ring the great bell but to open its doors. He told the attendants that the next ceremony would be cancelled. The announcement travelled through the city and produced no immediate celebration. People were too uncertain to know what the change meant. Tomorrow, Otheryn would have to show them.
+
+Sandta and God Daddy took the road above the river. Kirk travelled beside them, carrying the sound of the handbell in his awareness. He had not expected a god to become better in a single evening. Otheryn had only begun to hear the consequences of his own devotion, and there would be a great deal to repair.
+
+“Do you think he'll manage it?” Sandta asked.
+
+“He'll have to learn to be present when nobody is praising him,” Kirk said.
+
+God Daddy nodded. “A difficult discipline. Particularly for a god with a tower.”
+
+Sandta looked back at the city. The great bell remained silent, but the smaller bells continued to sound in the streets. They marked the hour, called workers home, warned of the river, and carried messages from one neighbourhood to another. None of them asked to be admired.
+
+“Tomorrow,” Sandta said, “we should visit a god who doesn't have a bell.”
+
+God Daddy considered this. “A modest ambition. I give it until breakfast before we find one with a trumpet.”
+
+Kirk's laughter moved with them along the road. The city behind them was not yet changed, but its silence had been broken. For once, the sound that travelled farthest was not praise.
 
 ---
 

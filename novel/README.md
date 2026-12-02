@@ -183,4 +183,4 @@ The Kirk Expedition is an independent, unnumbered narrative. It follows the chan
 
 ## Book V — The Things We Make of It
 
-- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter XXI, “The Western Loop.” The men's ensemble perspective continues through the corps' practical work, reference research, shipping community, and the visitor's integration into the grounds. Chapter XXI records a user-led route survey, with measurements, observations, interpretations, proposals, and unresolved checks kept distinct.
+- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter XXII, “What the Hands Kept.” The men's ensemble perspective continues through practical work, private motives, attraction, companionship, and unspoken desires. Chapter XXII lets each man's wants emerge through behaviour and choice without reducing him to a diagnosis or making desire an entitlement.

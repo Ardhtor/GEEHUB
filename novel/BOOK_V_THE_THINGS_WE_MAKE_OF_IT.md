@@ -2667,3 +2667,114 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;It was a small agreement, made for a practical reason. Kirk was happy to make it.
 
+
+## Chapter XVII — The Men Who Moved the World
+
+The rail went up before lunch. Ellis measured twice, Beast held the far end steady, and Kirk checked the level while Joseph marked the fixing points. Tyler objected to the first set of screws, not because they were wrong but because he had found a better specification in the equipment notes. Andrew went to fetch them. The photographs could wait another twenty minutes.
+
+By the time the last sleeve was fitted, the shipping men had arrived.
+
+They came in twos and threes, still wearing work clothes, carrying coffees, folded plans, and the kind of tiredness that came from starting before sunrise. Kirk knew most of them by now. He knew who could make a forklift sound like a personal insult, who kept immaculate route notes, who could settle an argument by asking one exact question, and who always brought enough food for somebody who had forgotten to eat. Their welcome had never depended on Kirk being useful to them. They liked him, and they had gradually made room for him in the ordinary traffic of their days.
+
+Today they had come because the hall's proposed refurbishment had reached the point where the people who moved goods wanted to talk to the people who would design the space.
+
+“We've got a problem with the delivery route,” one of them said, laying a marked plan on the table. “Not the route on paper. The route people actually take when they're carrying something awkward.”
+
+Tyler leaned over it. “Show me.”
+
+The man traced a line with his finger. It crossed the proposed storage area, narrowed beside the temporary ramp, and ended at a door that was technically wide enough but difficult to approach with a loaded trolley. Beast studied the drawing, then looked toward the doorway itself.
+
+“That's not a route,” he said. “That's a series of apologies.”
+
+The shipping man laughed. “Exactly.”
+
+Kirk watched the men gather around the plan. Nobody waited for a senior person to announce the meeting. Andrew asked who used the route and at what times. Rowan wanted to know which deliveries could be rescheduled and which could not. Ellis began listing the physical constraints. Joseph asked what the current arrangement cost in wasted time, damaged goods, and unnecessary lifting. The answers were different, and none of them was complete. That was useful. They had finally reached the people who knew where the drawing and the day disagreed.
+
+The shipping community had offered more than comments. Several wanted paid roles in the next stage: logistics planning, procurement, inventory control, installation coordination, and training for the people who would use the finished space. Others wanted to remain occasional advisers. One man was interested in the workshop but not the building contract. Another could give them two mornings a week, provided his existing shifts remained untouched. Their enthusiasm did not make their time free, and nobody suggested otherwise.
+
+“Let's separate the jobs,” Kirk said. “A useful conversation isn't a contract.”
+
+Joseph nodded and opened the notebook. “We need a list of tasks, owners, hours, rates, and decisions still waiting on approval.”
+
+“And a way to say no,” Santa added from the doorway.
+
+The room turned toward him. He had arrived with God Daddy, who was carrying a box of pastries and looking entirely too pleased with himself.
+
+“An overlooked feature of employment,” God Daddy said, “is the employee's ability to decline.”
+
+“Ten points,” Joseph said.
+
+“Twenty. I brought pastries.”
+
+The men laughed, and the meeting resumed. They wrote down what was actually being offered. The first phase would be a paid assessment, not a promise of permanent work. Each participant could accept a defined task, propose a different rate, or leave the opportunity open. The shipping men would retain their existing jobs unless they independently chose to change them. No one was to be described as hired until the scope and terms had been agreed by both sides.
+
+Kirk liked the precision of it. He also liked the men themselves: their size, their voices, the easy way they occupied the room without needing to turn every entrance into a performance. One leaned back with his arms folded, listening. Another crouched beside the plan to compare its measurements with the threshold. A third kept making dry comments about the consultant's optimistic drawing. They were impressive men, but what held Kirk's attention was the difference between them. Their bodies did not make them interchangeable. Neither did their jobs.
+
+When the meeting broke for lunch, the soundtrack shifted with it. A new original cue had been assembled for the sequence: warm electric piano, a patient bass figure, strings opening in short phrases, and brass that arrived like sunlight on the loading yard. The arrangement carried the influence Kirk had been describing—Brazilian orchestral soul, jazz-funk movement, and a generous melodic line—without borrowing a melody or recording. It gave the scene room to breathe. The men talked over it, argued over the plan, and passed the pastries around.
+
+Kirk stepped outside with Joey. The light had turned the concrete pale, and the distant loading doors rose and fell in a steady rhythm. Joey stood beside him, hands in his pockets, watching a truck reverse into its bay.
+
+“You're pleased,” Joey said.
+
+“I am.”
+
+“Because they want the work?”
+
+“Because they know what the work is. They aren't waiting for us to invent a place for them. They've come with knowledge, and they know what that knowledge costs.”
+
+Joey considered the truck. “You used to think admiration meant looking.”
+
+“I still think looking matters.”
+
+“It does. But you stayed for the meeting.”
+
+Kirk smiled. “I wanted to hear what they knew.”
+
+“And now?”
+
+“Now I want to see what they make.”
+
+Joey gave a small nod. He did not try to improve the answer. That was one of the things Kirk valued about him: Joey could leave a thought intact when it had reached its proper size.
+
+Inside, God Daddy had taken possession of the plan and was asking why the proposed resting room had only one comfortable chair. Santa was explaining that the chair count was not yet final. Beast had found a way to widen the approach without moving the structural post. Ellis was checking whether the revised workbench could be assembled in sections. Andrew had started a separate sheet for decisions that required the consultant's approval. Tyler was writing down the delivery measurements in a hand so severe that even the numbers looked accountable.
+
+The shipping men were still there. One had offered to bring a trolley the next morning so they could test the turning radius with a real load. Another had volunteered to walk the route with the men who used it on late shifts. A third had asked whether the workshop could eventually offer training to younger workers who wanted to learn inventory systems and safe handling. The idea was recorded as a proposal, not announced as a programme.
+
+Kirk returned to the table and added the test to the work list. He wrote the name of the man who had offered, the date they would meet, and the question the test was meant to answer. He did not turn the offer into a commitment on the other man's behalf.
+
+“That's the difference,” Joseph said quietly, looking over his shoulder. “A note that remembers what happened, instead of a note that decides what happens next.”
+
+Kirk glanced at him. “You're learning.”
+
+“Don't spread it around.”
+
+God Daddy heard him. “Too late. I have already issued a certificate.”
+
+“Does it have a points value?” Beast asked.
+
+“Everything has a points value if I am sufficiently entertained.”
+
+“Then the pastries should count twice,” Santa said.
+
+God Daddy looked at him with theatrical offence. “My love, you are attempting to influence the scoring.”
+
+“I am attempting to improve lunch.”
+
+“An admirable and entirely separate objective.”
+
+The laughter carried into the corridor. The men went back to their measurements, their calls, and the small decisions that would determine whether the refurbished hall worked for the people who actually used it. Nobody had taken over the world that afternoon. They had done something more credible: found a piece of it that needed attention, gathered the people who understood it, and begun to make a plan that could survive contact with the facts.
+
+Kirk watched the shipping men leave in pairs. They had work to return to, and they would come back if the terms made sense. He was glad they had not been asked to become a symbol of the corps or a permanent audience for its ambitions. They were colleagues, neighbours, friends, and skilled workers. Their place in the story was earned by what they chose to do.
+
+The reference wall stood behind him, its photographs still waiting to be filled. The plan on the table had acquired a new route, three unresolved questions, and the names of the people who would test it. Kirk looked from one to the other and understood that both belonged there. A body could invite admiration; a person could offer knowledge; a group could make something useful. None of those things had to cancel the others.
+
+“Tomorrow?” Joseph asked.
+
+Kirk looked at the trolley test, then at the empty sleeves on the wall.
+
+“Tomorrow,” he said. “We find out whether the route works.”
+
+Joseph closed the notebook. “And after that?”
+
+“After that, we write down what happened.”
+

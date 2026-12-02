@@ -5486,3 +5486,158 @@ Joseph sighed. “I knew there would be paperwork.”
 
 “Exactly. That's why you get the points.”
 
+## Chapter XXXVI — The Man in the Red Suit
+
+Santa was in the west room, checking the lists.
+
+There were several lists. One was practical, one was older than the building, and one had acquired so many annotations that it had ceased to resemble a list and become a record of promises kept. Santa moved between them with the unhurried concentration of someone who knew that every name belonged to a person, and that no person became less important because the work was familiar.
+
+He wore the red suit. He could have worn anything. The suit pleased him.
+
+God Daddy paused in the doorway and watched him for a while.
+
+“You've been at that for hours.”
+
+“Not continuously.”
+
+“You've been here since breakfast.”
+
+“Breakfast was very good.”
+
+God Daddy came farther into the room. “I asked the kitchen to keep some for you.”
+
+“I know. You always do.”
+
+There was a small warmth in the way Santa said it. God Daddy heard it. He heard the things Santa did not make into speeches: the pleasure of being expected, the comfort of finding a place kept for him, the quiet certainty that someone had thought about him before he arrived.
+
+God Daddy crossed the room and put a hand against the back of Santa's neck. Santa leaned into it without looking up from the page.
+
+“Are you tired?”
+
+“A little.”
+
+“Then stop.”
+
+“I have nearly finished.”
+
+“Santa.”
+
+That made him look up. There was no reprimand in God Daddy's face, only concern. Santa could refuse an instruction if he wished. He could make the lists wait, send the whole operation into a pause, and nothing in the universe would be able to compel him otherwise. God Daddy knew this. He never mistook Santa's willing service for an obligation.
+
+“I like doing it,” Santa said.
+
+“I know you do. I like that you like it. I don't like you forgetting that you need looking after, too.”
+
+Santa set down his pen.
+
+God Daddy drew the chair beside him closer and sat. He did not ask Santa to explain himself or justify the work. He simply stayed, one hand resting over Santa's, until the room no longer felt like a place where a task had to be completed.
+
+There was something particular about Santa that God Daddy would not allow anyone to flatten into a title. Santa was divine; that was true, but it was not the whole of him. He was also the red coat, the familiar voice, the lists, the parcels, the journeys, the rituals, the ridiculous logistics, the delight in being recognized. He liked the bells. He liked the reindeer. He liked the enormous undertaking of remembering what mattered to people. He liked being Santa.
+
+He did not wear the identity as a disguise. He did not borrow it for a season. It was his own way of being himself, and God Daddy loved him in it.
+
+The men sometimes tried to work out how the arrangement functioned. They saw Santa's devotion and assumed there must be a hierarchy to decode. They saw God Daddy's affection and assumed it must be a privilege granted from above. They were looking for a structure where there was, first, a relationship.
+
+Santa was happy serving God Daddy. He was not diminished by it. He knew exactly who he was, and he knew exactly who God Daddy was. The service was an expression of love, not a surrender of self. He could bring God Daddy a report, arrange his day, anticipate what would make him smile, or stand beside him in the middle of a crowded room and make the whole room feel that everything was going to be all right. He did these things because he wanted to.
+
+And God Daddy, who could command almost anything, treasured the fact that Santa's care was freely given.
+
+“You know,” Santa said, “they think I do all this because you tell me to.”
+
+“Do they?”
+
+“Some of them.”
+
+God Daddy looked toward the lists. “Then perhaps they've been watching the wrong things.”
+
+Santa's smile appeared slowly. “You could explain it to them.”
+
+“I could.”
+
+“But you won't.”
+
+“No. They can learn by being here.”
+
+Santa considered that, then reached for his hand again. “You do look after me.”
+
+“I do.”
+
+“Even when I'm being difficult?”
+
+“Especially then.”
+
+“I'm not often difficult.”
+
+God Daddy gave him a look.
+
+Santa laughed. It was a full, unguarded laugh, and God Daddy's expression changed at the sound. The room seemed to become easier around them. God Daddy brushed a stray white hair from Santa's forehead and kissed him there, with the ease of a gesture repeated across an immeasurable span of time.
+
+There was no audience for it. That mattered. Their affection did not need witnesses to become real, and it did not become smaller when nobody saw it. God Daddy's love for Santa was not a ceremonial fondness or a divine endorsement. It was attentive, intimate, and practical. He remembered the things Santa liked. He noticed when he was tired. He made sure there was food waiting. He protected the time in which Santa could enjoy being himself. He listened when the work became heavy, and he never treated Santa's happiness as an incidental detail in the running of the universe.
+
+Santa, in turn, knew how to care for God Daddy without making a performance of submission. He could see the strain beneath the grandeur, the man beneath the title, the moments when the room had taken too much from him. He knew when to bring him something warm, when to interrupt a ridiculous administrative dispute, when to put a hand on his shoulder, and when simply to sit beside him. He could tease him without fear and serve him without losing an inch of himself.
+
+“You're staring,” Santa said.
+
+“I'm allowed.”
+
+“Of course. You're God Daddy.”
+
+“Your God Daddy.”
+
+Santa's expression softened. “Yes, darling.”
+
+God Daddy squeezed his hand. “And you're my Santa.”
+
+“Among other things.”
+
+“Principally Santa?”
+
+“Principally.”
+
+“Good.”
+
+He stood and offered Santa his hand. Santa took it. God Daddy helped him up, then drew him into an embrace that lasted long enough for the lists to become, for once, entirely irrelevant.
+
+Santa rested his cheek against him. The red coat was warm beneath God Daddy's hands. He held him as someone holds what is precious: not because it might be taken away by force, but because love makes attention feel like the most natural use of strength.
+
+“I love you,” God Daddy said.
+
+Santa did not answer with a title, a blessing, or a declaration fit for the heavens. He answered as himself.
+
+“I love you too. Now come and see what I've arranged for you.”
+
+“Is it another surprise?”
+
+“It is.”
+
+“Should I be worried?”
+
+“Only about the wrapping.”
+
+God Daddy laughed, and Santa led him out of the room.
+
+The lists remained on the table. They would be there when Santa returned. Nothing would be lost by allowing the work to wait. The men in the common room saw them pass together: God Daddy with one arm around Santa, Santa carrying his notebook, both of them entirely at ease.
+
+Tyler watched them go.
+
+“Are they always like that?”
+
+Andrew glanced up. “Like what?”
+
+“Like they know something the rest of us don't.”
+
+Kirk followed the two figures with his eyes. “Maybe they do.”
+
+From the corridor came God Daddy's voice.
+
+“I heard that.”
+
+Santa's followed, amused and affectionate. “You hear everything, darling.”
+
+“Not everything.”
+
+“Enough.”
+
+The men returned to their conversation. There was no need to make a spectacle of what they had seen. They had glimpsed something both immense and ordinary: a love that did not require either of them to become less himself. Santa could belong wholly to his own identity and still delight in serving God Daddy. God Daddy could be the centre of the world and still make room, in the most personal part of himself, for the man in the red suit.
+
+And when Santa came back, he brought God Daddy his surprise first.

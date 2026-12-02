@@ -2525,3 +2525,145 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;They went back inside. The hall was still too small in places, the contract was not yet signed, and the workshop existed only as a drawing with three measurements missing. But the men had started to turn what happened to them into work they could choose, shape, and be paid to do. The next stage would not be decided by the size of their bodies alone. It would be decided by what they made together, and by what each man chose to make for himself.
 
+## Chapter XVI — The Reference Wall
+
+&emsp;&emsp;The first thing the men disagreed about was whether the photographs belonged in the workshop.
+
+&emsp;&emsp;Tyler had found a clear stretch of wall above the equipment desk and wanted to use it for the inventory. Andrew wanted the wall kept free until the consultant had approved the final arrangement. Beast thought it would be useful to have examples of well-made furniture nearby. Ellis had brought in a sheet of sketches showing benches, racks, and a worktable with a reinforced lower frame. Kirk arrived with a folder of bodybuilding photographs and a small notebook. Joseph followed him carrying two coffees.
+
+&emsp;&emsp;“You've brought the wrong kind of reference,” Tyler said.
+
+&emsp;&emsp;Kirk put the folder on the table. “I haven't shown you what's in it.”
+
+&emsp;&emsp;“I can see the shape of it.”
+
+&emsp;&emsp;“Then your powers of observation are improving.”
+
+&emsp;&emsp;Joseph set down the coffees. “He's been sorting them.”
+
+&emsp;&emsp;“That sounds worse,” Tyler said.
+
+&emsp;&emsp;Kirk opened the folder. It contained photographs and notes from several different sources, not a single idealised figure repeated from one angle. Some showed men onstage, some in training rooms, some in ordinary clothes. A few pages were marked with dates and source details. Others had only a name and a question mark.
+
+&emsp;&emsp;“I want to work out what we mean when we say a physique is impressive,” Kirk said. “Not because we need an official answer. Because we're building a place where men will train, and I don't want the design to assume that everybody wants the same thing.”
+
+&emsp;&emsp;Beast leaned over the photographs. “That is a sensible question. The furniture needs to work for bodies as they are, and for bodies that change.”
+
+&emsp;&emsp;“And for people who don't want to change,” Ellis added.
+
+&emsp;&emsp;“Yes,” Kirk said. “That too.”
+
+&emsp;&emsp;He showed them four names he had been returning to: Eric Janicki, Ian Valliere, James Hollingshead, and Ryan Humiston. He did not arrange them in a ranking. He had written separate notes beside each name, though some were still provisional. Ian's material drew his attention to heavyweight structure and the way mass could be carried across the whole frame. James made him look again at density and thickness, especially when he compared different stages rather than one contest image. Eric remained a reference he wanted to understand through more of the images he liked, not through a description somebody else had supplied. Ryan interested him in a different way as well: not only as a physique, but as a person who experimented with training, explained what he was doing, and made the process entertaining.
+
+&emsp;&emsp;“So four different reasons,” Rowan said.
+
+&emsp;&emsp;“At least four,” Kirk replied. “I'm not finished looking.”
+
+&emsp;&emsp;Joseph turned a page. “You haven't written down what you dislike.”
+
+&emsp;&emsp;“I don't need to dislike something to know it isn't what I'm looking for.”
+
+&emsp;&emsp;“Fair.”
+
+&emsp;&emsp;Tyler picked up a photograph, studied it, and put it back carefully. “What are we meant to do with these?”
+
+&emsp;&emsp;“Nothing to the men in the photographs,” Kirk said. “They're references, not characters we've recruited. I want to understand what the images show, what the person is actually doing, and what I bring to the viewing. If I decide a fictional man should have a certain build, I want to know whether I'm borrowing a proportion, a training idea, a way of standing, or just a feeling.”
+
+&emsp;&emsp;“A feeling can be useful,” Beast said.
+
+&emsp;&emsp;“It can also be vague.”
+
+&emsp;&emsp;“Then give it a name after you've looked properly.”
+
+&emsp;&emsp;Joseph smiled. “That is almost exactly what you tell me when I write something too quickly.”
+
+&emsp;&emsp;“You write too quickly quite often.”
+
+&emsp;&emsp;“I was hoping the reference wall might improve my reputation.”
+
+&emsp;&emsp;“It hasn't.”
+
+&emsp;&emsp;The men laughed. Kirk looked at Joseph, and the familiar pleasure of having him beside him arrived without effort. Joseph had understood the purpose of the folder before Tyler had finished objecting. He could be insufferably pleased with himself, and he could make Kirk feel seen in a way that was difficult to explain to anyone else. Kirk liked that about him. He also knew exactly what remained unresolved between them. The pleasure did not erase the knowledge, and the knowledge did not make the pleasure false.
+
+&emsp;&emsp;Andrew brought the conversation back to the room. “If this is going on the wall, we need a proper display method. No pins through photographs, no permanent adhesive, and no unlabelled copies. We should be able to remove or replace a sheet without damaging the source.”
+
+&emsp;&emsp;“A rail with sleeves,” Ellis said. “Like a drawing archive.”
+
+&emsp;&emsp;“And a separate board for the equipment,” Tyler added. “I am not having somebody confuse a training reference with a safety instruction.”
+
+&emsp;&emsp;“Nobody suggested that,” Rowan said.
+
+&emsp;&emsp;“I'm preventing a future argument.”
+
+&emsp;&emsp;God Daddy appeared at the doorway with Santa. He looked at the photographs, then at the men. “Have we opened a gallery?”
+
+&emsp;&emsp;“A reference wall,” Kirk said.
+
+&emsp;&emsp;“Ah. A gallery with homework.”
+
+&emsp;&emsp;Santa examined the proposed rail. “It could be useful if the sources stay attached. Otherwise people will remember the picture and forget where it came from.”
+
+&emsp;&emsp;“That's the point,” Kirk said. “I want the source, date, context, and my own observation kept separate. If a photograph is from a stage appearance, that matters. If it's a training clip, that matters too. A pose isn't the same thing as a relaxed stance, and neither tells you everything about a man's ordinary life.”
+
+&emsp;&emsp;“Good,” Santa said. “Then the wall should make those distinctions visible.”
+
+&emsp;&emsp;God Daddy tapped the edge of the folder. “And no one is to be measured against it without his agreement.”
+
+&emsp;&emsp;“Obviously,” Kirk said.
+
+&emsp;&emsp;“It is often the obvious things that require saying aloud.”
+
+&emsp;&emsp;“Ten points to God Daddy,” Joseph said.
+
+&emsp;&emsp;“Twenty. I have anticipated the objection.”
+
+&emsp;&emsp;Beast looked again at the photographs. “I would like to add a section for movement. A body can look extraordinary standing still. I want to know what it can do, what the person enjoys doing, and what becomes easier or harder as the body changes.”
+
+&emsp;&emsp;“Ryan Humiston's material is useful to me there because he often explains the experiment, not just the result,” Kirk said. “But we should not assume that one exercise or one method works for everyone.”
+
+&emsp;&emsp;Tyler nodded. “A training room needs adjustable equipment, not a wall telling people what to become.”
+
+&emsp;&emsp;“Exactly,” Ellis said. “And a workshop needs to build for the person who will use the thing. If we make a bench for one enormous man, we still need to know whether another man can get onto it, move around it, or use it without help.”
+
+&emsp;&emsp;Beast looked at him. “I don't want every object designed as though I'm a problem to be solved.”
+
+&emsp;&emsp;“Nor do I,” Ellis replied. “I want it designed as though you're going to use it every day. That's a different brief.”
+
+&emsp;&emsp;Beast considered that, then nodded. “Yes. It is.”
+
+&emsp;&emsp;They spent the next hour dividing the wall into three areas. The first would hold source material with its provenance intact. The second would hold observations, each marked as observation, interpretation, or open question. The third would hold design implications for the room and equipment. A photograph could inform a question without becoming an instruction. A training demonstration could suggest an experiment without becoming a universal prescription. A man's appearance could be admired without making him responsible for anybody else's ambitions.
+
+&emsp;&emsp;Kirk wrote the four names into the source index and left room beneath each one. He did not fill the empty space with guesses. For Eric, he noted that the specific appeal still needed to be drawn from the images he had chosen. For Ian and James, he separated the broad physical qualities that had caught his attention from any claims about their training or private personalities. For Ryan, he created two linked entries: physique reference and training communication. The distinction made the page clearer.
+
+&emsp;&emsp;Joseph watched him work. “You could spend a long time on this.”
+
+&emsp;&emsp;“I probably will.”
+
+&emsp;&emsp;“Does it need to be finished before the room opens?”
+
+&emsp;&emsp;“No. The room can open while the research continues.”
+
+&emsp;&emsp;“Then perhaps we should build the rail first.”
+
+&emsp;&emsp;Kirk looked up. “You want to help?”
+
+&emsp;&emsp;“I want to make something with you. The rail is a useful excuse.”
+
+&emsp;&emsp;“You don't need an excuse.”
+
+&emsp;&emsp;Joseph's expression softened, but he did not turn the remark into a claim. “I know.”
+
+&emsp;&emsp;They took the measurements together. Ellis marked the fixing points. Beast checked the proposed height against the reach of several men who happened to be in the room, asking each before using him as a reference. Tyler made sure the rail would not interfere with the equipment inventory. Andrew added the materials to the project estimate and kept the cost separate from the consultant's structural work. The task became ordinary very quickly, which was how the men preferred useful things to begin.
+
+&emsp;&emsp;At the end of the afternoon, the rail was not installed, the photographs were not on display, and the research was far from complete. But the wall had acquired a purpose. It would hold admiration without turning it into a rule, evidence without pretending it was complete, and questions without disguising them as answers.
+
+&emsp;&emsp;Kirk closed the folder. Joseph took the empty cups to the sink. Across the room, Beast and Ellis were arguing pleasantly about the thickness of a workbench top, while Tyler tried to persuade Andrew that an inventory could be both accurate and short. God Daddy listened for a moment, awarded Beast another ten points for refusing a decorative plaque, and went with Santa to inspect the new resting room.
+
+&emsp;&emsp;Kirk looked at the empty wall and imagined it filled gradually: not with a single perfect body, but with different men, different stages, different kinds of strength, and enough context to keep each image honest. He liked the thought. He liked the work that would follow it. And when Joseph returned and stood beside him, Kirk let their shoulders touch.
+
+&emsp;&emsp;“Tomorrow?” Joseph asked.
+
+&emsp;&emsp;“Tomorrow,” Kirk said. “We'll put up the rail.”
+
+&emsp;&emsp;It was a small agreement, made for a practical reason. Kirk was happy to make it.
+

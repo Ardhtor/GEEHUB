@@ -1370,3 +1370,154 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 &emsp;&emsp;“You have to leave room for improvement.”
 
 &emsp;&emsp;Santa laughed. Joseph leaned against Kirk's shoulder. The four of them stayed together by the fire, talking about the road, the work waiting for them, and the next journey they might make. Kirk's spirit had travelled beyond the familiar and returned by choice. Nothing in the Cave had been abandoned. Something in him had simply become wider.
+
+## Chapter X — The People Who Read Between Them
+
+&emsp;&emsp;The first sign that the shipping community had taken the eastern room seriously was the arrival of a filing cabinet. It was a handsome old thing, dark wood with brass handles, and it appeared beside the long table one morning without anyone remembering having ordered it. A paper label had been fixed to the top drawer: **PAIRINGS, PROMPTS, AND OTHER RECURRING INTERESTS**. Beneath that, in smaller handwriting: **NOT A COURT OF LAW**.
+
+&emsp;&emsp;Luke stood in front of it with his hands on his hips. “Who brought this in?”
+
+&emsp;&emsp;“We did,” said a man behind him. “I hope that's all right.”
+
+&emsp;&emsp;There were six of them in the doorway. They were adults, all, and carried themselves with the peculiar mixture of confidence and apprehension that came from having been invited into a room where the people they had written about might actually read their work. The man who had spoken introduced himself as Rowan. The others were Ellis, Mark, Dev, Peter, and Jules. They had been part of the shipping community that had grown around the Cave's stories, and they had arrived with a proposal, a set of examples, and enough notebooks to suggest that they had not expected to be dismissed quickly.
+
+&emsp;&emsp;Luke looked at the cabinet again. “You brought your own furniture.”
+
+&emsp;&emsp;“We thought it would help us work.”
+
+&emsp;&emsp;“That's usually why people bring furniture,” Tyler said from the window.
+
+&emsp;&emsp;God Daddy came in behind them carrying a plate of toast. He read the label and stopped. “A department for pairings. At last, an office that admits the principal business of civilisation.”
+
+&emsp;&emsp;“It isn't only pairings,” Rowan said. “We write stories. We read stories. We track which relationships readers are responding to, what scenes they keep returning to, which jokes become shared language, and where the published account leaves room for another version. Some of us are good at continuity. Some are better at editing. We have artists, moderators, event organisers, and people who can tell when a story has mistaken attraction for a promise.”
+
+&emsp;&emsp;“That last one sounds useful,” Kirk said.
+
+&emsp;&emsp;He had entered with Joseph and was still settling into the morning. The journey with Santa and God Daddy had left him with a quiet ease, as though the distance he had travelled had given him a little more room inside himself. He looked at the filing cabinet, then at the six visitors. “What do you want from us?”
+
+&emsp;&emsp;Rowan did not answer immediately. He glanced at his companions, and Jules placed a folder on the table. “Work,” he said. “Real work. Not an honorary committee that meets twice and gets forgotten. The community has been doing a great deal of unpaid organising around the stories. We want to make that useful here. We can take responsibility for the relationship desk, fanfiction and alternate-universe writing, reader correspondence, event programming, and the continuity library for those branches. We can also help with production when a story is ready to become something other than text.”
+
+&emsp;&emsp;Luke opened the folder. It contained sample edits, a proposed schedule, a list of recurring questions from readers, and a surprisingly good plan for a small public room where people could read, write, draw, and discuss the stories without being required to agree about them. There were job descriptions, too. The shipping community had not come to ask permission to be enthusiastic. They had come prepared to work.
+
+&emsp;&emsp;“How many of these jobs do you want?” Luke asked.
+
+&emsp;&emsp;“Most of them,” Ellis said.
+
+&emsp;&emsp;“That is a direct answer.”
+
+&emsp;&emsp;“We are good at them.”
+
+&emsp;&emsp;God Daddy put down the plate. “I admire a man who arrives with a filing cabinet and a clear sense of his own employability. Ten points.”
+
+&emsp;&emsp;“For the whole group?” Mark asked.
+
+&emsp;&emsp;“Don't get greedy. There are six of you. You'll have to share the ten.”
+
+&emsp;&emsp;The room laughed, and the visitors relaxed. Joseph sat at the table and began reading the job descriptions. He was careful not to take the folder away from Luke or treat the proposal as something he had to approve alone. That small restraint did not go unnoticed. Kirk saw Rowan notice it, then look away without making a performance of having noticed.
+
+&emsp;&emsp;“There's one thing we need to settle,” Rowan said. “A ship is a reading, not an instruction. We can write Kirk with Joseph, Kirk with Joey, or a version where he travels with Santa and God Daddy for a whole season. We can write pairings that never happen in the main story. We can explore a possibility without declaring it true. But we need the boundaries to be clear, especially when a character is based on a real person or when a story uses an established relationship.”
+
+&emsp;&emsp;“Good,” Kirk said. “Because Joseph and Joey are not the same man.”
+
+&emsp;&emsp;“We know,” Jules replied. “We have separate files.”
+
+&emsp;&emsp;“And I am not a prize to be awarded to whichever interpretation wins the most votes.”
+
+&emsp;&emsp;“We know that too.”
+
+&emsp;&emsp;Kirk smiled. “Then we understand one another.”
+
+&emsp;&emsp;Joseph looked down at the sample pages. One story followed Kirk's journey with Santa and God Daddy, giving the three travellers a long winter in the country beyond the bridge. Another imagined Joseph waiting in the eastern room while Kirk travelled, not as a rejected lover or a tragic figure, but as a man learning how to be glad that someone he loved was free to go. There was also a story about Joey, written in a voice that understood darkness as a kind of privacy rather than a threat. Joseph read that one twice.
+
+&emsp;&emsp;“This is thoughtful,” he said.
+
+&emsp;&emsp;“It isn't all flattering,” Rowan warned him.
+
+&emsp;&emsp;“I didn't ask it to be.”
+
+&emsp;&emsp;“Some readers think you and Kirk should be together immediately. Others think you have a great deal to repair before either of you can decide what being together means. A few prefer a version where Kirk goes away and stays away. We don't erase those differences.”
+
+&emsp;&emsp;Joseph returned the pages to the folder. “You shouldn't.”
+
+&emsp;&emsp;Kirk watched him. There was no dramatic reconciliation in the exchange, and none was needed. A story could make room for a possibility without forcing it into life. The distinction mattered to him more than he had expected.
+
+&emsp;&emsp;Joey arrived while they were discussing the proposed room. He paused at the door, took in the crowd, and looked first at Kirk. “Am I interrupting?”
+
+&emsp;&emsp;“No. We're hiring the shipping community.”
+
+&emsp;&emsp;Joey looked at the filing cabinet. “They'll need more drawers.”
+
+&emsp;&emsp;“We have a requisition ready,” Jules said.
+
+&emsp;&emsp;Joey laughed and came in. He read the label on the cabinet and then looked at Rowan. “What do you do when readers decide a quiet man must be mysterious, or that a man who doesn't explain himself is secretly asking to be pursued?”
+
+&emsp;&emsp;“We tell them that silence isn't consent,” Rowan said. “And we write the man as a person. He can be private without being a puzzle someone else is entitled to solve.”
+
+&emsp;&emsp;Joey's expression softened. “All right. You can have the job.”
+
+&emsp;&emsp;“I thought Luke was hiring us,” Ellis said.
+
+&emsp;&emsp;“He is,” Joey replied. “I'm just saving him time.”
+
+&emsp;&emsp;The proposal grew into a meeting, and the meeting became a working session. Jules began sorting the sample stories into categories: mainline continuity, alternate universe, speculative pairing, character study, humour, and open-ended collaboration. Ellis drew a layout for the public room. Dev proposed a reader-response archive that would preserve disagreement rather than flattening it into a popularity ranking. Mark offered to moderate the discussion boards. Peter, who had said very little, turned out to have a talent for production schedules and volunteered to coordinate adaptations once a story had passed review. Rowan took responsibility for editing and the relationship index.
+
+&emsp;&emsp;By lunchtime, most of the jobs had gone to them. Not because Luke had surrendered the room, and not because the shipping community had demanded control as a favour. They had arrived with skills, shown how those skills could serve the work, and accepted the duties that came with them. The eastern room began to change around their decisions. The cabinet gained labels. The table acquired a sign-up sheet. A secondhand sofa was moved beside the window for readers who preferred to talk before they wrote. Someone brought in a lamp. Someone else brought biscuits. The room looked less like an office and more like a place where people might stay.
+
+&emsp;&emsp;Beast came in after lunch. He had been working in the outer hall, and the movement of his body still carried the confidence he had earned by learning what his new strength could do. The attention he attracted had become a familiar fact, but he had not grown indifferent to it. He enjoyed being admired. He enjoyed the drawings people made of him, the appreciative comments about his size, and the way a room sometimes seemed to pause when he entered. He also liked being asked what he wanted to make next.
+
+&emsp;&emsp;Rowan showed him a folder of fan art and short character pieces. Beast studied a drawing of himself standing beside the eastern-room doors, his shoulders filling the frame and his expression open rather than menacing.
+
+&emsp;&emsp;“They made me look handsome,” he said.
+
+&emsp;&emsp;“You are handsome,” Ellis replied.
+
+&emsp;&emsp;Beast considered that without embarrassment. “I am. But they got the expression right.”
+
+&emsp;&emsp;He turned another page. The next drawing showed him laughing with Tyler over a badly assembled bench. Beast recognised the moment. “That happened.”
+
+&emsp;&emsp;“The artist liked it,” Rowan said. “They thought it showed more about you than a portrait.”
+
+&emsp;&emsp;“It does,” Beast said. “A portrait can make me look impressive. That one makes me look happy.”
+
+&emsp;&emsp;“We can use both,” Mark said. “The admiration is part of the response. So is the life you're actually living.”
+
+&emsp;&emsp;“Then don't make me choose between them.”
+
+&emsp;&emsp;“We won't.”
+
+&emsp;&emsp;God Daddy had been looking over Peter's schedule. “I have a question for the new department. Who is responsible for making sure the people writing all these stories get lunch?”
+
+&emsp;&emsp;“We have a break rota,” Peter said.
+
+&emsp;&emsp;“Excellent. The administration has finally reached a standard I can respect.”
+
+&emsp;&emsp;Santa arrived shortly afterwards, carrying a parcel of notebooks he had found in the supply room. He greeted the visitors individually, asked what each of them hoped to contribute, and listened to the answers. When he reached Rowan, he asked whether the community had considered writing about friendship without turning it into a lesser form of love.
+
+&emsp;&emsp;“We have,” Rowan said. “But we don't want to decide in advance what a relationship is allowed to become. Some friendships stay friendships. Some become romantic. Some are intimate in ways that don't fit a tidy category. The writing should follow the people.”
+
+&emsp;&emsp;Santa nodded. “That sounds like a good place to begin.”
+
+&emsp;&emsp;Kirk looked around the room. The shipping community had arrived as readers, writers, and admirers. By the end of the day they had become editors, archivists, moderators, producers, and organisers. Their enthusiasm had not been diluted by responsibility; it had become more precise. They had a place to do the work, and the work had a place to go. Some stories would remain private exercises. Others would be shared with the community. A few might reveal something worth carrying into the main narrative, but none would become canon merely because it had been popular.
+
+&emsp;&emsp;“What are you going to call the department?” Tyler asked.
+
+&emsp;&emsp;Rowan looked at the label on the cabinet. “The Relationship and Fanworks Office.”
+
+&emsp;&emsp;God Daddy made a face. “Sounds terribly respectable.”
+
+&emsp;&emsp;“It is respectable,” Jules said.
+
+&emsp;&emsp;“Then I shall have to visit often and lower the tone.”
+
+&emsp;&emsp;Kirk laughed. Joseph reached for his hand beneath the table, and Kirk took it without looking away from the new room. Joey stood beside the window, reading a note Mark had written about the difference between mystery and privacy. Beast was asking Ellis whether the artist could make another drawing, this time with the bench finished. Santa and God Daddy were arguing about the best place to put the notebooks. Luke had already begun measuring the wall for shelves.
+
+&emsp;&emsp;It was a room full of interpretations, but nobody was required to become one. The men could read the stories, disagree with them, enjoy them, correct them, or leave them alone. The readers could make new work without claiming authority over the lives that inspired it. And because the community had taken responsibility for the labour, the room would not depend on one person's attention to remain alive.
+
+&emsp;&emsp;God Daddy stood in the middle of it all and raised his cup. “To the shippers. May their plots be complicated, their tags accurate, and their employment secure.”
+
+&emsp;&emsp;“And their lunch breaks protected,” Santa added.
+
+&emsp;&emsp;“Especially that,” God Daddy said. “I will not have a romance department collapsing from poor catering.”
+
+&emsp;&emsp;The toast was accepted. By evening, the first schedule was on the wall, the first set of stories had been registered, and the filing cabinet had already proved too small. The shipping community had not taken over the men's lives. It had taken on a share of the work, and in doing so had made a larger world for all of them.
+

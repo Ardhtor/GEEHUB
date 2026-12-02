@@ -232,6 +232,18 @@
         "hc-forest"
       ],
       "notes": "Creator describes an alien-zap trigger and explicitly says it nods to an old forest growth video without being a reboot."
+    },
+    {
+      "id": "hc-cock-growth-training",
+      "title": "86 Cock Growth Training",
+      "period": "2026 generative/hybrid archive sequence",
+      "kind": "technique-and-video-batch",
+      "status": "creator-statement-indexed-video-inspection-needed",
+      "evidence": "creator-statement",
+      "related": [
+        "hc-after-glow"
+      ],
+      "notes": "Creator says an LTX LoRA was trained for this growth effect and used in several videos; MiniMax experiments were explored then paused. The full media and training material remain access-limited and uninspected."
     }
   ],
   "inspected_clips": [

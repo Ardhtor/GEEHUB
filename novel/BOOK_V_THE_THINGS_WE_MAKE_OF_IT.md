@@ -180,6 +180,7 @@ He closed the notebook, but not before adding one final line:
 
 He left the sentence unfinished in his mind. Tomorrow would change it.
 
+&emsp;&emsp;Kirk stayed after the others had gone and checked the repaired corner with his thumb. Joseph's notes had caught the repair, but not the irritation that had preceded it: the split wood, the wasted first attempt, the stubborn belief that the piece could still be useful. “Keep the word decision,” Kirk said, reading Joseph's page, “but don't make it sound as if I knew what I was doing.” Joseph crossed out an adjective. Kirk approved. That, more than the sentence, made him stay.
 
 ## Chapter II — The Name on the Page
 
@@ -379,6 +380,7 @@ He closed the notebook.
 
 The frame held the page. The chair still complained. Andrew was leaving on Friday. All three facts remained true, and none of them required a grand conclusion.
 
+&emsp;&emsp;Andrew watched Joseph return the notebook to the table. He had expected curiosity to make him reach for it again; instead Joseph respected the boundary without demanding credit. Andrew was not ready to call that trust. Trust was built through repetition, especially when nobody was watching. He made a private note: *Joseph can be told something without having to become its interpreter.* He kept it to himself and waited to see whether it remained true after their next disagreement.
 
 ## Chapter III — The Space He Left
 
@@ -516,6 +518,7 @@ He closed the book. The eastern room was untidy. The board had a blank space. An
 
 For once, Joseph let the distance remain a distance. It did not need to be repaired.
 
+&emsp;&emsp;Kirk noticed the room's change only after Andrew had gone. The space beside the board was still empty, and nobody had rushed to fill it with a name. Tyler had taken responsibility for the corridor because he wanted the passage clear, not because the work had been assigned. Joseph had left the evening check open. An unfilled space could mean neglect, Kirk thought, but it could also mean refusing to pretend every need already had an owner. He left it open another day.
 
 ## Chapter IV — The Man Who Became Beast
 
@@ -707,6 +710,7 @@ Beast's smile returned, broader this time. “I thought so.”
 
 He had arrived as a man who had not decided whether to stay. He remained as Beast, with no story waiting to reclaim him and no obligation to become anyone else's idea of a happy ending. The others adored the sight of him. More importantly, they had made room for the man who could look back at them, laugh, and choose to stay.
 
+&emsp;&emsp;Alone later, Beast tested the movement of his jaw and the weight of his hands. He had spent so long anticipating reactions that he could read a silence as quickly as an insult. This silence had been different: surprise, certainly, but also the effort each man made to let him decide what happened next. He remembered Santa saying his name without asking where he came from. He did not need the others to explain him. He wanted them to remain curious enough to let him change.
 
 ## Chapter V — The Shape of a Welcome
 
@@ -884,6 +888,7 @@ Beast laughed with them. He had arrived expecting to be either feared or admired
 
 He did not have to become less Beast to belong. He only had to learn the shape of his own strength, and let the others learn it with him.
 
+&emsp;&emsp;Santa asked Tyler whether the planter had been returned to its place. Tyler said yes, then admitted Beast had noticed that the new position narrowed the path. “He is learning the place,” Santa said. “And the place is learning him,” Tyler replied. God Daddy gave a low approving hum. “A fair exchange. Neither party gets to pretend the other is scenery.” Beast looked over. “I'm standing right here.” “Precisely,” God Daddy said. “Ten points for presence.”
 
 ## Chapter VI — The Men They Couldn't Stop Talking About
 
@@ -1042,6 +1047,9 @@ He did not have to become less Beast to belong. He only had to learn the shape o
 &emsp;&emsp;“Too late.”
 
 &emsp;&emsp;Kirk shook his head, smiling, and went ahead. Joseph followed, leaving the notice board behind him with its neat distinctions between requests, offers, commitments, and completed work. The men were beginning to be known for what they could do. They were also becoming known for whom they loved. The two facts travelled together, but neither explained the other.
+
+&emsp;&emsp;After the delivery, Kirk asked Beast what he had noticed about the crew. Beast named the driver unsure of the unloading point, the man who checked the order twice, and the one lifting badly despite being warned. He had watched the work, not just the weight. “People stop looking after they've decided what I am,” Beast said. Tyler wrote the driver's name beside the follow-up and asked Beast whether he wanted to help next time. Beast said yes, subject to knowing the hours and the pay.
+
 ## Chapter VII — The Joke That Kept Its Shape
 
 The frame had begun to lean.
@@ -1172,6 +1180,7 @@ The moment was simple. It belonged to them because Kirk had chosen it, not becau
 
 Behind them, the notice stayed level on the wall.
 
+&emsp;&emsp;Kirk read the public comments after Joseph had gone to bed. He laughed at the drawings, disliked the arguments over who had changed whom, and saved one observation because it was accurate: Joseph always turned toward him when a room became difficult. In the morning he told him. Joseph looked mortified. “I don't want to be predictable.” “You're not,” Kirk said. “You just know where I am.” He let the sentence stand.
 
 ## Chapter VIII — Where the Light Ends
 
@@ -1284,6 +1293,8 @@ They walked down the corridor. At the junction, Joey turned toward the kitchen w
 Kirk lifted a hand in acknowledgement. It was a small exchange, but it left both men free to continue with the evening they had intended. Their closeness did not depend on constant proximity. It could survive a corridor, a separate errand, and the unremarkable interval before they met again.
 
 Joey followed him out. The room behind them remained dim, not abandoned, simply waiting for the next person who preferred it that way.
+
+&emsp;&emsp;Joey waited until the room emptied before asking Kirk what he saw when Joseph turned toward him. Kirk answered honestly: a familiar face, a history that could not be made harmless, and a happiness he would not deny. Joey did not soften it. “Keep the whole picture,” he said. “Light that erases the shadow is another kind of blindness.” Kirk understood that Joey's darkness did not ask to be mistaken for Joseph's. That distinction made the conversation possible.
 
 ## Chapter IX — The Road the Spirit Took
 
@@ -1412,6 +1423,8 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 &emsp;&emsp;“You have to leave room for improvement.”
 
 &emsp;&emsp;Santa laughed. Joseph leaned against Kirk's shoulder. The four of them stayed together by the fire, talking about the road, the work waiting for them, and the next journey they might make. Kirk's spirit had travelled beyond the familiar and returned by choice. Nothing in the Cave had been abandoned. Something in him had simply become wider.
+
+&emsp;&emsp;When Kirk returned to his body, Joseph was still nearby, asleep in a chair after finishing his own work. He had not stayed as a guard or treated the journey as something to supervise. Kirk watched him, then woke him and asked whether he had eaten. Joseph said no. Kirk told him to get up. Some experiences needed language; others needed breakfast.
 
 ## Chapter X — The People Who Read Between Them
 
@@ -1563,8 +1576,7 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;The toast was accepted. By evening, the first schedule was on the wall, the first set of stories had been registered, and the filing cabinet had already proved too small. The shipping community had not taken over the men's lives. It had taken on a share of the work, and in doing so had made a larger world for all of them.
 
-
-
+&emsp;&emsp;Rowan refused to let the community's observations become a vote on Joseph and Kirk's relationship. He kept the useful remarks, discarded guesses about private motives, and returned everyone to the work they had been invited to discuss. “You can enjoy what you see,” he said. “You cannot claim it.” Ellis agreed, adding that affection did not need to become solemn to deserve respect. The men were people in the room, not its mascot.
 
 ## Chapter XI — All at Once
 
@@ -1703,6 +1715,8 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 &emsp;&emsp;“For me,” Beast replied. “Not for everybody.”
 
 &emsp;&emsp;“For you,” Kirk agreed. “One record, one person, one decision at a time.”
+
+&emsp;&emsp;After the first wave of growth, Tyler asked whether the equipment could still be used safely. He checked the floor, rack, door clearance, and distance between benches. Beast caught him looking at his shoulders. “You can say it.” Tyler shook his head. “I was wondering whether the rack needs moving.” Beast laughed and helped him measure. Their bodies had changed; the work still required a tape, a level surface, and somebody willing to admit a plan was wrong.
 
 ## Chapter XII — The Practice of Ecstasy
 
@@ -1895,6 +1909,8 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 &emsp;&emsp;The principle had not made the world simple. It had made room for more of it: for desire spoken plainly, for restraint chosen freely, for affection without ownership, for work that could be joyful, for privacy that did not have to apologise for itself. The men would still have difficult days. They would still argue, make mistakes, and sometimes fail to recognise what another person needed. But they would no longer mistake endurance for the highest form of virtue.
 
 &emsp;&emsp;They had made a place for ecstasy. Now they would have to live in it.
+
+&emsp;&emsp;Ellis left dinner thinking less about Beast's admiration than about the question Beast had asked in return: what did Ellis do when he was not flirting, what was he proud of, and what invitations would he refuse? Ellis answered. The attraction became more interesting because neither man had been assigned a role. Later Beast asked whether dinner had been a date. Ellis replied that it had been an excellent dinner and could become another one. Beast sent back a satisfied laugh.
 
 ## Chapter XIII — The Corps
 
@@ -2429,6 +2445,8 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;That was enough to begin with.
 
+&emsp;&emsp;The corps did not leave the hall as one body. Some men went to eat; others tested familiar movements or checked how their clothes sat. Two men who had not changed helped another find a jacket that closed without pulling. Tyler stopped a joke before it became a public measurement. Kirk recorded the sequence while Joseph asked each man separately what he wanted preserved. The event had been collective. Its aftermath belonged to individuals.
+
 ## Chapter XIV — The World Must Make Room
 
 &emsp;&emsp;The hall looked different the morning after the gathering. Not because the walls had moved, or because anyone had finished the work, but because the men now knew exactly how much they had been assuming. A bench that had seemed generous was suddenly narrow. The route between the storage racks and the side door had become a place where two men had to negotiate who went first. The old floor plan still described the building. It no longer described the people moving through it.
@@ -2527,6 +2545,7 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;The floor plan remained open on the table. It was covered in marks now, some precise, some provisional, and some crossed out entirely. The building had not yet changed. The way the men understood their responsibility to one another had. They had begun to make room by asking what room was for, who needed it, and who should decide.
 
+&emspemsp;Joey and Kirk walked the altered hall after the others left. Joey pointed out where the new arrangement made one route easier and another less visible. Kirk disagreed, then stood where Joey stood and saw the blind corner. “You make me look again,” Kirk said. “You do the same for me,” Joey replied. They marked the corner for review, not as a defect already solved but as a question for the next walk-through. Joseph arrived with the tape measure and joined their argument.
 
 ## Chapter XV — The Work That Followed
 
@@ -2690,6 +2709,8 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;They went back inside. The hall was still too small in places, the contract was not yet signed, and the workshop existed only as a drawing with three measurements missing. But the men had started to turn what happened to them into work they could choose, shape, and be paid to do. The next stage would not be decided by the size of their bodies alone. It would be decided by what they made together, and by what each man chose to make for himself.
 
+&emsp;&emsp;Beast took the workshop plan away and read it without an audience. He crossed out the decorative entrance, added a loading door, and wrote beside the proposed name: *Do not name this after me.* He wanted a place where a man could repair a hinge or learn a tool without being asked to tell the story of his body. He returned the plan the next morning. “I'll discuss the workshop,” he said. “I won't be its attraction.” God Daddy nodded. “Then we have the beginnings of terms.”
+
 ## Chapter XVI — The Reference Wall
 
 &emsp;&emsp;The first thing the men disagreed about was whether the photographs belonged in the workshop.
@@ -2832,6 +2853,7 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;It was a small agreement, made for a practical reason. Kirk was happy to make it.
 
+&emsp;&emsp;The reference wall was Kirk's idea, but Joey chose the first image: an ordinary workbench after a long day, tools returned to their places and one rag left where its owner had dropped it. “That's a mess,” Tyler said. “It's evidence somebody worked,” Joey replied. Joseph asked whether the photographer had agreed to its use. Kirk added a source line and space for context. The wall began with a disagreement about what counted as worth keeping.
 
 ## Chapter XVII — The Men Who Moved the World
 
@@ -2942,6 +2964,8 @@ Kirk looked at the trolley test, then at the empty sleeves on the wall.
 Joseph closed the notebook. “And after that?”
 
 “After that, we write down what happened.”
+
+&emsp;&emsp;The shipping men did not mistake an invitation for a promise. They sent Rowan a written estimate for the route assessment, with hours, deliverables, and a note that installation was excluded. One man declined the next meeting because he had another contract; another offered to train a younger colleague if the work proceeded. Tyler liked the clarity. Joseph liked that they had made their own terms. Kirk said a good collaboration let everyone leave without pretending they had been wrong to arrive.
 
 ## Chapter XVIII — The Measure of More
 
@@ -3061,6 +3085,8 @@ Joseph closed the notebook. “And after that?”
 
 &emsp;&emsp;And the room made space again.
 
+&emsp;&emsp;Kirk watched the visitor finish the movement and saw that the important change was not size. It was the visitor's growing ability to notice a sensation without immediately asking the room what it meant. Joseph kept his notes brief. Beast offered no comparison. Santa brought water; God Daddy made a dry remark about the hall finally having a reason to widen its doors. The visitor laughed, and Kirk wanted the record to show that the next step had been chosen freely.
+
 ## Chapter XIX — Taking Up the Room
 
 &emsp;&emsp;You had expected the next change to arrive as another wave of warmth. Instead, the room gave you something to do.
@@ -3174,6 +3200,8 @@ Joseph closed the notebook. “And after that?”
 &emsp;&emsp;“It'll have to get used to me,” you said.
 
 &emsp;&emsp;Beast gave a deep laugh. “That's the spirit.”
+
+&emsp;&emsp;When you and Beast walked toward the fountain, Rowan stayed behind to check the planter. He was pleased you had helped, but more interested in the way you had stopped when the angle felt wrong. Dev said the same had happened at the fountain: you noticed a vibration and called someone with the right tools. “That's how we want this to work,” Rowan said. Later Beast told Santa that you had made the courtyard feel less like somewhere he was being accommodated and more like somewhere he could spend an afternoon. Santa called that the difference between preparing a place for a guest and sharing it.
 
 ## Chapter XX — The Weight of a Helping Hand
 
@@ -3428,3 +3456,6 @@ Joseph closed the notebook. “And after that?”
 &emsp;&emsp;He nodded, accepting the distinction. “Yes. Here.”
 
 &emsp;&emsp;You watched the water catch the last of the light. Tomorrow the western loop would show you where the grounds needed to change. Tonight, the fountain could keep running. You could sit beside Beast, feel the weight of your own body resting comfortably on the bench, and let the place become familiar one sound at a time.
+
+&emsp;&emsp;That night Beast returned to the fountain alone. He did not need to test whether it still ran; he could hear it from the path. He stood beside the basin until the sound stopped being a memory and became simply part of the evening. Then he went back inside and told the others the western walk should include a place to sit where a man could see the water without having to join a conversation. Rowan added it to the route notes as a request, not a decision.
+

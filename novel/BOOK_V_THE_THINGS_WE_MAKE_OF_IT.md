@@ -4108,3 +4108,268 @@ Joseph closed the notebook. “And after that?”
 
 &emsp;&emsp;It was a beginning, and neither man needed it to be anything more than that.
 
+
+
+# Chapter XXIV — The Things a Deck Reveals
+
+&emsp;&emsp;Andrew brought the first deck into the common room in a biscuit tin, which was how Kirk knew he had been planning something for longer than he intended to admit.
+
+&emsp;&emsp;“Before anybody complains,” Andrew said, setting it on the table, “the rules are written down, the cards are sleeved, and nobody is required to play.”
+
+&emsp;&emsp;“That sounds like a complaint has already been anticipated,” Tyler said.
+
+&emsp;&emsp;“Several.”
+
+&emsp;&emsp;Andrew opened the tin. Inside were thick, dark-backed cards, each with a small illustration and a title. Some showed creatures, some machines, some places, and some people in the middle of doing something consequential. The art was original, assembled by the men over several evenings from sketches and descriptions. No borrowed monsters, no copied card names. The influence of the old duelling anime was obvious in the ceremony and the confidence with which Andrew placed the tin in the middle of the table. The game itself had begun to acquire its own vocabulary.
+
+&emsp;&emsp;“It's called Common Ground,” he said. “You build a deck around a principle, a place, a crew, a personal ambition, or a combination. You summon allies, establish locations, commit actions, and change the conditions of the field. You win by completing your declared objective or by making the other player concede. There are no hidden penalties for refusing a match, and no card can make a player do something outside the game.”
+
+&emsp;&emsp;God Daddy had appeared in the doorway. “Can a card award points?”
+
+&emsp;&emsp;“It can award game points.”
+
+&emsp;&emsp;“A disappointing distinction, but I shall work with it.”
+
+&emsp;&emsp;Andrew laid out the first sample cards. **Open Door** allowed a player to bring a reserve ally into play when a location changed hands. **Unfinished Bridge** made movement expensive until somebody spent an action inspecting it. **A Place at the Table** strengthened allies who had different roles. **Private Counsel** let a player look at a card in their own reserve and decide whether to reveal it. The effects were simple enough to understand, but the combinations were not.
+
+&emsp;&emsp;“The cards are supposed to express what the deck-builder thinks matters,” Andrew said. “Not what the person is supposed to be.”
+
+&emsp;&emsp;“Good,” Kirk said. “Otherwise you'll make a deck about me and then tell me what I think.”
+
+&emsp;&emsp;“I would never.”
+
+&emsp;&emsp;“You absolutely would.”
+
+&emsp;&emsp;Andrew accepted the accusation with a small nod. “I might have made a preliminary list.”
+
+&emsp;&emsp;Kirk laughed. “Show me later.”
+
+&emsp;&emsp;That was enough to bring him to the table. He did not want a deck built for him by somebody else. He wanted to see what the game could do, and whether its rules could survive contact with men who disliked being told how to behave.
+
+&emsp;&emsp;The first decks were spread across the room. Andrew's was called **The Open Ledger**, built around records, choices, and the ability to recover from a bad turn. Tyler's **Good Company** used small groups of allies whose effects improved when they supported one another, but it had a sharp counterattack hidden in its reserve. Micah had made **The Attentive Hand**, a deck of precise interventions, reliable equipment and carefully timed assistance. He had refused three cards Andrew suggested because they made service compulsory rather than chosen.
+
+&emsp;&emsp;“If the card says the ally must obey, it isn't going in,” Micah said. “I want the choice to matter.”
+
+&emsp;&emsp;“That makes the deck harder to play,” Andrew replied.
+
+&emsp;&emsp;“Then I will have to play it well.”
+
+&emsp;&emsp;God Daddy's deck was called **The High Seat**. It contained imposing figures, public declarations, sudden reversals and a card named **Ten Points to the House**, whose effect changed depending on which player had most recently made the table laugh. He had also insisted on a card called **Shoulders of State**, which increased the strength of any ally who entered play while he was present.
+
+&emsp;&emsp;“Subtle,” Joseph said.
+
+&emsp;&emsp;“I am not a subtle man.”
+
+&emsp;&emsp;“We've noticed.”
+
+&emsp;&emsp;God Daddy looked at him. “You may discover that noticing is not the same as being prepared.”
+
+&emsp;&emsp;Joseph's own deck was **The Necessary Exception**. It used narrow permissions, delayed effects, alternate routes and cards that rewarded a player for seeing a rule's overlooked condition. It was elegant, exacting and faintly irritating before it had even been shuffled. Kirk looked through the list and found three cards that could alter an opponent's action after it had been declared.
+
+&emsp;&emsp;“You built a deck that argues with the rules,” Kirk said.
+
+&emsp;&emsp;“I built one that reads them.”
+
+&emsp;&emsp;“You built one that waits until somebody is committed and then tells them they used the wrong door.”
+
+&emsp;&emsp;“Only if they used the wrong door.”
+
+&emsp;&emsp;Joey, who had been quietly studying the card illustrations, put down his own deck. **The Dark Between Signals** relied on concealed information, decoys, and effects that became stronger when an opponent assumed they understood the field. Its illustrations were restrained: lamps seen through rain, a figure at the far end of a corridor, a hand holding a key without showing the lock.
+
+&emsp;&emsp;“You made a deck about hiding,” Kirk said.
+
+&emsp;&emsp;“About what can be seen from the other side.”
+
+&emsp;&emsp;“That sounds like hiding.”
+
+&emsp;&emsp;“It can be. It can also be patience.”
+
+&emsp;&emsp;Kirk turned over one card. **The Unlit Window** allowed Joey to preserve a card in reserve and reveal it only after the opponent had committed to a location. “That's annoying.”
+
+&emsp;&emsp;“Thank you.”
+
+&emsp;&emsp;“It wasn't praise.”
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;Kirk's deck was still unfinished. He had a stack of cards built around routes, observation, illumination and the right to change direction. Its working title was **What the Light Finds**. He had included **Second Look**, which let him inspect a location after an opponent changed it, and **No Forced March**, which prevented an opponent from converting a movement effect into a compulsory advance.
+
+&emsp;&emsp;“You have built a deck that refuses to be hurried,” Joey said.
+
+&emsp;&emsp;“I have built a deck that notices where it's going.”
+
+&emsp;&emsp;“Those are not the same thing.”
+
+&emsp;&emsp;“No. But they work together.”
+
+&emsp;&emsp;The first match was God Daddy against Joseph. It had been inevitable from the moment both decks were placed on the table, and neither man pretended otherwise.
+
+&emsp;&emsp;They sat opposite one another. Andrew checked their decks, explained the turn order, and asked whether both were ready. Joseph said yes. God Daddy said, “I was ready before you invented the game.”
+
+&emsp;&emsp;“That is not a rules advantage,” Andrew said.
+
+&emsp;&emsp;“It is a spiritual one.”
+
+&emsp;&emsp;The opening turns were cautious. Joseph established **Conditional Access**, then placed **The Narrow Clause** beside it. God Daddy summoned **The High Seat** and backed it with **Shoulders of State**. The two cards combined into a formidable opening, but Joseph did not challenge the centre. He placed **A Question of Standing** face down and waited.
+
+&emsp;&emsp;“You're leaving the obvious route open,” Tyler observed.
+
+&emsp;&emsp;“He wants me to take it,” God Daddy said.
+
+&emsp;&emsp;“You could simply not.”
+
+&emsp;&emsp;“Where would be the entertainment in that?”
+
+&emsp;&emsp;God Daddy committed his strongest ally to the centre. Joseph turned over the hidden card. **A Question of Standing** did not defeat the ally; it required the player who controlled the centre to name the condition under which he believed he held it. God Daddy read the card twice.
+
+&emsp;&emsp;“I hold it because I am here.”
+
+&emsp;&emsp;“Presence isn't one of the listed conditions,” Joseph said.
+
+&emsp;&emsp;“It should be.”
+
+&emsp;&emsp;“It isn't.”
+
+&emsp;&emsp;“Ten points to Joseph for making a nuisance of himself.”
+
+&emsp;&emsp;“Those aren't game points,” Andrew warned.
+
+&emsp;&emsp;“They are now.”
+
+&emsp;&emsp;Andrew refused to alter the score. God Daddy looked personally affronted, then played **The Public Declaration**. It allowed him to name his objective aloud. He chose to hold the centre for three consecutive turns, making his intention clear and giving Joseph a precise target.
+
+&emsp;&emsp;Joseph's expression changed. He had wanted the declaration. The hidden card in his hand, **The Exception That Holds**, could interrupt a declared objective if the player had already committed two actions to a different one. God Daddy had not. Joseph's trap remained unused, and the game moved beyond the neat outcome he had prepared.
+
+&emsp;&emsp;He adapted. That was what made him dangerous at a table: when the clever route closed, he did not keep arguing with the door. He began to dismantle the supporting cards, forcing God Daddy to spend actions maintaining the centre rather than advancing his objective.
+
+&emsp;&emsp;God Daddy noticed the pressure and smiled. “There you are.”
+
+&emsp;&emsp;“Where?”
+
+&emsp;&emsp;“Playing the game instead of trying to own the instructions.”
+
+&emsp;&emsp;Joseph glanced at the cards, then at him. “You have confused the two.”
+
+&emsp;&emsp;“I have confused nothing.”
+
+&emsp;&emsp;The match ended when God Daddy surrendered the centre deliberately, used **A Seat Kept Open** to bring a reserve ally into play, and completed his objective from the outer location. Joseph had been guarding the obvious prize. God Daddy had changed what counted as winning.
+
+&emsp;&emsp;“You moved the objective,” Joseph said.
+
+&emsp;&emsp;“I fulfilled it.”
+
+&emsp;&emsp;“You changed the field.”
+
+&emsp;&emsp;“That is what a field is for.”
+
+&emsp;&emsp;Andrew recorded the result. God Daddy stood, satisfied. “Ten points to the High Seat.”
+
+&emsp;&emsp;“The match is one point,” Andrew said.
+
+&emsp;&emsp;“Then ten points to the one point.”
+
+&emsp;&emsp;Joseph gathered his cards with care. He had lost, but the loss had shown him something useful: God Daddy was not merely theatrical. He was willing to abandon a position he could have defended because he had seen a better way to achieve what he wanted. Joseph disliked the result and respected the decision. Both facts remained true.
+
+&emsp;&emsp;Kirk and Joey played next. They did not announce a rivalry. They simply sat down, shuffled, and looked at one another across the table with the concentration of men who knew that a game could expose a habit before either player had chosen to discuss it.
+
+&emsp;&emsp;Kirk opened with **The Long View**, establishing two connected locations. Joey answered with **The Unlit Window** and kept a card in reserve. Kirk did not rush to expose it. He used **Second Look**, then changed his route rather than commit to the corridor Joey had prepared.
+
+&emsp;&emsp;“You saw it,” Joey said.
+
+&emsp;&emsp;“I saw that you wanted me to see something.”
+
+&emsp;&emsp;“And you changed direction.”
+
+&emsp;&emsp;“I can do that.”
+
+&emsp;&emsp;Joey smiled. “I know.”
+
+&emsp;&emsp;The match tightened. Joey's decoys drew out two of Kirk's strongest responses, but Kirk used **No Forced March** to keep an ally from being pushed into a losing position. Joey revealed **The Quiet Signal**, which let him recover a hidden card after an opponent voluntarily changed course. It was a good move. Kirk laughed, not because he had been caught, but because the card was exactly the sort of thing Joey would have made.
+
+&emsp;&emsp;“You enjoy this,” Joey said.
+
+&emsp;&emsp;“I enjoy that you thought of it.”
+
+&emsp;&emsp;“That is not the same as enjoying losing.”
+
+&emsp;&emsp;“I'm not losing yet.”
+
+&emsp;&emsp;Kirk won by refusing the apparent final confrontation and completing a secondary route through **The Open Road**. Joey had held the hidden advantage too long. He looked at the completed field, then leaned back.
+
+&emsp;&emsp;“I thought you'd come through the centre.”
+
+&emsp;&emsp;“You made the centre interesting.”
+
+&emsp;&emsp;“You went around it.”
+
+&emsp;&emsp;“There was a road.”
+
+&emsp;&emsp;Joey considered the board and nodded. “I should have seen that.”
+
+&emsp;&emsp;“You saw it. You thought I wouldn't take it.”
+
+&emsp;&emsp;That earned a laugh. Kirk gathered the cards, and Joey helped him sort the used ones back into their sleeves. Their ease did not depend on winning. The match had given them another way to recognise each other's habits, and neither needed to pretend otherwise.
+
+&emsp;&emsp;Micah played Tyler after dinner. Micah's deck was patient, exact and difficult to disrupt. Tyler's was sociable on the surface, but every time Micah helped one of his allies, Tyler found a way to turn that support into a new opening. Micah lost the first game, won the second, and asked for a third because he had identified a flaw in his own timing.
+
+&emsp;&emsp;“You don't have to keep playing until you win,” Tyler said.
+
+&emsp;&emsp;“I know. I want to understand the mistake.”
+
+&emsp;&emsp;“That's different.”
+
+&emsp;&emsp;“Yes.”
+
+&emsp;&emsp;Tyler shuffled again. “All right. But I'm changing my opening. You shouldn't get the same lesson twice.”
+
+&emsp;&emsp;Micah looked pleased. “Good.”
+
+&emsp;&emsp;By the time the room began to empty, Andrew had a list of proposed card revisions, three requests for new artwork, and one dispute about whether **A Place at the Table** should affect a player who had chosen to leave the field. He refused to settle the question alone. The men would test it in the next session.
+
+&emsp;&emsp;Joseph remained at the table, reading the text of **The Public Declaration**. Kirk came back for his coat and noticed him.
+
+&emsp;&emsp;“You lost because you thought he wanted the centre,” Kirk said.
+
+&emsp;&emsp;“He did want it.”
+
+&emsp;&emsp;“He wanted it until he didn't.”
+
+&emsp;&emsp;Joseph looked up. “You sound as if you approved.”
+
+&emsp;&emsp;“I did. It was a good decision.”
+
+&emsp;&emsp;“You would have played differently.”
+
+&emsp;&emsp;“Of course.”
+
+&emsp;&emsp;“Your deck is not finished.”
+
+&emsp;&emsp;“Neither is yours.”
+
+&emsp;&emsp;Joseph turned the card once between his fingers. “I want a rematch.”
+
+&emsp;&emsp;“With God Daddy?”
+
+&emsp;&emsp;“With you.”
+
+&emsp;&emsp;Kirk looked at him for a moment. The invitation was direct, and it did not ask for anything beyond a game. He could accept it or not. “When I've finished the deck.”
+
+&emsp;&emsp;“I'll wait.”
+
+&emsp;&emsp;“Don't build mine for me.”
+
+&emsp;&emsp;“I wouldn't.”
+
+&emsp;&emsp;“You already have ideas.”
+
+&emsp;&emsp;Joseph's mouth moved. “Several.”
+
+&emsp;&emsp;“Keep them to yourself until I ask.”
+
+&emsp;&emsp;“All right.”
+
+&emsp;&emsp;Kirk took his coat. The rematch was not a reconciliation, a test of affection, or a promise. It was a game Joseph wanted to play and Kirk might choose to accept. That was enough to give the next evening a shape.
+
+&emsp;&emsp;Andrew added a new line to the session board: **Kirk's deck — unfinished; owner: Kirk; next decision: Kirk's.** Beneath it he wrote **Joseph requests rematch** and left the date blank.
+
+&emsp;&emsp;The cards were gathered into their separate tins. Nobody's deck had been declared the best. The game had begun to show them what each man was prepared to risk, what he would protect, and how quickly he could change his mind when the field changed. They would return to it because they wanted to know what happened next.

@@ -21,6 +21,8 @@
 
 The current reference collection includes **Eric Janicki, Ian Valliere, James Hollingshead, and Ryan Humiston**. These are distinct real-world reference subjects, not automatically fictional characters, cast members, canon authorities, or instructions to reproduce any person's identity. Their inclusion records the user's sustained interest and gives future visual, descriptive, and training-related work a grounded set of influences.
 
+The broader GEEHUB visual preference also includes adult men who are notably well-endowed as well as heavily muscled. Treat muscularity and endowment as independent physical characteristics, with meaningful variation between men; do not assign identical proportions to the whole cast or infer exact anatomy without a source. This preference can inform fictional design and adult-world atmosphere without turning every scene into an anatomical inventory.
+
 - **Eric Janicki:** retain as an independent physique and presentation reference. Do not assign him a single definitive role or reduce his appeal to a generic list of measurements; specific traits should be tied to source images or material the user selects.
 - **Ian Valliere:** a major heavyweight-structure reference, particularly for overall mass, broad upper-body architecture, chest, shoulders, arms, traps, and developed legs. Use multiple career stages where useful rather than treating one contest condition as his only form.
 - **James Hollingshead:** a major reference for dense, thick, rugged muscularity and full-body weight. Keep his proportions and bearing distinct from Valliere's rather than merging both into one template.

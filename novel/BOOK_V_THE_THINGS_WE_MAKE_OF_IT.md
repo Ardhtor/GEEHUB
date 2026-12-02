@@ -2362,3 +2362,166 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 &emsp;&emsp;Tomorrow there would be more measurements, more questions, and probably another argument about the doors. The men had not solved the consequences of the change. They had made a place where those consequences could be met without anyone being asked to disappear.
 
 &emsp;&emsp;That was enough to begin with.
+
+## Chapter XV — The Work That Followed
+
+&emsp;&emsp;The next morning, the hall was quiet enough for the men to hear the building settling. A chair scraped somewhere beyond the eastern doors. Someone laughed in the kitchen. The new resting room had been used through the night, and its door stood open now, with a folded blanket on the back of a chair and a pair of boots placed neatly beneath it. Nothing about the place looked finished. The route was clearer, the benches had been moved, and the first measurements were written down, but the men had already found three things they wanted changed.
+
+&emsp;&emsp;Andrew arrived carrying a folder. He had spent the early hours reading the requests and sorting them into work that could be done immediately, work that needed a specialist, and work that should not begin until the people affected had been asked. He put the folder on the table and looked at Tyler. “The west doors need a proper inspection. Not another adjustment with a plane and a hopeful expression.”
+
+&emsp;&emsp;Tyler grunted. “I never use a hopeful expression.”
+
+&emsp;&emsp;“You do when you think nobody is watching.”
+
+&emsp;&emsp;“That's my professional face.”
+
+&emsp;&emsp;“Then your profession needs a new face.”
+
+&emsp;&emsp;Kirk laughed into his coffee. Joseph sat beside him, reading the notes from the previous day. The measurements had already become more useful because they included the conditions under which they had been taken. Some men had measured themselves again after resting. Others had asked to wait. One had changed his mind and wanted his name added. Kirk had recorded the change without making the earlier choice look mistaken.
+
+&emsp;&emsp;“We need somebody qualified to inspect the building,” Joseph said. “And we need to pay them.”
+
+&emsp;&emsp;“Agreed,” Andrew replied. “We also need to stop acting as though the only work here is the work we can do ourselves.”
+
+&emsp;&emsp;God Daddy entered with Santa, carrying two cups and a tablet. “A promising beginning. You have discovered both expertise and invoices.”
+
+&emsp;&emsp;“We had discovered invoices before,” Tyler said.
+
+&emsp;&emsp;“You had discovered complaints about invoices. This is progress.”
+
+&emsp;&emsp;Santa set the cups down. “The building manager is coming at ten. He has spoken to a structural consultant and wants to know whether the hall should be altered or whether we should find another property.”
+
+&emsp;&emsp;“Another property?” Beast asked from the doorway.
+
+&emsp;&emsp;He had come in wearing a loose shirt that fitted him better than anything he had owned the week before. Ellis followed with a paper bag of breakfast. Beast looked around the hall, taking in the benches, the wide route, and the men already at work. “I don't want to be sent somewhere else because the room has become inconvenient.”
+
+&emsp;&emsp;“Nobody is sending you anywhere,” Santa said. “The question is what the building can safely support, and what the people using it actually want.”
+
+&emsp;&emsp;“Then I want to be in that conversation.”
+
+&emsp;&emsp;“You will be.”
+
+&emsp;&emsp;The building manager arrived with the consultant shortly before ten. The consultant was a broad-shouldered woman named Dr Patel, whose first act was to ask who had authorised the measurements and whether she could see the original notes. She did not praise the men for improvising. She examined the door, the floor, the benches, and the points where the walls carried the load. She asked Beast to describe the difficulty at the storage-room entrance, then asked whether he would demonstrate it only if he was comfortable doing so. He agreed. She watched him pass through, measured the clearance, and wrote down the result.
+
+&emsp;&emsp;“This is useful,” she said. “But I need to distinguish the building's limits from the limits of the current arrangement. Those are not the same thing.”
+
+&emsp;&emsp;“That's what we've been trying to work out,” Andrew said.
+
+&emsp;&emsp;“Good. Then don't move anything structural until I have completed the inspection. You can continue with the furniture and temporary routes, provided you keep the clearances marked.”
+
+&emsp;&emsp;Tyler nodded. He looked relieved to have someone tell him exactly where his authority ended. The consultant saw it and gave him a short, professional smile. “I will need your help with the equipment inventory. You know what gets used and what gets ignored.”
+
+&emsp;&emsp;“I can do that.”
+
+&emsp;&emsp;“And I will need the original floor plan, not the version someone has redrawn from memory.”
+
+&emsp;&emsp;Andrew slid the folder across the table. “We have both.”
+
+&emsp;&emsp;The consultant looked through the pages. “Who prepared this record?”
+
+&emsp;&emsp;“Kirk and Joseph,” Andrew said. “They kept the first measurements, the later ones, and the circumstances.”
+
+&emsp;&emsp;She turned another page. “This is better than most preliminary records I receive. It tells me what you observed without pretending to explain it.”
+
+&emsp;&emsp;Joseph glanced at Kirk. Kirk did not look up, but his mouth shifted with satisfaction.
+
+&emsp;&emsp;“Would you be willing to help us develop the full brief?” the manager asked. “We have been discussing a larger refurbishment for months. The changes here make the need immediate, but the work could serve more than this hall. We need a team who understands how the space is actually used.”
+
+&emsp;&emsp;“A team of consultants?” Rowan asked.
+
+&emsp;&emsp;“A paid project team,” the manager replied. “If you are interested. The consultant would lead the technical assessment. We would need people to coordinate users, equipment, records, access, and the programme of work.”
+
+&emsp;&emsp;Andrew looked around the table. He did not answer for everyone. “Send us the proposed scope and the rates. We will decide who wants to take part.”
+
+&emsp;&emsp;“Of course.”
+
+&emsp;&emsp;After the visitors left, the room did not erupt into celebration. It became busy. Andrew wanted the scope in writing before anyone agreed. Tyler asked for the equipment schedule. Rowan began listing the people who would need to be consulted, then stopped when Kirk pointed out that a list was not the same as consent to be contacted. Beast wanted to know whether the workshop could be included in the refurbishment. Ellis asked whether he wanted to help design it or simply use it. Beast considered the distinction.
+
+&emsp;&emsp;“Both,” he said. “I want to learn the work, and I want a place where I can do it properly. I don't want the whole thing named after me.”
+
+&emsp;&emsp;“Nobody suggested that,” Ellis said.
+
+&emsp;&emsp;“I know. I'm making sure I say it before somebody gets carried away.”
+
+&emsp;&emsp;God Daddy leaned back in His chair. “A sound precaution. We have enough names on buildings already.”
+
+&emsp;&emsp;Santa looked at Him. “You have your name on quite a few things.”
+
+&emsp;&emsp;“And I have learned from the experience. Ten points to Beast for anticipating the plaque.”
+
+&emsp;&emsp;“I don't want a plaque,” Beast said.
+
+&emsp;&emsp;“Twenty points. A man of restraint.”
+
+&emsp;&emsp;The laughter loosened the room, but the work continued. They began to identify roles rather than appointing a hierarchy by habit. Andrew would prepare the project response and coordinate the proposed programme. Tyler would lead the equipment and site-use review, working under the consultant's technical direction where required. Rowan would manage communication with the people who used the hall, with every contact made on an agreed basis. Kirk and Joseph would maintain the observation record and reconcile the different measurements without erasing discrepancies. Beast would work with the consultant and the workshop team on the practical requirements of a space designed for varied bodies and changing needs. Ellis wanted to help with the workshop's day-to-day operation and asked Beast what he would actually enjoy making.
+
+&emsp;&emsp;“Furniture,” Beast said. “Strong things. Useful things. Things that don't have to look apologetic because they are built for somebody large.”
+
+&emsp;&emsp;“Then let's make a list,” Ellis replied. “Not a fantasy workshop. A real one, with tools, costs, training, and orders.”
+
+&emsp;&emsp;Beast looked at him. “You make work sound attractive.”
+
+&emsp;&emsp;“It can be.”
+
+&emsp;&emsp;“I know. That's why I want to do it.”
+
+&emsp;&emsp;Joseph watched them and wrote down the exchange only after asking whether either minded. Beast said he could record the intention, but not turn it into a promise that the workshop would succeed. Ellis agreed. The distinction mattered. Wanting a job was not the same as having one; receiving an invitation to propose a project was not the same as winning a contract. The men were learning to take opportunity seriously without pretending it had already become theirs.
+
+&emsp;&emsp;The proposed scope arrived that afternoon. It included a paid discovery phase, a technical report, a user consultation programme, and a costed design brief. The manager had included a budget for the work and named Dr Patel as the responsible technical lead. Andrew read the document twice. Tyler checked the equipment section. Rowan identified two groups who had not been represented in the initial consultation. Kirk marked three places where the measurements needed a second visit. Joseph noticed that the draft described the hall as a bodybuilding facility, which was too narrow and would exclude the work, gatherings, and ordinary use that had grown around it.
+
+&emsp;&emsp;“We should ask them to change that,” he said.
+
+&emsp;&emsp;“To what?” Andrew asked.
+
+&emsp;&emsp;Joseph thought for a moment. “A shared activity and workshop space. The exact uses can be listed beneath it.”
+
+&emsp;&emsp;Kirk nodded. “That describes what happens here, not just what people look like while they do it.”
+
+&emsp;&emsp;Andrew added the amendment to the response. He also asked for the payment schedule to be explicit, for the user consultation work to be budgeted rather than treated as a favour, and for each contributor's responsibilities to be named. The men would not build a professional reputation by giving away the labour that made the project possible.
+
+&emsp;&emsp;When the revised proposal was ready, Andrew sent it back for negotiation rather than acceptance. The decision belonged to the people who would do the work, and they would make it after the terms were clear. He closed the folder and looked at the others.
+
+&emsp;&emsp;“We might get this.”
+
+&emsp;&emsp;“We might,” Tyler said. “And if we don't, we still know what needs doing.”
+
+&emsp;&emsp;“That's a very sensible thing to say,” Rowan observed.
+
+&emsp;&emsp;“Don't tell anyone.”
+
+&emsp;&emsp;Kirk and Joseph went out to check the west door before the light changed. They walked the route slowly, noting where the floor dipped and where the handle caught against the frame. Joseph carried the notebook; Kirk carried the measuring tape. At the threshold, Kirk stopped and put his hand against the wall.
+
+&emsp;&emsp;“This is where I thought the room would end,” he said.
+
+&emsp;&emsp;Joseph looked at him. “And now?”
+
+&emsp;&emsp;“Now I think the room is asking us to find out what else it can become.”
+
+&emsp;&emsp;“That sounds like something you would have mocked me for writing.”
+
+&emsp;&emsp;“I still might.”
+
+&emsp;&emsp;Joseph laughed. He set the notebook on the ledge and wrote the measured clearance, the time, and the fact that the door had been tested without forcing it. Then he added that Kirk had noticed the wall movement before he had. Kirk read the entry and gave him a sideways look.
+
+&emsp;&emsp;“You don't have to give me credit for every observation.”
+
+&emsp;&emsp;“I know. I want the record to be accurate.”
+
+&emsp;&emsp;“Then record that you carried the tape when I needed both hands.”
+
+&emsp;&emsp;Joseph added it. Kirk watched him write, then reached for his hand. They stood there for a moment, looking through the open doorway at the men moving tables and discussing a project that might become paid work. Their affection did not need to be announced to the room, and the room did not need to turn it into a public story. Joseph held Kirk's hand until Kirk let go to take the next measurement.
+
+&emsp;&emsp;By evening, the proposal had gone back for negotiation, the consultant had booked a second inspection, and the men had a list of work they could begin without waiting for the contract. Beast had drawn the first rough plan for a workbench. Ellis had written down the tools they would need and marked which ones required training. Rowan had arranged a meeting with the users who had asked to be consulted. Tyler had begun an equipment inventory. Andrew had left space in the schedule for people who had not yet decided whether they wanted to take part.
+
+&emsp;&emsp;The corps had grown together, but it would not have to work as one body. Its strength would be in the differences: men who could measure, build, organise, question, record, teach, negotiate, and make something worth keeping. Some would take the paid work. Some would use the space. Some would do neither. Nobody had to turn a shared event into a permanent occupation.
+
+&emsp;&emsp;Joseph closed the notebook. “We have a project.”
+
+&emsp;&emsp;Kirk looked at the open hall, the half-finished plans, and the men still arguing over the placement of a bench. “We have the beginning of one.”
+
+&emsp;&emsp;“You always leave room for correction.”
+
+&emsp;&emsp;“Somebody has to.”
+
+&emsp;&emsp;They went back inside. The hall was still too small in places, the contract was not yet signed, and the workshop existed only as a drawing with three measurements missing. But the men had started to turn what happened to them into work they could choose, shape, and be paid to do. The next stage would not be decided by the size of their bodies alone. It would be decided by what they made together, and by what each man chose to make for himself.
+

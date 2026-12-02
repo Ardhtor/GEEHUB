@@ -95,7 +95,7 @@ function renderProjectList(){
   const meta=htmlNode('small',{text:(project.status||'status unrecorded')+' · '+(project.territoryIds.length?project.territoryIds.join(', '):'no territory link')},a);
   if(!project.path||project.path==='#'){a.removeAttribute('href');a.setAttribute('aria-disabled','true');}
  }
- $('projectCount').textContent=rows.length+' linked records'+(rows.length>18?' · showing first 18':'');
+ $('projectCount').textContent=rows.length+' project records'+(rows.length>18?' · showing first 18':'');
 }
 function renderConstellation(){
  const select=$('projectTerritory');if(!select)return;

@@ -1242,3 +1242,131 @@ Kirk laughed. “You did.”
 Kirk held the door for him. “And sometimes they need somewhere quiet to look.”
 
 Joey followed him out. The room behind them remained dim, not abandoned, simply waiting for the next person who preferred it that way.
+
+## Chapter IX — The Road the Spirit Took
+
+&emsp;&emsp;Kirk had not expected Santa to ask him to come along. The invitation came at the end of an ordinary evening, after the others had drifted away from the eastern room and Joseph had gone to put the kettle on. Santa stood by the open door with his coat over one arm. God Daddy was beside him, quiet for once, watching Kirk with the patient expression he wore when he already knew a question was forming.
+
+&emsp;&emsp;“We're going out,” Santa said. “Would you like to travel with us?”
+
+&emsp;&emsp;Kirk glanced toward the corridor. “Where?”
+
+&emsp;&emsp;“Somewhere the body can't take you.”
+
+&emsp;&emsp;He looked at God Daddy. “Is this one of your arrangements?”
+
+&emsp;&emsp;“No,” God Daddy said. “It's an invitation. You can refuse it, and nothing will be held against you.”
+
+&emsp;&emsp;Joseph returned with the kettle and found the three of them standing together. He set it down. Kirk explained, as plainly as he could, that Santa and God Daddy were offering to take his spirit on a journey while his body rested. Joseph listened without interrupting. His first response was concern; his second was curiosity; his third was the recognition that Kirk was already considering it seriously.
+
+&emsp;&emsp;“Do you want to go?” Joseph asked.
+
+&emsp;&emsp;“I think I do.”
+
+&emsp;&emsp;“Then go. I'll be here when you come back.”
+
+&emsp;&emsp;Kirk smiled at him. “I know.”
+
+&emsp;&emsp;They made the arrangements without ceremony. Kirk settled into the long chair near the hearth, his body warm beneath a blanket. Santa checked that he was comfortable. God Daddy stood near his head and asked him to name the place he wanted to return to. Kirk named the Cave, the eastern room, and Joseph's hand in his. He did not say it as a spell. He said it because those were the things he wanted to find again.
+
+&emsp;&emsp;The room grew very still. Kirk felt no pain, no tearing, and no sudden departure. His awareness loosened from the weight of his limbs as naturally as a hand opening after holding something for a long time. He looked down and saw himself resting in the chair, his breathing even, his face peaceful. The sight was strange, but not frightening. He could still feel the warmth of the blanket and the steady presence of the hearth, though neither sensation came from the body he was looking at.
+
+&emsp;&emsp;Santa offered him a hand. God Daddy offered the other. Kirk took both.
+
+&emsp;&emsp;They stepped through the doorway, and the corridor opened into a road beneath a wide winter sky. Snow lay in the fields, but the road itself was clear. Far ahead, small lights moved between the trees. The world had the depth of a remembered place and the freshness of somewhere never visited. Kirk could hear the Cave behind him, not as a building but as a cluster of voices and familiar intentions. He knew he could return.
+
+&emsp;&emsp;“Where are we?” he asked.
+
+&emsp;&emsp;“Between the places that know your name,” Santa said.
+
+&emsp;&emsp;“And the places that don't,” God Daddy added. “Those can be useful too.”
+
+&emsp;&emsp;They travelled without needing a vehicle. The road moved beneath them, carrying them through a stand of dark firs and out onto a ridge where the snow shone faintly blue. Kirk saw windows lit in houses below. In one, a man was working late at a desk. In another, two friends were laughing over a meal. In a third, someone stood alone by a window, not unhappy, simply listening to the weather. Each life appeared complete from where Kirk stood, though he knew that every window concealed more than it showed.
+
+&emsp;&emsp;Santa did not explain the visions. He let Kirk look. God Daddy occasionally pointed out a path or a distant landmark, but he did not turn the journey into a lesson. They were companions, not guides demanding obedience.
+
+&emsp;&emsp;At the ridge's end, they reached a broad bridge suspended over a dark river. There was no railing. Kirk stopped before stepping onto it.
+
+&emsp;&emsp;“You can cross at your own pace,” Santa said.
+
+&emsp;&emsp;“And if I don't?”
+
+&emsp;&emsp;“Then we stay here,” God Daddy replied. “The journey is not a test.”
+
+&emsp;&emsp;Kirk looked into the river. It reflected no stars, only fragments of scenes: a room where he had once been afraid to speak; a table where he had stayed after an argument; Joseph laughing with his head tipped back; a younger version of himself waiting for someone else to decide what his life meant. The images did not accuse him. They did not ask to be repaired. They were simply there, part of the distance he had travelled.
+
+&emsp;&emsp;He stepped onto the bridge.
+
+&emsp;&emsp;Santa walked beside him. God Daddy stayed on his other side. Halfway across, the river brightened and the reflections changed. Kirk saw moments that had not happened yet, though they did not settle into predictions. He saw himself working with his hands, standing before a room full of people, travelling to a city he had not visited, and returning to Joseph after a long day. He saw Joseph older, still recognisable, still capable of surprising him. He saw himself laughing with Santa and God Daddy in a place that had no name. The images were possibilities, not promises.
+
+&emsp;&emsp;“Do I have to choose one?” Kirk asked.
+
+&emsp;&emsp;“No,” Santa said. “You have to live them as they arrive.”
+
+&emsp;&emsp;“Some won't arrive.”
+
+&emsp;&emsp;“Some won't,” God Daddy agreed. “That doesn't make the seeing useless.”
+
+&emsp;&emsp;At the far side of the bridge, the road widened into a high open country. There were no walls, gates, or signs announcing what it was. The air carried the smell of pine and cold stone. Kirk felt a freedom that was not the absence of attachment. He could feel Joseph's love without being pulled backward by it. He could feel the Cave without being obliged to return before he was ready. He could feel his own spirit as something larger than the roles other people recognised in him, while remaining entirely himself.
+
+&emsp;&emsp;God Daddy watched him take it in. “You don't become less yourself when you travel beyond the familiar.”
+
+&emsp;&emsp;“I know,” Kirk said. “I think I needed to feel it.”
+
+&emsp;&emsp;Santa smiled. “That's often the point of going.”
+
+&emsp;&emsp;They came to a small house set among the trees. A fire burned inside, though no chimney smoke rose above the roof. Santa opened the door, and the three of them entered. On a table lay a map, but its roads changed when Kirk looked away. There were cups waiting for them. God Daddy poured the tea, Santa found a plate of bread, and Kirk sat between them as if he had been expected.
+
+&emsp;&emsp;They spoke of ordinary things. Santa told him about a journey delayed by weather and a team of reindeer who had developed strong opinions about the route. God Daddy described a meeting where everyone had wanted him to make the difficult decision, then complained when he made it. Kirk told them about the men at the Cave, about the work they were taking on, and about the way the shipping community had begun to notice Joseph's small gestures. Santa laughed at the right moments. God Daddy asked questions that made Kirk reconsider his answers. Neither tried to make the conversation profound.
+
+&emsp;&emsp;After a while Kirk asked, “Do you travel like this together often?”
+
+&emsp;&emsp;Santa looked at God Daddy. “Often enough.”
+
+&emsp;&emsp;“Not always to somewhere,” God Daddy said. “Sometimes the travelling is simply how we keep one another company.”
+
+&emsp;&emsp;Kirk understood then that he had been invited not only to see a hidden country, but to share something of their own companionship. Santa and God Daddy moved together with a familiarity that did not need constant display. They disagreed without threatening the bond between them. They teased without trying to wound. They could be silent in the same room without treating silence as a problem. Their affection had become part of the way they travelled.
+
+&emsp;&emsp;“You wanted me to see this,” Kirk said.
+
+&emsp;&emsp;“We wanted you to come,” Santa replied. “Seeing it was yours to do.”
+
+&emsp;&emsp;When they left the house, the road had changed. It now led toward a pale opening in the distance, and Kirk knew without being told that it was the way home. He was not disappointed. He had seen enough for one journey, and there were people waiting whom he wanted to see. He walked between his companions, asking questions as they went. Santa answered some. God Daddy answered others. A few they left open.
+
+&emsp;&emsp;At the edge of the winter road, Kirk stopped. “Will I remember all of it?”
+
+&emsp;&emsp;“Not as a list,” Santa said.
+
+&emsp;&emsp;“You may remember the shape of it,” God Daddy said. “The parts that matter will find their way into how you live.”
+
+&emsp;&emsp;Kirk looked back at the country they had crossed. He could no longer see the bridge, the house, or the river. The road remained, but it was already becoming a memory.
+
+&emsp;&emsp;Santa embraced him. God Daddy placed a hand against his shoulder. Neither called the journey a gift that Kirk now owed them for. They had travelled together. That was enough.
+
+&emsp;&emsp;Kirk opened his eyes in the eastern room. The fire had settled into a bed of red coals. His body was still in the chair, the blanket still over him, and Joseph was sitting nearby with a book open on his knee. Joseph looked up at once.
+
+&emsp;&emsp;“You're back.”
+
+&emsp;&emsp;“Yes.”
+
+&emsp;&emsp;Joseph put the book aside. He did not ask for a report before Kirk had properly returned to the room. He offered his hand. Kirk took it, feeling the familiar warmth of his fingers and the steadiness of the chair beneath him.
+
+&emsp;&emsp;“How was it?” Joseph asked.
+
+&emsp;&emsp;Kirk considered how to answer. He could have described the bridge, the river, the house, the road beneath the winter sky. He could have repeated the conversations. Instead he leaned toward Joseph and let the quiet of the room settle around them.
+
+&emsp;&emsp;“I travelled with Santa and God Daddy,” he said. “I saw places I couldn't have reached like this. They let me come alongside them. I think they wanted me to know I could go a long way and still choose where I belonged.”
+
+&emsp;&emsp;Joseph's thumb moved once across his knuckles. “And where do you belong?”
+
+&emsp;&emsp;“Here tonight.” Kirk smiled. “Tomorrow, we'll see.”
+
+&emsp;&emsp;Joseph accepted that answer without trying to turn it into a promise. He shifted closer, making room for Kirk to rest against him. The journey had not taken Kirk away from the people he loved. It had given him another road by which to return.
+
+&emsp;&emsp;When Santa and God Daddy came back through the eastern room later, Kirk was awake and sitting beside Joseph. Santa asked whether he would travel with them again. Kirk said he would. God Daddy nodded, satisfied, and awarded him ten points for not pretending to have understood the whole country in a single visit.
+
+&emsp;&emsp;“Only ten?” Kirk asked.
+
+&emsp;&emsp;“You have to leave room for improvement.”
+
+&emsp;&emsp;Santa laughed. Joseph leaned against Kirk's shoulder. The four of them stayed together by the fire, talking about the road, the work waiting for them, and the next journey they might make. Kirk's spirit had travelled beyond the familiar and returned by choice. Nothing in the Cave had been abandoned. Something in him had simply become wider.

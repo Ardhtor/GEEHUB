@@ -155,6 +155,7 @@ function validateSequenceDocuments(index, batch, segmentation, indexFile, batchF
     fail("sequence-composite-source-derivation-invalid", "Batch receipt lacks complete independent source-frame pixel verification");
   }
 
+  // The bridge manifest owns frame-set names; the digest binds the actual sidecar bytes.
   const registered = batch.registeredSidecars?.segmentation;
   if (!registered || typeof registered.frameSetId !== "string" ||
       !registered.frameSetId.trim() ||

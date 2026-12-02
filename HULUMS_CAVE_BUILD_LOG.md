@@ -134,3 +134,23 @@ The Laboratory Serum passage has moved beyond a stage-only timing description. T
 The camera now reads the same growth profile as the body. It makes a gradual orbit and widens by moving back as the largest active regional channel increases, keeping focal length constant. The default preview now covers the full sixty seconds at reduced resolution; an eight-second opening preview would not have shown the main transformation.
 
 After Blender constructs the scene, it measures evaluated world-space bounds for the skin and garment objects at 0, 12, 25, 42, 55 and the final frame, writing `07_MANIFESTS/growth_measurements.json`. This is a geometry-change diagnostic, not a realism score. The project still requires a real Blender render and visual review; no render is claimed by this repository update.
+
+
+## 2026-12-02 — Historical source recovery and generative-era update
+
+### New primary-source recovery
+- Located page 7 of the archived Evolution Forum thread “a little video,” from an archive identified as a direct download of the 2004–2014 forum.
+- Recorded creator-account posts by hulumulu from 9 October through 3 November 2009: *Ultrasize* chapters 1–3, two new blog videos, a short-video announcement, and a stated ten-hour render wait.
+- Recorded a creator-approved derivative use of the “Quickie” animation with explicit credit, an offer of further animation collaboration, and a request to repost the derivative. This is a specific historical permission instance, not a general licence.
+- Added recovered Blogspot URL leads and the archive thread URL to the historical research record. Blogspot destinations and media payloads remain unverified.
+
+### Current production update
+- Inspected the public text of Patreon’s *Multiple Video Update*, covering works 84–86.
+- Added creator statements about an LTX LoRA, MiniMax comparison experiments for *After Glow Growth*, reference-image use to improve motion fluidity, and *Camping Growth*'s explicit relationship to (but distinction from) the older forest video.
+- Captured the About page's 15-year creator-history statement and a dated public counter snapshot; counters differ between crawls and are not treated as a reliable time series.
+
+### Research interpretation
+The archive now has a clearer long arc from the 2009 forum/blog period to the 2026 generative/hybrid sequence. Facial expression and continuity deserve their own annotation track alongside deformation; the old forum already preserves specific audience criticism in this area. Reuse and lineage must be tracked at the level of individual sets, animations, characters, and scenarios rather than inferred from similar titles.
+
+### Verification boundary
+Research notes and catalogue metadata are committed below. The archived Blogspot media, Patreon-locked video payloads, original project files, and the ten-hour render claim have not been independently inspected or reproduced. No new video render is claimed.

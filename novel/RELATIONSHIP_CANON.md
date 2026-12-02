@@ -113,3 +113,11 @@ Joseph makes Kirk uniquely happy. Across every book and related narrative in whi
 This is compatible with Kirk's agency and with the full consequences of Joseph's past actions. Kirk can be uniquely happy with Joseph and still be hurt, angry, unwilling to see him, or unwilling to forgive him. The happiness is not consent, absolution, exclusivity by default, or a claim on Kirk. Joseph cannot invoke it to demand access. Their eventual partnership remains an earned direction, not an inevitability that cancels the difficult history.
 
 Keep this distinction active when revising existing scenes as well as writing new ones: other men may bring Kirk real affection and happiness, but do not flatten the particular quality of his connection with Joseph into a generic romance.
+
+## Ecstasy as a main principle
+
+Ecstasy is a central GEEHUB principle, not a temporary mood or a reward reserved for men who have earned it. The men are allowed to enjoy being alive: their bodies, strength, growth, work, art, friendship, beauty, admiration, attraction, erotic desire, chosen intimacy, humour, food, music, travel, rest, and the company of one another. Pleasure is a creative force in its own right. Let it shape what characters make, what they seek, how they relate, and what they remember.
+
+Do not reduce ecstasy to sex, spectacle, constant excitement, or compulsory positivity. It may be exuberant and public, quiet and private, physical, emotional, aesthetic, intellectual, affectionate, or shared. A man may enjoy being seen and still require privacy; he may desire another man without being entitled to him; he may be content, tired, grieving, uncertain, or alone without having failed the principle. Ecstasy is permission and possibility, never a demand to perform happiness.
+
+Keep individual agency at the centre. Admiration does not confer ownership, popularity does not decide canon, and an invitation does not override consent. The freedom to enjoy must include the freedom to decline, pause, change one's mind, or choose a different form of pleasure. Apply this throughout the main novels, fanfiction, worldbuilding, visual work, and ordinary scenes: the men are not merely enduring life or improving themselves for a later reward; they are making lives they can take active delight in.

@@ -1,4 +1,3 @@
-import '../engine/geehub-core.js';
 const $=id=>document.getElementById(id);
 const NS='http://www.w3.org/2000/svg', W=1000,H=700;
 const svg=$('mapSvg');
@@ -122,6 +121,7 @@ function render(){renderScales();renderLayers();if(state.scale==='WORLD')drawMac
 async function load(){
  try{
   initTheme();
+  await import('../engine/geehub-core.js');
   const [snapshot,detailedResponse]=await Promise.all([
    window.GEEHUB_CORE.loadConstellation(),
    fetch('../geo-cyberspace/detailed-maps.json',{cache:'no-store'}).then(response=>{if(!response.ok)throw new Error('Detailed maps returned '+response.status);return response.json();})

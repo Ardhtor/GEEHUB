@@ -167,3 +167,8 @@ Keep the comedy specific to the people and place. Preserve the books' separate a
 ## Continuation update — 1 December 2026
 
 The active numbered sequence now advances on three distinct fronts. Book II's Golden Lion and the Seven Great Houses reaches Chapter XLII, “The Table Outside the Kitchen”: Paolo and Rinaldo establish a one-week trial of a common meal table for workers and travellers, with the Master authorising the arrangement and Enzo, Luca, the mason, and the watchman shaping its practical details. The table uses existing materials and preserves kitchen accounting; the lower-bank questions remain unresolved. Book III reaches Section LX, “The First Crossing”: the bridge reopens, the consequences of its closure are heard, and the ruler's authority includes correcting what the inspection plan missed. Book IV reaches Chapter XXVIII, “The Squirrel's Application”: the Office hears an absurd request seriously enough to rule on it, while refusing Joseph's attempt to take control. The Golden Lion remains Book II; Kirk Expedition remains separate and unnumbered.
+
+
+## Cross-book relationship current — Joseph and Kirk
+
+Joseph makes Kirk uniquely happy. This is a shared continuity across the books, not a requirement that every manuscript repeat the same declaration or force the men into every plot. Where Joseph and Kirk appear, allow their particular happiness to register in Kirk's own point of view and conduct. Preserve the difference between that happiness and forgiveness: Joseph's past harm remains consequential, Kirk retains full freedom to keep distance, and no remembered joy gives Joseph a right to return. Their eventual partnership must be earned through repeated choices and changed conduct.

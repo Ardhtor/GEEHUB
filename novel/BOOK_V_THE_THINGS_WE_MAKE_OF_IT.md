@@ -2129,3 +2129,236 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 &emsp;&emsp;For now, the hall was full. The old floor plan lay useless on the table. Someone had already begun drawing a larger one.
 
 &emsp;&emsp;Nobody suggested going back.
+
+
+# Chapter XIV — The World Must Make Room
+
+&emsp;&emsp;By the time lunch arrived, the hall had become a place of negotiation. The first problem was the doors. They had been designed for men who knew their own measurements, and now several of those measurements had changed by enough to make an ordinary turn awkward. The second problem was the benches. The third was that everyone had an opinion about the first two, and most of those opinions were delivered while standing in exactly the place someone else needed to pass.
+
+&emsp;&emsp;“You're blocking the route,” Tyler said.
+
+&emsp;&emsp;Rowan looked behind him. “I'm standing beside the route.”
+
+&emsp;&emsp;“You are standing in the route.”
+
+&emsp;&emsp;“It was wider this morning.”
+
+&emsp;&emsp;“So were you, apparently.”
+
+&emsp;&emsp;Rowan glanced down at himself and laughed. He moved, slowly, testing the space with his shoulders before committing to the turn. The joke did not make the difficulty disappear. Tyler came around to the other side and showed him where the bench could be shifted without scraping the floor. Rowan tried it himself, then asked Dev to check the clearance from the doorway. They moved the bench together. It took less than a minute once they stopped arguing about whose fault the doorway was.
+
+&emsp;&emsp;Kirk had made a list on the back of the old schedule. He had divided it into things that needed attention before anyone left the hall, things that could wait, and things that were merely irritating. Joseph stood beside him, reading over his shoulder.
+
+&emsp;&emsp;“You put the floor plan under urgent,” Joseph said.
+
+&emsp;&emsp;“The floor plan is currently a work of fiction.”
+
+&emsp;&emsp;“It was always a work of fiction. It just used to be convincing.”
+
+&emsp;&emsp;Kirk marked the line. “The difference is that we now have evidence.”
+
+&emsp;&emsp;Joseph smiled. “I was hoping you would say that.”
+
+&emsp;&emsp;They did not attempt to measure everyone at once. Each man who wanted a record gave his own measurements, or chose someone he trusted to help take them. The figures were approximate where the equipment or the conditions made precision impossible. Nobody was asked to stand still for a photograph, explain his response, or submit his body for inspection. Peter wanted a full set of measurements. Mark wanted only his height and reach recorded. Dev declined for the moment and asked that the request remain open. Jules said he would decide after lunch. Kirk wrote each answer as given.
+
+&emsp;&emsp;“You have a column for declined,” Joseph observed.
+
+&emsp;&emsp;“I have a column for choice.”
+
+&emsp;&emsp;“That is less accusatory.”
+
+&emsp;&emsp;“It is also more accurate.”
+
+&emsp;&emsp;Joseph took the pencil and added a note beside the heading: *A blank is not a refusal; ask only if the person wants to be asked.* Kirk read it, considered, and nodded. “Keep that.”
+
+&emsp;&emsp;Across the hall, Beast was discovering that his old jacket could no longer be persuaded to close. He held the two sides together, looked down at the gap, and gave a low, incredulous laugh.
+
+&emsp;&emsp;“You could stop trying,” Ellis said.
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;“You are still trying.”
+
+&emsp;&emsp;“I'm saying goodbye.”
+
+&emsp;&emsp;Ellis came closer, his expression openly appreciative. “It was a good jacket.”
+
+&emsp;&emsp;“It had a difficult life.”
+
+&emsp;&emsp;“It did its best.”
+
+&emsp;&emsp;Beast let the jacket fall open. He did not seem distressed by the change, but there was something unexpectedly tender in the way he folded it rather than dropping it on the bench. Ellis noticed and did not make a joke of it.
+
+&emsp;&emsp;“Do you want to keep it?” he asked.
+
+&emsp;&emsp;“Yes. Not because I expect to wear it again. It belonged to the first version of my life here.”
+
+&emsp;&emsp;“Then we'll find somewhere to store it.”
+
+&emsp;&emsp;“I can do that.”
+
+&emsp;&emsp;“I know. I was offering to help.”
+
+&emsp;&emsp;Beast looked at him for a moment, then smiled. “All right. Help me find a box.”
+
+&emsp;&emsp;They carried the jacket to the storage room. Beast had to turn sideways at the narrowest point, and Ellis walked ahead to move a trolley that had been left near the door. Neither treated the small inconvenience as a sign that Beast should have been smaller. They treated it as a reason to move the trolley.
+
+&emsp;&emsp;Joey had been watching the light change across the high windows. He stood where the sun stopped reaching the floor, not hiding from it, but choosing the cooler edge of the room. Kirk joined him after finishing the list.
+
+&emsp;&emsp;“You found the dark corner,” Kirk said.
+
+&emsp;&emsp;“It found me first.”
+
+&emsp;&emsp;“That's not how corners work.”
+
+&emsp;&emsp;“You would say that. You keep bringing things into the light and expecting them to behave.”
+
+&emsp;&emsp;Kirk leaned against the wall. “And you keep noticing what people do when they think nobody can see them.”
+
+&emsp;&emsp;“Sometimes they are simply resting.”
+
+&emsp;&emsp;“Sometimes they are.”
+
+&emsp;&emsp;Joey watched him, then glanced back towards the hall. “You look pleased.”
+
+&emsp;&emsp;“I am. Not because everyone changed. Because everyone gets to decide what the change means to them.”
+
+&emsp;&emsp;“That is a very bright answer.”
+
+&emsp;&emsp;“You can have a darker one.”
+
+&emsp;&emsp;“I don't need one. I like that you can say it plainly.”
+
+&emsp;&emsp;Kirk smiled. Their difference did not need resolving. Kirk was inclined to bring a thing into view and ask what could be done with it. Joey was more likely to stay with what remained uncertain, to notice the part that did not become clearer merely because someone had named it. Each could frustrate the other. Each could also keep the other from mistaking one way of seeing for the whole world.
+
+&emsp;&emsp;“Come and look at the west doors,” Kirk said. “I want your opinion.”
+
+&emsp;&emsp;“You want my opinion or my suspicion?”
+
+&emsp;&emsp;“Both.”
+
+&emsp;&emsp;“Then I should bring a notebook.”
+
+&emsp;&emsp;They crossed the hall together. Joey noticed that one of the doors had begun to drag against the threshold. Kirk had been looking at the frame and had missed the scrape. They tested it once, stopped, and marked the place where the lower edge caught. No one forced it open. The door became a maintenance task, not a challenge for the largest man to overcome.
+
+&emsp;&emsp;Santa arrived with food and a bundle of folded cloth. He had already spoken to the kitchen and arranged for lunch to be brought in stages so the men did not have to crowd the serving table. God Daddy followed with a tablet, looking at the list of requests as though He had personally been insulted by the number of chairs.
+
+&emsp;&emsp;“I have been informed,” He said, “that we require more chairs.”
+
+&emsp;&emsp;“We do,” Andrew replied.
+
+&emsp;&emsp;“I had hoped the chairs would rise to the occasion.”
+
+&emsp;&emsp;“They have been very brave.”
+
+&emsp;&emsp;“Ten points for the chairs. None for the table, which has been obstructive.”
+
+&emsp;&emsp;Santa set down the cloth. “The table has been here longer than most of us.”
+
+&emsp;&emsp;“Then it has had ample time to improve.”
+
+&emsp;&emsp;The men laughed. God Daddy was already assigning the practical work: Andrew would coordinate the room layout with the people using it; Tyler would check the doors and routes; Kirk would keep the measurements and requests; Joseph would help inspect the floor and identify what could be moved safely. Santa would organise clothing and storage, but only after asking the men what they wanted. Nobody was given authority over another man's body or choices. The assignments concerned shared tasks, and each could be declined or changed.
+
+&emsp;&emsp;“And what are You doing?” Joseph asked.
+
+&emsp;&emsp;God Daddy looked at him. “I am making sure you do not mistake a list of jobs for ownership of the people doing them.”
+
+&emsp;&emsp;“I hadn't intended to.”
+
+&emsp;&emsp;“Then you will have no trouble remembering it.”
+
+&emsp;&emsp;Santa touched His arm as he passed. The gesture was small and familiar. God Daddy turned towards him, and the sharpness in His expression softened. “Have you eaten?”
+
+&emsp;&emsp;“Not yet.”
+
+&emsp;&emsp;“Then sit with me.”
+
+&emsp;&emsp;“I still have the clothing list.”
+
+&emsp;&emsp;“It will survive ten minutes.”
+
+&emsp;&emsp;Santa considered the tablet, then set it aside. “Ten minutes.”
+
+&emsp;&emsp;“A generous concession.”
+
+&emsp;&emsp;“Do not spend it arguing.”
+
+&emsp;&emsp;God Daddy laughed and made room for him. Their work could wait because they had decided it could. No announcement was needed.
+
+&emsp;&emsp;By early afternoon, the hall had begun to change. The benches were rearranged into smaller groups. A clear route ran from the entrance to the food table and onward to the side doors. The damaged threshold had been marked for repair. The old floor plan remained on the table, but Andrew had drawn a second version beside it, with the measurements labelled provisional. The men who had not changed could use the room without being made to feel like exceptions; the men who had changed could move without being treated as obstacles.
+
+&emsp;&emsp;Kirk read the measurements back to each man who had asked to be included. Joseph checked the notes against his own record. Where they disagreed, they left both figures visible and marked the discrepancy for another measurement. They did not average away a difference simply to make the page tidy.
+
+&emsp;&emsp;“We should keep the first measurements,” Joseph said.
+
+&emsp;&emsp;“Of course.”
+
+&emsp;&emsp;“And the time they were taken.”
+
+&emsp;&emsp;“Yes.”
+
+&emsp;&emsp;“And whether the man was standing naturally or adjusting his posture.”
+
+&emsp;&emsp;Kirk looked up. “That matters.”
+
+&emsp;&emsp;“It might. We don't know yet.”
+
+&emsp;&emsp;“Then we record it as context, not explanation.”
+
+&emsp;&emsp;Joseph nodded. “You have become difficult to impress.”
+
+&emsp;&emsp;“You have become easier to correct.”
+
+&emsp;&emsp;“I dislike that.”
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;They shared a brief smile. There was no grand reconciliation in it, no new promise. There was work they could do together, and a way of doing it that did not require either man to surrender his judgement.
+
+&emsp;&emsp;Peter came over carrying the revised floor plan. “I think the eastern room could take some of us while the hall is being adjusted.”
+
+&emsp;&emsp;“Some of you?” Andrew asked.
+
+&emsp;&emsp;“Those who want to move there. I don't want to decide for everyone.”
+
+&emsp;&emsp;“Good,” Andrew said. “Let's ask.”
+
+&emsp;&emsp;The question went around the room without pressure. A few men wanted to move. Several preferred to stay where they were. One asked for a quieter space. Another wanted to be near the windows. The plan changed again. The eastern room would be opened as an additional resting area, not as a new headquarters or a place where the changed men would be separated from everyone else. It would be available to anyone who wanted it.
+
+&emsp;&emsp;Beast returned with the storage box under one arm. “I heard there is a room available.”
+
+&emsp;&emsp;“There may be,” Andrew said. “What would you want from it?”
+
+&emsp;&emsp;Beast looked around the hall. “A place where I can sit without worrying about breaking something. Somewhere I can read. A mirror, perhaps. And a door that opens wide enough.”
+
+&emsp;&emsp;“Those are reasonable requests,” Tyler said.
+
+&emsp;&emsp;“I have been told I am becoming reasonable.”
+
+&emsp;&emsp;“Don't let it go too far.”
+
+&emsp;&emsp;Beast laughed. “I wouldn't dream of it.”
+
+&emsp;&emsp;He set the box down carefully. Ellis asked whether he wanted company while he arranged the room. Beast said yes, then added that he wanted to choose where everything went. Ellis agreed without making a performance of being helpful.
+
+&emsp;&emsp;As the men began to leave the hall in small groups, Kirk returned to the old schedule. The time slots were still there, neat and useless. He turned the page over and wrote the day's date. Under it he recorded what had happened, what had been observed, what had been requested, and what remained unknown. He included the men who had changed, the men who had not, and those who had chosen not to be measured. He recorded the door that caught, the bench that moved, the jacket kept in its box, and the eastern room's new purpose. None of these details seemed as large as the transformation. All of them would matter to someone tomorrow.
+
+&emsp;&emsp;Joseph stood beside him. “Are you writing the chapter?”
+
+&emsp;&emsp;“I'm writing what happened.”
+
+&emsp;&emsp;“That isn't quite the same thing.”
+
+&emsp;&emsp;“No. The chapter will decide what belongs together. This page should not decide more than it knows.”
+
+&emsp;&emsp;Joseph looked at the notes. “And the things that don't belong in the chapter?”
+
+&emsp;&emsp;“They still happened.”
+
+&emsp;&emsp;For once, Joseph did not try to improve the answer.
+
+&emsp;&emsp;Outside, the afternoon light had moved beyond the windows. The hall was quieter, though not empty. A few men remained to test the new route. Others had gone to eat or rest. The floor plan lay open beside the record, its measurements provisional and its blank spaces deliberate. The world had made room, not by guessing what every man would need, but by listening closely enough to begin.
+
+&emsp;&emsp;Tomorrow there would be more measurements, more questions, and probably another argument about the doors. The men had not solved the consequences of the change. They had made a place where those consequences could be met without anyone being asked to disappear.
+
+&emsp;&emsp;That was enough to begin with.

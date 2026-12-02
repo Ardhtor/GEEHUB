@@ -8,7 +8,11 @@
 
 This page is designated by the user as a primary curated source for GEEHUB. Its importance comes from the user's selection and accumulated favourites, not from an assumption that every saved work shares one style or subject. The collection should be approached as a source atlas: individual works remain attributed to their artists, while the user's act of collecting them provides evidence about recurring interests, visual questions, and the kinds of images that have helped shape the project.
 
-### Access and verification state
+### Scope
+
+The user explicitly requires the complete Favourites collection: every paginated page and every named favourites folder/collection that is publicly visible. A front-page sample is not sufficient. Record each favourite as an independently attributed work; preserve the curator relationship separately from the artist attribution. The gallery and favourites are separate source streams and must never be merged into one undifferentiated list.
+
+## Access and verification state
 
 The favourites page returned HTTP 403 to the current page viewer on 2026-11-09. The collection contents therefore have not been independently enumerated or visually inspected in this session. No artist names, artwork titles, motifs, or image descriptions are asserted here as facts about the collection. The original URL is preserved for direct access. Search-result images from unrelated pages are not substitutes for the user's curated favourites and must not be imported as though they came from this source.
 

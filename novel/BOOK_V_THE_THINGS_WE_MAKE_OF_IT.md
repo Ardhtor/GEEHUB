@@ -2545,7 +2545,7 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;The floor plan remained open on the table. It was covered in marks now, some precise, some provisional, and some crossed out entirely. The building had not yet changed. The way the men understood their responsibility to one another had. They had begun to make room by asking what room was for, who needed it, and who should decide.
 
-&emspemsp;Joey and Kirk walked the altered hall after the others left. Joey pointed out where the new arrangement made one route easier and another less visible. Kirk disagreed, then stood where Joey stood and saw the blind corner. “You make me look again,” Kirk said. “You do the same for me,” Joey replied. They marked the corner for review, not as a defect already solved but as a question for the next walk-through. Joseph arrived with the tape measure and joined their argument.
+&emsp;&emsp;Joey and Kirk walked the altered hall after the others left. Joey pointed out where the new arrangement made one route easier and another less visible. Kirk disagreed, then stood where Joey stood and saw the blind corner. “You make me look again,” Kirk said. “You do the same for me,” Joey replied. They marked the corner for review, not as a defect already solved but as a question for the next walk-through. Joseph arrived with the tape measure and joined their argument.
 
 ## Chapter XV — The Work That Followed
 

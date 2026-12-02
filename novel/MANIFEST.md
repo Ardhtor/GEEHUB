@@ -170,3 +170,6 @@ These are current manuscript endpoints, not declarations that any book is comple
 - Book V: Chapter II, “The Name on the Page.” Joseph discovers that Andrew wrote the notebook entry about waiting to decide whether he wanted to leave. Andrew chooses to depart on Friday and prepares a handover without surrendering the decision. The men make a simple room board distinguishing requests, work in progress, decisions, and completed work. The board records decisions but does not create their authority; the chair complaint and corridor work remain ordinary unresolved business.
 
 These are current manuscript endpoints, not declarations that Book V is complete.
+
+
+- Book V, *The Things We Make of It*: Chapter III, “The Space He Left.” Andrew follows through on his decision to take time away, without turning his departure into a test or asking the others to preserve the room unchanged. Tyler and Kirk repair the chair through practical disagreement; the men redistribute work without appointing a replacement Andrew or filling every open responsibility. Joseph notices his wish to manage the absence and chooses not to. Andrew's private reflections affirm that missing the others does not invalidate his decision to leave. The chapter advances the book's agency theme through distinct choices, shared work, and an intentionally unfilled space.

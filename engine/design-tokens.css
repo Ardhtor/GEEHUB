@@ -1,0 +1,51 @@
+/* GEEHUB design tokens — semantic, quiet, and themeable. */
+:root{
+  color-scheme:dark;
+  --gh-canvas:#050708;
+  --gh-canvas-raised:#0a1110;
+  --gh-panel:#0d1513;
+  --gh-panel-raised:#121b18;
+  --gh-line:#263633;
+  --gh-line-strong:#40564d;
+  --gh-ink:#dce5e2;
+  --gh-muted:#8c9b97;
+  --gh-dim:#65746e;
+  --gh-accent:#d2bd8a;
+  --gh-presence:#80c9c0;
+  --gh-focus:#e7d39f;
+  --gh-space-1:4px;
+  --gh-space-2:8px;
+  --gh-space-3:12px;
+  --gh-space-4:16px;
+  --gh-space-6:24px;
+  --gh-radius-sm:5px;
+  --gh-radius-md:9px;
+  --gh-radius-lg:14px;
+  --gh-motion-fast:140ms;
+  --gh-motion-base:220ms;
+  --gh-ease:cubic-bezier(.2,.75,.25,1);
+  --gh-shadow:0 12px 28px rgba(0,0,0,.24);
+}
+[data-theme="light"]{
+  color-scheme:light;
+  --gh-canvas:#edf1ee;
+  --gh-canvas-raised:#f8faf8;
+  --gh-panel:#ffffff;
+  --gh-panel-raised:#f3f6f3;
+  --gh-line:#cbd5ce;
+  --gh-line-strong:#9aada0;
+  --gh-ink:#17221c;
+  --gh-muted:#53645a;
+  --gh-dim:#718076;
+  --gh-accent:#80652b;
+  --gh-presence:#236f67;
+  --gh-focus:#795b19;
+  --gh-shadow:0 12px 28px rgba(25,45,33,.10);
+}
+.gh-panel{background:var(--gh-panel);border:1px solid var(--gh-line);border-radius:var(--gh-radius-lg);box-shadow:var(--gh-shadow)}
+.gh-button{font:11px ui-monospace,monospace;color:var(--gh-ink);background:var(--gh-panel-raised);border:1px solid var(--gh-line);border-radius:var(--gh-radius-sm);padding:8px 11px;cursor:pointer;transition:background var(--gh-motion-fast) var(--gh-ease),border-color var(--gh-motion-fast) var(--gh-ease),color var(--gh-motion-fast) var(--gh-ease)}
+.gh-button:hover,.gh-button[aria-pressed="true"]{border-color:var(--gh-line-strong)}
+.gh-button:focus-visible,.gh-panel :focus-visible{outline:2px solid var(--gh-focus);outline-offset:3px}
+.gh-chip{display:inline-flex;align-items:center;gap:6px;padding:4px 7px;border:1px solid var(--gh-line);border-radius:999px;color:var(--gh-muted);font:10px ui-monospace,monospace}
+.gh-presence-dot{width:7px;height:7px;border-radius:50%;background:var(--gh-presence);box-shadow:0 0 0 3px color-mix(in srgb,var(--gh-presence) 14%,transparent)}
+@media(prefers-reduced-motion:reduce){:root{--gh-motion-fast:0ms;--gh-motion-base:0ms;scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}

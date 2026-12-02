@@ -81,7 +81,8 @@
       setStatus("Choose a subject and complete source, encounter, observation, change, and next action.",false);
       return;
     }
-    const createdAt=new Date().toISOString();\n    const preferenceProfile=focusProfile();
+    const createdAt=new Date().toISOString();
+    const preferenceProfile=focusProfile();
     const id="growth-pass-"+Date.now()+"-"+Math.random().toString(36).slice(2,8);
     const record={
       id,
@@ -103,6 +104,7 @@
         disconfirming_test:null
       }]:[],
       change,
+      preference_profile:preferenceProfile,
       dimensions:[{
         name:"primary change",
         change_type:"adjust",
@@ -134,7 +136,8 @@
       "Encounter: "+record.encounter,
       "Observed evidence: "+record.observations[0].observed_text,
       record.hypotheses.length ? "Interpretation (unassessed): "+record.hypotheses[0].statement : "Interpretation: none supplied",
-      "Proposed change: "+record.change,\n      "Form/presence focus: "+record.preference_profile.label+" — "+record.preference_profile.instruction,
+      "Proposed change: "+record.change,
+      "Form/presence focus: "+record.preference_profile.label+" — "+record.preference_profile.instruction,
       "Parent state: "+(record.parent_state_id||"not specified"),
       "Next action: "+record.next_action,
       "Growth-pass record: "+JSON.stringify(record)

@@ -674,3 +674,12 @@ The camera-registration file tests now exercise the same synthetic three-frame e
 The positive case checks that the camera-verification flag survives into every composed-frame receipt and the final sequence receipt, all frames are accounted for, unresolved pixels remain zero, and protected-face pixels are byte-identical to the source. It also verifies that the source PNGs and registered masks remain unchanged. A negative case changes a body mask after camera measurement and plate construction; sequence composition rejects the changed digest before creating its output directory.
 
 The body layers are synthetic opaque fills generated from the fixture masks, and the batch receipt contains explicitly synthetic source-derivation metadata. The fixture does not invoke FFmpeg/FFprobe, the actual batch renderer, a real deformation plan, Dropbox sync, or Resolve. It proves the camera-to-plate-to-sequence file handoffs and their pixel/receipt invariants, not real source extraction, anatomical correctness, visual growth quality, or export readiness. readyForExport and pixelSemanticsVerified remain false.
+
+
+## Real batch output entering sequence composition
+
+A second integration path now uses the output of renderGrowthFrameBatchFiles() rather than synthetic body-layer files. The fixture creates a two-frame lossless FFV1 Matroska source, updates the immutable bridge source checksum, runs extractSourceFrames(), and gives that index to the real batch worker. The batch worker re-runs FFprobe, re-extracts with FFmpeg, pixel-compares both source frames, and writes the actual body-layer PNGs, frame receipts, and batch sequence receipt.
+
+The test then passes that batch receipt and its body-layer directory to composeGrowthFrameSequenceFiles(). It uses a neutral no-body-holes scene plate solely to isolate the real batch-to-compositor handoff. The plate is legacy/in-memory and has no file-backed source-evidence record; the composed sequence therefore keeps cameraRegistrationIndependentlyVerified=false. The existing mesh leaves some registered body-mask pixels uncovered, so the expected result is an accounted-for partial sequence, not an assembly-ready or export-ready sequence.
+
+The sequence compositor now accepts any non-empty segmentation frame-set id recorded by the batch receipt, instead of imposing a derived frame-sequence naming convention that the bridge manifest does not require. It still requires the registered segmentation-sidecar digest to match the actual sidecar bytes.

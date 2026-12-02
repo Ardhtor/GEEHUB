@@ -3706,3 +3706,261 @@ Joseph closed the notebook. “And after that?”
 &emsp;&emsp;Kirk looked at the plan, then at the men returning their tools. “I suppose that's why we keep making things.”
 
 &emsp;&emsp;Rowan rolled the measuring wheel back to the store. The western loop was still the same path. The hedge had not yet been trimmed, the bench had not moved, and the recess had not been tested with a cart. But the men knew more about it than they had that morning, and the next work had names beside them only where those names had been freely given. Rowan considered that a sound day's progress.
+
+
+## Chapter XXII — What the Hands Kept
+
+&emsp;&emsp;The men had finished the route survey, but the day had not finished with them. Rowan stayed in the hall after the others left, turning the western loop plan over and checking the notes against the measurements once more. He told himself he was looking for omissions. In truth, he was reluctant to put the work away. The visitor had described a small, ordinary discomfort without apologising for it, and Rowan had found himself wanting to be the person who could make that discomfort disappear. It was a useful desire, he thought, until he noticed how easily it could become a desire to be needed.
+
+&emsp;&emsp;He set the pencil down. The distinction mattered. He wanted the path to work whether or not the visitor remembered who had helped improve it. He wanted the man to walk it without thinking about the hedge, to sit by the fountain without negotiating for space, to come and go without being watched for signs of difficulty. If the work succeeded, Rowan might become less necessary to him. That should have been the satisfying outcome. It was. It was also, unexpectedly, a little disappointing.
+
+&emsp;&emsp;Rowan closed the notebook and left the plan pinned where the others could see it. He would not turn a private feeling into a design decision. He could admit that he liked being useful without making usefulness the price of being liked.
+
+&emsp;&emsp;Across the courtyard, Beast had gone back to the fountain. He stood with one hand resting on the stone rim, listening to the water. Earlier, he had told the visitor that he wanted a workshop, a path, a chair, and people who did not make ordinary life into a ceremony. All of it was true. He had not said that he wanted someone to notice when he entered a room and be pleased, not impressed, not cautious, simply pleased. He wanted to be wanted before he had done anything to earn it.
+
+&emsp;&emsp;The thought irritated him. He had spent so much time resisting the attention that followed his transformation that he had begun to treat all attention as suspect. But he remembered Ellis looking at him across the dinner table, unembarrassed by his admiration and equally untroubled by Beast's reply. Ellis had not asked him to perform. He had looked, smiled, and made room for an answer. Beast found himself wanting to see that expression again.
+
+&emsp;&emsp;He also wanted to be alone sometimes. He wanted to walk into the workshop, close the door, and spend an hour making something badly before he made it well. He wanted to be touched without becoming a public event, and to decline touch without having to reassure anyone. These wants did not cancel each other. He was beginning to understand that a life could contain both the wish to be approached and the wish to be left alone.
+
+&emsp;&emsp;“You're going to wear a groove in the stone,” Ellis said from behind him.
+
+&emsp;&emsp;Beast turned. “I was listening.”
+
+&emsp;&emsp;“To the fountain?”
+
+&emsp;&emsp;“To myself, mostly.”
+
+&emsp;&emsp;Ellis came to stand beside him, leaving enough room between them that Beast could choose to close it. “How's that going?”
+
+&emsp;&emsp;“Noisy.”
+
+&emsp;&emsp;“I can leave you to it.”
+
+&emsp;&emsp;Beast looked at him. He could have made a joke and let the moment pass. Instead he said, “Stay a minute.”
+
+&emsp;&emsp;Ellis stayed. Their shoulders did not touch. The space between them was not a refusal; it was simply the space they had chosen for now. Beast found that he liked being able to ask for a little company without having to decide what the whole evening meant.
+
+&emsp;&emsp;In the eastern room, the visitor had taken off his shoes and was sitting with his feet on the floor, feeling the weight of his legs settle. The day had made him aware of his body in a way that was different from the measurements Joseph recorded. He had noticed how he moved around a branch, how he chose a place to wait, how his shoulders changed the space between himself and another man. He had liked being asked what he wanted changed. He had liked being listened to. More privately, he had liked the way the men looked at him when he spoke with certainty.
+
+&emsp;&emsp;He did not want to pretend that the attention meant nothing. He enjoyed being large. He enjoyed the breadth of his chest, the weight of his arms, the feeling of taking up space without immediately apologising for it. He liked catching a reflection and recognising a man whose presence could alter the mood of a room. Sometimes he wanted to be admired so plainly that nobody could mistake it for polite encouragement. He had not yet learned how to ask for that. He was not sure he needed to ask tonight.
+
+&emsp;&emsp;He also wanted the men to keep speaking to him about ordinary things. The fountain, the path, the maintenance list. He wanted to be included in the work and desired outside it. He wanted someone to look at his body and still remember what he had said about a bench. The wants sat together, not neatly, but without contradiction.
+
+&emsp;&emsp;When Joseph knocked, the visitor was glad to see him. Joseph carried the measurement folder and a second glass of water.
+
+&emsp;&emsp;“I thought you might want the route notes,” Joseph said. “You can correct anything that doesn't sound like you.”
+
+&emsp;&emsp;“You brought me homework?”
+
+&emsp;&emsp;“I brought you a record. You can ignore it.”
+
+&emsp;&emsp;The visitor accepted the folder. Their fingers touched briefly at the edge. Joseph did not prolong it. That restraint was part of why the visitor trusted him with the notes. “You have written that I was comfortable at the fountain.”
+
+&emsp;&emsp;“You said you were comfortable.”
+
+&emsp;&emsp;“I said I liked sitting there. I was still aware of the space.”
+
+&emsp;&emsp;Joseph took the pencil from the folder. “Then I'll change it.”
+
+&emsp;&emsp;“Don't make it sound worse either.”
+
+&emsp;&emsp;“I won't.”
+
+&emsp;&emsp;The visitor watched him amend the sentence. Joseph's concentration was precise, almost severe, but his hand moved gently over the page. The visitor wondered what it would be like to have that attention directed at him without a notebook between them. The thought arrived without permission. He let it remain a thought.
+
+&emsp;&emsp;“Thank you,” he said.
+
+&emsp;&emsp;Joseph looked up. “For the correction?”
+
+&emsp;&emsp;“For asking me to correct it.”
+
+&emsp;&emsp;Joseph nodded. “It is your account.”
+
+&emsp;&emsp;He did not ask whether the visitor wanted him to stay. He put the pencil down and waited. The visitor noticed the choice, then made his own.
+
+&emsp;&emsp;“You can sit for a bit, if you like.”
+
+&emsp;&emsp;Joseph sat. They spoke about the route, then about the shipping crew, then about nothing in particular. The visitor found that he liked Joseph's company more when there was no immediate task to justify it. Joseph seemed to be discovering the same thing, though he gave no name to it.
+
+&emsp;&emsp;In the workroom, Kirk was sorting the reference photographs into their sleeves. He had expected the task to be simple: check the captions, make sure the dates and sources were visible, return the images to the right sections. Instead, he kept stopping at the photographs of men in relaxed moments between poses. A hand resting on a hip. A man listening to someone outside the frame. A smile that appeared before the camera had been acknowledged. Those images interested him more than the formal displays, though he would have struggled to explain why.
+
+&emsp;&emsp;The body was present in all of them. The difference was what the man seemed to be doing with it. In one photograph he was presenting himself; in another he had forgotten to. Kirk found himself looking for the instant when effort became ease, when a man stopped arranging his appearance and simply occupied it. He wanted that quality in the characters, but he wanted it for himself too: the ability to be seen without preparing for the seeing.
+
+&emsp;&emsp;Joseph had once made him feel that way. So had Joey, differently. The distinction remained important. Joseph's attention carried history, tenderness, and the knowledge of what had been damaged. Joey's attention could open a different angle on the world, light without being shallow. Kirk wanted the freedom to enjoy both kinds of company without making either one a verdict on the other.
+
+&emsp;&emsp;He placed the photograph back in its sleeve and heard a voice from the doorway.
+
+&emsp;&emsp;“You have been staring at that one for a long time,” Andrew said.
+
+&emsp;&emsp;“It's a good photograph.”
+
+&emsp;&emsp;“What makes it good?”
+
+&emsp;&emsp;Kirk considered giving the technical answer. Light, posture, framing. Instead he said, “He looks as if he likes being there.”
+
+&emsp;&emsp;Andrew came closer. “That is harder to photograph than a large chest.”
+
+&emsp;&emsp;“And more useful.”
+
+&emsp;&emsp;“For what?”
+
+&emsp;&emsp;“For knowing what the man wants.”
+
+&emsp;&emsp;Andrew looked at the image. “Can you tell?”
+
+&emsp;&emsp;“Not exactly. That's the point. You can see that he's enjoying himself. You can't claim to know the rest.”
+
+&emsp;&emsp;Andrew nodded. “I think people often want to be recognised without being explained.”
+
+&emsp;&emsp;Kirk looked at him. “That sounds like something you've been thinking about.”
+
+&emsp;&emsp;“I have.”
+
+&emsp;&emsp;Andrew did not elaborate. He had been watching the corps settle into its new arrangements, and he had found himself increasingly protective of the small moments that did not become records. A man choosing a chair. Two men leaning together over a joke. Someone staying after a meeting because he liked the company. Andrew wanted those things to be allowed to matter without being turned into evidence of a larger theory. He wanted the group to become a place where men could be known without being permanently interpreted.
+
+&emsp;&emsp;He also wanted to be one of the men someone looked for when they entered a room. The admission came with a flicker of embarrassment. He was accustomed to being dependable, to noticing what needed doing and doing it. He did not often ask whether anyone had noticed him. He wondered how long he could keep pretending that he did not care.
+
+&emsp;&emsp;“You should choose a photograph for the wall,” Kirk said.
+
+&emsp;&emsp;“I don't think it's my wall.”
+
+&emsp;&emsp;“It belongs to the people who use it.”
+
+&emsp;&emsp;Andrew studied the sleeves. “Then I'll choose one that makes me want to come back into the room.”
+
+&emsp;&emsp;“That's a good criterion.”
+
+&emsp;&emsp;“It is a selfish one.”
+
+&emsp;&emsp;“Those can be good too.”
+
+&emsp;&emsp;In another part of the building, Santa was putting away the cups. He had noticed that the men had begun to linger after their tasks were complete. Some stayed to talk; others found a reason to cross the hall twice. He did not intend to expose them by naming it. There was a kind of longing that became smaller when announced too early. He knew it from his own life: the wish to be invited, the wish to be missed, the quiet hope that someone would ask him to stay when he had already begun to leave.
+
+&emsp;&emsp;God Daddy came in carrying a folded cloth and found Santa drying the last cup.
+
+&emsp;&emsp;“You're still here.”
+
+&emsp;&emsp;“So are You.”
+
+&emsp;&emsp;“I have responsibilities.”
+
+&emsp;&emsp;“And I have cups.”
+
+&emsp;&emsp;God Daddy placed the cloth on the counter. “You could have left those.”
+
+&emsp;&emsp;“I could.”
+
+&emsp;&emsp;“But you didn't.”
+
+&emsp;&emsp;Santa dried the rim of the cup. “I like knowing the kitchen is ready for the next person.”
+
+&emsp;&emsp;“You like knowing someone will come.”
+
+&emsp;&emsp;Santa glanced at Him. “Sometimes.”
+
+&emsp;&emsp;God Daddy leaned against the counter. His expression was quieter than the one He wore when giving instructions. “I like hearing the house after everyone has settled. The doors, the footsteps, the voices getting further away. It tells me they are here, and that they are free to go where they please.”
+
+&emsp;&emsp;“You like being needed.”
+
+&emsp;&emsp;“I like being trusted. Need can become a chain.”
+
+&emsp;&emsp;Santa set the cup down. “And being wanted?”
+
+&emsp;&emsp;God Daddy looked at him for a moment. “That is more difficult to command.”
+
+&emsp;&emsp;“You don't have to command it.”
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;The answer was simple, but Santa heard the effort behind it. God Daddy could fill a room through authority alone. He could make men laugh, obey, argue, or reconsider. None of those things guaranteed the quiet affection He wanted. Santa reached for the folded cloth and straightened it on the counter. He did not offer reassurance. He stayed beside Him.
+
+&emsp;&emsp;“You can leave the cups for me tomorrow,” God Daddy said.
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;“You will probably do them anyway.”
+
+&emsp;&emsp;“Probably.”
+
+&emsp;&emsp;God Daddy smiled. “Ten points for consistency.”
+
+&emsp;&emsp;“I wasn't competing.”
+
+&emsp;&emsp;“That is why you are winning.”
+
+&emsp;&emsp;They finished the kitchen together. Neither made the task into a declaration. When they left, God Daddy held the door while Santa carried the cloths, and their hands met briefly on the handle. It was a small contact, ordinary enough to go unrecorded. Santa felt the warmth of it after they had separated.
+
+&emsp;&emsp;Later, Joey found Kirk in the corridor outside the workroom. He had been looking for him, though he had told himself he was merely passing through. He had a way of noticing where Kirk's attention had gone before Kirk spoke. It could be irritating. It could also feel like being met halfway.
+
+&emsp;&emsp;“You've been hiding among photographs,” Joey said.
+
+&emsp;&emsp;“I've been working.”
+
+&emsp;&emsp;“Those are not mutually exclusive.”
+
+&emsp;&emsp;Kirk closed the folder. “What did you want?”
+
+&emsp;&emsp;“To see you.”
+
+&emsp;&emsp;The directness caught Kirk off guard. Joey did not soften it with a joke. He simply stood there, giving Kirk the opportunity to accept or refuse the truth of it.
+
+&emsp;&emsp;“I'm glad you did,” Kirk said.
+
+&emsp;&emsp;Joey's face changed, not dramatically, but enough. Kirk noticed the pleasure and felt his own answer deepen. He wanted to be looked for. He wanted to be found without having to arrange the encounter. He wanted the lightness Joey brought, and he wanted it to remain light without being mistaken for a promise.
+
+&emsp;&emsp;“Walk with me?” Joey asked.
+
+&emsp;&emsp;“Where?”
+
+&emsp;&emsp;“Somewhere without a folder.”
+
+&emsp;&emsp;Kirk considered the invitation. “All right.”
+
+&emsp;&emsp;They walked toward the courtyard. Joey did not ask about Joseph, and Kirk did not volunteer an explanation. The absence was not avoidance. It was a recognition that the two relationships did not need to be made to answer for each other. Kirk could want this walk because he wanted Joey's company. He could also carry his history with Joseph without making the walk less real.
+
+&emsp;&emsp;At the fountain, Joey stopped beside him. “You look different when you're not checking something.”
+
+&emsp;&emsp;“Do I?”
+
+&emsp;&emsp;“Your face settles.”
+
+&emsp;&emsp;Kirk looked down at the water. “I don't always know what I'm doing with my face.”
+
+&emsp;&emsp;“You don't have to do anything with it.”
+
+&emsp;&emsp;“That's easy for you to say.”
+
+&emsp;&emsp;“No,” Joey said. “It's something I keep having to learn too.”
+
+&emsp;&emsp;Kirk looked at him. Joey's expression was open, but not expectant. Kirk felt the familiar urge to turn the moment into a question about what it meant. He let the question pass. For once, he wanted to experience the company before analysing it.
+
+&emsp;&emsp;They sat on the bench, leaving a comfortable space between them. The fountain ran. A man crossed the far side of the courtyard carrying a box of tools. Somewhere inside, someone laughed. Kirk rested his hands on his thighs and felt his shoulders lower.
+
+&emsp;&emsp;“There,” Joey said quietly.
+
+&emsp;&emsp;“What?”
+
+&emsp;&emsp;“Your face.”
+
+&emsp;&emsp;Kirk smiled. “Don't make a study of me.”
+
+&emsp;&emsp;“I wasn't going to.”
+
+&emsp;&emsp;“Good.”
+
+&emsp;&emsp;“I was going to enjoy you.”
+
+&emsp;&emsp;Kirk turned toward him. The words were warm, unforced, and offered without a demand for return. He let himself enjoy hearing them. That was enough for the moment.
+
+&emsp;&emsp;In the eastern room, Joseph had finished the visitor's corrections and returned the folder to its place. He could still hear the visitor talking softly with someone in the next room. He had wanted to stay longer, and had done so. He had wanted to ask whether the visitor would like another walk tomorrow, and had not asked because the question could wait. He was learning that restraint did not have to mean withholding everything. Sometimes it meant leaving another man room to discover what he wanted.
+
+&emsp;&emsp;He thought of Kirk. The thought came with a familiar ache, but also with an unfamiliar patience. He wanted Kirk's unguarded happiness. He wanted the private jokes, the easy silences, the moment when Kirk forgot to measure the distance between them. He wanted to be the man Kirk turned toward without having to calculate the cost. He knew that wanting did not entitle him to any of it. The knowledge did not make the desire disappear.
+
+&emsp;&emsp;He put the notebook away and went to find Rowan. There was work to do on the route plan, and Joseph could do it without using the work as an excuse to seek Kirk. That distinction was becoming important to him. He wanted to be a man whose company could be chosen freely, not a man whose usefulness made refusal difficult.
+
+&emsp;&emsp;The hall was nearly dark when the men began to leave. Rowan switched off the work lights. Andrew collected the photograph sleeves. Dev checked that the measuring wheel had been returned. Beast and Ellis walked together toward the workshop, still discussing the kind of bench that could be adjusted without looking temporary. Santa and God Daddy went through the kitchen, where the cups were ready for morning. Kirk and Joey took the longer path back from the fountain. Joseph left by the main door and did not look for Kirk.
+
+&emsp;&emsp;None of them had made a declaration. No one had solved the difference between wanting and asking, between being admired and being known, between being needed and being chosen. But their movements had begun to reveal what their conversations had not yet said. They stayed a little longer. They looked for particular faces. They made room beside them. They remembered how someone took his tea, which chair he preferred, which joke made him laugh without guarding himself. They wanted to be wanted, and they were beginning to risk letting that want show.
+
+&emsp;&emsp;The plans on the wall recorded the route that still needed work. The notebooks held measurements and corrections. Nothing there recorded the way Rowan had delayed putting his pencil away, or Beast's request that Ellis stay, or Andrew's wish to be sought, or Santa's quiet satisfaction when God Daddy stood beside him. Those things were not less real because no one had written them down. They were simply still being lived.
+

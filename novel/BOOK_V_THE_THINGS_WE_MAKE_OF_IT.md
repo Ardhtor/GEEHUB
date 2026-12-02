@@ -710,7 +710,86 @@ Beast's smile returned, broader this time. “I thought so.”
 
 He had arrived as a man who had not decided whether to stay. He remained as Beast, with no story waiting to reclaim him and no obligation to become anyone else's idea of a happy ending. The others adored the sight of him. More importantly, they had made room for the man who could look back at them, laugh, and choose to stay.
 
-&emsp;&emsp;Alone later, Beast tested the movement of his jaw and the weight of his hands. He had spent so long anticipating reactions that he could read a silence as quickly as an insult. This silence had been different: surprise, certainly, but also the effort each man made to let him decide what happened next. He remembered Santa saying his name without asking where he came from. He did not need the others to explain him. He wanted them to remain curious enough to let him change.
+&emsp;&emsp;Alone later, Beast tested the movement of his jaw and the weight of his hands.
+
+&emsp;&emsp;The next morning, Beast found Joseph at the worktable, arranging his notes beside the small board. Joseph had made a separate page for the transformation. It contained the time, the visible changes, and a short account of the room's response. Beneath that he had left a blank space.
+
+“What is that for?” Beast asked.
+
+“Your account. If you want one.”
+
+“You've written what you saw.”
+
+“Yes.”
+
+“And what you think it means?”
+
+“No. I have tried not to.”
+
+Beast pulled out a chair. “Show me.”
+
+Joseph handed him the page. Beast read slowly, one claw following the lines. He stopped at the phrase *the transformation brought a new physical form*. He tapped it.
+
+“That makes it sound as if something was delivered to me.”
+
+“What would you say?”
+
+“I changed. I was there for it.” He considered the wording. “Write that I remained aware throughout. I knew what was happening, even when I didn't know what I would look like at the end.”
+
+Joseph crossed out the sentence and wrote the correction.
+
+“And don't write that I accepted the attention,” Beast said. “I allowed it. Some of it pleased me. Some of it embarrassed me. Those aren't the same thing as accepting every look.”
+
+“That's fair.”
+
+“Also, the men were not all looking for the same reason. Tyler was trying to make a joke before anyone else could. Kirk was watching to see whether I was frightened. You wanted to know if I was still myself. Santa recognised me. God Daddy admired me quite openly.” Beast paused. “I liked that he didn't pretend otherwise.”
+
+Joseph added the distinctions, then turned the page so Beast could read them. He had not written that the men understood Beast. He had written what each had done.
+
+“That is better,” Beast said. “I don't want to be made into a unanimous opinion.”
+
+Joseph smiled. “I wouldn't know how to record one.”
+
+“You would try.”
+
+“I might.”
+
+Beast returned the page. “Leave the last part blank.”
+
+“Your account?”
+
+“My decision about what comes next. I haven't made it.”
+
+Joseph nodded and put the pencil down. “Then it stays blank.”
+
+They sat for a moment. Around them the room was waking: a door closing, a kettle beginning to hiss, Tyler calling from the corridor that somebody had moved his measuring tape. Beast listened with an expression Joseph could not quite read.
+
+“I want to know what I can do,” Beast said. “Not what people expect this body to do. I want to find out where I can move comfortably, what I can lift without breaking it, and what I need help learning. I don't want every experiment written up as a discovery for everyone else.”
+
+“We can keep a private working record.”
+
+“Mine to read?”
+
+“Yours to correct.”
+
+“And if I tell you to leave something out?”
+
+“Then it stays out.”
+
+Beast looked at him carefully. “You mean that?”
+
+“Yes.”
+
+“Good. Then you can come with me when I try the field. But you observe. You don't turn it into a test unless I ask.”
+
+Joseph accepted the condition without qualification. “All right.”
+
+Beast stood. The chair scraped softly against the floor. He moved around the table, taking care not to catch his shoulder on its corner. At the doorway he stopped and looked back at the page.
+
+“Keep the blank space,” he said.
+
+Joseph left it untouched. It was not an omission to be solved later. It marked the limit of what had been decided, and Beast had chosen where that limit belonged.
+ He had spent so long anticipating reactions that he could read a silence as quickly as an insult. This silence had been different: surprise, certainly, but also the effort each man made to let him decide what happened next. He remembered Santa saying his name without asking where he came from. He did not need the others to explain him. He wanted them to remain curious enough to let him change.
 
 ## Chapter V — The Shape of a Welcome
 

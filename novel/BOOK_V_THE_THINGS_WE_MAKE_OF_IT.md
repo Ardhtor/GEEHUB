@@ -706,3 +706,180 @@ Joseph smiled. “I'll put that down.”
 Beast's smile returned, broader this time. “I thought so.”
 
 He had arrived as a man who had not decided whether to stay. He remained as Beast, with no story waiting to reclaim him and no obligation to become anyone else's idea of a happy ending. The others adored the sight of him. More importantly, they had made room for the man who could look back at them, laugh, and choose to stay.
+
+
+## Chapter V — The Shape of a Welcome
+
+Beast discovered that the courtyard was too small for the first thing he wanted to try.
+
+He had gone out after breakfast with Tyler and Kirk, intending to find out how quickly he could move in his new body. The answer had been immediate and inconvenient. His stride covered more ground than he expected; his shoulders caught the edge of the archway; and when he turned too quickly, his tail struck a wooden planter hard enough to send it skidding across the paving.
+
+Tyler retrieved it.
+
+“That's one planter,” he said.
+
+“I noticed.”
+
+“Anything else you want to demolish?”
+
+Beast looked at the arch. “Not deliberately.”
+
+Kirk examined the planter. “The wood's split. We can repair it.”
+
+“I'll pay for it.”
+
+“You can help repair it.”
+
+Beast frowned. “I don't want special treatment.”
+
+“Neither do we,” Tyler said. “We want you to stop walking through things.”
+
+The answer was so ordinary that Beast laughed. He crouched beside them, careful of his horns and the width of his shoulders, and held the planter steady while Kirk examined the split. His claws made the small work awkward. He tried twice, became frustrated, and nearly pulled the damaged slat away.
+
+“Wait,” Kirk said. “You're using too much force.”
+
+“I know how to hold something.”
+
+“You know how to hold something that weighs more than this.”
+
+Beast stared at him, then eased his grip. Kirk showed him where to place his fingers. The repair took longer than it would have with an ordinary pair of hands. Beast did not mind. He liked the concentration it required, the discovery that strength was not the same thing as control.
+
+By the time they finished, two more men had come into the courtyard. They stopped when they saw him. Their faces opened with the same frank delight he had begun to recognise. One admired the mane; another wanted to know whether the horns made doorways difficult. A third, less tactful, let his gaze travel over Beast's imposing figure and made no effort to conceal his appreciation.
+
+Beast raised an eyebrow.
+
+“You could ask,” he said.
+
+The man laughed. “Would you answer?”
+
+“Depends what you ask.”
+
+The others laughed with them. Beast felt the old instinct to retreat, to make himself smaller or turn the attention into a challenge. He did neither. He stood where he was and allowed himself to be admired. Their affection was not conditional on his performing for them. They liked his size, his face, his awkwardness, his dry remarks, and the fact that he could be formidable one moment and careful with a broken planter the next.
+
+Joseph arrived with his notebook.
+
+“May I write about this?”
+
+Beast glanced at the page. “What would you write?”
+
+“That you helped repair the planter.”
+
+“That's all?”
+
+“That is what happened.”
+
+Beast considered him. “Then yes.”
+
+Joseph wrote the sentence and showed it to him. Beast read it, nodded, and handed the notebook back.
+
+“You could also write that I broke it.”
+
+“I will.”
+
+“And that Tyler was annoying.”
+
+“I'll need to establish whether that's relevant.”
+
+“It is always relevant,” Tyler said.
+
+They were still arguing when Santa and God Daddy came through the courtyard. Santa was carrying a small bundle of garden ties. God Daddy had a folded plan tucked beneath one arm.
+
+“You've been busy,” Santa said.
+
+“Your courtyard is too small,” Beast replied.
+
+God Daddy looked at the displaced planter, then at the arch. “The courtyard is the size it is. We can find you somewhere better suited to moving around.”
+
+“I don't want the place rebuilt around me.”
+
+“Then we won't rebuild it around you. We'll find a space that already works.”
+
+Santa crouched beside the planter. “This one can go back by the wall. It gets more light there.”
+
+Kirk nodded. “That was where I thought it should be.”
+
+“Then you were right before it was broken.”
+
+“An unusual experience,” Tyler said.
+
+Santa looked up at Beast. “How are you finding the body?”
+
+“Large.”
+
+“That's one word for it.”
+
+“Loud, too. Everything I touch seems to know I've touched it.”
+
+God Daddy unfolded the plan. “That will take practice. You don't have to master it today.”
+
+Beast looked at Him. “You say that as if you know.”
+
+“I know what it is to have more strength than a room can comfortably accommodate.”
+
+Santa gave Him a sideways look. “You also know what it is to forget that other people have to fit through the door after you.”
+
+God Daddy glanced down at Himself. “I have never forgotten.”
+
+“You did yesterday.”
+
+“I was carrying the table.”
+
+“You were carrying the table through the doorway sideways.”
+
+“It fitted.”
+
+“Eventually.”
+
+Beast watched them. The exchange was affectionate without being staged. Santa could contradict God Daddy in front of everyone; God Daddy could laugh and accept the correction. Neither needed to win. Their closeness was visible in the ease with which they disagreed and in the way they returned to one another without keeping score.
+
+“Do you ever get used to it?” Beast asked.
+
+Santa looked at God Daddy. “To him?”
+
+“To being loved like that.”
+
+God Daddy answered before Santa could. “You don't get used to it by treating it as ordinary. You keep noticing.”
+
+Santa's expression softened. “And you keep choosing.”
+
+“I do.”
+
+Beast looked down at the repaired planter. He understood something about the welcome he had been given. The men were not asking him to become easier to accommodate, nor were they promising to make every place fit him. They were willing to work out what could be changed, what could be accepted, and what he would have to learn. It was not worship. It was company.
+
+“I want to try the outer grounds tomorrow,” he said. “Somewhere I can run without hitting a building.”
+
+Tyler nodded. “There's a field beyond the south path.”
+
+“I'll show you the route,” Kirk said.
+
+“And I'll bring the measuring tape,” Joseph added.
+
+Beast looked at him. “Why?”
+
+“To find out how far you can go.”
+
+“You could just watch.”
+
+“I could. But then we'd only have my estimate.”
+
+Beast laughed. “Bring the tape.”
+
+Santa handed him one of the garden ties. “For the planter. You helped break it; you can help keep it together.”
+
+Beast took it carefully between his claws. “I thought you were going to tell me I was magnificent.”
+
+“You already know that,” Santa said. “This is a different job.”
+
+God Daddy smiled. “Ten points to Santa.”
+
+“Stop giving me points,” Santa said.
+
+“I'll consider it.”
+
+“You won't.”
+
+“No.”
+
+Beast laughed with them. He had arrived expecting to be either feared or admired from a distance. Instead, he was being invited into the ordinary work of a place: repairing what he had damaged, learning how to move, finding a field large enough for his stride, and discovering which men he wanted beside him when he ran.
+
+He did not have to become less Beast to belong. He only had to learn the shape of his own strength, and let the others learn it with him.

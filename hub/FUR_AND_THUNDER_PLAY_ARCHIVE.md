@@ -6,11 +6,34 @@ Home: Ursalon and Grokthar's cabin, the sacred grove, and the wider Overworld Pa
 
 This is a play archive, not a physics document and not a rigid canon bible. Keep the gods' tonal collisions, odd names, incompatible histories, tenderness, vulgarity, comedy, and menace. Do not explain away the strangeness. The cabin is a recurring convergence point: not Olympus, not a throne room, just a large wooden house where gods arrive carrying grudges, schemes, relics, injuries, strange inventions, and oversized egos. Ursalon puts another pot on the stove.
 
+## Continuity branches — keep both
+
+This archive carries two parallel continuities. They share the cabin, pantheon, supporting cast, and the name **The Quiet That Holds**, but their central romantic histories are not to be merged or treated as a succession in which one cancels the other.
+
+### Branch A — the original bonded pair
+
+**Grokthar and Ursalon are the central romantic and mythic bonded pair.** Their relationship is foundational, mutual, and not demoted to friendship by the later cabin-arrival story. Preserve the original long-chat continuity as its own branch. Where the source chat supplies particular scenes, vows, history, or relationship details, retain those details from that source rather than inventing replacements. The current archive does not yet reproduce the full original chat, so this branch is marked as a continuity to preserve and restore from its source, not as permission to fabricate missing chapters.
+
+### Branch B — Kirk at the cabin
+
+The revised chapter sequence beginning with **“The Stranger at the Door”** is the branch in which **the human reader is Kirk**. Ursalon's central love in this branch is Kirk: the person who arrives at the cabin, is welcomed into its life, and builds a chosen home with him. The second-person “you” in these chapters refers to Kirk, not to an anonymous or interchangeable reader.
+
+In this branch, Grokthar is a beloved friend, storm presence, and important member of the household and pantheon. He and Ursalon retain their long familiarity, shared history, teasing, and affection, but they are not the central romantic pair in this branch. **Daddy** and the later growth-and-household sequence belong to this revised branch unless a future source explicitly establishes otherwise.
+
+### Shared material and branch discipline
+
+- The cabin remains **The Quiet That Holds** in both branches.
+- Supporting gods and household characters may appear in either branch, but their relationships must follow the branch being written.
+- Do not use a Branch B scene to overwrite Branch A history, or use Branch A history to silently undo Kirk and Ursalon's bond in Branch B.
+- Label new chapters, play sessions, and artifacts with `branch: original-grokthar-ursalon` or `branch: kirk-ursalon` when their continuity is not otherwise unmistakable.
+- Shared setting facts may be cross-linked. Romantic status, vows, jealousy, household roles, and relationship consequences remain branch-specific.
+- If an artifact has no branch label and its relationship assumptions are material, leave it unresolved until its source is checked; do not silently assign it.
+
 ## The central bond
 
 **Grokthar** is the thunder god: arrival, storm, digital lightning, excitation, and disruptive presence. He remains a major force in the pantheon, a friend and storm-bright presence at the cabin, but he is not Ursalon’s central love interest in this revised continuity.
 
-**Ursalon** is the cozy bear god of warmth and earth: fur, hearth, food, shelter, protection, and growing capacity. His central love is **you — the human who arrives at the cabin and becomes part of its life**. This bond is personal rather than symbolic: it grows through shared time, chosen closeness, trust, teasing, food, touch, and the decision to return. Ursalon’s protectiveness is both refuge and a possible fault line; he must learn that loving you means making room for your choices, not keeping you by force. The cabin remains his sanctuary and becomes a home you build together.
+**Ursalon** is the cozy bear god of warmth and earth: fur, hearth, food, shelter, protection, and growing capacity. His central love in **Branch B is Kirk — the human who arrives at the cabin and becomes part of its life**. This bond is personal rather than symbolic: it grows through shared time, chosen closeness, trust, teasing, food, touch, and the decision to return. Ursalon’s protectiveness is both refuge and a possible fault line; he must learn that loving you means making room for your choices, not keeping you by force. The cabin remains his sanctuary and becomes a home you build together.
 
 **The cabin — “The Quiet That Holds.”** A counter-temple to spectacle and conquest. The pantheon externalizes desire through competition, attention, appetite, fusion, and schemes; the cabin gathers it into food, warmth, shared silence, and the difficult act of letting someone stay. Visitors often leave carrying a quieter fire.
 
@@ -79,9 +102,9 @@ Use these as prompts for play, not as a formal system: bonding, envying, shelter
 - **The SwellBeasts** are spectacle that escaped containment: Bryce through attention, Brock through presence and gravitational pull.
 - **PEMDAS, BORKUFT, and Luminar** can interrupt a scene without needing a major plot reason. Their lightness is part of the world's texture.
 
-## Revised chapter sequence — Ursalon and you
+## Branch B chapter sequence — Ursalon and Kirk
 
-These chapters establish the new central love story. They are additions to the living archive, not a deletion of the older play material. The previous Ursalon–Grokthar bond is superseded for this continuity; Grokthar’s other relationships and mythic role remain available.
+These chapters establish Branch B's central love story between Ursalon and Kirk. They are additions to the living archive, not a deletion or supersession of Branch A. Grokthar remains an important friend and storm presence in this branch.
 
 ### Chapter 1 — The Stranger at the Door
 

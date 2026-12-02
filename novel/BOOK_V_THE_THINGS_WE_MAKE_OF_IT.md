@@ -2978,3 +2978,106 @@ Joseph closed the notebook. “And after that?”
 
 &emsp;&emsp;Beast gave a deep laugh. “That's the spirit.”
 
+## Chapter XX — The Weight of a Helping Hand
+
+&emsp;&emsp;The courtyard was not empty. You had been so occupied with the sensation of being outside that you had missed the activity at the far end: Rowan and two of the shipping men were examining a broad stone planter that had shifted out of line beside the western path. A handcart stood nearby, its wheels braced. Someone had laid out timber blocks and a pair of lifting straps.
+
+&emsp;&emsp;“They've been at that for twenty minutes,” Beast said. “The planter has decided it belongs where it is.”
+
+&emsp;&emsp;Rowan looked over. “It weighs more than the estimate. We can move it, but not by pulling harder. The paving is uneven.”
+
+&emsp;&emsp;You approached, taking care with the turn. Your shoulders cleared the low branches of the climbing rose by less than you expected. You were learning that the grounds had been laid out for men of ordinary proportions, and that the difference was not abstract. It lived in the width of a path, the height of a branch, the distance between a bench and a wall.
+
+&emsp;&emsp;“Could I help?” you asked.
+
+&emsp;&emsp;Rowan looked at the planter, then at you. “Possibly. But we're not going to find out by having you pick it up.”
+
+&emsp;&emsp;“I wasn't planning to.”
+
+&emsp;&emsp;“Good. Tyler would have a fit if we turned a paving problem into a strength demonstration.”
+
+&emsp;&emsp;“Tyler has a fit when people use the wrong wrench,” Beast said.
+
+&emsp;&emsp;“And he's usually right,” Rowan replied.
+
+&emsp;&emsp;One of the shipping men, Dev, crouched beside the planter and showed you where the base had caught against a raised edge. The plan was to ease one side up, slide a pair of rollers beneath it, then guide the weight onto a temporary track. No single person would carry the load. The straps were there to control its movement, not to make a spectacle of whoever held them.
+
+&emsp;&emsp;You listened, then asked where they wanted you. Dev pointed to the far end of the track. “There. Keep the strap taut. You're guiding, not lifting. If it starts to turn, call it. Don't try to correct it alone.”
+
+&emsp;&emsp;You took your position. The strap sat across your palm, thick and rough. You could feel the planter's weight through it before anyone had begun to move. Around you, the others checked the blocks and rollers. Rowan gave the signal.
+
+&emsp;&emsp;The stone rose a fraction. You felt the tension travel through the strap, not as an invitation to pull but as information. You adjusted your stance, set your feet farther apart, and let your arms take only the load they had been assigned. The planter moved. A roller turned beneath it with a low scrape.
+
+&emsp;&emsp;“Hold,” Dev called.
+
+&emsp;&emsp;Everyone stopped. The front edge had drifted toward the paving seam. You could see it from your end, a small angle that had been hidden from the others.
+
+&emsp;&emsp;“Left side is coming around,” you said. “Not much. Maybe an inch.”
+
+&emsp;&emsp;Rowan checked the line. “He's right. Reset the rear block.”
+
+&emsp;&emsp;The correction took less than a minute. When they started again, the planter travelled cleanly along the track and settled into its new position without a jolt. Nobody cheered. Dev inspected the paving, Rowan checked the alignment, and one of the others retrieved the blocks. The work was finished because they had done it properly.
+
+&emsp;&emsp;Then Rowan turned to you. “That was useful.”
+
+&emsp;&emsp;“I mostly stood here.”
+
+&emsp;&emsp;“You noticed the angle. That's the job.”
+
+&emsp;&emsp;You looked at the planter, now sitting squarely beside the path. Its leaves trembled in the breeze. The task had been modest, but you felt a satisfaction that had little to do with your size. Your body had not been displayed or tested. It had been included in a piece of work, and you had contributed something the others needed.
+
+&emsp;&emsp;“I liked that,” you said.
+
+&emsp;&emsp;“Then there'll be more of it,” Dev replied. “The grounds have a list.”
+
+&emsp;&emsp;God Daddy had been watching from the courtyard steps. “A list is not a summons,” He said. “He may help when he wishes.”
+
+&emsp;&emsp;“I know,” you said. “I want to.”
+
+&emsp;&emsp;Santa came down the steps with a tray of water. “Then drink first. Every great undertaking begins with somebody remembering the water.”
+
+&emsp;&emsp;“And ends with somebody putting the tools away,” Rowan said.
+
+&emsp;&emsp;“A less celebrated but equally necessary miracle,” God Daddy replied.
+
+&emsp;&emsp;You took a glass. Your hands looked enormous around it, and the ordinary act of drinking made you newly aware of the scale you had acquired. You could feel the weight of your arms when you lowered them, the breadth of your chest as you breathed, the solid contact of your feet with the paving. Yet the work had made those sensations practical. You were not simply a large man standing in a courtyard. You were a man who had seen a problem, listened to a plan, and helped solve it.
+
+&emsp;&emsp;Beast stood beside you, studying the planter. “You didn't rush.”
+
+&emsp;&emsp;“I didn't want to ruin their work.”
+
+&emsp;&emsp;“That is a better use of strength than proving you have it.”
+
+&emsp;&emsp;You glanced at him. “You sound as if you learned that the hard way.”
+
+&emsp;&emsp;“I have learned most things the hard way.”
+
+&emsp;&emsp;“Some things you learn twice,” God Daddy said.
+
+&emsp;&emsp;Beast gave Him a look. “I was enjoying the conversation.”
+
+&emsp;&emsp;“And I was improving it.”
+
+&emsp;&emsp;The men laughed. You found yourself laughing with them, the sound rising easily through your chest. Nothing changed in your body this time. There was no warmth, no sudden expansion, no new measurement for Joseph to record. The absence of another transformation did not feel like a denial. The afternoon had given you something else.
+
+&emsp;&emsp;Rowan handed you a folded plan of the grounds. Several routes were marked in pencil, along with places where the paths narrowed or the paving needed attention. “If you're interested, walk the western loop with us tomorrow. We want to know where the current layout becomes awkward at your scale. Not just whether you can get through. Whether you can move comfortably, turn, stop, and use the spaces without having to think about every step.”
+
+&emsp;&emsp;You studied the plan. It was an invitation to help shape the place, not a request to adapt yourself silently to it. “I'll come.”
+
+&emsp;&emsp;“We'll bring the measuring wheel,” Rowan said.
+
+&emsp;&emsp;“And the water,” Santa added.
+
+&emsp;&emsp;God Daddy nodded. “The foundations of civilisation are becoming repetitive.”
+
+&emsp;&emsp;“Repetition is how you know the foundations are sound,” Santa said.
+
+&emsp;&emsp;You folded the plan and held it carefully between your fingers. Tomorrow, you would walk the western loop. Tonight, you could stay here, enjoy the air, and let the courtyard become familiar at your new scale. The grounds would change where they needed to. You would learn them without having to hurry.
+
+&emsp;&emsp;Beast gestured toward the path. “Come on. I'll show you the old fountain. It makes a dreadful noise, but it has character.”
+
+&emsp;&emsp;“Does it need moving too?”
+
+&emsp;&emsp;“Don't encourage him,” Rowan called.
+
+&emsp;&emsp;You followed Beast toward the fountain, smiling. For the first time since the changes began, the next thing waiting for you was not another change in your body. It was a place you had not yet seen, and the chance to become part of its life.

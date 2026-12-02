@@ -515,3 +515,194 @@ He paused, then wrote one more line.
 He closed the book. The eastern room was untidy. The board had a blank space. Andrew was somewhere else, eating his roll or walking through a town where nobody knew him.
 
 For once, Joseph let the distance remain a distance. It did not need to be repaired.
+
+
+## Chapter IV — The Man Who Became Beast
+
+Joseph first noticed him because he was standing very still.
+
+The man had come into the eastern room without announcing himself. He was broad through the shoulders, dressed simply, and watching the others with an expression that suggested he was deciding whether their conversation deserved his attention. There was something familiar about his face, though Joseph could not place it.
+
+Kirk looked up from the frame. “You found us.”
+
+“I was told this was where people went when they wanted to make something.”
+
+“That's one reason,” Tyler said. “The other is that the chairs are unreliable.”
+
+The stranger glanced at the chair. “I see.”
+
+“Don't encourage it,” Kirk said.
+
+The man smiled. It was a reserved smile, almost reluctant, but it changed his whole face. Joseph saw then what had seemed familiar: not a particular face from a remembered story, but the outline of a character whose expression had always held more feeling than he knew how to show.
+
+“I'm Beast,” he said.
+
+Nobody asked him to explain the name. He did not offer an origin, a curse, or a history that would make the name easier to file away. He said it as a fact about himself.
+
+“Beast,” Joseph repeated.
+
+“Yes.”
+
+“Are you staying?”
+
+“I haven't decided.”
+
+“Fair enough,” Andrew said. “You don't have to decide at the door.”
+
+Beast looked at him with a flicker of gratitude. He took the offered chair, tested it, and raised his eyebrows when it held.
+
+“Kirk repaired it,” Tyler said. “I supervised.”
+
+“You complained,” Kirk corrected.
+
+“I supervised the complaint.”
+
+Beast laughed. It was a deep sound, unexpectedly warm. For a little while he was simply another man at the table, listening, asking questions, making the occasional dry observation. His reserve did not disappear, but the room did not demand that it should.
+
+Then the change began.
+
+It was not theatrical. Beast stopped speaking and put one hand against the table. His shoulders tightened. A tremor passed through him, followed by a breath he seemed to have been holding for years. His clothes shifted with the changing shape beneath them. His frame broadened; his hands altered; his face lengthened into the unmistakable, formidable features of the Beast.
+
+The room went quiet.
+
+Joseph rose, not to intervene but to give him space. “Are you all right?”
+
+Beast looked down at himself. His breathing was uneven. He flexed his hands, testing their strength, and then looked at the others as if braced for a response he had learned to expect.
+
+Tyler was the first to speak.
+
+“Well,” he said. “That explains the name.”
+
+Kirk gave him a look. “You could try being normal for ten seconds.”
+
+“I am being normal. I'm adapting.”
+
+Beast's expression shifted. He seemed uncertain whether they were laughing at him.
+
+Joseph stepped closer. “It's still you.”
+
+“I know.”
+
+“Do you?”
+
+Beast considered the question. “I think I do.”
+
+Santa appeared in the doorway beside God Daddy. He took in the scene, then looked directly at Beast—not past him, not through him, and certainly not at him as though he were a problem awaiting a solution.
+
+“There you are,” Santa said.
+
+Beast's ears lifted slightly. “You know me?”
+
+“I know who you are now. That's enough to begin.”
+
+God Daddy's gaze travelled over the transformed figure, taking in the scale, the mane, the great hands, and the unmistakable presence. His smile was open.
+
+“Magnificent,” he said.
+
+Beast looked away, embarrassed. “You don't have to say that.”
+
+“I don't have to say anything. I choose my words.”
+
+Santa came to stand beside him. “And he's choosing rather carefully, for once.”
+
+“Ten points to Santa,” God Daddy said.
+
+“I'm not keeping score.”
+
+“I am.”
+
+The men were looking at Beast with growing delight. They admired the sheer scale of him, the dramatic transformation, the powerful silhouette, and the startlingly confident physical presence he was beginning to inhabit. Their attention was especially obvious when they discovered that the transformation had brought with it an astonishingly magnificent endowment. Nobody managed to pretend not to notice.
+
+Beast caught the exchange of looks. His face coloured beneath the fur.
+
+“Are you all going to stare?”
+
+“Yes,” Tyler said.
+
+“Tyler,” Kirk warned.
+
+“What? He asked.”
+
+Joseph was laughing now. “We're admiring you. There's a difference.”
+
+Beast looked from one face to another. He had expected fear, perhaps fascination, perhaps the familiar discomfort of being treated as though his body were the only thing anyone could see. Instead the admiration came with conversation, teasing, and room for him to answer back. They were delighted by the spectacle, but they were more delighted that he was there to enjoy it with them.
+
+He straightened. The movement was small, but it changed the way he occupied the room.
+
+“I suppose,” he said, “if you're going to stare, you might as well be honest about it.”
+
+“That's the spirit,” Santa said.
+
+God Daddy came to stand at Santa's side. Their shoulders touched. “He gets to decide what this means.”
+
+“Of course,” Santa replied. “He always did.”
+
+Beast heard them. “I don't want to be somebody's lesson.”
+
+“Then don't be,” God Daddy said. “You are not here to demonstrate anything.”
+
+“And I'm not here to be put back,” Beast added.
+
+“No one said you were.”
+
+“I've had enough of other people deciding what I ought to become.”
+
+Santa's expression softened. “Then this is a good place to start. Nobody here owns your ending.”
+
+Beast looked at him for a long moment. “You understand that?”
+
+“I do.”
+
+God Daddy's hand found Santa's. It was an unremarkable gesture, familiar to them both. Beast noticed the ease of it: affection without possession, closeness without a claim. He looked back at his own hands, then at the men around the table.
+
+“What happens now?” he asked.
+
+“Now?” Joseph said. “You can sit with us. You can leave. You can come back tomorrow. You can tell us what you want to do.”
+
+“And if I don't know?”
+
+“Then you don't know yet.”
+
+Beast lowered himself into the repaired chair. It held him.
+
+Tyler nodded, satisfied. “Good chair.”
+
+“Good repair,” Beast said.
+
+Kirk inclined his head. “Thank you.”
+
+The room resumed around him. Someone brought another cup. Andrew asked whether Beast wanted to see the courtyard. Joseph made a note of the transformation, then stopped and asked whether Beast minded being written about.
+
+“Not if you write what happened,” Beast said. “Don't invent what it means.”
+
+Joseph wrote that down.
+
+Later, when the others had gone to supper, Beast remained by the window. He watched the courtyard darken and listened to the Cave settling into its evening sounds. He was still getting used to the weight of his body, the reach of his arms, the altered movement of his face. He was also getting used to the fact that nobody had asked him to reverse it.
+
+He touched the glass with one claw and watched the reflection move.
+
+The Beast looking back at him was not a punishment waiting to be undone. He was not a prince waiting for the correct person to recognise him. He was not a character being returned to a plot that had already decided what love must accomplish.
+
+He was himself.
+
+When Joseph passed the doorway, Beast turned.
+
+“Are you writing?”
+
+“Only what I saw.”
+
+“Then write this too.”
+
+Joseph waited.
+
+“I think I want to stay.”
+
+Joseph smiled. “I'll put that down.”
+
+“And tomorrow,” Beast added, “I want to find out what this body can do.”
+
+“That's a better plan than deciding tonight.”
+
+Beast's smile returned, broader this time. “I thought so.”
+
+He had arrived as a man who had not decided whether to stay. He remained as Beast, with no story waiting to reclaim him and no obligation to become anyone else's idea of a happy ending. The others adored the sight of him. More importantly, they had made room for the man who could look back at them, laugh, and choose to stay.

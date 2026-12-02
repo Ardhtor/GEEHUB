@@ -113,7 +113,9 @@ class InscriptionTests(unittest.TestCase):
         inscription.inscribe_event(observed, "unit-test")
         state = json.loads(self.current_world.read_text(encoding="utf-8"))
         self.assertEqual(state["focus"]["target"], "veyrthalis")
-        self.assertEqual(state["current_location"]["id"], "colossal-escalation")
+        world_state = json.loads((inscription.ROOT / "hub" / "world-state.json").read_text(encoding="utf-8"))
+        expected_location = world_state.get("activeEncounter", {}).get("regionId")
+        self.assertEqual(state["current_location"]["id"], expected_location)
         self.assertEqual(state["current_location"]["source"], "hub/world-state.json")
 
         arrived = self.event()

@@ -18,7 +18,9 @@ This archive carries two parallel continuities. They share the cabin, pantheon, 
 
 The revised chapter sequence beginning with **“The Stranger at the Door”** is the branch in which **the human reader is Kirk**. Ursalon's central love in this branch is Kirk: the person who arrives at the cabin, is welcomed into its life, and builds a chosen home with him. The second-person “you” in these chapters refers to Kirk, not to an anonymous or interchangeable reader.
 
-In this branch, Grokthar is a beloved friend, storm presence, and important member of the household and pantheon. He and Ursalon retain their long familiarity, shared history, teasing, and affection, but they are not the central romantic pair in this branch. **Daddy** and the later growth-and-household sequence belong to this revised branch unless a future source explicitly establishes otherwise.
+**Kirk is the reader's lived point of entry into this branch, not simply Ursalon's love interest.** The mythology should unfold through Kirk's presence, attention, choices, discoveries, and relationships. The pantheon is not merely explained to him from a distance: it gathers around him, responds to him, and is changed by his arrival. Preserve Kirk's agency; he is not a passive audience surrogate whose only function is to receive affection or observe divine events.
+
+In this branch, Grokthar is a beloved friend, storm presence, and important member of the household and pantheon. His history, affection, familiarity, and independent importance must remain intact; changing the central romantic bond does not erase or diminish him. He and Ursalon retain their long familiarity, shared history, teasing, and affection, but they are not the central romantic pair in this branch. **Daddy** and the later growth-and-household sequence belong to this revised branch unless a future source explicitly establishes otherwise.
 
 ### Shared material and branch discipline
 

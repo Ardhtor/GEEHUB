@@ -4665,3 +4665,297 @@ Joseph closed the notebook. “And after that?”
 &emsp;&emsp;The next morning, the shipping crew would have the keys to the north store. Ellis would own the equipment register. Sandta would lead the route walk. The west passage would remain constrained until the loaded-trolley trial was complete. Micah would decide what part of the register he wanted to help with. Kirk would decide when to see him. The road in the music had not given him an answer to every question. It had made the questions easier to carry.
 
 &emsp;&emsp;And somewhere beyond the room, the men were already beginning the next day's work.
+
+
+# Chapter XXV — After the Last Card
+
+&emsp;&emsp;Andrew put a second sheet beside the rules. It was headed **AFTER THE MATCH**. Underneath he had written: *The result is final. The person is not.*
+
+&emsp;&emsp;Tyler read it over his shoulder. “That sounds like something you put up after somebody threw a chair.”
+
+&emsp;&emsp;“Nobody threw a chair.”
+
+&emsp;&emsp;“Yet.”
+
+&emsp;&emsp;“I want us to decide what kind of game we're making before somebody discovers what losing feels like in front of an audience.”
+
+&emsp;&emsp;“Everybody already knows what losing feels like,” Kirk said. “The question is what they do with it.”
+
+&emsp;&emsp;They did not make a rule that everyone had to smile, congratulate the winner, or pretend the match had been enjoyable. A man could be disappointed. He could be angry at his own play, irritated by a lucky draw, embarrassed by a mistake, or convinced that a ruling had gone against him. He could ask for a moment before speaking. He could decline a rematch. He could leave the table and come back later. What he could not do was turn the result into permission to insult, threaten, corner or punish the other player.
+
+&emsp;&emsp;“And the winner?” Micah asked.
+
+&emsp;&emsp;“The winner doesn't get to demand a performance,” Andrew said. “No forced handshake, no speech, no public confession that the better man won.”
+
+&emsp;&emsp;God Daddy considered this. “Can the winner gloat?”
+
+&emsp;&emsp;“Within reason.”
+
+&emsp;&emsp;“A tragic restriction.”
+
+&emsp;&emsp;“You may gloat about the match,” Kirk said. “You may not use it to settle something outside the match.”
+
+&emsp;&emsp;God Daddy pointed at him. “That is a very good distinction. Ten points.”
+
+&emsp;&emsp;“Not game points,” Andrew said.
+
+&emsp;&emsp;“I know what points are.”
+
+&emsp;&emsp;Joseph arrived and read the sheet. He disliked rules that appeared to anticipate misconduct. He disliked them more when he could see why they were needed. A duel gave a man a small, public defeat, cleanly recorded, with another person sitting opposite him. It was an unusually concentrated way to discover how much of his self-respect depended on being right.
+
+&emsp;&emsp;“You have made the aftermath more complicated than the game,” he said.
+
+&emsp;&emsp;“The game is cards,” Andrew replied. “People are complicated.”
+
+&emsp;&emsp;Joseph's first match was against Tyler. He controlled the early turns with **The Narrow Clause** and **Conditional Access**, but Tyler's Good Company deck kept producing small advantages from cards Joseph had dismissed as harmless. By the final turn, Joseph had a route to victory if he spent his last response. He hesitated, expecting Tyler to reveal a counter. Tyler had none. Joseph's caution cost him the match.
+
+&emsp;&emsp;“You had it,” Kirk said.
+
+&emsp;&emsp;Joseph looked at the final field. “Yes.”
+
+&emsp;&emsp;Tyler did not reach for the score sheet. “It was a good game.”
+
+&emsp;&emsp;“Don't.”
+
+&emsp;&emsp;Tyler stopped. “All right.”
+
+&emsp;&emsp;Joseph stacked his cards too precisely. He had not been cheated, outmatched by some extraordinary combination, or undone by a rule he could challenge. He had made a decision from incomplete information, and the decision had been wrong. He could explain it. He could identify the moment. He could already imagine three ways to avoid it next time. None of that changed the result.
+
+&emsp;&emsp;“I should have committed,” he said at last.
+
+&emsp;&emsp;“Yes,” Tyler said.
+
+&emsp;&emsp;Joseph looked at him. Tyler did not soften the answer or turn it into a joke. That helped more than reassurance would have. Joseph gathered his deck and stood.
+
+&emsp;&emsp;“I want another game. Later.”
+
+&emsp;&emsp;“Then later.”
+
+&emsp;&emsp;Joseph left without congratulating Tyler. Tyler let him go. He had won the match; he did not need to win the departure as well.
+
+&emsp;&emsp;Micah lost to Andrew because he spent too long preserving his best support card. He knew the mistake before the final turn ended. His face tightened, and for a moment he seemed about to apologise for making the match less interesting.
+
+&emsp;&emsp;“Don't apologise,” Andrew said. “You didn't do anything to me.”
+
+&emsp;&emsp;“I wasted the opening.”
+
+&emsp;&emsp;“You made a choice. It didn't work.”
+
+&emsp;&emsp;Micah looked down at the cards. “I wanted to keep the option available. I didn't want to spend it and discover I needed it later.”
+
+&emsp;&emsp;“So you lost the present to protect a future that never arrived.”
+
+&emsp;&emsp;Micah gave a short laugh. “That sounds familiar.”
+
+&emsp;&emsp;He liked being reliable. Losing had touched the part of him that wanted to be the person who could always be counted on. He did not want Kirk to see him as less capable. Then he recognised the old reflex and disliked it. Kirk had never asked him to win a card game to earn his place beside him.
+
+&emsp;&emsp;“I want to look at the replay,” Micah said. “I want to understand the timing.”
+
+&emsp;&emsp;“I'll go through it with you,” Andrew said, “if you want company.”
+
+&emsp;&emsp;“I do.”
+
+&emsp;&emsp;God Daddy defeated Joey and immediately began explaining how the final turn proved that the High Seat was the strongest deck in the room.
+
+&emsp;&emsp;“It proves you won this match,” Joey said.
+
+&emsp;&emsp;“A distinction without practical consequence.”
+
+&emsp;&emsp;“There are several decks you haven't played.”
+
+&emsp;&emsp;“I am prepared to defeat them too.”
+
+&emsp;&emsp;Joey had not sulked, and he had not pretended the loss was enjoyable. He had already begun to think about the next version of his deck. God Daddy recognised the invitation as a challenge, not a request for comfort.
+
+&emsp;&emsp;“I shall look forward to it,” he said. “But don't mistake my generosity in granting you a rematch for uncertainty about the result.”
+
+&emsp;&emsp;“I won't.”
+
+&emsp;&emsp;Kirk and Joseph played that evening. Kirk had completed his deck without asking for help. The match was close. Joseph found the weak point in the outer route and pressed it. Kirk nearly recovered, then drew a card that did not help. He looked at it for a long moment before setting it down.
+
+&emsp;&emsp;“That's it,” he said.
+
+&emsp;&emsp;Joseph checked the field. “Yes.”
+
+&emsp;&emsp;Kirk leaned back. He felt the loss first as irritation, then as embarrassment at having misjudged the timing. He had wanted to beat Joseph. He had wanted to do it cleanly, without giving Joseph the satisfaction of finding a hole in his construction. The match had not obliged him.
+
+&emsp;&emsp;Joseph did not smile. He did not offer a hand or tell Kirk that he had nearly won. He waited, giving Kirk room to decide what happened next.
+
+&emsp;&emsp;“You saw the outer route before I did,” Kirk said.
+
+&emsp;&emsp;“I did.”
+
+&emsp;&emsp;“Good play.”
+
+&emsp;&emsp;Joseph nodded. “Thank you.”
+
+&emsp;&emsp;Kirk gathered his cards. He was not suddenly pleased. He was not obliged to be. But he could acknowledge a good move without surrendering his disappointment, and Joseph could accept the acknowledgement without treating it as a declaration about anything else between them.
+
+&emsp;&emsp;“I want another match,” Kirk said. “Not tonight.”
+
+&emsp;&emsp;“Whenever you choose.”
+
+&emsp;&emsp;They put the cards away separately. There was a result, a good game, and a future contest that Kirk had chosen to want.
+
+&emsp;&emsp;Andrew revised the sheet: *A player may be disappointed without being unsporting. A winner may be pleased without demanding submission. A rematch is an invitation, never an obligation. Do not console a man by telling him the loss did not matter. Ask what it mattered to him.*
+
+
+# Chapter XXVI — The House Always Knows
+
+&emsp;&emsp;The first computer opponent was called House. Andrew had made it to test the rules when nobody else was available, and had given it three difficulty settings: Courteous, Competitive, and Unfair. The last was meant as a joke. God Daddy selected it before Andrew could explain.
+
+&emsp;&emsp;“You have chosen the mode that cheats,” Andrew said.
+
+&emsp;&emsp;“I have chosen the mode that tells the truth about computers.”
+
+&emsp;&emsp;House opened with a perfect sequence. It drew exactly the card it needed, placed it at the only useful moment, and interrupted God Daddy's strongest move before the effect had been fully declared.
+
+&emsp;&emsp;God Daddy stared at the screen. “It knew.”
+
+&emsp;&emsp;“It calculates likely outcomes.”
+
+&emsp;&emsp;“It knew what I had.”
+
+&emsp;&emsp;“It may have access to the test hand.”
+
+&emsp;&emsp;“Then it is a cheat.”
+
+&emsp;&emsp;Andrew looked at the setting. The joke label had hidden a genuine problem: Unfair gave the computer access to the player's concealed hand and to the order of the draw pile. It was not merely a stronger opponent. It was playing with information a human player could not possess.
+
+&emsp;&emsp;“That's not a difficulty level,” Kirk said. “That's a different game.”
+
+&emsp;&emsp;Andrew closed the match. “You're right.”
+
+&emsp;&emsp;Joseph leaned over the configuration. “It also appears to have used a response before the response window opened.”
+
+&emsp;&emsp;“It predicted the action.”
+
+&emsp;&emsp;“Then the interface must show whether it is predicting or acting. It cannot quietly do both.”
+
+&emsp;&emsp;They began listing what a computer opponent could legitimately do. It could calculate combinations quickly, remember every public card, evaluate probabilities, and choose the strongest legal move. At higher levels it could plan several turns ahead, bluff within the rules, or deliberately choose an unusual line. It could not inspect hidden cards, alter the shuffle, draw from a private future, change its resources, rewrite a ruling, or take an action outside the same timing windows available to a person.
+
+&emsp;&emsp;“And if we want a boss that cheats?” Joey asked.
+
+&emsp;&emsp;“Then the story tells the player that the boss cheats,” Kirk said. “The rules make it visible. You don't call it fair competition.”
+
+&emsp;&emsp;God Daddy approved. “A villain may cheat. A referee may not.”
+
+&emsp;&emsp;Andrew renamed the setting **Saboteur Scenario**. It would be a special challenge with disclosed advantages, not an ordinary ranked match. House's standard competitive mode would use the same legal information and action rules as a human player. Its difficulty would come from strategy, not secret privileges.
+
+&emsp;&emsp;That decision did not end the argument. It moved it from the computer to the men.
+
+&emsp;&emsp;Tyler accused Joseph of stacking his deck. Joseph denied it, and the denial came so quickly that Tyler became more certain. During the next match, Tyler watched Joseph's hands rather than the field. Joseph noticed and played badly for two turns because he was more interested in being watched than in winning.
+
+&emsp;&emsp;“You're doing it now,” Tyler said.
+
+&emsp;&emsp;“Doing what?”
+
+&emsp;&emsp;“Making me look paranoid.”
+
+&emsp;&emsp;“You are watching my hands.”
+
+&emsp;&emsp;“Because I think you're stacking.”
+
+&emsp;&emsp;Joseph set his deck down. “Then stop the match and ask for a check. Don't keep playing while you build a case in your head.”
+
+&emsp;&emsp;Andrew paused the game. They checked the sleeves, counted the cards, and shuffled both decks under the same procedure. Nothing was wrong. Tyler had seen Joseph square the deck twice in the same way and mistaken a habit for a method. He disliked being wrong in front of everyone, and Joseph disliked being suspected. Neither man was required to pretend the moment had been pleasant.
+
+&emsp;&emsp;“I was wrong,” Tyler said.
+
+&emsp;&emsp;“You were suspicious,” Joseph replied. “The check was fair.”
+
+&emsp;&emsp;“You could have said that before you made me feel like an idiot.”
+
+&emsp;&emsp;“I didn't make you feel anything. But I could have been less sharp.”
+
+&emsp;&emsp;Andrew recorded the interruption as a procedural check, not a cheating incident. He wanted the record to distinguish an allegation, a review, and a confirmed breach. If those became the same thing, nobody would trust the process.
+
+&emsp;&emsp;The confirmed breach came two nights later. A player had marked three sleeves with tiny differences in the corners. The cards were not obvious at a glance, but the marks allowed the player to identify two powerful responses and one rare location while the deck was face down. Andrew found the pattern during a sleeve inspection. The player admitted it after seeing the comparison laid out.
+
+&emsp;&emsp;The room went quiet. The man had not merely bent a rule in a close match. He had prepared the deck so that his opponent could not know the contest was unequal.
+
+&emsp;&emsp;“Why?” Micah asked.
+
+&emsp;&emsp;“I wanted to win.”
+
+&emsp;&emsp;“You could have asked for another game.”
+
+&emsp;&emsp;“I wanted to win this one.”
+
+&emsp;&emsp;Nobody rushed to forgive him. The match was voided. The deck was removed from play until every sleeve had been replaced and checked. The player lost the result and was suspended from organised matches for a period agreed in the rules. He could still sit with the group, help test cards, and play open-handed practice games if his opponent wanted. He could not insist that trust return on the same schedule as his eligibility.
+
+&emsp;&emsp;“You have made this bigger than a card game,” he said.
+
+&emsp;&emsp;“You made it bigger when you arranged for the other person not to have a fair chance,” Kirk replied. “The cards are small. The choice wasn't.”
+
+&emsp;&emsp;Joseph wanted a stricter penalty. Tyler wanted the player excluded permanently. Micah argued that a path back should exist, but not without the man acknowledging what he had done. Andrew wrote down all three positions. The group had not reached agreement, and he would not pretend they had.
+
+&emsp;&emsp;Then they found the other kind of cheating: the kind that lived in the software rather than in a player's hands. The draw service had a reproducible fault. When a match was interrupted at a particular point, the game could restore the previous hand but advance the deck cursor. A player who knew the sequence could force a favourable redraw by disconnecting and reconnecting. The interface called it a network recovery. In practice, it let someone fish for a better hand.
+
+&emsp;&emsp;Andrew disabled ranked play. He kept the incident record and a copy of the match log, then asked the group to reproduce the fault in a test room. They did it three times. Each time, the same sequence appeared. The bug was real. That did not establish who had used it deliberately.
+
+&emsp;&emsp;“So the computer cheated,” God Daddy said.
+
+&emsp;&emsp;“The software behaved incorrectly,” Andrew said. “A player who knowingly exploits it is still responsible for choosing to exploit it.”
+
+&emsp;&emsp;“And if he didn't know?”
+
+&emsp;&emsp;“Then we correct the result if the evidence supports it, explain the fault, and don't accuse him of intent we can't prove.”
+
+&emsp;&emsp;Kirk watched the replay. The match in question had been won by a player who disconnected twice. It looked suspicious. The logs showed the interruptions, but not what the player understood about the bug. They could void the result because the match had not been fair. They could not honestly call the player a cheat.
+
+&emsp;&emsp;That distinction irritated almost everyone. It was also necessary.
+
+&emsp;&emsp;Joey proposed a public match record: deck lists fixed before play, a visible shuffle commitment, turn-by-turn actions, declared targets, timing windows, and a replay that could be reviewed after a dispute. Hidden hands would remain hidden during play, but the audit could verify that the shuffle and draw sequence had not been altered. No one would be able to inspect private information merely because they were curious. The review would reveal only what was needed to establish whether the game had followed its rules.
+
+&emsp;&emsp;“And if somebody cheats well enough that we never catch him?” Tyler asked.
+
+&emsp;&emsp;“Then we may not know,” Joey said. “A system can make cheating harder to hide. It cannot make people incapable of it.”
+
+&emsp;&emsp;Joseph read the proposal. “We should also record the version of the rules and the computer opponent. Otherwise a later update could change what a move meant.”
+
+&emsp;&emsp;Andrew added it. The match record would include the rules version, deck registration, shuffle proof, action log, interruptions, and any automated opponent's declared difficulty and information permissions. A computer could be difficult. It could be theatrical. It could even be openly dishonest in a scenario designed around that premise. It could not secretly receive privileges and still claim to be an impartial opponent.
+
+&emsp;&emsp;The following week, Tyler challenged Joseph again. He asked for a deck check before the match. Joseph handed over the cards without comment, then watched while Tyler inspected them.
+
+&emsp;&emsp;“I don't think you've marked them,” Tyler said.
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;“I still wanted to check.”
+
+&emsp;&emsp;“Then check.”
+
+&emsp;&emsp;Tyler finished and returned the deck. “All right. Let's play.”
+
+&emsp;&emsp;Joseph won the first game. Tyler won the second. In the third, Joseph had a chance to exploit an ambiguous interaction in the rules. It was not clearly forbidden, but it had never been tested. He stopped with his hand above the card.
+
+&emsp;&emsp;“This is either legal or a loophole,” he said. “I could use it now and argue afterwards.”
+
+&emsp;&emsp;“Would you?” Tyler asked.
+
+&emsp;&emsp;Joseph considered the board. He wanted the win. He also wanted to know whether he had won by understanding the game or by taking advantage of a sentence nobody had thought through.
+
+&emsp;&emsp;“No. We pause and ask.”
+
+&emsp;&emsp;God Daddy groaned. “A duel interrupted by a committee. The true horror.”
+
+&emsp;&emsp;“You may award yourself ten points for patience,” Andrew said.
+
+&emsp;&emsp;They suspended the match, documented the interaction, and tested it in an open rules session. Joseph's interpretation was legal under the written wording, but the effect was stronger than the designers intended. They amended the wording for future games and agreed that the current match would continue under the original text. Joseph could have taken the advantage. He had chosen to expose it first.
+
+&emsp;&emsp;Tyler looked at him across the table. “You could have kept quiet.”
+
+&emsp;&emsp;“Yes.”
+
+&emsp;&emsp;“You wanted to win.”
+
+&emsp;&emsp;“I still do.”
+
+&emsp;&emsp;“Then why tell us?”
+
+&emsp;&emsp;Joseph placed the card back in his hand. “Because I want to beat you at the game we're actually playing.”
+
+&emsp;&emsp;Tyler sat down again. “All right. Beat me, then.”
+
+&emsp;&emsp;The match resumed. Neither man made it easy for the other. That was the point.

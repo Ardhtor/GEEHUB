@@ -2604,3 +2604,226 @@ The Master entered the measurements before supper. The stone had been reset and 
 Luca read the entry once. It did not mention the boat, or the shouting, or the story that had been told about him. It recorded the thing he had actually contributed.
 
 He found that he preferred it that way.
+
+
+## Chapter XLII — The Table Outside the Kitchen
+
+Paolo had been told not to come back into the kitchen until he could distinguish a peeled onion from a crushed one. He considered this an unnecessarily narrow definition of competence. He had carried the basket, fetched the water, chopped what he had been asked to chop, and remained cheerful through several remarks about the state of his knife work. If the cook wanted a perfect onion, he could have grown one himself.
+
+The cook, whose name Paolo had finally learned was Rinaldo, was not impressed by this argument.
+
+“You have cut one onion into six different sizes,” Rinaldo said.
+
+“Variety.”
+
+“Some pieces are nearly whole.”
+
+“Generosity.”
+
+“And one is on the floor.”
+
+“An offering.”
+
+Rinaldo looked at him. Paolo grinned. The cook tried not to, failed for half a second, and turned back to the pot.
+
+That half-second was more encouraging than any of the compliments Paolo had been fishing for.
+
+Outside, the courtyard was filling with men. The Italian workers had finished their morning tasks and were waiting for the mason to confirm the next day's arrangements. Enzo had gone to review the lower-bank notes with the Master. Matteo was explaining something with both hands to a pair of stablemen. Luca had found the watchman again, and the two of them were looking at a harness strap that had begun to split near its buckle.
+
+Paolo watched them through the kitchen door. Everybody had found something to do. He wanted to be useful without being assigned another onion.
+
+“What happens to the food after the workers leave?” he asked.
+
+Rinaldo scraped the side of the pot. “Which workers?”
+
+“The men who come down from the quarry, the boatmen, the people carrying stone. They eat here?”
+
+“When there is enough. Otherwise they take what they brought.”
+
+“And when there isn't?”
+
+“They manage.”
+
+Paolo leaned against the doorframe. “That is a poor system.”
+
+“It is the system we have.”
+
+“Then we could improve it.”
+
+Rinaldo looked at him with the caution of a man who had seen a handsome stranger volunteer to improve something before. “What do you propose?”
+
+“A table outside. Not a feast. A proper working table. Bread, beans, whatever is ready. Men can eat in turns. The kitchen keeps its own count. Nobody has to wait for an invitation.”
+
+“And who pays?”
+
+“The men who can. The house for the rest. We write it down.”
+
+Rinaldo studied him. “You have been here three days.”
+
+“Four.”
+
+“You have been useful for perhaps one.”
+
+“Then I have learned quickly.”
+
+Rinaldo set the spoon down. “A table needs more than a handsome proposal.”
+
+“I can find boards.”
+
+“And bowls.”
+
+“I can find bowls.”
+
+“And somebody to wash them.”
+
+Paolo smiled. “I was hoping you would say that.”
+
+“I said no such thing.”
+
+“You thought it.”
+
+“I thought you were going to be trouble.”
+
+“That is also a kind of attention.”
+
+Rinaldo shook his head, but he did not tell him to leave.
+
+They took the proposal to the Master after the midday meal. Paolo expected Matteo to make a joke of it. Instead Matteo asked how many men could be fed without taking food from the household stores. Enzo wanted to know where the table would stand so that it did not obstruct the passage to the stable. Luca suggested a covered place near the outer wall, where boatmen and carters could sit without bringing mud through the main courtyard.
+
+The Master listened to all of them.
+
+“How many meals?” he asked.
+
+“Start with one,” Rinaldo said. “A midday pot, three days a week. We count what is used and who contributes. If it becomes wasteful, we stop.”
+
+“Who decides who eats?”
+
+“The table is open to the workers and travellers who are here on the house's business,” Paolo said. “Nobody should have to prove hunger to a steward.”
+
+The Master looked at him for a moment. “And the household?”
+
+“The household keeps its own arrangements. This is an additional table, not a raid on the kitchens.”
+
+Enzo nodded. “It can stand by the outer wall. There is room beside the old water trough, provided we keep the cart passage clear.”
+
+“Not beside the trough,” Luca said. “The ground stays wet there. Put it beyond the drain, where the path rises.”
+
+The mason, who had been quiet, agreed. He knew the place and said the ground would carry a table and benches if they used the broad paving stones already stacked near the shed. No new building was required.
+
+The Master gave them permission to make a temporary arrangement. They would use existing materials, keep the cart passage clear, record the food and contributions, and review it after a week. Rinaldo would decide what the kitchen could spare. Paolo would organise the table and washing. Luca would check the approach with the watchman. Enzo would inspect the paving before anything heavy was set down.
+
+Matteo lifted his eyebrows. “You have acquired a department.”
+
+“I have acquired a table,” Paolo said.
+
+“Departments begin that way.”
+
+“Then you may apply for a bowl.”
+
+“I shall expect a better one than yours.”
+
+“You may bring your own.”
+
+The work began that afternoon. Paolo found two sound boards in the shed and three more that needed trimming. The stablemen helped carry them. Luca and the watchman moved a stack of paving stones away from the drain. Enzo checked the ground and rejected one slab that rocked underfoot. The mason showed them how to seat it without packing the edges so tightly that rainwater would be trapped.
+
+Rinaldo came out carrying a basket of bowls. He stopped when he saw the first bench.
+
+“You have made it too low,” he said.
+
+Paolo sat down. His knees rose almost to his chest. “It is a table for short men.”
+
+“There are no short men in this courtyard.”
+
+“Then we have discovered a problem.”
+
+Rinaldo took one look at him and began laughing. It was not a polite laugh. It came from the chest and made him put the basket down. Paolo sat very still, pleased with himself.
+
+“Raise it,” Rinaldo said when he had recovered. “And don't make me regret this.”
+
+“I would never.”
+
+“You would constantly.”
+
+They raised the table.
+
+By late afternoon the arrangement was simple and solid: two benches, a broad table, a water jar, and a place for the bowls. The cart passage remained open. The drain remained clear. No one had built anything permanent or claimed that the small table had solved the needs of every traveller. It was a beginning with a count attached.
+
+The first meal was not scheduled until the following day, but the men gathered around it anyway. Matteo leaned on the table and declared it the finest civic institution in the region. Enzo checked the legs with his foot. Luca approved the approach. Rinaldo inspected the surface and found a splinter that Paolo had missed.
+
+“You have made a table,” Rinaldo said. “Now learn to finish one.”
+
+Paolo took the small knife and removed the splinter. “Will you inspect my work?”
+
+“I will inspect the table.”
+
+“Of course.”
+
+Rinaldo stayed beside him while he worked. Their shoulders touched once. Neither moved away. When Paolo had finished, Rinaldo ran his palm over the board, found it smooth, and nodded.
+
+“Better.”
+
+Paolo put the knife down. “That sounded almost like praise.”
+
+“Don't become accustomed to it.”
+
+“I shall treasure it.”
+
+“You shall wash the bowls tomorrow.”
+
+“I expected nothing less.”
+
+The Golden Lion had watched the work from the shade near the courtyard wall. He rose and crossed to the table, his great paws silent on the paving. The men made room without being asked. He lowered his head to inspect the new arrangement, then looked toward the outer gate where a carter was waiting with an empty handcart.
+
+The carter had come to ask whether he could rest before returning to the road. Luca called him over and showed him the table. The man looked surprised.
+
+“Is this for us?”
+
+“For anyone working through here,” Paolo said.
+
+The carter glanced at the Master, who gave a small nod.
+
+“Then I will bring bread tomorrow,” the man said. “My wife bakes more than we can eat.”
+
+“Bring what you can,” Rinaldo told him. “Nothing is owed.”
+
+The carter thanked them and went back to his cart. The Lion settled beside the wall, watching the courtyard with the same unhurried attention he gave the lower bank and the gardens. No decree had been needed to make the table matter. The men had noticed a small absence, argued about its cost, and made something practical with what they already had.
+
+At supper, Paolo found Rinaldo sitting at the far end of the household table. He had not expected him to join them. Rinaldo moved a cup aside to make room.
+
+“You are late,” he said.
+
+“I was washing bowls.”
+
+“You were meant to wash them tomorrow.”
+
+“I wanted to establish a reputation for reliability.”
+
+“You have established a reputation for getting in the way.”
+
+Paolo sat down. “And yet you saved me a place.”
+
+“I saved a place for the bowl.”
+
+“Then I shall sit beside it.”
+
+Rinaldo passed him the bread.
+
+Across the table, Matteo caught Enzo's eye and made a small, knowing gesture. Enzo ignored him, though the corner of his mouth moved. Luca was telling the watchman about the cart approach, already planning how to keep the new table clear when the next delivery came through. The Italian workers were discussing whether they could bring a better board from the village. Each man had found a piece of the arrangement he wanted to improve.
+
+The Master entered the day's work in the road book: a temporary common table had been assembled from existing materials beyond the drain; the cart passage remained clear; the paving had been checked; the kitchen would provide a limited midday meal three days a week for one week, with contributions recorded and no obligation imposed on travellers. The arrangement would be reviewed before it became permanent.
+
+Paolo listened as the Master read the entry.
+
+“You have written it as though it were a bridge,” he said.
+
+“A table can also fail if nobody checks its legs,” the Master replied.
+
+Rinaldo raised his cup. “And if somebody cuts the onions badly.”
+
+Paolo looked at him. “That part does not need to be recorded.”
+
+“It has already been witnessed.”
+
+The laughter carried through the room. Outside, the new table stood beneath the open sky, plain boards on sound paving, waiting for the next day's bread. It was not a monument, and nobody had called it one. It was simply a place where a man could stop, eat, and continue his journey without having to turn his need into a performance.
+
+Paolo found that he liked the thought of it. He liked even more that Rinaldo had saved him a place.

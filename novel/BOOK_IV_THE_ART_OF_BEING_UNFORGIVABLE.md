@@ -5641,3 +5641,104 @@ Santa's followed, amused and affectionate. “You hear everything, darling.”
 The men returned to their conversation. There was no need to make a spectacle of what they had seen. They had glimpsed something both immense and ordinary: a love that did not require either of them to become less himself. Santa could belong wholly to his own identity and still delight in serving God Daddy. God Daddy could be the centre of the world and still make room, in the most personal part of himself, for the man in the red suit.
 
 And when Santa came back, he brought God Daddy his surprise first.
+
+
+## Chapter XXXVII — What They Had Misread
+
+Joseph had been thinking about Santa.
+
+Not the red suit, or the lists, or the extraordinary machinery of Christmas. Those were easy enough to understand. He was thinking about the way Santa had spoken to God Daddy: without hesitation, without ceremony, and without the slightest uncertainty about where he stood.
+
+“He doesn't act like anyone else here,” Joseph said.
+
+Kirk looked over from the table. “Because he's Santa?”
+
+“Because he can tell God Daddy what he thinks.”
+
+“He can,” Kirk said.
+
+“And God Daddy listens.”
+
+“Usually.”
+
+Joseph considered that. “I thought the arrangement was simpler.”
+
+Andrew gave him a sideways look. “You thought Santa worked for him.”
+
+“He does work for him.”
+
+“That isn't the same thing as belonging to him.”
+
+The distinction stayed with Joseph. He had seen men serve powerful people because they wanted protection, approval, status, or a place close to the centre. He had seen devotion turn into performance. He had assumed he was watching another version of that.
+
+But Santa had not watched God Daddy for permission to be himself. He had teased him, corrected him, brought him food, and walked away when he had somewhere else to be. God Daddy had not called him back or treated his absence as disobedience. He had simply asked when Santa would return, and listened to the answer.
+
+Later, Joseph saw them in the garden.
+
+Santa had taken off his coat and folded it over a bench. He was speaking about a change he wanted to make to the Christmas arrangements. God Daddy listened with his hands in his pockets, occasionally interrupting to make some point that Santa dismissed with a small shake of his head.
+
+“You're not changing the whole route,” God Daddy said.
+
+“I am changing the part that doesn't work.”
+
+“It has worked for centuries.”
+
+“And it has been irritating for centuries.”
+
+God Daddy paused. “Fair.”
+
+Santa smiled, pleased with himself. “Thank you.”
+
+“Don't become insufferable.”
+
+“Too late.”
+
+God Daddy reached for the coat and held it while Santa finished explaining. There was nothing grand in the gesture. He simply kept it safe, as though this were an obvious thing to do while the man he loved was occupied.
+
+When Santa finished, he turned and took the coat from him.
+
+“I'll be away for a little while tomorrow,” he said. “I want to see the workshop without everyone asking me for decisions.”
+
+“Then you should go.”
+
+“You have meetings.”
+
+“I'll survive them.”
+
+“You'll complain.”
+
+“I'll complain more if you don't go.”
+
+Santa leaned in and kissed his cheek. “That's why I keep you.”
+
+God Daddy smiled. “I had suspected.”
+
+Joseph looked away before they noticed him watching. He understood then that he had mistaken the visible shape of their relationship for its substance. Santa's service was real, but so was his independence. God Daddy's authority was real, but it did not make every act of care an order. Each could give without being diminished. Each could receive without becoming dependent on permission.
+
+The next morning Santa left for the workshop. God Daddy did not summon him back. He asked whether he had remembered his gloves, accepted the answer, and returned to his work.
+
+“That's it?” Tyler asked, watching from the doorway.
+
+“What were you expecting?” Andrew said.
+
+“I don't know. A procession.”
+
+Kirk shook his head. “You keep expecting the title to explain the person.”
+
+Joseph watched God Daddy cross the room alone. He did not look abandoned. He looked like someone whose beloved had gone to do something he loved, and who was glad he had gone.
+
+That was the part Joseph had missed. God Daddy did not cherish Santa despite the fact that he was his own person. He cherished him as his own person. And Santa did not serve God Daddy because he had nowhere else to stand. He served because he had chosen where he wanted to stand.
+
+When God Daddy noticed Joseph watching, he raised an eyebrow.
+
+“Something to say?”
+
+Joseph considered giving him an answer fit for the occasion. Instead he said, “I think I understand.”
+
+“Good,” God Daddy replied. “Then you can stop looking so worried.”
+
+“I wasn't worried.”
+
+“Ten points for confidence. Minus five for accuracy.”
+
+From the corridor, Andrew laughed. God Daddy turned back to his work, entirely satisfied, and Joseph finally stopped trying to turn their love into a system he could diagram.

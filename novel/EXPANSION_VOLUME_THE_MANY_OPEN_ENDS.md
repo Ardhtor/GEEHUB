@@ -2042,6 +2042,22 @@ Joey stepped in and offered his hand. God took it. The handshake was strong, war
 
 “Then I spared you.”
 
+Kirk glanced at Joey. He had noticed the answer, though he did not yet know what to make of it. Kirk was often the first to open a curtain, switch on a lamp, or stand where the morning reached the table. Light seemed to find him without effort. Joey was different. He was most himself at the edge of the room after the others had gone, where the last light thinned and nobody expected him to explain his expression. Darkness did not make him less present. It gave him somewhere to think.
+
+“You expected Me to arrive with a radiance,” God said.
+
+“I suppose I did,” Joey answered. “But I don't think I'd know what to do with it.”
+
+Kirk smiled. “You'd complain it was too bright.”
+
+“I'd be right.”
+
+“You usually are, when it's inconvenient.”
+
+God watched them exchange the familiar look. “Perhaps the light is already here.”
+
+Kirk glanced toward the open doors. Joey looked toward the darker end of the gym. Neither corrected Him.
+
 Luke laughed. Tyler moved in and clapped God on the shoulder, testing the weight of Him with the casual boldness he used on the others. His hand disappeared against the vast curve of the deltoid. God barely shifted.
 
 “That's annoying,” Tyler said.

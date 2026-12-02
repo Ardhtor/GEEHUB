@@ -2778,3 +2778,105 @@ Joseph closed the notebook. “And after that?”
 
 “After that, we write down what happened.”
 
+## Chapter XVIII — The Measure of More
+
+&emsp;&emsp;Joseph had the tape measure ready. Kirk had a fresh page open. The men had cleared the centre of the hall, but nobody had made a ceremony of it. The room was still a room: cups on the side table, a jacket over a chair, the low music continuing from the speakers. The difference was that everyone had begun to understand how much space a body could claim without asking permission.
+
+&emsp;&emsp;You stood where Beast had asked you to stand, feet apart, arms loose. The tape measure looked absurdly small in Joseph's hand.
+
+&emsp;&emsp;“Before we start,” Joseph said, “what do you want recorded?”
+
+&emsp;&emsp;You looked at the page. “The changes. Not every little thing.”
+
+&emsp;&emsp;“Height, shoulder width, chest, arm, thigh?” Kirk asked.
+
+&emsp;&emsp;“Those are fine. And write down that I feel good.”
+
+&emsp;&emsp;Joseph looked up. “As an observation?”
+
+&emsp;&emsp;“As a fact about me.”
+
+&emsp;&emsp;Kirk smiled. “Put it at the top.”
+
+&emsp;&emsp;Joseph did. He wrote the date, the time, and your own words. Then he measured. The numbers were startling, but they did not tell the whole story. Your shoulders had become broad enough to change the way your arms rested. Your chest projected further, your back had acquired a depth you could feel when you drew your elbows behind you, and your legs carried the added mass without the wobble you had expected. You watched Joseph check each measurement twice.
+
+&emsp;&emsp;“I want to see,” you said.
+
+&emsp;&emsp;Beast brought the standing mirror around. You looked at yourself from the front, then turned carefully. The reflection showed a body that was unmistakably yours and yet had moved far beyond the proportions you remembered. Your shoulders made a wide line across the glass. Your pecs were heavy and full; your arms hung thick beside your torso. The breadth of your back changed your outline even when you stood casually. Your thighs filled the space beneath you, and your feet looked planted rather than merely placed.
+
+&emsp;&emsp;You turned back. The men were watching your face, not waiting for you to perform a reaction.
+
+&emsp;&emsp;“I like it,” you said.
+
+&emsp;&emsp;“Good,” Beast replied. “You don't have to justify that.”
+
+&emsp;&emsp;A low pulse moved through the floor. The music seemed to deepen around it. You felt the warmth gather again, this time not in one place but across the whole frame: shoulders, chest, back, arms, hips, thighs. The next change began so evenly that for a moment you could not tell where it had started. Your torso grew broader. Your arms thickened. Your legs lengthened and strengthened beneath you, keeping pace with the expansion above. Your shirt tightened, then gave way at a seam.
+
+&emsp;&emsp;You looked down and laughed. “That was a good shirt.”
+
+&emsp;&emsp;“It served with distinction,” God Daddy said. “We shall remember it at the appropriate ceremony.”
+
+&emsp;&emsp;“There will not be a ceremony for a shirt,” Santa said.
+
+&emsp;&emsp;“Then you may organise the memorial.”
+
+&emsp;&emsp;The men laughed, and the sound loosened something in you. You had expected a transformation of this scale to make the room solemn. Instead, it made everyone more present. Ellis fetched a larger shirt from the clothing table. Rowan moved the mirror farther back. Tyler checked that the open floor remained clear. Nobody crowded you, and nobody pretended not to be impressed.
+
+&emsp;&emsp;When the warmth passed, you stood taller and heavier than before. Your shoulders had widened again; your chest rose with a fuller breath. Your arms had become so substantial that you had to let them settle a little farther from your sides. You tested a step, then another. The floor held. Your balance adjusted. You rolled your shoulders and felt the movement travel across a back that now seemed to occupy the whole space behind you.
+
+&emsp;&emsp;“Walk,” Beast said. “Not for us. Find out how it feels.”
+
+&emsp;&emsp;You crossed the hall. Your stride had changed. Each step carried more weight, but it also felt more deliberate, more grounded. You reached the far wall, turned, and came back. Kirk watched your feet; Joseph watched your breathing. Beast watched your expression.
+
+&emsp;&emsp;“Still comfortable?” Santa asked.
+
+&emsp;&emsp;“Very.”
+
+&emsp;&emsp;“Any pain?”
+
+&emsp;&emsp;“No.”
+
+&emsp;&emsp;“Dizziness?”
+
+&emsp;&emsp;“No. Just enormous.”
+
+&emsp;&emsp;God Daddy nodded as though this were a recognised clinical category. “A promising result.”
+
+&emsp;&emsp;You stopped beside Beast. For the first time, you could look across at him without feeling that you were standing in the shadow of his size. He was still immense, still unmistakably Beast, but the difference between you had narrowed. He noticed you noticing.
+
+&emsp;&emsp;“There you are,” he said.
+
+&emsp;&emsp;You grinned. “There I am.”
+
+&emsp;&emsp;He offered his hand. You clasped it, and his grip was firm without being a test. Ellis gave a quiet whistle. A few of the others came closer, comparing shoulders and reach, laughing at the new practical problems. One man found that he could see over the top of the storage partition. Another discovered that his usual stretch now put his hands against a ceiling beam. They traded observations, not rankings.
+
+&emsp;&emsp;Kirk added a note to the page: *Further whole-body change observed. Subject reports comfort and enjoyment. No cause established. No prediction made about whether or when it will recur.*
+
+&emsp;&emsp;“That's accurate,” you said.
+
+&emsp;&emsp;Joseph turned the notebook toward you. “Anything to add?”
+
+&emsp;&emsp;You considered the reflection, the men, the open floor, and the strange ease with which the room had accepted that you might become larger still.
+
+&emsp;&emsp;“Write that I want to keep going,” you said. “But I want to decide each time.”
+
+&emsp;&emsp;“That's the rule,” Beast replied.
+
+&emsp;&emsp;“It should be more than a rule,” Kirk said. “It should be how we do this.”
+
+&emsp;&emsp;God Daddy looked around the hall. His amusement remained, but his voice carried the authority that made the men listen. “Then let it be understood. No one here is a project for the others to complete. No one is obliged to grow, stop, demonstrate, or explain. If a man wants more, we make room. If he wants to rest, we make room for that too.”
+
+&emsp;&emsp;Santa put a hand against His back. “And we keep the water close.”
+
+&emsp;&emsp;“Naturally,” God Daddy said. “Civilisation depends upon it.”
+
+&emsp;&emsp;You took the larger shirt and pulled it on. It fit for the moment. The music moved into a warm, unhurried passage, bass and piano threading beneath the talk. You stood among the men, not outside their circle and not swallowed by it. Your body was still changing in ways nobody could explain, but the next decision belonged to you.
+
+&emsp;&emsp;Beast leaned nearer. “When you're ready, we'll see what else you can do.”
+
+&emsp;&emsp;You looked around the hall. The men were already returning to their conversations, their measurements, their jokes. They had not made your transformation the only thing happening in the world. That, more than anything, made you want to stay.
+
+&emsp;&emsp;“I'm ready,” you said.
+
+&emsp;&emsp;And the room made space again.
+

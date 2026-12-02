@@ -4373,3 +4373,295 @@ Joseph closed the notebook. “And after that?”
 &emsp;&emsp;Andrew added a new line to the session board: **Kirk's deck — unfinished; owner: Kirk; next decision: Kirk's.** Beneath it he wrote **Joseph requests rematch** and left the date blank.
 
 &emsp;&emsp;The cards were gathered into their separate tins. Nobody's deck had been declared the best. The game had begun to show them what each man was prepared to risk, what he would protect, and how quickly he could change his mind when the field changed. They would return to it because they wanted to know what happened next.
+
+## Chapter XXV — The Men Who Took the Work
+
+&emsp;&emsp;The shipping crew arrived before the meeting had been called. They came together but did not move as one body: Sandta carried the route sheets, Ellis had a tablet under one arm, and the others brought notebooks, gloves, a coil of measuring tape and a list that had plainly been argued over several times. Rowan had expected a request for more hours. Sandta put the papers on the table and said, “We want the work.”
+
+&emsp;&emsp;“Which work?” Rowan asked.
+
+&emsp;&emsp;“The work that keeps being passed around because nobody has been given the authority to finish it. Deliveries, storage, the loading schedule, cart routes, the service yard. We can take responsibility for those. Not borrow responsibility until the next meeting. Take it.”
+
+&emsp;&emsp;One of the older men leaned forward. “If we're accountable for the result, we need to make the operational decisions. We need to be able to stop a job when the conditions are wrong. We won't be blamed for a damaged load because somebody above us wanted a timetable kept.”
+
+&emsp;&emsp;The room changed. These were not men asking to be included. They were naming the work they were prepared to command. Their confidence was not identical: one was impatient, another careful, a third already marking errors on the route plan. The crew was a collection of men with different skills and tempers, and the proposal had been worked out among them before it reached the table.
+
+&emsp;&emsp;“Who wrote the list?” Joseph asked.
+
+&emsp;&emsp;“All of us,” Sandta said. “We took turns. Then we argued over it. Then we took turns again.”
+
+&emsp;&emsp;“That explains the handwriting,” Tyler said.
+
+&emsp;&emsp;“It explains the corrections,” Ellis replied. “The handwriting is a separate problem.”
+
+&emsp;&emsp;God Daddy appeared behind Santa in the doorway. “I see the shipping men have come to collect their kingdom.”
+
+&emsp;&emsp;“Not a kingdom,” Sandta said. “The jobs.”
+
+&emsp;&emsp;“A sensible distinction. Kingdoms are expensive to maintain.”
+
+&emsp;&emsp;Santa pulled out a chair. “Let them explain before you start awarding territory.”
+
+&emsp;&emsp;“I was going to award points.”
+
+&emsp;&emsp;“You can do that after.”
+
+&emsp;&emsp;“Ten points to the man who understands procedure.”
+
+&emsp;&emsp;The crew wanted named leads for each operational area, a shared record of incoming and outgoing loads, a maintenance register for carts and lifting equipment, and a clear process for safety stops. They wanted to train new workers rather than have unfamiliar men sent into a busy yard without instruction. They wanted authority to reorganise storage when evidence showed the existing arrangement wasted time or created risk. They wanted waiting time recorded honestly, including delays caused by decisions elsewhere.
+
+&emsp;&emsp;They also wanted the right to refuse work outside their remit. The grounds survey, visitor consultation, fountain restoration and proposed hall refurbishment were not automatically theirs because they knew how to move heavy things. They would advise where their knowledge mattered. They would not become the universal answer to every difficult task.
+
+&emsp;&emsp;Rowan checked the boundaries. The crew could take operational control of the daily logistics within the authority the grounds already held. Structural work and specialist assessment would follow their own approvals. The professional refurbishment proposal remained under negotiation; nobody would treat this handover as an award of that contract.
+
+&emsp;&emsp;“We can give you a baseline in three days,” Sandta said. “Delays, damage, bad storage, double handling, routes that don't work. Then we'll show you the record and tell you what we recommend. We won't spend three days making a report that disappears into a drawer.”
+
+&emsp;&emsp;“You want the work to change because you've measured it,” Kirk said.
+
+&emsp;&emsp;“We want it to change because we know how it behaves. The measurements are how we make the rest of you believe us.”
+
+&emsp;&emsp;Kirk nodded. He knew the value of measurements and what could be lost in translation. “Keep both. The figures and the account from the men doing the work.”
+
+&emsp;&emsp;“We will.”
+
+&emsp;&emsp;The first decision was made before lunch. The shipping crew would lead the loading yard, daily delivery schedule and internal movement of goods. Sandta would coordinate, but each area would have its own named lead. Rowan would confirm the scope in writing. The crew would control its rota within the agreed hours and report results directly. If they were responsible for the outcome, they would hold the decisions that shaped it.
+
+&emsp;&emsp;They did not cheer. They asked for keys, the current stock list, maintenance records and the names of people authorised to respond when a delivery was stopped. They wanted the actual conditions, not a ceremonial handover.
+
+&emsp;&emsp;By early afternoon, the yard had changed. One team cleared a turning area that had become overflow storage. Another checked cart wheels and tagged two vehicles that should not be used until repaired. A third walked a loaded trolley route, recording a floor change and a door that needed to be held open. They did not move the heavy shelving. They measured the clearance and asked who owned the stored materials before proposing a new arrangement.
+
+&emsp;&emsp;When an administrator tried to redirect a crew member to an unrelated task, Sandta asked him to put the request in writing and identify which agreed job should be delayed. The administrator frowned. Sandta waited. The request was withdrawn.
+
+&emsp;&emsp;“You've wanted to say that for some time,” Rowan observed.
+
+&emsp;&emsp;“I've wanted the work to be clear,” Sandta replied. “The sentence is new.”
+
+&emsp;&emsp;Kirk liked the way authority became visible through small decisions. Nobody needed to shout. The men had asked for the conditions under which they could do the work properly, and now they were testing those conditions against the day.
+
+&emsp;&emsp;Micah joined Kirk at the yard's edge with tea and a wrapped sandwich. “You've been watching them for an hour.”
+
+&emsp;&emsp;“They're good.”
+
+&emsp;&emsp;“Yes.”
+
+&emsp;&emsp;“They're going to change the place.”
+
+&emsp;&emsp;“They already have.”
+
+&emsp;&emsp;Kirk took the sandwich. “Did you arrange this?”
+
+&emsp;&emsp;“I asked whether you'd eaten. You said you would. I decided to bring it rather than wait for the technical disagreement.”
+
+&emsp;&emsp;“A service intervention.”
+
+&emsp;&emsp;“It's a sandwich.”
+
+&emsp;&emsp;Micah did not hover to see whether Kirk finished it. His attention had already moved to the crew's equipment checks. “I'd like to help with the register,” he said. “I know maintenance records and small repairs. I don't know their lifting gear well enough to sign anything off.”
+
+&emsp;&emsp;“Offer the part you know.”
+
+&emsp;&emsp;Micah went to Sandta and explained what he could contribute. Ellis, who had built the first version of the register on his tablet, showed him the columns. Micah suggested separating inspection date from repair date and recording the person who had physically checked each item. Ellis considered it, then added the field.
+
+&emsp;&emsp;“You can help me test it,” Ellis said. “But I don't want you taking it over. I've been waiting for somebody to let me own a system.”
+
+&emsp;&emsp;“Then let's make it one you can trust,” Micah replied.
+
+&emsp;&emsp;Kirk watched them begin. He was pleased to see Micah choose work for himself rather than orbit him. He also felt a small, selfish disappointment that the afternoon's attention had moved elsewhere. He did not turn the feeling into a request that Micah return. He finished his sandwich and went to look at the route plan.
+
+&emsp;&emsp;The crew found a problem the earlier survey had missed. The west passage was wide enough for an empty trolley, but a loaded turn at the store-room door required a second man to lift the rear corner. That was not sustainable, and the empty test had concealed it. The crew recorded the load, turning radius, door position and manoeuvre. They did not declare the passage unusable. They marked it as constrained and proposed a trial with a different trolley.
+
+&emsp;&emsp;“A drawing can tell you the width,” Sandta told Rowan. “It can't tell you how many hands a loaded turn needs.”
+
+&emsp;&emsp;Rowan accepted the correction. “Put the trial in the register.”
+
+&emsp;&emsp;“Already there.”
+
+&emsp;&emsp;Joseph arrived late and found the yard in motion. One crew refused an unsuitable load, another checked a cart, and a third explained a route restriction to an administrator who was listening with visible effort. The work had acquired its own centre of gravity.
+
+&emsp;&emsp;“You've given them a great deal of control,” Joseph said.
+
+&emsp;&emsp;“They asked for responsibility,” Rowan replied. “It would be dishonest to give them the liability and keep the decisions.”
+
+&emsp;&emsp;Joseph examined the register. “Who checks their figures?”
+
+&emsp;&emsp;“They do, and we audit the record. The men who work the route know what happened. Someone outside the crew checks that the record is complete and the agreed boundaries are observed.”
+
+&emsp;&emsp;“And if they disagree?”
+
+&emsp;&emsp;“The disagreement stays visible. We don't edit one account into the other.”
+
+&emsp;&emsp;Joseph nodded. He did not need to approve every decision to recognise a workable structure. “Sandta. What do you need from us tomorrow?”
+
+&emsp;&emsp;“A key to the north store, the latest delivery forecast, and somebody who can answer for the electrical cupboard. Not somebody who can pass the question along. Somebody who knows. And don't send them before nine. We have a route walk at eight.”
+
+&emsp;&emsp;Joseph almost smiled. “Understood.”
+
+&emsp;&emsp;The crew ended the day with a short review. They had cleared the turning area, checked the first group of carts, recorded the west passage constraint and identified two missing maintenance histories. They had not moved the shelving, changed the delivery timetable or accepted responsibility for structural repairs. Those remained open. The record showed what had been done, what had been found and who would make the next decision.
+
+&emsp;&emsp;“Tomorrow we'll do the north store,” Sandta said.
+
+&emsp;&emsp;“And after that?” Rowan asked.
+
+&emsp;&emsp;“We'll see what the evidence says. We have a plan for tomorrow. The grand plan can wait until we know what we're standing on.”
+
+&emsp;&emsp;God Daddy raised a hand. “Ten points to the shipping crew. They have defeated the grand plan with a trolley.”
+
+&emsp;&emsp;Santa leaned toward him. “You like them.”
+
+&emsp;&emsp;“I like men who know what they're doing and don't require me to pretend otherwise.”
+
+&emsp;&emsp;“You also like being told no.”
+
+&emsp;&emsp;“Only when it is done properly.”
+
+&emsp;&emsp;The crew laughed, collected their papers and went home. Their authority did not end in a performance. It would be there again in the morning, attached to the keys, the rota, the register and the decisions they had been trusted to make.
+
+&emsp;&emsp;That evening, Kirk found Santa and God Daddy in the music room. A record was turning. The arrangement had the spacious, warm orchestral feel Kirk associated with Arthur Verocai: strings that opened a room rather than filled it, a patient rhythm underneath, brass arriving like a thought that had taken its time. Nobody was trying to reproduce a particular recording. They had chosen the sound because it gave the evening somewhere to go.
+
+&emsp;&emsp;Santa sat with one arm along the sofa. God Daddy had taken the chair beside him, his large frame at ease, one hand resting near Santa's. Kirk paused at the threshold. He had not come looking for either of them, but the music seemed to have found him.
+
+&emsp;&emsp;“Come in,” Santa said.
+
+&emsp;&emsp;Kirk sat on the rug, leaning against the sofa. Micah had gone home after the equipment-register work. Kirk had told him he was free to leave, and Micah had kissed his forehead before going. The absence was not a wound. Still, Kirk was aware of the quiet left behind.
+
+&emsp;&emsp;God Daddy looked down at him. “You've been carrying the whole day in your shoulders.”
+
+&emsp;&emsp;“I was watching the crew.”
+
+&emsp;&emsp;“That is not what I said.”
+
+&emsp;&emsp;Kirk shifted. “I liked seeing them take the work. They didn't wait to be admired. They wanted the keys.”
+
+&emsp;&emsp;“A good instinct,” Santa said. “You can admire them and let them get on with it.”
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;“Do you?” God Daddy asked, without accusation. “You looked as though you wanted to follow every trolley.”
+
+&emsp;&emsp;Kirk laughed. “I wanted to know what they would find.”
+
+&emsp;&emsp;“Then let them find it. You have your own work.”
+
+&emsp;&emsp;The record moved into a quieter passage. Santa's hand settled on Kirk's shoulder. God Daddy offered his hand, and Kirk took it. He had known both men in rooms where their presence altered every decision. Here, in the softened light, their authority felt different. They did not need him to agree with them. They were inviting him to rest inside a confidence that did not depend on his performance.
+
+&emsp;&emsp;“Would you like to travel?” Santa asked.
+
+&emsp;&emsp;Kirk looked up. “Where?”
+
+&emsp;&emsp;“Not somewhere on the map.”
+
+&emsp;&emsp;God Daddy's thumb moved once across Kirk's knuckles. “You can come with us, if you want. No test. No demand that you see anything in particular.”
+
+&emsp;&emsp;Kirk looked from one to the other. He felt no pressure to produce an experience for them. “Yes,” he said. “I'd like to.”
+
+&emsp;&emsp;The music continued. Santa invited him to close his eyes if he wished. Kirk did. He felt the room remain around him: the rug beneath his legs, the sofa at his back, Santa's hand on his shoulder, God Daddy's hand in his. Then the ordinary weight of the room loosened, not as though his body had vanished but as though attention had found a wider way to move.
+
+&emsp;&emsp;He was travelling with them.
+
+&emsp;&emsp;There was no tunnel, no bright gate, no command to leave himself behind. The first place was the shipping yard at dawn, seen from above and then from within. He heard the carts, the clipped calls between the men, the metal click of a key entering the north-store lock. Sandta was there, already impatient with a badly stacked pallet. Kirk could see the work that would happen tomorrow, but he could not alter it. The crew's decisions belonged to them.
+
+&emsp;&emsp;Santa walked beside him. “You see how much is already moving without you?”
+
+&emsp;&emsp;“Yes.”
+
+&emsp;&emsp;“Does that frighten you?”
+
+&emsp;&emsp;“A little. It also makes me happy.”
+
+&emsp;&emsp;God Daddy was on his other side. “Good. Let the happiness be as large as the fear.”
+
+&emsp;&emsp;The yard opened into a long road bordered by trees. Kirk recognised the western grounds, though the path was broader than the one he had surveyed. Men walked ahead, carrying no loads and wearing no uniforms. Some he knew; others were strangers. None turned to ask him what he had come to teach them. They were going somewhere for their own reasons.
+
+&emsp;&emsp;Kirk wanted to follow the nearest group. Santa did not stop him. God Daddy did not urge him forward. They waited until he chose the direction, and then came with him.
+
+&emsp;&emsp;The road led to a great hall whose doors stood open. Inside, men played instruments they had built from things they had found and repaired. The sound carried the same breadth as the record in the room, but here the strings seemed made of light and the brass of warm air. Kirk could not tell whether the music came from the hall or whether he was hearing the music room through another distance. He decided not to force an answer.
+
+&emsp;&emsp;“What do you want here?” Santa asked.
+
+&emsp;&emsp;Kirk thought. “I want to come and go without being made into an event.”
+
+&emsp;&emsp;God Daddy nodded. “A reasonable desire.”
+
+&emsp;&emsp;“I want to be seen when I arrive, but not watched every minute after. I want to matter to people without becoming responsible for what they feel.”
+
+&emsp;&emsp;Santa's expression softened. “There you are.”
+
+&emsp;&emsp;“I don't know if that's all of it.”
+
+&emsp;&emsp;“It doesn't have to be all of it.”
+
+&emsp;&emsp;A man at the far end of the hall began to play a melody Kirk almost recognised. It was not a song from his memory, but it carried the feeling of one: a tune that seemed to have waited for him without knowing his name. He stood listening. The desire that came with it was not grand. He wanted to return to a place where men were pleased to see him, where they asked what he thought and accepted it if he said he did not know, where he could sit beside someone without the silence being treated as a problem.
+
+&emsp;&emsp;“You can want that,” God Daddy said.
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;“You can also want more.”
+
+&emsp;&emsp;Kirk smiled. “You would say that.”
+
+&emsp;&emsp;“I am a generous authority.”
+
+&emsp;&emsp;“You're an enormous nuisance.”
+
+&emsp;&emsp;“Ten points to Kirk.”
+
+&emsp;&emsp;Santa laughed. The hall widened, and for a moment Kirk saw the men of the Cave living their separate evenings. Andrew was writing a note he might never send. Tyler was repairing something because the problem had irritated him. Joseph was reading the rules of the card game and finding a better opening. Joey was listening to a sound twice, trying to identify what had changed. Beast stood in a quiet room, pleased with the strength of his own hands. Micah was at home, taking off his work clothes and deciding what he wanted from the next day. None of them was waiting for Kirk to return and complete their lives.
+
+&emsp;&emsp;The sight gave him a feeling he could not immediately name. He had sometimes imagined being central as a form of safety. Now he saw that being loved did not require everyone to remain arranged around him. Their lives could widen without leaving him behind.
+
+&emsp;&emsp;“I thought I wanted to be indispensable,” he said.
+
+&emsp;&emsp;Santa's hand remained on his shoulder. “And now?”
+
+&emsp;&emsp;“I want to be wanted. There's a difference.”
+
+&emsp;&emsp;God Daddy inclined his head. “There is.”
+
+&emsp;&emsp;The road returned. The music followed them out of the hall and through the trees. Kirk felt the two men's presence beside him, not pulling him onward, not claiming the journey. He was free to stop, turn back or stay with them a little longer.
+
+&emsp;&emsp;When he opened his eyes, the record had reached its final passage. Santa's hand was still on his shoulder. God Daddy still held his hand. The room had not changed, except that Kirk was no longer trying to make every part of it depend on him.
+
+&emsp;&emsp;“Where did we go?” he asked.
+
+&emsp;&emsp;“Where you chose,” Santa said.
+
+&emsp;&emsp;“And what did you see?” God Daddy asked.
+
+&emsp;&emsp;Kirk thought of the yard, the hall, the road, the men going about their own lives. “That I can be part of something without being the centre of it.”
+
+&emsp;&emsp;God Daddy smiled. “Ten points.”
+
+&emsp;&emsp;“For what?”
+
+&emsp;&emsp;“A sound conclusion.”
+
+&emsp;&emsp;“I didn't say it was a conclusion.”
+
+&emsp;&emsp;“Then ten provisional points.”
+
+&emsp;&emsp;Santa leaned over and kissed Kirk's hair. “You don't have to turn the journey into a report.”
+
+&emsp;&emsp;“I might write it down.”
+
+&emsp;&emsp;“You may. Just leave room for what you don't know.”
+
+&emsp;&emsp;Kirk sat with them until the record stopped. He did not immediately get up. The silence after the music was not empty; it held the room, the road, the men at work and the ordinary possibility of tomorrow. When he finally stood, God Daddy rose too, and Santa went with them toward the kitchen.
+
+&emsp;&emsp;Micah had left a message on Kirk's phone: *Home. The register is sound. Ellis has the next version. Eat something before you sleep.* Kirk read it twice, smiling at the directness. He typed back: *I ate. Thank you for today. I'd like to see you tomorrow.*
+
+&emsp;&emsp;Micah replied: *I'd like that. Tell me what time when you know.*
+
+&emsp;&emsp;Kirk put the phone away. He did not ask Micah to keep the evening open. He did not ask Santa and God Daddy to explain the journey. He went to the kitchen and found them arguing gently over whether the remaining soup needed more pepper. God Daddy insisted it did. Santa said the soup had already suffered enough.
+
+&emsp;&emsp;“Ten points to the soup,” Kirk said.
+
+&emsp;&emsp;God Daddy turned. “You cannot award points to soup.”
+
+&emsp;&emsp;“I just did.”
+
+&emsp;&emsp;Santa handed him a bowl. “Then the soup wins.”
+
+&emsp;&emsp;The next morning, the shipping crew would have the keys to the north store. Ellis would own the equipment register. Sandta would lead the route walk. The west passage would remain constrained until the loaded-trolley trial was complete. Micah would decide what part of the register he wanted to help with. Kirk would decide when to see him. The road in the music had not given him an answer to every question. It had made the questions easier to carry.
+
+&emsp;&emsp;And somewhere beyond the room, the men were already beginning the next day's work.

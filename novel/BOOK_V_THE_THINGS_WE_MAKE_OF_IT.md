@@ -2880,3 +2880,101 @@ Joseph closed the notebook. “And after that?”
 
 &emsp;&emsp;And the room made space again.
 
+## Chapter XIX — Taking Up the Room
+
+&emsp;&emsp;You had expected the next change to arrive as another wave of warmth. Instead, the room gave you something to do.
+
+&emsp;&emsp;Beast stood near the open floor, rolling one shoulder with a small, satisfied grunt. “You've been growing for an hour. Now find out what the body is for.”
+
+&emsp;&emsp;“Besides taking up half the hall?” you asked.
+
+&emsp;&emsp;“That is one of its more obvious talents.”
+
+&emsp;&emsp;Ellis laughed and brought over a padded training bench. It looked sturdy, but beside your new frame it seemed undersized. Tyler checked the supports before letting you near it. You appreciated that. Nobody was going to make a point by asking you to break something.
+
+&emsp;&emsp;“Start with the movement,” Tyler said. “No maximum lifts. We don't know the equipment limits, and we don't know yours.”
+
+&emsp;&emsp;You sat. The bench creaked once, then held. Your thighs spread comfortably beneath the weight of your torso. You planted your feet and pressed your hands against the edge, testing the balance. The movement felt surprisingly natural. You stood again without needing to push hard.
+
+&emsp;&emsp;“Good,” Beast said. “Again, but slower.”
+
+&emsp;&emsp;You repeated it. This time you paid attention to the way your hips, legs, and back worked together. The strength was there, but so was coordination. You could feel how the larger frame changed the movement without making it clumsy. You tried a controlled squat, paused, and rose. Your thighs tightened beneath you. Your back stayed steady.
+
+&emsp;&emsp;“That's a useful observation,” Kirk said.
+
+&emsp;&emsp;“It's also fun,” you replied.
+
+&emsp;&emsp;“Put both down,” Joseph said, writing.
+
+&emsp;&emsp;The music shifted. The bass line became more pronounced, the piano answering it with a loose, bright phrase. Someone had added a hand percussion track. The room acquired a pulse that made standing still feel like a choice rather than a default.
+
+&emsp;&emsp;You moved with it.
+
+&emsp;&emsp;At first it was only a shift of weight from one foot to the other. Then your shoulders followed, your chest turning slightly, your arms finding a relaxed rhythm. Your body was so large now that even a small movement changed the shape of the space around you. You rolled your shoulders back and let your arms hang. The movement opened your chest and spread your back. You caught your reflection in the mirror and stopped.
+
+&emsp;&emsp;Beast watched you. “There. Keep that.”
+
+&emsp;&emsp;“What?”
+
+&emsp;&emsp;“The way you stand when you aren't asking whether you are allowed to be seen.”
+
+&emsp;&emsp;You looked at yourself again. The reflection did not look like a man trying to appear impressive. It looked like someone who had discovered he already occupied the room and no longer needed to apologise for it. You let your shoulders settle. Your chest remained lifted without being forced. Your arms rested heavily at your sides. You turned a little, seeing the width of your back, the full line of your shoulders, the shape of your legs beneath you.
+
+&emsp;&emsp;Ellis came to stand beside the mirror. “That's the presence. Not a pose you have to hold. Just you, comfortable in the space.”
+
+&emsp;&emsp;“I like being looked at,” you said.
+
+&emsp;&emsp;“Then let yourself enjoy it,” he replied. “We'll tell you when we're looking.”
+
+&emsp;&emsp;A few men laughed, but nobody made the admission into a joke. You felt the pleasure of their attention plainly: admiration without pressure, interest without a demand. You turned toward them and let the smile arrive without hiding it.
+
+&emsp;&emsp;The warmth returned.
+
+&emsp;&emsp;It moved through your shoulders first, then your chest and back, spreading down both arms and through your legs. Your frame expanded another time, but the sensation was less startling now. You could feel the adjustments happening together: the breadth across your upper body, the increased weight in your arms, the added strength through your thighs and calves. Your stance widened to meet it. Your breathing remained easy.
+
+&emsp;&emsp;“There it is,” Kirk murmured.
+
+&emsp;&emsp;You watched the mirror as your shoulders grew broader and rounder. Your chest became fuller, your arms thicker, your back wider until the line of your torso seemed to fill the glass. The change continued through your legs, giving the new upper-body mass a solid foundation. Your face stayed yours. You recognised the expression looking back at you: astonishment giving way to delight.
+
+&emsp;&emsp;When it passed, you took a breath and laughed. “I think I just got bigger because I was enjoying myself.”
+
+&emsp;&emsp;Joseph looked at Kirk. Neither man wrote down a cause.
+
+&emsp;&emsp;“You may have noticed the timing,” Kirk said. “That's worth recording. It isn't proof of what caused it.”
+
+&emsp;&emsp;“Fine,” you said. “Record the timing. I'm still pleased.”
+
+&emsp;&emsp;Joseph wrote both statements. He turned the page toward you, and you approved the wording.
+
+&emsp;&emsp;Beast stepped closer, looking you over with open appreciation. “You've got a remarkable frame.”
+
+&emsp;&emsp;“So do you.”
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;God Daddy made a small sound of approval. “At last, a conversation in which nobody is pretending to be modest.”
+
+&emsp;&emsp;Santa brought water and handed you a glass. You drank, then stood beside Beast again. The two of you looked toward the mirror. His silhouette remained unmistakable, but yours had become its own kind of enormous: broad, heavy, and balanced, with a presence that did not depend on resembling him.
+
+&emsp;&emsp;“What now?” you asked.
+
+&emsp;&emsp;Beast glanced toward the open doors. Beyond them, the corridor led to the courtyard and the wider grounds. “Now you take a walk. There is more to this place than the hall.”
+
+&emsp;&emsp;You looked down at yourself, then at the doorway. The thought of moving through the grounds at this scale brought a new, almost giddy anticipation. You wanted to feel the air outside, see how the paths looked, discover which spaces welcomed you and which would need changing.
+
+&emsp;&emsp;“Come with me,” you said.
+
+&emsp;&emsp;Kirk closed the notebook. Joseph put away the tape. Beast moved to your side, and Santa and God Daddy followed at an easy pace. The others returned to their work, not because the moment had ended, but because the day had room for more than one thing.
+
+&emsp;&emsp;You crossed the threshold. The corridor seemed narrower than you remembered. You turned your shoulders slightly, found the centre of the passage, and continued. Outside, the afternoon air touched your face. The courtyard opened around you, bright and spacious, and for a moment you simply stood there, feeling the ground beneath your feet and the air against your skin.
+
+&emsp;&emsp;Then you heard the men behind you.
+
+&emsp;&emsp;“Look at him,” Ellis called from the doorway. “He's making the courtyard look small.”
+
+&emsp;&emsp;You turned, grinning.
+
+&emsp;&emsp;“It'll have to get used to me,” you said.
+
+&emsp;&emsp;Beast gave a deep laugh. “That's the spirit.”
+

@@ -809,4 +809,3 @@ test("composes actual batch-renderer files after FFmpeg source revalidation", { 
   }
   assert.deepEqual(await readFile(input.sourcePath), sourceBytes);
 });
-\n

@@ -61,6 +61,9 @@ When Joseph is absent, do not make Kirk's life empty or suspend his agency. The 
 The current cross-book expression of this canon appears in:
 - Book III, Section LXVII, “The Cup Without a Claim”: shared humour and coffee; Kirk names happiness without allowing it to settle the past.
 - Book IV, Chapter XLI, “The Hour He Did Not Ask For”: practical cooperation and a freely chosen lunch; Joseph does not use the invitation to press for more.
-- Book V, Chapter VI, “The Joke That Kept Its Shape”: a shared repair, a familiar joke, and a small gesture initiated by Kirk.
+- Book V, Chapter VII, “The Joke That Kept Its Shape”: a shared repair, a familiar joke, and a small gesture initiated by Kirk.
 
 These are distinct scenes, not repeated declarations. Keep the happiness specific to Kirk's experience of Joseph, while preserving the consequences of Joseph's deliberate violence and Kirk's right to choose contact, distance, or forgiveness independently.
+
+
+**Identity safeguard:** Joey is not Joseph. Book V, Chapter VIII, “Where the Light Ends,” concerns Kirk and Joey and must not be used as evidence about Joseph and Kirk's relationship. Keep their names, histories, and relationship records distinct.

@@ -179,3 +179,202 @@ He closed the notebook, but not before adding one final line:
 *The things we make of it begin with what we are willing to notice.*
 
 He left the sentence unfinished in his mind. Tomorrow would change it.
+
+
+## Chapter II — The Name on the Page
+
+Joseph found the owner of the notebook before lunch.
+
+He had expected the question to be awkward. He had rehearsed three versions of it while walking down the corridor, each more elaborate than the last, and disliked all of them. The simplest version was still waiting when he reached the courtyard.
+
+It belonged to Andrew.
+
+Andrew was sitting on the low wall with one boot planted on the paving and the other foot moving idly above the ground. He was reading a folded sheet. Joseph recognised the handwriting from the notebook.
+
+“That's yours,” Joseph said.
+
+Andrew looked up. “What is?”
+
+“The notebook in the eastern room.”
+
+“Oh. Yes.”
+
+“I saw the open page. I didn't read further.”
+
+“I know.”
+
+Joseph had not expected that. “How?”
+
+“Because you closed it.”
+
+Andrew folded the paper and put it beside him. Joseph remained standing, suddenly unsure whether he had come to apologise, to confess, or to ask permission to remember the sentence.
+
+“I liked what you wrote,” he said.
+
+Andrew's expression changed by almost nothing. “Which bit?”
+
+“The part about waiting for permission. And then realising you were waiting to decide whether you wanted to go.”
+
+Andrew looked toward the garden gate. For a moment Joseph thought he would deny having written it.
+
+“I was going to leave,” Andrew said. “Not permanently. Just take a few days away from everyone deciding what I ought to be doing. I kept asking whether it was all right. Then I realised nobody had actually asked me to stay.”
+
+“Did you go?”
+
+“Not yet.”
+
+“Why not?”
+
+Andrew shrugged. “I wanted to see whether I still wanted to after saying it out loud.”
+
+Joseph sat beside him. He tried not to make the answer into a diagnosis. Andrew was not asking to be interpreted. He was telling him what had happened.
+
+“Do you still want to go?”
+
+“Yes.”
+
+“Then you should.”
+
+Andrew turned his head. “You say that as though it doesn't affect anything.”
+
+“It will affect things.”
+
+“Exactly.”
+
+Joseph thought about the room, the corridor, the work surface, and the men who had begun to use the place as if it would still be there tomorrow. He had been tempted to treat Andrew's departure as a problem to solve. He could already imagine the arrangements, the gaps, the tasks that would need another owner. The thought was practical. It was also a way of making Andrew's decision about everyone except Andrew.
+
+“You don't owe us a permanent presence,” Joseph said.
+
+“No,” Andrew replied. “But I do owe people notice when they depend on me. That's why I'm writing it down.”
+
+The distinction embarrassed Joseph because it was so obvious once spoken. Independence did not mean pretending other people were unaffected. Responsibility did not mean surrendering the choice.
+
+“Would you tell me when you've decided?” Joseph asked.
+
+“I just did.”
+
+Joseph smiled. “I meant the date.”
+
+“I'll tell you when I know.”
+
+They sat quietly. Andrew picked up his folded sheet again, but did not resume reading.
+
+Joseph found himself thinking that he wanted Andrew to stay. The thought was immediate and selfish, and he did not need to improve it into something noble. He liked Andrew's presence. He liked the way Andrew could refuse a bad idea without turning the refusal into a performance. He liked knowing where to find him.
+
+He could want those things and still let Andrew leave.
+
+That seemed to him a more difficult kind of affection than the kind he had previously admired.
+
+“There's something else,” Joseph said. “I wrote down Kirk's remark about the treaty.”
+
+Andrew laughed. “He'll be delighted.”
+
+“I'll ask him before I use it.”
+
+“Good. He's been trying to get people to understand that he doesn't want to become the patron saint of repaired furniture.”
+
+“He said it was a frame.”
+
+“He said it was a frame because it was a frame.”
+
+Joseph laughed. Andrew stood, collected his paper, and offered Joseph a hand up. Joseph took it.
+
+When they returned to the eastern room, Kirk was measuring the frame again. The repaired corner had held. He had added a small strip along the back, not because the structure needed it, but because he wanted the object to sit more securely against a wall.
+
+“What's it for now?” Joseph asked.
+
+Kirk kept the tape measure extended. “A notice.”
+
+“What notice?”
+
+“I don't know yet.”
+
+Tyler, seated in the repaired chair, made a low sound of disbelief. “You've built a frame for a notice that doesn't exist.”
+
+“I've built a frame for a notice that will exist.”
+
+“That's worse.”
+
+“It is more accurate.”
+
+Joseph leaned against the table. “Could it hold a page where people can write what they're doing in the room? What they need, what they're making, whether something is in the way?”
+
+Andrew considered it. “That could become a list of demands.”
+
+“Or a way to avoid asking the same questions six times,” Kirk said.
+
+Tyler tapped the chair arm. “Put a place for complaints. This chair is still making that noise.”
+
+“That's not a complaint,” Kirk said. “That's a chair.”
+
+“It's a chair with a grievance.”
+
+The room took up the idea in pieces. Andrew wanted the notice to distinguish requests from decisions. Kirk wanted a date beside anything that might change. Tyler wanted the complaints section large enough to be seen from the door. Joseph suggested a small space for completed work, so that the board would not become a permanent display of things nobody had done.
+
+They began to argue about the wording.
+
+Joseph listened, then noticed that he was waiting for the board to become a system. He was already imagining fields, categories, rules, and a neat record of every action. He liked systems because they made uncertainty appear manageable. He could feel himself moving toward the familiar comfort of designing the whole thing before anyone had used it.
+
+He stopped.
+
+“What is the smallest version we could put up today?” he asked.
+
+Kirk looked at him. “A sheet of paper.”
+
+“Then let's start with that.”
+
+They found a sheet, wrote four headings, and pinned it inside the frame. Requests. Work in progress. Decisions. Completed. Andrew added a note beneath the headings: *A request is not a decision.* Tyler wrote the chair complaint under Work in progress, then crossed it out and moved it to Requests. Kirk added the date. Joseph wrote his name beside the suggestion about the board, then left the rest blank.
+
+It was not elegant. It was legible.
+
+A man came in looking for a place to set down a box of tools. He read the board, asked whether the table could be moved, and waited for an answer. Andrew said it could, provided the passage stayed clear. Kirk marked the move as work in progress. Tyler lifted one end of the table. Joseph took the other.
+
+The board had already changed the room, though it had been hanging for less than five minutes. It had not made the decision. It had made the decision visible.
+
+Joseph felt the difference.
+
+He was pleased, but beneath the pleasure he noticed another thought: he wanted the board to work because he had suggested it. He wanted the men to remember that. The admission was uncomfortable, and therefore useful. He could not build a shared place while secretly measuring every contribution as proof of his importance.
+
+He wrote the thought in his notebook.
+
+*I want to be useful. I also want to be seen being useful. Those are not the same desire, though they can occupy the same afternoon.*
+
+He considered crossing it out. Instead he left it there.
+
+At the end of the day, Andrew returned to the courtyard and stood for a while looking toward the gate. Joseph saw him from the doorway. He wanted to ask whether he had decided when to leave. He wanted to ask him to stay. He wanted to promise that the room would be different if he did.
+
+He said none of those things.
+
+Andrew turned back on his own.
+
+“I'm going on Friday,” he said.
+
+Joseph nodded. “All right.”
+
+“I'll leave the measurements with Kirk. The corridor work can go to Tyler. I'll write down what still needs doing.”
+
+“Thank you.”
+
+Andrew watched him for a moment. “You really are going to let me go.”
+
+Joseph felt the old reflex rise: to explain, to reassure, to make the answer sound generous. He let it pass.
+
+“Yes,” he said. “I would rather you stayed. But I don't want you to stay because I made leaving difficult.”
+
+Andrew's face softened. “That's a better answer.”
+
+“It's the true one.”
+
+“I know.”
+
+They stood together for another moment, not needing to turn the exchange into a ceremony. Then Andrew went inside to write the handover.
+
+That night Joseph added a final entry to the day's notes. He did not write that the men had built a system. They had made a board, moved a table, and arranged for one man to leave on Friday. He did not know yet what any of it would become.
+
+He wrote:
+
+*The world changes when a person is allowed to make a decision that affects other people without having the decision taken away from him. The rest of us then have to decide what we will do with the space he leaves.*
+
+He closed the notebook.
+
+The frame held the page. The chair still complained. Andrew was leaving on Friday. All three facts remained true, and none of them required a grand conclusion.

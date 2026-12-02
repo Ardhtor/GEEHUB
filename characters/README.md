@@ -8,6 +8,7 @@ Each record distinguishes established canon from open questions and proposed dev
 
 - **Identity before variation:** define the traits that make this character recognisable across changes of scene, scale, costume, medium, and time.
 - **Embodied continuity:** describe body, proportions, posture, movement, gesture, physical presence, and sensory qualities where established.
+- **Physical dimensions remain individual:** record muscular development, overall proportions, and genital endowment separately where relevant and established. Do not assume one from another, impose one template on the ensemble, or invent measurements. Descriptions should serve the character's presence and scene rather than become a checklist.
 - **Interior life:** record temperament, motives, fears, desires, contradictions, habits, humour, and decision patterns without reducing the character to a single trait.
 - **Relational life:** specify how the character behaves with others, how others respond, and which relationships are reciprocal, changing, or unresolved.
 - **Situated existence:** record home, work, institutions, geography, routines, possessions, and meaningful places.

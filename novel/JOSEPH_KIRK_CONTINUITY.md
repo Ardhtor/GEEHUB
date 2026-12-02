@@ -54,3 +54,13 @@ Carry this quality across every manuscript in which either man appears. Let it s
 This happiness survives conflict as a real feeling, not as absolution. Joseph's deliberate violence and the damage he caused remain fully consequential. Kirk is allowed to miss him, want him, feel uniquely happy with him, and still refuse contact, refuse forgiveness, or choose distance. Joseph must not use Kirk's happiness as leverage or treat it as proof that he is entitled to return. Reconciliation, when it comes, must be chosen by Kirk as freely as by Joseph and must be earned in conduct over time.
 
 When Joseph is absent, do not make Kirk's life empty or suspend his agency. The happiness may be remembered, anticipated, mourned, or unexpectedly recalled; Kirk continues to have a full life and other meaningful bonds. The eventual shared life should feel especially joyful because it is theirs, not because every other possibility has been diminished.
+
+
+## Chapter propagation — 2 December 2026
+
+The current cross-book expression of this canon appears in:
+- Book III, Section LXVII, “The Cup Without a Claim”: shared humour and coffee; Kirk names happiness without allowing it to settle the past.
+- Book IV, Chapter XLI, “The Hour He Did Not Ask For”: practical cooperation and a freely chosen lunch; Joseph does not use the invitation to press for more.
+- Book V, Chapter VI, “The Joke That Kept Its Shape”: a shared repair, a familiar joke, and a small gesture initiated by Kirk.
+
+These are distinct scenes, not repeated declarations. Keep the happiness specific to Kirk's experience of Joseph, while preserving the consequences of Joseph's deliberate violence and Kirk's right to choose contact, distance, or forgiveness independently.

@@ -305,3 +305,6 @@ A synthetic integration test now carries one registered manifest, source-frame i
 The Growth Video Studio test suite now includes a production-shaped handoff that creates a small lossless FFV1 clip, extracts its registered frames with FFmpeg, and passes the resulting source index through the actual batch renderer. The batch renderer re-probes the source and pixel-compares a fresh decode before publishing body-layer PNGs and receipts. Those actual files are then passed to the sequence compositor.
 
 The test uses a partial, zero-donor scene plate built from the registered segmentation masks. Every body-hidden pixel remains explicitly unresolved; the compositor is not allowed to treat a missing repair region as clear background. The plate is a legacy in-memory artifact, so the test does not claim independently verified file-backed camera evidence, background reconstruction, anatomical correctness, or video export.
+
+
+The production-shaped batch-to-sequence integration passed in package workflow [46962219113](https://github.com/Ardhtor/GEEHUB/actions/runs/46962219113): 221 Node tests and 14 Resolve Free Lua tests passed, followed by the portable package build and artifact upload. The integration intentionally reports a partial sequence and keeps export readiness false.

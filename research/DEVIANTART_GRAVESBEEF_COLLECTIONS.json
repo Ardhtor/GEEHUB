@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "account": "GravesBeef",
+  "profile_url": "https://www.deviantart.com/gravesbeef",
+  "user_scope": "complete_gallery_and_complete_favourites",
+  "streams": [
+    {
+      "id": "gallery",
+      "kind": "published_work",
+      "url": "https://www.deviantart.com/gravesbeef/gallery/all",
+      "required_scope": [
+        "all_pages",
+        "all_public_gallery_folders",
+        "scraps_if_public"
+      ],
+      "status": "registered_not_exhaustively_crawled",
+      "pagination_complete": false,
+      "items_imported": 0,
+      "notes": "Do not treat zero as an observed platform count; this is an empty local import ledger."
+    },
+    {
+      "id": "favourites",
+      "kind": "curated_work",
+      "url": "https://www.deviantart.com/gravesbeef/favourites",
+      "required_scope": [
+        "all_pages",
+        "all_named_favourites_collections"
+      ],
+      "status": "registered_not_exhaustively_crawled",
+      "pagination_complete": false,
+      "items_imported": 0,
+      "notes": "Each favourite retains original artist attribution. Curator relationship is recorded separately."
+    }
+  ],
+  "item_identity": "deviation_id",
+  "deduplication": "Within each stream by deviation_id; cross-stream appearances are linked, not collapsed.",
+  "required_metadata": [
+    "deviation_id",
+    "title",
+    "artist",
+    "canonical_url",
+    "published_at_if_visible",
+    "updated_at_if_visible",
+    "description",
+    "tags",
+    "media_type",
+    "collection_or_folder",
+    "access_status",
+    "retrieved_at",
+    "verification_status"
+  ],
+  "provenance_rules": [
+    "Never invent item metadata.",
+    "Do not claim completeness until all visible pages and folders are traversed and reconciled.",
+    "Preserve unavailable/deleted/inaccessible states as unresolved records when existence is evidenced.",
+    "Do not download or reuse third-party artwork without permission.",
+    "Keep source observation, interpretation, production proposal, and accepted canon distinct."
+  ],
+  "last_verified": null
+}

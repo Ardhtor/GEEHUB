@@ -2,7 +2,7 @@
 
 **Status:** Living Fur and Thunder world canon  
 **Domain:** Earth-whispering, restorative craft, relational bindings, slow integration, and thresholds  
-**Related records:** [The Overworld Quiet Economy](OVERWORLD_QUIET_ECONOMY.md) · [Fur and Thunder — Current Continuity](FUR_AND_THUNDER_CURRENT_CONTINUITY.md) · [The Legends of the Overworld Pantheon](PANTHEON_LEGENDS.md)
+**Related records:** [The Overworld Quiet Economy](OVERWORLD_QUIET_ECONOMY.md) · [Fur and Thunder — Current Continuity](FUR_AND_THUNDER_CURRENT_CONTINUITY.md) · [The Legends of the Overworld Pantheon](PANTHEON_LEGENDS.md) · [Ursalon's History with Herbarius](URSALON_AND_HERBARIUS_HISTORY.md)
 
 ## The nature of the magic
 

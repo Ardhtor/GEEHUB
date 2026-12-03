@@ -183,3 +183,14 @@ The relationship is now carried in the newest chapters of Books III, IV, and V, 
 ## Book V continuation — 2 December 2026: the shipping crew and Kirk's inward journey
 
 Book V, Chapter XXV gives the shipping crew real operational authority over the loading yard, daily delivery schedule, storage and internal movement of goods. Authority and accountability travel together; the crew has named leads, direct decision rights, transparent records and the ability to stop unsuitable work. Their first loaded-trolley test exposes a turning constraint missed by an empty-route survey, which remains a recorded constraint pending a controlled trial. This is an internal operational handover only: the separate professional refurbishment proposal remains under negotiation, and structural work is not included. Micah contributes to Ellis's equipment register without displacing Ellis as its owner. Kirk's evening journey with Santa and God Daddy, carried by a spacious orchestral atmosphere associated with Arthur Verocai, develops his wish to be wanted without being indispensable or made the centre of other men's lives.
+
+## Meal-scene expansion — 3 December 2026
+
+Four manuscripts received actual narrative additions, with no crossover or chronology merge:
+
+- **Book II, Chapter XLIII — “The First Meal at the Common Table”:** the common-table trial begins serving food. The menu, bread storage, cart clearance, kitchen account, carter's contribution, and hinge repair test the arrangement as a provisional operation.
+- **Book III, Section LXVIII — “The Supper That Was Not a Council”:** a shared supper lets the men eat and talk without converting the evening into a formal decision-making session. The trolley route and league clock remain explicitly unresolved.
+- **Book IV, Chapter XLII — “Lunch Without a Verdict”:** Kirk invites Joseph to lunch. Their ordinary pleasure does not erase the past, create forgiveness, or obligate a future meeting.
+- **Book V, Chapter XXIX — “Breakfast Before the Rematch”:** breakfast gives the duelists a place to acknowledge Tyler's win, identify the rematch question, and then return to separate work and relationships.
+
+The food direction is now represented in all four active numbered books. The additions vary in social function and menu rather than repeating one generic banquet. They do not constitute a completed retrospective meal pass across every earlier chapter; that larger pass remains open.

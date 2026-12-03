@@ -2957,3 +2957,35 @@ Rinaldo raised his cup. “Then record that Paolo did not break it.”
 “It is the part I can prove.”
 
 The carter laughed. The meal continued, and the table remained in use. Beyond the courtyard, the water kept moving through the quarry channel. Neither the hinge nor the water had become a grand matter. Both had required men to look carefully, make a modest correction, and leave a record clear enough for the next person to know what had actually happened.
+
+
+
+## Chapter XLIV — The Lentils at the Western Table
+
+&emsp;&emsp;Rinaldo had promised lentils, and by the following market day the promise had become a question of supply. The cook had enough dried lentils for the pot, but the sausage Paolo had suggested was dearer than expected, and the delivery cart had brought onions instead of the smoked meat listed on the order. Rinaldo stood over the ledger with his sleeves rolled high, his broad hands resting on either side of the open page. He was not angry. He was deciding whether the meal should change or the account should.
+
+&emsp;&emsp;“We can make it without the sausage,” Paolo said. “There is oil, garlic, rosemary, and the last of the smoked fish.”
+
+&emsp;&emsp;“The men were expecting it.”
+
+&emsp;&emsp;“Then tell them what happened. They are men, not customers at a royal table.”
+
+&emsp;&emsp;Rinaldo looked toward the courtyard. The trial table had acquired its own habits. A carter arrived early and took the seat nearest the gate. Two masons ate together after the noon bell. The younger stable hand had begun bringing his own bread, and the old steward had stopped pretending he was only passing through. Nobody had been assigned a place. That was the point, and Rinaldo was beginning to understand that a table could become important without becoming grand.
+
+&emsp;&emsp;He sent for the cook and changed the order. The lentils were simmered with onion, garlic, rosemary, and a little tomato. Smoked fish was flaked through half the pot; the other half stayed plain. They set out bread, olives, pickled peppers, grated cheese, and a dish of sliced pears. Paolo brought a small bowl of mustard and vinegar for anyone who wanted the lentils sharper.
+
+&emsp;&emsp;The first man to arrive asked where the sausage was. Rinaldo told him. The man shrugged, took the plain lentils, and asked for more bread. The carter chose the fish portion. The stable hand mixed both together and declared that this was the best way to eat it. Nobody asked Rinaldo to defend the decision.
+
+&emsp;&emsp;After the meal, Paolo showed him the account. The cost was lower than the previous week's, but not because they had made the food meaner. They had used what was available and let the diners choose. Rinaldo examined the figures, then looked at the empty bowls.
+
+&emsp;&emsp;“Next week,” he said, “we ask before we order.”
+
+&emsp;&emsp;“And if they disagree?”
+
+&emsp;&emsp;“Then we make two pots.”
+
+&emsp;&emsp;Paolo laughed. “You are learning to govern a kitchen.”
+
+&emsp;&emsp;“I am learning that a kitchen is not a kingdom.”
+
+&emsp;&emsp;He wrote the new rule beneath the week's account. The trial would continue, with the menu and the cost visible to the men who ate there. The table had not solved the household's obligations. It had made one ordinary obligation easier to share.

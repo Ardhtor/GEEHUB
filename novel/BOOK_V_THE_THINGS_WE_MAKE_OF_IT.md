@@ -5525,3 +5525,45 @@ Joseph closed the notebook. “And after that?”
 &emsp;&emsp;The old route remained closed to them. The documents had not granted permission, and the crossing had not been inspected. But the day had not ended in a refusal. Ryan had found another walk. Chad had a new ridge to reach. Michael had a real problem to understand if the proper permission came. Dusty had a question to put to the agent. Kirk could choose Saturday without making the choice a test of loyalty to any of them.
 
 &emsp;&emsp;The map stayed on the table after lunch. This time, nobody tried to make the line go through the gate.
+
+
+
+# Chapter XXXII — The Match That Had to Be Replayed
+
+&emsp;&emsp;The rematch was postponed before the first card was drawn. Ellis had found a mismatch between the clock's local display and its raw event record, and Joseph refused to let the league pretend that a clean-looking result was the same thing as a trustworthy one. The players complained, some sincerely and some because they had prepared for a contest and did not want to lose the afternoon. Tyler was among the latter. He had trained for the rematch, studied the deck, and arrived ready to win.
+
+&emsp;&emsp;“I don't want another lecture,” Tyler said. “I want to play.”
+
+&emsp;&emsp;“Then you'll get to play,” Joseph replied. “But not on a record we already know how to misunderstand.”
+
+&emsp;&emsp;Joey leaned back in his chair. “That's irritatingly reasonable.”
+
+&emsp;&emsp;The players agreed to a practice match with no league standing. The custom decks stayed intact, but Ellis disconnected the disputed clock and used a visible paper turn sheet. Every action was called aloud and written down by a second player. The procedure was slower. It was also harder to cheat without being seen.
+
+&emsp;&emsp;Tyler drew an opening hand that looked excellent. He set a defensive card, summoned a low-cost creature, and waited for the response. Joseph's first move was deliberately modest. He did not try to impress the room. He watched Tyler's habits: the slight pause before a bluff, the way his hand moved toward the discard pile when he wanted the other player to think he had no answer. Tyler was good. He was also readable.
+
+&emsp;&emsp;The match tightened. Joey spotted an illegal shortcut in the sequence and called it before the next turn. Tyler checked the card text, frowned, and conceded the correction. He did not enjoy it. He accepted it.
+
+&emsp;&emsp;On the final turn, Tyler had a choice between protecting his lead and risking it for a decisive attack. He chose the attack. Joseph had kept one response hidden. The board turned. Tyler lost.
+
+&emsp;&emsp;For a moment he stared at the table. Then he gathered his cards too quickly and knocked one onto the floor. Kirk picked it up and placed it beside his deck, not in his hand.
+
+&emsp;&emsp;“I should have held back,” Tyler said.
+
+&emsp;&emsp;“Maybe,” Joseph replied. “But you made the choice. Don't rewrite it just because you dislike the result.”
+
+&emsp;&emsp;Tyler looked at him. “You would say that.”
+
+&emsp;&emsp;“I would.”
+
+&emsp;&emsp;The room did not rush to comfort him. Ryan asked whether he wanted another game. Tyler said not yet. Micah brought sandwiches from the kitchen: roast chicken, sharp cheddar, mustard, lettuce, and pickled peppers, with crisps and cold apple slices. They ate while Ellis copied the paper record and labelled the match as practice, not league play.
+
+&emsp;&emsp;Later, Tyler asked to see the replay sheet. He studied the turn where he had chosen the attack. He still thought it had been the right move. That mattered. A loss did not have to teach him that he was foolish. It could teach him what the decision had cost, and what he would choose with the same information next time.
+
+&emsp;&emsp;“Run it again tomorrow,” he said.
+
+&emsp;&emsp;“If the clock passes inspection,” Ellis replied.
+
+&emsp;&emsp;“Then inspect it.”
+
+&emsp;&emsp;Kirk watched Tyler put his cards away carefully this time. The rematch had not happened. Something more useful had: the men had refused to let a broken record decide what a player deserved to learn.

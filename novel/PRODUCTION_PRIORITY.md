@@ -24,10 +24,12 @@ Companion records (their filenames retain the old prefix):
 
 ## Other active strands
 
-- *Elias Mchail* — standalone romance through Chapter IV, “Dinner, With Opinions.”
-- *The God Daddies — Production Days* — domestic episodes through Episode XVII, “The Portrait.”
-- *The God Daddies — After the Road* — domestic/building cycle through Chapter IX, “The Footpath.”
-- *The Century Changes Hands* — historical novel through Section V, “The Price of a Working Day.”
+- *Elias Mchail* — standalone romance through Section V, “The Morning Run.”
+- *The God Daddies — Production Days* — domestic episodes through Episode XVIII, “The Wider Frame.”
+- *The God Daddies — After the Road* — domestic/building cycle through Chapter X, “The First Load.”
+- *The Century Changes Hands* — historical novel through Section VI, “The Delivery That Did Not Arrive.”
+
+- *The Adulation of the Gods* — separate mythic journey through Chapter Three, “The Offering That Was Not a Tribute.”
 
 ## Working method
 

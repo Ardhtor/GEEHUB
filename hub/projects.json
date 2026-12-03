@@ -964,8 +964,8 @@
     "group": "myth",
     "status": "active",
     "path": "../hub/FUR_AND_THUNDER_CURRENT_CONTINUITY.md",
-    "summary": "Living Overworld pantheon play archive centered on Ursalon and Kirk at The Quiet That Holds; preserves prior Grokthar history and AI-assistant role replacement, and develops the Quiet Economy, Relic Bazaar, Herbarius's offerings and Root Magic, Toon World, and the gods' recurring cabin collisions.",
-    "description": "Current continuity summary, long-form play archive, pantheon legends, Overworld trade records, and Herbarius's distinct root-magic craft.",
+    "summary": "Living Overworld pantheon archive centered on Ursalon and Kirk at The Quiet That Holds; records their shared cabin stewardship, Ursalon's history with Herbarius, prior Grokthar history and AI-assistant role replacement, the Quiet Economy, Relic Bazaar, Root Magic, Toon World, and recurring cabin collisions.",
+    "description": "Current continuity, long-form play archive, pantheon legends, cabin stewardship, Ursalon and Herbarius's long working alliance, Overworld trade, and Herbarius's root-magic craft.",
     "tags": [
       "fur-and-thunder",
       "overworld",
@@ -980,7 +980,10 @@
       "toon-world",
       "myth",
       "play-archive",
-      "root-magic"
+      "root-magic",
+      "cabin-stewardship",
+      "ursalon-herbarius",
+      "shared-stewardship"
     ],
     "related": [
       "lineage-pantheon",

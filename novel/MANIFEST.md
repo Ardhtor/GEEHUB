@@ -291,3 +291,11 @@ These are substantive manuscript additions, not merely a style directive. They e
 - **Narrative requirement:** Show acceleration across intervals, preserve prior baselines and causal lineage, and let physical scale, strength, presence, capability, social reach and environmental adaptation compound at distinct rates.
 - **Continuity boundary:** Exponential growth is the governing trajectory, not permission for arbitrary jumps or compulsory escalation. Characters retain agency over direction, focus, pause and refusal; a pause does not turn the underlying law into linear growth.
 - **Character canon:** lore/BEEFYTHIQ_BIOGRAPHIES.md now establishes the exponential law in the men's lived experience, the Growth Canvas, training, route planning, visual archive and Papa Murph's expanding shared kitchen.
+
+## Beefythiq — Derek Lunsford's visiting-spirit arc
+
+- **New character record:** characters/records/DEREK_LUNSFORD_SPIRIT.md defines Derek as a fictional supernatural character in the Beefythiq myth-cycle, with a clear boundary between the fictional spirit and the real public figure whose name is used as a creative reference.
+- **Arc:** lore/BEEFYTHIQ_DEREK_LUNSFORD_SPIRIT_ARC.md establishes the mirror's first appearance, temporary possession relay, Laskin Mansion exhibition, kitchen procession mishap, exponential spirit feedback, and the host's own encore.
+- **Host continuity:** Michael Brock and Robert Laskin are included using their existing records. Michael's private and gentle relationship with Kirk remains secret; Robert's established residence and viewing room gain a theatrical use without inventing personal history.
+- **Possession rule:** temporary, invited, revocable, and host-specific. The host remains present and recognisable; no possession may override a boundary, expose private information, or force intimacy.
+- **Tone and growth:** energetic, affectionate comedy. Each visit expands Derek's repertoire, which increases the possibilities and consequences of the next visit. The arc follows Beefythiq's exponential law without flattening the men into identical hosts.

@@ -201,3 +201,8 @@ Chapter XXX, “The Men Who Came by Different Roads,” brings Chad Earl, Dusty 
 
 
 **Book V — 3 December 2026:** Chapter XXXI, “The Road Beyond the Yard,” continues the circle's practical narrative with a western-boundary route inspection. Chad's discovery brings Ryan, Dusty, Michael, Kirk, and Andrew into a shared walk; the route is promising but remains closed pending drainage, crossing, land-control, and access checks. The chapter follows the Laskin Mansion service-house visit in Chapter XXX and does not replace it.
+
+
+## Multi-book continuation — 3 December 2026
+
+New prose has been added to Book II (XLIV), Book III (LXIX), Book IV (XLIII), Book V (XXXII), *The God Daddies After the Road* (X), *The God Daddies’ Ten Ordinary Days* (XVIII), *Elias Mchail* (V), *The Century Changes Hands* (VI), and *The Adulation of the Gods* (Chapter Three). Each continuation advances its own open thread rather than forcing the casts into one shared scene. Book I remains in source-mapping and consolidation; its index is not treated as a finished manuscript.

@@ -1,0 +1,79 @@
+{
+  "id": "scheduled-recording-00259",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "cedar-house",
+  "position": {
+    "x": 11,
+    "y": 47,
+    "z": 0
+  },
+  "camera": {
+    "x": 11,
+    "y": 47,
+    "z": 1.7,
+    "heading": 197,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "joseph",
+    "scale": 19.1,
+    "priorScale": 18.98,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 19.1,
+    "clearance": 0.0524,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 0.9,
+    "relation": "THE HOUSE KEEPS A LIGHT ON"
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "complex",
+      "name": "THE COMPLEX"
+    },
+    {
+      "type": "region",
+      "id": "cedar-house",
+      "name": "CEDAR HOUSE"
+    },
+    {
+      "type": "relation",
+      "title": "THE HOUSE KEEPS A LIGHT ON"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 18.98,
+      "to": 19.1
+    },
+    {
+      "property": "location.regionId",
+      "from": "complex",
+      "to": "cedar-house",
+      "relation": "THE HOUSE KEEPS A LIGHT ON"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0527,
+      "to": 0.0524
+    }
+  ],
+  "intent": "LONG PLAY / THE COMPLEX → CEDAR HOUSE / JOSEPH",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 259,
+    "previousRegionId": "complex",
+    "regionId": "cedar-house",
+    "relation": "THE HOUSE KEEPS A LIGHT ON",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 18.98,
+    "scaleBaselineTo": 19.1
+  },
+  "timestamp": "2026-12-03T19:24:51.588Z"
+}

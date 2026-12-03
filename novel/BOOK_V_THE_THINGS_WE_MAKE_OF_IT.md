@@ -5444,7 +5444,7 @@ Joseph closed the notebook. “And after that?”
 
 &emsp;&emsp;He did not need to rank those forms of affection. He could let them remain distinct, and let each relationship keep its own room to breathe.
 
-# Chapter XXXI — The Permission to Cross
+# Chapter XXXII — The Permission to Cross
 
 &emsp;&emsp;Dusty came back with the documents folded inside a plain blue folder. He had not found a clear public right of way across the parcel. The listing's photographs showed the track, and the sales description referred to access, but the plan supplied to prospective buyers did not establish that walkers could cross the western strip. It might be a private service route. It might be an old arrangement that had never been properly recorded. The documents did not answer the question.
 
@@ -5528,7 +5528,7 @@ Joseph closed the notebook. “And after that?”
 
 
 
-# Chapter XXXII — The Match That Had to Be Replayed
+# Chapter XXXIII — The Match That Had to Be Replayed
 
 &emsp;&emsp;The rematch was postponed before the first card was drawn. Ellis had found a mismatch between the clock's local display and its raw event record, and Joseph refused to let the league pretend that a clean-looking result was the same thing as a trustworthy one. The players complained, some sincerely and some because they had prepared for a contest and did not want to lose the afternoon. Tyler was among the latter. He had trained for the rematch, studied the deck, and arrived ready to win.
 

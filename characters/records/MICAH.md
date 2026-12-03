@@ -6,7 +6,7 @@
 
 ## Presence
 
-Micah is a very large, heavily built adult man, broad through the shoulders and chest and substantial through the legs. He is plainly well endowed, comfortable in his body, and does not invite public inspection. His physical presence is matched by composure, practical competence, exact memory, and a quiet, attentive manner.
+Micah is a tall, big, heavily built adult man, broad through the shoulders and chest and substantial through the legs. He is plainly well endowed, comfortable in his body, and does not invite public inspection. His physical presence is matched by composure, practical competence, exact memory, and a quiet, attentive manner.
 
 ## Kirk and chosen service
 

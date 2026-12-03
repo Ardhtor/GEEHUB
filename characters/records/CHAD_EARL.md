@@ -5,7 +5,7 @@
 
 ## Presence and temperament
 
-Chad is a tall, muscular, bearded white man with the build and restless appetite for experience of a big adventurer. He is happiest when there is somewhere to go, something to climb, a route to test, or a plan that might become a better story once it goes wrong. He is brave, sociable, physically capable, and often more ready to set off than to check whether he has packed everything.
+Chad is a tall, big-framed, muscular, bearded white man with the build and restless appetite for experience of a big adventurer. He is happiest when there is somewhere to go, something to climb, a route to test, or a plan that might become a better story once it goes wrong. He is brave, sociable, physically capable, and often more ready to set off than to check whether he has packed everything.
 
 His spelling is notoriously poor. Messages arrive with missing letters, inventive phonetics, and confident misspellings that he rarely notices. Do not write him as unintelligent: he can read terrain, assess a practical risk, improvise under pressure, and recognise a good opportunity. His written messages are simply chaotic, especially when he is excited or typing in a hurry. The contrast is part of his charm.
 

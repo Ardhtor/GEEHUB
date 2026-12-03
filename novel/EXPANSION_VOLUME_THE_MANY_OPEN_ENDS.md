@@ -4835,3 +4835,39 @@ Kirk laughed again. Joseph's answering smile was small and unguarded. They drank
 When Kirk went back to the workroom, he did not feel that he had promised anything. He felt lighter. Joseph had made him laugh, had listened when the boundary was stated, and had left the next choice where it belonged.
 
 That was not forgiveness. It was not nothing, either.
+
+## LXVIII. The Supper That Was Not a Council
+
+The work had ended late, and the men were hungry enough that nobody wanted another meeting. God Daddy had already dismissed the last report when Santa asked whether the kitchen could keep supper simple. The request was granted. A long table was set with roast pork, crisp-skinned chicken, buttered cabbage, carrots glazed with a little honey, roasted potatoes, green beans with toasted almonds, and a bowl of apples dressed with lemon. There was a sharp mustard sauce for the pork, gravy in a warm jug, and a dish of pickled red cabbage that Joseph immediately moved closer to his place.
+
+Kirk came in with Joey and found the last two chairs open near the middle. He sat down without asking whether anyone had saved them. Joey took the chair beside him, reached for the potatoes, and passed the serving dish along before taking any for himself. Kirk noticed that he had done it without looking around for approval. The gesture was ordinary, and that was why it pleased him.
+
+Santa served God Daddy a slice of pork, some cabbage, and more potatoes than the plate seemed to require. God Daddy inspected the arrangement.
+
+“Are you feeding me or preparing me for winter?”
+
+“Both can be true,” Santa said.
+
+“Ten points for strategic provisioning.”
+
+The men laughed. God Daddy began eating. He was hungry, and the room did not need him to turn supper into a ceremony. He asked the shipping crew how the loaded-trolley test had gone. Sandta gave the result plainly: the turn had been possible with a revised approach, but the margin was narrow and the route still needed a second run with a different load. Ellis had recorded the wheel positions and the clearance. No one called the matter solved.
+
+“Good,” God Daddy said. “A result that knows its limits is worth more than a confident guess.”
+
+He returned to his food. The conversation moved on to the market, a broken kettle, and whether the kitchen should make fish pie the following evening. Santa wanted smoked haddock and leeks beneath a mashed-potato crust. Joseph preferred a little mustard in the sauce. Joey argued for a browned cheese top. The cook, who had been listening, said that all three could submit their suggestions in writing and then laughed when Joseph asked whether the proposal required a formal review.
+
+Kirk ate slowly. The pork was tender beneath the crisp skin, and the mustard cut through its richness. He took more cabbage, then a small portion of the apple salad. Joey asked whether he wanted the last roast potato. Kirk said yes. Joey passed it over without making a joke of the exchange.
+
+Across the table, two men were disagreeing about the league's next round. One wanted a stricter clock; the other thought the current time limit punished players who built careful decks. Andrew listened, then suggested a trial with the clock recorded but not enforced for one evening. The idea was practical enough to survive the argument. They agreed to test it, with the result written down and reviewed afterward.
+
+No decision was made about the weekend market. No relationship was clarified. The trolley route remained subject to another test, and the league's timing rule remained provisional. Supper did not solve these things. It gave the men enough room to talk without treating every disagreement as a crisis, and enough food to make the long day feel finished.
+
+When the plates were cleared, Santa brought out a tray of baked pears with oats, walnuts, cinnamon, and a little brown sugar. God Daddy took one, tasted it, and looked at Santa.
+
+“Ten points.”
+
+“For the pears?”
+
+“For knowing when to stop talking about pears.”
+
+Santa smiled and poured tea. The men stayed at the table a little longer, not because they had been ordered to remain, but because the evening had become comfortable. Then they got up and went their separate ways.

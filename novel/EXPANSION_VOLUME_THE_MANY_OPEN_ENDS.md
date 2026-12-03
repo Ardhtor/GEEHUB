@@ -4954,7 +4954,7 @@ The men laughed, but Andrew kept the trial sheet. The clock had not become a rul
 
 
 
-## LXIX. The Clock That Would Not Agree
+## LXX. The Clock That Would Not Agree
 
 &emsp;&emsp;Ellis brought the league clock into the room with the expression of a man carrying an accusation. The display showed the match duration correctly, but its event log placed the final turn before the penalty that had supposedly caused it. One of the players had already called the result fraudulent. Another insisted that the clock had merely recorded the sequence in a different order. Neither had asked what the machine actually knew.
 

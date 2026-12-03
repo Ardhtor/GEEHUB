@@ -2827,3 +2827,37 @@ Paolo looked at him. “That part does not need to be recorded.”
 The laughter carried through the room. Outside, the new table stood beneath the open sky, plain boards on sound paving, waiting for the next day's bread. It was not a monument, and nobody had called it one. It was simply a place where a man could stop, eat, and continue his journey without having to turn his need into a performance.
 
 Paolo found that he liked the thought of it. He liked even more that Rinaldo had saved him a place.
+
+## Chapter XLIII — The First Meal at the Common Table
+
+The trial began with a delivery of bread and a disagreement about where to put it. Rinaldo wanted the loaves kept beneath a linen cloth near the kitchen door, where he could see them. Paolo thought the table itself should hold the bread, so that a traveller arriving late would not have to ask permission to take a piece. The Master listened to both and asked how they would keep the loaves clean when the carts passed.
+
+They settled on a covered wooden box at the end of the table, raised above the boards and fitted with a simple lid. It was not elegant, but it could be cleaned, moved, and repaired. Enzo checked its feet against the paving. Luca made sure it did not narrow the cart passage. The watchman approved the position because he could see the table from the gate without leaving his post.
+
+At midday the first meal was modest: thick slices of country bread, a pot of white beans simmered with onion, garlic, sage, and olive oil, roasted onions, a platter of tomatoes dressed with vinegar, parsley, and salt, hard cheese, and smoked fish brought by a carter from the river road. Rinaldo had also made a pot of chicken broth with carrots and barley for the men who had worked outside in the morning. There were pears and a dish of olives, along with a small crock of pickled peppers. Water was set out in clay jugs. A jug of watered wine was available for those who wanted it, but nobody was expected to drink.
+
+Paolo took bread, beans, cheese, and two slices of tomato. He added a pepper and ate it with the beans, then went back for broth. Enzo chose the fish and bread first, followed by a bowl of beans. Luca ate quickly, because he had promised to help the watchman move a stack of timber after the meal. Rinaldo remained standing until Paolo caught his sleeve and pointed to the empty place beside him.
+
+“You cannot inspect the table while everyone is eating,” Paolo said.
+
+“I can inspect it from here.”
+
+“You can sit from here.”
+
+Rinaldo sat. He took bread, beans, and a little cheese. Paolo did not comment on the victory. He was learning that Rinaldo's willingness to remain at the table was a better answer than any teasing could have produced.
+
+A carter arrived while they were eating. He stood near the end of the table, uncertain whether the meal was intended for household workers only. The Master explained the trial: a limited midday meal, offered three days a week for one week, with contributions recorded and no obligation imposed on travellers. The carter asked whether he might take bread and beans. Rinaldo told him to sit down and brought another bowl.
+
+The carter had brought a small basket of late plums as payment for a repaired strap. He offered them to the table. Rinaldo accepted them for the kitchen account, then set half in a dish for anyone who wanted them. The exchange was recorded, but the man was not made to feel that he had purchased his place.
+
+After the meal, the men cleared their own bowls. The bread box had kept the loaves clean, though the lid needed a better hinge. The broth pot had emptied first. The tomatoes had gone quickly, and the pickled peppers more slowly. Rinaldo noted the quantities without treating one day's appetite as a forecast for the whole week.
+
+The Master entered the result in the road book: the first meal had been served; the table remained clear of the cart route; the bread box required a hinge adjustment; the food account balanced; the trial would continue on the next scheduled day. The arrangement had not yet become permanent.
+
+Paolo carried the empty plum dish back to the kitchen. Rinaldo followed with the bowls. At the doorway, he said that the next meal should include lentils and perhaps a little sausage if the account allowed it.
+
+“Then you have already planned the next one,” Paolo said.
+
+“I have planned a pot. The men can decide whether they want to eat from it.”
+
+Paolo smiled. The table outside was still only a week's trial, but at midday it had done what it was built to do: let men stop, eat, and return to their work without having to make a ceremony of needing food.

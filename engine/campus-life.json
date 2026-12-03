@@ -1,6 +1,25 @@
 {
-  "cycle": 258,
+  "cycle": 259,
   "events": [
+    {
+      "id": "northgate-campus-00259",
+      "cycle": 259,
+      "world_pulse": 428,
+      "at": "2026-12-03T15:56:29.652583+00:00",
+      "region": "northgate-university",
+      "title": "THE NORTHGATE MATCH",
+      "kind": "sport",
+      "participants": [
+        "Noah Bell",
+        "Adrian Varga",
+        "Dan Roman"
+      ],
+      "description": "Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.",
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-03T15:56:29.652583+00:00",
+      "inscription": "same-event",
+      "inscription_source": "northgate-campus-engine"
+    },
     {
       "id": "northgate-campus-00258",
       "cycle": 258,
@@ -4578,51 +4597,31 @@
       "occurred_at": "2026-11-07T20:32:40.903661+00:00",
       "inscription": "same-event",
       "inscription_source": "northgate-campus-engine"
-    },
-    {
-      "id": "northgate-campus-00019",
-      "cycle": 19,
-      "world_pulse": 188,
-      "at": "2026-11-07T20:24:04.615991+00:00",
-      "region": "northgate-university",
-      "title": "THE MUSIC SOCIETY REHEARSAL",
-      "kind": "music",
-      "participants": [
-        "Adrian Varga",
-        "Elliot Ward",
-        "Dan Roman"
-      ],
-      "description": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
-      "status": "OCCURRED_AND_INSCRIBED",
-      "occurred_at": "2026-11-07T20:24:04.615991+00:00",
-      "inscription": "same-event",
-      "inscription_source": "northgate-campus-engine"
     }
   ],
   "attendance": {
-    "Dan Roman": 198,
+    "Dan Roman": 199,
     "Marek Ionescu": 139,
     "Elliot Ward": 159,
-    "Noah Bell": 159,
-    "Adrian Varga": 159
+    "Noah Bell": 160,
+    "Adrian Varga": 160
   },
   "last_event": {
-    "id": "northgate-campus-00258",
-    "cycle": 258,
-    "world_pulse": 427,
-    "at": "2026-12-03T15:56:10.335961+00:00",
-    "region": "founders-dormitory",
-    "title": "A ROOM FULL OF PROJECTS",
-    "kind": "making",
+    "id": "northgate-campus-00259",
+    "cycle": 259,
+    "world_pulse": 428,
+    "at": "2026-12-03T15:56:29.652583+00:00",
+    "region": "northgate-university",
+    "title": "THE NORTHGATE MATCH",
+    "kind": "sport",
     "participants": [
-      "Dan Roman",
-      "Marek Ionescu",
+      "Noah Bell",
       "Adrian Varga",
-      "Elliot Ward"
+      "Dan Roman"
     ],
-    "description": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
+    "description": "Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.",
     "status": "OCCURRED_AND_INSCRIBED",
-    "occurred_at": "2026-12-03T15:56:10.335961+00:00",
+    "occurred_at": "2026-12-03T15:56:29.652583+00:00",
     "inscription": "same-event",
     "inscription_source": "northgate-campus-engine"
   },

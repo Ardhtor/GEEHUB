@@ -3325,3 +3325,11 @@ NICK: A detail returns in GROWTH CANVAS: Fabric settles across a broader back wh
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was research/embodied-scale/README.md.
 
 Rule: comparison can become differentiation
+
+### Pulse 428 — ROUTE_OPEN / GROWTH CANVAS / 2026-12-03T15:56:29.567078+00:00
+
+SETH: A line becomes visible between GROWTH CANVAS and THE COMPLEX. The archive names the relation "KISS = CONTINUITY".
+
+NICK: A relationship survives transformation because the new form still remembers the old one. The current place remains visible; the route is open, but nobody has crossed it yet.
+
+Rule: arrival activates aftermath

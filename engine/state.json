@@ -1,5 +1,5 @@
 {
-  "pulse": 427,
+  "pulse": 428,
   "events": [
     {
       "pulse": 1,
@@ -8411,6 +8411,28 @@
       "occurred_at": "2026-12-03T15:56:10.239795+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000428",
+      "pulse": 428,
+      "time": "2026-12-03T15:56:29.567078+00:00",
+      "actor": "KIRK",
+      "world": "GROWTH CANVAS",
+      "region_id": "growth",
+      "previous_region_id": "growth",
+      "phase": "ROUTE_OPEN",
+      "source": "research/embodied-scale/README.md",
+      "desire_state": "tension",
+      "action": "SETH: A line becomes visible between GROWTH CANVAS and THE COMPLEX. The archive names the relation \"KISS = CONTINUITY\".\n\nNICK: A relationship survives transformation because the new form still remembers the old one. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "narrative_rule": "arrival activates aftermath",
+      "relation": "KISS = CONTINUITY",
+      "next_region": "complex",
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-03T15:56:29.567078+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -8461,14 +8483,14 @@
     "northgate-library": 360,
     "athletic-commons": 336.5
   },
-  "pressure": 0.9400000000000001,
+  "pressure": 1.0,
   "memory": 1.0,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 10,
     "creative/luke-bwomph.json": 24,
     "lore/DEEP_LORE.md": 21,
     "world.json": 22,
-    "research/embodied-scale/README.md": 22,
+    "research/embodied-scale/README.md": 23,
     "archive/male-harem/README.md": 18,
     "research/embodied-scale/colossal-escalation.json": 31,
     "projects.json": 9,
@@ -8486,14 +8508,19 @@
     "worlds/athletic-commons/README.md": 13,
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
-  "next_region": null,
-  "phase": 2,
+  "next_region": "complex",
+  "phase": 3,
   "active_region": "growth",
-  "current_phase": "MEMORY",
-  "current_desire_state": "recognition",
-  "current_question": "Which detail remains from the prior state?",
-  "current_narrative_rule": "comparison can become differentiation",
-  "next_relation": null,
+  "current_phase": "ROUTE_OPEN",
+  "current_desire_state": "tension",
+  "current_question": "Which existing relation now becomes traversable?",
+  "current_narrative_rule": "arrival activates aftermath",
+  "next_relation": {
+    "title": "KISS = CONTINUITY",
+    "text": "A relationship survives transformation because the new form still remembers the old one.",
+    "from": "growth",
+    "to": "complex"
+  },
   "long_play": {
     "cycle": 258,
     "agent": "andrew",

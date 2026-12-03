@@ -807,3 +807,11 @@ NICK: A detail returns in GROWTH CANVAS: Fabric settles across a broader back wh
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was research/embodied-scale/README.md.
 
 Source retained: world.json. Pressure 0.94; memory 1.00.
+
+## GROWTH CANVAS / pulse 428 / ROUTE_OPEN
+
+SETH: A line becomes visible between GROWTH CANVAS and THE COMPLEX. The archive names the relation "KISS = CONTINUITY".
+
+NICK: A relationship survives transformation because the new form still remembers the old one. The current place remains visible; the route is open, but nobody has crossed it yet.
+
+Source retained: research/embodied-scale/README.md. Pressure 1.00; memory 1.00.

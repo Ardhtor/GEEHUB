@@ -389,3 +389,15 @@ The weekend includes camp setup, two evenings around the fire ring, a private ri
 - **Application support:** The Atlas now distinguishes project-to-project related references from explicit territory links. Five exact project/territory matches are authored in hub/projects.json; the shared runtime consumes only territory_id and territory_ids, and the Atlas reports whether its data came from the live repository or IndexedDB fallback. Actor locations remain unresolved unless an explicit location is recorded.
 
 Book I remains a source-consolidation task. No new chapter was appended to its index, and no incomplete source branch is represented as a finished manuscript.
+
+## Manuscript continuation — 3 December 2026, evening
+
+- **Book II — *The Golden Lion and the Seven Great Houses*:** Chapter XLVIII, “The Rain on the Upper Stones,” follows the storm with a drainage check and discovery of an old maintenance sketch. The hatch and hidden wedge remain uninspected; records and a safe access plan are required first.
+- **Book III — *The Many Open Ends*:** Section LXXIII, “The Player Who Knew the Pattern,” introduces an automated cheating flag challenged by the player it concerns. The league separates detection from accusation and drafts a review process; no sanction is imposed before evidence is adequate.
+- **Book IV — *Knowing What to Do in the Situation*:** Chapter XLVII, “The Copy That Stayed in the Drawer,” continues Joseph's restraint around Kirk and prevents an obsolete stair drawing from becoming false authority. The maintenance team retains responsibility for current inspection.
+- **Book V — *The Things We Make of It*:** Chapter XXXVII, “The Schedule That Belonged to the Crew,” gives the shipping crew a two-week operational trial, including stop-work authority, change records, and control of daily movement order.
+- **The God Daddies After the Road:** Chapter XI, “The Drainage Before the Gravel,” keeps the lower cart route closed while the outlet and drainage design are checked.
+- **The God Daddies' Ten Ordinary Days:** Episode XIX, “The Photograph Nobody Had to Keep,” makes image consent and private household memory explicit without turning every moment into a public record.
+- **Elias McHail:** Section VI, “The Second Invitation,” lets Elias and the narrator meet Mark and Daniel without forcing a relationship label or premature decision.
+- **The Century Changes Hands:** Section VII, “The Fee at the Counter,” carries changing bank fees into the shop's cash forecast and supplier decisions.
+- **The Adulation of the Gods:** Chapter Four, “The God Who Waited for the Answer,” has Neptune postpone a ceremony so an attendant can receive care and rest; the attendants help revise the work arrangements.

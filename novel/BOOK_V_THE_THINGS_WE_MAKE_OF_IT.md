@@ -5038,3 +5038,66 @@ Joseph closed the notebook. “And after that?”
 &emsp;&emsp;Tyler sat down again. “All right. Beat me, then.”
 
 &emsp;&emsp;The match resumed. Neither man made it easy for the other. That was the point.
+
+# Chapter XXVIII — The Table Between Rounds
+
+&emsp;&emsp;The match ended with Tyler's final card still on the table and Joseph looking at the board as though the result might improve if he gave it another minute. It did not. Tyler had won by one point, having held back a response for three turns and used it only when Joseph committed to the line he had been trying to force. The room gave him the recognition he had earned. Tyler accepted it with a short nod, but his attention stayed on Joseph. He wanted to know whether the man would call the win lucky.
+
+&emsp;&emsp;Joseph gathered his cards carefully. “You read the second move. I thought you were protecting the wrong lane.”
+
+&emsp;&emsp;“I was protecting the one you wanted me to abandon.”
+
+&emsp;&emsp;“Good.” Joseph squared the deck. “I won't make that mistake twice.”
+
+&emsp;&emsp;Tyler smiled. He had wanted the win, but he had wanted this answer almost as much. A lesser opponent would have blamed the draw, the wording, or the interruption. Joseph gave him the truth without making it easy. Tyler began to put the cards away, then stopped when Andrew announced that the kitchen had sent up food and that nobody was to touch the table until the decks were boxed.
+
+&emsp;&emsp;The food arrived in two large covered dishes, a basket of dark rye and seeded rolls, a bowl of pickled beetroot, sliced cucumbers in dill vinegar, and a pot of mustard cream. The first dish held roast chicken with crisp skin, its pan juices spooned over onions and carrots; the second was a thick barley-and-mushroom stew with white beans, celery, and enough black pepper to warm the back of the throat. There were roasted potatoes with browned edges, cabbage cooked down with apple and caraway, and a green salad sharp with mustard vinaigrette. Someone had brought a plate of sliced cheese and another of cold smoked fish. It was not a ceremonial spread. It was the practical abundance of a kitchen that expected hungry men to come back for seconds.
+
+&emsp;&emsp;God Daddy lifted the lid from the chicken. “At last, an opponent whose rules are comprehensible.”
+
+&emsp;&emsp;“You complained about the salt yesterday,” Andrew said.
+
+&emsp;&emsp;“I was right yesterday.”
+
+&emsp;&emsp;“You ate three portions.”
+
+&emsp;&emsp;“My objections were not to the quantity.”
+
+&emsp;&emsp;Santa laughed and began serving the stew. He gave Kirk a bowl first, then passed the ladle to Micah without assuming that Micah would serve everyone else. Micah filled his own plate, choosing chicken, potatoes, and a large spoonful of cabbage. He had been on his feet most of the morning and was hungry enough to stop pretending that a small lunch would do. Kirk noticed, and Micah caught him looking.
+
+&emsp;&emsp;“I know how much I need,” Micah said.
+
+&emsp;&emsp;“I wasn't going to argue.”
+
+&emsp;&emsp;“You were thinking about it.”
+
+&emsp;&emsp;Kirk laughed and reached for the beetroot. Its vinegar cut through the richness of the chicken, and the cold crunch of cucumber made him realise how long he had been sitting in the warm room without moving. He ate steadily. The meal gave the afternoon a different scale: plates passed from hand to hand, the scrape of a serving spoon, bread torn rather than sliced, men talking with their mouths empty and returning to the same argument only after they had swallowed. The duel had mattered. So did lunch.
+
+&emsp;&emsp;Joey took the smoked fish with rye bread, dill, and a little mustard cream. He liked the salt and the clean, cold flavour, and he liked that the meal did not demand conversation from him. Across the table, Joseph ate roast chicken and potatoes, keeping one eye on the cards boxed beside Andrew's chair. Their histories did not disappear because they shared a meal. Nor did every silence require an explanation. Kirk was glad of that. He could enjoy the food, Joey's quiet company, and the ordinary noise of the room without turning any one of them into a declaration.
+
+&emsp;&emsp;Andrew had brought a notebook, but he left it closed until the plates were mostly empty. He wanted to record the match while the sequence was fresh; he also knew that asking men to reconstruct a game while they were still hungry made for poor evidence. He took the last piece of rye, wiped up the mushroom gravy, and only then opened the notebook. The record separated the result from the ruling question, listed the revised wording, and preserved the fact that Joseph had disclosed the loophole before using it. Tyler read the entry and asked that the note also record his delayed response as a deliberate play rather than a lucky draw.
+
+&emsp;&emsp;“It was deliberate,” Joseph said. “Put that in.”
+
+&emsp;&emsp;Andrew did.
+
+&emsp;&emsp;The afternoon did not become a tournament. Some men went back to work; others stayed to test the amended wording. God Daddy took a second cup of coffee and proposed a new card whose only effect was to make an opponent explain his strategy aloud. Andrew rejected it as an instrument of psychological warfare. God Daddy said that was precisely why it belonged in the game. Santa suggested a version that required the player to reveal one public objective, not a hidden hand. They argued over the difference until the coffee was gone.
+
+&emsp;&emsp;Later, when the room had emptied, Kirk found a plate covered in the kitchen with two pieces of roast chicken, potatoes, and a roll. Micah had put it aside after noticing that Kirk had been pulled into the rules discussion before he finished eating. There was also a small dish of cabbage and a spoonful of mustard cream. Kirk stood with the plate in his hands, unexpectedly moved by the practical attention. Micah had not made a performance of caring for him. He had simply remembered that Kirk had not finished lunch.
+
+&emsp;&emsp;“You saved me food.”
+
+&emsp;&emsp;“You were still talking when the dishes went back.”
+
+&emsp;&emsp;“You could have eaten it.”
+
+&emsp;&emsp;“I did eat. This was extra.”
+
+&emsp;&emsp;Kirk sat beside him. The chicken was still tender, the potatoes had softened under their cover, and the roll was good for gathering the last of the mustard sauce. He did not need to turn the gesture into a debt. Micah did not ask him to. They ate together at the smaller table, talking about the next day's work and whether the western passage would be quiet enough for a walk before breakfast.
+
+&emsp;&emsp;Supper came later and was less elaborate: tomato and white-bean soup, toasted bread rubbed with garlic, a tray of roasted peppers and courgettes, sliced sausage, and a bowl of apples. The kitchen had used the remaining roast chicken in a separate dish with rice, herbs, and lemon. Nobody complained that the meal repeated ingredients from lunch. The cooks had made the food stretch without making it feel like a lesser meal. God Daddy added black pepper to his soup, tasted it, and added more. Santa passed him the bread before he could ask.
+
+&emsp;&emsp;At the far end of the table, Tyler was describing the final turn of the duel with his hands. He had not softened the account to make himself look clever; he explained where he had nearly changed his mind and why he had held the response. Joseph interrupted once to correct the order of two cards. Tyler checked the record and conceded the point. Then Joseph admitted that he had read Tyler's first move incorrectly. Their argument grew more precise rather than more hostile. They were already planning the rematch, though neither called it settled.
+
+&emsp;&emsp;Kirk watched the bowls empty and the bread basket pass around again. The men had spent the day disputing fairness, testing a rule, winning, losing, and deciding what to do next. They had also eaten three times, each meal answering a different need: enough food before a long session, a pause in which the result could settle, and a quieter supper after the work was done. Nobody had to earn a place at the table by winning. Nobody had to lose gracefully before he was allowed to eat. The cards could wait until morning.
+

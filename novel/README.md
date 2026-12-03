@@ -137,7 +137,7 @@ This is the local navigation page for `novel/`. The lists below link to immediat
 
 ## Book III — The Many Open Ends
 
-- [The Many Open Ends — working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Book III source; current narrative reaches Section LXVII, “The Cup Without a Claim,” where Kirk and Joseph repair a cabinet hinge and share coffee without confusing happiness with forgiveness.
+- [The Many Open Ends — working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Book III source; current narrative reaches Section LXVIII, “The Supper That Was Not a Council,” where the men share an informal supper while preserving unresolved operational and personal questions.
 
 ## Kirk Expedition — separate long-form narrative
 

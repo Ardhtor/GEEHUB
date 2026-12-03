@@ -5567,3 +5567,67 @@ Joseph closed the notebook. “And after that?”
 &emsp;&emsp;“Then inspect it.”
 
 &emsp;&emsp;Kirk watched Tyler put his cards away carefully this time. The rematch had not happened. Something more useful had: the men had refused to let a broken record decide what a player deserved to learn.
+
+# Chapter XXXIV — A Game Without a Clock
+
+&emsp;&emsp;The clock remained disconnected when the men gathered for the next practice match. Ellis had posted the temporary rule beside the table: actions would be called aloud, entered on a paper turn sheet, and checked by a second player before the next turn began. The match would have no league standing. Nobody was to pretend otherwise.
+
+&emsp;&emsp;Tyler chose to play Joseph again. He had lost the previous match and still believed his final attack had been the right decision. He wanted to know whether he could make it work with a different opening, not whether the others could reassure him that he had played well.
+
+&emsp;&emsp;“Same decks?” Joseph asked.
+
+&emsp;&emsp;“Same decks.”
+
+&emsp;&emsp;“No changes?”
+
+&emsp;&emsp;“Not until I've tested the line.”
+
+&emsp;&emsp;Joseph nodded. He respected the decision. A deck was not a collection of cards that needed to be replaced whenever a player lost. It was an argument about what kind of game the player wanted to make.
+
+&emsp;&emsp;Joey sat beside Ellis with the paper sheet. Kirk took the chair behind Tyler. Micah brought water and a plate of sandwiches, then chose to watch rather than take a place at the table. He had been working all morning and wanted the company without another contest.
+
+&emsp;&emsp;Tyler opened with a defensive card and a modest creature. Joseph answered with a card called *Open Gate*, which allowed him to move a resource from the reserve to the field but required him to expose his next action. Tyler read the text twice.
+
+&emsp;&emsp;“You want me to know what you're doing.”
+
+&emsp;&emsp;“I want you to decide what to do with the knowledge.”
+
+&emsp;&emsp;Tyler chose not to interrupt. He built a counter on the opposite lane and held his response. The turn sheet recorded the move, Joey checked the wording, and the match continued.
+
+&emsp;&emsp;Three turns later, Joseph played *Borrowed Crown*. It looked like a powerful advantage, but the card's effect lasted only until the next player's turn. Tyler had seen the timing. He used a low-value response to make Joseph spend the card early, then moved his own strongest piece into the open lane.
+
+&emsp;&emsp;Joseph smiled. “Better.”
+
+&emsp;&emsp;“Don't compliment me while I'm trying to beat you.”
+
+&emsp;&emsp;“I can do both.”
+
+&emsp;&emsp;The match turned on the final exchange. Tyler could protect his lead with a safe move or use *Last Lantern*, a card that would expose his remaining reserve in exchange for one decisive attack. He studied the field. He remembered the previous loss and the temptation to change his mind simply because he disliked how the last game had ended.
+
+&emsp;&emsp;This time he chose the safe move. Joseph had kept a response, but it was not enough to reverse the result. Tyler won by two points.
+
+&emsp;&emsp;He did not leap up or demand a replay. He looked at the board, checked the paper sheet, and let himself enjoy the win.
+
+&emsp;&emsp;“That was better,” he said.
+
+&emsp;&emsp;Joseph examined the final turn. “You gave up the attack.”
+
+&emsp;&emsp;“I gave up the attack I couldn't prove would work.”
+
+&emsp;&emsp;“You could have won by more.”
+
+&emsp;&emsp;“I could have lost by more.”
+
+&emsp;&emsp;Joey finished checking the record. “The result is correct.”
+
+&emsp;&emsp;Kirk looked at Tyler. “Are you satisfied?”
+
+&emsp;&emsp;“For now.”
+
+&emsp;&emsp;Joseph gathered his cards. “Then I want another game.”
+
+&emsp;&emsp;“Tomorrow,” Tyler said. “I want to keep this one as a win for a day.”
+
+&emsp;&emsp;Nobody argued. Micah passed around the sandwiches: roast turkey, cheddar, mustard, lettuce, and pickled red onion on seeded rolls, with crisps and sliced pears. Tyler took one and sat back. He had won, and he did not need to turn the victory into a new obligation.
+
+&emsp;&emsp;The clock stayed disconnected. The paper sheet was signed by both players and checked by Joey. Ellis filed it as a practice result, not a league record. The men had played a fair game without a functioning clock, and Tyler had learned that a loss could be studied without being erased—and that a win could be enjoyed without being made into a demand.

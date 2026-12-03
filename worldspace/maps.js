@@ -2,7 +2,7 @@ const $=id=>document.getElementById(id);
 const NS='http://www.w3.org/2000/svg', W=1000,H=700;
 const svg=$('mapSvg');
 const state={scale:'WORLD',layers:new Set(['ROUTES','PLACES','MEMORY']),selected:null,projectTerritory:'all',projectQuery:''};
-let data={world:null,spatial:null,detailed:null,current:null,worldState:null,currentWorld:null,projects:[],territories:[],unmappedTerritories:[],actors:[]};
+let data={world:null,spatial:null,detailed:null,current:null,worldState:null,currentWorld:null,projects:[],territories:[],unmappedTerritories:[],actors:[],sources:{}};
 function initTheme(){
  const body=document.body,button=$('themeToggle');
  let saved='dark';try{saved=localStorage.getItem('geehub-theme')||'dark';}catch{}
@@ -94,7 +94,8 @@ function renderProjectList(){
   const meta=htmlNode('small',{text:(project.status||'status unrecorded')+' · '+(project.territoryIds.length?project.territoryIds.join(', '):'no territory link')},a);
   if(!project.path||project.path==='#'){a.removeAttribute('href');a.setAttribute('aria-disabled','true');}
  }
- $('projectCount').textContent=rows.length+' project records'+(rows.length>18?' · showing first 18':'');
+ const linkedCount=data.projects.filter(project=>project.territoryIds.length>0).length;
+ $('projectCount').textContent=rows.length+' project records'+(rows.length>18?' · showing first 18':'')+' · '+linkedCount+' territory-linked · '+data.unlinkedTerritoriesCount+' unlinked';
 }
 function renderConstellation(){
  const select=$('projectTerritory');if(!select)return;
@@ -129,7 +130,7 @@ async function load(){
   data.world=snapshot.world;data.spatial=snapshot.spatial;data.detailed=detailedResponse;
   data.worldState=snapshot.worldState;data.current=data.worldState?.activeEncounter||null;
   data.currentWorld=snapshot.currentWorld;data.projects=snapshot.projects;
-  data.territories=snapshot.territories;data.unmappedTerritories=snapshot.unmappedTerritories;data.actors=snapshot.actors;
+  data.territories=snapshot.territories;data.unmappedTerritories=snapshot.unmappedTerritories;data.actors=snapshot.actors;data.sources=snapshot.sources;data.unlinkedTerritoriesCount=snapshot.unlinkedProjects.length;
   renderStoryPin();renderConstellation();
   state.layers=new Set(['ROUTES','PLACES','MEMORY']);
   render();
@@ -144,7 +145,8 @@ async function load(){
     }
    }
   });
-  $('status').textContent='DATA LOADED / '+data.territories.length+' TERRITORIES / '+data.projects.length+' PROJECT RECORDS / '+data.actors.length+' ACTOR RECORDS';
+  const cached=Object.entries(data.sources).filter(([,source])=>source!=='repository').map(([key])=>key);
+  $('status').textContent='DATA LOADED / '+data.territories.length+' TERRITORIES / '+data.projects.length+' PROJECTS / '+data.actors.length+' ACTOR EVENTS'+(cached.length?' / CACHED: '+cached.join(', '):' / REPOSITORY SNAPSHOT');
  }catch(error){$('status').textContent='ATLAS DATA COULD NOT LOAD';$('detailText').textContent='Run a local web server from the repository root, then open /worldspace/maps.html. '+error.message;}
 }
 load();

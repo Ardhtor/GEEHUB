@@ -26,9 +26,9 @@ The formal-unformal arrangement that now serves the cabin developed years later,
 
 A particularly dense season of visitation had left the house carrying more residue than he could clear between arrivals. Sleep had become thin. The central beam had started to hold a low electrical memory of too many grounded storms. Ursalon, practical about limits even then, went looking for the kind of help that would not turn the cabin into another stage.
 
-He found Herbarius at the tree line before dawn, as if the request had traveled ahead through the roots. There was no negotiation. Herbarius came inside, listened to the house, performed the first major settling of the beam, and left the earliest version of a continuity anchor.
+He found Herbarius at the tree line before dawn, as if the request had traveled ahead through the roots. There was no negotiation. Herbarius came inside, listened to the house, performed the first major settling of the beam, and left a continuity anchor.
 
-This is the history behind the later documented working, [Settling the Beam](HERBARIUS_ROOT_MAGIC.md#a-specific-working-settling-the-beam), and the single dormant coil that remains on the shelf above the stove. The cabin's present anchor is not a duplicate of the original or a general-purpose charm; it is the continuity object left by this particular working.
+This is the history behind the later documented working, [Settling the Beam](HERBARIUS_ROOT_MAGIC.md#a-specific-working-settling-the-beam), and the single dormant coil that remains on the shelf above the stove. That coil is the one and only continuity anchor prepared for this working. Herbarius made no duplicate, and the anchor is not a general-purpose charm; it is the continuity object left by this particular conversation between Herbarius, the vine, Ursalon, Kirk, and the cabin.
 
 Ursalon, in return, began the practice of leaving portable broth, hearth-scented cloth, and occasional quiet reports where Herbarius would find them. That exchange pattern has continued, with minor refinements, ever since.
 

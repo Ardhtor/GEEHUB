@@ -93,3 +93,33 @@ And beneath Olympus, far below the roots of the mountain, something ancient stir
 - **Transmission:** Contact establishes the first bond, but acceptance and adaptation determine what follows. The principle spreads through relationships and encounters.
 - **The Brotherhood Cycle:** A network of distinct beings whose growth becomes mutually generative. Rivalry may initiate contact, but shared development changes the meaning of strength.
 - **Unresolved:** Athena has not determined whether Beefythiq has an originating intelligence. Something beneath Olympus has now responded to its presence.
+
+## V. The Table Beneath Olympus
+
+Athena found them in the lower hall after the training ground had emptied. Zeus was still arguing that Ares had improved because he had finally been given a worthy opponent. Hercules said that Ares had improved because he had listened. Neptune, who had watched both men, said that they were describing different parts of the same event and should stop pretending one explanation could own it.
+
+A meal had been laid out in the hall. There was roast lamb with rosemary, whole fish baked with lemon and fennel, barley cooked with mushrooms, bowls of olives, warm flatbread, lentils with garlic, grilled aubergines, figs, dates, and a sharp cheese that Ares claimed was stronger than some of the minor gods. Honey and thick yoghurt stood beside the fruit. The food had been prepared for the returning company, not as a reward for victory. Athena had insisted on that distinction.
+
+Zeus took the largest portion of lamb and poured wine. Neptune chose fish, lentils, and olives. Hercules filled his plate with lamb, barley, bread, and aubergine. Ares took nearly everything, then returned for more bread. He had spent the afternoon treating hunger as an inconvenience and now found that his body had a more persuasive opinion.
+
+“You are eating as though the contest is still underway,” Hercules said.
+
+“It is,” Ares replied. “I am recovering.”
+
+“Then recover without making it a contest.”
+
+Ares looked at him, ready with an answer, but the food interrupted the performance. He tore a piece of bread and used it to gather the lentils from the edge of his plate. For a while, the gods ate. The silence was not submission. It was the simple recognition that even immortals had to attend to the bodies through which they acted.
+
+Zeus noticed that the golden pulse beneath his skin had quietened. It had not disappeared; it moved with his breathing, no longer demanding that every moment become a demonstration. Neptune felt something similar in the deep pressure of his chest. Hercules's strength settled into his limbs as a resource rather than a command. Ares found that his hands had stopped trembling. None of them had become less powerful. They had begun to understand the difference between being transformed and being perpetually on display.
+
+Athena asked each of them what he had learned. Zeus said that command could make room for another man's strength without surrendering itself. Neptune said that pressure needed an outlet or it became destructive. Hercules said that endurance included rest and that accepting help did not cancel effort. Ares resisted the question longest.
+
+“I learned that I want to be seen winning,” he said at last. “But I don't want every man beside me to lose.”
+
+Hercules raised his cup. “That is a beginning.”
+
+Ares did not thank him. He did, however, pass the bread.
+
+The meal did not settle the question of what had stirred beneath Olympus. It did establish a new practice among the gods: after a transformation or contest, they would gather without requiring a winner to preside and without making the changed body the only subject of conversation. They would eat, speak, disagree, and decide what the next day required.
+
+Athena added the practice to her record. The Brotherhood Cycle had acquired a table, and the table had become part of its mechanism. Growth could begin in pressure, rivalry, desire, or contact. It could only become a shared life if the transformed were allowed to return to ordinary company.

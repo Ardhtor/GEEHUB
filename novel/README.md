@@ -133,7 +133,7 @@ This is the local navigation page for `novel/`. The lists below link to immediat
 
 ## Book II — The Golden Lion and the Seven Great Houses
 
-- [The Golden Lion and the Seven Great Houses](../lore/MUSCLE_MYTH_GENTLE_KING_LION.md) — the numbered second book, a distinct long-form saga through Chapter XLII, “The Table Outside the Kitchen.”
+- [The Golden Lion and the Seven Great Houses](../lore/MUSCLE_MYTH_GENTLE_KING_LION.md) — the numbered second book, a distinct long-form saga through Chapter XLIII, “The First Meal at the Common Table.”
 
 ## Book III — The Many Open Ends
 
@@ -178,9 +178,9 @@ The Kirk Expedition is an independent, unnumbered narrative. It follows the chan
 
 ## Book IV — The Office
 
-- [Book IV — The Art of Being Unforgivable](./BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md) — Chapter XLI, “The Hour He Did Not Ask For,” continues the Cave's practical work and develops Kirk and Joseph's chosen companionship without treating it as forgiveness.
+- [Book IV — The Art of Being Unforgivable](./BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md) — Chapter XLII, “Lunch Without a Verdict,” continues the Cave's practical work and develops Kirk and Joseph's chosen companionship without treating it as forgiveness.
 
 
 ## Book V — The Things We Make of It
 
-- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter XXVIII, “The Table Between Rounds.” Recent chapters give the men stronger, more direct titles as their choices sharpen: Micah's own terms, the duelists' table, the crew taking command, the test of defeat, and the computer's cheating. Chapter XXVIII gives the duelling group a full day of meals and establishes food as part of the men's ordinary continuity.
+- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter XXIX, “Breakfast Before the Rematch.” Recent chapters give the men stronger, more direct titles as their choices sharpen: Micah's own terms, the duelists' table, the crew taking command, the test of defeat, and the computer's cheating. Chapter XXVIII gives the duelling group a full day of meals and establishes food as part of the men's ordinary continuity.

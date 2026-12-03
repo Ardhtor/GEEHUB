@@ -95,7 +95,7 @@ function renderProjectList(){
   if(!project.path||project.path==='#'){a.removeAttribute('href');a.setAttribute('aria-disabled','true');}
  }
  const linkedCount=data.projects.filter(project=>project.territoryIds.length>0).length;
- $('projectCount').textContent=rows.length+' project records'+(rows.length>18?' · showing first 18':'')+' · '+linkedCount+' territory-linked · '+data.unlinkedTerritoriesCount+' unlinked';
+ $('projectCount').textContent=rows.length+' project records'+(rows.length>18?' · showing first 18':'')+' · '+linkedCount+' territory-linked · '+data.unlinkedProjectsCount+' unlinked';
 }
 function renderConstellation(){
  const select=$('projectTerritory');if(!select)return;
@@ -130,7 +130,7 @@ async function load(){
   data.world=snapshot.world;data.spatial=snapshot.spatial;data.detailed=detailedResponse;
   data.worldState=snapshot.worldState;data.current=data.worldState?.activeEncounter||null;
   data.currentWorld=snapshot.currentWorld;data.projects=snapshot.projects;
-  data.territories=snapshot.territories;data.unmappedTerritories=snapshot.unmappedTerritories;data.actors=snapshot.actors;data.sources=snapshot.sources;data.unlinkedTerritoriesCount=snapshot.unlinkedProjects.length;
+  data.territories=snapshot.territories;data.unmappedTerritories=snapshot.unmappedTerritories;data.actors=snapshot.actors;data.sources=snapshot.sources;data.unlinkedProjectsCount=snapshot.unlinkedProjects.length;
   renderStoryPin();renderConstellation();
   state.layers=new Set(['ROUTES','PLACES','MEMORY']);
   render();

@@ -449,3 +449,29 @@ Joseph looked at him.
 “For a while,” Tyler added.
 
 They returned to the house by the existing track. The orchard remained wet, the stakes stood in their new positions, and the path had become a little less imaginary.
+
+
+
+### X — The First Load
+
+&emsp;&emsp;The new orchard path was still a proposal on paper, but Tyler had asked whether they could test it with a loaded garden cart. Bill said they could test a short section after the drainage work had been inspected. He would not let enthusiasm substitute for a safe surface, and Tyler accepted the condition with less complaint than Kirk expected.
+
+&emsp;&emsp;Luke arrived with the cart and a list of what they meant to carry: compost, two bags of gravel, a box of tools, and a folded tarp. The load was ordinary, which made it a better test than an empty cart. They checked the wheels, the handles, and the weight distribution before moving. Bill walked the lower section first and marked a soft patch near the bend.
+
+&emsp;&emsp;God Daddy came out in a broad shirt, looked at the cart, and declared that it was “a very small parade with an unusually poor brass section.” Santa followed with a thermos and a paper bag of cheese rolls. Kirk took one, still warm, and stood with them while Luke checked the straps.
+
+&emsp;&emsp;The cart moved cleanly over the upper stretch. At the bend, its left wheel sank slightly into the soft ground. Tyler stopped at once. Nobody tried to pull it through. They unloaded the gravel onto the firm edge, lifted the wheel free, and recorded the rut.
+
+&emsp;&emsp;“That's the point of a test,” Bill said. “It tells us where the path is not ready.”
+
+&emsp;&emsp;God Daddy looked at the rut. “I was hoping for a triumph.”
+
+&emsp;&emsp;“You got an answer,” Santa said.
+
+&emsp;&emsp;“I prefer triumphs.”
+
+&emsp;&emsp;“You prefer applause.”
+
+&emsp;&emsp;“I can prefer two things.”
+
+&emsp;&emsp;They ate the cheese rolls on the porch. Luke updated the production note: upper section passed with the test load; lower bend failed; no routine cart traffic until the ground was repaired and retested. The gravel remained where they had placed it, ready for the next authorised stage. The path was becoming real through the same process as everything else there: a desire, a test, a failure that could be described, and a better decision.

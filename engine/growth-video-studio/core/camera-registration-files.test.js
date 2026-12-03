@@ -725,6 +725,11 @@ test("carries one measured camera record through file-backed plate construction 
       )).toString("utf8"));
       assert.equal(frameReceipt.cameraRegistrationIndependentlyVerified, true);
       assert.equal(frameReceipt.sourceFrameDerivationVerified, true);
+      assert.equal(frameReceipt.sourceFramePixelsRevalidated, true);
+      assert.equal(frameReceipt.protectedFacePixelsPreserved, true);
+      assert.equal(frameReceipt.unresolvedPixelsExplicit, true);
+      assert.equal(frameReceipt.inputFilesModified, false);
+      assert.equal(frameReceipt.outputCreatedExclusively, true);
       assert.equal(frameReceipt.pixelSemanticsVerified, false);
     }
 

@@ -183,4 +183,4 @@ The Kirk Expedition is an independent, unnumbered narrative. It follows the chan
 
 ## Book V — The Things We Make of It
 
-- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter XXVII, “The Cheating Machine.” Recent chapters give the men stronger, more direct titles as their choices sharpen: Micah's own terms, the duelists' table, the crew taking command, the test of defeat, and the computer's cheating. The latest chapter, XXVIII, “The Table Between Rounds,” gives the duelling group a full day of meals and establishes food as part of the men's ordinary continuity.
+- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter XXVIII, “The Table Between Rounds.” Recent chapters give the men stronger, more direct titles as their choices sharpen: Micah's own terms, the duelists' table, the crew taking command, the test of defeat, and the computer's cheating. Chapter XXVIII gives the duelling group a full day of meals and establishes food as part of the men's ordinary continuity.

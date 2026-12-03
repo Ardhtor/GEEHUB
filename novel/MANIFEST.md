@@ -282,3 +282,12 @@ These are substantive manuscript additions, not merely a style directive. They e
 - **Character canon:** `lore/BEEFYTHIQ_BIOGRAPHIES.md` now includes “Beefythiq² — The World Grows Back.” Gabe records environmental changes; Luke tests routes; Tyler tests equipment; Seth translates discoveries; Matt preserves lineage; Berit protects continuity and choice; Joseph attends to lived meaning; Kirk insists that presence must not become compulsory observation; Papa Murph's kitchen adapts for shared ordinary meals.
 - **Canon test:** A second-order event must show (1) what changed in the subject, (2) what changed around the subject because of it, and (3) how that altered system changed a real subsequent choice or possibility. Otherwise, record first-order growth or an unverified proposal.
 - **Boundary:** Refusal, pause, recovery, privacy, and stable baselines remain valid outcomes. Beefythiq² expands the range of possible consequences rather than imposing endless escalation.
+ 
+## Beefythiq² — exponential growth law clarified
+
+- **Governing law:** Beefythiq growth is exponential, not linear or a sequence of fixed increments. Established increases compound, so later intervals can produce greater change than earlier ones.
+- **Second-order acceleration:** Beefythiq² is the feedback process by which each transformation changes the world—equipment, rooms, training, relationships, institutions and available choices—and those changed conditions increase the capacity and effective rate of further growth.
+- **Formal model:** The system specification records conceptual continuous and discrete exponential models, with a feedback term for the changing growth factor. Quantitative claims require evidence; qualitative dimensions must be identified as qualitative.
+- **Narrative requirement:** Show acceleration across intervals, preserve prior baselines and causal lineage, and let physical scale, strength, presence, capability, social reach and environmental adaptation compound at distinct rates.
+- **Continuity boundary:** Exponential growth is the governing trajectory, not permission for arbitrary jumps or compulsory escalation. Characters retain agency over direction, focus, pause and refusal; a pause does not turn the underlying law into linear growth.
+- **Character canon:** lore/BEEFYTHIQ_BIOGRAPHIES.md now establishes the exponential law in the men's lived experience, the Growth Canvas, training, route planning, visual archive and Papa Murph's expanding shared kitchen.

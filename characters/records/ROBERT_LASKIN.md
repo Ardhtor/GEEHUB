@@ -34,3 +34,11 @@ The mansion is established with Kirk's knowledge and offer; Robert chooses wheth
 ## Chapter VI — the viewing arch
 
 Robert develops a screenable viewing arch at Laskin Mansion, allowing the Long Return to be watched from the estate when residents choose to gather. The screen can close, so the game does not turn the shared green into a permanent performance. Robert also proposes a miniature-theatre projection with the route map beside the image. His mansion's library, theatre, recreation hall, gardens, and viewing room continue to acquire practical uses through resident life.
+
+## Physical presence and Kirk
+
+Robert's physique is exceptionally muscular, with a visual direction combining the dense, polished bodybuilding presence associated with Chris Bumstead and the imposing, mature mass associated with Mike O'Hearn. Treat this as a physique-design shorthand, not as a claim that Robert is either man or a copy of either public figure. Robert remains recognisably his own character.
+
+Robert and Kirk have been physically intimate on several occasions. This is established positive relationship continuity, not merely a possibility or an unspoken implication. Their encounters are consensual and belong to their private history. Do not invent exclusivity, a public relationship label, or a specific emotional agreement beyond what scenes establish. Let their intimacy affect how they approach one another while preserving Robert's independent life and the existing architecture of Laskin Mansion.
+
+His mansion remains a proper home with a library, theatre, recreation hall, gardens, and viewing room. His interest in building and presenting spaces can now intersect with Kirk's life without reducing their relationship to the property.

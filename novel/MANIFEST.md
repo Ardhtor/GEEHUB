@@ -332,3 +332,20 @@ Physical continuity: Chad, Dusty, Ryan, Micah, and Robert are tall, big, muscula
 ## Book V continuation — 3 December 2026: the western boundary walk
 
 Chapter XXXI, “The Road Beyond the Yard,” follows Chad's invitation to inspect an old service track beyond the western fence. Ryan joins for the walk and for uncomplicated time with Kirk; Dusty checks the property listing against visible access and boundary conditions; Michael applies construction judgement to the unstable drainage bank and timber crossing; Andrew records observed conditions separately from assumptions. The group finds a promising ridge route, but the bank, crossing, land control, and access rights remain unresolved. No route is opened and no repair or purchase is authorised. Chad's misspelling becomes a running joke without diminishing his field judgement. This chapter follows Chapter XXX, “The Men Who Came by Different Roads”; the two are separate events, not duplicate versions.
+
+
+## Multi-book continuation — 3 December 2026
+
+The following manuscript continuations were added and verified:
+
+- Book II, *The Golden Lion and the Seven Great Houses*: Chapter XLIV, “The Lentils at the Western Table.” The common-table trial adjusts its menu through shared choice and visible accounting.
+- Book III, *The Many Open Ends*: Section LXIX, “The Clock That Would Not Agree.” A disputed league record remains provisional while raw event data and challenge procedures are preserved.
+- Book IV, *The Art of Being Unforgivable*: Chapter XLIII, “The Market Notice.” Kirk and Joseph share an ordinary market conversation without converting it into forgiveness or reconciliation.
+- Book V, *The Things We Make of It*: Chapter XXXII, “The Match That Had to Be Replayed.” A practice match explores loss, readable play, cheating prevention, and the difference between a result and a trustworthy record.
+- *The God Daddies After the Road*: Chapter X, “The First Load.” A loaded cart test finds a soft bend; the orchard path remains incomplete pending repair and retest.
+- *The God Daddies’ Ten Ordinary Days*: Episode XVIII, “The Wider Frame.” The household builds a small gallery from ordinary photographs.
+- *Elias Mchail*: Section V, “The Morning Run.” Elias and the narrator discuss attraction and jealousy without forcing a decision about the man from the beach.
+- *The Century Changes Hands*: Section VI, “The Delivery That Did Not Arrive.” A misplaced bearing tests the shop's promises, records, and work sequencing.
+- *The Adulation of the Gods*: Chapter Three, “The Offering That Was Not a Tribute.” The procession distinguishes honouring a god from neglecting the people who serve.
+
+Book I remains a source index and consolidation project, not a complete manuscript; no new chapter has been inserted into its index file or falsely represented as canonical prose.

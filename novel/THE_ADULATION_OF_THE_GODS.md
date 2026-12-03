@@ -336,3 +336,41 @@ Kirk's laughter moved with them along the road. The city behind them was not yet
 - The procession becomes the first example of a recurring pattern: public adulation conceals the labour that sustains it. The travellers will encounter gods who respond generously, gods who resist, and gods who have forgotten how to be approached without ceremony.
 - Their companionship deepens through the journey. They are not simply touring a pantheon; they are becoming a small, recognisable presence within it.
 
+
+
+
+## Chapter Three — The Offering That Was Not a Tribute
+
+&emsp;&emsp;The procession reached a courtyard where the paving had been repaired in three different stones. The newest section was pale, the oldest dark with weather, and the middle strip had been laid unevenly. A group of attendants were arranging bowls beneath a statue of Neptune. They had prepared fruit, bread, fish, and wine, but the fish remained covered while the attendants argued about who was permitted to uncover it.
+
+&emsp;&emsp;God Daddy stopped at the edge of the courtyard. “Is the fish waiting for permission?”
+
+&emsp;&emsp;One attendant bowed. “It is an offering.”
+
+&emsp;&emsp;“To whom?”
+
+&emsp;&emsp;“To the god.”
+
+&emsp;&emsp;“And who is going to eat it?”
+
+&emsp;&emsp;The attendant looked uncertain. Santa approached the table and lifted the cloth. Beneath it lay a roasted fish, still fragrant with lemon and herbs. Beside it were flatbreads, olives, beans, and a bowl of figs. The attendants had been so occupied with the ceremony that no one had arranged a meal for the people who had carried it there.
+
+&emsp;&emsp;Kirk's spirit moved close to the table. He could feel the old pressure of the place: every gesture had been made for the statue, every word directed upward. Yet the men who had walked the procession were hungry. One had a blister beneath his sandal. Another was trying not to show how badly his shoulder hurt.
+
+&emsp;&emsp;“Set another place,” Santa said.
+
+&emsp;&emsp;The attendant hesitated. “The offering is not for us.”
+
+&emsp;&emsp;“Then let it remain an offering,” Santa replied. “We are asking for food to be shared, not taking the god's portion.”
+
+&emsp;&emsp;A second table was brought out. The fish was divided, bread passed around, and the beans dressed with oil and vinegar. Nobody claimed that the meal had changed the will of Neptune. Nobody announced a miracle. The attendants sat down because they were hungry, and the travellers joined them because they were companions.
+
+&emsp;&emsp;God Daddy tasted the fish and nodded. “A sound beginning. Needs more salt.”
+
+&emsp;&emsp;Santa gave him the salt cellar. “You could have said thank you first.”
+
+&emsp;&emsp;“I can do both.”
+
+&emsp;&emsp;The youngest attendant asked whether the travellers were priests. God Daddy said no. Santa said they were guests. Kirk's spirit watched the distinction settle over the table. A guest could be welcomed without being worshipped; a god could be honoured without making every human need disappear beneath the ceremony.
+
+&emsp;&emsp;When they left, the attendants were still eating. The offering remained on the altar, but the courtyard had acquired another use. The procession continued, carrying no new decree, only the memory of a meal in which the people who served the gods had been allowed to sit down.

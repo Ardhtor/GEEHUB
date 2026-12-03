@@ -7022,3 +7022,39 @@ They ate. God Daddy asked whether the Office could add a category for complaints
 Kirk laughed into his soup. Joseph tried not to smile and failed.
 
 The door remained unrepaired until the hinge could be checked. God Daddy's request remained active, with no decision made on his behalf. Joseph kept the two records separate. It was a small administrative result, but it mattered: the Office could receive a man's complaint without taking possession of his choices.
+
+
+
+## Chapter XLIII — The Market Notice
+
+&emsp;&emsp;Kirk went to the market on Saturday because he had said he might. The weather held, the stalls were open, and the notice outside the Cave had been replaced with a cleaner copy. He bought a paper cone of chips from a van and walked past the book stall without intending to stop. Then he saw Joseph speaking to the vendor.
+
+&emsp;&emsp;Joseph had a book in his hand. He was dressed carefully, as if he had decided that an ordinary outing deserved the same attention as a formal appointment. He noticed Kirk, but did not call him over. He finished the conversation, paid, and stepped aside.
+
+&emsp;&emsp;“You came,” he said.
+
+&emsp;&emsp;“I said I might.”
+
+&emsp;&emsp;“I remember.”
+
+&emsp;&emsp;Kirk ate a chip. The vinegar was sharp, the salt uneven. “What did you buy?”
+
+&emsp;&emsp;Joseph showed him the book. It was an old account of the town's buildings, full of plans and photographs. “The vendor said the second volume is somewhere in his stock. I may look for it next week.”
+
+&emsp;&emsp;“You could ask him to keep it.”
+
+&emsp;&emsp;“I could.”
+
+&emsp;&emsp;He did not ask Kirk to stay. That was new, or perhaps only newly visible. Joseph had once been able to turn any opening into a negotiation, any kindness into evidence, any silence into a problem the other person was expected to solve. Now he stood with his book and let the market move around them.
+
+&emsp;&emsp;Kirk asked whether he had found the passage about the old assembly rooms. Joseph said he had, and described a staircase that no longer existed. He spoke well when he was interested. His intelligence had never been the difficulty. The difficulty was what he did with it when he wanted something.
+
+&emsp;&emsp;They walked as far as the fruit stall. Joseph bought two plums. He offered one; Kirk accepted it. Their conversation stayed with the town, the market, and the book. It did not become a discussion of what had happened between them. Kirk was not avoiding the past. He simply had not come to the market to reopen it.
+
+&emsp;&emsp;At the corner, Joseph stopped. “I am glad you came.”
+
+&emsp;&emsp;“So am I.”
+
+&emsp;&emsp;Joseph looked as though he might add something. He chose not to. Kirk finished the plum and put the stone in the bin.
+
+&emsp;&emsp;They parted without an arrangement for the next meeting. Joseph went back toward the book stall. Kirk continued through the market, carrying the small pleasure of an afternoon that had not demanded a verdict. The past remained what it was. Neither man had to pretend otherwise.

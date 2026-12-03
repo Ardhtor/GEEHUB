@@ -178,7 +178,7 @@ The Kirk Expedition is an independent, unnumbered narrative. It follows the chan
 
 ## Book IV — The Office
 
-- [Book IV — The Art of Being Unforgivable](./BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md) — Chapter XLIV, “The Market Notice,” follows Kirk and Joseph's ordinary conversation at the weekend market without converting it into forgiveness or a promise.
+- [Book IV — Knowing What to Do in the Situation](./BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md) — Chapter XLIV, “The Market Notice,” follows Kirk and Joseph's ordinary conversation at the weekend market without converting it into forgiveness or a promise.
 
 
 ## Book V — The Things We Make of It

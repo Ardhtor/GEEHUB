@@ -5017,3 +5017,29 @@ Kirk read the proposed rule. It was narrow: event order would be determined by t
 At the yard, the crew had already begun writing a second loading instruction for the trolley. At the league table, the players were writing a second rule for the clock. Neither group had solved everything. Both had made a procedure less dependent on personal memory.
 
 The next test was scheduled. The disputed match remained open. The trolley remained restricted. The records were clearer than they had been that morning, and that was enough progress to carry into the following day.
+
+## LXXII. The Test That Had to Be Repeated
+
+Ellis brought the event-ordering test back to the league room with the same two players, the same open-card practice deck, and a fresh paper sheet. He had changed one thing: the second player would enter an action while the first player's confirmation was still visible on the screen. The point was not to make the test difficult for its own sake. They needed to know whether the event sequence belonged to the accepted actions or merely to the order in which the display happened to refresh.
+
+The first attempt was clean. The system assigned the first event number, accepted the response, and then displayed both actions. Ellis compared the raw record with the paper sheet. The order matched. On the second attempt, the first player's connection paused after the action had been accepted. The display waited, but the event record did not. When the screen returned, the sequence remained intact.
+
+Joey leaned closer. “So the screen can lag without changing what happened.”
+
+“If the acceptance record is the authority,” Ellis said. “We still have to prove that the record cannot be rewritten by a late refresh.”
+
+Joseph asked whether the test could be repeated with a player leaving and rejoining. Ellis said it could, but he wanted to preserve the current run first. He exported the raw event sequence, the display log, the paper sheet, and the test configuration into separate files. The test received its own identifier. It was not attached to the disputed match, and it did not alter the provisional result.
+
+Santa arrived with a tray of baked potatoes, grated cheese, chopped spring onions, butter, and a bowl of beans in tomato sauce. He had also brought pickled cabbage and a dish of sliced tomatoes. The men moved their chairs away from the cables and ate while Ellis prepared the reconnect test. Tyler took the potato with the largest crisp skin and gave Joseph a look that suggested he had noticed the choice. Joseph took the smaller one without comment.
+
+The reconnect test produced a useful failure. The first action had been accepted and assigned an event number, but the returning display showed the previous state for a moment before catching up. The raw sequence was correct; the screen was misleading. Ellis marked the display as needing a visible pending-state indicator. No one called the underlying event order broken, and no one called the interface ready.
+
+“That is the distinction we needed,” Andrew said. “The record can be right while the player is still being shown something wrong.”
+
+“Which means the player must be able to tell the difference,” Joey replied. “Otherwise the correct record is hidden behind a bad screen.”
+
+They wrote three requirements on the board: preserve accepted event order; show when a display is catching up; and provide a player-visible way to inspect the accepted sequence after a dispute. The original match remained outside the test set. Ranked play would continue to use the existing restrictions until the new interface and its audit path had both been reviewed.
+
+Tyler gathered the paper sheets. He had lost the earlier match, won the practice game, and now watched another test fail in a way that was useful. “I don't mind a test failing,” he said. “I mind somebody calling it a pass because the screen looks tidy.”
+
+Ellis saved the failure beside the successful runs. The league had not yet approved the new clock procedure. It had learned something more exact: a correct event record was not enough if the person playing could not see whether the display was current. The next work belonged to the interface, and the disputed match remained open.

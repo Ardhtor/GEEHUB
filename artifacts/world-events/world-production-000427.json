@@ -1,0 +1,21 @@
+{
+  "id": "world-production-000427",
+  "created_at": "2026-12-03T15:56:10.239795+00:00",
+  "source": "GEEHUB autonomous world engine",
+  "kind": "world-production",
+  "title": "MEMORY / GROWTH CANVAS / world.json",
+  "content": "NICK: A detail returns in GROWTH CANVAS: Fabric settles across a broader back when the man rolls his shoulders. The former outline remains visible on the floor, and the new stance rests beyond it without erasing it.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was research/embodied-scale/README.md.",
+  "production_note": "The world resolved its memory rule and retained the earlier state.",
+  "lineage": {
+    "pulse": 427,
+    "actor": "TYLER",
+    "world": "GROWTH CANVAS",
+    "region_id": "growth",
+    "source": "world.json",
+    "phase": "MEMORY",
+    "relation": null
+  },
+  "canon": "unclassified",
+  "dreamable": true,
+  "next_action": "continue the retained world state"
+}

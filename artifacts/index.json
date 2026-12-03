@@ -25661,6 +25661,97 @@
       "canon": "unclassified",
       "dreamable": true,
       "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "activity-world-pulse-000427",
+      "created_at": "2026-12-03T15:56:10.239795+00:00",
+      "source": "tractus-world-engine",
+      "kind": "activity-event",
+      "title": "GROWTH CANVAS",
+      "content": "NICK: A detail returns in GROWTH CANVAS: Fabric settles across a broader back when the man rolls his shoulders. The former outline remains visible on the floor, and the new stance rests beyond it without erasing it.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was research/embodied-scale/README.md.",
+      "lineage": {
+        "event_id": "world-pulse-000427",
+        "event": {
+          "id": "world-pulse-000427",
+          "pulse": 427,
+          "time": "2026-12-03T15:56:10.239795+00:00",
+          "actor": "TYLER",
+          "world": "GROWTH CANVAS",
+          "region_id": "growth",
+          "previous_region_id": "growth",
+          "phase": "MEMORY",
+          "source": "world.json",
+          "desire_state": "recognition",
+          "action": "NICK: A detail returns in GROWTH CANVAS: Fabric settles across a broader back when the man rolls his shoulders. The former outline remains visible on the floor, and the new stance rests beyond it without erasing it.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was research/embodied-scale/README.md.",
+          "narrative_rule": "comparison can become differentiation",
+          "relation": null,
+          "next_region": null,
+          "pressure": 0.94,
+          "memory": 1.0,
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-03T15:56:10.239795+00:00",
+          "inscription": "same-event",
+          "inscription_source": "tractus-world-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "world-production-000427",
+      "created_at": "2026-12-03T15:56:10.239795+00:00",
+      "source": "GEEHUB autonomous world engine",
+      "kind": "world-production",
+      "title": "MEMORY / GROWTH CANVAS / world.json",
+      "content": "NICK: A detail returns in GROWTH CANVAS: Fabric settles across a broader back when the man rolls his shoulders. The former outline remains visible on the floor, and the new stance rests beyond it without erasing it.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was research/embodied-scale/README.md.",
+      "production_note": "The world resolved its memory rule and retained the earlier state.",
+      "lineage": {
+        "pulse": 427,
+        "actor": "TYLER",
+        "world": "GROWTH CANVAS",
+        "region_id": "growth",
+        "source": "world.json",
+        "phase": "MEMORY",
+        "relation": null
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue the retained world state"
+    },
+    {
+      "id": "activity-northgate-campus-00258",
+      "created_at": "2026-12-03T15:56:10.335961+00:00",
+      "source": "northgate-campus-engine",
+      "kind": "activity-event",
+      "title": "A ROOM FULL OF PROJECTS",
+      "content": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
+      "lineage": {
+        "event_id": "northgate-campus-00258",
+        "event": {
+          "id": "northgate-campus-00258",
+          "cycle": 258,
+          "world_pulse": 427,
+          "at": "2026-12-03T15:56:10.335961+00:00",
+          "region": "founders-dormitory",
+          "title": "A ROOM FULL OF PROJECTS",
+          "kind": "making",
+          "participants": [
+            "Dan Roman",
+            "Marek Ionescu",
+            "Adrian Varga",
+            "Elliot Ward"
+          ],
+          "description": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-03T15:56:10.335961+00:00",
+          "inscription": "same-event",
+          "inscription_source": "northgate-campus-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
     }
   ]
 }

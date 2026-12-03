@@ -799,3 +799,11 @@ SETH: Cool blue light moves along the wall and catches the shoulder line of a fa
 NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
 
 Source retained: research/embodied-scale/README.md. Pressure 0.90; memory 1.00.
+
+## GROWTH CANVAS / pulse 427 / MEMORY
+
+NICK: A detail returns in GROWTH CANVAS: Fabric settles across a broader back when the man rolls his shoulders. The former outline remains visible on the floor, and the new stance rests beyond it without erasing it.
+
+SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was research/embodied-scale/README.md.
+
+Source retained: world.json. Pressure 0.94; memory 1.00.

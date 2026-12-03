@@ -1,5 +1,5 @@
 {
-  "pulse": 426,
+  "pulse": 427,
   "events": [
     {
       "pulse": 1,
@@ -8389,6 +8389,28 @@
       "occurred_at": "2026-12-03T15:55:36.991167+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000427",
+      "pulse": 427,
+      "time": "2026-12-03T15:56:10.239795+00:00",
+      "actor": "TYLER",
+      "world": "GROWTH CANVAS",
+      "region_id": "growth",
+      "previous_region_id": "growth",
+      "phase": "MEMORY",
+      "source": "world.json",
+      "desire_state": "recognition",
+      "action": "NICK: A detail returns in GROWTH CANVAS: Fabric settles across a broader back when the man rolls his shoulders. The former outline remains visible on the floor, and the new stance rests beyond it without erasing it.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was research/embodied-scale/README.md.",
+      "narrative_rule": "comparison can become differentiation",
+      "relation": null,
+      "next_region": null,
+      "pressure": 0.94,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-03T15:56:10.239795+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -8439,13 +8461,13 @@
     "northgate-library": 360,
     "athletic-commons": 336.5
   },
-  "pressure": 0.9,
+  "pressure": 0.9400000000000001,
   "memory": 1.0,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 10,
     "creative/luke-bwomph.json": 24,
     "lore/DEEP_LORE.md": 21,
-    "world.json": 21,
+    "world.json": 22,
     "research/embodied-scale/README.md": 22,
     "archive/male-harem/README.md": 18,
     "research/embodied-scale/colossal-escalation.json": 31,
@@ -8465,12 +8487,12 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 1,
+  "phase": 2,
   "active_region": "growth",
-  "current_phase": "ATMOSPHERE",
-  "current_desire_state": "attention",
-  "current_question": "What does this place do while nobody intervenes?",
-  "current_narrative_rule": "approach extends geography",
+  "current_phase": "MEMORY",
+  "current_desire_state": "recognition",
+  "current_question": "Which detail remains from the prior state?",
+  "current_narrative_rule": "comparison can become differentiation",
   "next_relation": null,
   "long_play": {
     "cycle": 258,

@@ -7120,3 +7120,35 @@ Joseph did not ask him to stay. Kirk did not offer to return. They had shared a 
 The Office meeting was scheduled for Monday evening. No hours were changed. No rota was imposed. The request remained active, and the staff would have a voice before the decision was made. Joseph carried the second volume to his room and began comparing the drawings with the later photographs. He had found something he wanted to understand, and he was allowed to pursue it without making Kirk part of the pursuit.
 
 The book lay open on his desk when the evening bell sounded. He marked the landing in pencil and wrote a question beside it. He did not yet know the answer.
+
+## Chapter XLVI — The Men Who Had to Keep the Door Open
+
+The meeting took place in the Office after the evening members had finished their usual work. Andrew had arranged the chairs in a shallow curve rather than placing himself at the head of the table. The maintenance team came in from the rear entrance, still wearing work clothes, and the evening members arrived with a list of the tasks they wanted to finish after the main desk closed. Nobody had been asked to approve a rota. The meeting was for finding out what the request actually required.
+
+Joseph sat near the wall with the second volume open on his knee. He had brought it because the drawing of the old service stair showed how the building had once handled movement after the main doors were shut. He did not put the book in the centre of the table. It was his own research, and he did not want it to become an argument that the Office should imitate an old plan simply because he liked the drawing.
+
+The evening members described the problem first. They did not need the whole Office staffed late every night. They needed a secure way to leave documents, collect replies, and reach a person when a message could not wait. One man said that the current arrangement made him feel like a visitor in a place he helped maintain. Another said he did not want to be given a key and then blamed for every problem that happened after hours.
+
+The maintenance team had different concerns. The rear door was reliable only when its closer was adjusted; the corridor light had a fault that appeared intermittently; and the alarm procedure assumed that the last person leaving knew which rooms had been checked. They would not agree to a rota that quietly transferred building responsibility to whichever member happened to be present.
+
+Andrew wrote the needs on separate sheets. Access, document security, urgent contact, building checks, and responsibility for closing. He asked each group to correct the wording. The first version made it sound as though the evening members wanted to keep the building open. They corrected it: they wanted a dependable way to use the Office after hours, not an unrestricted right to occupy it.
+
+Joseph watched the correction happen. His instinct was to combine the sheets into a single procedure and give it a clean title. He could see how easily that would turn a negotiation into a finished-looking document. He kept his pen still.
+
+God Daddy came in halfway through with a pot of coffee and a plate of toasted rolls filled with mushrooms, cheddar, and mustard. “I hear we are discussing a door,” he said. “A door is a surprisingly expensive thing to get wrong.” Santa followed with cups and a dish of pickled onions. He listened while the maintenance lead explained the closer and the alarm fault, then asked whether anyone had checked the light during the hours when it usually failed.
+
+“Not yet,” the lead said. “We can arrange that.”
+
+“Then we have a test to do before we have a rota,” Santa replied.
+
+The evening members agreed to nominate two people to help test the access process. The maintenance team would inspect the closer, light, and alarm sequence and report what staffing they required. Andrew would draft a temporary document-drop procedure that did not require anyone to remain in the building. A separate urgent-contact arrangement would be considered after the first test.
+
+Joseph finally spoke. “The old plan has a service stair. It was added after the hall was in use. But it only tells us where the builder put the stair, not who was expected to keep it safe.”
+
+The maintenance lead looked at the drawing. “That's right. A route is not a responsibility.”
+
+Joseph closed the book. The sentence was better than the one he had been preparing. He wrote it down, then crossed out the beginning of his own paragraph. He did not need to own the meeting's best line.
+
+No rota was approved. No key was issued. The door closer, corridor light, and alarm procedure remained on the inspection list, and the evening members had a named route for submitting documents while the tests were completed. The next meeting would review the results with both groups present.
+
+When the others had gone, Joseph stayed long enough to stack the empty cups. He wanted Kirk to know that he had been useful, and he recognised the wish as a familiar attempt to turn ordinary competence into a reason for contact. He did not send a message. Kirk had not been at the meeting, and the work did not require him. Joseph returned the book to his room and marked the service stair in pencil. Beside it he wrote: *A route is not a responsibility.* This time he left the sentence as it was.

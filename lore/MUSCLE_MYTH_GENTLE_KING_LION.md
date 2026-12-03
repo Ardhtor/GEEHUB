@@ -2960,7 +2960,7 @@ The carter laughed. The meal continued, and the table remained in use. Beyond th
 
 
 
-## Chapter XLIV — The Lentils at the Western Table
+## Chapter XLV — The Lentils at the Western Table
 
 &emsp;&emsp;Rinaldo had promised lentils, and by the following market day the promise had become a question of supply. The cook had enough dried lentils for the pot, but the sausage Paolo had suggested was dearer than expected, and the delivery cart had brought onions instead of the smoked meat listed on the order. Rinaldo stood over the ledger with his sleeves rolled high, his broad hands resting on either side of the open page. He was not angry. He was deciding whether the meal should change or the account should.
 

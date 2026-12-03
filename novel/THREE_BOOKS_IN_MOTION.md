@@ -148,7 +148,7 @@ The next the Kirk Expedition action is a fresh-day repeatability test of the Nar
 
 The image is of a small, curious divine presence wandering through nature after rain, noticing and collecting things without sorting them into useful and useless, beautiful and ugly, sacred and ordinary. A mushroom, beetle, feather, snail shell, contrasting leaves, a woodpecker's rhythm, a blue flower growing through a discarded bottle cap, and a pebble with a natural hole become the beginnings of an unexpected arrangement. The mouse does not create from nothing; it gathers, carries, compares, and discovers new relations. The computer mouse is a secondary resonance: attention moves across a world and selects what may be brought into being.
 
-The motif can recur across the four numbered books and separate narrative strands, but its expression must arise from each work's own setting and voice:
+The motif can recur across the five numbered books and separate narrative strands, but its expression must arise from each work's own setting and voice:
 
 - **The Road of Seven Wells:** a way of attending to overlooked signs, small objects, natural particulars, and the strange relations between places. Let the walk deepen the book's existing sense of wells, paths, rooms, water, and things that continue beyond immediate sight. Do not turn the mouse into an explanatory narrator.
 - **The Golden Lion and the Seven Great Houses:** a wandering collector's curiosity moving through the houses' grounds, gardens, quarry, and signal country. The eclectic eye can notice how different households arrange, preserve, or overlook things, without making the mouse an authority over their lives.
@@ -205,4 +205,4 @@ Chapter XXX, “The Men Who Came by Different Roads,” brings Chad Earl, Dusty 
 
 ## Multi-book continuation — 3 December 2026
 
-New prose has been added to Book II (XLIV), Book III (LXIX), Book IV (XLIII), Book V (XXXII), *The God Daddies After the Road* (X), *The God Daddies’ Ten Ordinary Days* (XVIII), *Elias Mchail* (V), *The Century Changes Hands* (VI), and *The Adulation of the Gods* (Chapter Three). Each continuation advances its own open thread rather than forcing the casts into one shared scene. Book I remains in source-mapping and consolidation; its index is not treated as a finished manuscript.
+New prose has been added across the active corpus without merging separate narratives: Book II, Chapters XLIV–XLV; Book III, Sections LXIX–LXX; Book IV, Chapters XLIII–XLIV; and Book V, Chapters XXXI–XXXIII. Separate continuations also advance *The God Daddies After the Road* (X), *The God Daddies’ Ten Ordinary Days* (XVIII), *Elias Mchail* (V), *The Century Changes Hands* (VI), and *The Adulation of the Gods* (Chapter Three). Each work advances its own open thread. Book I remains in source-mapping and consolidation; its index is not treated as a finished manuscript.

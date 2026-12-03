@@ -2989,3 +2989,53 @@ The carter laughed. The meal continued, and the table remained in use. Beyond th
 &emsp;&emsp;“I am learning that a kitchen is not a kingdom.”
 
 &emsp;&emsp;He wrote the new rule beneath the week's account. The trial would continue, with the menu and the cost visible to the men who ate there. The table had not solved the household's obligations. It had made one ordinary obligation easier to share.
+
+## Chapter XLVI — The Bench at the Western Table
+
+Rinaldo asked before he ordered the next pot. He did it at the table, with the kitchen book open beside him and Paolo holding a slate on which the diners could mark what they would actually eat. The questions were modest: lentils plain or with fish, bread or barley, greens or roasted onions. Nobody was asked to explain a preference. The carter chose the fish, the stable hand chose plain lentils, and the two masons disagreed about whether the greens should be dressed with vinegar or oil.
+
+“You see?” Paolo said. “Two pots.”
+
+“One pot and a second small one,” Rinaldo replied. “We are feeding people, not founding a province.”
+
+The Master passed the table on his way to the lower gate. He saw the slate and asked whether the arrangement had become permanent.
+
+“No,” Rinaldo said. “It is still a trial.”
+
+“Then keep the account as a trial.”
+
+Paolo looked up. “We have been doing that.”
+
+“I know. I am reminding myself as much as you.”
+
+The next meal was lentils with garlic, rosemary, and tomato, divided before the smoked fish was added to one half. There was barley bread, a bowl of greens, roasted onions, olives, and a small dish of pears. The men chose their portions. Nobody had to take the fish, and nobody was made to feel that the plain pot was an inferior one.
+
+At the lower bank, Halven returned to the quarry channel with the earlier readings. He used the same point and the same line. The water was steadier than it had been during the previous inspection. The silt deposit remained at the inside turn, but its edge had not moved enough for him to call it a change. He measured the depth twice and recorded the time, the weather, and the condition of the surface.
+
+The younger worker asked whether the channel was safe.
+
+“It is carrying water,” Halven said. “That is what we can say today.”
+
+“And tomorrow?”
+
+“Tomorrow we measure again if there is reason to.”
+
+He folded the earlier note into the new one and sent both to the Master. He did not mention the timber wedge. It remained where it was, and the channel readings did not tell them what the wedge was doing.
+
+At the table, the carter returned for a second bowl. The stable hand took the plain lentils and added vinegar. One mason chose the greens with oil; the other tried both. Paolo watched the slate fill with marks and then rubbed it clean for the next meal.
+
+Rinaldo checked the cost. The two-pot arrangement had cost a little more in fuel and time, but less than he had feared. He wrote the difference in the kitchen book. The Master read Halven's note after lunch and entered the measurements beside the earlier figures, preserving both.
+
+The trial would continue through the end of the week. After that, the household would decide whether it could support the table at the same frequency, a reduced frequency, or not at all. The men who used it would be asked before the decision was made.
+
+Paolo found Rinaldo carrying the bowls back toward the kitchen.
+
+“You have become very careful.”
+
+“I have become responsible for the lentils.”
+
+“That is a serious office.”
+
+“It is more difficult than the one you gave yourself.”
+
+Paolo laughed and took half the bowls from him. They walked inside together. Behind them, the table stood ready for the next meal, and beyond the wall the quarry water passed the old stones without offering an answer to questions nobody had yet learned how to ask.

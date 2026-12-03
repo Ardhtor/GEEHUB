@@ -42,7 +42,7 @@ The interface must distinguish canonical state, experiment, proposal, and unknow
 
 ### Phase 2 — Project constellation
 
-- Join `hub/projects.json` to territories through explicit `related` IDs or a dedicated `territory_id`; do not infer relationships from similar names.
+- Join `hub/projects.json` to territories only through explicit `territory_id` or `territory_ids`; keep `related` as a project-to-project relationship. Do not infer territory links from similar names.
 - Show status and source links from the registry.
 - Add optional `current_tension` and `latest_artifact_id` only when a source record supports them.
 - Make project and territory nodes cross-navigable.
@@ -102,8 +102,8 @@ Export should produce a portable bundle with a manifest and referenced payloads.
 
 ## Current implementation boundary
 
-The Atlas already draws the authored world regions and routes, and the root navigation exposes it first. The first joined view now loads `world.json`, `hub/spatial-world.json`, `hub/projects.json`, `engine/current-world.json`, and `hub/world-state.json` through `engine/geehub-core.js`. Territory joins use stable IDs; project links use only explicit `territory_id` or `related` IDs. The Atlas exposes project filtering, actor event references, unresolved character locations, and an explicit unmapped-territory count. The current registry has 24 world territories with authored coordinates and 22 projects explicitly related to at least one territory.
+The Atlas already draws the authored world regions and routes, and the root navigation exposes it first. The first joined view now loads `world.json`, `hub/spatial-world.json`, `hub/projects.json`, `engine/current-world.json`, and `hub/world-state.json` through `engine/geehub-core.js`. Territory joins use stable IDs; project-to-territory links use only explicit `territory_id` or `territory_ids`, while `related` remains project-to-project. The Atlas exposes project filtering, actor event references, unresolved character locations, and an explicit unmapped-territory count. The current registry has 24 world territories with authored coordinates and 22 projects explicitly related to at least one territory.
 
-The runtime caches repository snapshots in IndexedDB when available and falls back to the last cached snapshot when offline. BroadcastChannel carries Atlas selection and theme changes between open tabs. The Atlas also consumes shared semantic design tokens and supports a persistent light/dark theme. These are progressive enhancements: repository JSON remains authoritative and the page still loads directly from its source files when browser storage APIs are unavailable.
+The runtime caches repository snapshots in IndexedDB when available and falls back to the last cached snapshot when offline; the Atlas status line identifies when cached data is being used. BroadcastChannel carries Atlas selection and theme changes between open tabs. The Atlas also consumes shared semantic design tokens and supports a persistent light/dark theme. These are progressive enhancements: repository JSON remains authoritative and the page still loads directly from its source files when browser storage APIs are unavailable.
 
 The joined view is an initial implementation, not completion of the full build. Project-to-artifact linkage, durable location resolution, route traversal state, portable artifact bundles, and baseline/HIT comparison remain subsequent work. Character locations are never inferred from their last event reference.

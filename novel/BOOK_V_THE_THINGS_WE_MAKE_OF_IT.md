@@ -470,6 +470,12 @@ That pleased him.
 
 Outside, Andrew chose the longer route to the gate. He had no need to hurry. The air was cool, and the street was beginning to fill. He passed a bakery, doubled back, and bought a roll he had not planned to eat. He sat on a low wall and let the morning belong to him.
 
+&emsp;&emsp;He did not take his phone out. The habit was strong enough that he felt its absence as a small pressure in his pocket: a message might arrive, a question might need answering, someone might discover that a measurement had been missed or that the board had acquired a new problem. He could have checked without agreeing to do anything. Even so, he wanted the first part of the day to remain outside that familiar circuit. He finished the roll, brushed the crumbs from his trousers, and walked toward the river road because it was the direction he had not yet tried.
+
+&emsp;&emsp;At the corner, a man unloading crates from a van asked whether Andrew knew where the market entrance had moved. Andrew did not. He said so, then pointed out the street sign the driver had overlooked. The man thanked him and returned to his work. It was a brief exchange, neither a new responsibility nor a test of his generosity. Andrew continued walking without wondering whether he should have offered to help with the crates. He had not been rude. He had answered the question he was asked.
+
+&emsp;&emsp;The inn was quiet when he checked in. The woman at the desk showed him the stairs and asked whether he needed anything carried. Andrew lifted his own bag. She did not insist. In the room he put the tools tin on the shelf, hung his jacket, and sat by the open window. The town's sounds reached him without demanding a response: a delivery reversing, a bus drawing away, two people disagreeing about directions. He realised he had been waiting for solitude to feel like a grand release. Instead it was a collection of small permissions he could give himself.
+
 He thought of Joseph, and of the way Joseph had resisted asking for reassurance. He thought of Kirk's frame and Tyler's chair, both improved by disagreement. He wondered whether he had made the right choice. The question did not trouble him. A choice did not have to silence every other possibility to be worth making.
 
 He opened his notebook.

@@ -76,3 +76,16 @@ These men and figures have their own story homes. Do not transplant them into th
 ## Current editorial direction
 
 The next manuscript pass should widen beyond the original six. It should examine the later Confluence material already featuring Marcus, Dan Roman, Mateo and the Mexiancas, Brograntimax and the Dad Convent crew, as well as the baseball team and Northgate connections. It should also check the separate Kirk Expedition, Book II Golden Lion, Grand Meridian, Cabin, Fingerlands, Scale Commons, and Men at the Terminal branches for underdeveloped men and relationships. The aim is not to merge all those stories into one room; it is to give the whole corpus equivalent narrative seriousness.
+
+## Kirk's wider circle — additions and relationship distinctions
+
+The following men must remain distinct in both characterisation and continuity:
+
+- **Michael Brock:** construction worker; enormous build; Kirk relationship remains secret, gentle, positive, and intimate.
+- **Dusty Baker:** real-estate professional; positive and intimate relationship with Kirk, with its own texture rather than a copy of Michael's bond.
+- **Ryan Hanssberger:** Kirk's friend, comparable in broad register to Chase and sometimes Joseph; substantial friendship, not romance by implication.
+- **Chad Earl:** tall, muscular, bearded white adventurer, comically poor speller but practically capable. Possible Jewish background is unconfirmed and must not be asserted as settled canon.
+- **Robert Laskin:** exceptionally muscular, with a physique design direction drawing on Chris Bumstead and Mike O'Hearn; has been physically intimate with Kirk several times. Keep the private history established without inventing exclusivity.
+- **Micah:** Kirk's chosen servant and intimate companion. He serves by choice, retains his own work, money, home, boundaries, and right to refuse, and is valued for his company as well as his care.
+
+These are not interchangeable roles. Preserve the differences between secret tenderness, positive intimacy, friendship, repeated physical intimacy, and chosen service.

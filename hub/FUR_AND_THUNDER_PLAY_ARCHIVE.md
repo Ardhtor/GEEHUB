@@ -1,7 +1,7 @@
 # Fur and Thunder — Pantheon Play Archive
 
-Status: living branch / playable mythic material  
-Source: conversation archive, 2026-08-10; hub intake, 2026-10-12  
+Status: living play archive / active current continuity  
+Source: conversation archive, 2026-08-10; hub intake, 2026-10-12; continuity and economy update, 2026-12-03  
 Home: Ursalon and Kirk's cabin, the Sacred Grove, and the wider Overworld Pantheon; Grokthar remains a familiar storm presence.
 
 This is a play archive, not a physics document and not a rigid canon bible. Keep the gods' tonal collisions, odd names, incompatible histories, tenderness, vulgarity, comedy, and menace. Do not explain away the strangeness. The cabin is a recurring convergence point: not Olympus, not a throne room, just a large wooden house where gods arrive carrying grudges, schemes, relics, injuries, strange inventions, and oversized egos. Ursalon puts another pot on the stove.

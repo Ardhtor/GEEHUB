@@ -1,5 +1,5 @@
 {
-  "pulse": 428,
+  "pulse": 429,
   "events": [
     {
       "pulse": 1,
@@ -8433,10 +8433,32 @@
       "occurred_at": "2026-12-03T15:56:29.567078+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000429",
+      "pulse": 429,
+      "time": "2026-12-03T15:57:40.207396+00:00",
+      "actor": "JOSEPH",
+      "world": "THE COMPLEX",
+      "region_id": "complex",
+      "previous_region_id": "growth",
+      "phase": "CROSSING",
+      "source": "projects.json",
+      "desire_state": "continuity",
+      "action": "NICK: The world crosses the route from GROWTH CANVAS into THE COMPLEX. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: Persistent environment where creations leave traces and cross-pollinate. Relation carried forward: KISS = CONTINUITY.",
+      "narrative_rule": "meaningful change becomes an outward-facing signal",
+      "relation": "KISS = CONTINUITY",
+      "next_region": null,
+      "pressure": 0.88,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-03T15:57:40.207396+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
-    "complex": 14,
+    "complex": 15,
     "beefythiq": 14,
     "facility": 15,
     "embodied-scale": 15,
@@ -8460,7 +8482,7 @@
     "athletic-commons": 8
   },
   "last_visits": {
-    "complex": 384,
+    "complex": 429,
     "beefythiq": 387.5,
     "facility": 388.5,
     "embodied-scale": 389.5,
@@ -8483,7 +8505,7 @@
     "northgate-library": 360,
     "athletic-commons": 336.5
   },
-  "pressure": 1.0,
+  "pressure": 0.88,
   "memory": 1.0,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 10,
@@ -8493,7 +8515,7 @@
     "research/embodied-scale/README.md": 23,
     "archive/male-harem/README.md": 18,
     "research/embodied-scale/colossal-escalation.json": 31,
-    "projects.json": 9,
+    "projects.json": 10,
     "README.md": 10,
     "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md": 11,
     "index.html": 11,
@@ -8508,19 +8530,14 @@
     "worlds/athletic-commons/README.md": 13,
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
-  "next_region": "complex",
-  "phase": 3,
-  "active_region": "growth",
-  "current_phase": "ROUTE_OPEN",
-  "current_desire_state": "tension",
-  "current_question": "Which existing relation now becomes traversable?",
-  "current_narrative_rule": "arrival activates aftermath",
-  "next_relation": {
-    "title": "KISS = CONTINUITY",
-    "text": "A relationship survives transformation because the new form still remembers the old one.",
-    "from": "growth",
-    "to": "complex"
-  },
+  "next_region": null,
+  "phase": 0,
+  "active_region": "complex",
+  "current_phase": "CROSSING",
+  "current_desire_state": "continuity",
+  "current_question": "What can change without erasing where it came from?",
+  "current_narrative_rule": "meaningful change becomes an outward-facing signal",
+  "next_relation": null,
   "long_play": {
     "cycle": 258,
     "agent": "andrew",

@@ -1,0 +1,36 @@
+{
+  "id": "activity-world-pulse-000429",
+  "created_at": "2026-12-03T15:57:40.207396+00:00",
+  "source": "tractus-world-engine",
+  "kind": "activity-event",
+  "title": "THE COMPLEX",
+  "content": "NICK: The world crosses the route from GROWTH CANVAS into THE COMPLEX. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: Persistent environment where creations leave traces and cross-pollinate. Relation carried forward: KISS = CONTINUITY.",
+  "lineage": {
+    "event_id": "world-pulse-000429",
+    "event": {
+      "id": "world-pulse-000429",
+      "pulse": 429,
+      "time": "2026-12-03T15:57:40.207396+00:00",
+      "actor": "JOSEPH",
+      "world": "THE COMPLEX",
+      "region_id": "complex",
+      "previous_region_id": "growth",
+      "phase": "CROSSING",
+      "source": "projects.json",
+      "desire_state": "continuity",
+      "action": "NICK: The world crosses the route from GROWTH CANVAS into THE COMPLEX. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: Persistent environment where creations leave traces and cross-pollinate. Relation carried forward: KISS = CONTINUITY.",
+      "narrative_rule": "meaningful change becomes an outward-facing signal",
+      "relation": "KISS = CONTINUITY",
+      "next_region": null,
+      "pressure": 0.88,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-03T15:57:40.207396+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
+    }
+  },
+  "canon": "unclassified",
+  "dreamable": true,
+  "next_action": "continue from this event's changed world state"
+}

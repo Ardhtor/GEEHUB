@@ -815,3 +815,11 @@ SETH: A line becomes visible between GROWTH CANVAS and THE COMPLEX. The archive 
 NICK: A relationship survives transformation because the new form still remembers the old one. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Source retained: research/embodied-scale/README.md. Pressure 1.00; memory 1.00.
+
+## THE COMPLEX / pulse 429 / CROSSING
+
+NICK: The world crosses the route from GROWTH CANVAS into THE COMPLEX. The earlier place remains in the history; this is a crossing, not a replacement.
+
+SETH: Persistent environment where creations leave traces and cross-pollinate. Relation carried forward: KISS = CONTINUITY.
+
+Source retained: projects.json. Pressure 0.88; memory 1.00.

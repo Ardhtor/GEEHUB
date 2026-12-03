@@ -5268,3 +5268,178 @@ Joseph closed the notebook. “And after that?”
 &emsp;&emsp;“Growth,” Micah said.
 
 &emsp;&emsp;Kirk put the phone away. “We'll see what Michael says about the stones first.”
+
+
+# Chapter XXX — The Road Beyond the Yard
+
+&emsp;&emsp;Chad arrived with a message that had been sent twice, corrected once, and somehow become less legible with every attempt. Andrew read it aloud at the breakfast table while the others were finishing their coffee.
+
+&emsp;&emsp;“I found a grate rout beyond the west fense. Bring boots. Not the easy ones.”
+
+&emsp;&emsp;“Great route,” Kirk said.
+
+&emsp;&emsp;“That's what I assume he meant,” Andrew replied.
+
+&emsp;&emsp;“He means the route is great,” Tyler said. “Or the grate is great. Perhaps we're inspecting drainage.”
+
+&emsp;&emsp;Kirk was already smiling. Chad had the particular gift of making an ordinary morning feel as though the day had been waiting for someone to open a door. He was a tall, broad, bearded man, muscular enough that his outdoor jacket sat tightly across the shoulders, and he carried himself with the restless confidence of someone who would rather find out what lay beyond a fence than spend an hour discussing whether it was worth looking. His spelling was a running joke. His judgement in the field was usually better than the jokes suggested.
+
+&emsp;&emsp;He came through the yard gate carrying a day pack and a rolled map. “You guys ready?”
+
+&emsp;&emsp;“We are still determining what you've invited us to,” Andrew said.
+
+&emsp;&emsp;“A walk.”
+
+&emsp;&emsp;“You said the route was beyond the western fence.”
+
+&emsp;&emsp;“It is.”
+
+&emsp;&emsp;“And that we shouldn't wear the easy boots.”
+
+&emsp;&emsp;“Because there's mud.”
+
+&emsp;&emsp;“Then why didn't you say mud?”
+
+&emsp;&emsp;Chad looked genuinely puzzled. “I did. I said grate.”
+
+&emsp;&emsp;Kirk laughed. Chad accepted the correction with good humour, then spread the map over the end of the workbench. The route followed an old service track along the boundary, crossed a shallow drainage cut, and climbed toward a low ridge from which the yard and the distant road could both be seen. Chad had walked the first part alone and turned back when the ground became uncertain. He wanted company for the rest, partly because he was curious and partly because he knew that an unfamiliar route became more useful when several people looked at it.
+
+&emsp;&emsp;Ryan arrived while Chad was explaining the map. He greeted Kirk with an easy shoulder clasp and asked whether the walk was going to be an actual walk or one of Chad's expeditions in which the group discovered that the destination was another three miles away.
+
+&emsp;&emsp;“It's not three miles.”
+
+&emsp;&emsp;“You said that last time.”
+
+&emsp;&emsp;“Last time was different.”
+
+&emsp;&emsp;“Last time we got back in the dark.”
+
+&emsp;&emsp;“We got back.”
+
+&emsp;&emsp;Ryan looked at Kirk. “That's his definition of a successful plan.”
+
+&emsp;&emsp;Kirk liked the way Ryan spoke to him. There was no careful inspection of his mood, no attempt to turn an afternoon together into a statement about their friendship. Ryan was glad to see him, and that was enough to make the invitation feel real. He had brought a bottle of water for himself and another for Kirk, not because Kirk could not carry one, but because he had stopped at the supply room and remembered that Kirk usually forgot to take one when he was distracted.
+
+&emsp;&emsp;“You coming?” Ryan asked.
+
+&emsp;&emsp;“Yes.”
+
+&emsp;&emsp;“Good. I want somebody there who'll tell Chad when the map stops matching the ground.”
+
+&emsp;&emsp;Dusty joined them at the gate. He was tall and heavily built, with a broad, substantial frame and the relaxed assurance of a man accustomed to entering rooms where decisions about property were being made. He had been looking at a listing for a parcel beyond the service road, not because he expected the group to buy it, but because its boundary and access rights appeared to overlap with the old track. He showed Kirk the listing on his phone and explained what he had noticed: the advertised entrance was not necessarily the legal access, the photographs concealed a change in elevation, and the description was more confident than the survey information warranted.
+
+&emsp;&emsp;“You can make a place sound wonderful with six photographs,” Dusty said. “You can also make it sound useless. Neither tells you what it feels like to stand there.”
+
+&emsp;&emsp;Kirk looked at the photographs. There was a weathered outbuilding, a line of trees, and a slope descending toward the drainage cut. “You want to see it?”
+
+&emsp;&emsp;“I want to see the boundary from the public side. I'm not suggesting we make an offer. I want to know whether the listing is describing the same access Chad found.”
+
+&emsp;&emsp;“That's a sensible reason to come.”
+
+&emsp;&emsp;“I have those occasionally.”
+
+&emsp;&emsp;Michael arrived last, wearing work trousers and a plain shirt that did little to disguise the dense muscularity of his shorter frame. His shoulders and chest were exceptionally developed, his arms thick, his build compact and powerful. He had come from a construction job and still had the practical attention of someone who had spent the morning looking at materials, levels, and things that had to hold. He greeted the group without ceremony and asked Chad where the drainage cut was.
+
+&emsp;&emsp;“Down there.”
+
+&emsp;&emsp;“How deep?”
+
+&emsp;&emsp;“Not very.”
+
+&emsp;&emsp;Michael gave him a look. “That's not a measurement.”
+
+&emsp;&emsp;“You'll see.”
+
+&emsp;&emsp;Kirk met Michael's eyes for a brief moment. There was affection there, familiar and quiet, but neither man gave it a public shape. Michael's presence in the group was ordinary; the private connection between them remained theirs. Kirk did not need to pretend they were strangers, and Michael did not need to make their closeness visible to prove it existed. They exchanged a small nod and let the others carry on.
+
+&emsp;&emsp;The route began behind the storage sheds. Chad led, but Ryan kept pace beside him and asked questions whenever the ground changed. Dusty followed with the listing open on his phone, comparing the visible fence line with the photographs. Michael watched the track itself. Kirk moved between them, listening to the different kinds of attention each man brought.
+
+&emsp;&emsp;Chad saw possibilities. A narrow path through the trees might open onto a better ridge walk. A shallow rise could be climbed without disturbing the wet ground below. He noticed birds, old markers, and a break in the vegetation that suggested another route. Ryan saw the practical experience of the walk: where a person would get tired, where conversation became difficult, and where the group might naturally stop. Dusty thought about access, ownership, drainage obligations, and the difference between a view that could be enjoyed and a view that could be legally reached. Michael looked at the ground and the structures that had survived there.
+
+&emsp;&emsp;At the drainage cut, Chad stepped down first and turned to offer a hand. Ryan declined and found his own foothold. Kirk accepted the offered hand, then released it as soon as he was steady. Michael examined the bank.
+
+&emsp;&emsp;“Don't use that edge,” he said. “It looks firm, but the top layer is loose. Step closer to the roots.”
+
+&emsp;&emsp;Chad tested it with his boot and nodded. “Good catch.”
+
+&emsp;&emsp;“It's not a good catch if somebody falls first.”
+
+&emsp;&emsp;“That's why you're here.”
+
+&emsp;&emsp;“I'm here because you said there was a route.”
+
+&emsp;&emsp;“And there is.”
+
+&emsp;&emsp;“There is a route. It needs work.”
+
+&emsp;&emsp;The distinction became the first useful result of the walk. The track was passable in dry weather, but the drainage cut would become unreliable after heavy rain. A small section of the bank needed to be marked off, and the old timber crossing beyond it was not suitable for ordinary foot traffic. Michael refused to estimate a repair from a glance. He wanted measurements, a closer inspection, and permission from whoever controlled the land. Chad was disappointed that the route could not immediately become a regular excursion, but he did not argue. He had wanted to discover something. He had.
+
+&emsp;&emsp;They climbed the ridge by the firmer side. At the top, the yard opened below them. The loading area looked smaller from there, its lanes and roofs reduced to a practical arrangement of lines. Beyond it, the road ran toward the town. The old outbuilding stood in the middle distance, partly hidden by trees.
+
+&emsp;&emsp;Dusty studied the view. “The listing makes the building look isolated. It isn't. You can see the yard from here, and the road is closer than the photographs suggest. That changes the character of the place.”
+
+&emsp;&emsp;“Would you buy it?” Ryan asked.
+
+&emsp;&emsp;“Not on the information we have.”
+
+&emsp;&emsp;“Would you want to?”
+
+&emsp;&emsp;Dusty considered the question. “I'd want to know what it could become. That's different from wanting to own it.”
+
+&emsp;&emsp;Kirk understood the distinction. He liked that Dusty could look at a place and imagine its possibilities without immediately making the imagination into a claim. Their conversations often had that quality: they could be intimate without becoming possessive, practical without losing warmth. Dusty stood beside him, close enough that their arms touched when the wind shifted, and continued explaining the slope and the access. Kirk listened, then asked what Dusty himself would want from a place like that.
+
+&emsp;&emsp;“A reason to come back,” Dusty said. “Not just a good photograph. Somewhere people actually use. Somewhere you can arrive without having to justify why you're there.”
+
+&emsp;&emsp;“That sounds familiar.”
+
+&emsp;&emsp;“It should.”
+
+&emsp;&emsp;Ryan had wandered a little way along the ridge with Chad. They were arguing about whether a faint track on the far side was an animal path or an old foot route. Ryan thought Chad was too ready to call every gap in the brush a trail. Chad thought Ryan was too ready to call a trail a gap in the brush. Neither was offended. They were enjoying the disagreement, and Kirk was glad to hear them. Ryan's friendship did not ask him to be a different person. He could be quiet beside Ryan, or laugh, or disagree, and the friendship would still be there when they came back.
+
+&emsp;&emsp;Michael stood a short distance from the others, looking down toward the drainage cut. Kirk went over under the pretext of asking about the crossing. Michael answered in the same practical tone he had used with Chad, then lowered his voice.
+
+&emsp;&emsp;“You all right?”
+
+&emsp;&emsp;“Yes. You?”
+
+&emsp;&emsp;“Long morning.”
+
+&emsp;&emsp;Kirk looked at the work shirt, the dust at Michael's cuff, and the tiredness he had not quite managed to hide. “You should have stayed home.”
+
+&emsp;&emsp;“I wanted to come.”
+
+&emsp;&emsp;“You could have told me you were tired.”
+
+&emsp;&emsp;“I am tired. I'm also glad I'm here.”
+
+&emsp;&emsp;Kirk smiled. That was Michael: direct about the body, unembarrassed by a limit, and not inclined to turn care into a dramatic exchange. Their hands brushed once as they looked at the bank. The contact was brief and ordinary. It belonged to them, and they left it there.
+
+&emsp;&emsp;On the way down, Chad took the lead again but followed Michael's advice at the crossing. Ryan stayed with him, calling out the firmer footholds. Dusty photographed the boundary marker and made a note to check the public access record. Kirk walked behind them, thinking about how little the men resembled one another in the ways that mattered. Chad wanted the next ridge. Michael wanted the crossing to hold. Dusty wanted the facts beneath the attractive description. Ryan wanted a good afternoon with his friend. None of those motives cancelled the others.
+
+&emsp;&emsp;They returned to the yard in time for a late lunch. The kitchen had prepared beef and vegetable pasties with crisp pastry, a pot of tomato soup, sliced cucumbers with dill, pickled onions, and a bowl of apples. Chad ate two pasties and began telling the story of the drainage cut as if he had discovered a canyon. Michael corrected the depth estimate. Ryan supplied the part where Chad had nearly stepped on the loose edge. Dusty described the listing's misleading photographs. Kirk listened, eating slowly, pleased by the sound of the table.
+
+&emsp;&emsp;Andrew brought over a sheet for the route record. He separated what they had actually observed from what remained uncertain: the track's current condition, the unstable bank, the unsuitable timber crossing, the boundary marker, the apparent relationship to the advertised parcel, and the need to verify access rights before anyone treated the route as public. Chad asked him to include a note that the ridge view was excellent. Andrew did, under Observations, with the qualification that the view did not establish access.
+
+&emsp;&emsp;“You make everything sound like a legal document,” Chad said.
+
+&emsp;&emsp;“You make everything sound like an expedition,” Andrew replied.
+
+&emsp;&emsp;“It was an expedition.”
+
+&emsp;&emsp;“It was a walk with a drainage problem.”
+
+&emsp;&emsp;“A grate walk.”
+
+&emsp;&emsp;Ryan put his face in his hands. Kirk laughed so hard he had to set down his fork.
+
+&emsp;&emsp;The route was not opened, the parcel was not purchased, and nobody promised a repair. Chad had found a way forward, but the next step belonged to the people responsible for the land and the work. Michael offered to review the crossing if permission could be obtained. Dusty would check the listing and access documents. Ryan said he would come back for another walk, provided Chad sent a map that could be read. Chad promised to do better, then typed a message into his phone and showed them the result.
+
+&emsp;&emsp;“I have fixed it,” he said.
+
+&emsp;&emsp;The message read: *Gret rout. Bring bootz.*
+
+&emsp;&emsp;“An improvement,” Andrew said.
+
+&emsp;&emsp;Kirk looked around the table. The day had given each man something different. Chad had a new route to think about. Michael had a structural problem worth examining properly. Dusty had a property question that required more than photographs. Ryan had spent an afternoon with his friend and expected to do it again. Kirk had been wanted in four different ways, none of them demanding that he become the same person for everyone.
+
+&emsp;&emsp;He did not need to rank those forms of affection. He could let them remain distinct, and let each relationship keep its own room to breathe.

@@ -5890,3 +5890,81 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;The men were learning the same lesson in the yard. A schedule was not a command merely because it had been printed. A drawing was not a fact merely because it looked finished. A service freely offered was not ownership, and a private affection did not have to become public evidence. What mattered was what the men did next, and whether they remained free to choose it.
 
+## Chapter XXXIX — The Man at the Counter
+
+&emsp;&emsp;Robert had come down to the kitchen because he wanted something cold to drink and because the house was too quiet for sleep. He had spent most of the afternoon at the estate office, reviewing a contractor's revised estimate and refusing, politely but firmly, to approve a line item that had appeared without explanation. The contractor had promised to send a breakdown in the morning. Robert had put the matter aside. It would still be there tomorrow, and he had no intention of carrying it into the evening.
+
+&emsp;&emsp;He wore a dark sleeveless shirt and loose trousers. The shirt sat close across his chest and shoulders, less because he had chosen it to display himself than because most shirts did. His arms were thick, his beard neatly kept, his hair still damp from a shower. He moved through the kitchen with the unhurried confidence of a man entirely at home in his own body. He opened the refrigerator, took out a bottle of sparkling water, and stood at the counter while it cooled his hand.
+
+&emsp;&emsp;Kirk was at the far end of the room, looking for the tin of tea Micah had put away after dinner. He had not expected company. When he turned, Robert caught him looking and held his gaze for a moment. There was no embarrassment in his expression, and no demand that Kirk explain himself. A small grin appeared beneath his beard.
+
+&emsp;&emsp;“You all right over there?”
+
+&emsp;&emsp;“I'm fine.”
+
+&emsp;&emsp;“You look like you've misplaced something.”
+
+&emsp;&emsp;“The tea.”
+
+&emsp;&emsp;Robert glanced at the shelf above the kettle. “It's behind the coffee.”
+
+&emsp;&emsp;Kirk found it exactly where Robert had said. “You knew that.”
+
+&emsp;&emsp;“I live here.”
+
+&emsp;&emsp;“A compelling advantage.”
+
+&emsp;&emsp;Robert laughed, opened his bottle, and took a drink. He did not cross the room immediately. He asked whether Kirk had eaten enough at dinner, listened to the answer, and told him that the kitchen had leftover roast beef if he wanted a sandwich. Kirk said he might. Robert took a plate from the cupboard and began assembling one for himself: cold beef, sharp mustard, sliced tomato, a few leaves of lettuce, and two pieces of toasted sourdough. He cut a second tomato without asking whether Kirk wanted one, then paused with the knife in his hand.
+
+&emsp;&emsp;“Do you want a sandwich, or were you just being polite?”
+
+&emsp;&emsp;“I want one.”
+
+&emsp;&emsp;“Good. I hate guessing.”
+
+&emsp;&emsp;They ate standing at the counter for a while. Robert spoke about the contractor's estimate, not because he needed Kirk to solve it but because the absurdity of the unexplained charge amused him. He had already decided what he would ask for in the morning. Kirk listened, offered one observation, and watched Robert consider it. The conversation was ordinary. The attraction between them was not made less real by the fact that neither man had arranged the evening around it.
+
+&emsp;&emsp;When they finished, Robert wiped his hands and leaned back against the counter. Kirk was still looking at him. Robert noticed; he was accustomed to being noticed, but he was not indifferent to the particular attention of a man he liked. He let the silence last long enough to become a choice rather than an accident.
+
+&emsp;&emsp;“Come sit with me,” he said, nodding toward the small table by the window.
+
+&emsp;&emsp;Kirk followed at his own pace. Robert pulled out a chair, then took the one opposite rather than arranging the distance for him. The window was dark, reflecting the kitchen lights and the broad shape of Robert's shoulders. Outside, the estate was quiet. Somewhere beyond the trees a vehicle passed on the county road, its sound fading before either of them had found anything to say about it.
+
+&emsp;&emsp;Robert asked about the shipping crew's trial schedule. Kirk told him the first review had produced useful changes, and that the men were beginning to trust the record because it reflected what they actually did. Robert listened without turning the conversation toward his own property or offering to take charge. He asked one question about the crew's authority to stop a movement, then nodded when Kirk explained that the right belonged to the workers responsible for the task.
+
+&emsp;&emsp;“That's better,” Robert said. “If they're accountable for the work, they need the authority to refuse a bad instruction.”
+
+&emsp;&emsp;“They've had to insist on that.”
+
+&emsp;&emsp;“Most people do.”
+
+&emsp;&emsp;He said it without bitterness. Robert had spent enough years negotiating with people who mistook a title for competence. He knew the difference between being in charge and being useful, and he did not need to be the centre of every conversation to feel secure.
+
+&emsp;&emsp;Kirk reached across the table and rested his fingers briefly against Robert's wrist. Robert turned his hand, allowing their palms to meet. His grip was warm and substantial. He looked at Kirk with the same directness he had shown across the kitchen, but now the expression had softened.
+
+&emsp;&emsp;“I like it when you look at me like that,” Robert said.
+
+&emsp;&emsp;“Like what?”
+
+&emsp;&emsp;“As if you've got time.”
+
+&emsp;&emsp;Kirk smiled. “I do.”
+
+&emsp;&emsp;Robert did not make him prove it. He sat with him, talked about a book he had started and not finished, and admitted that he had bought it because the cover made the subject look more interesting than it was. Kirk teased him about judging a book by its cover. Robert said the cover had done its job and the author had failed to do his. Their laughter came easily. The moment did not need to become a declaration.
+
+&emsp;&emsp;Later, Robert stood and offered Kirk his hand. Kirk took it and rose. They remained close for a moment, Robert's hand resting at Kirk's back, his expression openly affectionate. He leaned down and kissed him, unhurriedly. Kirk returned the kiss. When they parted, Robert brushed his thumb once along Kirk's cheek and asked whether he wanted to stay a little longer.
+
+&emsp;&emsp;“Yes,” Kirk said.
+
+&emsp;&emsp;“Then stay.”
+
+&emsp;&emsp;There was no audience to persuade and no promise to extract. Robert wanted Kirk's company; Kirk wanted his. They went through to the sitting room, where Robert put on a record at a low volume and brought over two glasses of water. He did not ask Kirk to account for the rest of his evening, and Kirk did not ask Robert to abandon the morning's work. They sat together until the hour grew late, close enough to touch, each still in possession of his own thoughts.
+
+&emsp;&emsp;Before they parted, Robert reminded Kirk that he had an early inspection. “I'll be out before breakfast,” he said. “Don't wait up for me.”
+
+&emsp;&emsp;“I won't.”
+
+&emsp;&emsp;“Good. I'll see you when I see you.”
+
+&emsp;&emsp;He kissed Kirk once more, then went upstairs. In the morning he would read the contractor's breakdown, walk the north boundary, and decide whether the revised estimate deserved another meeting. Kirk would have his own day. The evening had mattered without becoming an obligation, and Robert was content to leave it that way.
+

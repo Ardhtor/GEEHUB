@@ -299,3 +299,14 @@ These are substantive manuscript additions, not merely a style directive. They e
 - **Host continuity:** Michael Brock and Robert Laskin are included using their existing records. Michael's private and gentle relationship with Kirk remains secret; Robert's established residence and viewing room gain a theatrical use without inventing personal history.
 - **Possession rule:** temporary, invited, revocable, and host-specific. The host remains present and recognisable; no possession may override a boundary, expose private information, or force intimacy.
 - **Tone and growth:** energetic, affectionate comedy. Each visit expands Derek's repertoire, which increases the possibilities and consequences of the next visit. The arc follows Beefythiq's exponential law without flattening the men into identical hosts.
+
+## Kirk's wider circle — character canon clarified 3 December 2026
+
+- **Chad Earl:** `characters/records/CHAD_EARL.md` — tall, muscular, bearded, white adult adventurer; poor spelling is comic but does not imply poor judgement. Possible Jewish background is explicitly unconfirmed.
+- **Michael Brock:** `characters/records/MICHAEL_BROCK.md` — construction worker; his secret, gentle, positive and intimate relationship with Kirk remains private.
+- **Dusty Baker:** `characters/records/DUSTY_BAKER.md` — real-estate professional; positive, intimate and distinct relationship with Kirk.
+- **Ryan Hanssberger:** `characters/records/RYAN_HANSSBERGER.md` — Kirk's friend, with the companionable register of his friendship with Chase and sometimes Joseph; not presumed romantic.
+- **Robert Laskin:** `characters/records/ROBERT_LASKIN.md` — exceptionally muscular physique with a Bumstead/O'Hearn design direction; established repeated physical intimacy with Kirk.
+- **Micah:** `characters/records/MICAH.md` — Kirk's chosen servant and intimate companion; service is voluntary, and Micah retains his independent life and right to refuse.
+
+The relationships are intentionally differentiated. Do not collapse them into one generic bond or infer exclusivity or public status without a scene establishing it.

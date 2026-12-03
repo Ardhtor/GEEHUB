@@ -84,7 +84,7 @@ Their domestic scale is essential. Meals, drives, jokes, work, arguments, rest, 
 
 - Source manuscript: [The Many Open Ends](EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md).
 - This is the user-confirmed numbered Book III source.
-- Its narrative now runs through Section LXVI, “A Matter of Public Record.” Sections LVII–LIX preserve reports, completed observations, and the bridge closure and verified reopening as distinct decisions. Section LI, “A Man in the Room,” gives God Daddy a physical presence among the men; the continuation now introduces Santa into that room as his beloved in his own right, with independent identity, work, and choices. Their affection appears through ordinary gestures, teasing, disagreement, and the way they make room for one another. Sections LX–LXVI follow the reopened bridge, the men’s ordinary work, and the separation of public schedules, maintenance findings, and private jokes.
+- Its narrative now runs through Section LXX, “The Clock That Would Not Agree.” Sections LVII–LIX preserve reports, completed observations, and the bridge closure and verified reopening as distinct decisions. Section LI, “A Man in the Room,” gives God Daddy a physical presence among the men; Santa's place beside him remains one of independent identity, work, and choice. Sections LX–LXVI follow the reopened bridge, the men’s ordinary work, and the separation of public schedules, maintenance findings, and private jokes. Sections LXVII–LXX continue through a private cup of coffee, an informal supper, the second loaded-trolley run, and the disputed league clock record; the clock result remains provisional.
 - The Expansion Atlas and People volume are supporting records, not substitute manuscripts.
 
 ### Book IV — *Knowing What to Do in the Situation*

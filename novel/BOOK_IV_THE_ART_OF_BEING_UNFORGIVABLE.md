@@ -7152,3 +7152,25 @@ Joseph closed the book. The sentence was better than the one he had been prepari
 No rota was approved. No key was issued. The door closer, corridor light, and alarm procedure remained on the inspection list, and the evening members had a named route for submitting documents while the tests were completed. The next meeting would review the results with both groups present.
 
 When the others had gone, Joseph stayed long enough to stack the empty cups. He wanted Kirk to know that he had been useful, and he recognised the wish as a familiar attempt to turn ordinary competence into a reason for contact. He did not send a message. Kirk had not been at the meeting, and the work did not require him. Joseph returned the book to his room and marked the service stair in pencil. Beside it he wrote: *A route is not a responsibility.* This time he left the sentence as it was.
+
+## Chapter XLVII — The Copy That Stayed in the Drawer
+
+Joseph made two copies of the service-stair drawing. One was clean, with the measurements and the maintenance notes transcribed in a hand that looked more certain than the original. The other retained the pencilled corrections, the question marks, and the faint line where an earlier route had been crossed out. He intended to give the clean copy to Andrew. By late afternoon he had decided not to.
+
+The drawing was useful, but it was not a plan for the present building. The stair had been altered twice, the door at the lower landing no longer opened in the same direction, and the old alarm circuit had been replaced. A clean copy might travel farther than its qualifications. Joseph could imagine it on a desk, cited as proof that the Office had once solved the problem. He knew how persuasive a tidy document could be when nobody checked the date.
+
+He took both copies to the maintenance lead. The man examined the old measurements and pointed out a note Joseph had missed. The stair had been closed for a period after water entered the lower landing. The drawing did not say how the leak had been repaired. It only recorded that the stair was returned to service.
+
+“That is not enough for us,” the lead said.
+
+“No,” Joseph replied. “It is enough to tell us what to look for.”
+
+They agreed that the drawing would be kept as historical reference, not used as a current inspection record. The maintenance lead would add the stair to the building survey, and Andrew would keep the temporary document-drop procedure separate from any after-hours access proposal. The evening members would be invited to observe the test once the door and alarm checks were complete.
+
+Joseph returned to his room with the clean copy still in his folder. He thought about sending Kirk a photograph of the old drawing. It would have been an easy message: a detail from a shared interest, a small opening that could be made to look incidental. He could even tell himself that Kirk might find it interesting. But the impulse had arrived with its own expectation, and Joseph recognised the bargain he was trying to make. He wanted a reply to prove that he remained welcome.
+
+He put the clean copy in the drawer. The annotated original went to the maintenance file with its date and limitations intact.
+
+At supper, God Daddy had left a pot of beef and barley stew warming on the stove, with carrots, celery, onions, and thick slices of bread. Santa had added a dish of pickled red cabbage. Joseph ate at the end of the table and listened while the others discussed the corridor-light test. He did not offer his drawing again. It had already been useful in the proper way: it had raised a question, and then allowed the people responsible for the building to decide what evidence they needed.
+
+Kirk was elsewhere that evening. Joseph did not ask where. He finished his meal, washed his bowl, and returned to the room where the old book lay open. He could still want Kirk. He could still regret what he had done. Neither feeling gave him a right to convert every ordinary object into an invitation. The drawer remained closed.

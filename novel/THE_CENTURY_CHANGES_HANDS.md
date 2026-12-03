@@ -899,3 +899,21 @@ Outside, the street carried on. The signs had not changed. The factory doors wer
 &emsp;&emsp;“Thank the men who kept working,” he said. “I only asked what was written down.”
 
 &emsp;&emsp;The owner looked back at the ledger. For once, the record was not a formality after the work. It had helped them decide what to do while the work was still waiting.
+
+## VII. The Fee at the Counter
+
+The bank notice arrived in a plain envelope and was read twice before the owner understood what had changed. The account would now carry a monthly fee unless the shop maintained a higher average balance or moved to a different package. The amount was not ruinous. It was irritating, and it arrived at the same time as a supplier's new delivery charge and the first invoice for the replacement bearing.
+
+The owner took the notice to the counter and showed it to the foreman. The foreman read the figures and asked whether the bank had changed the terms for every business account. The owner said he did not know. He had heard that other shops were being moved to new packages, but rumour was not a tariff sheet.
+
+They called the branch. The clerk explained the fee, the balance threshold, and the alternative account. She also explained that the alternative would charge for certain transactions that were free under the current arrangement. The owner asked for the full schedule in writing. He did not want to save one fee and discover three others later.
+
+At lunch, the machinists ate sausage rolls, a pot of lentil soup, sliced cheese, tomatoes, and pickled onions. The foreman worked out the number of payments the shop made in an average month. The owner compared the likely charges under both accounts. The new package was cheaper only if they changed the way they paid suppliers. That would mean asking two small firms to accept a different payment method, and one of them had already said it could not.
+
+“Then the cheapest account isn't the cheapest for the shop,” the foreman said.
+
+The owner agreed. He wrote to the bank asking whether the existing account could remain in place for another quarter while they reviewed the supplier arrangements. He did not threaten to leave. He asked for a date when the terms would next be reviewed and for confirmation of the charges that applied in the meantime.
+
+The clerk called back that afternoon. The bank could not waive the fee, but it could provide a three-month transition period before the new package took effect. The owner accepted the time, not the package. He entered the fee in the cash forecast and added a note to review the account before the transition ended.
+
+The machine shop had not become less capable because a bank had changed its pricing. But the change had entered the cost of every ordinary decision. The owner closed the ledger and returned to the workshop. The bearing was fitted, the customer had been called, and the next job was waiting. Money changed hands in small lines before anyone noticed how much of the century had moved.

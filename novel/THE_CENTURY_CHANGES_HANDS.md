@@ -869,3 +869,33 @@ The owner glanced at the parts. “For how long?”
 “Until you have a reason not to.”
 
 Outside, the street carried on. The signs had not changed. The factory doors were still open. In the office, the old price book remained on the shelf beside the new one. The country had changed the money people used, but the working day still depended on a man measuring a hole correctly and another man keeping his promise to deliver the part.
+
+
+
+## VI. The Delivery That Did Not Arrive
+
+&emsp;&emsp;The machine shop expected the new bearings on Tuesday. By Wednesday morning they had not arrived, and the foreman had begun to rearrange the work as if the delay were a weather system that could be managed by moving the benches. The owner did not like it. He had promised a delivery date to a customer, and the customer had planned his own production around it.
+
+&emsp;&emsp;God Daddy arrived while the foreman was checking the ledger. He listened to the explanation, then asked to see the order. The bearing size was correct. The supplier's dispatch note said the parcel had left the depot. The carrier's tracking sheet said it had been delivered to a neighbouring street. Someone had signed for it, but the signature was only a line.
+
+&emsp;&emsp;“So we have a bearing,” God Daddy said, “somewhere in the city, and a man who says he has it.”
+
+&emsp;&emsp;The owner did not smile. “I have a customer waiting.”
+
+&emsp;&emsp;“Then we tell him what we know.”
+
+&emsp;&emsp;The foreman proposed borrowing a bearing from another machine. The machinist objected: the dimensions were close but not identical, and the substitute would wear the shaft. They could lose a day now or damage a machine later. The owner stared at the workbench, calculating the cost of both choices.
+
+&emsp;&emsp;God Daddy did not make the decision for him. He asked the machinist to write down the measurements, the foreman to list the work that could continue without the bearing, and the owner to telephone the customer before the customer had to telephone him.
+
+&emsp;&emsp;The call was uncomfortable. The customer was angry, but less angry than he would have been after another day of silence. They agreed on a revised delivery estimate and a partial shipment of finished parts. The shop moved two jobs forward and left the shaft untouched.
+
+&emsp;&emsp;At noon they ate thick slices of bread, cheese, cold ham, pickled onions, and a pot of bean soup brought from the café. The machinist drew the bearing dimensions on the back of a scrap envelope. The foreman marked the work sequence. The owner put the revised promise in the ledger.
+
+&emsp;&emsp;The parcel arrived late that afternoon at the wrong address. The neighbour had signed for it and kept it safe, assuming someone would come looking. The bearing was undamaged. The customer still had to wait, but the shop had not made the delay worse by pretending it had not happened.
+
+&emsp;&emsp;God Daddy left before the machine was fitted. The owner thanked him at the door.
+
+&emsp;&emsp;“Thank the men who kept working,” he said. “I only asked what was written down.”
+
+&emsp;&emsp;The owner looked back at the ledger. For once, the record was not a formality after the work. It had helped them decide what to do while the work was still waiting.

@@ -125,6 +125,10 @@ This is the local navigation page for `novel/`. The lists below link to immediat
 - [Chapter XCVI — The Map That Needed Three Hands](./chapters/CHAPTER_XCVI_THE_MAP_THAT_NEEDED_THREE_HANDS.md) — the men organize a coordinated survey, correct a misleading datum, and preserve three distinct evidence layers while the mystery remains open.
 
 
+## Repository finishing queue
+
+- [GEEHUB Finishing Queue](../docs/FINISHING_QUEUE.md) — repository-wide unfinished work with current sources, next operations, and acceptance tests. It distinguishes narrative continuation, source consolidation, production validation, and Tractus implementation.
+
 ## Current production priority
 
 - [Production Priority](./PRODUCTION_PRIORITY.md) — current writing order and continuity obligations; subordinate to the manuscript-first Novel Manifest.
@@ -133,11 +137,11 @@ This is the local navigation page for `novel/`. The lists below link to immediat
 
 ## Book II — The Golden Lion and the Seven Great Houses
 
-- [The Golden Lion and the Seven Great Houses](../lore/MUSCLE_MYTH_GENTLE_KING_LION.md) — the numbered second book, a distinct long-form saga through Chapter XLVI, “The Bench at the Western Table.”
+- [The Golden Lion and the Seven Great Houses](../lore/MUSCLE_MYTH_GENTLE_KING_LION.md) — the numbered second book, a distinct long-form saga through Chapter XLVIII, “The Rain on the Upper Stones.”
 
 ## Book III — The Many Open Ends
 
-- [The Many Open Ends — working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Book III source; current narrative reaches Section LXXI, “The Second Operator,” where a disputed league record is preserved for review while its result remains provisional.
+- [The Many Open Ends — working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Book III source; current narrative reaches Section LXXIII, “The Player Who Knew the Pattern,” where an automated cheating flag is challenged and the league drafts a review process; no sanction is imposed before evidence is adequate.
 
 ## Kirk Expedition — separate long-form narrative
 
@@ -179,9 +183,9 @@ The Kirk Expedition is an independent, unnumbered narrative. It follows the chan
 
 ## Book IV — The Office
 
-- [Book IV — Knowing What to Do in the Situation](./BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md) — Chapter XLV, “The Second Volume,” follows Joseph's independent search for the town's building history at the weekend market without converting it into forgiveness or a promise.
+- [Book IV — Knowing What to Do in the Situation](./BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md) — Chapter XLVII, “The Copy That Stayed in the Drawer,” continues Joseph's independent search for the town's building history and prevents an obsolete stair drawing from becoming false authority; the maintenance team retains responsibility for current inspection.
 
 
 ## Book V — The Things We Make of It
 
-- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter XXXV, “A Night Under Open Sky.” Chapters XXXI–XXXII carry the western route from discovery through the access decision; Chapters XXXIII–XXXIV return to the duelists; Chapter XXXV takes Kirk and nine men on a two-night, invitation-only camping trip at Pine Bend Hollow, a secluded clearing on Robert's private estate. No public campground or unannounced visitors are involved.
+- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter XXXVIII, “The Things That Hold.” The recent chapters carry the western route and the Pine Bend Hollow trip into the shipping crew's first operational schedule and review. The crew retains stop-work authority and control of daily movement order; repairs and capacity corrections remain open. Micah's chosen service to Kirk remains distinct from paid professional labour.

@@ -6,7 +6,7 @@
 
 ## Established facts
 
-Michael Brock is an adult man with very large muscles. His muscularity is a prominent part of his physical presence and may naturally draw attention in the public, competitive culture of Book II.
+Michael Brock is shorter than the other men in this circle, but has an exceptionally muscular, dense build. He is compact rather than tall, with conspicuous thickness and muscular development through his shoulders, chest, arms, and legs. His build has something in common with Dusty's substantial muscularity, though Michael's shorter stature makes the contrast especially striking.
 
 Michael and Kirk share a secret, gentle relationship. It is a genuine private connection, not a rumour, a performance, a public claim, or a strategy for gaining status over the other men. Their gentleness should appear in the details of how they attend to one another: privacy, patience, familiar ease, careful touch where appropriate, and the freedom to be together without having to impress an audience.
 

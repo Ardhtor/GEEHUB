@@ -61,7 +61,7 @@ The cabin is not a throne room. It is a lived-in house whose warmth has to be ma
 
 The Overworld has always had trade, but its economy is not organized like mortal markets. Obligation, favor, residual power, hospitality, and barter are common; formal exchange also exists. Its primary currencies are **Warmth, Attention, Flow, Dread, and Name-weight**. The Hearth Margin, Pipe Roads, Attention Wells, Deeporak's Quiet Ledger, and the shifting Relic Bazaar are established channels.
 
-The Relic Bazaar has no permanent location. Herbarius's stall is one of its quieter middle-ring places, known for vine-bound charms, root-and-clay pots, memory ropes, threshold pouches, and unfinished relics. Kirk has received a warm vine-wrapped river stone there. Full details of the economy, Bazaar, and Herbarius's offerings are maintained in [The Overworld Quiet Economy](OVERWORLD_QUIET_ECONOMY.md).
+The Relic Bazaar has no permanent location. Herbarius's stall is one of its quieter middle-ring places, known for vine-bound charms, root-and-clay pots, memory ropes, threshold pouches, and unfinished relics. Kirk has received a warm vine-wrapped river stone there. Full details of the economy, Bazaar, and Herbarius's offerings are maintained in [The Overworld Quiet Economy](OVERWORLD_QUIET_ECONOMY.md). Herbarius's root magic—Listening, Binding, Slow Integration, and Threshold Work—is documented separately in [Herbarius's Root Magic](HERBARIUS_ROOT_MAGIC.md).
 
 ## Current tone and scene-making
 
@@ -74,3 +74,4 @@ The cabin should remain tactile: pine resin, damp wool, wet boots, stew steam, f
 - [Fur and Thunder — Pantheon Play Archive](FUR_AND_THUNDER_PLAY_ARCHIVE.md) — extended scenes, chapter sequence, character collisions, and play seeds.
 - [The Legends of the Overworld Pantheon](PANTHEON_LEGENDS.md) — disputed origins, relic traditions, and pantheon folklore.
 - [The Overworld Quiet Economy](OVERWORLD_QUIET_ECONOMY.md) — currencies, trade channels, Relic Bazaar, and Herbarius's stall.
+- [Herbarius's Root Magic](HERBARIUS_ROOT_MAGIC.md) — Listening, Binding, Slow Integration, Threshold Work, materials, limits, and established cabin connections.

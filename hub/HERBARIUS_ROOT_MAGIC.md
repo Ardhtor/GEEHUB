@@ -129,6 +129,59 @@ He does not treat this as optional recovery after particularly demanding work. T
 His methods produce few dramatic moments. What they produce instead is a higher likelihood that change will remain livable after the working ends.
 
 
+
+## Continuity Anchor Preparation
+
+A continuity anchor is neither a battery nor a remote control. It is a compressed, portable memory of a specific conversation between Herbarius, the material, and the site or body that was worked on. Its purpose is to help that same conversation resume cleanly if it begins to fray later. It cannot create a new effect, broaden the original working, or issue instructions to a different person or place.
+
+Herbarius treats preparation with particular care. A poorly made anchor can confuse a working or, worse, reawaken the very tension it was meant to help release.
+
+### When an anchor is made
+
+He almost never prepares an anchor at the beginning of a working. It is created at the end, once the primary conversation has reached a stable agreement. Only then does he know exactly what needs to be remembered and, just as importantly, what should be left out.
+
+### Material choice
+
+The anchor is almost always taken from the same living material used in the main working. This preserves continuity of voice.
+
+- **Structural or household work:** a length of the same vine or root.
+- **Bodily integration work:** a thinner fiber or a small section of vine that has been in prolonged contact with the person's skin, with their clear permission.
+- **Threshold or memory work:** sometimes a braid incorporating a single hair or a thread from the inhabitant's clothing. Herbarius does this sparingly and only with explicit permission.
+
+The selected piece is usually short. Length matters less than the integrity of the fiber and the clarity of its residual intention. He takes only what the original working can spare without weakening it.
+
+### The compression process
+
+1. **Isolation.** Herbarius removes the chosen length from the larger working and holds it in both hands until it stops behaving as part of the active binding. This can take several minutes. The material must accept that its role has changed.
+2. **Selective remembering.** He runs his thumb and forefinger along the length while restating, in the low root-register, only the essential terms of the agreement. Everything secondary is deliberately omitted. The memory is kept clean and limited: *What may leave. What may settle. What belongs.* Excess detail makes the anchor noisy and less reliable.
+3. **Quieting.** The length is coiled, folded, or braided into a compact form and placed against soil or bare wood for a settling period. During this time the material shifts from active participant to dormant carrier. Its temperature drops slightly. It retains flexibility, but the urge to grow or reach subsides.
+4. **Final sealing of purpose.** Herbarius cups the finished anchor in his palms and gives it one last clear instruction: it is to respond only to the original site or person, and only when the specific conditions of the working begin to degrade. It is not to offer new interpretations or expand its mandate.
+
+### Physical characteristics
+
+A properly prepared anchor feels cool, dense, and oddly specific in the hand, as if it contains more mass than its size should allow. It does not glow or pulse. When functioning well it tends to be overlooked by casual observers, which Herbarius considers a sign of correct preparation.
+
+### Activation
+
+Reactivation is deliberately simple so that Herbarius does not need to be present:
+
+- Gentle warmth, such as body heat or proximity to a hearth.
+- Correct placement along the original line of work.
+- A moment of clear intention from someone who belongs to the place or body.
+
+All three conditions matter. Warmth alone is not a command, and an anchor warming in response to accumulated strain is a sign to pay attention rather than proof that the working has been reactivated. Over-handling or repeated unnecessary activation weakens the anchor. It is meant to be touched rarely and specifically.
+
+### Limits and degradation
+
+Anchors do not last forever. Their clarity fades if they are kept too far from the original site for long periods, exposed to competing strong magic—especially raw Attention or unshielded thunder—or used for purposes outside the remembered agreement.
+
+An anchor cannot be repurposed, made to serve a new site, or used to impose the original working on someone who did not take part in it. If conditions have changed so much that the original agreement no longer fits, the right response is a new working, not an attempt to force the old anchor to interpret a new situation.
+
+When an anchor is fully spent it does not become dangerous. It simply becomes ordinary plant material again: dry, light, and empty of conversation.
+
+Herbarius never makes duplicate anchors for the same working. One clear memory, he says, is safer than several that might begin to disagree.
+
+
 ## A specific working: Settling the Beam
 
 It happened after a long stretch of heavy nights.
@@ -181,7 +234,7 @@ The vine remains aware of temperature, the weight of air in the room, and how of
 
 It does not grow, tighten, or loosen on its own. It does not reach toward water or light. What it does instead is **remember the agreement**.
 
-The working it carried into the central beam remains folded inside it. The instruction—*tension that is not structural may move downward; heat that is not needed may thin; stories that have finished may pass into the ground*—is held in the vine's fiber the way a scent is held in cloth. While the coil remains whole and relatively near the original site of the working, the beam continues to benefit from a faint, ongoing permission to release what does not belong to it.
+The coil is the single continuity anchor prepared for the Settling the Beam working; no duplicate was made. The working it carried into the central beam remains folded inside it. The instruction—*tension that is not structural may move downward; heat that is not needed may thin; stories that have finished may pass into the ground*—is held in the vine's fiber the way a scent is held in cloth. While the coil remains whole and relatively near the original site of the working, the beam continues to benefit from a faint, ongoing permission to release what does not belong to it.
 
 ### Subtle signs
 
@@ -189,7 +242,7 @@ Most days the vine is cool to the touch, slightly cooler than the clay dish itse
 
 When the cabin has taken in too much—after a heavy storm has been grounded through the central timber, after an argument has soaked into the floorboards, or after too many large bodies have spent the night projecting unfinished want—the coil warms by a few degrees. The change is quiet. It does not glow. It simply reaches the temperature of living skin.
 
-Kirk is usually the first to notice. He has developed the habit of resting two fingers on it when he passes the shelf in the morning. If the vine is warm, he tells Ursalon without dramatizing it. Ursalon's response is consistent: open the porch door, clear unnecessary objects from the main room, and let the house breathe for an hour before anything else is decided.
+Kirk is usually the first to notice. He has developed the habit of resting two fingers on it when he passes the shelf in the morning. If the vine is warm, he tells Ursalon without dramatizing it. The warmth is an early warning that the cabin has accumulated strain, not an automatic activation; deliberate reactivation still requires gentle warmth, placement along the original beam line, and clear intention from someone who belongs to the house. Ursalon's response is consistent: open the porch door, clear unnecessary objects from the main room, and let the house breathe for an hour before anything else is decided.
 
 Very rarely, the outermost loop shifts by a fraction, loosening or tightening as if adjusting its grip on the memory it carries. This has happened only a handful of times. Each time, something in the cabin that had been on the edge of becoming a problem—a lingering thread of dread, or a beam beginning to hold a fine tremor again—resolved within the day without further intervention.
 

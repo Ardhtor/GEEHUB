@@ -5755,3 +5755,138 @@ Kirk smiled into his glass. Micah caught the expression. “I brought lunch. I d
 By the end of the meeting, the crew had agreed on a two-week trial schedule, not a permanent policy. The shift lead would publish the daily movement plan, and every change would show who requested it and who accepted it. The crew would review missed windows, unsafe overlaps, and unplanned interruptions at the end of each week. Kirk would help resolve conflicts between projects, but he would not override the crew's operational decisions merely because someone approached him privately.
 
 The schedule went up beside the loading board. It was not elegant. It had corrections in three different hands and one coffee stain. It belonged to the men who would use it. Kirk stood back and felt the small relief of a responsibility becoming properly shared. He could be present without being the mechanism that made every part of the place move.
+
+## Chapter XXXVIII — The Things That Hold
+
+&emsp;&emsp;The first week of the shipping crew's new schedule did not go smoothly. It went better than the old one, which was not the same thing. Two deliveries arrived outside their windows, a cart wheel began to wobble under a routine load, and a project lead tried to move a shipment forward by asking three different men until he found one who had not yet seen the schedule. By Friday, the crew had enough evidence to show that the plan was being tested by the habits it was meant to replace.
+
+&emsp;&emsp;Chad brought the first report to the yard office. He had written the date correctly, then misspelled “exception” in the heading and drawn a line through it. Beneath it he had written “things that went wrong but we handled.” The phrase was more useful than the formal heading, so Sandta kept it in the summary.
+
+&emsp;&emsp;“You can fix the spelling later,” Ryan told him.
+
+&emsp;&emsp;“It's readable.”
+
+&emsp;&emsp;“It is.”
+
+&emsp;&emsp;“Then don't make a federal case out of it.”
+
+&emsp;&emsp;Ryan smiled. He had come because Chad had asked him to, not because he needed to supervise him. Their friendship had a way of surviving long stretches of silence and picking up in the middle of a joke. Ryan knew when Chad wanted help and when he wanted somebody to stand beside him while he made his own argument.
+
+&emsp;&emsp;The report showed that the two late deliveries had not actually disrupted the crew's work. The separate movement windows had absorbed one delay, and the second load had been held outside the active yard until the paperwork was corrected. The wobbling cart had been stopped by a worker who was not the shift lead. The repair log showed who inspected it, who authorised its return, and what part had been replaced. The schedule was beginning to describe the yard as it was lived.
+
+&emsp;&emsp;Michael examined the cart after the meeting. He was shorter than Chad and Ryan, but his build was unusually dense, his shoulders and arms carrying the compact strength of a man who knew what materials did under strain. He worked construction and had no interest in turning every practical question into a theory. He checked the wheel seating, the axle, and the frame, then told the crew what he could confirm and what needed a proper replacement part.
+
+&emsp;&emsp;“Don't weld that,” he said when one of the men suggested a quick repair. “You can make it look solid and still leave the stress where it was. Get the right part.”
+
+&emsp;&emsp;The crew agreed. Michael wrote down the specification and left the repair to the people authorised to do it. He did not need to take over the job to make his judgement useful.
+
+&emsp;&emsp;Dusty arrived with a different kind of correction. His real-estate work had trained him to notice how a property was described, what its records omitted, and where a confident presentation concealed a weak assumption. He had compared the yard's storage map with the actual use recorded by the crew and found that two areas were being counted as available when they were not. One was a turning space. The other was a patch of ground used for temporary repairs.
+
+&emsp;&emsp;“The plan says we have capacity,” Dusty said, laying the two drawings side by side. “The place says we don't. If you advertise the capacity, somebody will sell it twice.”
+
+&emsp;&emsp;“It's not being advertised,” Kirk said.
+
+&emsp;&emsp;“Not yet. But somebody will put it in a presentation, and then the presentation will become the fact everyone remembers.”
+
+&emsp;&emsp;Kirk studied the drawings. Dusty had marked the discrepancy in pencil rather than correcting the official plan. It was a small courtesy, and a sign of how carefully he understood the difference between identifying a problem and taking authority to resolve it.
+
+&emsp;&emsp;“Walk it with me,” Kirk said.
+
+&emsp;&emsp;They went out together. Dusty showed him the turn, the repair patch, and the line a delivery vehicle would need to take if the storage proposal went ahead. Kirk listened, asked two questions, and then stood beside him while they watched a cart move through the space. The route was narrower than the drawing suggested. Dusty was right.
+
+&emsp;&emsp;There was a particular ease between them that neither man tried to explain to the crew. Dusty could be direct with Kirk without making the directness a challenge; Kirk could receive his attention without turning it into a negotiation over authority. They stood close as they studied the plan, shoulders nearly touching, and when Dusty brushed a fleck of graphite from Kirk's sleeve the gesture was familiar enough that neither remarked on it. Their connection had its own history and its own private vocabulary. It did not need to be made public to be real.
+
+&emsp;&emsp;“You knew that was wrong before we came out,” Kirk said.
+
+&emsp;&emsp;“I suspected it. I wanted you to see it.”
+
+&emsp;&emsp;“You could have told me.”
+
+&emsp;&emsp;“I could have. But then we'd have had an argument about a drawing.”
+
+&emsp;&emsp;“We might still have one.”
+
+&emsp;&emsp;“I was prepared for that.”
+
+&emsp;&emsp;Kirk laughed. Dusty looked pleased, but did not press the moment. He was comfortable with the closeness between them and did not need to turn every private kindness into a claim. They walked back to the office together, carrying the marked plan between them.
+
+&emsp;&emsp;Micah was there when they returned. He had brought Kirk a proper lunch and had also brought a small box of replacement fasteners for the repaired case. He placed both on the table, then took the chair beside Kirk rather than waiting behind him. The distinction had become ordinary between them. Micah liked to serve Kirk; he also liked being included in the room as himself.
+
+&emsp;&emsp;“You have three things on that table,” Dusty said. “Which one is lunch?”
+
+&emsp;&emsp;“The one that isn't a drawing,” Micah replied.
+
+&emsp;&emsp;Kirk opened the food. There was roast chicken with lemon, rice with herbs, roasted carrots, a little container of sharp pickled cabbage, and bread wrapped in a cloth to keep it warm. Micah had remembered that Kirk liked the cabbage but did not want it mixed into the rice. He had remembered because Kirk had told him once, not because he had decided that every preference needed to become a rule.
+
+&emsp;&emsp;“You didn't have to bring all this,” Kirk said.
+
+&emsp;&emsp;“I wanted to. And I brought enough for myself.”
+
+&emsp;&emsp;Micah opened his own container and began eating. Kirk looked at him with quiet appreciation. The care was not diminished by Micah's independence; it was made more meaningful by it. He could have spent the afternoon elsewhere. He had chosen to spend part of it here.
+
+&emsp;&emsp;Dusty took a piece of bread and examined the revised yard plan. “You should mark the repair patch as unavailable until the cart work is finished.”
+
+&emsp;&emsp;“We'll mark it,” Kirk said.
+
+&emsp;&emsp;“And don't call it temporary storage.”
+
+&emsp;&emsp;“We won't.”
+
+&emsp;&emsp;“Good.” Dusty folded the plan. “I have a property inspection this afternoon. I can't stay.”
+
+&emsp;&emsp;Kirk nodded. He wanted him to stay, but he knew Dusty had his own work and that the choice to leave was not a withdrawal. “I'll see you later?”
+
+&emsp;&emsp;“If you're free.”
+
+&emsp;&emsp;“I will be.”
+
+&emsp;&emsp;Dusty touched Kirk's shoulder before he went. It was a brief, private gesture, not a performance for the room. Kirk watched him leave with a look Micah noticed and did not comment on. Micah did not mistake one bond for a threat to another. He had chosen a particular kind of closeness with Kirk, and Kirk's life was not required to become smaller to make room for it.
+
+&emsp;&emsp;That afternoon, the crew held its review. They kept the two-week trial in place, but made three changes: the repair patch would be excluded from storage capacity, late arrivals would wait outside the active movement area until checked in, and the shift lead would publish a short exception report at the end of each day. The crew also rejected a proposal to increase throughput by shortening the safety inspection. Michael's assessment supported the refusal, but the decision belonged to the workers responsible for the yard.
+
+&emsp;&emsp;Chad volunteered to take the revised report to the grounds office. He was not the most polished writer in the group, and he knew it. He was also the man who had spent the week walking the routes, speaking to drivers, and noticing where the written schedule failed to match the work. He could explain the report better than anyone else. Ryan offered to go with him, and Chad accepted without pretending he had not wanted the company.
+
+&emsp;&emsp;At the end of the day, Kirk found Micah sanding the rough edge of the chair in the eastern room. The work was almost finished. Micah had put a cloth beneath it, kept the dust away from the papers, and left the chair in the position Kirk preferred.
+
+&emsp;&emsp;“You remembered,” Kirk said.
+
+&emsp;&emsp;“You told me.”
+
+&emsp;&emsp;“A while ago.”
+
+&emsp;&emsp;“I was listening.”
+
+&emsp;&emsp;Kirk rested a hand on the chair back. “You do a lot for me.”
+
+&emsp;&emsp;“I do some things for you. I do other things for myself. I would like you to remember both.”
+
+&emsp;&emsp;“I do.”
+
+&emsp;&emsp;Micah put the sandpaper down. “Then sit. I want to see whether the edge is smooth enough.”
+
+&emsp;&emsp;Kirk sat and ran his hand along the wood. “It is.”
+
+&emsp;&emsp;“Good.”
+
+&emsp;&emsp;“You could have charged me for the repair.”
+
+&emsp;&emsp;“I could have. If it were work for a client, I would. This was something I wanted to do for you.”
+
+&emsp;&emsp;“And if I ask you to repair something for the yard?”
+
+&emsp;&emsp;“Then we discuss whether I'm taking it on as paid work, whether it fits my schedule, and whether I'm qualified. I don't want affection to make my labour invisible.”
+
+&emsp;&emsp;Kirk looked at him with renewed respect. Micah was not asking to be kept. He was asking to have his choices and skills taken seriously. Service was one of the ways he expressed affection, but it was not a reason to disregard the value of his time.
+
+&emsp;&emsp;“All right,” Kirk said. “I'll ask properly.”
+
+&emsp;&emsp;“And I'll answer properly.”
+
+&emsp;&emsp;They left the chair where it stood. When Kirk rose, Micah offered him his coat. Kirk accepted it, then asked Micah to walk with him to dinner. Micah agreed, and they went together, not one following the other but two men who had chosen the same direction for the evening.
+
+&emsp;&emsp;The schedule on the yard office wall was still a trial. The cart needed its replacement part. The repair patch remained out of service. Dusty had gone to his inspection, Michael had returned to his construction work, and Chad and Ryan were on their way to the grounds office with a report. None of these things had been solved by affection. But affection had made the work easier to share, and the work had given the men another reason to know one another accurately.
+
+&emsp;&emsp;Kirk thought of the different kinds of attention that had gathered around him. Ryan's easy friendship, Dusty's intimate candour, Micah's chosen service, Joseph's careful regard, Joey's lightness. They were not interchangeable, and he did not need to rank them to understand what each meant. He could be grateful without making promises he had not made. He could receive care without surrendering the right to choose.
+
+&emsp;&emsp;The men were learning the same lesson in the yard. A schedule was not a command merely because it had been printed. A drawing was not a fact merely because it looked finished. A service freely offered was not ownership, and a private affection did not have to become public evidence. What mattered was what the men did next, and whether they remained free to choose it.
+

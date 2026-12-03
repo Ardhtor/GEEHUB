@@ -6904,3 +6904,121 @@ Outside, Kirk stopped to look at a notice about the weekend market. He wanted to
 “I'd like that.”
 
 They returned separately to the Cave, Joseph carrying the pleasant aftertaste of horseradish and the knowledge that Kirk had invited him. The invitation was enough for that afternoon. It did not erase the past, and Joseph did not try to use it as evidence that the future had already been decided.
+
+## Chapter XLIII — The Request That Was Not an Order
+
+The first request arrived before the Office had finished opening. A man from the equipment room wanted the door closer adjusted. It had begun pulling too hard at the end of its travel, and two people had caught their hands against the frame. The second request came from God Daddy, who wanted his shoulder complaint entered formally because, as he put it, “the institution should be made aware of the institution's most important shoulder.”
+
+Joseph read both requests at the same desk.
+
+“You cannot put them together,” Kirk said.
+
+“I wasn't going to.”
+
+“You have put them on the same sheet.”
+
+“Because they arrived at the same time.”
+
+“That is not a reason to make them the same problem.”
+
+Joseph looked down. The door closer was a maintenance matter. God Daddy's request concerned his own discomfort and the adjustments he wanted considered. The Office could record what he reported, arrange practical changes within its authority, and make clear what remained outside its competence. It could not diagnose him or decide what he ought to do with his body.
+
+Joseph separated the sheets.
+
+God Daddy stood in the doorway, one hand resting near his shoulder. He was not in a theatrical mood now. He had slept badly and was irritated by the fact that a familiar movement had become uncomfortable. He disliked having to mention it. He disliked even more the possibility that the men around him might treat the complaint as either a joke or an order.
+
+“I want the room arrangement changed for the next few days,” he said. “I can still do my work. I don't want the heavy chair moved without asking me, and I don't want people deciding that I am incapable of carrying a cup.”
+
+Santa stood beside him. “No one has suggested that.”
+
+“They will if I let them.”
+
+Kirk looked at God Daddy. “Then tell them what you want. Don't make us guess.”
+
+“I just did.”
+
+“Yes. And the Office can record it.”
+
+Joseph began to write. He listed the requested temporary changes, the work God Daddy wished to continue, and the things he had not asked anyone to decide. He stopped before entering a schedule.
+
+“Would you like the afternoon appointments moved?” he asked.
+
+“No.”
+
+“Would you like someone else to carry the larger files?”
+
+“No.”
+
+“Would you like—”
+
+“Joseph.”
+
+Joseph put the pen down.
+
+God Daddy's expression was stern, but not angry. “I have made a request. I have not surrendered the day.”
+
+“Understood.”
+
+Santa drew out the chair beside the desk. God Daddy looked at it, then sat. The choice was his. Santa did not touch his shoulder or tell him to rest. He poured water and set the glass within reach.
+
+The maintenance lead arrived with a note about the door closer. Joseph passed it to Kirk, who read the measurements and asked whether the closer had been inspected with the door open and closed under ordinary use. The lead said it had. The force was higher at the final part of the movement, and the adjustment screw appeared to have been turned too far. They agreed to test a smaller adjustment after the morning traffic had passed.
+
+At the same time, Rafael was in the south passage with Luis, checking the door itself. The closer was not the only problem. One hinge had begun to bind, and reducing the closing force without correcting it would only disguise the resistance. Luis marked the hinge for repair and asked that nobody alter the closer until the hinge had been checked. The Office's first request had been valid, but incomplete.
+
+Joseph added the finding to the maintenance sheet. He did not issue an instruction. He asked the maintenance lead to confirm who had authority to approve the repair and when the passage could be closed briefly.
+
+“You're learning,” Kirk said.
+
+“I am documenting.”
+
+“You are learning to document before deciding.”
+
+Joseph gave him a dry look. “I can do both.”
+
+“You can. You don't always.”
+
+God Daddy watched them from the chair. “Ten points to Kirk for accuracy.”
+
+“Thank you,” Kirk said.
+
+“Ten points deducted from Joseph for making me fill out a form.”
+
+“You asked for the form,” Santa said.
+
+“I asked for the complaint. The form is an unfortunate consequence.”
+
+Santa smiled. God Daddy took his water and drank. He was still uncomfortable, but the room had not turned his discomfort into a spectacle. The Office had recorded what he asked for and left the rest alone.
+
+By midday, the door closer had not been adjusted. Luis wanted the hinge repaired first, and the passage remained open under observation. God Daddy's room request had been entered as temporary, subject to his own review. Joseph had not moved the appointments. He had not arranged a substitute or announced a medical restriction. The Office had accepted two requests and learned that neither could be completed by treating the first description as the whole situation.
+
+At lunch, Santa brought a plate of roast turkey, warm bread, green beans with toasted almonds, mashed potatoes, and a small dish of cranberry relish. God Daddy took the portion he wanted. He chose the chair with the easier approach and did not explain why. Kirk sat opposite him with a bowl of vegetable soup and a cheese sandwich. Joseph came in later, carrying the corrected maintenance sheet.
+
+“Still waiting on the hinge,” he said.
+
+“Good,” Kirk replied.
+
+“I have not approved the closer adjustment.”
+
+“Better.”
+
+Joseph sat down. “You are enjoying this.”
+
+“A little.”
+
+“Because I have been prevented from issuing an order?”
+
+“Because you have noticed that you don't have to issue one.”
+
+Joseph considered that. “I don't enjoy it.”
+
+“I know.”
+
+“But the record is clearer.”
+
+“That helps.”
+
+They ate. God Daddy asked whether the Office could add a category for complaints that were both serious and ridiculous. Joseph said it could, but the category would not change how the request was reviewed. Santa suggested calling it “God Daddy's Special Department.” God Daddy objected that the name was insufficiently dignified, then asked whether it could have a gold heading.
+
+Kirk laughed into his soup. Joseph tried not to smile and failed.
+
+The door remained unrepaired until the hinge could be checked. God Daddy's request remained active, with no decision made on his behalf. Joseph kept the two records separate. It was a small administrative result, but it mattered: the Office could receive a man's complaint without taking possession of his choices.

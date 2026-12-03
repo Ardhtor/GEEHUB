@@ -7058,3 +7058,65 @@ The door remained unrepaired until the hinge could be checked. God Daddy's reque
 &emsp;&emsp;Joseph looked as though he might add something. He chose not to. Kirk finished the plum and put the stone in the bin.
 
 &emsp;&emsp;They parted without an arrangement for the next meeting. Joseph went back toward the book stall. Kirk continued through the market, carrying the small pleasure of an afternoon that had not demanded a verdict. The past remained what it was. Neither man had to pretend otherwise.
+
+## Chapter XLV — The Second Volume
+
+Joseph returned to the market on the following Saturday. He had not arranged to meet Kirk. He went because the bookseller had said the second volume might be in a box beneath the table, and Joseph wanted to know whether the old assembly rooms had been altered before or after the south passage was built.
+
+The bookseller recognised him. “You came back.”
+
+“I said I might.”
+
+“You did.”
+
+The second volume was there, wrapped in brown paper. Joseph paid for it and stood beside the stall to inspect the plates. The drawings showed a hall with a timber gallery, a narrow service stair, and a courtyard entrance that had since been closed. He was interested in the sequence of alterations. The building had not been designed all at once. Each generation had solved a problem and left another one for the next.
+
+He thought of the Cave. He thought of the Office, which had begun as a borrowed room and was now receiving requests from men who did not know Joseph personally. He had once wanted to control the system because he feared what would happen without him. The fear had not vanished, but the records were no longer his private territory.
+
+At the Office, Andrew was reviewing a request from the evening members. They wanted the submission desk to remain available after the main staff had gone home. The request was reasonable, but the proposed solution would require a rota and a clear way to identify who was responsible for urgent messages.
+
+God Daddy read the request and asked who had been consulted.
+
+“The evening members,” Andrew said. “Not the maintenance team yet.”
+
+“Then we have heard one side.”
+
+Joseph arrived with the book under his arm. He listened while Andrew explained the request and the possible rota. His first instinct was to design a form that would make the decision easy. He stopped himself.
+
+“Who owns the opening hours?” he asked.
+
+“The Office does,” Andrew said. “But the people who use it need to be heard, and the staff who keep it open need to agree.”
+
+Joseph nodded. “Then the form is not the first step.”
+
+God Daddy looked pleased. “Ten points for not building a machine before asking the men who have to stand beside it.”
+
+Santa came in with coffee and a plate of toasted rolls filled with ham, cheese, and mustard. He set them down and asked whether the evening members had been given a chance to speak directly. Andrew said they had not. He would arrange a short meeting before any rota was drafted.
+
+Joseph opened his book to a drawing of the old service stair. “The builder added this after the hall was already in use. He did not ask the hall to become a different building. He found a way to serve the people who were already there.”
+
+Kirk came through to collect a maintenance note. He saw the book and stopped.
+
+“You found the second volume.”
+
+“I did.”
+
+“Is it any good?”
+
+“Very.”
+
+Joseph showed him the plan. Kirk studied the service stair and pointed out that the drawing omitted a small landing visible in the later photograph. Joseph checked and found that Kirk was right.
+
+“I missed it,” he said.
+
+“You were looking at the main entrance.”
+
+“I was.”
+
+Kirk handed the book back. “It's a good drawing.”
+
+Joseph did not ask him to stay. Kirk did not offer to return. They had shared a moment of interest, and it was enough.
+
+The Office meeting was scheduled for Monday evening. No hours were changed. No rota was imposed. The request remained active, and the staff would have a voice before the decision was made. Joseph carried the second volume to his room and began comparing the drawings with the later photographs. He had found something he wanted to understand, and he was allowed to pursue it without making Kirk part of the pursuit.
+
+The book lay open on his desk when the evening bell sounded. He marked the landing in pencil and wrote a question beside it. He did not yet know the answer.

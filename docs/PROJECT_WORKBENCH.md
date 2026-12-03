@@ -63,7 +63,19 @@ For the active Northgate manuscript, use the [Local Manuscript Production Point]
 **Character entry:** [Golden Lion](../lore/GOLDEN_LION.md).  
 **Full manuscript:** [The Meridian Saga](../lore/MUSCLE_MYTH_GENTLE_KING_LION.md).
 
-The novel currently has 34 numbered chapters and approximately 57,495 words. Its fifth movement has reached the southern lower gate; Chapter XXXIV, “The Tower That Would Not Answer,” records the limited lower-to-middle signal and the still-silent upper station. **Next narrative thread:** continue the southern inspection—tower footing, upper relay, and quarry water—without opening unsafe areas or assuming the origin of the exposed cut. The original artwork remains the controlling visual reference; prose and derivative assets must be revised when they conflict with it.
+The manuscript's current source map reaches Chapter XLVIII, “The Rain on the Upper Stones.” The latest chapter follows the storm with a drainage check and discovery of an old maintenance sketch; the hatch and hidden wedge remain uninspected. **Next narrative thread:** continue the southern inspection—tower footing, upper relay, quarry water, and a safe access plan—without opening unsafe areas or assuming the origin of the exposed cut. The original artwork remains the controlling visual reference; prose and derivative assets must be revised when they conflict with it.
+
+### Numbered-series continuation
+
+The [novel finishing queue](FINISHING_QUEUE.md) tracks the next verified operation for each active book. Current manuscript endpoints are recorded in the [Novel Manifest](../novel/MANIFEST.md):
+
+- **Book I — *The Road of Seven Wells*:** source map only; the 72-chapter rewritten opening and overlapping continuations still require chapter-by-chapter comparison and consolidation.
+- **Book II — *The Golden Lion and the Seven Great Houses*:** Chapter XLVIII; the hatch, timber wedge, upper relay, and quarry water remain unresolved.
+- **Book III — *The Many Open Ends*:** Section LXXIII; the automated cheating flag requires fair evidence review before any sanction.
+- **Book IV — *Knowing What to Do in the Situation*:** Chapter XLVII; Joseph's independent ambitions and the Office's later-access consultation remain active.
+- **Book V — *The Things We Make of It*:** Chapter XXXVIII; the shipping crew's operating schedule remains a two-week trial, with repairs and capacity corrections still open.
+
+These are continuation points, not completion claims. The Kirk Expedition is a separate, unnumbered work and has its own completion register.
 
 ### Joey — The Colossus Chronicles
 

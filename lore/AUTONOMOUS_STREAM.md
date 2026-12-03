@@ -3301,3 +3301,11 @@ SETH: A line becomes visible between LUKE // BWOMPH and GROWTH CANVAS. The archi
 NICK: A completed Bwomph is not a reset. The newly stabilized Luke becomes the starting point for the next cycle. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Rule: arrival activates aftermath
+
+### Pulse 425 — CROSSING / GROWTH CANVAS / 2026-12-03T15:55:23.825888+00:00
+
+NICK: The world crosses the route from LUKE // BWOMPH into GROWTH CANVAS. The earlier place remains in the history; this is a crossing, not a replacement.
+
+SETH: Visual transformation as the primary substrate. Relation carried forward: HYPEER BASELINE.
+
+Rule: meaningful change becomes an outward-facing signal

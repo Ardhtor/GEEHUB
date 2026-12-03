@@ -25481,6 +25481,96 @@
       "canon": "unclassified",
       "dreamable": true,
       "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "activity-world-pulse-000425",
+      "created_at": "2026-12-03T15:55:23.825888+00:00",
+      "source": "tractus-world-engine",
+      "kind": "activity-event",
+      "title": "GROWTH CANVAS",
+      "content": "NICK: The world crosses the route from LUKE // BWOMPH into GROWTH CANVAS. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: Visual transformation as the primary substrate. Relation carried forward: HYPEER BASELINE.",
+      "lineage": {
+        "event_id": "world-pulse-000425",
+        "event": {
+          "id": "world-pulse-000425",
+          "pulse": 425,
+          "time": "2026-12-03T15:55:23.825888+00:00",
+          "actor": "JOSEPH",
+          "world": "GROWTH CANVAS",
+          "region_id": "growth",
+          "previous_region_id": "luke-bwomph",
+          "phase": "CROSSING",
+          "source": "world.json",
+          "desire_state": "continuity",
+          "action": "NICK: The world crosses the route from LUKE // BWOMPH into GROWTH CANVAS. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: Visual transformation as the primary substrate. Relation carried forward: HYPEER BASELINE.",
+          "narrative_rule": "meaningful change becomes an outward-facing signal",
+          "relation": "HYPEER BASELINE",
+          "next_region": null,
+          "pressure": 0.88,
+          "memory": 1.0,
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-03T15:55:23.825888+00:00",
+          "inscription": "same-event",
+          "inscription_source": "tractus-world-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "world-production-000425",
+      "created_at": "2026-12-03T15:55:23.825888+00:00",
+      "source": "GEEHUB autonomous world engine",
+      "kind": "world-production",
+      "title": "CROSSING / GROWTH CANVAS / world.json",
+      "content": "NICK: The world crosses the route from LUKE // BWOMPH into GROWTH CANVAS. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: Visual transformation as the primary substrate. Relation carried forward: HYPEER BASELINE.",
+      "production_note": "The world resolved its crossing rule and retained the earlier state.",
+      "lineage": {
+        "pulse": 425,
+        "actor": "JOSEPH",
+        "world": "GROWTH CANVAS",
+        "region_id": "growth",
+        "source": "world.json",
+        "phase": "CROSSING",
+        "relation": "HYPEER BASELINE"
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue the retained world state"
+    },
+    {
+      "id": "activity-northgate-campus-00256",
+      "created_at": "2026-12-03T15:55:23.917465+00:00",
+      "source": "northgate-campus-engine",
+      "kind": "activity-event",
+      "title": "THE FILM ARCHIVE CLUB",
+      "content": "The media room screens a short sequence from the university archive. The group pauses on a camera move, rewinds it, and talks about light, scale and continuity. One student makes a note to try the same movement in the campus workshop.",
+      "lineage": {
+        "event_id": "northgate-campus-00256",
+        "event": {
+          "id": "northgate-campus-00256",
+          "cycle": 256,
+          "world_pulse": 425,
+          "at": "2026-12-03T15:55:23.917465+00:00",
+          "region": "northgate-library",
+          "title": "THE FILM ARCHIVE CLUB",
+          "kind": "film",
+          "participants": [
+            "Elliot Ward",
+            "Marek Ionescu",
+            "Adrian Varga"
+          ],
+          "description": "The media room screens a short sequence from the university archive. The group pauses on a camera move, rewinds it, and talks about light, scale and continuity. One student makes a note to try the same movement in the campus workshop.",
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-03T15:55:23.917465+00:00",
+          "inscription": "same-event",
+          "inscription_source": "northgate-campus-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
     }
   ]
 }

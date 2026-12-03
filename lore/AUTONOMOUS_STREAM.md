@@ -3341,3 +3341,11 @@ NICK: The world crosses the route from GROWTH CANVAS into THE COMPLEX. The earli
 SETH: Persistent environment where creations leave traces and cross-pollinate. Relation carried forward: KISS = CONTINUITY.
 
 Rule: meaningful change becomes an outward-facing signal
+
+### Pulse 430 — ATMOSPHERE / THE COMPLEX / 2026-12-03T16:02:16.425243+00:00
+
+SETH: The corridor smells faintly of cedar and warm electronics. A mug has left a pale ring on the sill, and sunlight reaches the wall where a doorway used to cast a narrower shadow.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Rule: approach extends geography

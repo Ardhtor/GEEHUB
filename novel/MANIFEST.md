@@ -198,7 +198,7 @@ These are current manuscript endpoints, not declarations that Book V is complete
 
 ## Latest continuation endpoints — 2 December 2026 (Joseph and Kirk)
 
-- Book III, *The Many Open Ends*: Section LXVII, “The Cup Without a Claim.” Kirk and Joseph repair a cabinet hinge and share coffee. Kirk's particular ease and happiness with Joseph is shown through their familiar humour and attention; Kirk states that the happiness does not settle the past, and Joseph accepts the boundary without argument.
+- Book III, *The Many Open Ends*: Section LXVIII, “The Supper That Was Not a Council.” The men share roast pork, crisp-skinned chicken, vegetables, potatoes, pickled cabbage, mustard sauce, and baked pears. The informal supper lets practical disagreements remain open without turning the meal into a council.
 - Book IV, *Knowing What to Do in the Situation*: Chapter XLI, “The Hour He Did Not Ask For.” Kirk and Joseph complete the access measurements, then choose to have lunch together. Kirk enjoys Joseph's attention, memory, and company while keeping the deliberate violence and its consequences intact. Joseph asks without pressure and does not treat the shared hour as a promise.
 - Book V, *The Things We Make of It*: Chapter VII, “The Joke That Kept Its Shape.” Kirk and Joseph repair the leaning frame in the eastern room. Their familiar humour and practical cooperation make Kirk happy; the record credits both men's work, and Kirk initiates a brief handhold without that gesture being made into a settlement of the past.
 - Book V, Chapter VIII, “Where the Light Ends,” develops Kirk's distinct relationship with Joey through complementary ways of seeing. Joey is not Joseph; preserve the established distinction between the two men.

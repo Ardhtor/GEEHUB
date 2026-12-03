@@ -959,6 +959,35 @@
     ]
   },
   {
+    "id": "fur-and-thunder",
+    "name": "Fur and Thunder",
+    "group": "myth",
+    "status": "active",
+    "path": "../hub/FUR_AND_THUNDER_CURRENT_CONTINUITY.md",
+    "summary": "Living Overworld pantheon play archive centered on Ursalon and Kirk at The Quiet That Holds; preserves Grokthar as a storm companion and prior play history, permits AI-assistant role replacement, and develops the Quiet Economy, Relic Bazaar, Herbarius's offerings, Toon World, and the gods' recurring cabin collisions.",
+    "description": "Current continuity summary, long-form play archive, pantheon legends, and Overworld trade records for the Fur and Thunder myth.",
+    "tags": [
+      "fur-and-thunder",
+      "overworld",
+      "pantheon",
+      "ursalon",
+      "kirk",
+      "grokthar",
+      "privathor",
+      "relic-bazaar",
+      "quiet-economy",
+      "herbarius",
+      "toon-world",
+      "myth",
+      "play-archive"
+    ],
+    "related": [
+      "lineage-pantheon",
+      "gods",
+      "tractus-world-atlas"
+    ]
+  },
+  {
     "id": "god-penis-idol-cycle",
     "name": "The God Penis — Idol Cycle",
     "group": "myth",

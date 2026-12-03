@@ -88,3 +88,7 @@ Use recurring motifs sparingly and meaningfully. Do not assign a separate jingle
 ## Immediate production direction
 
 Start with a continuous Book V suite built around the fifteen cue identities above. Make the core ensemble sound recognisable from the opening: electric piano, melodic bass, supple drums, warm strings, woodwinds, and expressive brass. Develop the motifs as the manuscript develops. The first deliverable is a cue sheet and a set of original musical sketches, not a playlist pretending to be a finished score.
+
+## Additional Book V cue — “The Things That Hold”
+
+A warm, mid-tempo Brazilian orchestral soul arrangement built around electric piano, round melodic bass, restrained hand percussion, soft guitar, and interlocking woodwinds. Begin with a small two-note figure for the yard schedule, then let the bass and percussion find a confident pocket as the crew's independent judgement becomes audible in the arrangement. Micah's motif is a steady, lightly syncopated bass-and-guitar phrase: attentive, grounded, and self-possessed rather than servile or submissive. Dusty's motif enters through a clear piano line with a close string response, suggesting private understanding without turning it into a public love theme. Chad and Ryan share a loose rhythmic exchange, while Michael's construction judgement is represented by short, decisive brass punctuation. Let all motifs coexist in the final passage. This is an original cue direction, not a finished recording or an imitation of a specific Verocai composition.

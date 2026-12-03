@@ -6852,3 +6852,55 @@ When they stood to leave, Joseph did not ask whether they would do it again tomo
 Kirk touched his arm once, briefly. The gesture was his to give and did not settle the rest.
 
 They walked back toward the Cave. The work still needed doing. The past remained what it was. But Kirk carried the pleasure of the hour with him, and Joseph did not try to claim more from it than Kirk had chosen to give.
+
+## Chapter XLII — Lunch Without a Verdict
+
+Joseph had expected Kirk to eat in the workroom. The schedule was crowded, the cabinet repair had taken longer than planned, and two men were waiting for his answer about the next equipment order. He had already decided to take a sandwich back to the bench when Kirk appeared in the doorway and asked whether he wanted to come outside.
+
+Joseph put the screwdriver down. “For lunch?”
+
+“For lunch. Not a meeting.”
+
+“I can manage that distinction.”
+
+“Can you?”
+
+“I can try.”
+
+They walked to the small café beyond the south entrance. Kirk chose a table near the window, where the afternoon light fell across the scratched wooden surface. The menu offered roast beef with horseradish, grilled chicken with lemon mayonnaise, a warm lentil salad, and a fish sandwich with pickled onions. Kirk ordered the fish: a thick piece of white fish in a crisp coating, soft bread, shredded lettuce, sharp pickled onion, and a spoonful of dill tartar sauce. He asked for extra pickles. Joseph chose the roast beef sandwich with mustard, watercress, and horseradish, with a cup of tomato soup.
+
+The soup arrived first, deep red and hot, with a little cream stirred through it and black pepper on top. Joseph tasted it, then moved the bowl away from the edge so Kirk would have room for his plate. Kirk noticed the gesture and said nothing. He was hungry enough to begin eating as soon as the sandwiches arrived.
+
+“You look pleased,” Joseph said.
+
+“I am. This is a good sandwich.”
+
+“You say that as though it surprised you.”
+
+“It did. The bread looked too soft.”
+
+Joseph tried his own. “The horseradish is better than it has any right to be.”
+
+“Then we're both fortunate.”
+
+They ate for several minutes without turning the silence into a problem. Kirk described a change in the equipment schedule. Joseph listened, asked one practical question, and offered a correction only when Kirk invited it. Then they spoke about the men at the Cave, the new league, and the difference between a rule that was difficult and one that was merely badly written. Kirk laughed when Joseph described the expression on Tyler's face after the last duel. Joseph enjoyed the laugh and did not ask it to mean anything more.
+
+A small plate of chips came with the sandwiches. Kirk took one, dipped it in the tartar sauce, and pushed the plate toward Joseph. Joseph took two. The pickled onions had begun to soften the richness of the fish, and Kirk finished the last of them before returning to his sandwich.
+
+“You remembered what I order,” Kirk said.
+
+“I remember a great many things.”
+
+“That isn't what I said.”
+
+Joseph looked at him. “No. I remember this one because it is yours.”
+
+Kirk let the answer stand. He did not reward it with a promise or punish it by pretending it had not pleased him. When they finished, Joseph paid for his own lunch. Kirk did the same. Neither made the small meal into a debt.
+
+Outside, Kirk stopped to look at a notice about the weekend market. He wanted to go if the weather held. Joseph said he might be there too, but did not ask to make a plan on Kirk's behalf.
+
+“Perhaps I'll see you,” Kirk said.
+
+“I'd like that.”
+
+They returned separately to the Cave, Joseph carrying the pleasant aftertaste of horseradish and the knowledge that Kirk had invited him. The invitation was enough for that afternoon. It did not erase the past, and Joseph did not try to use it as evidence that the future had already been decided.

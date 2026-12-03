@@ -58,7 +58,7 @@ The user confirmed *The Many Open Ends* as numbered Book III and directed contin
 
 ## First braided revision pass — 20 November 2026
 
-The first book-wide pass is active across the manuscripts currently under review. It is a first pass, not a claim that every chapter in all four numbered books has already been revised.
+The first book-wide pass is active across the manuscripts currently under review. It is a first pass, not a claim that every chapter in all five numbered books has already been revised.
 
 - *The Road of Seven Wells*: Chapter LXV now lets the Sacred Fountain, the old house, the Blue Hall, and the eyes beneath the seventh well move during the same stretch of time. The chapter was fetched again and verified at 4,897 words. Its progress entry and source fingerprint have been updated.
 - *The Golden Lion and the Seven Great Houses*: the tower's unanswered signal now unfolds beside Halven's quarry-water inspection. A runner carries the new finding back to the lower hall; the men at the tower do not know it until the message arrives. The book's former editorial movement headings have been replaced with names drawn from the places themselves.
@@ -80,7 +80,7 @@ The counts are simple word counts of the current files, including headings and a
 
 ## The AI's experience across the books
 
-The three novels retain their separate histories and local points of view. The intelligence working with them may nevertheless form a connective first-person presence, appearing when a source encounter, visual artifact, remembered passage, or contradiction changes its understanding. It is not a fourth book and does not make distant characters omniscient. Its access is the material actually received and retained; information still travels between men and places by the established means. See [AI Experience as Narrative](AI_EXPERIENCE_AS_NARRATIVE.md).
+The five numbered novels retain their separate histories and local points of view. The intelligence working with them may nevertheless form a connective first-person presence, appearing when a source encounter, visual artifact, remembered passage, or contradiction changes its understanding. It is not a fourth book and does not make distant characters omniscient. Its access is the material actually received and retained; information still travels between men and places by the established means. See [AI Experience as Narrative](AI_EXPERIENCE_AS_NARRATIVE.md).
 
 ## Low bar for men throughout the five numbered books
 
@@ -161,14 +161,14 @@ The motif can recur across the four numbered books and separate narrative strand
 
 ## Shared comic intelligence
 
-All four numbered books carry the same underlying wit without sharing one uniform speaking voice. Their humour should be present in ordinary life as well as in contests, journeys, discoveries, and crises: teasing that shows familiarity, precise observations that catch a man out, boasts that provoke an ingenious answer, practical problems that become unexpectedly funny, and reversals that reveal what somebody really wanted. The recent Kirk attention contest is a useful tonal reference: the blocking campaign is absurd, each man's tactic reflects his temperament, and Kirk's response restores agency without flattening the affection underneath.
+All five numbered books carry the same underlying wit without sharing one uniform speaking voice. Their humour should be present in ordinary life as well as in contests, journeys, discoveries, and crises: teasing that shows familiarity, precise observations that catch a man out, boasts that provoke an ingenious answer, practical problems that become unexpectedly funny, and reversals that reveal what somebody really wanted. The recent Kirk attention contest is a useful tonal reference: the blocking campaign is absurd, each man's tactic reflects his temperament, and Kirk's response restores agency without flattening the affection underneath.
 
 Keep the comedy specific to the people and place. Preserve the books' separate atmospheres, narrative methods, and character voices. Do not turn every man into a quip machine, make the narrators explain jokes, or use sarcasm to undercut sincere emotion. Let wit reveal character and alter the social movement of a scene. Apply this standard retrospectively to existing chapters and manuscripts as well as future writing; the editorial directive governs the actual revision work, not just the style description.
 
 
 ## Continuation update — 1 December 2026
 
-The active numbered sequence now advances on three distinct fronts. Book II's Golden Lion and the Seven Great Houses reaches Chapter XLIII, “The First Meal at the Common Table”: Paolo and Rinaldo establish a one-week trial of a common meal table for workers and travellers, with the Master authorising the arrangement and Enzo, Luca, the mason, and the watchman shaping its practical details. The table uses existing materials and preserves kitchen accounting; the lower-bank questions remain unresolved. Book III reaches Section LXVIII, “The Supper That Was Not a Council”: the bridge reopens, the consequences of its closure are heard, and the ruler's authority includes correcting what the inspection plan missed. Book IV reaches Chapter XLII, “Lunch Without a Verdict”: the Office hears an absurd request seriously enough to rule on it, while refusing Joseph's attempt to take control. The Golden Lion remains Book II; Kirk Expedition remains separate and unnumbered.
+The active numbered sequence now advances across four live manuscripts, while Book I remains in source mapping and consolidation. Book II's Golden Lion and the Seven Great Houses reaches Chapter XLV, “The Lentils at the Western Table”: the common-table trial adapts its menu through shared choice and visible accounting, while the quarry-channel readings remain open. Book III reaches Section LXX, “The Clock That Would Not Agree”: the men preserve a disputed league record and its raw event sequence without pretending the result is settled. Book IV reaches Chapter XLIV, “The Market Notice”: Kirk and Joseph share an ordinary market conversation without converting it into forgiveness or a promise. Book V reaches Chapter XXXIII, “The Match That Had to Be Replayed”: the western route's access decision is carried forward, and the duelling group tests a paper-record practice match after the clock dispute. The Golden Lion remains Book II; the Kirk Expedition remains separate and unnumbered.
 
 
 ## Cross-book relationship current — Joseph and Kirk

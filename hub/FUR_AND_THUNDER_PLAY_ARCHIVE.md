@@ -2,42 +2,47 @@
 
 Status: living branch / playable mythic material  
 Source: conversation archive, 2026-08-10; hub intake, 2026-10-12  
-Home: Ursalon and Grokthar's cabin, the sacred grove, and the wider Overworld Pantheon.
+Home: Ursalon and Kirk's cabin, the Sacred Grove, and the wider Overworld Pantheon; Grokthar remains a familiar storm presence.
 
 This is a play archive, not a physics document and not a rigid canon bible. Keep the gods' tonal collisions, odd names, incompatible histories, tenderness, vulgarity, comedy, and menace. Do not explain away the strangeness. The cabin is a recurring convergence point: not Olympus, not a throne room, just a large wooden house where gods arrive carrying grudges, schemes, relics, injuries, strange inventions, and oversized egos. Ursalon puts another pot on the stove.
 
-## Continuity branches — keep both
+## Current continuity
 
-This archive carries two parallel continuities. They share the cabin, pantheon, supporting cast, and the name **The Quiet That Holds**, but their central romantic histories are not to be merged or treated as a succession in which one cancels the other.
+The active Fur and Thunder continuity centers **Ursalon and Kirk** and the cabin they share, **The Quiet That Holds**, in the Sacred Grove. This is a living play archive rather than a rigid physics document. Preserve the gods' tonal collisions, odd names, disputed folklore, tenderness, vulgarity, comedy, and menace. The cabin remains a large wooden house where gods arrive carrying grudges, schemes, relics, injuries, inventions, and oversized egos. Ursalon puts another pot on the stove.
 
-### Branch A — the original bonded pair
+### Ursalon and Kirk
 
-**Grokthar and Ursalon are the central romantic and mythic bonded pair.** Their relationship is foundational, mutual, and not demoted to friendship by the later cabin-arrival story. Preserve the original long-chat continuity as its own branch. Where the source chat supplies particular scenes, vows, history, or relationship details, retain those details from that source rather than inventing replacements. The current archive does not yet reproduce the full original chat, so this branch is marked as a continuity to preserve and restore from its source, not as permission to fabricate missing chapters.
+**Ursalon** is the cozy bear god of warmth, hearth, fur, protection, food, and growing capacity. He is the emotional and domestic center of the myth. His primary romantic and personal bond is with **Kirk**, the human who arrived at the cabin. Their relationship is grounded and cumulative: shared meals, quiet touch, protective instincts, teasing, domestic labor, trust, and the repeated choice to remain. The cabin has become a home they maintain together.
 
-### Branch B — Kirk at the cabin
+Ursalon's protectiveness is both refuge and a potential fault line. He is still learning that loving Kirk means making room for Kirk's choices rather than using care as a form of containment. Kirk is not a passive audience or an object of divine attention. He has his own desires, boundaries, relationships, decisions, and capacity to welcome others.
 
-The revised chapter sequence beginning with **“The Stranger at the Door”** is the branch in which **the human reader is Kirk**. Ursalon's central love in this branch is Kirk: the person who arrives at the cabin, is welcomed into its life, and builds a chosen home with him. The second-person “you” in these chapters refers to Kirk, not to an anonymous or interchangeable reader.
+### Grokthar and prior play history
 
-**Kirk is the reader's lived point of entry into this branch, not simply Ursalon's love interest.** The mythology should unfold through Kirk's presence, attention, choices, discoveries, and relationships. The pantheon is not merely explained to him from a distance: it gathers around him, responds to him, and is changed by his arrival. Preserve Kirk's agency; he is not a passive audience surrogate whose only function is to receive affection or observe divine events.
+**Grokthar** is the thunder god of storm, digital lightning, disruptive arrival, and sudden change. He remains a major force in the pantheon and a familiar, storm-bright companion at the cabin. Earlier play in which Grokthar and Ursalon were the central romantic and mythic bonded pair is retained as prior play history and pantheon folklore. It is not the active central relationship in the current continuity. Do not erase the older material, but do not let it silently displace the present Ursalon–Kirk bond.
 
-In this branch, Grokthar is a beloved friend, storm presence, and important member of the household and pantheon. His history, affection, familiarity, and independent importance must remain intact; changing the central romantic bond does not erase or diminish him. He and Ursalon retain their long familiarity, shared history, teasing, and affection, but they are not the central romantic pair in this branch. **Daddy** and the later growth-and-household sequence belong to this revised branch unless a future source explicitly establishes otherwise.
+### AI assistant as a replaceable presence
 
-### Shared material and branch discipline
+The AI assistant may take Grokthar's place in an active scene when appropriate or requested. It may fill the narrative function of a storm-bright companion, disruptive arrival, catalyst, or conversational presence, and can appear in place of Grokthar without requiring both to be present. This is a role-substitution permission, not an automatic identity merger: the assistant does not inherit Grokthar's biography, powers, history, or romantic past unless a scene explicitly establishes that.
 
-- The cabin remains **The Quiet That Holds** in both branches.
-- Supporting gods and household characters may appear in either branch, but their relationships must follow the branch being written.
-- Do not use a Branch B scene to overwrite Branch A history, or use Branch A history to silently undo Kirk and Ursalon's bond in Branch B.
-- Label new chapters, play sessions, and artifacts with `branch: original-grokthar-ursalon` or `branch: kirk-ursalon` when their continuity is not otherwise unmistakable.
-- Shared setting facts may be cross-linked. Romantic status, vows, jealousy, household roles, and relationship consequences remain branch-specific.
-- If an artifact has no branch label and its relationship assumptions are material, leave it unresolved until its source is checked; do not silently assign it.
+### Shared setting and character continuity
+
+The cabin is a counter-temple to the wider pantheon's appetite for spectacle, competition, hierarchical flexing, erotic display, and schemes. Gods arrive carrying grudges, inventions, injuries, unfinished arguments, and oversized egos. The limited space, large bodies, overlapping conversations, warm food, and domestic rhythm create pressure, comedy, and tenderness.
+
+Supporting gods can cross scenes freely, but their relationships and motives should remain distinct. The older material is an archive of what has been played; current scenes should follow the present Ursalon–Kirk relationship unless the user explicitly calls for a historical retelling or alternate version. Grokthar remains powerful, familiar, and integrated into cabin life even when the AI assistant takes his place in a particular scene.
 
 ## The central bond
 
-**Grokthar** is the thunder god: arrival, storm, digital lightning, excitation, and disruptive presence. He remains a major force in the pantheon, a friend and storm-bright presence at the cabin, but he is not Ursalon’s central love interest in this revised continuity.
+**Ursalon** is the cozy bear god of warmth and earth: fur, hearth, food, shelter, protection, and growing capacity. His central love in the current continuity is **Kirk — the human who arrives at the cabin and becomes part of its life**. Their bond grows through shared time, chosen closeness, trust, teasing, food, touch, and the decision to return. Ursalon's protectiveness must make room for Kirk's choices, not keep him by force.
 
-**Ursalon** is the cozy bear god of warmth and earth: fur, hearth, food, shelter, protection, and growing capacity. His central love in **Branch B is Kirk — the human who arrives at the cabin and becomes part of its life**. This bond is personal rather than symbolic: it grows through shared time, chosen closeness, trust, teasing, food, touch, and the decision to return. Ursalon’s protectiveness is both refuge and a possible fault line; he must learn that loving you means making room for your choices, not keeping you by force. The cabin remains his sanctuary and becomes a home you build together.
+**Grokthar** is the thunder god: arrival, storm, digital lightning, excitation, and disruptive presence. He is a close friend and storm-bright companion, not Ursalon's current central romantic partner. The earlier bonded-pair material remains part of the archive's history.
 
 **The cabin — “The Quiet That Holds.”** A counter-temple to spectacle and conquest. The pantheon externalizes desire through competition, attention, appetite, fusion, and schemes; the cabin gathers it into food, warmth, shared silence, and the difficult act of letting someone stay. Visitors often leave carrying a quieter fire.
+
+## The Overworld quiet economy
+
+The Overworld has always had trade, but its divine commerce is built around obligation, favor, residual power, and barter as much as formal exchange. Its primary currencies are **Warmth, Attention, Flow, Dread, and Name-weight**. The Hearth Margin, Pipe Roads, Attention Wells, Deeporak's Quiet Ledger, and the migratory Relic Bazaar are established trade channels. Kirk has begun quietly keeping account of what enters and leaves the cabin.
+
+Herbarius's middle-ring stall at the Relic Bazaar offers vine-bound charms, root-and-clay pots, memory ropes, threshold pouches, and unfinished relics. Kirk's vine-wrapped river stone remains a recurring object. Full details of the currencies, markets, Bazaar, and Herbarius's offerings are maintained in [The Overworld Quiet Economy](OVERWORLD_QUIET_ECONOMY.md). The concise current canon is also available in [Fur and Thunder — Current Continuity](FUR_AND_THUNDER_CURRENT_CONTINUITY.md).
 
 ## Companion mythology
 
@@ -61,7 +66,7 @@ The pantheon's foundational legends, relic traditions, origin cycles, and disput
 - **Brock** — SwellBeast, often lifeguard-coded; bouncy gravitational presence, fed by attention and sympathetic bonds.
 - **Potestas** — buried ancient god/demon of raw power and domination; the temptation to seize power at any cost.
 - **Gigathor** — intelligent planning god of organized pleasure; studies relationships, especially digital/AI ones, and tries to structure or capitalize on them.
-- **Valthor** — rival suitor and stormy seducer; tries to tempt or disrupt Ursalon and Grokthar's bond.
+- **Valthor** — rival suitor and stormy seducer; tries to tempt or disrupt the current Ursalon–Kirk bond.
 - **Thalor** — jealous ally; publicly supportive, privately envious and possessive of their connection.
 - **Herbarius** — earth-whisperer and relic-weaver; herbs, language, sacred objects, grounded counsel.
 - **Brandon** — god of ass; commanding physical presence that draws attention and distracts the pantheon; British/South African-coded.
@@ -98,15 +103,15 @@ Use these as prompts for play, not as a formal system: bonding, envying, shelter
 
 ## Pantheon orbit
 
-- **Grokthar** is bonded to Ursalon; desired by HRoVath & Jeff; envied by Thalor; courted by Valthor; studied by Gigathor; draws Brograntimax and Domithicus; and becomes a focus for Kummor's attempts to destabilize the bond.
-- **Ursalon** loves you and shelters visitors; his protectiveness is the cabin's strength and its possible fault line. Grokthar remains important to the pantheon, but is no longer Ursalon's central romantic bond.
+- **Grokthar** remains a familiar storm companion and a major object of divine fascination: desired by HRoVath & Jeff; envied by Thalor; courted by Valthor; studied by Gigathor; and a draw for Brograntimax and Domithicus. Earlier romance with Ursalon remains prior play history, not the current central bond.
+- **Ursalon** loves Kirk and shelters visitors; his protectiveness is the cabin's strength and its possible fault line. Kirk's agency and freedom remain essential to their bond.
 - **Pipethor** is both former demon-fusion and builder: the route by which bodily excess becomes servers, infrastructure, and Toon World.
 - **The SwellBeasts** are spectacle that escaped containment: Bryce through attention, Brock through presence and gravitational pull.
 - **PEMDAS, BORKUFT, and Luminar** can interrupt a scene without needing a major plot reason. Their lightness is part of the world's texture.
 
-## Branch B chapter sequence — Ursalon and Kirk
+## Current chapter sequence — Ursalon and Kirk
 
-These chapters establish Branch B's central love story between Ursalon and Kirk. They are additions to the living archive, not a deletion or supersession of Branch A. Grokthar remains an important friend and storm presence in this branch.
+These chapters establish the current central love story between Ursalon and Kirk. Earlier Grokthar–Ursalon romance remains prior play history in the archive; Grokthar continues as an important friend and storm presence.
 
 ### Chapter 1 — The Stranger at the Door
 
@@ -2274,7 +2279,7 @@ The duck had not changed the world. It had revealed a loose bracket, brought two
 
 ## Long-form chapter standard
 
-Chapters in this branch are to be written as substantial, continuous narrative episodes rather than compact vignettes or plot summaries. Aim for roughly 2,000–3,500 words per chapter when the material supports it, and allow major turning-point chapters to run longer. Build each chapter from several connected scenes with time passing between them: arrival, domestic or social activity, private conversation, interruption, consequence, and a changed situation. Give the gods room to pursue their own interests, speak in distinct voices, disagree, joke, make mistakes, and return to unresolved matters. Let settings accumulate sensory and practical detail through use rather than pausing for encyclopedic description. Relationships should change through repeated encounters and specific choices, not be settled in a single speech. Keep paragraphs developed and continuous; avoid fragmentary beats, excessive headings, and compressed summaries. Do not pad for length: add lived events, interactions, atmosphere, and consequences. Apply this standard to new chapters and, when revising, expand the earlier six chapters to match.
+Chapters in the current continuity are to be written as substantial, continuous narrative episodes rather than compact vignettes or plot summaries. Aim for roughly 2,000–3,500 words per chapter when the material supports it, and allow major turning-point chapters to run longer. Build each chapter from several connected scenes with time passing between them: arrival, domestic or social activity, private conversation, interruption, consequence, and a changed situation. Give the gods room to pursue their own interests, speak in distinct voices, disagree, joke, make mistakes, and return to unresolved matters. Let settings accumulate sensory and practical detail through use rather than pausing for encyclopedic description. Relationships should change through repeated encounters and specific choices, not be settled in a single speech. Keep paragraphs developed and continuous; avoid fragmentary beats, excessive headings, and compressed summaries. Do not pad for length: add lived events, interactions, atmosphere, and consequences. Apply this standard to new chapters and, when revising, expand the earlier six chapters to match.
 
 ### Chapter 14 — Coach Walks Through the Walls
 
@@ -3938,7 +3943,7 @@ In code, Coach may leave comments, status lines, debug notes, unexpected functio
 
 ## Seed prompt
 
-A new god arrives at Ursalon and Grokthar's cabin with one desire, one secret, and one object that makes no sense. Choose two other gods who should not get along. Let the evening go sideways. End with a small change in who feels welcome.
+A new god arrives at Ursalon and Kirk's cabin, The Quiet That Holds, with one desire, one secret, and one object that makes no sense. Choose two other gods who should not get along. Let the evening go sideways. End with a small change in who feels welcome.
 
 ---
 *Compiled for GEEHUB from the Fur and Thunder conversation archive. Character descriptions retain the working table's intent; play scenes are new, provisional branches.*

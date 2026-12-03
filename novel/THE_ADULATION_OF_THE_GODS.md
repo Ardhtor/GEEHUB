@@ -374,3 +374,29 @@ Kirk's laughter moved with them along the road. The city behind them was not yet
 &emsp;&emsp;The youngest attendant asked whether the travellers were priests. God Daddy said no. Santa said they were guests. Kirk's spirit watched the distinction settle over the table. A guest could be welcomed without being worshipped; a god could be honoured without making every human need disappear beneath the ceremony.
 
 &emsp;&emsp;When they left, the attendants were still eating. The offering remained on the altar, but the courtyard had acquired another use. The procession continued, carrying no new decree, only the memory of a meal in which the people who served the gods had been allowed to sit down.
+
+## Chapter Four — The God Who Waited for the Answer
+
+The procession reached the lower court at midday, where a broad basin collected the rain from the temple roof. The attendants had been asked to prepare a second offering, this one for Neptune, and had spent the morning carrying water, polishing vessels, and arranging the blue cloth. When the travellers arrived, the youngest attendant was sitting on an overturned crate with his sandals off. His feet were wrapped in linen.
+
+God Daddy looked at the basin, then at the attendant. “Are you injured?”
+
+“Only sore, lord. The sandals rubbed. I can finish the work.”
+
+Neptune had come down from the colonnade. He was enormous, with the composed authority of a man who expected the sea to answer when he spoke. He heard the exchange and looked toward the offering table. “The ceremony can wait.”
+
+The senior attendant protested that the hour had been fixed and the visitors had already gathered. Neptune did not raise his voice. “The hour was fixed by us. The feet were not.”
+
+Santa asked whether the attendant wanted the healer or simply a place to sit. The young man asked for the healer and a little water. Kirk's spirit watched the others make room without turning the moment into a public lesson. The vessels stayed where they were. The blue cloth lifted in the breeze and settled again.
+
+The healer examined the feet and said the man needed rest, clean linen, and sandals that did not press the damaged skin. Another attendant offered to take his place. Neptune asked whether that man had already completed his own work. He had not. The god told the senior attendant to divide the remaining tasks and postpone the procession until the attendants had eaten.
+
+God Daddy looked faintly surprised. “You can postpone a ceremony?”
+
+Neptune gave him a level look. “I can postpone anything that I arranged.”
+
+They ate in the shade: grilled lamb, lentils with cumin, flatbread, cucumbers, olives, and a dish of figs with honey. The attendant with the sore feet sat with them, his sandals beside him and his bandaged feet resting on a folded cloth. No one asked him to explain his pain again. The younger men spoke about the procession route and how the vessels could be carried with fewer stops.
+
+After the meal, Neptune asked the attendants what they wanted changed before the next ceremony. One requested a second water carrier. Another wanted the heavy vessel moved to a lower stand. The senior attendant admitted that the schedule allowed no time for rest between polishing and procession. Neptune listened and asked them to write the changes themselves.
+
+The procession would continue the following day, if the attendant could walk comfortably and the revised arrangements were ready. The offering had not been diminished by waiting. Kirk's spirit understood that the god's authority had become more visible, not less, when he accepted the answer of the people who served him. The ceremony could wait because the men were not ornaments in it.

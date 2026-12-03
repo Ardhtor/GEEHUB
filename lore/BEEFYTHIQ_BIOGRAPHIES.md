@@ -494,3 +494,7 @@ Robert Laskin has an exceptionally muscular physique with a design direction com
 Micah is Kirk's chosen servant and intimate companion. He serves by choice, with practical attention, memory, and care; he has his own work, money, home, boundaries, and right to refuse. Kirk values his company as well as his service. Micah is never property, an employee, or an all-purpose servant to the household.
 
 These bonds are deliberately different: Michael's private gentleness, Dusty's positive intimacy, Ryan's friendship, Robert's repeated physical intimacy, and Micah's chosen service and companionship should not be blended into one generic Kirk relationship.
+
+## Physical scale across Kirk's circle — continuity clarification
+
+The men in Kirk's wider circle are generally tall, big-framed, and muscular. Chad Earl, Dusty Baker, Ryan Hanssberger, Micah, and Robert Laskin all have substantial height and size; their silhouettes, proportions, and kinds of muscularity should remain individually distinct. Michael Brock is the exception in stature: he is shorter, but exceptionally muscular and more compactly dense, with a thick build comparable in muscular character to Dusty's. Do not make Michael small or slight simply because he is shorter.

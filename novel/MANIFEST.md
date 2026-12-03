@@ -310,3 +310,7 @@ These are substantive manuscript additions, not merely a style directive. They e
 - **Micah:** `characters/records/MICAH.md` — Kirk's chosen servant and intimate companion; service is voluntary, and Micah retains his independent life and right to refuse.
 
 The relationships are intentionally differentiated. Do not collapse them into one generic bond or infer exclusivity or public status without a scene establishing it.
+
+## Physical scale — Kirk's wider circle
+
+Chad Earl, Dusty Baker, Ryan Hanssberger, Micah, and Robert Laskin are all tall, big-framed, muscular men. Keep their builds individually recognisable rather than making them identical. Michael Brock is shorter than the others but notably more compact and densely muscular, with a muscular build comparable in character to Dusty's. His shorter stature must not be mistaken for a smaller or less imposing physique.

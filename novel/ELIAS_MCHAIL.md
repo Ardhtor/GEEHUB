@@ -225,3 +225,35 @@ He shook his head. “You always do that.”
 He ate it anyway. Then he bent down and kissed me beneath the streetlamp, careful not to crush the paper bag between us.
 
 We went home slowly. The evening had not made a decision about the other man. It had not needed to. Elias was beside me, warm and solid, already asking what we should have for breakfast.
+
+
+
+## V. The Morning Run
+
+&emsp;&emsp;Elias was awake before me, which was unusual enough that I assumed something had happened. He was sitting on the edge of the bed in his running shorts, tying his shoes with the concentration he usually reserved for an argument about training.
+
+&emsp;&emsp;“You're going somewhere,” I said.
+
+&emsp;&emsp;“Running.”
+
+&emsp;&emsp;“At this hour?”
+
+&emsp;&emsp;“That's generally when mornings happen.”
+
+&emsp;&emsp;I threw a pillow at him. He caught it without turning around and put it back on the bed.
+
+&emsp;&emsp;He asked whether I wanted to come. I did, though I told him I would be setting the pace. He looked at me with exaggerated doubt and agreed. Outside, the air was cool and the pavement still held a little moisture from the night. Elias ran easily, his large frame moving with a surprising economy. He did not turn the run into a demonstration. When I slowed, he slowed. When I stopped to retie my shoe, he waited without looking at his watch.
+
+&emsp;&emsp;We took the longer loop through the park. A man walking a dog nodded at us. Elias nodded back. There was something reassuring about the ordinariness of it: two men out early, neither needing to explain why they were together.
+
+&emsp;&emsp;At the halfway point we stopped beside a low wall. Elias stretched his calves and asked whether I had been thinking about the man from the beach. I said I had, though not in the way he might imagine. I was curious about him. I had liked his confidence and the way he occupied his own body. That did not mean I wanted to turn curiosity into a decision.
+
+&emsp;&emsp;“Good,” Elias said. “You don't have to decide anything because you noticed somebody.”
+
+&emsp;&emsp;I looked at him. “You're not jealous?”
+
+&emsp;&emsp;“I can be jealous and still know what I think.”
+
+&emsp;&emsp;That was more honest than reassurance. We started back. At home, Elias made eggs with fried potatoes, toast, and sliced oranges. He ate standing at the counter until I told him to sit down. He did, smiling, and pushed the better half of the toast toward me.
+
+&emsp;&emsp;The day had not resolved the other man's place in our lives. It had made our own place feel easier to inhabit. That was enough for a morning.

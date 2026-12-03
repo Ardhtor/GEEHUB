@@ -5719,3 +5719,39 @@ They ate lunch before leaving the mansion: thick slices of roast beef, baked pot
 At the door, Kirk thanked Robert for the invitation. Robert said he was glad they had come, and that he had liked seeing the hollow used without anyone trying to own it. The steward would inspect the path, the survey record would be checked, and Michael might advise on a repair if the timing worked. Those were the only actions agreed. The next trip remained an invitation, not an obligation.
 
 Kirk walked back toward the yard with Ryan. He had wanted to be wanted, and the weekend had given him that without making him responsible for arranging every man's happiness. The others had brought their own reasons for coming and would bring their own reasons for returning. He did not need to hold the group together by force of attention. He could simply be one of the men who had been there.
+
+## Chapter XXXVII — The Schedule That Belonged to the Crew
+
+The shipping crew brought the proposed winter schedule to the yard office on a Tuesday morning. They had not asked Kirk to write it for them. They had asked him to attend because he knew the different projects that depended on the loading yard, and because they wanted someone present who could explain which requests were genuine deadlines and which were merely habits that had become difficult to challenge.
+
+The first draft had three columns: delivery, storage, and movement within the yard. The crew had added a fourth for interruptions. A late vehicle, a damaged pallet, a blocked route, or a request to unload something out of sequence could consume an hour without appearing anywhere in the plan. The old schedule recorded what the yard was supposed to do, not what it actually had to absorb.
+
+Chad stood beside the board with a marker in his hand. He had written “weather” with an extra letter and then crossed it out so heavily that the word had become a dark patch. Ryan noticed and said nothing until Chad turned around.
+
+“Don't start.”
+
+“I wasn't going to.”
+
+“You were thinking it.”
+
+“I was thinking you should write the next bit.”
+
+Michael read the proposed movement windows. He was shorter than the others, but the density of his build made the work jacket sit tightly across his shoulders. He had noticed that the afternoon slot required the same narrow turn to be used by incoming pallets and outgoing carts. “That won't work if both teams are moving at once,” he said. “You need a crossing rule or a separate window.”
+
+The crew chose separate windows. Dusty checked the delivery commitments against the project requests and found two that had been marked urgent without a confirmed date. He returned them to the project leads for clarification. He did not quietly turn their uncertainty into the crew's emergency.
+
+Kirk listened as the crew debated who should be allowed to stop a movement. The first draft gave that authority only to the shift lead. The workers wanted any person who saw an immediate hazard to be able to call a stop, with the lead responsible for recording it and deciding how work resumed. They also wanted the right to refuse a load whose documentation did not match the goods.
+
+“That is reasonable,” Kirk said. “But the stop has to be recorded, and the person who calls it cannot be punished for raising a genuine safety concern.”
+
+The crew added both clauses. They also wrote down who could change the schedule, who had to be notified, and how a worker could challenge a decision without taking the matter to Kirk as an informal favour. The schedule would belong to the people operating it. Project leads could request changes, but the crew would control the order of work within the agreed constraints.
+
+At lunch, Micah brought in chicken and rice with roasted peppers, a bowl of black beans, warm tortillas, and pickled jalapeños. He had prepared enough for the meeting but had not volunteered to clear the yard office afterward. He sat beside Kirk and ate slowly while the crew argued over the wording of the interruption column. When one of the men asked him to fetch more plates, Micah pointed to the stack on the sideboard and continued eating.
+
+Kirk smiled into his glass. Micah caught the expression. “I brought lunch. I didn't apply for the position of lunch staff.”
+
+“Good distinction,” Kirk said.
+
+By the end of the meeting, the crew had agreed on a two-week trial schedule, not a permanent policy. The shift lead would publish the daily movement plan, and every change would show who requested it and who accepted it. The crew would review missed windows, unsafe overlaps, and unplanned interruptions at the end of each week. Kirk would help resolve conflicts between projects, but he would not override the crew's operational decisions merely because someone approached him privately.
+
+The schedule went up beside the loading board. It was not elegant. It had corrections in three different hands and one coffee stain. It belonged to the men who would use it. Kirk stood back and felt the small relief of a responsibility becoming properly shared. He could be present without being the mechanism that made every part of the place move.

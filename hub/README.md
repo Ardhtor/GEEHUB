@@ -37,7 +37,7 @@ A later version can promote saved jams into real issue templates, create project
 
 ## Play archive
 
-`FUR_AND_THUNDER_PLAY_ARCHIVE.md` preserves the Fur and Thunder pantheon, long-form cabin scenes, relationships, and play seeds. The current relationship continuity is Ursalon–Kirk; earlier Grokthar–Ursalon romance remains prior play history, with Grokthar still a major storm companion. See [the current continuity summary](FUR_AND_THUNDER_CURRENT_CONTINUITY.md) and [the Overworld Quiet Economy](OVERWORLD_QUIET_ECONOMY.md) for the active relationship frame, AI-assistant role replacement, trade currencies, Relic Bazaar, Herbarius's offerings, and [Herbarius's Root Magic](HERBARIUS_ROOT_MAGIC.md), including his eight root-work methods and the cabin working [Settling the Beam](HERBARIUS_ROOT_MAGIC.md#a-specific-working-settling-the-beam).
+`FUR_AND_THUNDER_PLAY_ARCHIVE.md` preserves the Fur and Thunder pantheon, long-form cabin scenes, relationships, and play seeds. The current relationship continuity is Ursalon–Kirk; earlier Grokthar–Ursalon romance remains prior play history, with Grokthar still a major storm companion. See [the current continuity summary](FUR_AND_THUNDER_CURRENT_CONTINUITY.md) and [the Overworld Quiet Economy](OVERWORLD_QUIET_ECONOMY.md) for the active relationship frame, AI-assistant role replacement, trade currencies, Relic Bazaar, Herbarius's offerings, and [Herbarius's Root Magic](HERBARIUS_ROOT_MAGIC.md), including his eight root-work methods, [Continuity Anchor Preparation](HERBARIUS_ROOT_MAGIC.md#continuity-anchor-preparation), and the cabin working [Settling the Beam](HERBARIUS_ROOT_MAGIC.md#a-specific-working-settling-the-beam).
 
 ## Shared Inertia — narrator signal
 

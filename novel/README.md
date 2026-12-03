@@ -133,11 +133,11 @@ This is the local navigation page for `novel/`. The lists below link to immediat
 
 ## Book II — The Golden Lion and the Seven Great Houses
 
-- [The Golden Lion and the Seven Great Houses](../lore/MUSCLE_MYTH_GENTLE_KING_LION.md) — the numbered second book, a distinct long-form saga through Chapter XLV, “The Lentils at the Western Table.”
+- [The Golden Lion and the Seven Great Houses](../lore/MUSCLE_MYTH_GENTLE_KING_LION.md) — the numbered second book, a distinct long-form saga through Chapter XLVI, “The Bench at the Western Table.”
 
 ## Book III — The Many Open Ends
 
-- [The Many Open Ends — working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Book III source; current narrative reaches Section LXX, “The Clock That Would Not Agree,” where a disputed league record is preserved for review while its result remains provisional.
+- [The Many Open Ends — working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Book III source; current narrative reaches Section LXXI, “The Second Operator,” where a disputed league record is preserved for review while its result remains provisional.
 
 ## Kirk Expedition — separate long-form narrative
 
@@ -179,9 +179,9 @@ The Kirk Expedition is an independent, unnumbered narrative. It follows the chan
 
 ## Book IV — The Office
 
-- [Book IV — Knowing What to Do in the Situation](./BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md) — Chapter XLIV, “The Market Notice,” follows Kirk and Joseph's ordinary conversation at the weekend market without converting it into forgiveness or a promise.
+- [Book IV — Knowing What to Do in the Situation](./BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md) — Chapter XLV, “The Second Volume,” follows Joseph's independent search for the town's building history at the weekend market without converting it into forgiveness or a promise.
 
 
 ## Book V — The Things We Make of It
 
-- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter XXXIII, “The Match That Had to Be Replayed.” Chapters XXXI–XXXII carry the western route from discovery through the access decision; Chapter XXXIII returns to the duelists and the disputed clock. Recent chapters give the men stronger, more direct titles as their choices sharpen: Micah's own terms, the duelists' table, the crew taking command, the test of defeat, and the computer's cheating. Chapter XXVIII gives the duelling group a full day of meals and establishes food as part of the men's ordinary continuity.
+- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter XXXIV, “A Game Without a Clock.” Chapters XXXI–XXXII carry the western route from discovery through the access decision; Chapter XXXIII returns to the duelists and the disputed clock. Recent chapters give the men stronger, more direct titles as their choices sharpen: Micah's own terms, the duelists' table, the crew taking command, the test of defeat, and the computer's cheating. Chapter XXVIII gives the duelling group a full day of meals and establishes food as part of the men's ordinary continuity.

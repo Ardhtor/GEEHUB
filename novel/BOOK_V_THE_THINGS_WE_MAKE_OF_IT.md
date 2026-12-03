@@ -5101,3 +5101,52 @@ Joseph closed the notebook. “And after that?”
 
 &emsp;&emsp;Kirk watched the bowls empty and the bread basket pass around again. The men had spent the day disputing fairness, testing a rule, winning, losing, and deciding what to do next. They had also eaten three times, each meal answering a different need: enough food before a long session, a pause in which the result could settle, and a quieter supper after the work was done. Nobody had to earn a place at the table by winning. Nobody had to lose gracefully before he was allowed to eat. The cards could wait until morning.
 
+# Chapter XXIX — Breakfast Before the Rematch
+
+&emsp;&emsp;Tyler came down before the kitchen had finished setting the tables. He had slept badly, not because he regretted winning, but because he had replayed the last three turns until the distinction between a good decision and a lucky one had become difficult to see. He wanted to test the line again. He also wanted breakfast before anyone asked him to defend it.
+
+&emsp;&emsp;The cooks had put out soft scrambled eggs with chives, grilled tomatoes, mushrooms browned in butter, crisp potatoes with paprika, and thick slices of rye toast. There was porridge with stewed apple and cinnamon for anyone who wanted something warmer, bowls of oranges and pears, plain yoghurt, honey, and a plate of smoked trout with lemon. Coffee stood in heavy pots; tea and cold water were set at the other end. Tyler took eggs, potatoes, two slices of toast, and a piece of trout. He added a tomato, then returned for another spoonful of potatoes after seeing how much work the morning would require.
+
+&emsp;&emsp;Andrew arrived carrying his deck box and a folded sheet of notes. He looked at Tyler's plate and then at the notes.
+
+&emsp;&emsp;“You brought the rematch to breakfast.”
+
+&emsp;&emsp;“I brought the question. The cards can wait.”
+
+&emsp;&emsp;“That's progress.”
+
+&emsp;&emsp;Tyler sat opposite him. “I want to know whether I beat Joseph or whether he beat himself.”
+
+&emsp;&emsp;Andrew buttered his toast. “Those aren't mutually exclusive.”
+
+&emsp;&emsp;Joseph came in while Tyler was eating. He had heard enough to understand the subject, but he did not sit down immediately. He took coffee, eggs, mushrooms, and a piece of toast, then chose the chair beside Andrew rather than the one opposite Tyler. He was not avoiding the conversation. He was refusing to let breakfast become a hearing.
+
+&emsp;&emsp;“You beat me,” he said after a moment. “I made a conservative choice because I believed you were holding a response. You weren't. I should have tested the possibility instead of treating my suspicion as evidence.”
+
+&emsp;&emsp;Tyler nodded. The answer pleased him more than a compliment would have. “I still want to play it again.”
+
+&emsp;&emsp;“After breakfast.”
+
+&emsp;&emsp;“Obviously.”
+
+&emsp;&emsp;Micah came through with a second pot of coffee and sat near Kirk. He had brought a small bowl of yoghurt, sliced pear, walnuts, and honey, along with two pieces of toast. Kirk had taken porridge and an orange. They talked about the western passage and the loaded trolley test, which the shipping crew had scheduled for later. Micah asked whether Kirk wanted to walk down with him. Kirk said yes, provided they did not turn the walk into another inspection.
+
+&emsp;&emsp;“No clipboard,” Micah said.
+
+&emsp;&emsp;“You say that now.”
+
+&emsp;&emsp;“I'll leave it with Ellis.”
+
+&emsp;&emsp;Across the room, Joey had taken eggs, toast, grilled tomatoes, and a generous portion of smoked trout. He was already telling Andrew that a deck should reveal a player's priorities without making the outcome predictable. Andrew disagreed. Joey insisted that unpredictability was not the same as depth. Their argument gathered an audience, then broke when Santa asked whether either of them intended to eat the food while it was hot.
+
+&emsp;&emsp;God Daddy arrived last. He looked over the table, took a plate, and chose potatoes, eggs, tomatoes, sausage, and toast. He sampled the porridge as well, mostly because Santa had recommended it. After one spoonful he gave a grave nod.
+
+&emsp;&emsp;“Acceptable. Ten points to the apple.”
+
+&emsp;&emsp;Santa sat beside him with tea, toast, and a soft-boiled egg. “The apple has been waiting all morning for your approval.”
+
+&emsp;&emsp;“Then it has demonstrated patience.”
+
+&emsp;&emsp;The room settled into eating. No one announced a formal review of the previous day's matches. Tyler finished his breakfast and put his deck box away until the tables were cleared. Joseph asked him one question about the final turn, and Tyler answered without reopening the whole contest. The rematch would happen, but it would not be allowed to consume every ordinary hour around it.
+
+&emsp;&emsp;After breakfast, the men separated according to the work they had chosen. The shipping crew went to the yard. Kirk and Micah took the long path without a clipboard. Andrew collected the disputed rule notes. Tyler helped clear the breakfast table before joining Joseph at the practice room. The day had begun with food, not a verdict, and each man was free to decide what deserved his attention next.

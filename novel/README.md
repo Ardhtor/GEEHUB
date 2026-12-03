@@ -161,10 +161,11 @@ The Kirk Expedition is an independent, unnumbered narrative. It follows the chan
 - [Chapter XIII — The Second Compass](./chapters/BOOK_II_CHAPTER_XIII_THE_SECOND_COMPASS.md)
 - [The Evermeasure — Competitive Doctrine](./chapters/BOOK_II_COMPETITIVE_DOCTRINE.md)
 
-- [Elias Mchail](./ELIAS_MCHAIL.md) — standalone romance, now through Chapter IV, “Dinner, With Opinions.”
-- [The God Daddies — Production Days](./THE_GOD_DADDIES_TEN_ORDINARY_DAYS.md) — ordinary domestic episodes, now through Episode XVII, “The Portrait.”
-- [The God Daddies — After the Road](./THE_GOD_DADDIES_AFTER_THE_ROAD.md) — post-book domestic and building cycle, now through Chapter IX, “The Footpath.”
-- [The Century Changes Hands](./THE_CENTURY_CHANGES_HANDS.md) — historical novel, now through Section V, “The Price of a Working Day.”
+- [Elias Mchail](./ELIAS_MCHAIL.md) — standalone romance, now through Section V, “The Morning Run.”
+- [The God Daddies — Production Days](./THE_GOD_DADDIES_TEN_ORDINARY_DAYS.md) — ordinary domestic episodes, now through Episode XVIII, “The Wider Frame.”
+- [The God Daddies — After the Road](./THE_GOD_DADDIES_AFTER_THE_ROAD.md) — post-book domestic and building cycle, now through Chapter X, “The First Load.”
+- [The Century Changes Hands](./THE_CENTURY_CHANGES_HANDS.md) — historical novel, now through Section VI, “The Delivery That Did Not Arrive.”
+- [The Adulation of the Gods](./THE_ADULATION_OF_THE_GODS.md) — separate mythic journey, now through Chapter Three, “The Offering That Was Not a Tribute.”
 
 ## Cross-book continuity and chapter propagation
 

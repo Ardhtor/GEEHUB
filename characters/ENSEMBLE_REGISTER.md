@@ -89,3 +89,7 @@ The following men must remain distinct in both characterisation and continuity:
 - **Micah:** Kirk's chosen servant and intimate companion. He serves by choice, retains his own work, money, home, boundaries, and right to refuse, and is valued for his company as well as his care.
 
 These are not interchangeable roles. Preserve the differences between secret tenderness, positive intimacy, friendship, repeated physical intimacy, and chosen service.
+
+## Physical scale continuity
+
+Kirk's wider circle is made up of tall, big, muscular men: Chad Earl, Dusty Baker, Ryan Hanssberger, Micah, and Robert Laskin. Michael Brock is the deliberate exception in height; he is shorter, but exceptionally muscular, compact, and densely built, with a muscular character comparable to Dusty's. Preserve the difference in stature without diminishing Michael's physical scale or presence.

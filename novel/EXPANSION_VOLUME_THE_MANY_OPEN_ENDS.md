@@ -4871,3 +4871,83 @@ When the plates were cleared, Santa brought out a tray of baked pears with oats,
 “For knowing when to stop talking about pears.”
 
 Santa smiled and poured tea. The men stayed at the table a little longer, not because they had been ordered to remain, but because the evening had become comfortable. Then they got up and went their separate ways.
+
+## LXIX. The Second Run
+
+The shipping crew began before the courtyard had warmed. Ellis had set the loaded trolley beside the marked line, with the weight distributed differently from the previous test. The first run had shown that the revised approach could make the turn, but only with a narrow margin. This time they wanted to know whether the same route would remain usable when the load sat farther toward the rear.
+
+Micah checked the wheel faces and the retaining pins. Tyler read the load sheet aloud while Ellis compared it with the scale. Nobody was permitted to substitute a remembered figure for the measurement. The crew had learned that a trolley could appear balanced while placing too much weight on one wheel.
+
+“Ready?” Ellis asked.
+
+“Ready to test,” Tyler said. “Not ready to declare it solved.”
+
+“That is why I like you,” Ellis replied. “You make a celebration wait until the work is finished.”
+
+They moved the trolley at walking pace. The front wheels cleared the first turn. At the narrow point, the rear corner came closer to the post than it had during the previous run. Micah called the stop. The crew measured the clearance, backed the trolley out, and examined the wheel marks. There was no collision and no damage, but the available margin was smaller than the first test had suggested.
+
+Ellis did not call the run a failure. The trolley had completed the turn, but the route could not yet be approved for every load or every operator. They needed a marked loading limit and a second operator trial. The crew wrote down the conditions rather than turning a single successful movement into a general permission.
+
+Across the grounds, Andrew and Tyler were setting up the league clock for its trial evening. They had agreed to record the time without enforcing it for the first round. Players would see the clock, hear the warning, and continue if a complicated turn required more thought. The point was to learn how the limit affected play before it became a rule.
+
+Joey inspected the display. “The warning is too loud.”
+
+“It has to be audible,” Andrew said.
+
+“It doesn't have to sound like the building is on fire.”
+
+God Daddy leaned over the table. “I would like a warning that announces the player has made a poor decision.”
+
+“That would be continuous,” Santa said.
+
+“Then the system is working.”
+
+The first match began with two players who approached the game differently. One made quick, aggressive moves; the other spent longer considering the field. The clock recorded the difference without judging it. When the warning sounded, the slower player had not finished his turn. He asked to complete the move, and the table allowed it. Andrew wrote down the elapsed time and the interruption. The match continued.
+
+At the shipping yard, the crew repeated the turn with the load moved forward by a measured amount. The trolley cleared the post with more room, but the rear wheel crossed the chalk line. Ellis marked the result as a separate configuration. It was not interchangeable with the first. The route might work under a defined load position, but the loading instruction would need to be visible and checked before departure.
+
+Micah wanted a physical stop on the loading platform so that the load could not drift backward during movement. Tyler thought a painted line and a simple check might be enough. Ellis asked them to test both ideas before choosing. They left the trolley secured and moved the equipment back to the store.
+
+God Daddy came to the yard after the league trial. He had heard that the clock had sounded and wanted to know whether anyone had been awarded points for tolerating it.
+
+“No,” Andrew said.
+
+“Then your system has a serious deficiency.”
+
+“It has recorded the time.”
+
+“Time is not recognition.”
+
+Santa arrived carrying a covered dish from the kitchen. “Neither is standing beside a trolley and complaining about a clock.”
+
+The dish held fish pie, with smoked haddock and leeks in a white sauce beneath a browned mashed-potato top. There was buttered peas, roasted carrots, and a bowl of pickled beetroot. The crew had worked through the morning and were ready to eat. God Daddy lifted the lid and inspected the crust.
+
+“Ten points.”
+
+“For the pie?” Santa asked.
+
+“For the decision to bring it here.”
+
+He took a generous portion and sat beside Kirk, who had arrived from the workroom with Joey. Kirk chose a smaller piece of pie, peas, carrots, and beetroot. Joey took more of the fish and added mustard. The table filled with the ordinary noise of men who had completed a test without pretending they had solved the whole problem.
+
+Ellis described the two trolley configurations. Andrew explained the clock trial. The two reports were different, but both had produced the same useful restraint: a measurement could guide a decision without pretending to make it for them.
+
+“Tomorrow we mark the loading position,” Ellis said. “Then we try it with another operator.”
+
+“And the clock?” Kirk asked.
+
+“Another round,” Andrew said. “We need more than one kind of match.”
+
+Joey nodded. “And the warning needs to be quieter.”
+
+God Daddy pointed his fork at him. “You may submit a formal complaint.”
+
+“I might.”
+
+“Excellent. The Office will be delighted.”
+
+Santa looked at God Daddy. “You have been trying to give the Office more work all week.”
+
+“It is a generous institution. I am helping it grow.”
+
+The men laughed, but Andrew kept the trial sheet. The clock had not become a rule, and the trolley route had not become universally approved. Tomorrow would bring another test, not a ceremony. When the meal ended, the crew cleared the dishes and returned the covered pie to the kitchen. The yard was quieter by then. The chalk marks remained on the paving, waiting for the next measured attempt.

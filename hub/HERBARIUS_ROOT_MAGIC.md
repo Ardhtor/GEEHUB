@@ -52,6 +52,83 @@ This is subtle magic. It does not bar entry or physically prevent a person from 
 Threshold Work is especially meaningful at the cabin. The Quiet That Holds is a home shared by Ursalon and Kirk, not a public resource whose welcome can be assumed by every visitor. Herbarius's craft can help the house register the difference between a guest who has been invited, a visitor who is merely being endured, and someone returning to a place where they are known. The inhabitants still decide whom they welcome.
 
 
+
+## Herbarius's root-work methods
+
+Herbarius's methods are deliberate, physical, and almost never theatrical. He treats magic as a long conversation with living systems rather than as a set of commands. The sequence below describes the methods he returns to most often. Not every working requires every stage, but he does not skip a stage merely to make the result arrive sooner.
+
+### 1. Preliminary Listening
+
+Before any material is touched, Herbarius listens.
+
+He places his bare feet or hands on the primary surface involved—floorboards, beam, soil, or, when the work concerns a person and contact is invited, skin—and remains still long enough for the first layer of ambient noise to settle. What he listens for is not sound but weight and residue: where tension has pooled, where growth has been forced rather than accepted, where an emotion has soaked in without being claimed.
+
+This phase can last minutes or the better part of an hour. He will not proceed until he can distinguish between what the place or body is actively holding and what it is merely enduring. Listening does not give him a right to expose private knowledge or to act on someone's body without permission.
+
+### 2. Naming Without Accusation
+
+Once he has listened, he quietly names what he has found.
+
+The naming is precise and non-judgmental. He does not say, “This is damage.” He says, for example, “This beam is still carrying three storms that already finished,” or, “This shoulder is holding readiness past the point of use.” Accurate naming begins to loosen the grip of whatever has overstayed without turning the condition into a fault or assigning blame.
+
+He rarely names things in front of an audience. When others must be present, he keeps the language plain and low.
+
+### 3. Material Selection and Preparation
+
+Herbarius works almost exclusively with recently living or still-living plant material: vine, root, bast fiber, certain barks, and occasionally mosses or fungal threads.
+
+His selection criteria are strict:
+
+- The material must retain some capacity for response.
+- It must be willing to take on a temporary secondary purpose.
+- It should have a natural affinity for the type of work: flexible vine for binding and persuasion, denser root for memory and anchoring, and fine fiber for subtle threshold effects.
+
+He prepares materials by cleaning them of competing intentions—washing them in clean water, warming them with his hands, or laying them against soil until they quiet. He almost never cuts more than he will use in a single working.
+
+### 4. Placement and Invitation
+
+This is the heart of the method.
+
+Rather than wrapping or driving materials into place by force, Herbarius lays them along existing lines of grain, muscle, or structure. The vine or root is invited to adhere or align. He uses pressure, warmth, and prolonged contact rather than knots whenever possible. When binding is required, the knots are loose enough to allow micro-movement; their purpose is orientation, not restraint.
+
+During placement he continues to speak in the low root-register, restating the desired renegotiation: what may leave, what may settle, and what may be reclassified as belonging.
+
+### 5. Shared Contact
+
+For works involving a person or a heavily inhabited place, Herbarius often asks the primary inhabitant to make contact as well, when appropriate and freely agreed.
+
+A hand on the beam. A palm over the sternum. Bare feet on the affected floor.
+
+This is not merely symbolic. Shared contact allows the vine or root to register the difference between foreign tension and the living pattern that actually belongs there. The magic becomes a three-way conversation: Herbarius, the material, and the one who lives with the consequence. If the inhabitant declines, he listens for another way to proceed or leaves the work unfinished.
+
+### 6. Settling Period
+
+Once the material is placed, Herbarius stops introducing new instruction. He remains present while the working begins to take. This phase can look like inactivity. In reality he is monitoring for resistance, for places where the invitation has been misunderstood, and for secondary tensions that surface once the primary one begins to move.
+
+Only when the material and the site have reached a provisional agreement does he step back. A provisional agreement is not a claim of permanent success; it is a stable point from which the living system can continue.
+
+### 7. Leaving a Continuity Anchor
+
+Most significant works end with a continuity object: a small length of the same vine, a seed, a pinch of treated soil, or a prepared fiber left with the inhabitant. These anchors carry a compressed memory of the conversation and can be reactivated later with simple warmth and correct placement.
+
+They are not batteries of power. They are bookmarks. Their purpose is to help the original work be remembered, not to give the holder a new command over the place or person involved.
+
+### 8. Personal Discharge
+
+After deep work Herbarius seeks direct contact with unworked earth. He will sit, kneel, or lie with his hands and feet in soil until the excess information of the working has drained out of him. Without this step his listening becomes muddy and subsequent work grows imprecise.
+
+He does not treat this as optional recovery after particularly demanding work. The same patience he gives a beam, a body, or a threshold must also be given to the person doing the listening.
+
+### General principles he rarely violates
+
+- **Speed is the enemy of integration.**
+- **Force creates brittle results.**
+- **The system being helped must retain the right to refuse or redirect the change.**
+- **Spectacle wastes the material's limited attention.**
+
+His methods produce few dramatic moments. What they produce instead is a higher likelihood that change will remain livable after the working ends.
+
+
 ## A specific working: Settling the Beam
 
 It happened after a long stretch of heavy nights.

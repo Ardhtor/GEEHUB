@@ -151,3 +151,41 @@ Bill returned to the kitchen. “Lunch is getting cold.”
 God Daddy followed him. “A small price to pay for justice.”
 
 Nobody agreed with that, but they ate.
+
+
+
+### Episode XVIII — The Wider Frame
+
+&emsp;&emsp;The portrait had been rehung, but God Daddy was not finished with it. He stood in the hallway studying the frame, then stepped backward until his shoulders were fully visible.
+
+&emsp;&emsp;“Better,” he said. “But now the wall looks too small.”
+
+&emsp;&emsp;Bill came out of the kitchen carrying a dish towel. “The wall has not changed.”
+
+&emsp;&emsp;“It has failed to keep up.”
+
+&emsp;&emsp;Kirk looked at the picture. The photograph showed the men gathered after the smallest production, all of them dressed for the occasion, some smiling and some caught between expressions. The wider frame included everyone. It also made the hallway feel more inhabited. The problem was no longer the crop; it was that the photograph had become a record of a day that deserved more than a narrow strip of wall.
+
+&emsp;&emsp;Luke suggested a small gallery: the portrait, a production still, a photograph of the orchard work, and one candid picture from the kitchen. God Daddy objected to the kitchen picture on the grounds that he had been holding a spoon.
+
+&emsp;&emsp;“You were cooking,” Bill said.
+
+&emsp;&emsp;“I was supervising.”
+
+&emsp;&emsp;“You were stirring.”
+
+&emsp;&emsp;“A supervisor can stir.”
+
+&emsp;&emsp;They chose the kitchen photograph. It showed God Daddy laughing at something Santa had said, while Bill looked down at the pan and Kirk reached for a plate. Nobody was posing. The picture made the house look like itself.
+
+&emsp;&emsp;That evening they ate baked chicken, buttered noodles, green beans, and sliced tomatoes with vinegar. God Daddy asked for more noodles and then complained that the gallery plan required a second nail. Bill told him to fetch the hammer. He did, and held the level while Luke marked the wall.
+
+&emsp;&emsp;The gallery was not elaborate. It was enough to let the days accumulate without making them look like performances. God Daddy stood back when they finished.
+
+&emsp;&emsp;“Approved,” he said.
+
+&emsp;&emsp;“You didn't do the hanging,” Bill said.
+
+&emsp;&emsp;“I provided direction.”
+
+&emsp;&emsp;Kirk looked at the four photographs. The ordinary days had begun to leave a visible history. That was all the wall needed to do.

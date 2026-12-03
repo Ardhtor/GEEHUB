@@ -5685,3 +5685,37 @@ Joseph closed the notebook. “And after that?”
 &emsp;&emsp;“Yes,” he said. “I want to go again.”
 
 &emsp;&emsp;This time, nobody tried to decide where for him.
+
+## Chapter XXXVI — The Place They Left Better
+
+Robert read Dusty's notes at the breakfast table on Monday, after the estate steward had confirmed that the group had returned without damage to the track or the clearing. The branch across the path had been moved clear of the walking line, but the steward would still inspect the spot for smaller limbs and loose ground. The discrepancy in the old estate sketch was more interesting. One of the boundary stones sat several yards beyond the line drawn on the copy, and the original survey reference had not yet been found.
+
+Dusty laid the photographs beside the sketch. “I wouldn't change the boundary from this. We need the survey record.”
+
+Robert agreed. He had no interest in turning a pleasant weekend into a property dispute. The steward would look for the original plan, compare the stone with the other markers, and report back. Until then, the current estate boundary record would remain in place. The group had used a permitted route and a permitted clearing. Nothing about their weekend gave them authority to redraw the land.
+
+Michael looked at the photograph of the washed gravel. “The trail itself is an easier question. That shoulder needs material and a proper edge. Not a pile of loose stone tipped over it.”
+
+The steward asked whether Michael would be willing to look at it with him. Michael said he could, provided they arranged it around his construction job and treated it as a separate piece of work. He was not offering to become the estate's maintenance crew. Robert accepted the distinction without bargaining.
+
+Chad wanted to know whether the next trip could include the lower creek path. Dusty said it could be considered after the steward had inspected the route. Michael added that the slope needed a proper assessment before anyone carried packs down it. Ryan suggested that they choose a different walk for the next outing rather than spend the whole morning trying to persuade a closed path to open. Chad objected, then admitted that a different route might be worth seeing.
+
+Micah had brought his own notebook. He had written down what he wanted to take next time: a smaller cooking pot, a better groundsheet, and no responsibility for remembering everyone else's spare socks. Kirk read the list upside down and smiled.
+
+“You're allowed to leave the socks to us.”
+
+“I know. I am making a list of what I want to carry, not what everybody else forgot.”
+
+“Fair.”
+
+The remark pleased Micah more than Kirk expected. He had enjoyed looking after the food and the small shared necessities, but he had also enjoyed sitting beside the fire without being called away. He wanted both things to remain possible. He would bring what he chose to bring, and the others could learn to pack their own dry clothes.
+
+Robert asked whether the men wanted the hollow reserved for another weekend. Nobody answered at once. Ryan had work to check; Michael needed to see his schedule; Dusty wanted the survey question settled before another walk; Joey preferred to wait until the weather changed; Tyler wanted a dry table for the decks. Kirk said he wanted to go again, but not on a date chosen before the others had checked their lives.
+
+“Then we don't reserve it yet,” Robert said. “The offer stands. The decision can wait until there is a date everyone actually wants.”
+
+They ate lunch before leaving the mansion: thick slices of roast beef, baked potatoes split open with butter, green beans with lemon, a bowl of tomato and cucumber salad, and pickled peppers beside the mustard. Micah took the last potato, then offered half to Chad, who accepted it without pretending he had not wanted it. Conversation moved from the trail to the next league test and then to a film Ryan had watched. The weekend was becoming a memory without being turned into a contract.
+
+At the door, Kirk thanked Robert for the invitation. Robert said he was glad they had come, and that he had liked seeing the hollow used without anyone trying to own it. The steward would inspect the path, the survey record would be checked, and Michael might advise on a repair if the timing worked. Those were the only actions agreed. The next trip remained an invitation, not an obligation.
+
+Kirk walked back toward the yard with Ryan. He had wanted to be wanted, and the weekend had given him that without making him responsible for arranging every man's happiness. The others had brought their own reasons for coming and would bring their own reasons for returning. He did not need to hold the group together by force of attention. He could simply be one of the men who had been there.

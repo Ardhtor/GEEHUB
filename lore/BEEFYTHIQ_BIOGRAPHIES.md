@@ -478,3 +478,19 @@ Derek appears in Beefythiq as a spirit who can temporarily inhabit a willing adu
 The visits compound. Each host teaches the spirit another way of moving and expressing confidence; Derek's expanded range makes the next visit more inventive, and each visit changes the Growth Canvas and the room around it. The possession remains temporary, invited, and revocable. Michael Brock's established private relationship with Kirk remains private, and Robert Laskin's mansion and viewing room gain a new theatrical use without changing his established character facts.
 
 See [Derek Lunsford's Visiting-Spirit Arc](BEEFYTHIQ_DEREK_LUNSFORD_SPIRIT_ARC.md) and [his character record](../characters/records/DEREK_LUNSFORD_SPIRIT.md).
+
+## THE WIDER KIRK CIRCLE — DISTINCT MEN, DISTINCT BONDS
+
+Michael Brock works in construction. His practical competence with materials, tools, and structures belongs in the same world as his enormous physique. His relationship with Kirk is secret, gentle, positive, and intimate; preserve the privacy already established in Book II.
+
+Dusty Baker works in real estate. His eye for property, place, negotiation, and the feeling of a home gives him a distinct professional life. His relationship with Kirk is positive and intimate, with its own emotional texture. Do not collapse it into Michael's secrecy or Micah's service dynamic.
+
+Ryan Hanssberger is Kirk's friend, in the broad register of his friendship with Chase and, at times, Joseph. The friendship is substantial and companionable without being made romantic by implication. Ryan has his own opinions and life beyond Kirk.
+
+Chad Earl is a tall, muscular, bearded white adult man with a big-adventurer temperament. He wants to go places, test routes, and return with stories. His spelling is comically poor, especially in hurried messages, but he is capable and resourceful. His possible Jewish background remains tentative until confirmed; do not turn uncertainty into settled religious canon.
+
+Robert Laskin has an exceptionally muscular physique with a design direction combining the bodybuilding aesthetics associated with Chris Bumstead and Mike O'Hearn. He and Kirk have been physically intimate several times. Preserve that as established private continuity, while leaving exclusivity and public status open unless a scene establishes them.
+
+Micah is Kirk's chosen servant and intimate companion. He serves by choice, with practical attention, memory, and care; he has his own work, money, home, boundaries, and right to refuse. Kirk values his company as well as his service. Micah is never property, an employee, or an all-purpose servant to the household.
+
+These bonds are deliberately different: Michael's private gentleness, Dusty's positive intimacy, Ryan's friendship, Robert's repeated physical intimacy, and Micah's chosen service and companionship should not be blended into one generic Kirk relationship.

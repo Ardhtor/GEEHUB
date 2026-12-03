@@ -688,3 +688,7 @@ The sequence compositor now accepts any non-empty segmentation frame-set id reco
 ### Verification
 
 Package workflow [46962219113](https://github.com/Ardhtor/GEEHUB/actions/runs/46962219113) passed 221 Node tests, 14 Resolve Free Lua tests, Lua syntax validation, the Resolve bridge consumer check, portable package construction, and artifact upload. The new actual batch-to-sequence test passes while preserving partial status and keeping export readiness false.
+
+## Sequence receipt preservation gates
+
+The file-backed sequence compositor publishes its final receipt only when every individual frame receipt attests source-frame derivation and pixel revalidation, protected-face preservation, explicit unresolved-pixel accounting, unchanged inputs, and exclusive output creation. These claims are aggregated from the actual frame results rather than written as fixed success values. A failed invariant aborts publication and invokes digest-guarded cleanup. `readyForExport` remains false; a complete accounting record does not imply a finished video.

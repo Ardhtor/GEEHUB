@@ -3075,3 +3075,29 @@ After the meal, Paolo copied the new note into the kitchen-and-works ledger, whe
 “I wouldn't dare,” Paolo said. “It has already caused enough trouble without charging it for lunch.”
 
 The Master laughed, then took the folded inspection note with him. The common table would continue for another week at the agreed frequency. The channel would receive another measurement after the next substantial rain. The wedge remained unexamined, and the old access remained closed until its condition could be established. Nothing had been solved, but nobody had been asked to pretend otherwise.
+
+## Chapter XLVIII — The Rain on the Upper Stones
+
+The rain came in the night, hard enough to leave the upper path dark and shining, but not hard enough to make the quarry channel rise beyond its usual mark. Halven arrived after breakfast with Paolo and the younger worker. They did not go down to the retaining face. They began at the upper stones, where the old access hatch was supposed to be, and cleared leaves from the shallow drain with wooden tools.
+
+The drain had not failed. It had been partly blocked by a mat of leaves and small branches, and the water had travelled around the edge rather than through the centre. Halven marked the obstruction, photographed it before they moved anything, and had Paolo record the clearing as routine maintenance. The upper stones were sound underfoot. The hatch itself remained hidden beneath a layer of packed soil and moss.
+
+Paolo found the old plan in a cabinet in the storehouse after lunch. It was not the survey drawing they needed, but a maintenance sketch from a later year. A small square marked the hatch, with a note that the cover had been replaced. The note gave no date and no indication of the condition beneath it.
+
+The Master studied the sketch at the western table. “Can we open it?”
+
+“Not on this record,” Halven said. “We know where it should be. We do not know what supports it now, or whether the space below is safe to enter.”
+
+“Then we need someone who can inspect it from above.”
+
+“And a way to secure the opening before anyone approaches it.”
+
+The Master asked Paolo to find the maintenance entry and identify who had last worked on the hatch. He did not ask the quarry men to dig. The next step was a records search and a safety plan, not a show of confidence.
+
+At the common table, Rinaldo served chickpeas simmered with tomato, garlic, and rosemary, alongside grilled fish, bitter greens, onions dressed in vinegar, and barley bread. There was a bowl of pickled fennel and a plate of pears. The men ate while Paolo read the old note aloud. It had been written in a cramped hand and ended with a warning that the replacement cover was heavier than the one before it.
+
+“That matters,” Halven said. “If the cover is still there, we need to know how it lifts and where it rests.”
+
+The Master folded the copy. “Then we do not lift it until we know.”
+
+Nobody argued. The rain had given them useful information about the drain and none about the hidden wedge. The old hatch had become a more precise question, but not yet an entrance. Halven added the rain readings, the cleared obstruction, and the maintenance sketch to the works ledger. The common table's meal account stayed on its own page. By evening the men had a next action, a reason for it, and no permission to mistake it for a completed inspection.

@@ -4951,3 +4951,29 @@ Santa looked at God Daddy. “You have been trying to give the Office more work 
 “It is a generous institution. I am helping it grow.”
 
 The men laughed, but Andrew kept the trial sheet. The clock had not become a rule, and the trolley route had not become universally approved. Tomorrow would bring another test, not a ceremony. When the meal ended, the crew cleared the dishes and returned the covered pie to the kitchen. The yard was quieter by then. The chalk marks remained on the paving, waiting for the next measured attempt.
+
+
+
+## LXIX. The Clock That Would Not Agree
+
+&emsp;&emsp;Ellis brought the league clock into the room with the expression of a man carrying an accusation. The display showed the match duration correctly, but its event log placed the final turn before the penalty that had supposedly caused it. One of the players had already called the result fraudulent. Another insisted that the clock had merely recorded the sequence in a different order. Neither had asked what the machine actually knew.
+
+&emsp;&emsp;God Daddy took the chair at the end of the table. “Before anybody declares a conspiracy, let's find out whether we have a clock or a very small liar.”
+
+&emsp;&emsp;Santa leaned over the display. “It may be both.”
+
+&emsp;&emsp;Kirk stood behind Ellis and read the export. The event timestamps were close together, but the local display had rounded them to whole seconds. Two actions that had occurred within the same second appeared reversed. The machine had not necessarily changed the result; it had hidden the order needed to explain it. That was enough to make the record untrustworthy.
+
+&emsp;&emsp;The players wanted a ruling. Ellis wanted permission to preserve the raw log and rebuild the display. Joseph wanted the league to state what counted as evidence before anyone used the disputed match as precedent. Their interests were not identical, but they could be made compatible.
+
+&emsp;&emsp;“The result stands provisionally,” Joseph said. “Not because the clock is right. Because we have not established that the error changed the outcome.”
+
+&emsp;&emsp;“And the next match?” one player asked.
+
+&emsp;&emsp;“No match uses this display until the raw sequence can be inspected.”
+
+&emsp;&emsp;God Daddy tapped the table. “Ten points for the first sensible sentence. Nobody gets ten points for being loud.”
+
+&emsp;&emsp;Ellis copied the raw log to a read-only record and began a separate test. He did not overwrite the disputed match. Santa fetched coffee and a plate of toasted cheese sandwiches, sliced tomatoes, and pickled cucumbers. The players ate while Joseph wrote the temporary ruling in plain language. Nobody was asked to accept a verdict they could not inspect.
+
+&emsp;&emsp;By evening, the clock still had not been repaired. The league had, however, agreed on what the clock was allowed to decide, what it was not allowed to decide, and how a player could challenge a record. The disputed match remained open. For once, the uncertainty had been recorded honestly.

@@ -470,3 +470,11 @@ Kirk recognises the emotional version. Attention grows, then the ways people can
 Papa Murph notices the practical consequence first at the table. The kitchen that once served a few men after training now has to serve a changing group whose needs and routines keep multiplying. He changes the layout, adds durable seating and more serving space, and keeps the food ordinary and varied: roast meat, catfish, rice, greens, beans, cornbread, pickles, hot sauce, potatoes, and fruit. The kitchen adapts, the group gathers more often, and the table becomes part of the engine that carries the next phase. No meal is a quota; the exponential pattern belongs to the whole living system, not to a demand placed on anyone's appetite.
 
 Beefythiq² is now the name for this compounding feedback. Growth changes the world; the changed world increases the capacity for further growth; that greater capacity produces a larger next change. The curve steepens. The record must preserve the earlier intervals so the men—and anyone reading their history—can see just how far the system has moved.
+
+## DEREK LUNSFORD — THE VISITING SPIRIT
+
+Derek appears in Beefythiq as a spirit who can temporarily inhabit a willing adult man. He brings stage confidence, competitive focus, posing instinct, and a mischievous sense of occasion. He does not erase the host's personality; the fun comes from the overlap between Derek's theatrical instincts and the host's own manner. Each man expresses the possession differently, so the relay becomes a series of distinct comic encounters rather than one repeated transformation.
+
+The visits compound. Each host teaches the spirit another way of moving and expressing confidence; Derek's expanded range makes the next visit more inventive, and each visit changes the Growth Canvas and the room around it. The possession remains temporary, invited, and revocable. Michael Brock's established private relationship with Kirk remains private, and Robert Laskin's mansion and viewing room gain a new theatrical use without changing his established character facts.
+
+See [Derek Lunsford's Visiting-Spirit Arc](BEEFYTHIQ_DEREK_LUNSFORD_SPIRIT_ARC.md) and [his character record](../characters/records/DEREK_LUNSFORD_SPIRIT.md).

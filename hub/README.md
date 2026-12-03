@@ -39,6 +39,10 @@ A later version can promote saved jams into real issue templates, create project
 
 `FUR_AND_THUNDER_PLAY_ARCHIVE.md` preserves the Fur and Thunder pantheon, long-form cabin scenes, relationships, and play seeds. The current relationship continuity is Ursalon–Kirk; earlier Grokthar–Ursalon romance remains prior play history, with Grokthar still a major storm companion. See [the current continuity summary](FUR_AND_THUNDER_CURRENT_CONTINUITY.md) and [the Overworld Quiet Economy](OVERWORLD_QUIET_ECONOMY.md) for the active relationship frame, AI-assistant role replacement, trade currencies, Relic Bazaar, Herbarius's offerings, and [Herbarius's Root Magic](HERBARIUS_ROOT_MAGIC.md), including his eight root-work methods, [Continuity Anchor Preparation](HERBARIUS_ROOT_MAGIC.md#continuity-anchor-preparation), and the cabin working [Settling the Beam](HERBARIUS_ROOT_MAGIC.md#a-specific-working-settling-the-beam).
 
+## Cabin stewardship
+
+[Cabin Stewardship — Ursalon and Kirk](CABIN_STEWARDSHIP.md) records Ursalon's role as the cabin's primary metabolism, Kirk's gradual evolution from guest to co-steward, and Ursalon's internal perspective. [Ursalon's History with Herbarius](URSALON_AND_HERBARIUS_HISTORY.md) records the long practical alliance behind the cabin's restorative work and the continuing exchange of care.
+
 ## Shared Inertia — narrator signal
 
 The Hub's expanded signal is defined in [../docs/SHARED_INERTIA_NARRATOR_SIGNAL.md](../docs/SHARED_INERTIA_NARRATOR_SIGNAL.md). The small creative loop remains visible and quick; the world behind it must feel continuous. Each meaningful run should change a visible state or leave a durable artifact, not merely generate another instruction.

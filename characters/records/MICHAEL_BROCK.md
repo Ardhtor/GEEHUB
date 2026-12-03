@@ -16,7 +16,7 @@ The relationship is presently private. Do not disclose it to the other residents
 
 Do not use Michael's very large muscles as proof that he has won Kirk, that Kirk owes him attention, or that their relationship outranks anyone else's. His muscular presence and his gentle private connection are both real, but they belong to different registers. He may enjoy showing off in the public Evermeasure culture while keeping the relationship itself outside that culture.
 
-The exact reason for the secrecy, how Michael and Kirk first met, how long they have been together, their preferred private routines, Michael's residence, occupation, voice, and any exclusivity arrangement are not yet established. Leave these fields open. Do not invent a mansion or place him among the four established residents without a scene establishing where he lives.
+The exact reason for the secrecy, how Michael and Kirk first met, how long they have been together, their preferred private routines, Michael's residence, voice, and any exclusivity arrangement are not yet established. Michael works in construction. Leave the other open fields unresolved. Do not invent a mansion or place him among the four established residents without a scene establishing where he lives.
 
 Kirk retains full agency. Their private connection must be mutually chosen and should not be treated as a secret that Michael alone controls. The relationship does not erase Joseph and Kirk's established long-range continuity, Andrew's separate attention to Kirk, or the other relationship threads. Do not presume that these connections are exclusive or non-exclusive; let the relevant choices and agreements be developed explicitly rather than silently deciding them.
 

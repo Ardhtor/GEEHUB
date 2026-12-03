@@ -3293,3 +3293,11 @@ NICK: A detail returns in LUKE // BWOMPH: He rolls his arms loose, tests the tur
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was creative/luke-bwomph.json.
 
 Rule: comparison can become differentiation
+
+### Pulse 424 — ROUTE_OPEN / LUKE // BWOMPH / 2026-12-03T15:53:25.553914+00:00
+
+SETH: A line becomes visible between LUKE // BWOMPH and GROWTH CANVAS. The archive names the relation "HYPEER BASELINE".
+
+NICK: A completed Bwomph is not a reset. The newly stabilized Luke becomes the starting point for the next cycle. The current place remains visible; the route is open, but nobody has crossed it yet.
+
+Rule: arrival activates aftermath

@@ -32,3 +32,9 @@ The user-supplied image used for Chapter VIII provides Michael's first specific 
 Chapter VIII gives Michael a full day in the Book II residential country. He arrives at the common green as a visitor, warms up under Gabe's guidance, carries the Evermeasure display frame with Gabe and later Andrew, shares lunch at the pavilion, helps Joseph adjust the Cedar Span bench, and leaves a new coordination record on the Evermeasure Board. His physical scale is conspicuous, but his character is shown through measured movement, listening, humour, practical care, and the ability to work at another man's pace. He remains a visitor; no residence or occupation is established.
 
 The chapter ends with a private message from Kirk. Their connection remains secret and gentle. No other resident is given knowledge of the exchange, and the reason for the secrecy remains unresolved.
+
+## Work and Kirk
+
+Michael is a construction worker. His work is practical, physical, and grounded in making things stand: he understands materials, tools, site conditions, measurements, and the difference between a plan that looks convincing and a structure that will hold. His large muscular build is part of his presence, but his competence should be visible in the work itself.
+
+His relationship with Kirk remains secret and gentle. It is also positive and intimate, with a quiet familiarity that belongs to the two of them rather than to the audience around them. Preserve the established privacy rule: other residents do not know about the relationship unless a later scene explicitly establishes that Kirk or Michael has told them. Do not turn the secret into gossip or a public reveal for convenience.

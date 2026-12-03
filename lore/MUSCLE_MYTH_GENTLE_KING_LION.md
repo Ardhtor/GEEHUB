@@ -3039,3 +3039,39 @@ Paolo found Rinaldo carrying the bowls back toward the kitchen.
 “It is more difficult than the one you gave yourself.”
 
 Paolo laughed and took half the bowls from him. They walked inside together. Behind them, the table stood ready for the next meal, and beyond the wall the quarry water passed the old stones without offering an answer to questions nobody had yet learned how to ask.
+
+## Chapter XLVII — The Mark Beneath the Waterline
+
+Halven returned to the quarry channel with the same narrow gauge he had used the day before. He set it against the stone at the inside turn, checked that the foot rested on the old reference mark, and waited for the water to settle. The reading was close to the previous one. He took it again from the other side, then asked the younger worker to repeat the measurement without looking at his figures.
+
+The second reading differed by less than the width of the gauge's smallest mark. Halven wrote both numbers down. He did not average them into a more pleasing result. The channel had not given them a reason to change the timber wedge, and the water had not given them a reason to declare the lower bank safe for heavier work.
+
+The Master came down after the morning meeting. He looked first at the notes, then at the stone itself. “Can you tell whether the wedge has moved?”
+
+“Not from this measurement,” Halven said. “The waterline is stable enough to compare. The wedge is behind the retaining face. We would need another observation to know whether it has shifted.”
+
+“What observation?”
+
+“A view from the dry side, if the old access is sound. Or a controlled inspection after the bank has been made safe. I would not dig toward it from here.”
+
+The Master nodded. He had hoped for an answer, but he was learning to recognise the difference between an answer and a method. “Then write down what access would require.”
+
+Halven added a short note: the upper stones needed inspection; the old access hatch needed to be located in the records; no excavation or loading was authorised. He sent the note to the Master and kept the earlier readings beside it. The younger worker asked whether the work had stopped.
+
+“The measurement has stopped,” Halven said. “The question has not.”
+
+At the western table, Rinaldo had prepared a thicker lentil stew with tomato, garlic, rosemary, and a little smoked oil. He kept a plain pot beside it, with barley bread, greens dressed in vinegar, roasted onions, olives, and sliced pears. The men who had come from the quarry arrived in twos and threes. One had mud on his boots; another carried a folded copy of the inspection note. They ate before discussing the work, and the note remained on the table rather than being passed around as a rumour.
+
+Paolo read the access requirements aloud. “No one is asking us to open the bank today.”
+
+“No,” Halven said. “We are asking whether the old access can be inspected without putting anyone beneath an unstable face.”
+
+The Master joined them for the last of the bread. “And until that is answered, the wedge stays where it is.”
+
+The men agreed, though one of them looked disappointed. He had wanted to finish the channel before the next rain. Halven understood the wish. He wanted the same thing. But a deadline could not make a hidden timber safe, and the steady waterline could not be made to testify to something it had not measured.
+
+After the meal, Paolo copied the new note into the kitchen-and-works ledger, where the table's trial costs and the quarry readings now occupied separate pages. Rinaldo asked him not to put the wedge under the meal account.
+
+“I wouldn't dare,” Paolo said. “It has already caused enough trouble without charging it for lunch.”
+
+The Master laughed, then took the folded inspection note with him. The common table would continue for another week at the agreed frequency. The channel would receive another measurement after the next substantial rain. The wedge remained unexamined, and the old access remained closed until its condition could be established. Nothing had been solved, but nobody had been asked to pretend otherwise.

@@ -155,6 +155,15 @@ A quiet rumor says Herbarius can bind a growth so that it integrates more kindly
 
 Herbarius's stall is one of the few places in the Bazaar where the noise of commerce softens. Even Brograntimax tends to lower his voice without noticing.
 
+
+## Herbarius's root magic
+
+Herbarius's offerings are the visible part of a quieter craft. His root magic works relationally, asking existing conditions to renegotiate their boundaries instead of imposing a state by force. It favors contact over distance, duration over intensity, integration over spectacle, and consent or sustained proximity over coercion.
+
+Its four primary expressions are **Listening**, the active sensing of strain and residual conditions through the ground and the palms; **Binding**, the use of living or recently living vine, root, and fiber to support an intention, memory, or physical state while it settles; **Slow Integration**, which helps a body accommodate excess size, Attention, or borrowed power with less tearing and rebound; and **Threshold Work**, which lets a doorway, porch, path, or chair retain the difference between welcome and mere tolerance without physically barring anyone.
+
+Root magic is deliberately slow. It does not read private thoughts, compel a person, guarantee a desired outcome, or replace the choices of those who inhabit a place. The detailed craft, conditions, and limits are recorded in [Herbarius's Root Magic](HERBARIUS_ROOT_MAGIC.md). His established offerings and payment customs remain described above.
+
 ## Exchange etiquette and limits
 
 The Quiet Economy is not a license to claim people. A payment does not purchase another god's body, intimacy, private thoughts, loyalty, or future choices unless a specific, freely made agreement says what is being exchanged—and no agreement can turn coercion into consent. A gift does not automatically create debt. A favor can be remembered without being collected. Warmth cannot be forced into existence, privacy cannot be bought by exposing someone else's secret, and Attention can have consequences beyond the buyer's intended transaction.

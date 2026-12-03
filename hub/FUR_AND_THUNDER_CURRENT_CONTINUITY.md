@@ -20,7 +20,7 @@ Grokthar is the thunder god of storm, digital lightning, disruptive arrival, and
 
 The cabin is a counter-temple to the wider pantheon's appetite for spectacle, competition, hierarchical flexing, erotic display, and schemes. Gods arrive carrying grudges, inventions, injuries, unfinished arguments, and oversized egos. Ursalon responds by putting another pot on the stove. Limited space, large bodies, overlapping conversations, warm food, and domestic rhythm create pressure, comedy, and tenderness.
 
-The cabin is not a throne room. It is a lived-in house whose warmth has to be maintained: wood carried, dishes washed, shutters checked, beds made, food shared, repairs attempted, and room found for visitors without surrendering the inhabitants' own boundaries.
+The cabin is not a throne room. It is a lived-in house whose warmth has to be maintained: wood carried, dishes washed, shutters checked, beds made, food shared, repairs attempted, and room found for visitors without surrendering the inhabitants' own boundaries. Its daily operation is shared increasingly by Ursalon and Kirk: Ursalon remains its primary metabolism, while Kirk has grown from recipient and observer into a co-steward with a distinct practice of anticipation and quiet adjustment. Their [Cabin Stewardship](CABIN_STEWARDSHIP.md) record includes Ursalon's internal perspective and Kirk's evolving role.
 
 ## Major characters and forces
 
@@ -75,3 +75,5 @@ The cabin should remain tactile: pine resin, damp wool, wet boots, stew steam, f
 - [The Legends of the Overworld Pantheon](PANTHEON_LEGENDS.md) — disputed origins, relic traditions, and pantheon folklore.
 - [The Overworld Quiet Economy](OVERWORLD_QUIET_ECONOMY.md) — currencies, trade channels, Relic Bazaar, and Herbarius's stall.
 - [Herbarius's Root Magic](HERBARIUS_ROOT_MAGIC.md) — Listening, Binding, Slow Integration, Threshold Work, materials, limits, and established cabin connections.
+- [Cabin Stewardship — Ursalon and Kirk](CABIN_STEWARDSHIP.md) — Ursalon's primary metabolism of the house, Kirk's evolution into co-stewardship, and Ursalon's inner perspective.
+- [Ursalon's History with Herbarius](URSALON_AND_HERBARIUS_HISTORY.md) — their first meeting, the formation of their practical alliance, key shared workings, and continuing exchange of care.

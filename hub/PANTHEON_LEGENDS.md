@@ -1,6 +1,8 @@
 # The Legends of the Overworld Pantheon
 Status: living myth-cycle / GEEHUB canon in development  
-Companion to: [Fur and Thunder — Pantheon Play Archive](FUR_AND_THUNDER_PLAY_ARCHIVE.md)
+Companion to: [Fur and Thunder — Pantheon Play Archive](FUR_AND_THUNDER_PLAY_ARCHIVE.md)  
+Current relationship and setting summary: [Fur and Thunder — Current Continuity](FUR_AND_THUNDER_CURRENT_CONTINUITY.md)  
+Overworld trade: [The Overworld Quiet Economy](OVERWORLD_QUIET_ECONOMY.md)
 
 ## How these legends are remembered
 

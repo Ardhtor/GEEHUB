@@ -4977,3 +4977,43 @@ The men laughed, but Andrew kept the trial sheet. The clock had not become a rul
 &emsp;&emsp;Ellis copied the raw log to a read-only record and began a separate test. He did not overwrite the disputed match. Santa fetched coffee and a plate of toasted cheese sandwiches, sliced tomatoes, and pickled cucumbers. The players ate while Joseph wrote the temporary ruling in plain language. Nobody was asked to accept a verdict they could not inspect.
 
 &emsp;&emsp;By evening, the clock still had not been repaired. The league had, however, agreed on what the clock was allowed to decide, what it was not allowed to decide, and how a player could challenge a record. The disputed match remained open. For once, the uncertainty had been recorded honestly.
+
+## LXXI. The Second Operator
+
+Ellis asked a different operator to move the trolley. He chose a man who had not taken part in the first two runs and gave him the same written loading instruction. The load was checked before it moved. The forward position was marked on the platform, and the crew watched to see whether the instruction could be followed without explanation.
+
+The trolley cleared the turn. The rear wheel stayed inside the chalk line, and the corner passed the post with a narrow but measurable margin. The operator stopped at the marked point and waited for Ellis to inspect the wheels.
+
+“That's one clean run,” Tyler said.
+
+“One clean run by one operator,” Ellis replied. “We need another.”
+
+Micah agreed. He had wanted the physical stop installed before anyone relied on the route, but he could see that the test had answered a different question: the written instruction was understandable and could be followed by someone who had not helped design it. That mattered. A safe procedure could not depend on the memory of the man who wrote it.
+
+They left the trolley secured and recorded the result as a successful second-operator trial under the specified load position. The route remained restricted until the stop and the surface repair had been checked.
+
+In the league room, Ellis had brought the clock's raw log back to the table. The display had rounded two events to the same second, making their order impossible to read from the screen. The raw data preserved a finer sequence, but the current display could not show it. Joseph proposed a separate event number for every action, assigned when the action was accepted rather than when the screen refreshed.
+
+“That would give us an order,” Andrew said.
+
+“It would give us a recorded order,” Joseph replied. “We still need to test that the service assigns it consistently.”
+
+Joey leaned over the table. “And the players need to be able to see it without seeing somebody else's hidden hand.”
+
+“Agreed.”
+
+They ran a practice sequence with open cards. One player declared an action, the system recorded it, and the next player responded. Ellis compared the event numbers with the paper sheet. The order matched. They repeated the test with two actions entered close together. The system preserved the order in which it had accepted them, even though the display refreshed later.
+
+God Daddy looked at the screen. “So the clock has learned to count.”
+
+“It has learned to preserve sequence,” Andrew said.
+
+“An important distinction.”
+
+Santa brought tea and toasted cheese sandwiches. The men took a break while Ellis saved the test data separately from the disputed match. No one overwrote the old record. The match result remained provisional because the new method had not yet been applied to the original event.
+
+Kirk read the proposed rule. It was narrow: event order would be determined by the recorded action sequence, not by rounded display time. A player could request the raw sequence after a dispute, but hidden hands would remain hidden. The league would test the method in another practice round before deciding whether it belonged in ranked play.
+
+At the yard, the crew had already begun writing a second loading instruction for the trolley. At the league table, the players were writing a second rule for the clock. Neither group had solved everything. Both had made a procedure less dependent on personal memory.
+
+The next test was scheduled. The disputed match remained open. The trolley remained restricted. The records were clearer than they had been that morning, and that was enough progress to carry into the following day.

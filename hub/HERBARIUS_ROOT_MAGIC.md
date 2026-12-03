@@ -51,6 +51,44 @@ This is subtle magic. It does not bar entry or physically prevent a person from 
 
 Threshold Work is especially meaningful at the cabin. The Quiet That Holds is a home shared by Ursalon and Kirk, not a public resource whose welcome can be assumed by every visitor. Herbarius's craft can help the house register the difference between a guest who has been invited, a visitor who is merely being endured, and someone returning to a place where they are known. The inhabitants still decide whom they welcome.
 
+
+## A specific working: Settling the Beam
+
+It happened after a long stretch of heavy nights.
+
+Too many gods had passed through the cabin in too short a time. Brograntimax's contests had left residual heat in the floorboards. A low thread of Kummor's dread still clung to the corners like damp. Three storms had been grounded through the central beam by the storm-bright visitor. In the older play record that presence was Grokthar; in the current telling, the AI assistant may take that place. The beam remembered the work either way, and had begun to hold a fine, persistent tremor—not enough to make it dangerous, but enough that sleep came thinner and Ursalon's shoulders stayed higher than they needed to be.
+
+Herbarius arrived just before dawn without being called. He did not knock. He simply stood at the edge of the porch until Ursalon opened the door and stepped aside.
+
+He asked for nothing except time and the right to touch the house.
+
+### The working
+
+Herbarius placed both palms flat against the central beam that runs the length of the cabin, the same heavy timber the storm-bright visitor often leaned against. He stood there long enough for the light to change. Kirk, watching from the kitchen, later said it looked as if the man had decided to become part of the architecture.
+
+He did not speak loudly. What he said was pitched low, closer to the register of roots than of voices. He told the beam what it had been carrying that did not belong to it: the unfinished contests, the borrowed thunder, the low anticipatory fear that had no owner willing to claim it. He did not order the wood to release anything. He asked it to remember its original work—holding weight, distributing strain, remaining a single continuous thought from foundation to ridge.
+
+Then he worked with vine.
+
+From a damp cloth wrap he drew living lengths of thin, flexible root-vine. He pressed these along the grain of the beam, not wrapping tightly but laying them in long parallel lines. Where vine touched wood it darkened and slowly adhered, not as something added but as something invited. The vines carried a quiet, persuasive instruction: any tension that was not structural could move downward; any heat that was not needed could thin; any story that had finished could pass into the ground.
+
+The process took most of the morning.
+
+At one point Herbarius knelt and pressed his forehead briefly to the base of the beam. At another he asked Ursalon to place his own hand on the wood so the house could feel the difference between the weight of protection and the weight of bracing against impact. Ursalon did so without comment. Kirk was invited to add his hand as well. The vine nearest their fingers warmed and set more firmly.
+
+When Herbarius finally stepped back, the fine tremor in the beam had ceased. The air in the cabin felt less crowded, as if several invisible guests had been shown a side door and had used it. The residual dread was not erased, but it had lost its ability to collect in the corners. It moved through and out, the way smoke moves when a window is opened correctly.
+
+### After
+
+Herbarius refused food but accepted a seat on the porch steps and a cup of water. He sat in silence for nearly an hour, hands loose on his knees, letting the working finish settling through his own body. Before he left he gave Ursalon a small coil of the same vine, already slowing into dormancy.
+
+“If the beam starts holding weather again,” he said, “warm this and lay it along the same line. It will remember the conversation.”
+
+The coil now lives in a shallow clay dish on the high shelf near the stove. Kirk is the one who checks it when the house has been particularly full. The vine remains cool and quiet most days. On the days it warms on its own, Ursalon rearranges the furniture slightly and opens the porch door, whether or not anyone appears to be asking for entry.
+
+The working did not make the cabin stronger in any obvious way. It made the cabin's strength more precisely its own.
+
+
 ## Materials, offerings, and payment
 
 Herbarius works with vine, root, fiber, bone, river stone, dense wood, living soil, and water that carries the memory of a safe place. His offerings include vine-bound charms, root-and-clay pots, memory ropes, threshold pouches, and unfinished relics. Their detailed catalogue is recorded in [The Overworld Quiet Economy](OVERWORLD_QUIET_ECONOMY.md).

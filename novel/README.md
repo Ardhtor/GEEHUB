@@ -184,4 +184,4 @@ The Kirk Expedition is an independent, unnumbered narrative. It follows the chan
 
 ## Book V — The Things We Make of It
 
-- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter XXXV, “A Night Under Open Sky.” Chapters XXXI–XXXII carry the western route from discovery through the access decision; Chapters XXXIII–XXXIV return to the duelists; Chapter XXXV takes Kirk and nine men on a two-night camping trip at the fictional Pine Bend Common, using the marked public trail and keeping the private crossing closed.
+- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter XXXV, “A Night Under Open Sky.” Chapters XXXI–XXXII carry the western route from discovery through the access decision; Chapters XXXIII–XXXIV return to the duelists; Chapter XXXV takes Kirk and nine men on a two-night, invitation-only camping trip at Pine Bend Hollow, a secluded clearing on Robert's private estate. No public campground or unannounced visitors are involved.

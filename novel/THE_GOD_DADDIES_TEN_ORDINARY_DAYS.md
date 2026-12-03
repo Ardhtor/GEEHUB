@@ -189,3 +189,19 @@ Nobody agreed with that, but they ate.
 &emsp;&emsp;“I provided direction.”
 
 &emsp;&emsp;Kirk looked at the four photographs. The ordinary days had begun to leave a visible history. That was all the wall needed to do.
+
+### Episode XIX — The Photograph Nobody Had to Keep
+
+The next photograph for the gallery was not taken by the person who had arranged the wall. Bill had set his phone on the counter to play a song while he finished the evening meal, and the camera caught the kitchen in the reflection of the dark window. God Daddy was leaning over the table to inspect a plate; Santa was cutting bread; Luke had one hand on the back of a chair; Kirk was laughing at something Micah had said.
+
+Bill noticed the image later. He showed it to the others before adding it to the shared folder. It was a good photograph, but not everybody liked the way they looked in it. Luke thought his expression was ridiculous. God Daddy said he looked magnificent, which was not a useful comparison. Micah liked the picture but did not want it on the wall.
+
+“Then it stays in the folder only if you want it there,” Bill said. “Or we delete it.”
+
+Micah looked again. “Keep it in the private folder. Not the gallery.”
+
+Bill moved it and checked that the public gallery selection did not include it. No one made a ceremony of the decision. The wall held the four images already chosen, and the new photograph remained available to the people in it without becoming a household exhibit.
+
+That evening they ate pork chops with apple and mustard, roasted potatoes, cabbage, and green beans. Santa had made a sharp little dressing with cider vinegar and dill. God Daddy asked for more potatoes, then asked whether the gallery needed another picture of the garden. Bill said it did not need anything. They could add one if they liked it.
+
+Kirk stood in front of the wall after supper. The photographs had become a record of shared time, but the room had not become a place where every moment had to be preserved. Some things could be remembered by the people who were there. Some images could remain private. The household did not lose its history when it respected a boundary.

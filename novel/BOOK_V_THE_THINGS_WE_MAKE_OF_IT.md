@@ -5270,7 +5270,7 @@ Joseph closed the notebook. “And after that?”
 &emsp;&emsp;Kirk put the phone away. “We'll see what Michael says about the stones first.”
 
 
-# Chapter XXX — The Road Beyond the Yard
+# Chapter XXXI — The Road Beyond the Yard
 
 &emsp;&emsp;Chad arrived with a message that had been sent twice, corrected once, and somehow become less legible with every attempt. Andrew read it aloud at the breakfast table while the others were finishing their coffee.
 

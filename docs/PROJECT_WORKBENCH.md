@@ -2,6 +2,8 @@
 
 **Purpose:** a selective resume map for substantial work that benefits from a clear continuation point. It is not a complete task list. The wider registry also contains finished artifacts, chapters, characters, references, experiments, and notes. Those records remain part of GEEHUB without needing an assigned next action. Each workbench entry points to a useful working surface only where continued development is established by the source record.
 
+**Finishing:** use the [GEEHUB Finishing Queue](FINISHING_QUEUE.md) for the cross-repository list of active unfinished work and its acceptance tests. It is an execution queue, not a claim that every registered idea should be implemented.
+
 **Buildability:** use the [Feasibility Workbench](FEASIBILITY_WORKBENCH.md) to distinguish implemented, CI-verified, locally dependent, externally blocked, and still-specified work before choosing the next build.
 
 The repository has two complementary registries: [`projects.json`](../projects.json) is the broad project constellation; [`hub/projects.json`](../hub/projects.json) feeds the Hub's interactive project browser. This workbench connects those records to actual folders, manuscripts, tools, and production files. Directory-level browsing is available from the [repository map](REPOSITORY_NAVIGATION.md); every folder has its own `README.md` index.

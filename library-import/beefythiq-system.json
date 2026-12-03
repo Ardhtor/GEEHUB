@@ -140,3 +140,53 @@ flowchart TB
 Each milestone builds on the previous: first lock down definitions and tests, then develop UI, then complete the loop, and finally rigorously evaluate. This roadmap, together with the actionable recommendations above, ensures Beefythiq becomes a “beefy” semantic tool – powerful, steerable, and trustworthy. 
 
 **Sources:** Key references are integrated above (e.g. Stanford/Merriam definitions【55†L248-L252】【58†L30-L38】【76†L47-L54】, UX design【39†L69-L77】, ontology theory【23†L198-L202】, provenance/KG management【31†L107-L115】). These support each design choice and definition in Beefythiq.
+
+## 7. Beefythiq²: Second-Order Growth
+
+**Beefythiq² (Beefythiq squared)** is the recursive form of the system. Ordinary Beefythiq changes a person, object, place, relationship, or concept. Beefythiq² changes the conditions and generative rules by which those changes become possible. It is not simply twice the size, twice the intensity, or an instruction to escalate without limit. It is growth that alters the engine of growth.
+
+The distinction is:
+
+- **First order — state transformation:** a man grows, adapts, changes his silhouette, develops a new capacity, or establishes a new baseline.
+- **Second order — generative transformation:** that new baseline changes the training environment, available tools, relationships, architecture, social expectations, records, or desires that shape the next transformation.
+- **Recursive return — engine transformation:** the changed environment produces new kinds of desire and new kinds of evidence; these revise the Growth Canvas, the ontology, and the next set of possible transformations. The system itself acquires a more capable but still inspectable vocabulary.
+
+The expanded cycle is:
+
+`SEED → DESIRE → GROWTH → STRESS → MUTATION → NEW BASELINE → REVISED CONDITIONS → NEW DESIRE`
+
+The last two stages feed back into the next cycle. Each cycle may change the next cycle's starting conditions, but it does not erase the earlier record.
+
+### The two coupled loops
+
+**Loop A — the embodied loop:** person → pressure → transformation → adaptation → lived baseline.
+
+**Loop B — the world-making loop:** changed person → changed relationships and environment → new affordances and constraints → revised desires and practices → changed conditions for the next embodied loop.
+
+Beefythiq² is active when both loops are visible and causally connected. A larger body that changes nothing else is a first-order event. A body whose new reach changes how a man trains, how equipment is designed, how friends make room, how he understands his own presence, and what the next room must become has entered the second order.
+
+### Operational rules
+
+1. Preserve lineage. Every new state must point back to the prior state, its initiating desire or pressure, and the evidence supporting the change.
+2. Keep the person continuous. A second-order transformation may revise habits, roles, relationships, and self-understanding; it must not silently replace identity or consent.
+3. Make consequences concrete. Show effects on clothing, furniture, tools, food, rest, movement, architecture, work, friendship, and the records that describe them.
+4. Distinguish observation from interpretation. Measurements and source artifacts remain separate from narrative inference and canon decisions.
+5. Permit refusal, pause, recovery, and stable baselines. Recursion is a capacity, not a compulsory escalation schedule.
+6. Let characters alter the system. A person may reject a measurement, invent a training practice, change a room, revise a rule, or decide that a previous form should remain available.
+7. Make feedback legible. Record what changed in the person, what changed in the world, and which of those changes materially altered the next cycle.
+
+### Example: the room learns
+
+A man's increased shoulder and back mass makes his old training station uncomfortable. First-order growth is the bodily change. The second-order response is not merely a larger station: he and the others redesign the station, widen the access route, change the camera position, and revise the warm-up sequence. Those changes make a different range of movement possible. The man then discovers a new preference in training, while another character notices that the redesigned station helps him too. The Growth Canvas records the original form, the adaptation, the shared use, and the new question. The room has changed the next growth cycle; the next cycle will not be a repetition of the first.
+
+### Evaluation
+
+A Beefythiq² event is complete only when the record can answer three questions:
+
+- What changed in the subject?
+- What changed in the surrounding system because the subject changed?
+- How did that altered system change the next available choice, desire, or transformation?
+
+If only the first question has an answer, record a first-order Beefythiq event. Do not label it Beefythiq² prematurely.
+
+The notation **²** therefore denotes recursive consequence, not a numerical multiplier. It is a commitment to let growth change the world that makes further growth possible, while keeping every consequential change attributable, revisable, and lived.

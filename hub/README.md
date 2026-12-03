@@ -37,7 +37,7 @@ A later version can promote saved jams into real issue templates, create project
 
 ## Play archive
 
-`FUR_AND_THUNDER_PLAY_ARCHIVE.md` preserves the Fur and Thunder pantheon roster, the cabin as a recurring convergence point, relationship threads, and loose scene seeds for unexpected character chemistry. Treat it as a living play branch rather than rigid canon or a physics document.
+`FUR_AND_THUNDER_PLAY_ARCHIVE.md` preserves the Fur and Thunder pantheon, long-form cabin scenes, relationships, and play seeds. The current relationship continuity is Ursalon–Kirk; earlier Grokthar–Ursalon romance remains prior play history, with Grokthar still a major storm companion. See [the current continuity summary](FUR_AND_THUNDER_CURRENT_CONTINUITY.md) and [the Overworld Quiet Economy](OVERWORLD_QUIET_ECONOMY.md) for the active relationship frame, AI-assistant role replacement, trade currencies, Relic Bazaar, and Herbarius's offerings.
 
 ## Shared Inertia — narrator signal
 

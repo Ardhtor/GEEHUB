@@ -7025,7 +7025,7 @@ The door remained unrepaired until the hinge could be checked. God Daddy's reque
 
 
 
-## Chapter XLIII — The Market Notice
+## Chapter XLIV — The Market Notice
 
 &emsp;&emsp;Kirk went to the market on Saturday because he had said he might. The weather held, the stalls were open, and the notice outside the Cave had been replaced with a cleaner copy. He bought a paper cone of chips from a van and walked past the book stall without intending to stop. Then he saw Joseph speaking to the vendor.
 

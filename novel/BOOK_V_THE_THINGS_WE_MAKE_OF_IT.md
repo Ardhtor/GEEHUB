@@ -5150,3 +5150,121 @@ Joseph closed the notebook. “And after that?”
 &emsp;&emsp;The room settled into eating. No one announced a formal review of the previous day's matches. Tyler finished his breakfast and put his deck box away until the tables were cleared. Joseph asked him one question about the final turn, and Tyler answered without reopening the whole contest. The rematch would happen, but it would not be allowed to consume every ordinary hour around it.
 
 &emsp;&emsp;After breakfast, the men separated according to the work they had chosen. The shipping crew went to the yard. Kirk and Micah took the long path without a clipboard. Andrew collected the disputed rule notes. Tyler helped clear the breakfast table before joining Joseph at the practice room. The day had begun with food, not a verdict, and each man was free to decide what deserved his attention next.
+
+# Chapter XXX — The Men Who Came by Different Roads
+
+&emsp;&emsp;Kirk had agreed to the visit because Robert had asked a practical question. There was an old service house beyond the lower garden at Laskin Mansion, a building that had been kept dry and locked but never properly used. Robert wanted to know whether it could become a place for visiting men to leave equipment, wash, change, and stay for a meal without having to cross the private rooms of the mansion. He had asked Dusty to look at the property, Michael to assess the building, and Kirk to come and decide whether the idea suited the life around it. Chad had heard there was an old path beyond the garden and had volunteered to lead the walk. Ryan had said he would come because Kirk had asked him, and because a walk with Kirk was a good enough reason. Micah had arranged the small things that made the day easier: Kirk's coat, a thermos, a folded map, and food for the road. None of them had been summoned to perform a role. Each had chosen to be there.
+
+&emsp;&emsp;Chad was waiting at the outer gate when Kirk and Micah arrived. He was tall and broad, with a heavy beard and a muscular frame that made the old gate look narrower than it was. He had a canvas pack slung over one shoulder and a walking pole in his hand. His phone was open to a message he had sent Robert: *path is good but theres a bit of a dodgy bit were the stones go down. dont bring nice shoes lol*. He read it aloud, then looked at Kirk. “I meant the lower stones. Not the whole path. It's fine if you don't rush it.” He said this with the confidence of a man who had already decided the path was worth taking and the good sense to know that other people should choose for themselves.
+
+&emsp;&emsp;Ryan came up behind him carrying two coffees. He was just as tall and substantial, with a thick, muscular build, but his manner was less restless. He handed one cup to Kirk and kept the other. “I was told this was a walk, not an expedition.” Chad looked offended. “It's both.” Ryan glanced at the pack, the pole, and the extra rope clipped to it. “You brought equipment for a walk.” “You brought coffee. We all have our weaknesses.” Kirk laughed, and the easy exchange did what he had hoped it would. He could be with Ryan without explaining himself, without managing the mood, and without wondering whether a quiet afternoon would be mistaken for a promise.
+
+&emsp;&emsp;Micah checked that Kirk had the map and then offered him the thermos. Kirk took it. “You don't have to carry everything.” “I know.” Micah adjusted the strap of his own bag. “I brought it because I wanted to.” He was tall and heavily built, broad through the shoulders and chest, and moved with the calm assurance of a man who never needed to prove that he could carry a load. Kirk liked that Micah made care visible without turning it into a claim. He also liked that Micah could disagree with him, make his own plans, and leave when he had somewhere else to be. They set off together, with Chad in front and Ryan beside Kirk.
+
+&emsp;&emsp;The path dipped through a stand of trees and crossed a shallow run of water. Chad knew the route, but not every stone was secure. He tested the lower step with his pole and called back before anyone followed. The warning was sensible; the spelling in his earlier message had not been. Kirk watched him move ahead, muscular shoulders shifting beneath his jacket, his attention fixed on the ground and the next turn. He was not reckless. He simply liked the world better when it offered a way through. When one of the stones rocked under his weight, he stepped back, examined the edge, and found a firmer line. He did not pretend he had been right the first time.
+
+&emsp;&emsp;“You could have told us that bit was loose,” Ryan said.
+
+&emsp;&emsp;“I just did.”
+
+&emsp;&emsp;“After you stood on it.”
+
+&emsp;&emsp;“That's how I found out.”
+
+&emsp;&emsp;Ryan shook his head. Kirk smiled into his coffee. The path remained usable, but Chad marked the loose stone on the map rather than declaring the whole route safe. It was the sort of distinction Andrew would have wanted recorded. Kirk was glad someone had thought of it without turning the walk into a meeting.
+
+&emsp;&emsp;The service house stood beyond the lower garden, set back from the mansion behind a low wall and a row of old trees. It was not grand. Its stonework was sound in appearance, the roofline straight, and the timber door swollen at the bottom where rain had found it. Robert was waiting outside. He was tall and enormous, with the dense, carefully developed musculature that made his shoulders and chest seem almost architectural. He wore a dark shirt with the sleeves rolled above his arms. His presence had the polished weight Kirk associated with him, but the welcome was unguarded. Robert came down the short steps and took Kirk's hand, then let it rest between both of his for a moment longer than a formal greeting required.
+
+&emsp;&emsp;“You came,” Robert said.
+
+&emsp;&emsp;“You asked.”
+
+&emsp;&emsp;“I did.” Robert's hand moved briefly to Kirk's waist. Kirk leaned into the touch before they separated. They had shared private closeness more than once; neither needed to turn that history into an announcement. Robert did not hold him there when the others approached. He greeted Micah, Chad, and Ryan in turn, then opened the door to the service house.
+
+&emsp;&emsp;Dusty was inside with a set of plans spread across a trestle table. He was tall, big, and muscular, thick through the chest and shoulders, with a substantial frame that gave the room a crowded feeling when he stood beside Robert. His work in real estate had taught him to look at a building as a place where somebody might actually live, not merely as a collection of rooms to be priced. He had measured the light, checked the approach, and written down questions about drainage, access, privacy, and the boundary between the garden and the service yard. When he saw Kirk, his expression changed in a way that was private even in a room full of men.
+
+&emsp;&emsp;“I saved you the good view,” Dusty said.
+
+&emsp;&emsp;“You saved me a view?”
+
+&emsp;&emsp;“I know what you like.” He came close enough to brush Kirk's shoulder with his own. “And I know when you're pretending not to be interested in a place because you don't want to be asked to make a decision.”
+
+&emsp;&emsp;Kirk looked at the plans. “I might be interested.”
+
+&emsp;&emsp;“There he is.” Dusty's smile was warm, not triumphant. Their intimacy had never felt like a transaction, and Dusty did not use his professional knowledge to bargain for Kirk's attention. He showed him the light falling through the west-facing windows, the small sheltered court, and the path by which a visitor could reach the house without passing through the mansion's private rooms. Kirk found himself imagining men arriving after a long journey, leaving wet coats by the door, washing their hands, sitting down to eat. He liked the possibility. He did not yet agree to it.
+
+&emsp;&emsp;Michael was kneeling beside the swollen door, examining the lower hinge. He was shorter than the other men, but his build was extraordinarily dense and muscular, thick through the chest, shoulders, arms, and legs. Beside Dusty, the resemblance in muscular character was clear; Michael carried it in a more compact frame, with a concentration of mass that made his movements look economical. He wore work trousers and a plain shirt, and there was a pencil tucked behind one ear. He looked up when Kirk entered. His expression softened for an instant, then settled into the practical concentration he had been wearing all morning.
+
+&emsp;&emsp;“The hinge isn't the main problem,” Michael said. “The bottom of the door has taken on water. If we plane it now, it'll bind again when the weather changes. I want to check the threshold and the drain first.”
+
+&emsp;&emsp;Robert nodded. “Can it be repaired?”
+
+&emsp;&emsp;“Yes. But not by shaving the door until it fits. The water has to go somewhere.” Michael stood, and the compact force of his build became more apparent as he lifted the tool case without effort. “I'll check the sill, then the outside fall. If the drain is blocked, that's the first job.”
+
+&emsp;&emsp;Kirk watched him work. Michael's hands were broad and heavily muscled, but his touch on the old wood was careful. He measured twice, marked the threshold, and asked Robert before moving a piece of stone. There was no performance in it. The work mattered because somebody would use the door every day. Michael's construction experience gave him a kind of authority that did not depend on being the tallest man in the room.
+
+&emsp;&emsp;When the others turned toward Dusty's plan, Michael glanced at Kirk. It was a brief look, familiar and gentle, carrying more than the public exchange could safely contain. Their relationship remained private. No one in the room was invited to interpret it, and Kirk did not make a show of answering. He simply passed Michael the pencil he had set down, and Michael took it with a small nod. That was enough for the moment.
+
+&emsp;&emsp;Dusty laid out three possibilities. The service house could remain a store and washroom, become a modest guest lodge, or be adapted as a shared workroom with a small kitchen. He preferred the second, provided the sleeping space could be kept separate from the work area. Robert wanted somewhere visitors could stay without feeling that they had been placed in a corridor of the mansion. Michael wanted the drainage and threshold corrected before anyone discussed furniture. Chad wanted the old path made safe enough to use in wet weather. Ryan wanted to know whether the place would still be open when nobody had a project to discuss.
+
+&emsp;&emsp;“That's the question I care about,” Ryan said. “If it's only open when someone needs something, it's not much of a place to come.”
+
+&emsp;&emsp;Robert considered that. “A room that sits empty is still a room. But I see your point.”
+
+&emsp;&emsp;“I don't want to have to bring a reason every time I visit Kirk,” Ryan said. “Sometimes I just want to see him.”
+
+&emsp;&emsp;Kirk looked at him. The statement was so plain that it relieved him. Ryan was not asking for a special position or trying to make friendship sound like something grander. He wanted the ordinary right to arrive, spend time, and go home. Kirk wanted that too. “Then let's make sure the place works for that,” he said.
+
+&emsp;&emsp;Micah had been listening beside the table. “A shared room needs a way to be quiet as well. If someone wants to sit alone, they shouldn't have to explain why they aren't joining the others.” He looked at Dusty's plan. “And the kitchen should be usable without making one person responsible for feeding everyone.”
+
+&emsp;&emsp;“I can draw that in,” Dusty said.
+
+&emsp;&emsp;“Don't draw it in yet,” Michael replied. “We haven't checked the services.”
+
+&emsp;&emsp;Dusty laughed. “You make every property inspection sound like a trial.”
+
+&emsp;&emsp;“Only the ones where people intend to use the building.”
+
+&emsp;&emsp;Chad had wandered to the rear door. He called them over to show where the path came closest to the wall. There was a narrow section where roots had lifted two stones, and beyond it the ground opened toward a view of the lower grounds. The route was attractive, but the surface needed work. Chad suggested a shallow timber edge to keep gravel from washing downhill. Michael said he would not recommend timber until he had checked how water moved across the slope. Chad objected that a path could not remain closed every time someone wanted to inspect a puddle. Ryan told him that he could help carry stone once the inspection was done. Chad accepted this as a reasonable compromise, though he wrote *stone thing* in his phone and showed it to nobody.
+
+&emsp;&emsp;Kirk stood with them at the back step. The men were large enough that the doorway seemed to have been built for a smaller world. Robert's shoulders filled the frame; Dusty stood beside him, similarly broad and thick. Ryan's height gave him an easy view over the low wall. Chad was already looking beyond the trees for another route. Micah remained close to Kirk without obstructing him. Michael, shorter and densely muscled, was the one who had noticed that the stone beneath the threshold was moving. Their size was shared, but their ways of occupying it were not.
+
+&emsp;&emsp;Kirk realised that he had been waiting for the group to become a single arrangement around him. He had imagined that if the men met, their different claims on his time might have to be reconciled in one conversation. Instead, they had brought their own purposes. Dusty wanted to find a viable use for the property. Michael wanted to make the building sound before anyone relied on it. Chad wanted a route worth exploring. Ryan wanted friendship that did not require an appointment with a purpose. Robert wanted his house to become more hospitable without surrendering its privacy. Micah wanted to help Kirk while remaining a man with his own choices. None of those desires cancelled the others.
+
+&emsp;&emsp;Robert came to stand beside him. “You don't have to decide today.”
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;“I would like you to come back, though.”
+
+&emsp;&emsp;Kirk turned toward him. “I will.” The answer was not a contract for every future visit. It was a choice he could make now. Robert accepted it without asking for more.
+
+&emsp;&emsp;Dusty folded the plans, leaving the proposed guest rooms uncoloured. Michael wrote down the drainage checks and the measurements he still needed. Chad marked the loose stones on the map, then added a note that the path was passable only with care. Ryan asked Kirk whether he wanted to walk back with him or stay for lunch. Micah said he had brought enough food for either choice. The decision was left to Kirk.
+
+&emsp;&emsp;They ate in the service house because the kitchen there was already usable, though the room was still full of tools and folded plans. Micah unpacked bread, sliced roast beef, sharp cheddar, tomatoes, pickled onions, mustard, and a container of potato salad with dill. Dusty found plates in a cupboard. Robert brought out a jar of pickled cucumbers and a bowl of apples. Michael washed his hands and sat down only after he had put his tools away. Chad ate two sandwiches and declared the bread excellent, then misspelled the name of the bakery when he tried to send a message about it. Ryan took the last of the tomatoes and asked Kirk about the book he had been reading. The talk moved easily from the building to the path, from the path to the next card match, and then to a story Chad had told badly enough that he had to start again.
+
+&emsp;&emsp;At one point, Dusty leaned close to Kirk to say something about the west-facing room. His voice dropped, and Kirk turned toward him with the easy attention of a man who knew the affection was real. Later, Robert asked Kirk to see the library before he left. Kirk went with him. They stood among the shelves for a few minutes, speaking quietly, and Robert touched his cheek before Kirk returned to the others. The moments were not competing claims. Kirk did not have to rank them in his head to let them matter.
+
+&emsp;&emsp;Michael left first, carrying his tools and the notes for the threshold repair. He had another job the following morning and would return when the drainage check had been completed. He said goodbye to everyone, then paused beside Kirk long enough to make their private understanding felt without exposing it. Kirk watched him go, aware of the difference between secrecy and absence. Michael was not absent from his life. He was simply not available for public interpretation.
+
+&emsp;&emsp;Ryan walked back with Kirk and Micah. Chad stayed with Robert to show him the alternate path he had found, though Robert insisted they would not use it until Michael had checked the ground. Dusty remained at the table, reviewing the plan and making a list of the questions that needed answers before he could recommend a use. Each man had somewhere to go and something to continue.
+
+&emsp;&emsp;On the return path, Ryan asked Kirk whether he had enjoyed the day.
+
+&emsp;&emsp;“Yes.”
+
+&emsp;&emsp;“Good. I didn't want to spend the whole afternoon talking about buildings.”
+
+&emsp;&emsp;“You didn't.”
+
+&emsp;&emsp;“I know. I'm making sure you noticed.”
+
+&emsp;&emsp;Kirk laughed. Micah walked on his other side, carrying the empty thermos and the folded map. The afternoon had not produced a finished guest house, a repaired door, or a newly approved route. It had produced something more useful than a premature decision: a clear account of what each man wanted, what each could contribute, and what still needed to be checked. Kirk had been wanted by all of them in different ways, but none had asked him to become the reason they had a life. He found that he could enjoy being loved without having to hold everyone together.
+
+&emsp;&emsp;Before they reached the main path, Chad's message arrived in the group thread: *found another way round. its longer but the view is awsome. dont tell me its not an adventure.*
+
+&emsp;&emsp;Ryan read it over Kirk's shoulder. “He spelled 'another' correctly.”
+
+&emsp;&emsp;“Growth,” Micah said.
+
+&emsp;&emsp;Kirk put the phone away. “We'll see what Michael says about the stones first.”

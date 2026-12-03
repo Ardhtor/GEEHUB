@@ -475,3 +475,31 @@ They returned to the house by the existing track. The orchard remained wet, the 
 &emsp;&emsp;“I can prefer two things.”
 
 &emsp;&emsp;They ate the cheese rolls on the porch. Luke updated the production note: upper section passed with the test load; lower bend failed; no routine cart traffic until the ground was repaired and retested. The gravel remained where they had placed it, ready for the next authorised stage. The path was becoming real through the same process as everything else there: a desire, a test, a failure that could be described, and a better decision.
+
+### XI — The Drainage Before the Gravel
+
+Luke came back to the lower bend with Michael and Bill after the ground had dried enough to show where the water had travelled. The rut from the first cart test was still visible. It had not widened, but the soil beside it had settled into a shallow channel that carried runoff toward the path rather than away from it.
+
+Michael crouched beside the edge and pressed the surface with the end of a wooden probe. He did not need to dig to see that the proposed gravel layer would be asked to do too much if they placed it over the existing shape. “We can fill this and make it look finished,” he said. “Then the first hard rain will bring the same water through the same place.”
+
+Bill looked toward the upper path. “So we fix the water first.”
+
+“We design the drainage first,” Michael corrected. “We still need the level and the outlet checked. I can suggest a section, but somebody needs to confirm where the water is allowed to go.”
+
+Luke measured the fall from the firm shoulder to the lower edge. The figures suggested a shallow crossfall, but the outlet was partly hidden by roots. They marked the proposed line with temporary stakes and took photographs from both ends. No one dug, cut roots, or brought in gravel. The route remained closed to loaded carts.
+
+God Daddy arrived carrying a clipboard and the expression of a man who had expected to supervise a triumph. “I see the path is still not open.”
+
+“It is more accurately understood,” Santa said.
+
+“I have a preference for open.”
+
+“You have a preference for applause.”
+
+“I have a preference for both.”
+
+Michael gave them the proposed drainage section, with the unverified outlet clearly marked. Bill asked the grounds team to identify the outlet and check the boundary of the work. Luke entered the survey measurements, the photographs, and the unresolved question in the production record. The next decision would wait for that check and for a materials estimate.
+
+They ate on the porch: thick slices of ham, sharp cheddar, tomatoes, mustard, pickled beans, and warm rolls. God Daddy took two rolls and said the path was taking longer than the meal. Michael told him the meal had not been asked to carry a cart.
+
+The lower bend stayed closed. The upper section remained usable for walking, and the proposed drainage line was visible but not approved. Luke pinned the new measurements beside the failed cart test. The project had moved forward, though the wheel had not moved an inch.

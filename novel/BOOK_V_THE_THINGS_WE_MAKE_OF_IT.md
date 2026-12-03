@@ -5443,3 +5443,85 @@ Joseph closed the notebook. “And after that?”
 &emsp;&emsp;Kirk looked around the table. The day had given each man something different. Chad had a new route to think about. Michael had a structural problem worth examining properly. Dusty had a property question that required more than photographs. Ryan had spent an afternoon with his friend and expected to do it again. Kirk had been wanted in four different ways, none of them demanding that he become the same person for everyone.
 
 &emsp;&emsp;He did not need to rank those forms of affection. He could let them remain distinct, and let each relationship keep its own room to breathe.
+
+# Chapter XXXI — The Permission to Cross
+
+&emsp;&emsp;Dusty came back with the documents folded inside a plain blue folder. He had not found a clear public right of way across the parcel. The listing's photographs showed the track, and the sales description referred to access, but the plan supplied to prospective buyers did not establish that walkers could cross the western strip. It might be a private service route. It might be an old arrangement that had never been properly recorded. The documents did not answer the question.
+
+&emsp;&emsp;“So we don't use it,” Michael said.
+
+&emsp;&emsp;“Not until we know,” Dusty replied. “I can ask the agent for the title plan and whatever access agreement they rely on. But I won't tell you a route is public because a photograph makes it look convenient.”
+
+&emsp;&emsp;Chad leaned over the folder. “What if we just walk it and see?”
+
+&emsp;&emsp;“We have seen it,” Michael said. “The bank is unstable, the crossing needs inspection, and we don't have permission to go through.”
+
+&emsp;&emsp;Chad looked disappointed. He had already imagined the ridge beyond the outbuilding and the longer route it might open. He was not used to finding a gate in the middle of a good idea. But he had been the one to turn back when the ground became uncertain, and he knew the difference between caution and timidity.
+
+&emsp;&emsp;“Fine,” he said. “We find another way.”
+
+&emsp;&emsp;Ryan had brought a map of the public path network. He unfolded it on the table and pointed to a marked track that curved north before reaching the ridge. It was longer, but it stayed on the established path and joined a viewpoint above the road.
+
+&emsp;&emsp;“That's the walk I meant,” Ryan said. “No fence, no argument with an agent, no one trying to measure a rotten crossing.”
+
+&emsp;&emsp;“It's longer,” Chad said.
+
+&emsp;&emsp;“That's what walking is.”
+
+&emsp;&emsp;Kirk studied the map. He liked that Ryan had not made the alternative sound like a consolation prize. It was a route he wanted to walk, and he was inviting Kirk because he wanted his company. The distinction was simple and generous.
+
+&emsp;&emsp;“I'll come,” Kirk said.
+
+&emsp;&emsp;“Good. Saturday?”
+
+&emsp;&emsp;“If the weather holds.”
+
+&emsp;&emsp;“Then I'll bring the readable map.”
+
+&emsp;&emsp;Chad looked offended. “My map was readable.”
+
+&emsp;&emsp;Andrew, who had been passing the table, stopped. “It said 'grate rout.'”
+
+&emsp;&emsp;“It was a good route.”
+
+&emsp;&emsp;“It was a grate route,” Ryan said. “We were lucky there wasn't a drainage inspection.”
+
+&emsp;&emsp;The laughter took some of the disappointment out of Chad's face. He picked up the public-path map and began tracing the northern curve with his finger. There were two places where the path narrowed and a small bridge marked over a stream. He wanted to know whether the bridge was sound. Michael said that could be checked from the public side, without crossing a barrier or putting weight on it. Chad agreed to leave the bridge alone until they had looked.
+
+&emsp;&emsp;Dusty took the folder back. He would ask the agent for the missing documents, but he made no promise about what they would show. A property could be attractive and still be unsuitable. A route could be visible and still not be available. He had spent enough years watching people fall in love with photographs to know how expensive it could become when they mistook an image for a right.
+
+&emsp;&emsp;In the workshop, Michael reviewed the notes from the drainage cut. He marked the timber crossing as requiring a proper inspection by someone authorised to enter the parcel. He also noticed that the proposed repair would need to account for water moving beneath the bank, not merely the visible surface. He wrote the questions down and left the answer open. He was a construction worker; he knew that a structure could look sound until the load arrived.
+
+&emsp;&emsp;Kirk came in after the others had left. Michael was washing his hands at the deep sink, the water running grey for a moment before it cleared. His shirt sleeves were rolled up, and the dense muscle of his forearms shifted as he worked the soap from his skin.
+
+&emsp;&emsp;“You're still thinking about it,” Kirk said.
+
+&emsp;&emsp;“About the crossing?”
+
+&emsp;&emsp;“About the work.”
+
+&emsp;&emsp;“It's a bad crossing. I want to know why before somebody tries to fix it.”
+
+&emsp;&emsp;Kirk leaned against the bench. “You don't have to take it on.”
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;“Good.”
+
+&emsp;&emsp;Michael dried his hands. “I wanted to help because I understand the work. Not because I need to be involved in everything you do.”
+
+&emsp;&emsp;Kirk looked at him. The words were practical, but the feeling beneath them was familiar. Michael did not ask Kirk to make room for him by surrendering the rest of his life. He offered what he could do and left the choice where it belonged.
+
+&emsp;&emsp;“I like having you there,” Kirk said.
+
+&emsp;&emsp;“I like being there.”
+
+&emsp;&emsp;The answer was quiet. Michael stepped closer, and Kirk let their hands meet briefly between them. No one else was in the workshop. Neither man needed to explain the moment, and neither needed to turn it into a promise about what would happen next.
+
+&emsp;&emsp;At the yard, Chad and Ryan were already arguing about Saturday's route. Chad wanted to start early enough to reach the viewpoint before the sun became strong. Ryan wanted breakfast first. They compromised on breakfast at the kitchen and an early departure afterwards. Dusty agreed to join them if the agent had not called. If he had, he would read the documents before deciding whether the parcel deserved another visit.
+
+&emsp;&emsp;Lunch was served in the common room: grilled chicken thighs with lemon and oregano, buttered rice, roasted courgettes, tomatoes with red onion, warm flatbread, and a bowl of pickled turnips. There was yoghurt with mint and garlic for the chicken, and a plate of oranges cut into wedges. Chad took two thighs and a large helping of rice. Ryan chose more vegetables and tore the flatbread into pieces. Dusty ate while reading the public-path map, then put it away when Kirk asked him a question.
+
+&emsp;&emsp;The old route remained closed to them. The documents had not granted permission, and the crossing had not been inspected. But the day had not ended in a refusal. Ryan had found another walk. Chad had a new ridge to reach. Michael had a real problem to understand if the proper permission came. Dusty had a question to put to the agent. Kirk could choose Saturday without making the choice a test of loyalty to any of them.
+
+&emsp;&emsp;The map stayed on the table after lunch. This time, nobody tried to make the line go through the gate.

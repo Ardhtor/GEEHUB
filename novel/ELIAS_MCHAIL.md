@@ -257,3 +257,25 @@ We went home slowly. The evening had not made a decision about the other man. It
 &emsp;&emsp;That was more honest than reassurance. We started back. At home, Elias made eggs with fried potatoes, toast, and sliced oranges. He ate standing at the counter until I told him to sit down. He did, smiling, and pushed the better half of the toast toward me.
 
 &emsp;&emsp;The day had not resolved the other man's place in our lives. It had made our own place feel easier to inhabit. That was enough for a morning.
+
+## VI. The Second Invitation
+
+Elias asked whether I wanted to go back to the beach on Saturday. He said it without trying to make the question sound casual, and I appreciated him for that. The man we had seen before might be there. Elias had noticed him too, though he did not know his name. He wanted to swim, he said, and he would not mind seeing him again.
+
+I asked whether he wanted me to meet him.
+
+“I want to know him,” Elias said. “I don't want to decide what that means before we've spoken.”
+
+We drove after breakfast. The weather was cool enough that the water looked darker than it had the first time. Elias carried the towels and a thermos. I brought sandwiches, apples, and a small jar of pickled onions because I had become attached to putting them in everything. We found a place above the sand and watched the swimmers for a while.
+
+The man was there, standing near the water with another large, broad-shouldered man. He recognised us and raised a hand. Elias returned the greeting. There was no theatrical pause, no immediate claim on anyone. We walked down and introduced ourselves. His name was Mark. His companion was Daniel, a friend from the gym.
+
+Mark was easy to talk to. He had a direct manner and a dry sense of humour. He asked how long we had been coming to the beach, and Elias answered honestly that this was only our second visit. Daniel asked about the thermos and was pleased to learn that it held coffee. We talked about training, work, the cold water, and the strange habit people had of treating every friendly conversation as the beginning of a story that needed a label.
+
+Elias and Mark swam first. I stayed with Daniel and listened to him describe the gym where they trained. He was interested in strength, but more interested in consistency: the men who arrived when they said they would, did the work, and did not need to turn every session into a performance. I understood why Elias liked him.
+
+Afterward we ate on the low wall. The sandwiches were thick with roast chicken, tomato, lettuce, and mustard; the pickled onions made them sharper. Elias passed around the apples. Mark asked whether we wanted to join them for a casual swim another weekend. Elias said yes, then looked at me. I said I would like that too, provided we chose a day when none of us was rushing.
+
+On the drive home, Elias did not ask what I thought Mark wanted. He asked whether I had enjoyed myself. I said I had. He took my hand at the next red light.
+
+There was room for curiosity, and room for the life we already had. We had not made a promise about what came next. We had made a plan to see two men again, and that felt like a proportionate thing to carry home.

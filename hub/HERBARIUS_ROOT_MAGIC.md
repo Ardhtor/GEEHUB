@@ -89,6 +89,44 @@ The coil now lives in a shallow clay dish on the high shelf near the stove. Kirk
 The working did not make the cabin stronger in any obvious way. It made the cabin's strength more precisely its own.
 
 
+
+## The vine in its dormant state
+
+The coil lives in a shallow clay dish on the high shelf above the stove, far enough from direct heat that it will not dry and close enough to feel the kitchen's daily rhythm. Fully extended, it is perhaps the length of a forearm, but it keeps itself tightly wound in three slow loops resting partly on top of one another.
+
+In dormancy it looks almost ordinary. Its color is a deep, muted green-brown, like wet bark after the sun has moved off it. The surface is smooth but not glossy, with faint longitudinal ridges that catch the light when someone passes with a lamp. It is neither dry nor freshly cut. It appears finished with the need to demonstrate vitality.
+
+### What dormancy means
+
+For Herbarius's root-work, dormancy is not death or suspension. It is a lowered conversation.
+
+The vine remains aware of temperature, the weight of air in the room, and how often the porch door opens and closes. It tracks residual tension the way a sleeping body still tracks the presence of another person in the bed. It simply declines to answer most of what it notices.
+
+It does not grow, tighten, or loosen on its own. It does not reach toward water or light. What it does instead is **remember the agreement**.
+
+The working it carried into the central beam remains folded inside it. The instruction—*tension that is not structural may move downward; heat that is not needed may thin; stories that have finished may pass into the ground*—is held in the vine's fiber the way a scent is held in cloth. While the coil remains whole and relatively near the original site of the working, the beam continues to benefit from a faint, ongoing permission to release what does not belong to it.
+
+### Subtle signs
+
+Most days the vine is cool to the touch, slightly cooler than the clay dish itself.
+
+When the cabin has taken in too much—after a heavy storm has been grounded through the central timber, after an argument has soaked into the floorboards, or after too many large bodies have spent the night projecting unfinished want—the coil warms by a few degrees. The change is quiet. It does not glow. It simply reaches the temperature of living skin.
+
+Kirk is usually the first to notice. He has developed the habit of resting two fingers on it when he passes the shelf in the morning. If the vine is warm, he tells Ursalon without dramatizing it. Ursalon's response is consistent: open the porch door, clear unnecessary objects from the main room, and let the house breathe for an hour before anything else is decided.
+
+Very rarely, the outermost loop shifts by a fraction, loosening or tightening as if adjusting its grip on the memory it carries. This has happened only a handful of times. Each time, something in the cabin that had been on the edge of becoming a problem—a lingering thread of dread, or a beam beginning to hold a fine tremor again—resolved within the day without further intervention.
+
+### Care and limits
+
+The vine requires almost nothing. Long periods of direct sunlight make it sluggish; complete dryness makes it brittle. Moving it too far from the cabin or sealing it inside a closed container weakens its connection to the original working.
+
+Ursalon has never attempted to use it for any purpose other than the one Herbarius indicated. When asked once whether the vine could be coaxed into a different task, he only said, “It already has a job.”
+
+In its dormant state the vine is easy to overlook. Visitors almost never comment on it. It belongs so thoroughly to the cabin that it has become part of the background grammar of the room: present, functional, and silent until needed.
+
+It does not sleep. It waits in the specific, patient way that roots wait beneath a house that is still being lived in.
+
+
 ## Materials, offerings, and payment
 
 Herbarius works with vine, root, fiber, bone, river stone, dense wood, living soil, and water that carries the memory of a safe place. His offerings include vine-bound charms, root-and-clay pots, memory ropes, threshold pouches, and unfinished relics. Their detailed catalogue is recorded in [The Overworld Quiet Economy](OVERWORLD_QUIET_ECONOMY.md).

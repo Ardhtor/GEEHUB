@@ -96,7 +96,7 @@ function normalizeConstellation({ world, spatial, projects, currentWorld, worldS
   }));
   const territoryIds = new Set(territories.map(region => region.id));
   const projectLinks = (Array.isArray(projects) ? projects : []).map(project => {
-    const explicit = [project.territory_id, ...(Array.isArray(project.related) ? project.related : [])]
+    const explicit = [project.territory_id, ...(Array.isArray(project.territory_ids) ? project.territory_ids : [])]
       .filter(id => typeof id === 'string' && territoryIds.has(id));
     return { ...project, territoryIds: [...new Set(explicit)] };
   });
@@ -110,6 +110,7 @@ function normalizeConstellation({ world, spatial, projects, currentWorld, worldS
   return {
     world, spatial, projects: projectLinks, currentWorld, worldState,
     territories, unmappedTerritories, actors,
+    unlinkedProjects: projectLinks.filter(project => project.territoryIds.length === 0),
     sources: { world: 'repository', spatial: 'repository', projects: 'repository', currentWorld: 'repository', worldState: 'repository' }
   };
 }

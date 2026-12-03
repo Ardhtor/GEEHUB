@@ -2861,3 +2861,99 @@ Paolo carried the empty plum dish back to the kitchen. Rinaldo followed with the
 “I have planned a pot. The men can decide whether they want to eat from it.”
 
 Paolo smiled. The table outside was still only a week's trial, but at midday it had done what it was built to do: let men stop, eat, and return to their work without having to make a ceremony of needing food.
+
+## Chapter XLIV — The Hinge and the Measure
+
+The bread box was empty when Paolo arrived, but the lid still would not close properly. It caught on the right-hand hinge and lifted the left corner of the box whenever anyone pressed it down. Paolo tried it twice, then called for Enzo.
+
+“You have broken it,” Enzo said.
+
+“I have opened it.”
+
+“Repeatedly, by the look of it.”
+
+“The hinge was already poor.”
+
+“Then you have discovered its weakness.”
+
+Paolo stepped aside. Enzo crouched and examined the small iron fitting. The screw holes had widened in the soft wood, and one of the hinge leaves had begun to bend. He did not want to drive a larger screw into the same damaged place. The box had been built to be moved and repaired, not discarded at the first inconvenience. He fetched a narrow strip of hardwood from the shed and asked the carpenter to cut it to the width of the hinge.
+
+Rinaldo arrived with a basket of bread. He set it on the table and watched the work.
+
+“If the bread waits much longer, it will become yesterday's bread,” he said.
+
+“Yesterday's bread is still bread,” Paolo replied.
+
+“Not when you have promised fresh loaves.”
+
+The carter came through the gate with his own basket. His wife's loaves were smaller than the household ones, round and dark at the crust, with a little fennel in the dough. He had brought six. Rinaldo thanked him, entered the contribution in the kitchen book, and asked whether the flour had been difficult to obtain.
+
+“Not this week,” the carter said. “The mill has been turning steadily.”
+
+“Then we shall hope the mill continues to be kind.”
+
+The carter took a seat. He had a long road ahead and did not pretend that he had come only to deliver bread. Paolo brought him a bowl of beans left from the previous day's pot, warmed with a little stock and olive oil. There was cheese, sliced tomato, and a dish of pickled peppers. The man ate with the quiet concentration of someone who had been travelling since before dawn.
+
+At the lower bank, Halven was measuring the water where the quarry channel narrowed against the old stonework. He had asked for a second man to hold the line, not because the first reading had been difficult, but because the current changed when debris gathered near the edge. They took the measurement twice and got two slightly different results. Halven cleared the loose reeds, waited for the surface to settle, and tried again.
+
+The third reading was closer to the first. He wrote all three in his notebook.
+
+A younger worker looked over his shoulder. “Which one goes in the report?”
+
+“All three.”
+
+“Even the bad one?”
+
+“Especially the one that tells us the water was not steady.”
+
+They checked the stone lip and found a shallow deposit of silt at the inside turn. It had not blocked the channel, and Halven could not say whether it had accumulated since the last inspection. He marked its position and asked for the earlier record. There was no reason to call it a failure, and no reason to ignore it. He wanted the next inspection to use the same point and the same method.
+
+By the time the runner carried the note toward the courtyard, Enzo had fitted the hardwood strip beneath the bread-box hinge. The new screws held. He opened and closed the lid several times, then asked Paolo to try it without lifting the box.
+
+“It works,” Paolo said.
+
+“It works now. Keep the box dry underneath.”
+
+“I thought you were going to tell me to stop opening it.”
+
+“That too.”
+
+Rinaldo placed the bread inside. The lid came down cleanly, and the loaves remained covered without being hidden from the people who needed them. He set out bowls of lentils with onion and herbs, a little sausage sliced thinly through the pot, boiled greens dressed with vinegar, and the remaining cheese. The meal was not large, but it was enough for the workers who had come in from the bank and the men waiting for the next cart.
+
+The runner found the Master beside the road book. He handed over Halven's note. The Master read the three measurements, the location of the silt, and the request to compare the result with the previous inspection. He did not ask the runner to interpret it.
+
+“Has Halven said the channel is failing?”
+
+“No, Master. He says the water was unsettled and the readings should be kept together.”
+
+“Then that is what we shall record.”
+
+He entered the observation without turning it into a conclusion. The quarry channel remained open. The deposit would be checked again. The old timber wedge was not mentioned in the report, and nobody was sent to disturb it on the strength of a measurement taken elsewhere.
+
+At the table, Paolo had begun telling the carter about the hinge. The carter examined it and said he could bring a better piece of iron from the village smith if the fitting failed again. Enzo told him that the hinge was sound for now. Rinaldo passed the lentils to Paolo, who took another spoonful of sausage and then offered the bowl to the carter.
+
+“You are making a habit of this,” the carter said.
+
+“Of eating?” Paolo asked.
+
+“Of making room.”
+
+Paolo looked around the table. There were muddy boots beneath it, a chipped bowl near the water jar, and a small trail of crumbs where the carter had broken his bread. Nobody had arranged the scene for display. It was simply what happened when the table was used.
+
+“Then let us keep the habit,” Paolo said.
+
+The Master came out with the road book under his arm. He told them the channel note had been entered and that Halven would repeat the measurement after the next delivery. He also told Enzo that the hinge repair had been noted as maintenance, not as a new expense for a replacement box.
+
+Paolo looked pleased. “You have recorded the hinge as well?”
+
+“A repaired thing is still part of the day's work.”
+
+Rinaldo raised his cup. “Then record that Paolo did not break it.”
+
+“I will record that the box now closes.”
+
+“That is not the same thing.”
+
+“It is the part I can prove.”
+
+The carter laughed. The meal continued, and the table remained in use. Beyond the courtyard, the water kept moving through the quarry channel. Neither the hinge nor the water had become a grand matter. Both had required men to look carefully, make a modest correction, and leave a record clear enough for the next person to know what had actually happened.

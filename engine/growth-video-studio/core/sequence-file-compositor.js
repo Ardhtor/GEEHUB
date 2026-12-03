@@ -442,6 +442,25 @@ export async function composeGrowthFrameSequenceFiles({
     const cameraRegistrationIndependentlyVerified = results.every(
       item => item.cameraRegistrationIndependentlyVerified === true
     );
+    const sourceFrameDerivationVerified = results.every(
+      item => item.sourceFrameDerivationVerified === true &&
+        item.sourceFramePixelsRevalidated === true
+    );
+    const protectedFacePixelsPreserved = results.every(
+      item => item.protectedFacePixelsPreserved === true
+    );
+    const unresolvedPixelsExplicit = results.every(
+      item => item.unresolvedPixelsExplicit === true
+    );
+    const inputFilesModified = results.some(item => item.inputFilesModified !== false);
+    const outputCreatedExclusively = results.every(
+      item => item.outputCreatedExclusively === true
+    );
+    if (!sourceFrameDerivationVerified || !protectedFacePixelsPreserved ||
+        !unresolvedPixelsExplicit || inputFilesModified || !outputCreatedExclusively) {
+      fail("sequence-composite-frame-invariant-failed",
+        "Every frame must independently attest source derivation, face preservation, explicit unresolved pixels, unchanged inputs, and exclusive output creation");
+    }
     const receipt = {
       schema: "geehub.composited-growth-frame-sequence-receipt.v1",
       schemaVersion: 1,
@@ -477,16 +496,16 @@ export async function composeGrowthFrameSequenceFiles({
       counts: totals,
       readyForAssembly,
       readyForExport: false,
-      sourceFrameDerivationVerified: true,
-      sourceFramePixelsRevalidated: true,
+      sourceFrameDerivationVerified,
+      sourceFramePixelsRevalidated: sourceFrameDerivationVerified,
       sourceDerivationVerificationInheritedFromBatchReceipt: true,
       cameraRegistrationIndependentlyVerified,
       cameraRegistrationVerificationInheritedFromScenePlateReceipt: cameraRegistrationIndependentlyVerified,
       pixelSemanticsVerified: false,
-      protectedFacePixelsPreserved: true,
-      unresolvedPixelsExplicit: true,
+      protectedFacePixelsPreserved,
+      unresolvedPixelsExplicit,
       inputFilesModified: false,
-      outputCreatedExclusively: true,
+      outputCreatedExclusively,
       note: cameraRegistrationIndependentlyVerified
         ? "All indexed frames were composed and accounted for. Partial frames remain explicitly marked and prevent sequence assembly. Source derivation is inherited from the exact independently verified batch receipt; independently measured fixed-camera evidence is inherited from the verified scene-plate receipt. Anatomical mask semantics remain unverified, and this PNG sequence is not ready for video export."
         : "All indexed frames were composed and accounted for. Partial frames remain explicitly marked and prevent sequence assembly. Source derivation is inherited from the exact independently verified batch receipt; camera registration and anatomical mask semantics remain unverified. This PNG sequence is not ready for video export."

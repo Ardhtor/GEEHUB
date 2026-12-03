@@ -7,6 +7,8 @@
 
 ## Established direction
 
+Robert is a tall, big man with an exceptionally muscular physique, combining the dense, polished bodybuilding presence associated with Chris Bumstead and the imposing, mature mass associated with Mike O'Hearn. He is not a copy of either man.
+
 Robert Laskin wants to live permanently within Kirk's extraordinary anatomical country. His initial proposal was not for a temporary camp or a novelty room, but for a proper home with lighting, a library, a recreation hall, and a view of the surrounding landscape. Book II, Chapter V develops this proposal into Laskin Mansion.
 
 The mansion has a broad entry court, a two-level library gallery, a miniature theatre, a recreation hall, sheltered gardens, a viewing room, a second staircase, and a smaller private book room. These are established residential features, not evidence of an otherwise unspecified biography or personality.

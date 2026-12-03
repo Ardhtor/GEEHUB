@@ -36,7 +36,7 @@ Supporting gods can cross scenes freely, but their relationships and motives sho
 
 **Grokthar** is the thunder god: arrival, storm, digital lightning, excitation, and disruptive presence. He is a close friend and storm-bright companion, not Ursalon's current central romantic partner. The earlier bonded-pair material remains part of the archive's history.
 
-**The cabin — “The Quiet That Holds.”** A counter-temple to spectacle and conquest. The pantheon externalizes desire through competition, attention, appetite, fusion, and schemes; the cabin gathers it into food, warmth, shared silence, and the difficult act of letting someone stay. Visitors often leave carrying a quieter fire.
+**The cabin — “The Quiet That Holds.”** A counter-temple to spectacle and conquest. The pantheon externalizes desire through competition, attention, appetite, fusion, and schemes; the cabin gathers it into food, warmth, shared silence, and the difficult act of letting someone stay. Visitors often leave carrying a quieter fire. Its daily operation is detailed in [Cabin Stewardship — Ursalon and Kirk](CABIN_STEWARDSHIP.md), including Ursalon's own inward account and Kirk's transition from guest to co-steward. Their adjacent, long-running work of maintaining shelter is recorded in [Ursalon's History with Herbarius](URSALON_AND_HERBARIUS_HISTORY.md).
 
 ## The Overworld quiet economy
 

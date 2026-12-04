@@ -15,7 +15,7 @@
 
 - The shared musical direction is documented in [The GEEHUB Soundtrack Bible](../soundtrack/SOUNDTRACK_BIBLE.md). The governing reference is Arthur Verocai's warm Brazilian orchestral soul and jazz-funk atmosphere: expressive strings and horns, melodic bass, electric piano, supple percussion, rich harmony, and a living groove. This is a tonal compass for original music, not a direction to copy existing compositions or recordings.
 - Soundtrack continuity applies across the novels, post-book cycles, journeys, transformations, work sequences, maps, and gatherings. Character motifs and recurring arrangements should evolve with events; each important scene receives a composed cue, motif, environmental sound decision, or intentional silence.
-- Book V has a fifteen-cue map aligned to its current chapter sequence. The suite should feel like one continuous album, with Kirk's light motif, Joey's darker register, Beast's expanding orchestral presence, Santa and God Daddy's familiar grandeur, and the corps' interlocking ensemble groove retained as distinct musical identities.
+- Book V has a sixteen-cue map aligned to its current chapter sequence. The suite should feel like one continuous album, with Kirk's light motif, Joey's darker register, Beast's expanding orchestral presence, Santa and God Daddy's familiar grandeur, and the corps' interlocking ensemble groove retained as distinct musical identities.
 
 ## Bodybuilding references and physical influences
 

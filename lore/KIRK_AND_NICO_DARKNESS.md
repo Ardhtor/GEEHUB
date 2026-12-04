@@ -316,3 +316,34 @@ Kirk moved his hand once, feeling the weight and warmth beneath the fabric. Nico
 Kirk smiled. “Fair.”
 
 They stayed that way for a while, the book forgotten and the cap waiting on the hall table. Nico eventually stood to make coffee. He did not ask Kirk to come with him, and Kirk did not follow immediately. Their evening continued in the ordinary way: a kettle, two cups, a message Nico answered from work, and a conversation that wandered from the hidden drawer to a baseball game neither had watched all the way through. His size was present in every movement, but it was not the only thing about him. It was simply one of the facts Kirk had come to know by touch.
+
+
+## The Familiarity of Him
+
+They had discovered that they liked the ordinary physical evidence of one another: warmth held in a shirt after a long day, the clean salt of skin, the faint trace of soap beneath beard and hair, the smell of outside air caught in a jacket. Neither made a ceremony of it. Nico would lean down when Kirk came close; Kirk would turn his face briefly into Nico's shoulder or beard, breathing him in with an ease that made Nico smile. Sometimes Nico did the same, nosing gently at Kirk's temple or the side of his neck before settling beside him. It was affectionate, curious, and entirely mutual.
+
+One evening Kirk came up behind him while he was putting away the groceries. He rested both hands against Nico's broad sides, then slid them forward over the firm breadth of his chest. Nico paused with a carton of milk in his hand.
+
+“Checking whether I'm still here?” he asked.
+
+“Checking whether you're still enormous.”
+
+“Any findings?”
+
+“Conclusive.”
+
+Nico put the milk away and turned inside Kirk's arms. Kirk brushed his beard with his fingertips, feeling the coarse softness along his jaw. Nico lowered his head so Kirk could reach more easily, then drew close enough to breathe in the familiar scent of him. Kirk laughed quietly when Nico lingered.
+
+“You do that like you're checking a label,” Kirk said.
+
+“I'm learning the details.”
+
+“There's a lot of detail.”
+
+“I've noticed.”
+
+Kirk pressed his face briefly against Nico's chest. Nico's hand came to the back of his head, broad and warm, resting there without steering him. After a moment Kirk lifted his face and touched Nico's cheek again. The exchange went both ways: a hand across a shoulder, fingers at the nape, a brief nuzzle into a beard, a palm spread over the chest that Kirk knew Nico liked him to touch.
+
+They were not trying to turn every meeting into an escalation. Sometimes they simply stood together in the kitchen, touching and smelling one another in small, familiar ways before returning to whatever they had been doing. Nico could go back to his groceries; Kirk could return to his book. The affection did not need to consume the evening to make the evening feel different.
+
+Later, Nico put his cap back on and asked if Kirk wanted to walk with him to the corner shop. Kirk took his coat. On the way out, he caught Nico's hand, and Nico squeezed his fingers once. The closeness travelled with them without either man having to hold on tightly.

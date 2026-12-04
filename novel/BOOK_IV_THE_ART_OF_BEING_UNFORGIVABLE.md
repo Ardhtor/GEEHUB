@@ -7174,3 +7174,63 @@ He put the clean copy in the drawer. The annotated original went to the maintena
 At supper, God Daddy had left a pot of beef and barley stew warming on the stove, with carrots, celery, onions, and thick slices of bread. Santa had added a dish of pickled red cabbage. Joseph ate at the end of the table and listened while the others discussed the corridor-light test. He did not offer his drawing again. It had already been useful in the proper way: it had raised a question, and then allowed the people responsible for the building to decide what evidence they needed.
 
 Kirk was elsewhere that evening. Joseph did not ask where. He finished his meal, washed his bowl, and returned to the room where the old book lay open. He could still want Kirk. He could still regret what he had done. Neither feeling gave him a right to convert every ordinary object into an invitation. The drawer remained closed.
+
+## Chapter XLVIII — The Trial That Stayed Small
+
+The maintenance team arrived before the evening members, carrying the test sheet Andrew had circulated the day before. The door closer had been adjusted, but the corridor light still had to be checked during the hour when it usually failed. The alarm panel had its own sequence, and the maintenance lead had made it clear that nobody would treat a successful door test as proof that the whole building was ready for late access.
+
+Joseph came in with the old service-stair volume under his arm. He had spent the morning comparing its drawings with the later photographs and had found a second reference to the leak beneath the landing. The note did not describe the repair. It named the contractor and recorded that the stair had been closed for inspection. Joseph had copied the reference, not the drawing, and brought it only because the maintenance lead had asked him to identify the date. He placed the book beside the test sheet and waited for someone to ask.
+
+Andrew began with the door. The closer brought it shut without assistance, but the latch caught only when the door was pulled from a particular angle. The maintenance lead repeated the test and marked the result as inconsistent. They tried it again after the door had been held open for several minutes. It closed, but the latch still needed a second movement. Nobody called it reliable.
+
+The corridor light failed during the second round. It came back when the switch was pressed, then went out again after the group had walked to the far end. The electrician checked the fitting and the connection at the switch. He found a loose terminal and replaced it, but he did not sign off the circuit until it had remained on through a longer test. The alarm sequence produced a different problem: the panel showed the rear door as secure before the latch had fully engaged.
+
+The maintenance lead looked at Andrew. “That is why we do not hand out keys first and write the procedure later.”
+
+Andrew nodded. “No one is asking for keys tonight.”
+
+The evening members had arrived in time to see the final alarm test. One of them, Peter, asked whether the building could at least receive documents after the main desk closed. He did not want to be told that the whole request had failed because the alarm was unreliable. The maintenance lead agreed that the need was separate, but said that any arrangement still had to preserve the documents and identify who had received them.
+
+They considered a lockbox, then rejected it. The wall beside the entrance was not approved for a new fixing, and a box placed outside would create a different security problem. They considered leaving a key with an evening member, then rejected that too. It would make one person responsible for the building without giving him the authority or training to manage it. The discussion was less dramatic than the first meeting and more useful. Each proposal had to answer the practical question of who would carry the risk when something went wrong.
+
+Andrew suggested a smaller trial. For two weeks, evening members could arrange a document handoff during the final staffed period, with a named Office worker receiving the envelope and entering it in the ordinary register. The handoff would not extend building hours, grant access to closed rooms, or create an urgent-contact service. Anything requiring immediate action would still use the existing daytime contact route. The members could test whether the handoff solved enough of their problem to justify designing a separate after-hours arrangement.
+
+Peter considered the limits. “It doesn't give us the room later.”
+
+“No,” Andrew said. “It gives us a reliable way to deliver something without pretending the room is ready.”
+
+The maintenance lead agreed, provided the procedure stated that the receiving worker was on duty and that no one was being asked to stay late without an agreed shift. The evening members asked for the register to show when a document had been received, not merely when it had been filed. Andrew added that distinction. The trial would be reviewed after two weeks, with the people who used it and the people who staffed it both present.
+
+God Daddy entered with a covered dish and looked at the sheets spread across the table. “I see we have not opened the building by force of optimism.”
+
+“We have found a door that doesn't latch consistently,” the maintenance lead said.
+
+“Then optimism can wait outside.”
+
+Santa set down a dish of roasted chicken, buttered potatoes, green beans, and sliced tomatoes. There was mustard on the side and a bowl of pickled onions. He asked the maintenance team whether they had eaten, and waited while they answered. Nobody was expected to finish the test before sitting down. The food gave the room a pause, and the conversation moved from access to the ordinary work that made the Office function: who checked the post, who recorded a repair, who knew when a room had been left empty, and how often those responsibilities were mistaken for something anyone could simply absorb.
+
+Joseph listened. He could have made a neat proposal from the old service-stair drawing and the new handoff plan. He could have offered to write the whole procedure, and part of him wanted to. Instead, he asked the maintenance lead whether the old leak reference should be added to the survey file as a historical lead or as a confirmed defect.
+
+“A lead,” the man said. “We haven't inspected the landing.”
+
+Joseph wrote that down. He did not improve the phrase. The book had helped them find a date and a contractor, but it had not inspected a stair. The distinction was simple enough to preserve if he resisted the temptation to make the page look finished.
+
+Kirk arrived after the meal to collect a note from Andrew. He saw Joseph beside the old volume and came over without being summoned. “Did you find the contractor?”
+
+“I found the name in the maintenance record. Not the repair report.”
+
+“Still useful.”
+
+“Yes. It gives them somewhere to start.”
+
+Kirk glanced at the drawing, then at the test sheets. “And the door?”
+
+“Not ready.”
+
+“Then it's not ready.”
+
+Joseph smiled. Kirk's answer had no performance in it. He was pleased to see him, and Joseph felt the familiar, particular happiness of being met without having to arrange the meeting. He did not turn it into a request. Kirk took the note from Andrew, asked whether the handoff trial would help the evening members, and listened to the answer before leaving.
+
+The final record was short. The closer and alarm sequence had failed their reliability test; the corridor light required a longer observation after repair. No key would be issued and no after-hours access trial would begin. The two-week staffed handoff could proceed under the existing shift, with a receipt time recorded and a review meeting already scheduled. The old stair reference remained a historical lead, not a building assessment.
+
+Joseph closed the volume. He wanted Kirk to stay, and he was glad Kirk had come. Both things were true. He let the moment end when Kirk left, then helped Andrew put the papers in the right folders. The Office had not granted the access people wanted. It had given them a smaller service that could be tested without quietly transferring risk to the wrong men. Joseph went back to his room with the old drawing still in its proper place: useful, incomplete, and not a promise.

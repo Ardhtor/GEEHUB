@@ -71,7 +71,7 @@ The [novel finishing queue](FINISHING_QUEUE.md) tracks the next verified operati
 
 - **Book I — *The Road of Seven Wells*:** source map only; the 72-chapter rewritten opening and overlapping continuations still require chapter-by-chapter comparison and consolidation.
 - **Book II — *The Golden Lion and the Seven Great Houses*:** Chapter XLIX; the replacement cover's supports remain unverified and a qualified stonewright's inspection is pending; the timber wedge, upper relay, and quarry water remain unresolved.
-- **Book III — *The Many Open Ends*:** Section LXXIII; the automated cheating flag requires fair evidence review before any sanction.
+- **Book III — *The Many Open Ends*:** Section LXXIV; Martin's automated flag is not substantiated after independent reproduction. The revised policy requires player-visible evidence and a second reviewer before sanctions, but remains provisional pending wider player and data-protection review.
 - **Book IV — *Knowing What to Do in the Situation*:** Chapter XLVII; Joseph's independent ambitions and the Office's later-access consultation remain active.
 - **Book V — *The Things We Make of It*:** Chapter XXXVIII; the shipping crew's operating schedule remains a two-week trial, with repairs and capacity corrections still open.
 

@@ -347,3 +347,8 @@ Kirk pressed his face briefly against Nico's chest. Nico's hand came to the back
 They were not trying to turn every meeting into an escalation. Sometimes they simply stood together in the kitchen, touching and smelling one another in small, familiar ways before returning to whatever they had been doing. Nico could go back to his groceries; Kirk could return to his book. The affection did not need to consume the evening to make the evening feel different.
 
 Later, Nico put his cap back on and asked if Kirk wanted to walk with him to the corner shop. Kirk took his coat. On the way out, he caught Nico's hand, and Nico squeezed his fingers once. The closeness travelled with them without either man having to hold on tightly.
+
+
+## Book V Consequence — The Key's First Turn
+
+The later scene “The Key's First Turn” advances the earlier choice to leave the brass key untouched. Kirk returns with Nico by choice, uses the key to open a shallow drawer beneath the low table, and finds two sealed envelopes. Kirk's own note reads: “You are allowed to want what you do not intend to take.” Nico reads his note but keeps its contents private. The key remains with Kirk; Nico retains his envelope. This is a reciprocal deepening of the secret, not a collapse of boundaries. The earlier record that the key remained below is the state at the end of Chapter XLIII; Chapter XLV records the subsequent opening of the drawer. The notes' origin remains unexplained.

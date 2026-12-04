@@ -100,3 +100,86 @@ They stayed until Kirk was ready to go back upstairs. Before he closed the door,
 “No,” Nico said. “I wish you didn't think you had to keep it alone.”
 
 Kirk shut the door. The stairwell returned to darkness, and the two of them climbed toward the ordinary noise of the house. Neither mentioned where they had been.
+
+
+## The Third Descent — Triple Deep
+
+The first room was where Kirk put what he could not say aloud. The second was where he kept what he could not yet understand.
+
+Nico discovered the second door by accident, though afterward neither of them believed in the accident. It stood behind the bare wall at the far end of the room, visible only when Kirk stopped trying to explain himself. There was no handle. The stone gave way when both men placed a hand against it.
+
+Beyond it, the stairs descended again.
+
+They went down once, then farther, then farther still. The air grew cold, but the darkness did not become empty. It acquired distance. Sounds from the house above arrived as if remembered rather than heard. Kirk could no longer tell whether he was leading Nico or following him.
+
+At the second depth, they found a landing with three doors. The first opened onto a childhood version of the house, not accurate in its details but exact in its feeling: the burden of being the one who made things all right. The second opened onto a long hall of faces Kirk knew, each one waiting for him to become the person they expected. The third was simply shut.
+
+Nico did not touch any of them.
+
+“Is this what you meant when you said there was more?” he asked.
+
+Kirk nodded. “I thought the room was the secret.”
+
+“And now?”
+
+“Now I think the room was the part I could admit.”
+
+They stood for a long time. Nico understood that the doors were not invitations to rummage through Kirk's past. He would not open them on Kirk's behalf, even if curiosity pulled at him. Kirk, in turn, understood that letting Nico accompany him did not mean he had to reveal everything at once.
+
+Then the floor beneath the landing gave a low, deliberate shudder.
+
+A narrow stair had appeared beyond the third door.
+
+The third descent was different. It did not lead to another room. It led to a place with no walls at all, an immense dark beneath the architecture of Kirk's inner world. There, the silence had weight. Far away, a small point of light hung above them—not a sun, not a rescue signal, just the distant memory of the life they had left upstairs.
+
+Kirk stopped.
+
+“This is the part I don't know,” he said.
+
+Nico stood beside him. “Then we don't pretend we do.”
+
+At the centre of the dark was a low table. On it lay a small brass key and a folded piece of paper. Kirk approached, but did not pick either up. The paper bore his own handwriting, in a hand older and less certain than the one he used now.
+
+Nico waited.
+
+Kirk unfolded it.
+
+The note contained one sentence:
+
+*If someone comes all the way down here, don't make them carry you back.*
+
+Kirk read it twice. He had no memory of writing it. That frightened him more than the depth itself.
+
+“I thought this was where I kept the things I couldn't show anyone,” he said.
+
+“Maybe it's where you kept the rule you made about them,” Nico answered.
+
+Kirk looked at the key. He could feel the temptation to use it immediately, to force the secret into a shape that could be mastered. Nico did not stop him. He only asked, “Do you want to know what it opens, or do you want to know why you left it here?”
+
+Kirk's hand hovered above the table.
+
+For the first time, he saw the danger in going deeper simply because he could. The descent was not a contest, and Nico was not there to prove how much darkness he could endure. They could leave a door unopened. They could return another day. They could decide that a secret did not become more truthful merely because it was more buried.
+
+Kirk picked up the note, but left the key where it was.
+
+“Let's go back,” he said.
+
+Nico nodded. Neither of them looked disappointed.
+
+The climb took longer than the descent. At the second landing, Kirk closed the three doors one by one. At the first room, he paused and let Nico go ahead, then followed him out. The familiar stairwell returned them to the ordinary house: distant voices, a kettle being filled, someone laughing at a joke they had missed.
+
+At the top, Kirk kept the note in his hand.
+
+“Triple deep,” Nico said quietly.
+
+Kirk gave a tired laugh. “You make it sound like a measurement.”
+
+“It is. We went farther than we knew how to come back from.”
+
+“We came back.”
+
+“Together,” Nico said. “But not because either of us carried the other.”
+
+Kirk folded the note and put it in his pocket. He did not tell Nico what the handwriting had made him remember. Not yet. Their secret had gone deeper, but the depth had not given either man ownership of the other. It had given them a limit they had chosen together.
+
+The brass key remained below.

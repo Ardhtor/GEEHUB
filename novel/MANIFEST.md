@@ -438,3 +438,8 @@ New lore record `lore/KIRK_AND_NICO_DARKNESS.md` establishes that Kirk and Nico 
 ## Kirk and Nico Parra — “The Room Below the Light” — 4 December 2026
 
 Expanded `lore/KIRK_AND_NICO_DARKNESS.md` with a consequential shared secret: Nico alone knows the sealed room in Kirk's mental space, a private place holding feelings Kirk fears will be mistaken for the whole of him. Kirk asked Nico to keep its existence private; Nico agreed, but refused an unconditional promise to conceal harm. The scene “The Door Under the Stairs” establishes their trust through honest limits rather than simple agreement. The room is not proof of hidden evil, and Nico is neither keeper nor cure. This deepens Kirk's own relationship to darkness without replacing his light motif or Joey's distinct darkness association. It also creates an unresolved ethical pressure: Nico carries a confidence that could affect how the others understand Kirk.
+
+
+## Kirk and Nico Parra — “The Third Descent — Triple Deep” — 4 December 2026
+
+Extended `lore/KIRK_AND_NICO_DARKNESS.md` beyond the first hidden room. The second depth contains three doors representing the burdens Kirk carries, the expectations attached to his public self, and an unopened third threshold. Beyond them lies a third, unbounded depth with a note in Kirk's handwriting and a brass key neither man takes. The note warns against making someone who comes down carry you back. Kirk and Nico choose to return without forcing the final lock. The secret is now triple-deep, but the descent is not a contest or a demand for total disclosure; their shared trust includes the ability to stop. The key remains below as an unresolved future consequence.

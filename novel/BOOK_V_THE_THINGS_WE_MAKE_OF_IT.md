@@ -6077,3 +6077,232 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;Kirk stayed beside Robert until the terrace grew cold. Then he went inside when he was ready, and Robert followed a little later. Neither man had been waiting for the other to decide what the evening meant. It had been enough to share it, and to leave tomorrow open.
 
+
+
+## Chapter XLI — The Extremely Unofficial Expedition
+
+&emsp;&emsp;Chad announced the expedition at breakfast, which was how everyone knew it had not been planned.
+
+&emsp;&emsp;He arrived carrying a folded estate map, a length of orange cord, and a paper bag that smelled strongly of cinnamon. He put all three on the table beside Kirk's plate.
+
+&emsp;&emsp;“We're going to find the old bell,” he said.
+
+&emsp;&emsp;Robert looked up from his coffee. “What old bell?”
+
+&emsp;&emsp;“The one by the north orchard. The map says it's there.”
+
+&emsp;&emsp;Dusty took the paper from him. “This is a drainage plan.”
+
+&emsp;&emsp;“It's a map.”
+
+&emsp;&emsp;“It's a map of a drainage plan.”
+
+&emsp;&emsp;“Still a map.”
+
+&emsp;&emsp;Michael leaned over to look. “That's an inspection point. There's no bell marked.”
+
+&emsp;&emsp;Chad frowned at the page. “Maybe they forgot to mark it.”
+
+&emsp;&emsp;Ryan took a cinnamon roll from the bag. “A bell so secret the drainage engineer left it off the drawing.”
+
+&emsp;&emsp;“Exactly,” Chad said. “You understand.”
+
+&emsp;&emsp;Kirk looked at the map, then at Chad. “What made you think there was a bell?”
+
+&emsp;&emsp;“Robert said the old orchard had a bell.”
+
+&emsp;&emsp;Robert put down his cup. “I said there used to be a handbell in the tool shed. I didn't say there was a bell tower.”
+
+&emsp;&emsp;“Nobody said tower.”
+
+&emsp;&emsp;“You said old bell.”
+
+&emsp;&emsp;“A bell can be old without being in a tower.”
+
+&emsp;&emsp;Joey, who had been quietly buttering toast, said, “I want to see where this goes.”
+
+&emsp;&emsp;That settled it more effectively than any vote. Robert agreed to walk with them, provided they stayed on the maintained estate paths and did not turn a breakfast joke into an excavation. Dusty folded the drainage plan and put it in his pocket. Michael brought a small first-aid kit and a tape measure. Micah packed water, fruit, sandwiches, and the cinnamon rolls Chad had apparently bought for the expedition. Tyler brought a notebook because he had learned that any group containing Chad could produce a dispute about what had happened. Joseph came along to observe, though Kirk told him that he was allowed to have fun without writing a report about it.
+
+&emsp;&emsp;“I can do both,” Joseph said.
+
+&emsp;&emsp;“That's what worries me.”
+
+&emsp;&emsp;They set out after breakfast. The morning was bright, the ground dry, and the air cool enough that the walk felt like an invitation rather than an undertaking. Chad led with the confidence of a man who had already found the destination. Every few minutes he consulted the map, rotated it, and announced that the path was behaving unexpectedly.
+
+&emsp;&emsp;“The path is not behaving,” Dusty said. “You're holding the map upside down.”
+
+&emsp;&emsp;Chad turned it around.
+
+&emsp;&emsp;“There,” he said. “Much better.”
+
+&emsp;&emsp;“You were leading us south.”
+
+&emsp;&emsp;“I was checking the southern approach.”
+
+&emsp;&emsp;Ryan walked beside Kirk, smiling. “This is the best organised disaster we've had in weeks.”
+
+&emsp;&emsp;“It isn't a disaster,” Kirk said. “We haven't lost anything.”
+
+&emsp;&emsp;Behind them, Tyler called, “We have lost the northern direction.”
+
+&emsp;&emsp;“We found it again,” Chad replied.
+
+&emsp;&emsp;The first stop was the old tool shed. Robert unlocked it and showed them the empty hook where the handbell had once hung. There was a pale circle on the wood beneath it, protected from years of dust and weather. Chad inspected the hook.
+
+&emsp;&emsp;“So there was a bell.”
+
+&emsp;&emsp;“There was,” Robert said. “It was used to call the groundsmen in for lunch.”
+
+&emsp;&emsp;“Where is it now?”
+
+&emsp;&emsp;“I don't know. It may have gone with the old equipment.”
+
+&emsp;&emsp;Chad nodded gravely. “A missing bell. That's a proper mystery.”
+
+&emsp;&emsp;“It's a missing handbell,” Dusty said. “Not a royal inheritance.”
+
+&emsp;&emsp;“You don't know that.”
+
+&emsp;&emsp;Micah opened the provisions bag and handed Kirk a bottle of water. “I think we should establish the search area before the mystery becomes a county matter.”
+
+&emsp;&emsp;Kirk took the bottle. “Agreed.”
+
+&emsp;&emsp;Robert remembered that an old storage cabinet had been moved to the potting room. They walked there by the proper path. Inside the cabinet were cracked plant labels, a rusted hinge, two lengths of old chain, and a brass object that Chad immediately declared to be the bell.
+
+&emsp;&emsp;It was a small brass watering nozzle.
+
+&emsp;&emsp;“It could make a bell sound,” Chad said.
+
+&emsp;&emsp;Michael turned it over. “It could make a watering-can sound.”
+
+&emsp;&emsp;“A very small bell.”
+
+&emsp;&emsp;“A nozzle,” Dusty said.
+
+&emsp;&emsp;Joey took it from Michael and gave it a little shake. It made a dry, disappointing click.
+
+&emsp;&emsp;“The ghost of a bell,” Joseph said.
+
+&emsp;&emsp;Kirk looked at him. “Don't encourage him.”
+
+&emsp;&emsp;“I'm documenting the evidence.”
+
+&emsp;&emsp;“You're making it worse.”
+
+&emsp;&emsp;They were still laughing when a gust of wind caught the folded map in Chad's hand. It opened, snapped against his chest, and then lifted away. Chad lunged for it. Ryan caught one corner, missed, and watched it sail over the low hedge into the orchard.
+
+&emsp;&emsp;“There goes the map,” Tyler said.
+
+&emsp;&emsp;“I know,” Chad replied, already moving.
+
+&emsp;&emsp;The map had landed on the far side of a shallow grass swale. It was not dangerous, but the hedge was thick and the ground beyond it was uneven. Michael asked everyone to use the gate rather than climb through. Chad started toward the hedge anyway, stopped when Kirk called his name, and came back with a theatrical sigh.
+
+&emsp;&emsp;“Fine. The expedition will respect the gate.”
+
+&emsp;&emsp;“The expedition will respect its knees,” Michael said.
+
+&emsp;&emsp;They went around. Robert retrieved the map from the grass, brushed it off, and found that the wind had folded one corner over the ink. The old inspection mark was now hidden beneath a muddy thumbprint.
+
+&emsp;&emsp;Dusty studied it. “This is the point you thought was a bell.”
+
+&emsp;&emsp;“It is a suspiciously round mark.”
+
+&emsp;&emsp;“It's a drain.”
+
+&emsp;&emsp;“A suspiciously round drain.”
+
+&emsp;&emsp;Robert looked toward the orchard. “There is an old bell somewhere. I remember hearing it when I was a boy. I don't remember where it ended up.”
+
+&emsp;&emsp;For a moment the joke gave way to something quieter. Robert had not often spoken about the estate as a place he had known before he owned it. Kirk looked at him, but did not ask him to turn the memory into a story. Robert seemed content to let the thought remain his.
+
+&emsp;&emsp;Then Chad pointed toward a low wooden platform beside the orchard wall. “What's that?”
+
+&emsp;&emsp;“An old potting bench,” Robert said.
+
+&emsp;&emsp;“It has a hook.”
+
+&emsp;&emsp;“Many things have hooks,” Dusty said.
+
+&emsp;&emsp;The hook held a small iron triangle, the kind used to call people in from a field. It was not the missing handbell. Chad struck it gently with a loose wooden peg. A clear note rang across the orchard.
+
+&emsp;&emsp;Everyone stopped.
+
+&emsp;&emsp;“Well,” Ryan said. “We found a bell-shaped noise.”
+
+&emsp;&emsp;Chad beamed. “I told you.”
+
+&emsp;&emsp;“You told us about a handbell,” Dusty said.
+
+&emsp;&emsp;“And we found a triangle.”
+
+&emsp;&emsp;“Those are different objects.”
+
+&emsp;&emsp;“But the sound is excellent.”
+
+&emsp;&emsp;Joey asked to try. He struck the triangle once, then again, finding a rhythm that made the others laugh. Tyler tapped out a marching beat on the side of the bench. Chad joined in with the wooden peg, far too enthusiastically. Soon the orchard had a ridiculous little procession: Joey keeping time, Tyler correcting him, Chad making the loudest possible contribution, and Ryan laughing so hard he had to lean against the wall.
+
+&emsp;&emsp;Kirk watched them. He liked that nobody had to be the sensible one for the whole afternoon. Michael was smiling despite himself. Dusty had put the map away and was listening to the sound. Robert stood beside the bench with one hand resting on the old wood. Micah had distributed the remaining water and was now trying to keep the sandwiches from being crushed beneath Chad's map case.
+
+&emsp;&emsp;Joseph had taken out his notebook.
+
+&emsp;&emsp;Kirk saw him. “Don't.”
+
+&emsp;&emsp;“I haven't written anything.”
+
+&emsp;&emsp;“You're holding the pencil.”
+
+&emsp;&emsp;Joseph put it away. “I can remember it.”
+
+&emsp;&emsp;“You can also enjoy it.”
+
+&emsp;&emsp;“I'm trying.”
+
+&emsp;&emsp;“Try harder.”
+
+&emsp;&emsp;At lunch they sat at the orchard table and ate sandwiches of roast chicken, sharp cheddar, tomato, lettuce, and pickled onions, with crisps, apples, and the remaining cinnamon rolls. Chad insisted the expedition had succeeded. Dusty insisted it had located a triangle and failed to locate a handbell. Robert said both statements were accurate. Tyler wrote “one confirmed triangle, one unconfirmed handbell” in his notebook, then added “map temporarily airborne” beneath it.
+
+&emsp;&emsp;Micah passed Kirk a sandwich and sat beside him rather than standing behind his chair. Kirk thanked him, then offered him the larger half of an apple. Micah accepted it. Their exchange was easy and unremarkable, which was exactly how they preferred it.
+
+&emsp;&emsp;After lunch Robert showed them the old orchard boundary stones from the path. Dusty checked the line against the estate plan, and Michael pointed out where roots had lifted a section of edging. Nothing needed to be moved that day. Robert asked Michael to send him a note about the edging when he had time; Michael agreed to look properly on another visit, not to certify it from a glance. Chad wanted to explore the far end of the orchard, but Ryan suggested they save it for another afternoon when they could bring a better map.
+
+&emsp;&emsp;“A better map,” Chad repeated. “That's how they keep the mysteries alive.”
+
+&emsp;&emsp;“That's how they keep us from walking into a ditch,” Michael said.
+
+&emsp;&emsp;On the way back, Chad tried to return the map to the fold it had been in that morning. He managed to trap one corner inside another and produced a shape like a badly made paper hat. Joey put it on his head. Tyler gave it a score of four out of ten for structural integrity. Ryan said it improved Chad's appearance. Chad accepted the compliment.
+
+&emsp;&emsp;At the house, Robert found an old photograph in a drawer. It showed the orchard years earlier, with the handbell hanging beside the tool shed door. He placed it on the table. The bell was small, dark with age, and unmistakable.
+
+&emsp;&emsp;“There,” Chad said. “Proof.”
+
+&emsp;&emsp;“Proof that it existed,” Dusty replied. “Not proof that we found it.”
+
+&emsp;&emsp;“We found its replacement.”
+
+&emsp;&emsp;“We found a triangle.”
+
+&emsp;&emsp;“A musical replacement.”
+
+&emsp;&emsp;Robert laughed. He said he would ask the groundsman whether the handbell had been stored with the old tools. Nobody proposed digging, climbing, or searching private rooms. The mystery could wait for an ordinary question asked of the right person.
+
+&emsp;&emsp;That evening the men ate leftover roast chicken with buttered potatoes, green beans, warm bread, and a bowl of cucumber salad with dill and vinegar. The triangle's little rhythm returned whenever Chad reached for the salt. Tyler threatened to record it as an official household signal. Joey suggested it should summon anyone who had made an unnecessarily confident claim. Joseph said that would keep it ringing all day.
+
+&emsp;&emsp;Kirk sat between Ryan and Micah, with Robert across the table and Dusty telling Michael about a property listing that had turned out to include a drainage easement nobody had mentioned. Chad interrupted twice to ask whether a triangle counted as a bell. Nobody gave him the answer he wanted.
+
+&emsp;&emsp;After dinner, Robert put the photograph back in its sleeve. The handbell had not been found, the orchard edging still needed a proper look, and the drainage plan had acquired a muddy thumbprint. The expedition had nevertheless produced a good afternoon, a new household rhythm, and a story that Chad would improve every time he told it.
+
+&emsp;&emsp;Kirk caught his eye across the room. “You know we can go on an adventure without finding anything.”
+
+&emsp;&emsp;Chad considered this. “We found the triangle.”
+
+&emsp;&emsp;“Of course we did.”
+
+&emsp;&emsp;“And the bell is still out there.”
+
+&emsp;&emsp;Robert raised his glass. “Somewhere in the estate stores, probably.”
+
+&emsp;&emsp;“The mystery continues,” Chad said.
+
+&emsp;&emsp;Ryan lifted his glass too. “To the extremely unofficial expedition.”
+
+&emsp;&emsp;They drank to it. Nobody appointed a leader for the next one. Chad began proposing a search for a hidden tunnel, and Dusty asked to see the evidence before breakfast.

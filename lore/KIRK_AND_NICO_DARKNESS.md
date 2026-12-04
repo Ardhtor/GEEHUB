@@ -275,3 +275,44 @@ They took the long corridor past the dark windows. Neither asked to read the oth
 ## Book V Consequence — The Key He Did Not Take
 
 Chapter XLIII, “The Key He Did Not Take,” carries the triple descent into ordinary life without converting the inner architecture into a literal public mystery. Kirk remembers the brass key and chooses not to treat it as a dare. Nico respects that choice and remains available without becoming the sole place where Kirk can be honest. Kirk tells Joey, without revealing the room or the secret, that he is tired of being the bright one that night. Joey accepts the statement without demanding an explanation; this is a separate, truthful intimacy, not a breach of Nico's confidence. The distinction is now canon: Nico alone knows the room and its three depths, while Kirk may share ordinary truths with others without disclosing the secret. The key remains below, unopened. Their next descent is a choice, not an obligation.
+
+
+## Nico — Physical Presence and the Way Kirk Touches Him
+
+Nico Parra is six feet five inches tall and weighs about 270 pounds, with more size still coming. He is bearded, usually in a baseball cap, and carries an enormous, heavily developed musculature. His chest is especially prominent: broad, thick, and responsive to the familiar pressure of Kirk's hand. His size is not a costume or a temporary transformation. It is part of how he occupies a room, how a shirt sits across his shoulders, how he turns sideways through a narrow doorway, and how other men make space without being asked.
+
+Nico does not need to announce his strength. He is comfortable in it. The cap is often the first detail Kirk notices when Nico comes in from outside; the beard gives his expression a little more gravity until he smiles. His growth is ongoing, but it does not erase the person already there. He remains recognisably Nico at every stage, with his own routines, preferences, obligations, and decisions.
+
+Kirk's touch has a particular effect on him. When Kirk rests a palm against Nico's chest, Nico's attention changes before his expression does. The large muscles beneath the shirt tighten and settle under the contact; his breathing shifts, and the guarded set of his shoulders eases. He likes being touched there by Kirk, not because the gesture makes him less formidable, but because it is intimate without asking him to become smaller. Kirk learns not to treat that response as a switch he can operate. He asks, notices, and lets Nico meet his hand when he wants it.
+
+## The Cap on the Hall Table
+
+Nico came in wearing the same dark baseball cap he had worn all afternoon. It was damp along the brim from the mist outside. He took it off at the hall table and set it beside his keys, then ran a hand over his close-cropped hair. His beard was fuller than it had been a month earlier, and the shoulders of his shirt sat tightly over the breadth of him.
+
+Kirk looked up from the book in his lap. “You're getting bigger.”
+
+“That's the report.”
+
+“Not complaining.”
+
+“I didn't think you were.” Nico came closer, moving with the unhurried care of a large man who knew exactly how much room he took up. He sat beside Kirk, the sofa giving a small complaint beneath his weight. “The scale said two-seventy this morning.”
+
+“And still climbing?”
+
+“Slowly. I'm eating enough. I'm not turning it into a race.”
+
+Kirk set the book aside. Nico's shirt stretched across a chest that had become broader and thicker over the last several weeks. Kirk laid his hand against it, first lightly, giving Nico time to lean away if he wanted. Nico stayed. The muscle shifted under Kirk's palm, firm and alive; then Nico let out a quiet breath and settled back against the cushion.
+
+“You like that,” Kirk said.
+
+“From you, yes.”
+
+Kirk moved his hand once, feeling the weight and warmth beneath the fabric. Nico's chest tightened briefly under the touch, not as a performance but as an involuntary answer. His eyes stayed on Kirk's face. The exchange was simple, and that was what made it intimate: Nico did not have to demonstrate anything, and Kirk did not have to turn admiration into a demand.
+
+“You don't have to keep growing for me,” Kirk said.
+
+“I know.” Nico covered Kirk's hand with his own. “I want to see where I get to. That's mine. Liking your hand there is mine, too.”
+
+Kirk smiled. “Fair.”
+
+They stayed that way for a while, the book forgotten and the cap waiting on the hall table. Nico eventually stood to make coffee. He did not ask Kirk to come with him, and Kirk did not follow immediately. Their evening continued in the ordinary way: a kettle, two cups, a message Nico answered from work, and a conversation that wandered from the hidden drawer to a baseball game neither had watched all the way through. His size was present in every movement, but it was not the only thing about him. It was simply one of the facts Kirk had come to know by touch.

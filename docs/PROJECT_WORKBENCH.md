@@ -72,7 +72,7 @@ The [novel finishing queue](FINISHING_QUEUE.md) tracks the next verified operati
 - **Book I — *The Road of Seven Wells*:** source map only; the 72-chapter rewritten opening and overlapping continuations still require chapter-by-chapter comparison and consolidation.
 - **Book II — *The Golden Lion and the Seven Great Houses*:** Chapter XLIX; the replacement cover's supports remain unverified and a qualified stonewright's inspection is pending; the timber wedge, upper relay, and quarry water remain unresolved.
 - **Book III — *The Many Open Ends*:** Section LXXIV; Martin's automated flag is not substantiated after independent reproduction. The revised policy requires player-visible evidence and a second reviewer before sanctions, but remains provisional pending wider player and data-protection review.
-- **Book IV — *Knowing What to Do in the Situation*:** Chapter XLVII; Joseph's independent ambitions and the Office's later-access consultation remain active.
+- **Book IV — *Knowing What to Do in the Situation*:** Chapter XLVIII; door and alarm reliability tests have failed, so no key or extended access is approved. A two-week staffed document-handoff trial proceeds within existing shifts; the larger after-hours request remains open.
 - **Book V — *The Things We Make of It*:** Chapter XXXVIII; the shipping crew's operating schedule remains a two-week trial, with repairs and capacity corrections still open.
 
 These are continuation points, not completion claims. The Kirk Expedition is a separate, unnumbered work and has its own completion register.

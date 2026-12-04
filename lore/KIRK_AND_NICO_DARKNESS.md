@@ -183,3 +183,90 @@ Kirk gave a tired laugh. “You make it sound like a measurement.”
 Kirk folded the note and put it in his pocket. He did not tell Nico what the handwriting had made him remember. Not yet. Their secret had gone deeper, but the depth had not given either man ownership of the other. It had given them a limit they had chosen together.
 
 The brass key remained below.
+
+
+## The Key's First Turn
+
+Kirk returned to the stairwell three nights later. He did not send for Nico. He stood at the top of the steps for a while, listening to the house settle around him, then went down alone. The first door opened as it always had. The room below the light was empty, but it no longer felt as though it belonged to him alone. Nico's presence had changed the shape of the silence without taking anything away from it.
+
+The note was still in Kirk's pocket. He had carried it through two ordinary days, taken it out once, and put it away again without learning anything new from the handwriting. The brass key remained below. He had begun to suspect that leaving it untouched was becoming another way of making a decision while pretending not to.
+
+He went down to the third depth and found the table where it had been. The key lay exactly where they had left it. Kirk picked it up. It was heavier than its size suggested, cold at first and then warm against his palm. There was no label, no ornament, no sign of what it opened.
+
+He did not turn it.
+
+Instead, he went back upstairs and called Nico. Nico answered after several rings, with the sound of traffic behind him.
+
+“I'm out,” he said. “Give me a minute.”
+
+Kirk waited. He could hear a car door close, then footsteps, then the quieter sound of a room. Nico did not ask what was wrong. He knew Kirk well enough to understand that a call could be an invitation without being an emergency.
+
+“I found the key,” Kirk said.
+
+“You went back.”
+
+“Yeah.”
+
+“Did you use it?”
+
+“No. I wanted to ask you first.”
+
+There was a pause. “You don't need my permission to open a door in your own place.”
+
+“I know. That's not why I'm asking.”
+
+Nico understood then. The key had been left between them, and Kirk did not want to turn their shared secret into a private decision merely because he was the one who could reach it.
+
+“I'll come over tomorrow,” Nico said. “If you still want to.”
+
+“I do.”
+
+They did not discuss the key further. Nico had his own evening to finish, and Kirk did not ask him to abandon it. They spoke briefly about the weather, about a repair Nico had been putting off, and about a meal they might get later in the week. The call ended without a promise to stay awake or a dramatic understanding.
+
+The following evening they met after dinner. Kirk had eaten with the others; Nico arrived after his own meal, carrying two coffees and a paper bag of small pastries from a bakery near his place. They took the hidden stair together. The key rested in Kirk's hand.
+
+At the third depth, Nico looked at the table, then at the key. “Do you want to turn it?”
+
+“I want to know what it opens. I don't know if I want what comes after.”
+
+“Those are different questions.”
+
+“I know.”
+
+Nico took one of the coffees and set it on the stone floor. “Then we can answer the first without pretending we've answered the second.”
+
+The key fit a narrow lock in the table's underside. It turned once, with a sound like a bolt withdrawing somewhere far away. Nothing opened in the walls. The floor did not move. A shallow drawer slid out from the table, and inside lay two small black envelopes, each sealed with dark wax. One bore Kirk's name. The other bore Nico's.
+
+For a long time neither man touched them.
+
+“This was made for both of us,” Kirk said.
+
+“Or for two people who came here,” Nico replied. “We don't know who made it.”
+
+Kirk picked up his envelope. The wax broke easily. Inside was a narrow strip of paper with one sentence written in his own hand: *You are allowed to want what you do not intend to take.*
+
+He read it twice. The words did not accuse him of anything. They did not tell him what to do. They named a distinction he had spent years avoiding: desire could exist without becoming a claim, and resentment could be admitted without being acted out.
+
+Nico opened his own envelope. He read it silently, then folded the paper and held it between two fingers.
+
+“Will you tell me?” Kirk asked.
+
+“Not tonight.”
+
+Kirk nodded. The answer did not feel like a door shut in his face. It felt like the same right he had been given when Nico first came down the stairs: the right to decide what could be spoken and when.
+
+“Does it frighten you?” Kirk asked.
+
+“A little.”
+
+“Mine did.”
+
+Nico put the paper back in its envelope. “Then we have something in common.”
+
+They left the drawer open for a moment, then closed it. The lock turned back without resistance. The key stayed with Kirk, but neither man treated it as his possession alone. The secret had changed. It was no longer only that Nico knew the room Kirk kept below the light. There was now a place beneath that place where each had been given a sentence by a hand that looked like his own, and neither knew whether the words had been written in the past or were waiting for them to arrive.
+
+They climbed back to the house with the coffees gone cold and the pastries untouched. At the top of the stairs, Nico asked whether Kirk wanted to walk a little before they went inside.
+
+“Yeah.”
+
+They took the long corridor past the dark windows. Neither asked to read the other's envelope. The key was no longer a question that had to be answered immediately. It had opened one small drawer, and the two men had discovered that a shared secret did not require them to surrender every private thing inside it.

@@ -975,6 +975,61 @@ He did not have to become less Beast to belong. He only had to learn the shape o
 
 &emsp;&emsp;Santa asked Tyler whether the planter had been returned to its place. Tyler said yes, then admitted Beast had noticed that the new position narrowed the path. “He is learning the place,” Santa said. “And the place is learning him,” Tyler replied. God Daddy gave a low approving hum. “A fair exchange. Neither party gets to pretend the other is scenery.” Beast looked over. “I'm standing right here.” “Precisely,” God Daddy said. “Ten points for presence.”
 
+
+&emsp;&emsp;The south field was waiting for him the next morning, though Beast suspected Tyler had chosen it because there was nowhere nearby to break anything. The path opened between two low hedges and widened into a long stretch of close grass. Beyond it stood a line of trees, a shallow ditch, and a gate that had been left open for the groundsmen. The air still held the coolness of early morning. Beast could smell wet earth and cut stems before he reached the field.
+
+&emsp;&emsp;Joseph arrived with the tape measure. Kirk brought water. Tyler carried a coil of bright cord and looked pleased with himself. “Markers,” he explained. “So nobody has to guess where you started.”
+
+&emsp;&emsp;“I know where I started,” Beast said.
+
+&emsp;&emsp;“You also know where you ended up yesterday. The planter knows too.”
+
+&emsp;&emsp;Beast gave him a look, but there was no real heat in it. He walked the length of the field first, testing the ground. His hooves pressed shallow marks into the damp turf. At the far end he turned and came back more slowly, attending to the way his weight travelled through his hips and shoulders. The field was broad enough, but the ditch narrowed one side and the gate stood at an angle. He pointed both out before anyone suggested a route.
+
+&emsp;&emsp;Joseph unrolled the tape. “Would you like a distance record?”
+
+&emsp;&emsp;“For what?”
+
+&emsp;&emsp;“For comparison, if you want to try again another day.”
+
+&emsp;&emsp;Beast considered the question. “Record the length of the field. Not me.”
+
+&emsp;&emsp;Joseph nodded and measured between the markers. He wrote the distance on a card, then showed Beast. There was no figure for stride, speed, or the reach of his body. Beast found that omission unexpectedly reassuring. He had agreed to explore what he could do, not to become a collection of results.
+
+&emsp;&emsp;Kirk stood near the starting cord. “Do you want us here?”
+
+&emsp;&emsp;“You can stay. Just don't shout instructions while I'm moving.”
+
+&emsp;&emsp;“Fair.”
+
+&emsp;&emsp;Beast backed away until he had room to turn. The first attempt was not a run so much as a series of powerful, uncertain strides. His shoulders rose too high; his tail swung wide; the ground seemed to arrive beneath him faster than his judgment could keep up. He slowed before the ditch and stopped with a rough breath.
+
+&emsp;&emsp;Tyler did not offer advice. Joseph kept his pencil still. Kirk held out the water and waited. Beast drank, then looked back along the field.
+
+&emsp;&emsp;“I was trying to move like I used to,” he said.
+
+&emsp;&emsp;“Would that work?” Kirk asked.
+
+&emsp;&emsp;“No.” Beast flexed his hands, studying the claws. “I keep expecting the rest of me to follow the same instructions.”
+
+&emsp;&emsp;“It doesn't have to,” Kirk said. “You can find different ones.”
+
+&emsp;&emsp;The second attempt began with a walk. Beast let his arms settle, kept his shoulders low, and allowed the stride to lengthen without forcing it. When he reached the middle of the field, he increased his pace. The change was immediate. His body gathered itself into motion; grass flattened beneath his feet, and the air moved through his mane. He crossed the remaining distance in a controlled rush, then turned in a broad arc well clear of the ditch. He stopped on his own terms.
+
+&emsp;&emsp;For a moment nobody spoke. Beast was breathing hard. His chest rose beneath the heavy mane, and his expression had changed from concentration to something almost startled. He looked down at the ground he had covered, then back at the others.
+
+&emsp;&emsp;“Again?” Tyler asked.
+
+&emsp;&emsp;“Not yet.” Beast walked to the water. “I want to remember that one before I try to improve it.”
+
+&emsp;&emsp;Joseph put the pencil away. “Then that's the record.”
+
+&emsp;&emsp;“No,” Beast said, taking the cup. “That's the morning.”
+
+&emsp;&emsp;Kirk smiled at the correction. They stayed in the field a little longer, talking about the gate and whether the south path could be widened without disturbing the hedge. Beast listened, then offered to help move the loose stones near the entrance. Tyler said they could use another pair of hands, provided those hands did not try to lift the whole boundary at once.
+
+&emsp;&emsp;On the walk back, Beast chose the route through the open gate rather than the narrow archway. Nobody treated the choice as a retreat. He had learned something about his body, but he had also learned that the grounds could be approached in more than one way. The field would still be there tomorrow. So would the arch, the planter, and the men who had agreed to work alongside him without turning every new ability into a test.
+
 ## Chapter VI — The Men They Couldn't Stop Talking About
 
 &emsp;&emsp;Beast's first morning at the Cave began with a practical question. He stood in the eastern room, looking at the notice board and the men gathered around it, and asked whether anybody knew what work was available. He did not mean a task to keep his hands occupied. He meant work that mattered, work with a result, a wage, a reputation attached to it. He had spent enough of his existence being discussed as an idea. He wanted to make something, earn something, and be judged by what he could do.

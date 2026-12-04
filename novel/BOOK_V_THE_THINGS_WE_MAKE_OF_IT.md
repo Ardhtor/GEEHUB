@@ -6990,3 +6990,94 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 &emsp;&emsp;“If we want to,” Kirk agreed.
 
 &emsp;&emsp;They walked out together, carrying their tents and the smell of smoke in their clothes. Behind them, the clearing went quiet. The trees kept their rings. The spring kept running. Nothing in the woods had demanded that they stay, and that was why the invitation felt worth accepting.
+
+
+## Chapter XLVII — The Shape of a Good Morning
+
+&emsp;&emsp;They did not leave the clearing after breakfast. Chad had found a flat stretch of ground between the tents and the first line of trees, and he declared it a natural stage. Michael said it was a patch of dirt. Chad said that was how stages began. The men had packed most of the cooking equipment, but the tents were still up and the spring was still running. The amber bands in the trees were quiet. The stone held its warmth.
+
+&emsp;&emsp;Nico stood in the middle of the clearing in a sleeveless shirt, his baseball cap turned backwards. The extra growth from the night before had settled into his frame. His chest looked heavier, his shoulders rounder, and his arms filled the armholes more completely. He rolled his shoulders once, then brought his hands together in front of him and flexed. The movement travelled through him in a slow, controlled sequence: chest tightening, arms swelling against the fabric, back widening as he opened into a broad double-biceps pose. He held it without strain, beard lifted, expression quietly pleased.
+
+&emsp;&emsp;Kirk watched from a fallen log. “You look like you know exactly what you're doing.”
+
+&emsp;&emsp;“I know what this pose is supposed to look like.”
+
+&emsp;&emsp;“That's not the same thing.”
+
+&emsp;&emsp;Nico laughed and turned slightly, showing the breadth of his chest and the thickness of his shoulders from the side. Kirk stood and came closer. He asked with a glance; Nico nodded. Kirk put his hands against Nico's pecs, feeling the muscles tighten beneath his palms as Nico repeated the pose. The response was immediate but not theatrical: Nico's chest firmed, his breath deepened, and his smile broke through the concentration.
+
+&emsp;&emsp;“You keep doing that,” Nico said, “and I'll forget what Chad is talking about.”
+
+&emsp;&emsp;“That may be the point.”
+
+&emsp;&emsp;“I heard that,” Chad called.
+
+&emsp;&emsp;Chad had already taken his place beside the stone. He flexed one arm, then the other, then attempted a full front pose while turning his head to check whether everyone was watching. Michael told him that turning his head ruined the line. Chad tried again, this time so intensely that he forgot to breathe. Gabe laughed and handed him his water bottle.
+
+&emsp;&emsp;“You can be impressive and hydrated,” Gabe said.
+
+&emsp;&emsp;“I am both.”
+
+&emsp;&emsp;“At the moment you're mostly red.”
+
+&emsp;&emsp;Michael took the space next. He was shorter than the others but built with a dense, compact muscularity that made every pose look deliberate. He raised his arms into a front double-biceps, then turned to show his back. The muscles across his shoulders and upper back moved cleanly under the skin. Chad stopped joking long enough to give him a proper nod.
+
+&emsp;&emsp;“That's a good shape,” Nico said.
+
+&emsp;&emsp;“It took years,” Michael answered. “The woods can add to it. They don't get credit for the years.”
+
+&emsp;&emsp;Dusty stayed seated with the notebook open on his knee. He had no interest in posing, but he watched the stone when the men moved near it. The amber light returned in narrow bands whenever someone stood on the warm surface. It brightened in time with a deliberate flex, then dimmed when the pose relaxed. The clearing seemed to respond to attention and muscular effort, but not to vanity alone. Chad's exaggerated attempts produced little. Michael's controlled contractions made the bands glow steadily.
+
+&emsp;&emsp;“It's responding to control,” Dusty said. “Not just size.”
+
+&emsp;&emsp;Chad lowered his arms. “I have control.”
+
+&emsp;&emsp;“You have volume.”
+
+&emsp;&emsp;Nico stepped onto the stone. “Let's test it properly. One pose, one pulse. No chasing it.”
+
+&emsp;&emsp;He chose a front lat spread. He set his feet, drew his shoulders down, and opened his frame until his back seemed to occupy the clearing. The amber light gathered around the stone and moved outward in a slow ring. His chest thickened another small increment; his shoulders broadened, and his shirt pulled taut across his upper body. He released the pose immediately. The light faded. He stood still, checking how the change felt.
+
+&emsp;&emsp;“Good?” Kirk asked.
+
+&emsp;&emsp;“Good. That's enough.”
+
+&emsp;&emsp;Kirk approached and ran a hand across Nico's upper chest, then rested his palm there. Nico leaned into the touch. The growth had made him larger, but it had not made him less recognisable: the same beard, the same cap, the same dry amusement in his eyes. Kirk felt the firmness beneath his hand and smiled.
+
+&emsp;&emsp;“You're getting difficult to fit into ordinary doorways.”
+
+&emsp;&emsp;“I'll turn sideways.”
+
+&emsp;&emsp;“A practical solution.”
+
+&emsp;&emsp;Chad wanted to try the lat spread. He got the stance wrong twice, then found it on the third attempt. His shoulders expanded, his back widened, and the light answered with a quick amber pulse. The increase was smaller than Nico's, but Chad seemed delighted by it. He turned to Michael and asked whether the pose had looked good.
+
+&emsp;&emsp;“It looked better when you stopped asking.”
+
+&emsp;&emsp;“That's constructive criticism.”
+
+&emsp;&emsp;“It's the only kind I have.”
+
+&emsp;&emsp;Gabe tried a different approach. He stood on the stone, lifted his arms, and flexed without trying to make the pose bigger than it was. The light barely changed. He looked down, shrugged, and stepped away.
+
+&emsp;&emsp;“Nothing?”
+
+&emsp;&emsp;“Maybe it isn't for me,” he said. “I like watching you idiots.”
+
+&emsp;&emsp;No one argued. He sat beside Dusty and began keeping a scorecard of Chad's increasingly elaborate pose names. The list included “The Timber Wolf,” “The Orchard Gate,” and “The Extremely Broad Situation.” Michael vetoed all three. Nico suggested “Standing Normally,” which became the official name by unanimous vote.
+
+&emsp;&emsp;The game continued until the sun climbed above the tree line. They took turns posing, flexing, relaxing, and comparing the changes. No one was required to participate, and nobody was allowed to touch the stone while another man was using it. The rule made the whole thing more enjoyable. It gave each person room to concentrate, and it meant the others had to watch rather than interfere. Kirk did not take a turn. He preferred to stand beside Nico, occasionally touching his chest or shoulder when Nico finished a pose, and watching the others discover what their own bodies could do.
+
+&emsp;&emsp;At one point Nico stepped off the stone and asked Kirk to show him where the new growth was most obvious. Kirk traced the line from his shoulder across his upper chest, then set both hands against his pecs. Nico flexed gently under them, a small controlled contraction that made Kirk laugh.
+
+&emsp;&emsp;“You're showing off.”
+
+&emsp;&emsp;“A little.”
+
+&emsp;&emsp;“Good.”
+
+&emsp;&emsp;Nico bent his head and brushed his beard along Kirk's cheek. Kirk turned into him, breathing in the familiar scent, then pressed his forehead briefly against Nico's chest. There was no audience in the moment, even though the others were only a few yards away. The affection belonged to them. When they separated, Nico returned to the group and helped Michael fold the groundsheet.
+
+&emsp;&emsp;By noon the clearing had gone quiet again. The men had grown by different amounts, but none had been pushed beyond what he had chosen. The stone was warm, not hot. The trees kept their amber bands to themselves. Chad tried one final pose for the road and nearly stepped into the spring. Gabe caught his elbow. Michael told him to look where he was going. Dusty wrote down the time and the conditions, then closed his notebook without making a claim about what they had discovered.
+
+&emsp;&emsp;They packed the tents and checked the site together. Nico carried the heavier bags, though Michael made him take the awkward one rather than all of them. Kirk walked beside him, brushing his fingers once against Nico's hand. The clearing had given them a new kind of play: a way to test strength, admire one another, and grow without turning any of those things into an obligation. They left with sore smiles, fuller shirts, and no agreement about what the place would offer next time.

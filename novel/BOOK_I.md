@@ -59,6 +59,8 @@ This list is a location register, not a declaration that every file belongs to B
 5. Recalculate the Book I word count only after a canonical chapter sequence exists. A prior repository-level estimate is not the word count of a consolidated file.
 6. Update the table of contents, chapter index, continuation register, and three-book map together when a chapter is accepted.
 
+- [Book I Source Reconciliation Ledger](BOOK_I_RECONCILIATION_LEDGER.md) — first chapter-by-chapter overlap audit across the rewritten opening, continuations, continuity supplement, and final movement; no alternate text has been promoted.
+
 ## Related maps
 
 - [The Three Books Moving at Once](THREE_BOOKS_IN_MOTION.md)
@@ -66,4 +68,4 @@ This list is a location register, not a declaration that every file belongs to B
 - [Narrative Continuity Audit](../docs/NARRATIVE_CONTINUITY_AUDIT.md)
 - [Book I continuation register](CONTINUATION_REGISTER_2026-11-20.md)
 
-**Current status:** source mapping and consolidation required. No complete Book I manuscript is claimed by this index.
+**Current status:** source mapping and consolidation required. The first overlap audit is recorded in the [reconciliation ledger](BOOK_I_RECONCILIATION_LEDGER.md); no alternate text has been promoted and no complete Book I manuscript is claimed by this index.

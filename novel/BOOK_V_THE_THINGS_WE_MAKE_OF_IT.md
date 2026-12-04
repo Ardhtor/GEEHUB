@@ -6494,3 +6494,184 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 &emsp;&emsp;Robert closed the folder. “The disposal ledger will tell us whether there is anything left to find. Until then, the bell remains unlocated.”
 
 &emsp;&emsp;Chad sighed as if the estate had personally disappointed him. Then he took another slice of apple cake. The triangle remained at the potting bench, the old store remained grass, and the handbell had moved one line farther through the records without coming any closer to anyone's hand. The expedition had not found its object. It had found a better question, which was not quite as satisfying but would do for another Saturday.
+
+
+## Chapter XLIII — The Key He Did Not Take
+
+&emsp;&emsp;Kirk did not go straight home after leaving Robert's. He drove as far as the lower orchard, parked beside the old tool shed, and sat with the engine off while the last of the daylight drained from the branches. Robert's Saturday had been good. The contractor had been made to produce a better estimate, the stone samples had been left undecided, and the afternoon had not been forced to justify itself. Kirk was glad of all of it. He was also tired in a way that had little to do with the drive.
+
+&emsp;&emsp;He had spent the day being easy to be with. That was not false; he had enjoyed Robert's company, the roast beef, the ridiculous argument about stone colours, and the music in the back room. But there was a difference between being comfortable and being available without limit. Kirk knew the difference. He was less certain that the people who loved him always remembered it.
+
+&emsp;&emsp;His phone showed two messages. One was from Ryan, a photograph of a badly assembled shelf with the caption, *Michael says this is structurally sound*. The other was from Nico: *Still awake?* Kirk typed *yes*, then put the phone down before he could add an explanation.
+
+&emsp;&emsp;Nico was in the old music room when Kirk arrived. The lamps were off. A narrow strip of light from the corridor caught the edge of a chair and the dark gloss of the piano. Nico sat on the floor with his back against the wall, one knee raised, listening to a record at a low volume. The music had a patient bass line, soft percussion, and a few warm chords that seemed to leave more space than they occupied.
+
+&emsp;&emsp;“You picked the dark room,” Kirk said.
+
+&emsp;&emsp;“You came to it.”
+
+&emsp;&emsp;“Fair.”
+
+&emsp;&emsp;Nico lowered the volume. He did not ask where Kirk had been or why he had come. Kirk took the other side of the room and sat where the window showed only the black outline of the orchard. For a while they listened. The record moved through its small changes without announcing them. Kirk felt his shoulders loosen, not because anyone had persuaded him to relax, but because the room asked nothing of him.
+
+&emsp;&emsp;“I keep thinking about the key,” Kirk said.
+
+&emsp;&emsp;Nico looked over. “The one you left below?”
+
+&emsp;&emsp;“I didn't take it.”
+
+&emsp;&emsp;“I noticed.”
+
+&emsp;&emsp;“I wanted to. That's the part I don't like.”
+
+&emsp;&emsp;Nico let the silence remain. Kirk had learned that he could trust him not to fill every pause with a theory.
+
+&emsp;&emsp;“It wasn't a real key,” Kirk said. “Not in the ordinary sense. I know that. But I remember the weight of it. I remember thinking there was a door I could open if I was willing to find out what was behind it.”
+
+&emsp;&emsp;“And you weren't willing.”
+
+&emsp;&emsp;“Not then.”
+
+&emsp;&emsp;“That isn't the same as never.”
+
+&emsp;&emsp;Kirk turned his head. “You don't think I should leave it there?”
+
+&emsp;&emsp;“I think you should decide when you're there, not because the key has started to feel like a dare.” Nico rested his forearms on his raised knee. “You made the choice to come back up. It still counts.”
+
+&emsp;&emsp;Kirk looked toward the window again. “There's something embarrassing about being relieved that you didn't make me go further.”
+
+&emsp;&emsp;“I wouldn't.”
+
+&emsp;&emsp;“You might ask.”
+
+&emsp;&emsp;“I might ask. You might say no.”
+
+&emsp;&emsp;Kirk smiled faintly. “That sounds like us.”
+
+&emsp;&emsp;Nico reached over and moved the record to the beginning of the next side. “It should.”
+
+&emsp;&emsp;They did not descend that night. They did not close their eyes and reconstruct the stairs, or test whether the three doors had changed, or try to make the key mean something more definite than it did. Kirk had spent enough time turning his private life into a puzzle that other people might solve. He did not want to do it to himself. He wanted the room, the music, and the company of a man who knew when not to insist.
+
+&emsp;&emsp;After a while Nico asked, “Do you want me to stay?”
+
+&emsp;&emsp;“Yes. But not because I'm going down there.”
+
+&emsp;&emsp;“All right.”
+
+&emsp;&emsp;“Just stay.”
+
+&emsp;&emsp;Nico moved to the chair beside him. Their shoulders touched. Neither made a ceremony of it. The record ended, and the silence that followed was not an empty space waiting for someone to speak. It was part of what they had come for.
+
+&emsp;&emsp;A knock sounded at the door. Kirk glanced toward it, already irritated by the sudden return of the lit world.
+
+&emsp;&emsp;“It's open,” Nico called.
+
+&emsp;&emsp;Joey leaned into the room. He had a glass of water in one hand and a folded note in the other. “I was told you two were hiding in here.”
+
+&emsp;&emsp;“We aren't hiding,” Kirk said.
+
+&emsp;&emsp;Joey looked around the dark room. “No. Obviously.”
+
+&emsp;&emsp;“Who told you?”
+
+&emsp;&emsp;“Chad. He said the music room had become suspiciously quiet and asked whether I thought there was a secret meeting. I told him every meeting involving him becomes less secret the moment he hears about it.”
+
+&emsp;&emsp;Kirk laughed. Joey came in and set the folded note on the piano. It was a short list of names and a time for the following morning: Chad had apparently organised another expedition, this one to inspect the old orchard boundary after Robert's comment about the handbell. Dusty had added a note in a different hand: *Inspection only. No treasure maps.*
+
+&emsp;&emsp;“He wants us there at nine,” Joey said. “Michael is bringing a measuring wheel. Ryan says he is bringing snacks. Dusty says neither of those facts constitutes a plan.”
+
+&emsp;&emsp;“It sounds like a plan to me,” Kirk said.
+
+&emsp;&emsp;“That's because you aren't the one trying to stop Chad from naming the measuring wheel.”
+
+&emsp;&emsp;Nico reached for the note. “What has he named it?”
+
+&emsp;&emsp;“The Boundary Beast.”
+
+&emsp;&emsp;Kirk covered his face with one hand. “Of course he has.”
+
+&emsp;&emsp;Joey smiled, then looked at Kirk more carefully. “You all right?”
+
+&emsp;&emsp;Kirk could have given him the answer that usually made a conversation easy. He could have said yes, because nothing was wrong in a way that could be listed. He could have made a joke about the Boundary Beast and let the moment pass. Instead he looked at the dark window and said, “I'm tired of being the bright one tonight.”
+
+&emsp;&emsp;Joey did not ask what had happened. He did not turn the sentence into a confession or assume it was about him. “Then don't be,” he said.
+
+&emsp;&emsp;“That's all?”
+
+&emsp;&emsp;“Would you prefer a lecture?”
+
+&emsp;&emsp;“No.”
+
+&emsp;&emsp;“Then that's all.” Joey picked up his glass. “You can come tomorrow and be as bright or as miserable as the Boundary Beast requires. Tonight you can sit in the dark.”
+
+&emsp;&emsp;Kirk looked at him. There was something familiar in Joey's ease with darkness, but it was not the same thing as Nico's knowledge. Joey could meet the mood without being given the secret beneath it. Kirk was grateful for that distinction. He did not owe every person he loved the same door.
+
+&emsp;&emsp;“Will you sit with us?” Kirk asked.
+
+&emsp;&emsp;Joey glanced at Nico. “If I'm not interrupting.”
+
+&emsp;&emsp;“You're not,” Nico said.
+
+&emsp;&emsp;Joey took the floor beside the piano. The three men listened to the record again, this time from the beginning. Nobody asked Kirk to explain the sentence he had spoken. Nobody pretended it meant nothing. It was enough that he had said it and that the others had let him keep it.
+
+&emsp;&emsp;The following morning, Chad arrived at the orchard with a clipboard, two pencils, and a paper bag of breakfast sandwiches. He had written *BOUNDARY BEAST FIELD TEAM* across the top of the sheet in block capitals. Dusty read it, crossed out *field team*, and wrote *site walk*. Chad watched him do it with an expression of personal betrayal.
+
+&emsp;&emsp;“You can't just remove the adventure,” Chad said.
+
+&emsp;&emsp;“I can remove a heading,” Dusty replied. “The adventure is apparently still here.”
+
+&emsp;&emsp;Michael checked the measuring wheel and the condition of its handle. Ryan distributed sandwiches: egg and cheddar on toasted rolls, with bacon for the men who wanted it and sliced tomato kept in a separate container so the bread would not go wet. Kirk took one with egg, cheddar, and hot sauce. Nico accepted coffee and half a sandwich. Joey arrived last, carrying a small paper bag of oranges.
+
+&emsp;&emsp;They walked the boundary at an ordinary pace. Michael measured the visible run between two old posts but made no claim about the buried line. Dusty compared the measurements with the estate plan and marked the discrepancy for a proper survey. Chad found a shallow depression and announced that it might be the entrance to a tunnel. Ryan asked whether the tunnel had a booking system. Robert, who had come out to see what the noise was, said the depression was probably where a tree had been removed years earlier. He would ask the groundsman.
+
+&emsp;&emsp;“So no tunnel?” Chad asked.
+
+&emsp;&emsp;“Not on the evidence,” Dusty said.
+
+&emsp;&emsp;“Yet.”
+
+&emsp;&emsp;“Not on the evidence yet.”
+
+&emsp;&emsp;The walk produced three measurements, one photograph of a damaged post, and a request for the old boundary survey. It also produced a dispute about whether Chad's clipboard counted as equipment. Michael said it did if Chad stopped waving it near people's faces. Ryan said the clipboard had become the most dangerous object on the estate. Joey suggested it be kept in a locked cabinet until the next inspection.
+
+&emsp;&emsp;Kirk found himself laughing more than he expected. He did not have to organise the men, interpret their jokes, or make the morning meaningful. Nico walked beside him for part of the route. Joey walked on his other side later, talking about a song he wanted to find. Neither man asked about the room below the light. Neither needed to know what Kirk had said there the night before.
+
+&emsp;&emsp;At lunch they gathered in the kitchen. There were hot sandwiches made from the remaining roast beef, melted cheddar, mustard, and pickled onions, with a bowl of crisp potatoes and a green salad dressed sharply with lemon. Chad insisted that the Boundary Beast had earned a proper meal. Dusty said the measuring wheel had done most of the work. Michael told them both to stop talking and pass the potatoes.
+
+&emsp;&emsp;Kirk sat between Nico and Joey, listening to the table move from the orchard boundary to Ryan's shelf, from the shelf to a proposed trip into town, and from there to whether Robert's old handbell might still be in the estate stores. He felt the familiar pull to make sure everyone had been heard. He let it pass once. Then again. The conversation continued without collapsing.
+
+&emsp;&emsp;When the plates were cleared, Nico caught his eye. It was a small question, not a summons: *Are you coming?* Kirk nodded. They went outside together, leaving the others to argue over the clipboard.
+
+&emsp;&emsp;“You didn't tell him,” Nico said.
+
+&emsp;&emsp;“Joey?”
+
+&emsp;&emsp;“About the room.”
+
+&emsp;&emsp;“No.”
+
+&emsp;&emsp;“You told him something true.”
+
+&emsp;&emsp;Kirk looked across the lawn. “I think I needed to know I could do that without opening the whole thing.”
+
+&emsp;&emsp;“You can.”
+
+&emsp;&emsp;“And I needed to know you wouldn't think it made our secret less important.”
+
+&emsp;&emsp;Nico considered him. “It doesn't make it less important. It means it isn't the only place you can be honest.”
+
+&emsp;&emsp;Kirk let that answer stand. Somewhere below the architecture of his private mind, the brass key remained on the low table. He had not taken it, and he had not forgotten it. The door was still there. So was the choice.
+
+&emsp;&emsp;“I don't want to go down today,” Kirk said.
+
+&emsp;&emsp;“Then we won't.”
+
+&emsp;&emsp;“I might want to another time.”
+
+&emsp;&emsp;“Then we'll decide another time.”
+
+&emsp;&emsp;They walked back toward the house. Behind them, Chad had resumed his argument with Dusty about the proper name for a measuring wheel. The Boundary Beast, apparently, had not been retired. Kirk could hear Joey laughing from the kitchen and Michael telling Ryan not to put the clipboard on the food.
+
+&emsp;&emsp;The secret remained theirs. It had not become smaller because Kirk had allowed someone else to see an ordinary part of his tiredness. Nico was still the only person who knew the room, the stair, the three depths, and the key. But he was no longer being asked to be the only place where Kirk could put down the weight of being good.
+
+&emsp;&emsp;That was not the end of the descent. It was a reason to leave the door closed for now.

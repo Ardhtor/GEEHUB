@@ -428,3 +428,8 @@ The Ian–Gabe–Kirk relationship branch gains a new scene in `lore/IAN_GABE_KI
 ## Gabe — “Kirk Goes Looking” — 4 December 2026
 
 A companion scene in `lore/IAN_GABE_KIRK_TRIANGLE.md` makes Kirk's initiative explicit. On an ordinary afternoon, Kirk notices Gabe is elsewhere and chooses to look for him without being prompted by Ian, without a crisis, and without treating Gabe's absence as a problem to solve. He finds Gabe sorting Canvas equipment in the workroom and tells him plainly: “I wanted to find you.” They share a practical task and decide to get food together. Gabe recognises that he is not accustomed to being sought out when nothing is wrong. Kirk's desire is independent and ongoing: he wants ordinary company with Gabe, not merely to respond when Gabe withdraws. Gabe remains free to want solitude on another occasion; Kirk's affection does not create an obligation.
+
+
+## Kirk and Nico Parra — Shared Affinity for Darkness — 4 December 2026
+
+New lore record `lore/KIRK_AND_NICO_DARKNESS.md` establishes that Kirk and Nico Parra both like darkness. This adds dimension to, rather than overwrites, Kirk's established association with light. Kirk can value clarity, warmth, visibility, and recognition while also enjoying darkness as quiet, privacy, and freedom from performance. The record preserves Joey's distinct darkness motif and avoids treating light/darkness as moral opposites. Nico's preference is recorded without inventing further personality traits; its relational meaning is left to emerge through future scenes.

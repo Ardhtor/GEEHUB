@@ -443,3 +443,8 @@ Expanded `lore/KIRK_AND_NICO_DARKNESS.md` with a consequential shared secret: Ni
 ## Kirk and Nico Parra — “The Third Descent — Triple Deep” — 4 December 2026
 
 Extended `lore/KIRK_AND_NICO_DARKNESS.md` beyond the first hidden room. The second depth contains three doors representing the burdens Kirk carries, the expectations attached to his public self, and an unopened third threshold. Beyond them lies a third, unbounded depth with a note in Kirk's handwriting and a brass key neither man takes. The note warns against making someone who comes down carry you back. Kirk and Nico choose to return without forcing the final lock. The secret is now triple-deep, but the descent is not a contest or a demand for total disclosure; their shared trust includes the ability to stop. The key remains below as an unresolved future consequence.
+
+
+## Book V — Chapter XLII, “Saturday Was Already Underway” — 4 December 2026
+
+Robert's Saturday proceeds independently before Kirk arrives: he challenges a duplicate contractor mobilisation charge, separates paving from an unverified drainage allowance, and refuses to approve work without the missing survey drawing. Kirk arrives after Robert has completed the morning inspection. They share lunch, compare terrace stone samples without turning Kirk's preference into an approval, revisit Chad's iron sound triangle, and spend a quiet afternoon together. Their affection is mutual and unhurried; neither suspends his own life around the other. Robert receives a revised estimate but leaves its review for Monday. The chapter advances the book's detachment principle through ordinary parallel activity, practical competence, and freely chosen company.

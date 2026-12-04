@@ -1,5 +1,5 @@
 {
-  "pulse": 430,
+  "pulse": 431,
   "events": [
     {
       "pulse": 1,
@@ -8477,6 +8477,28 @@
       "occurred_at": "2026-12-03T16:02:16.425243+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000431",
+      "pulse": 431,
+      "time": "2026-12-04T08:25:38.671395+00:00",
+      "actor": "LUKE",
+      "world": "CEDAR HOUSE",
+      "region_id": "cedar-house",
+      "previous_region_id": "cedar-house",
+      "phase": "ATMOSPHERE",
+      "source": "worlds/cedar-house/README.md",
+      "desire_state": "attention",
+      "action": "SETH: The cedar porch holds the last warm light. A kettle sounds in the kitchen, a blanket rests over the deep armchair, and the front door remains open to the garden path.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "narrative_rule": "approach extends geography",
+      "relation": null,
+      "next_region": null,
+      "pressure": 0.96,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-04T08:25:38.671395+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -8527,7 +8549,7 @@
     "northgate-library": 360,
     "athletic-commons": 336.5
   },
-  "pressure": 0.94,
+  "pressure": 0.96,
   "memory": 1,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 11,
@@ -8542,7 +8564,7 @@
     "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md": 11,
     "index.html": 11,
     "worlds/common-table/README.md": 34,
-    "worlds/cedar-house/README.md": 25,
+    "worlds/cedar-house/README.md": 26,
     "worlds/cat-gardens/README.md": 30,
     "worlds/founders-dormitory/README.md": 24,
     "worlds/northgate-university/README.md": 27,
@@ -8553,9 +8575,9 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 0,
+  "phase": 1,
   "active_region": "cedar-house",
-  "current_phase": "LONG_PLAY_CROSSING",
+  "current_phase": "ATMOSPHERE",
   "current_desire_state": "attention",
   "current_question": "What does this place do while nobody intervenes?",
   "current_narrative_rule": "approach extends geography",

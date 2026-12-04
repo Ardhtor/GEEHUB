@@ -831,3 +831,11 @@ SETH: The corridor smells faintly of cedar and warm electronics. A mug has left 
 NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
 
 Source retained: novel/REWRITTEN_OPENING.md. Pressure 0.90; memory 1.00.
+
+## CEDAR HOUSE / pulse 431 / ATMOSPHERE
+
+SETH: The cedar porch holds the last warm light. A kettle sounds in the kitchen, a blanket rests over the deep armchair, and the front door remains open to the garden path.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Source retained: worlds/cedar-house/README.md. Pressure 0.96; memory 1.00.

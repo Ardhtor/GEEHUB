@@ -466,3 +466,8 @@ Continued lore/IAN_GABE_KIRK_TRIANGLE.md. Gabe independently seeks Kirk out whil
 ## Kirk and Nico Parra — “The Key’s First Turn” — 4 December 2026
 
 Continued lore/KIRK_AND_NICO_DARKNESS.md. Kirk returns to the triple-deep place alone, finds the brass key, and chooses not to use it until Nico can join him. Together they open a small drawer beneath the table and find two sealed envelopes, one bearing each man's name. Kirk's note reads: “You are allowed to want what you do not intend to take.” Nico declines to reveal his own note yet, and Kirk respects the boundary. The shared secret becomes reciprocal without requiring total disclosure: each has a private sentence, and both choose to keep the envelopes. The origin of the notes remains unresolved; the key stays with Kirk but is understood as part of their shared discovery.
+
+
+## Nico Parra — Physical Description and Intimate Response — 4 December 2026
+
+Added to `lore/KIRK_AND_NICO_DARKNESS.md` from the user's explicit character direction: Nico is 6'5", approximately 270 pounds and growing, bearded, usually baseball-capped, and massively muscular, with especially developed pecs. Kirk's touch on Nico's chest is welcome and produces a visible, involuntary softening and physical response. The new scene, “The Cap on the Hall Table,” establishes that Nico enjoys this intimacy while retaining agency over his body and continued growth. His size is a stable part of his presence, not a replacement for his personality or independent life.

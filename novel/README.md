@@ -188,4 +188,4 @@ The Kirk Expedition is an independent, unnumbered narrative. It follows the chan
 
 ## Book V — The Things We Make of It
 
-- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter XXXVIII, “The Things That Hold.” The recent chapters carry the western route and the Pine Bend Hollow trip into the shipping crew's first operational schedule and review. The crew retains stop-work authority and control of daily movement order; repairs and capacity corrections remain open. Micah's chosen service to Kirk remains distinct from paid professional labour.
+- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter XXXIX, “The Man at the Counter.” The shipping crew's schedule remains a trial with repairs and capacity corrections open; Robert's private evening with Kirk develops independently of his estate responsibilities, and neither man gives up his own plans.

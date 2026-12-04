@@ -344,7 +344,8 @@ export async function composeGrowthFrameSequenceFiles({
   segmentationSidecarPath,
   scenePlateDirectory,
   outputDirectory,
-  dropboxRoot
+  dropboxRoot,
+  composeFrame = composeGrowthFrameFiles
 } = {}) {
   const [batchFile, indexFile, segmentationFile] = await Promise.all([
     readRegularFile(batchReceiptPath, "Batch sequence receipt", MAX_JSON_BYTES),
@@ -409,7 +410,7 @@ export async function composeGrowthFrameSequenceFiles({
       await assertOutputDirectory(targetDirectory, directoryIdentity);
       const frameName = "frame-" + String(item.indexed.frame).padStart(9, "0") + ".png";
       const frameOutputPath = path.join(targetDirectory, frameName);
-      const result = await composeGrowthFrameFiles({
+      const result = await composeFrame({
         sourcePath: path.join(sourceDirectory, item.indexed.file),
         bodyMaskPath: resolveDropboxUri(item.segmented.bodyMask.uri, root),
         protectedFaceMaskPath: resolveDropboxUri(item.segmented.faceMask.uri, root),

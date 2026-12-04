@@ -183,7 +183,7 @@ The Kirk Expedition is an independent, unnumbered narrative. It follows the chan
 
 ## Book IV — The Office
 
-- [Book IV — Knowing What to Do in the Situation](./BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md) — Chapter XLVII, “The Copy That Stayed in the Drawer,” continues Joseph's independent search for the town's building history and prevents an obsolete stair drawing from becoming false authority; the maintenance team retains responsibility for current inspection.
+- [Book IV — Knowing What to Do in the Situation](./BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md) — Chapter XLVIII, “The Trial That Stayed Small,” keeps the Office's after-hours request bounded: door and alarm tests fail, no key or extended access is approved, and a two-week staffed document-handoff trial proceeds within existing shifts. Joseph's historical stair reference remains a lead, not a current building assessment.
 
 
 ## Book V — The Things We Make of It

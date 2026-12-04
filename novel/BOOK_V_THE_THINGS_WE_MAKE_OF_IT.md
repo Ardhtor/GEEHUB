@@ -7081,3 +7081,117 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 &emsp;&emsp;By noon the clearing had gone quiet again. The men had grown by different amounts, but none had been pushed beyond what he had chosen. The stone was warm, not hot. The trees kept their amber bands to themselves. Chad tried one final pose for the road and nearly stepped into the spring. Gabe caught his elbow. Michael told him to look where he was going. Dusty wrote down the time and the conditions, then closed his notebook without making a claim about what they had discovered.
 
 &emsp;&emsp;They packed the tents and checked the site together. Nico carried the heavier bags, though Michael made him take the awkward one rather than all of them. Kirk walked beside him, brushing his fingers once against Nico's hand. The clearing had given them a new kind of play: a way to test strength, admire one another, and grow without turning any of those things into an obligation. They left with sore smiles, fuller shirts, and no agreement about what the place would offer next time.
+
+## Chapter XLVII — The Measure of What Stayed
+
+&emsp;&emsp;Dusty was the first to suggest returning to the clearing, and he did it in the least romantic way possible: by asking whether anyone had recorded the dimensions of the flat stone. He had the photograph from the first trip, Chad's rough sketch of the campsite, and Nico's account of the pressure that had moved through his hands. What he did not have was a baseline. If they intended to learn anything about the place, he said, they should begin by distinguishing what they had actually observed from what they merely remembered.
+
+&emsp;&emsp;Chad took this as an invitation to bring the Boundary Beast out of retirement. He had replaced its wobbly wheel and added a little brass pointer that he claimed made it a precision instrument. Michael looked at the pointer, turned it once with a finger, and told him it was a bent coat hanger. Chad said precision was a state of mind. Gabe arrived carrying a notebook and a thermos. Kirk brought sandwiches from the kitchen, and Nico came with the same dark cap he had worn on the first trip. He and Kirk exchanged a brief look at the door. The key was still in the wooden bowl at home. Neither had suggested bringing it.
+
+&emsp;&emsp;They had permission to revisit the established clearing and make a simple survey, provided they stayed on the marked path and left the spring and trees undisturbed. Robert had arranged that much after Dusty explained the first visit. No one was to cut bark, drive stakes, or take samples. Michael packed a tape measure, a folding rule, and a small first-aid kit. Dusty carried the map and a pencil. Chad carried the Boundary Beast. Gabe carried the food. Kirk carried the extra water, which Chad said made him the expedition's quartermaster.
+
+&emsp;&emsp;The walk in was easier the second time. They knew where the path narrowed and where the ground dipped beneath the ferns. The clearing looked ordinary at first, with the old trees standing around the spring and the flat stone half in shadow. Then the amber bands appeared, faintly, along the trunks. They were not lit as brightly as they had been on the first evening. The morning was overcast, and the glow seemed to be waiting for something rather than trying to attract attention.
+
+&emsp;&emsp;Dusty set the first reference point beside the path. Michael checked the tape against the folding rule, then checked it again because Chad had started reading the numbers aloud in the wrong direction. Gabe recorded the tree positions from the sketch, adding a note wherever the old map disagreed with what they could see. Kirk stayed near the spring with Nico. He had the distinct impression that the place felt different when he was not asking it to do anything.
+
+&emsp;&emsp;“You want to try the stone again?” Kirk asked.
+
+&emsp;&emsp;“Not yet,” Nico said. “I want to see whether it answers the same way when we're not here for the effect.”
+
+&emsp;&emsp;“And if it doesn't?”
+
+&emsp;&emsp;“Then we learn that, too.”
+
+&emsp;&emsp;They began with the trees. The bands were broad, but not evenly spaced. Some ran almost level around the trunks; others rose gradually, following the shape of the wood. Dusty noticed that the lines did not continue behind the trees in the way a carved mark would. They appeared in the bark itself, but there was no wound, no exposed cut, no sign that anyone had made them. Chad put a hand near one of the bands and stopped before touching it.
+
+&emsp;&emsp;“I can tell you want to poke it,” Michael said.
+
+&emsp;&emsp;“I can want something and not do it.”
+
+&emsp;&emsp;“That's growth,” Gabe said, writing it down.
+
+&emsp;&emsp;Chad looked pleased. “Put that on the official report.”
+
+&emsp;&emsp;The measurements took most of the morning. They found no obvious pattern that could be explained by the trees' position or the slope of the ground. The amber bands brightened when someone approached the stone, but they did not all brighten together. A line near the spring would become visible first, then a second farther around the ring. When everyone stepped back, the light softened. It did not go out completely.
+
+&emsp;&emsp;Gabe noticed the sequence. He stood beside Dusty and watched the trunks rather than the stone. “It isn't following whoever moves,” he said. “It's following the order we came in.”
+
+&emsp;&emsp;Dusty checked his notes. “That would mean the place is retaining some kind of sequence.”
+
+&emsp;&emsp;“Or we're seeing a pattern because we expect one,” Kirk said.
+
+&emsp;&emsp;“Also possible,” Dusty replied. “That's why we write down what happened and not what we think it means.”
+
+&emsp;&emsp;Nico listened without speaking. He had come to the clearing because he wanted to understand the sensation he had felt on the first visit, but the careful work suited him. No one was asking him to be the expert simply because the place had answered him first. He could be part of the group without having to interpret every movement of the light.
+
+&emsp;&emsp;At noon they ate on the flat stretch beside the path. The sandwiches were thick with sliced brisket, sharp mustard, pickled red onion, and a little cabbage slaw. Gabe had packed kettle chips and peaches. Chad produced a container of peach cobbler from beneath the spare blanket and insisted it had survived the walk perfectly. The crust had softened at the edges, but the filling was still good. Michael took a second helping and said nothing about the container. Chad accepted the silence as praise.
+
+&emsp;&emsp;Kirk sat with one leg stretched out, his shoulder resting against Nico's arm. Nico's hand settled on his upper back. It was an ordinary contact, warm and familiar, and Kirk leaned into it while Gabe described the strange way the tree positions had resisted his first attempt to fit them onto the map. He liked being close to Nico without having to turn every quiet moment into a private discussion. Nico seemed content with that, too.
+
+&emsp;&emsp;After lunch, Dusty asked everyone to stand away from the stone. He wanted one observation with no one touching it and no one approaching. They moved back to the path. For several minutes nothing changed. The spring ran over its shallow lip. A bird called from somewhere beyond the ring. Chad whispered that the Boundary Beast was getting bored, and Michael told him the instrument could learn patience.
+
+&emsp;&emsp;Then the light moved.
+
+&emsp;&emsp;It began at the tree nearest the spring and travelled around the ring, not quickly but with the steady pace of a finger tracing a line on a page. Each band brightened in turn. When the light reached the last tree, a thin amber seam appeared across the flat stone. It ran from the spring's edge toward a narrow break in the trunks on the northern side of the clearing. The seam did not extend onto the ground. It remained on the stone, a line visible only while the trees were lit.
+
+&emsp;&emsp;“That's new,” Chad said.
+
+&emsp;&emsp;“New to us,” Dusty corrected.
+
+&emsp;&emsp;Gabe had stopped writing. He looked through the gap in the trees. Beyond it, the path was difficult to distinguish from the undergrowth, but there was a pale strip of stone farther up the slope. It might have been a marker. It might have been a fallen branch catching the light.
+
+&emsp;&emsp;Nico stepped forward, then stopped at the edge of the path. The pressure he had felt before was present again, but it was not urging him toward the stone. It seemed to come from the direction of the northern gap.
+
+&emsp;&emsp;“Do you want to follow it?” Kirk asked.
+
+&emsp;&emsp;“I want to know where it goes,” Nico said. “I don't want to go there without knowing what we're agreeing to.”
+
+&emsp;&emsp;“Then we don't go today,” Dusty said. “We mark what we saw, check the map, and ask whether that path is part of the permitted area.”
+
+&emsp;&emsp;Chad looked toward the pale strip. “I am prepared to be patient for at least another hour.”
+
+&emsp;&emsp;“You'll manage,” Michael said.
+
+&emsp;&emsp;They photographed the stone from the path and recorded the sequence of light as accurately as they could. The amber seam faded when the sun shifted behind a bank of cloud. No one touched the stone to see whether they could bring it back. Kirk found that restraint easier than he expected. The place had shown them something. They did not have to make it show them more.
+
+&emsp;&emsp;On the walk out, Gabe fell into step beside Kirk. “You were quiet when the line appeared.”
+
+&emsp;&emsp;“I was thinking about the key.”
+
+&emsp;&emsp;“The one at home?”
+
+&emsp;&emsp;Kirk nodded. “I wondered whether every place that offers a door expects you to open it.”
+
+&emsp;&emsp;Gabe considered that. “Maybe some places are just showing you where a door is.”
+
+&emsp;&emsp;“That's a useful distinction.”
+
+&emsp;&emsp;“I have those occasionally.”
+
+&emsp;&emsp;Kirk laughed. Gabe did not ask what the key opened or why it mattered. He had offered a thought, not a demand for the story behind it. Kirk appreciated the difference.
+
+&emsp;&emsp;Back at the house, Dusty laid out the photographs and notes on the long table. Robert joined them after finishing a call and looked over the map. The northern gap appeared on an older grounds plan as a narrow service path, but its current status was unclear. It ran toward a small stone structure that had been labelled only with a reference number. Robert said he would check the property file before anyone went near it.
+
+&emsp;&emsp;Chad leaned over the plan. “So the woods have a secret passage.”
+
+&emsp;&emsp;“The map has a path,” Robert said. “We don't know whether it is open, safe, or even still there.”
+
+&emsp;&emsp;“A secret passage with paperwork.”
+
+&emsp;&emsp;“Most passages worth using have paperwork,” Dusty said.
+
+&emsp;&emsp;They left the map on the table. There would be no evening expedition and no attempt to reach the structure before Robert had checked the records. The next step was ordinary: confirm access, find the old plan, and compare it with the ground. The amber line could wait.
+
+&emsp;&emsp;Kirk went to the kitchen with Nico while the others began putting away the equipment. Nico took two glasses from the cupboard. Kirk stood close behind him, resting his hands briefly against the broad sides of his chest. Nico leaned back into the contact, then turned his head so Kirk could brush his beard with his cheek.
+
+&emsp;&emsp;“You wanted to follow it,” Kirk said.
+
+&emsp;&emsp;“I did.”
+
+&emsp;&emsp;“You didn't.”
+
+&emsp;&emsp;“Not yet.” Nico handed him a glass. “Wanting to know isn't the same as being ready to go.”
+
+&emsp;&emsp;Kirk smiled. “I know that one.”
+
+&emsp;&emsp;They carried the glasses to the table. Outside, the afternoon had begun to clear. The brass key sat in its bowl by the door, and Nico's sealed envelope remained where he had chosen to keep it. The new path in the woods was still only a line on an old plan and a seam of light remembered by six men. That was enough for one day. The place had offered another direction. They would decide whether to take it when they knew where it led.

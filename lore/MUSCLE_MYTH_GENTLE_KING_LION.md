@@ -3101,3 +3101,57 @@ At the common table, Rinaldo served chickpeas simmered with tomato, garlic, and 
 The Master folded the copy. “Then we do not lift it until we know.”
 
 Nobody argued. The rain had given them useful information about the drain and none about the hidden wedge. The old hatch had become a more precise question, but not yet an entrance. Halven added the rain readings, the cleared obstruction, and the maintenance sketch to the works ledger. The common table's meal account stayed on its own page. By evening the men had a next action, a reason for it, and no permission to mistake it for a completed inspection.
+
+## Chapter XLIX — The Weight of the Cover
+
+&emsp;&emsp;Paolo found the maintenance entry in a narrow ledger whose binding had swollen from years of damp. He had been looking for the name of the man who replaced the hatch cover, but the entry gave him something more useful: a date, the weight of the new cover, the names of two labourers, and a note that the old iron shoes had been retained. The final line was difficult to read. He carried the book to the western table and asked Rinaldo to hold the page flat while he copied it.
+
+&emsp;&emsp;“It says the cover was made heavier because the first one warped,” Paolo said. “The shoes were judged sound. There is no note about the curb beneath them.”
+
+&emsp;&emsp;Halven read the copy twice. “Then we know why the cover changed. We still do not know what carries its weight.”
+
+&emsp;&emsp;The Master arrived before the morning meal had been cleared. He had brought the previous inspection notes and the sketch from the storehouse. He placed the three records side by side, then asked Paolo to read the maintenance entry aloud. Nobody interrupted him. When he finished, the Master moved the old plan closer and compared the position of the hatch with the line of the upper drain.
+
+&emsp;&emsp;“The cover was replaced after the drain was last described,” he said. “Could the work have disturbed the curb?”
+
+&emsp;&emsp;“It could have,” Halven replied. “The record does not say. We should not turn a possibility into a finding.”
+
+&emsp;&emsp;One of the quarry men wanted to send two workers up with bars and lift the cover just enough to see beneath it. He was not careless. He had spent three weeks watching the channel and was tired of a question that seemed to move away every time they approached it. He argued that a small lift would take less time than another search through old papers.
+
+&emsp;&emsp;Halven listened, then shook his head. “If the curb is weak, the first movement may be the movement that breaks it. We do not know where the cover bears. We do not know whether the shoes are fixed into sound stone. A small lift is still a lift.”
+
+&emsp;&emsp;“And if we wait?”
+
+&emsp;&emsp;“We can lose another day. We can also keep the men out of a hole we have not proved safe.”
+
+&emsp;&emsp;The Master did not settle the disagreement by rank. He asked what inspection could be made without disturbing the cover. Halven proposed that a stonewright examine the visible curb and iron shoes from the upper side, with no one standing on the cover and no tools driven beneath its edge. A second person would record the measurements independently. If the stonewright found movement, cracking, or an unsupported edge, the inspection would stop there. If the visible work appeared sound, they would still need a separate lifting arrangement supported beyond the old curb before any attempt to move the cover could be considered.
+
+&emsp;&emsp;“Who can do that work?” the Master asked.
+
+&emsp;&emsp;Paolo turned back to the ledger. The name of the original stonewright was written beside the two labourers. His family still worked at the old gate, though the man himself had retired. His daughter now kept the workshop accounts and employed two masons who knew the older construction. Paolo offered to send the record and ask whether one of them could come to the upper path.
+
+&emsp;&emsp;“Ask for an inspection and an estimate,” the Master said. “Not a promise to open it.”
+
+&emsp;&emsp;The quarry men went up after the meal. They carried no bars, hooks, or lifting tackle. Halven marked the visible corners of the cover on a board, then measured the exposed stone around it. The upper drain was clear after the previous day's work. The path had dried enough to walk without slipping, but a shallow crack ran from one corner of the curb toward the outer edge of the paving. It did not widen under the light pressure of a boot placed well away from the cover. Halven recorded its direction and length. He did not ask anyone to test it with greater weight.
+
+&emsp;&emsp;The younger worker repeated the measurements. His figures were close to Halven's, though not identical. They wrote both sets in the ledger. The iron shoes were visible at the near side; the far side remained obscured by packed soil and moss. Nobody scraped it away. The cover stayed in place.
+
+&emsp;&emsp;At the western table, Rinaldo served a thick bean stew with tomato, garlic, and rosemary. There was roast fish with lemon, barley bread, bitter greens, pickled fennel, and roasted squash. Paolo arrived late with the copied ledger entry and a little dust on his sleeves. He ate before describing the crack, because Rinaldo had made it clear that the table was not a place where a man had to earn his meal by delivering news.
+
+&emsp;&emsp;The Master listened while Halven explained the measurements. The quarry man who had wanted to lift the cover looked at the board and then at the written figures. He was still impatient, but he could see that the inspection had produced a more exact question than the one they had started with.
+
+&emsp;&emsp;“If the stonewright says the curb is sound?” he asked.
+
+&emsp;&emsp;“Then we ask what support a lifting frame would need,” Halven said. “We do not put the frame on the curb simply because it is convenient.”
+
+&emsp;&emsp;“And if the curb is not sound?”
+
+&emsp;&emsp;“Then we design a repair before we touch the cover.”
+
+&emsp;&emsp;The Master wrote both possibilities into the works record. He added the name of the workshop, the requested inspection, the two independent measurement sets, and the crack's position. He also wrote what had not happened: the cover had not been lifted, the hatch had not been entered, and no one had been authorised to excavate around it. The quarry channel remained under observation, and the next water reading would be taken after the following substantial rain.
+
+&emsp;&emsp;Paolo looked at the separate pages in the ledger. The meal account was balanced. The drainage work had its own entry. The hatch inspection had a third. “We are becoming very good at having three different kinds of unfinished business,” he said.
+
+&emsp;&emsp;“That is better than having one large kind that nobody can explain,” Rinaldo replied.
+
+&emsp;&emsp;The Master smiled, but he did not close the book. He gave Paolo the workshop's address and asked him to send the request before the end of the day. The stonewright might come tomorrow, or might not be available for a week. The men would not shorten the inspection because they disliked waiting. The cover remained where it was, carrying its own weight on supports they had not yet proved. For the first time, the next step belonged to someone with the right craft to examine it, and the record was clear enough for that person to begin without inheriting anyone else's guess.

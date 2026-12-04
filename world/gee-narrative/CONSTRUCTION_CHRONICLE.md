@@ -449,3 +449,14 @@ The sequence compositor now gathers its source-derivation and pixel-revalidation
 The integration test now opens each persisted frame receipt and checks those same fields individually. The sequence can still be fully accounted for while remaining partial for assembly, and `readyForExport` remains false. This change makes the record more conservative; it does not add a new deformation method or claim a finished video.
 
 The code and assertion changes are committed, but this run did not execute the Node or Resolve test suites. GitHub Actions must provide that evidence. No Mac, Dropbox mirror, Resolve session, or personal footage was accessed. The next construction is a fault-injected test that causes one frame's preservation attestation to fail and verifies that no sequence receipt survives.
+
+
+## 2026-12-04 — The assembly bench is made to fail honestly
+
+The sequence receipt already required every frame to attest that its face pixels were preserved, its unresolved pixels were classified, its inputs remained unchanged, and its output was created exclusively. The remaining proof was to make one of those attestations fail after the frame had actually been written. A rejection before composition would only test the doorway; it would not test the cleanup of work already laid on the bench.
+
+The sequence worker now accepts a composition function, defaulting to the production frame compositor. The FFmpeg-backed integration test uses that seam for a second attempt: it delegates each frame to the real compositor, then deliberately changes the returned protected-face attestation to false. The sequence-level gate must refuse the receipt. Because the frame PNGs and per-frame receipts already exist by then, the test also requires the digest-guarded cleanup to remove those files and the now-empty output directory. The original source video is checked again after the failed attempt.
+
+This is a fault-injection test, not a change to pixel behavior. Normal calls still use the production compositor, and the test does not claim that a faulty pixel compositor was discovered. It proves that a failed preservation claim cannot be promoted into a successful sequence record after the output files have been written.
+
+The implementation and test are committed, but this run has not executed Node, FFmpeg, Lua, or the package workflow. The new test remains pending GitHub Actions evidence. No local Mac, Dropbox mirror, Resolve session, or personal footage was used. The next step is to inspect the package workflow result and then strengthen the real camera-to-donor-plate path in the FFmpeg-backed integration, before turning to clothing tension and depth-aware occlusion.

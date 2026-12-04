@@ -6314,7 +6314,7 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;“I'm not disputing that the vehicle came twice,” Robert said. “I'm disputing that I should pay twice for a journey you scheduled twice without asking me.” He listened, looking through the kitchen window at the wet stone terrace. “Send me the revised breakdown. No, don't take anything off the work order yet. I want the drainage allowance separated from the paving. Michael has looked at the sequence, not the design, and I am not treating his opinion as an engineering certificate.”
 
-&emspemsp;The call ended without agreement, but with a document promised by noon. Robert wrote the time beside the contractor's name and put the folder away. He had no interest in turning a Saturday into a quarrel. The work needed to be done correctly, the price needed to be intelligible, and the people doing it needed to know what they had actually been asked to build. That was enough to occupy him.
+&emsp;&emsp;The call ended without agreement, but with a document promised by noon. Robert wrote the time beside the contractor's name and put the folder away. He had no interest in turning a Saturday into a quarrel. The work needed to be done correctly, the price needed to be intelligible, and the people doing it needed to know what they had actually been asked to build. That was enough to occupy him.
 
 &emsp;&emsp;Kirk's message arrived while Robert was outside checking the sample delivery. “I'm in.” Robert read it once, smiled, and put the phone back in his pocket. He did not abandon the inspection to reply immediately. The stone had been left beneath a tarp, and one pallet was sitting too close to the turning line for the small loader. He asked the driver to move it before unloading the second batch, then checked the labels against the schedule. The samples were right. The placement was not. He corrected the placement and only then sent his answer.
 
@@ -6393,3 +6393,104 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 &emsp;&emsp;When Kirk eventually stood to leave, Robert walked him to the door. They kissed once more, and Robert asked him to let him know when he got home. It was a request, not a summons. Kirk said he would.
 
 &emsp;&emsp;Robert watched the car turn down the drive, then went back inside. The contractor's estimate remained on the table. The stone samples were still undecided. The handbell was still missing. He made himself another cup of tea and returned to his book, content that Saturday had been a good day without needing to become anything more than it was.
+
+
+## Chapter XLIII — The Inventory of Missing Things
+
+&emsp;&emsp;Chad arrived at breakfast with a folded sheet of paper and the confidence of a man who had not yet read it carefully. He laid it beside the marmalade and announced that he had found the handbell.
+
+&emsp;&emsp;“You found it?” Michael asked.
+
+&emsp;&emsp;“I found where it went.”
+
+&emsp;&emsp;“That's not the same thing,” Dusty said.
+
+&emsp;&emsp;“It's the first half of the same thing.” Chad flattened the sheet with both hands. It was a photocopy of an old estate inventory, faded at the edges and marked in pencil. “Look. Bell. Orchard. Removed to west store.”
+
+&emsp;&emsp;Robert, who had been spreading butter on toast, looked over. “That entry is real. I remember the inventory.”
+
+&emsp;&emsp;“So I was right.”
+
+&emsp;&emsp;“You were right that a bell was moved to a store. You have not found the store.”
+
+&emsp;&emsp;Chad considered this distinction. “West store.”
+
+&emsp;&emsp;“There are three buildings that have been called the west store,” Robert said. “One was demolished, one is now the grounds office, and the third has not been used for storage in years.”
+
+&emsp;&emsp;Kirk took the paper and read the pencil note beneath the entry. The handwriting was small and cramped. It appeared to say “W. tool room,” though the first letter could have been a number. Tyler leaned over his shoulder, then took a photograph of the page rather than trying to flatten it further.
+
+&emsp;&emsp;“We need the full inventory,” Tyler said. “This is a copy of one line.”
+
+&emsp;&emsp;“We need to go to the west store,” Chad replied.
+
+&emsp;&emsp;“We need to know which one,” Dusty said.
+
+&emsp;&emsp;“That's why we go to all three.”
+
+&emsp;&emsp;Michael folded his napkin and put it beside his plate. “We are not opening locked buildings because a photocopy says west store.”
+
+&emsp;&emsp;“Nobody said anything about breaking in.”
+
+&emsp;&emsp;“You said all three.”
+
+&emsp;&emsp;“From the outside, then.”
+
+&emsp;&emsp;Robert looked at the sheet again. “The grounds office is occupied. The old tool room is part of the workshop lease. The demolished building is a patch of grass. We can ask the estate manager to check the current store register. If the bell was transferred, there should be another entry.”
+
+&emsp;&emsp;Chad sat back. “So we're doing paperwork.”
+
+&emsp;&emsp;“We're doing the part that tells us where to look,” Kirk said.
+
+&emsp;&emsp;Breakfast had been substantial enough to make the discussion less urgent: eggs, sausage, fried tomatoes, hash browns, toast, and a bowl of sliced oranges. Micah had brought a jar of pickled jalapeños from the kitchen and set it beside the eggs. Chad put several on his plate, then drank water with the expression of a man reconsidering a tactical decision. Joey laughed at him. Joseph, who had been quiet through most of the exchange, asked whether the inventory could be searched by the bell's description rather than its location. Robert said it could, if the full ledger survived.
+
+&emsp;&emsp;The estate manager arrived just before eleven. He recognised the photocopy and confirmed that the original inventory was in the records room. The later transfer register was stored separately, and neither document was available for casual browsing. He offered to retrieve the relevant volumes that afternoon. Chad asked whether this meant the expedition was cancelled.
+
+&emsp;&emsp;“It means the expedition has acquired a librarian,” Tyler said.
+
+&emsp;&emsp;They went outside anyway. There was no reason not to walk the permitted paths, and the day was clear. The iron triangle hung at the potting bench where they had left it. Chad struck it with the wooden peg and announced that the sound was an official call to assemble. Michael said it was an unofficial call to stop hitting estate equipment before lunch.
+
+&emsp;&emsp;They walked past the grounds office and looked at the building from the path. Its present use was obvious: clean windows, labelled shelves visible through the glass, and a delivery trolley parked beneath the awning. The old workshop stood farther west, but the sign on the gate made the lease boundary clear. No one crossed it. The demolished store was indeed a patch of grass, now edged with young shrubs. Kirk stood there for a moment and tried to imagine the building from the faded plan. He could not. The map showed a rectangle, a door, and a short connecting path. It did not show the lives that had once passed through it.
+
+&emsp;&emsp;“Could have been a very small store,” Gabe said from behind them.
+
+&emsp;&emsp;Chad turned. “You came.”
+
+&emsp;&emsp;“I heard there was a missing bell.”
+
+&emsp;&emsp;“It's not missing anymore. We know where it went.”
+
+&emsp;&emsp;“Do we?”
+
+&emsp;&emsp;“West store.”
+
+&emsp;&emsp;Gabe looked at the grass. “That's a compelling address.”
+
+&emsp;&emsp;Kirk laughed. Gabe stayed beside him as the others began debating whether the former building had been timber or brick. He did not need Kirk to make room for him; there was already room, and he joined the conversation when he wanted to.
+
+&emsp;&emsp;At the records room that afternoon, the estate manager brought out the original inventory and the transfer register. He wore cotton gloves, not because the books were fragile treasures but because the pages were dusty and the bindings were old. Robert checked the dates. Tyler compared the item description. Chad leaned over the table, trying not to touch anything.
+
+&emsp;&emsp;The original entry matched the photocopy. The bell had been moved to the west tool room in the autumn of 1987. The transfer register showed a later relocation, but the final destination had been abbreviated to “P. Store.” There was no explanation of the initials. A small pencil mark beside the line referred to a number in a separate disposal ledger.
+
+&emsp;&emsp;“There,” Chad said. “P Store. That's where it is.”
+
+&emsp;&emsp;“Or where it went next,” Dusty said.
+
+&emsp;&emsp;“A store is a store.”
+
+&emsp;&emsp;“Not if it's been renamed three times.”
+
+&emsp;&emsp;The estate manager made a note to locate the disposal ledger and check whether the item had been sold, transferred, or retained. He did not promise that it would be found. The men thanked him and left the books exactly as they had been laid out.
+
+&emsp;&emsp;They ate late in the kitchen: leftover roast beef warmed in gravy, baked potatoes split and buttered, cabbage with caraway, pickled cucumbers, and a sharp horseradish sauce. There was apple cake for dessert. Chad drew a crude map on the back of a napkin and labelled the grass “West Store Number One.” Tyler photographed it for the record. Dusty asked him not to mistake the napkin for a survey. Michael said he would frame it if Chad signed it as a design proposal.
+
+&emsp;&emsp;Gabe sat at the end of the table with Kirk and listened to the argument about whether “P. Store” meant packing, produce, or private. He offered “possibly paper” and was ignored for several minutes, then vindicated when Robert found an old note in the margin of the transfer register referring to the paper store. The note did not establish that the bell had gone there; it only gave the abbreviation a plausible meaning.
+
+&emsp;&emsp;“We have a direction,” Chad said.
+
+&emsp;&emsp;“We have a possible interpretation,” Tyler corrected.
+
+&emsp;&emsp;“A direction with paperwork.”
+
+&emsp;&emsp;Robert closed the folder. “The disposal ledger will tell us whether there is anything left to find. Until then, the bell remains unlocated.”
+
+&emsp;&emsp;Chad sighed as if the estate had personally disappointed him. Then he took another slice of apple cake. The triangle remained at the potting bench, the old store remained grass, and the handbell had moved one line farther through the records without coming any closer to anyone's hand. The expedition had not found its object. It had found a better question, which was not quite as satisfying but would do for another Saturday.

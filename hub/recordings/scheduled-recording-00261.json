@@ -1,0 +1,79 @@
+{
+  "id": "scheduled-recording-00261",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "lantern-market",
+  "position": {
+    "x": 88,
+    "y": 18,
+    "z": 0
+  },
+  "camera": {
+    "x": 88,
+    "y": 18,
+    "z": 1.7,
+    "heading": 243,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "luke",
+    "scale": 19.17,
+    "priorScale": 19.14,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 19.17,
+    "clearance": 0.0522,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 1,
+    "relation": "THE LANTERNS COME ON"
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "common-table",
+      "name": "THE COMMON TABLE"
+    },
+    {
+      "type": "region",
+      "id": "lantern-market",
+      "name": "LANTERN MARKET"
+    },
+    {
+      "type": "relation",
+      "title": "THE LANTERNS COME ON"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 19.14,
+      "to": 19.17
+    },
+    {
+      "property": "location.regionId",
+      "from": "common-table",
+      "to": "lantern-market",
+      "relation": "THE LANTERNS COME ON"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0522,
+      "to": 0.0522
+    }
+  ],
+  "intent": "LONG PLAY / THE COMMON TABLE → LANTERN MARKET / LUKE",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 261,
+    "previousRegionId": "common-table",
+    "regionId": "lantern-market",
+    "relation": "THE LANTERNS COME ON",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 19.14,
+    "scaleBaselineTo": 19.17
+  },
+  "timestamp": "2026-12-04T18:55:35.660Z"
+}

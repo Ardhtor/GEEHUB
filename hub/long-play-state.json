@@ -4,12 +4,24 @@
   "status": "ACTIVE",
   "rule": "Each scheduled cycle advances the inherited world one step. Nothing is reset; each cycle appends memory and queues concrete renderer work.",
   "cadence": "15 minutes",
-  "cycle": 260,
-  "currentAgent": "chase",
-  "currentRegion": "common-table",
-  "scale": 19.14,
-  "lastRun": "2026-12-04T09:58:06.955Z",
+  "cycle": 261,
+  "currentAgent": "luke",
+  "currentRegion": "lantern-market",
+  "scale": 19.17,
+  "lastRun": "2026-12-04T18:55:35.660Z",
   "history": [
+    {
+      "cycle": 261,
+      "agent": "luke",
+      "previousRegion": "common-table",
+      "region": "lantern-market",
+      "relation": "THE LANTERNS COME ON",
+      "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+      "priorScale": 19.14,
+      "scale": 19.17,
+      "recording": "scheduled-recording-00261",
+      "at": "2026-12-04T18:55:35.660Z"
+    },
     {
       "cycle": 260,
       "agent": "chase",
@@ -1197,22 +1209,10 @@
       "scale": 12.82,
       "recording": "scheduled-recording-00162",
       "at": "2026-11-05T22:23:31.225Z"
-    },
-    {
-      "cycle": 161,
-      "agent": "luke",
-      "previousRegion": "luke-bwomph",
-      "region": "embodied-scale",
-      "relation": "THE BAR GYM REMEMBERS",
-      "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-      "priorScale": 12.74,
-      "scale": 12.77,
-      "recording": "scheduled-recording-00161",
-      "at": "2026-11-05T16:42:38.452Z"
     }
   ],
-  "previousRegion": "cedar-house",
-  "relation": "A TABLE IS SET",
+  "previousRegion": "common-table",
+  "relation": "THE LANTERNS COME ON",
   "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
   "regionVisits": {
     "deep-lore": 15,
@@ -1235,7 +1235,7 @@
     "founders-dormitory": 11,
     "northgate-university": 15,
     "bluewater-quay": 9,
-    "lantern-market": 10,
+    "lantern-market": 11,
     "northgate-library": 10,
     "athletic-commons": 8
   },
@@ -1259,13 +1259,13 @@
     "asset-intake-2026-11-03": "2026-11-03T23:58:00+01:00",
     "procession-of-two-accounts": "2026-11-04T12:02:15+01:00",
     "the-unentered-place": "2026-11-04T18:08:00+01:00",
-    "common-table": "2026-12-04T09:58:06.955Z",
+    "common-table": "2026-12-04T17:20:24.138851+00:00",
     "cedar-house": "2026-12-04T08:25:38.671395+00:00",
     "cat-gardens": "2026-11-26T04:06:09.712770+00:00",
     "founders-dormitory": "2026-11-25T21:59:42.212161+00:00",
     "northgate-university": "2026-11-23T17:16:23.241969+00:00",
     "bluewater-quay": "2026-11-19T10:42:31.991247+00:00",
-    "lantern-market": "2026-11-19T19:11:53.179340+00:00",
+    "lantern-market": "2026-12-04T18:55:35.660Z",
     "northgate-library": "2026-11-24T16:18:53.585496+00:00",
     "athletic-commons": "2026-11-23T11:19:08.196865+00:00"
   }

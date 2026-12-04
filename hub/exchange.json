@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-04T09:58:06.955Z",
+  "generated": "2026-12-04T18:55:35.660Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00261",
+      "at": "2026-12-04T18:55:35.660Z",
+      "from": "geehub-long-play",
+      "to": "luke",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / THE COMMON TABLE → LANTERN MARKET / LUKE",
+      "body": "The world crossed the existing relation \"THE LANTERNS COME ON\" from THE COMMON TABLE into LANTERN MARKET. Scale increased from 19.14× to 19.17×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00261",
+      "live": true,
+      "regionId": "lantern-market",
+      "previousRegionId": "common-table",
+      "relation": "THE LANTERNS COME ON"
+    },
     {
       "id": "scheduled-long-play-00260",
       "at": "2026-12-04T09:58:06.955Z",
@@ -1482,21 +1497,6 @@
       "regionId": "male-harem",
       "previousRegionId": "deep-lore",
       "relation": "A RELATIONSHIP HAS GEOMETRY"
-    },
-    {
-      "id": "scheduled-long-play-00164",
-      "at": "2026-11-06T09:57:08.685Z",
-      "from": "geehub-long-play",
-      "to": "joseph",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / VEYRTHALIS → DEEP LORE / JOSEPH",
-      "body": "The world crossed the existing relation \"DEPARTURE LEAVES A SHAPE\" from VEYRTHALIS into DEEP LORE. Scale increased from 12.90× to 13.02×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00164",
-      "live": true,
-      "regionId": "deep-lore",
-      "previousRegionId": "veyrthalis",
-      "relation": "DEPARTURE LEAVES A SHAPE"
     }
   ]
 }

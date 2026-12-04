@@ -120,3 +120,10 @@ The Final Movement's LXXIII opens immediately after “You left the door open.�
 - Retain the distinction between the first man and the sixth-chair figure, and retain the difference between the host's architectural account and the first man's claim about direction.
 - The LXXII/LXXIII title collision can be resolved by renaming the latter to “The House That Wanted to Remember” at consolidation. Do not alter the source file before the chapter sequence is accepted.
 - Continuation 02 LXIII–LXVI remains a coherent alternate dinner/house sequence and should be reviewed separately, not spliced into the rewritten branch.
+
+
+### Correction after tracing the preceding rewritten chapters
+
+A closer read of rewritten LXIV–LXV narrows the hinge issue. The stranger is already introduced in LXIV, and the wooden handle, seventh well, Sacred Fountain, and the group's passage into the unfinished novel are all established in LXV. It would be inaccurate to describe those elements as missing from the principal branch. What is not established in rewritten LXVI–LXVII is the **specific re-entry into the abandoned building**: the expanded LXVII begins there, marks its entrance with chalk, and proceeds into the dining room, while rewritten LXVI ends in the accumulated open field of the unfinished novel and rewritten LXVII begins directly at the table.
+
+The transition problem is therefore one of location and scene continuity, not character or artifact provenance. A bridge need only make clear how the group moves from the open field/pages and first-stop chamber into the abandoned building's dining room—or else the editorial choice must be to retain the rewritten branch's compressed table scene and not import the abandoned-building survey. The stranger, handle, old well, and fountain do not need to be reintroduced.

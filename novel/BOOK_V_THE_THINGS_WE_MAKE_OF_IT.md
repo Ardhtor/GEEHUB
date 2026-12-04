@@ -6306,3 +6306,90 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 &emsp;&emsp;Ryan lifted his glass too. “To the extremely unofficial expedition.”
 
 &emsp;&emsp;They drank to it. Nobody appointed a leader for the next one. Chad began proposing a search for a hidden tunnel, and Dusty asked to see the evidence before breakfast.
+
+
+## Chapter XLII — Saturday Was Already Underway
+
+&emsp;&emsp;Robert's Saturday began before Kirk arrived. The contractor was due at eight, the estate manager had left a folder on the kitchen table, and a delivery of stone samples had been moved from the front drive to the covered yard because the forecast had changed overnight. Robert had been awake long enough to finish his coffee, read the revised estimate, and decide that the contractor's explanation for the duplicate mobilisation charge was not an explanation at all. He was not angry. He was precise, which was more inconvenient for the man on the other end of the telephone.
+
+&emsp;&emsp;“I'm not disputing that the vehicle came twice,” Robert said. “I'm disputing that I should pay twice for a journey you scheduled twice without asking me.” He listened, looking through the kitchen window at the wet stone terrace. “Send me the revised breakdown. No, don't take anything off the work order yet. I want the drainage allowance separated from the paving. Michael has looked at the sequence, not the design, and I am not treating his opinion as an engineering certificate.”
+
+&emspemsp;The call ended without agreement, but with a document promised by noon. Robert wrote the time beside the contractor's name and put the folder away. He had no interest in turning a Saturday into a quarrel. The work needed to be done correctly, the price needed to be intelligible, and the people doing it needed to know what they had actually been asked to build. That was enough to occupy him.
+
+&emsp;&emsp;Kirk's message arrived while Robert was outside checking the sample delivery. “I'm in.” Robert read it once, smiled, and put the phone back in his pocket. He did not abandon the inspection to reply immediately. The stone had been left beneath a tarp, and one pallet was sitting too close to the turning line for the small loader. He asked the driver to move it before unloading the second batch, then checked the labels against the schedule. The samples were right. The placement was not. He corrected the placement and only then sent his answer.
+
+&emsp;&emsp;“Good. Saturday, then. I'll make sure there's enough food.”
+
+&emsp;&emsp;He meant it. He also meant to finish the inspection, read the revised estimate, and take a shower before Kirk arrived. The invitation had not suspended the day around itself.
+
+&emsp;&emsp;By eleven, the rain had stopped. Robert walked the contractor through the boundary between the existing paving and the proposed work, then asked him to mark the point where the new channel would meet the old drain. The contractor pointed to a place that looked plausible. Robert asked for the drawing. There was no drawing. They stood for a moment beside the shallow runnel, both looking at the same wet leaves caught against the stone lip.
+
+&emsp;&emsp;“Then we don't mark it today,” Robert said. “You can price the paving separately. The drainage stays out until the connection is surveyed.”
+
+&emsp;&emsp;The contractor looked disappointed, but not surprised. He had expected Robert to press for a decision and had prepared an argument for it. Instead, Robert gave him a clear boundary and asked him to return with the missing information. The man packed his measuring equipment. The work did not advance, but the uncertainty had become visible, and that was a kind of progress.
+
+&emsp;&emsp;Robert showered, changed into a clean dark shirt, and went downstairs. He had ordered lunch from the local place that did roast beef properly: thick slices, gravy in a separate container, horseradish, crisp potatoes, buttered carrots, and a loaf of bread still warm in its paper. He added a bowl of pickled cucumbers and a sharp mustard that he liked more than most people did. There was enough for more than two, because he had learned not to make hospitality depend on a head count being exact.
+
+&emsp;&emsp;Kirk arrived a little after twelve. Robert heard the car on the gravel and did not hurry to the door. He finished setting the plates down, wiped his hands, and went to meet him. Kirk was wearing a jacket that had caught a few drops of rain along the shoulders. He looked at Robert, then at the open doorway behind him.
+
+&emsp;&emsp;“You look busy.”
+
+&emsp;&emsp;“I was. I'm finished for now.”
+
+&emsp;&emsp;“For now?”
+
+&emsp;&emsp;“The contractor owes me a drawing. Until he produces it, I have nothing useful to do about the drain.”
+
+&emsp;&emsp;Kirk stepped inside. “That sounds almost peaceful.”
+
+&emsp;&emsp;“It's peaceful because I stopped trying to solve a problem without the information.” Robert took his jacket and hung it by the door. “Lunch is ready.”
+
+&emsp;&emsp;They ate at the kitchen table rather than in the formal dining room. Robert told Kirk about the duplicate charge and the missing drainage drawing, not because he needed sympathy but because those were the things that had occupied his morning. Kirk asked two practical questions, then let the subject go when Robert had answered them. The roast beef was tender, the potatoes had crisp edges, and the gravy was dark with pepper. Kirk put more pickles on his plate. Robert noticed and pushed the bowl closer without comment.
+
+&emsp;&emsp;After lunch, Robert showed him the stone samples. There were three colours, all described by the supplier in names that made them sound more dramatic than they were: Ash, Winter Grey, and Old Wharf. Kirk preferred the second. Robert preferred the first, though he admitted that the difference might disappear once the stone was wet. They carried two samples outside and set them beside the existing terrace. The light had shifted, and the grey surface reflected the sky in a way the catalogue photograph had not captured.
+
+&emsp;&emsp;“I still prefer the ash,” Robert said.
+
+&emsp;&emsp;“You would.”
+
+&emsp;&emsp;“What's that supposed to mean?”
+
+&emsp;&emsp;“You like things that look as though they've been there for a hundred years.”
+
+&emsp;&emsp;“I like things that don't look tired after six months.”
+
+&emsp;&emsp;Kirk crouched to look at the edge. “The winter grey makes the garden look brighter.”
+
+&emsp;&emsp;Robert considered it. “That's a fair point.” He photographed both samples and sent the images to the estate manager, asking him to keep the decision open until the supplier could provide a wet-weather finish sample. Kirk had not been invited to approve the terrace. His opinion had been useful, and Robert was free to use it or not.
+
+&emsp;&emsp;They left the samples beneath the covered edge and walked around the garden. Robert showed Kirk the place where the old handbell had once hung, then the iron triangle Chad had discovered. It was still on its hook. Robert tapped it once with the wooden peg. The note travelled over the lawn and faded among the bare branches.
+
+&emsp;&emsp;“Chad will claim he found the bell,” Kirk said.
+
+&emsp;&emsp;“He already has.”
+
+&emsp;&emsp;“And Dusty?”
+
+&emsp;&emsp;“Dusty has written a correction.”
+
+&emsp;&emsp;Kirk laughed. Robert gave the triangle another tap, softer this time, and put the peg back on the bench. He liked that the afternoon had room for a joke that did not need to become a plan.
+
+&emsp;&emsp;They returned to the house separately, Robert by the garden path and Kirk through the side door. Inside, the warmth had settled into the kitchen. Robert put on a record and began sorting the supplier papers into two piles: decisions he could make and decisions that required somebody else's expertise. Kirk sat at the far end of the table and read, occasionally looking up when Robert muttered at a badly formatted invoice.
+
+&emsp;&emsp;There was a comfortable interval in which neither man asked the other to perform company. Robert worked. Kirk read. The music moved through the room without demanding attention. When Robert finally closed the folder, he stood behind Kirk's chair and rested one hand on its back.
+
+&emsp;&emsp;“You still glad you came?”
+
+&emsp;&emsp;Kirk looked up. “Yes.”
+
+&emsp;&emsp;Robert leaned down and kissed him. It was unhurried, familiar, and plainly wanted on both sides. When he drew back, he did not ask Kirk to account for the rest of the afternoon. He went to put the kettle on. Kirk followed him into the kitchen, close enough that their shoulders touched as Robert reached for the cups.
+
+&emsp;&emsp;They had tea with the last of the warm bread and a little butter, then sat in the back room while the light thinned over the lawn. Robert spoke about a book he had been trying to finish. Kirk told him about something Ryan had said earlier in the week. They did not need to make every subject shared property. Some things were simply offered, heard, and allowed to remain with the person who had brought them.
+
+&emsp;&emsp;Later, Robert's phone lit with the contractor's revised estimate. He read it, saw that the drainage allowance had been removed from the paving figure, and made a note to check the new line items on Monday. He did not open the attachment. The day had reached a natural stopping point, and the remaining work could wait.
+
+&emsp;&emsp;Kirk was still there when Robert put the phone away. Neither of them had been waiting all day for the other to arrive. Robert had inspected the samples, refused an unsupported charge, and made a decision about what could not yet be decided. Kirk had come because he wanted to. The afternoon had accommodated both facts without making either one smaller.
+
+&emsp;&emsp;When Kirk eventually stood to leave, Robert walked him to the door. They kissed once more, and Robert asked him to let him know when he got home. It was a request, not a summons. Kirk said he would.
+
+&emsp;&emsp;Robert watched the car turn down the drive, then went back inside. The contractor's estimate remained on the table. The stone samples were still undecided. The handbell was still missing. He made himself another cup of tea and returned to his book, content that Saturday had been a good day without needing to become anything more than it was.

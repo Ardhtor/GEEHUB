@@ -16,6 +16,7 @@ import { estimateFixedCameraRegistration } from "./camera-registration.js";
 import { buildTemporalScenePlate } from "./temporal-scene-plate.js";
 import { writeTemporalScenePlateArtifact } from "./scene-plate-artifact.js";
 import { composeGrowthFrameSequenceFiles } from "./sequence-file-compositor.js";
+import { composeGrowthFrameFiles } from "./complete-frame-file-compositor.js";
 import { decodeBinaryMaskPng } from "./mask-pixels.js";
 
 const SIGNATURE = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
@@ -828,5 +829,19 @@ test("composes actual batch-renderer files after FFmpeg source revalidation", { 
     assert.equal(frameReceipt.sourceFrameDerivationVerified, true);
     assert.equal(frameReceipt.cameraRegistrationIndependentlyVerified, false);
   }
+  const failedOutputDirectory = path.join(input.root, "rejected-composited-sequence");
+  await assert.rejects(composeGrowthFrameSequenceFiles({
+    batchReceiptPath: batch.receiptPath,
+    sourceFrameIndexPath: extraction.indexPath,
+    segmentationSidecarPath,
+    scenePlateDirectory: sceneArtifact.outputDirectory,
+    outputDirectory: failedOutputDirectory,
+    dropboxRoot: input.dropboxRoot,
+    composeFrame: async options => {
+      const frame = await composeGrowthFrameFiles(options);
+      return { ...frame, protectedFacePixelsPreserved: false };
+    }
+  }), error => error.code === "sequence-composite-frame-invariant-failed");
+  await assert.rejects(readdir(failedOutputDirectory), error => error.code === "ENOENT");
   assert.deepEqual(await readFile(input.sourcePath), sourceBytes);
 });

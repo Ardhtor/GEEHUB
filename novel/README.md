@@ -188,4 +188,4 @@ The Kirk Expedition is an independent, unnumbered narrative. It follows the chan
 
 ## Book V — The Things We Make of It
 
-- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter XXXIX, “The Man at the Counter.” The shipping crew's schedule remains a trial with repairs and capacity corrections open; Robert's private evening with Kirk develops independently of his estate responsibilities, and neither man gives up his own plans.
+- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter XL, “The Work That Could Be Signed.” The two-week shipping schedule trial concludes with the schedule retained, a dispatch-update control, revised storage plan, stop-work authority, and a one-month review. The cart remains out pending a correct part and loaded inspection. Robert's contractor estimate remains unsigned pending corrected quantities and qualified drainage review.

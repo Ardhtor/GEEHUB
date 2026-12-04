@@ -1,6 +1,6 @@
 # GEEHUB construction state
 
-Updated: 2026-12-02
+Updated: 2026-12-04
 
 ## File-backed temporal scene-plate construction added — 2026-11-28
 - `core/camera-registration-files.js` now exports `readCameraRegistrationFrameInputsFromFiles()`. It reopens the exact manifest, segmentation sidecar, source-frame index, source PNGs, body masks, protected-face masks, persisted camera-registration JSON, and adjacent camera receipt. It rechecks every digest and confirms the camera artifact was measured against the same manifest revision, sequence, frame timestamps, and file identities.

@@ -2,6 +2,15 @@
 
 Updated: 2026-12-04
 
+## Per-frame attestation failure now blocks sequence publication — 2026-12-04
+- `composeGrowthFrameSequenceFiles()` accepts an injectable frame-composition function, defaulting to the production `composeGrowthFrameFiles()` implementation. Normal CLI and production calls retain the existing compositor.
+- The FFmpeg-backed integration test runs a second sequence attempt whose adapter delegates to the real single-frame compositor but deliberately returns a failed protected-face preservation attestation. The sequence worker rejects with `sequence-composite-frame-invariant-failed`, removes frame PNGs and receipts created by that attempt, and leaves no sequence receipt or output directory.
+- The fault is injected after real frame files and receipts have been written, exercising the sequence-level gate and digest-guarded rollback rather than only a preflight rejection.
+- Package workflow [47414311862](https://github.com/Ardhtor/GEEHUB/actions/runs/47414311862) passed all 221 Node tests (zero failures or skips), all 14 Resolve Free Lua tests, Lua 5.4 syntax, CLI help checks, portable package construction, and artifact upload. The workflow job and logs were inspected; the new fault-injection path is included in the 221-test run.
+- No source footage, source frames, masks, or prior output directories are modified. No Mac, Dropbox mirror, Resolve session, or personal footage was accessed.
+- Next: strengthen the FFmpeg-backed integration to use the file-backed camera and donor-plate evidence path, then advance clothing tension and depth-aware occlusion.
+
+
 ## File-backed temporal scene-plate construction added — 2026-11-28
 - `core/camera-registration-files.js` now exports `readCameraRegistrationFrameInputsFromFiles()`. It reopens the exact manifest, segmentation sidecar, source-frame index, source PNGs, body masks, protected-face masks, persisted camera-registration JSON, and adjacent camera receipt. It rechecks every digest and confirms the camera artifact was measured against the same manifest revision, sequence, frame timestamps, and file identities.
 - `core/scene-plate-files.js` adds `buildTemporalScenePlateFromFiles()`, with CLI `npm run build:scene-plate`. It refuses moving or unverified camera evidence, re-decodes the registered source and mask files, rebuilds the donor plate from those pixels, and writes the existing lossless plate/coverage/unresolved/provenance artifact set.

@@ -5069,3 +5069,33 @@ Santa arrived with a tray of baked macaroni, tomato salad, and roasted chicken l
 The procedure was not yet league policy. It needed review by the players who had not attended and by the people responsible for data protection. Martin's flag remained open, but no sanction was imposed. Ellis saved the original automated notice, the event sequence, the draft procedure, and Martin's written challenge as separate records.
 
 As they left, Tyler told Martin he hoped the review cleared him. Martin said he hoped it established something better than that: a system where the same rule applied when the accused player was a friend, a rival, or the man who had just beaten you. Tyler considered this and nodded. The league had not solved cheating. It had begun to separate detection from accusation, and that was a necessary first move.
+
+## LXXIV. The Test Martin Asked For
+
+Martin did not come back to the league room alone. He brought Ellis, who had agreed to reproduce the flagged sequence, and Priya, a reviewer who had not been present when the automated notice was issued. Priya had no part in the match and no stake in its result. She had been asked to examine the procedure, not to decide whether Martin was the sort of player who would cheat.
+
+Ellis had prepared a practice environment with the same input rules and the same event-recording service. The cards were open, the sequence was harmless, and the run would not affect anyone's ranking. Martin wrote down the order he had used in the match. He did not provide his private practice notes or device contents. The league had enough information to reproduce the timing pattern without asking him to surrender material that had nothing to do with the flag.
+
+The first run produced intervals close to those in the review notice. Ellis repeated the sequence, then asked Priya to enter it from the written order without watching Martin. Her timings varied, but two adjacent actions fell inside the threshold that had triggered the flag. She did not use an automated input. She had simply read the next action while the previous one was still familiar to her.
+
+They tried again with the same sequence after a short interruption. The intervals changed. The order did not. The flag appeared once and did not appear on the next run. Ellis compared the raw event records, the displayed timestamps, and the review tool's summary. The tool had reduced a small number of intervals to a single suspicion score and had concealed the fact that its sample was too small to distinguish practice from automation.
+
+Priya asked Martin to leave the room while she and Ellis reviewed the procedure. She did not ask him to leave the league or surrender his match record. When he returned, she explained what they had established: the pattern could be reproduced by ordinary play; the flag did not identify an automated input; and the tool had not retained enough context to support a stronger conclusion. That did not prove that no player could ever automate the same sequence. It did mean that this flag could not establish that Martin had.
+
+Martin listened without smiling. “So it goes on the record that the test failed?”
+
+“It goes on the record that the flag was not substantiated,” Priya said. “The reproduction test passed. The accusation did not.”
+
+Ellis amended the review file. The original notice remained preserved, as did the raw event sequence and the first automated score. He added the practice configuration, the two reproduction runs, Priya's independent review, and the reason the signal was insufficient. The outcome did not erase the fact that the flag had been generated. It prevented the flag from becoming a finding that the evidence could not support.
+
+Tyler arrived while they were checking the wording. He read the conclusion and asked whether the same process would apply if the player had been his closest friend. Priya said it had to. A procedure that changed according to the name on the notice was not a procedure. Tyler nodded, though he looked disappointed that the answer was so obvious and so difficult to guarantee.
+
+The league reviewed the proposed policy again that afternoon. It made three changes. An automated flag would be labelled a review prompt, never a finding. The player would receive the specific event intervals and match actions that formed the basis of the prompt, with other players' hidden information protected. A second reviewer would be required before any sanction, and that reviewer would have to record whether the available evidence distinguished the suspected conduct from an ordinary explanation.
+
+The players also agreed that the threshold itself would remain out of ranked enforcement until it had been tested on a larger, consented set of practice sequences. Ellis would prepare the test plan. Priya would review the data boundaries. Martin could inspect the record concerning his own match and request a correction if it misstated his actions. No one would collect private notes or inspect personal devices by default.
+
+Santa brought lunch after the policy meeting: roast chicken, warm potato salad with mustard and chopped parsley, green beans, sliced tomatoes, and bread. There were pickled onions in a small bowl and a dish of apples. The men ate at the same table where the draft had been written. Martin took the chair beside Tyler. They spoke about the next tournament, then disagreed about a card choice and began arguing over the practice deck as if the review had not made them strangers.
+
+Before leaving, Martin read the amended notice once more. It did not call him innocent in some grand permanent sense, and it did not need to. It stated what the league had tested, what the test had shown, and why the original flag could not support a sanction. He asked Ellis to send him the final record when the second reviewer had signed it. Ellis agreed.
+
+The league had not finished its work on cheating. It had, however, made one important correction: a suspicion generated by software could no longer quietly become a verdict through repetition. The test plan remained open, the larger data review had not begun, and the revised policy still needed the absent players' approval. Martin returned to the practice table with his record intact and his name no longer carrying an unsupported finding.

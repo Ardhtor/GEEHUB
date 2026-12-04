@@ -141,7 +141,7 @@ This is the local navigation page for `novel/`. The lists below link to immediat
 
 ## Book III — The Many Open Ends
 
-- [The Many Open Ends — working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Book III source; current narrative reaches Section LXXIII, “The Player Who Knew the Pattern,” where an automated cheating flag is challenged and the league drafts a review process; no sanction is imposed before evidence is adequate.
+- [The Many Open Ends — working manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) — user-confirmed Book III source; current narrative reaches Section LXXIV, “The Test Martin Asked For.” Independent reproduction shows that Martin's flagged timing pattern can occur in ordinary play; his flag is not substantiated, and the league's revised review policy remains provisional pending wider review.
 
 ## Kirk Expedition — separate long-form narrative
 

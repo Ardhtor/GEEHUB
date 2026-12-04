@@ -471,3 +471,8 @@ Continued lore/KIRK_AND_NICO_DARKNESS.md. Kirk returns to the triple-deep place 
 ## Nico Parra — Physical Description and Intimate Response — 4 December 2026
 
 Added to `lore/KIRK_AND_NICO_DARKNESS.md` from the user's explicit character direction: Nico is 6'5", approximately 270 pounds and growing, bearded, usually baseball-capped, and massively muscular, with especially developed pecs. Kirk's touch on Nico's chest is welcome and produces a visible, involuntary softening and physical response. The new scene, “The Cap on the Hall Table,” establishes that Nico enjoys this intimacy while retaining agency over his body and continued growth. His size is a stable part of his presence, not a replacement for his personality or independent life.
+
+
+## Kirk and Nico Parra — “The Familiarity of Him” — 4 December 2026
+
+Continued `lore/KIRK_AND_NICO_DARKNESS.md` with the mutual sensory affection the user specified. Kirk and Nico enjoy smelling one another's familiar scent and touching one another affectionately: hands over shoulders and chest, fingers through beard and at the nape, brief nuzzling into a shoulder or beard. The gestures are reciprocal, welcome, and comfortable rather than transactional or automatically escalating. Their closeness coexists with ordinary independent activity.

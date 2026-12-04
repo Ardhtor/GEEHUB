@@ -226,3 +226,118 @@ At the path's division they went in separate directions. Ian looked back once. K
 
 The next evening had acquired a shape. Gabe had not arranged it, and neither man had asked him to. That did not make Gabe less important. It meant only that Kirk and Ian had begun to discover what belonged to them.
 
+
+
+## The Place He Left Lit — Gabe wants to be found
+
+Gabe had not gone far. That was part of the difficulty.
+
+He had left the common room after supper with his coat over one arm and his phone in his hand. He had said he needed air, which was true, but not complete. Ian had looked up as he passed. Kirk had started to ask whether he wanted company, then stopped when Gabe gave him a small, familiar smile.
+
+“I'm all right,” Gabe said.
+
+It was the answer he used when he wanted the question to end without making the person who asked feel foolish. He knew the difference. He also knew that Ian and Kirk had begun to recognise it.
+
+Outside, he crossed the quiet court and went to the old practice room. The lights were off. The glass reflected his shape back at him: the present version, broad and unmistakable, carrying the accumulated evidence of every threshold he had crossed. He stood there long enough to become aware of the reflection as a stranger might. There had been a time when being noticed felt like proof that the transformation was working. Then the attention had become a current he could not always step out of. People saw the change before they saw him. He had learned to want the attention and resent its terms at the same time.
+
+He switched on the small lamp beside the entrance, not the overhead lights. It made a warm square on the floor and left most of the room quiet. Then he put his phone on the bench.
+
+He could have sent a message. He could have written, Come find me. The words were simple enough. What stopped him was the feeling that a direct request would turn the answer into a favour, something the other men might do because he had asked rather than because they had wanted to.
+
+That was not entirely fair to them. He knew it even as he thought it.
+
+He left the phone where it was and sat on the low platform beneath the window. He was not testing whether they loved him. He was trying to discover whether he could be absent from the room and still occupy a place in someone's mind. The distinction mattered to him, though he could not yet explain it without making it sound smaller than it was.
+
+Ian noticed first that Gabe had not returned. He waited a little, then looked toward Kirk.
+
+“He said he was getting air,” Kirk said.
+
+“He's been gone a while.”
+
+Kirk glanced at the clock. “Do you want to check?”
+
+Ian's first impulse was to say no. Gabe had asked for space, and Ian understood the instinct to retreat when a room became too attentive. But there was a difference between respecting distance and using it as an excuse not to move.
+
+“I think so,” he said.
+
+They did not search the whole residence or call his name through the corridors. Kirk remembered the old practice room, and Ian remembered that Gabe sometimes went there when he wanted to be near the work without having to do any of it. They walked together, not hurriedly, and saw the lamp before they reached the door.
+
+Gabe looked up when they entered. His expression changed in a way he could not quite conceal: relief first, then embarrassment at having shown it.
+
+“Hey,” he said.
+
+“Hey,” Kirk answered.
+
+Ian stayed near the door. “We wondered where you'd gone.”
+
+“I didn't go anywhere.”
+
+“That's one way of putting it,” Kirk said.
+
+Gabe looked down at his hands. “I wanted to be found.”
+
+Neither man rushed to fill the silence. He had said it plainly, and the plainness made it feel more exposing than any of the things he usually let people see.
+
+“Did you want us to come?” Ian asked.
+
+“Yes.”
+
+“Then you could have told us.”
+
+“I know.”
+
+Kirk came farther into the room and sat on the edge of the platform, leaving Gabe room. “Would that have made it feel different?”
+
+Gabe considered the question. “I think I wanted to know whether you'd notice before I made it easy.”
+
+Ian's face softened, but he did not pretend the distinction was harmless. “We might not always notice.”
+
+“I know that too.”
+
+“And if you want us, you can ask.”
+
+Gabe gave a small laugh. “You make it sound so simple.”
+
+“It isn't,” Ian said. “I still nearly didn't come.”
+
+That made Gabe look at him. Ian had not offered a perfect answer or turned himself into the dependable rescuer. He had admitted to the hesitation and then described what he had chosen to do.
+
+Kirk rested his hands on his knees. “Being found can't mean we have to guess correctly every time.”
+
+“No,” Gabe said. “I don't want that.”
+
+“And it can't mean you have to disappear to prove we care.”
+
+Gabe nodded. He looked toward the dark window, where the three of them were faintly visible together in the glass. “I don't want to disappear. I want to know that there's a place I can go quiet and still be wanted back.”
+
+Ian moved from the doorway and sat on the other side of him. “There is.”
+
+Gabe looked between them. “You don't have to say it because I'm sitting here.”
+
+“We came here before you said anything,” Kirk replied.
+
+The answer stayed with him. It did not settle every uncertainty, and he did not ask it to. For once he let the evidence remain evidence: two men had noticed his absence, remembered where he might be, and chosen to walk over.
+
+He reached for his phone, then left it on the bench.
+
+“Stay a little?” he asked.
+
+“Yeah,” Kirk said.
+
+Ian nodded. “As long as you want.”
+
+They sat with him. The room was quiet, but not empty. After a while Kirk asked about the next Canvas session, and Gabe told him the adjustment he had been considering. Ian asked a practical question about the equipment. Gabe answered, then corrected himself, then laughed when he realised he had begun explaining the whole thing as if he were presenting a proposal.
+
+“You're allowed to just talk,” Kirk said.
+
+“I know.”
+
+“Do you?”
+
+“I'm practising.”
+
+They stayed until the lamp began to feel too bright against the dark windows. When they finally left, Gabe switched it off himself. He did not need to leave a signal burning all night. He had been found, and he had also been able to ask them to stay.
+
+On the walk back, Ian fell into step beside him. Kirk walked on his other side. No one claimed the moment as proof of a settled arrangement. Gabe's connection with each man remained its own thing, and the three of them had not decided what shape the future would take.
+
+But Gabe had learned something more useful than certainty. He could want to be found without turning his absence into a trap. He could let someone come toward him, and he could meet them there.

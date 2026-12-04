@@ -430,3 +430,72 @@ Kirk did not ask him to promise that he would be easier to find next time. Gabe 
 He wanted to find Gabe. Not only when Gabe was missing, and not only when someone needed to make sure he was all right. He wanted the ordinary privilege of knowing where Gabe might be, of going to meet him, of being welcomed when he arrived.
 
 For that afternoon, Gabe let him have it.
+
+
+## The Afternoon Gabe Went Looking
+
+Gabe did not wait for Kirk to come and find him the next time. He had been thinking about the workroom conversation, about the ease with which Kirk had crossed the building simply because he wanted company. The memory was pleasant, but it also left Gabe with a question he could not answer by waiting: whether he could make the same choice in the other direction without turning it into a test.
+
+He found Kirk in the records room with Tyler and Robert, comparing the old estate inventory against a transfer register. The table was crowded with folders and photocopies. Kirk looked up when Gabe appeared, but Robert was in the middle of explaining the date sequence, and Gabe could see that the work had reached a point where another voice would not help.
+
+“I was going to ask if you wanted to get out for a bit,” Gabe said.
+
+Kirk glanced at the papers. “I do. I can't leave this until we finish the comparison, though. Give me twenty minutes?”
+
+“Sure.”
+
+There was no embarrassment in the answer, but Gabe felt the old impulse to retreat before the invitation could become a refusal. He stayed long enough to see Kirk turn back to the page. Then he went to the kitchen and made himself useful without pretending he had been sent there. He helped Micah carry a tray of glasses to the side room, took a coffee for himself, and sat with Joey while Joey complained about a playlist that had somehow become all introductions and no songs.
+
+Twenty minutes became thirty. Gabe did not check the clock every minute. He talked with Joey about the next training session and listened to Micah describe a repair needed on one of the storage shelves. When Kirk finally came through, he was still carrying the pencil he had been using.
+
+“I'm free,” he said.
+
+Gabe looked at him. “You remembered.”
+
+“I said twenty minutes. It took thirty.”
+
+“That's close enough for government work.”
+
+Kirk laughed and put the pencil down. “Where did you want to go?”
+
+“Somewhere with no paperwork.”
+
+They walked to the lower garden and took the path beside the old wall. The afternoon was cool, with a little wind coming through the trees. Gabe had not planned a conversation. He wanted to spend time with Kirk, and the walk was enough to begin with.
+
+After a while he said, “I wanted to see if I could come looking for you.”
+
+“You did.”
+
+“I thought it might feel different.”
+
+“Did it?”
+
+“A little. I wasn't sure whether you'd be glad, or whether I'd be interrupting.”
+
+“I was busy. I was also glad you came.”
+
+Gabe nodded. “I can live with both being true.”
+
+Kirk looked over. “You should be able to.”
+
+They stopped at the wall where the path opened toward the lawn. Kirk leaned his forearms on the stone. Gabe stood beside him, close but not pressed against him. They watched two groundsmen carry a ladder toward the far shed, arguing about which end had the better grip.
+
+“I don't want to become someone who needs a special invitation every time,” Gabe said. “But I don't want to assume I'm welcome everywhere, either.”
+
+“Then ask sometimes. And sometimes just come over. I'll tell you if I can't.”
+
+“That simple?”
+
+“Not always easy. Still simple.”
+
+Gabe considered that. He had spent years treating attention as something that could be withdrawn without warning, and he had learned to make himself scarce before anyone could decide he was too much trouble. Kirk was not promising that he would always be available. He was offering something more believable: a direct answer, a welcome when there was room, and no punishment when there wasn't.
+
+They went back when the wind grew colder. Kirk returned to the records room to finish the comparison. Gabe went to find Ian, who had been working in the gym and had not known about the walk. He told Ian where he had been. Ian listened, asked whether it had gone well, and accepted the answer without asking to be included retroactively.
+
+That evening, the three of them ate at different times. Ian had a late training session. Kirk stayed with Robert to finish the records note. Gabe ate with Joey and Micah, then took a plate upstairs for himself. The day did not arrange itself into a triangle simply because all three men cared about one another. It allowed each of them to have a separate evening, and Gabe found that the separateness did not undo the afternoon.
+
+He sent Kirk a short message before bed: *Glad I came looking.*
+
+Kirk answered: *Me too.*
+
+Gabe put the phone down. He had been wanted, and he had done some of the wanting himself. Neither fact required him to keep watch all night.

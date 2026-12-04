@@ -476,3 +476,8 @@ Added to `lore/KIRK_AND_NICO_DARKNESS.md` from the user's explicit character dir
 ## Kirk and Nico Parra — “The Familiarity of Him” — 4 December 2026
 
 Continued `lore/KIRK_AND_NICO_DARKNESS.md` with the mutual sensory affection the user specified. Kirk and Nico enjoy smelling one another's familiar scent and touching one another affectionately: hands over shoulders and chest, fingers through beard and at the nape, brief nuzzling into a shoulder or beard. The gestures are reciprocal, welcome, and comfortable rather than transactional or automatically escalating. Their closeness coexists with ordinary independent activity.
+
+
+## Book V — Chapter XLVI, “The Clearing That Grew Back” — 4 December 2026
+
+A group camping trip introduces a quiet woodland growth site: a ring of old trees with broad external growth bands and a warm stone beside a spring. Nico identifies a familiar growth-pressure but insists the group proceed slowly, without touching the trees or forcing the place. Nico, Chad, and Michael each choose a modest, distinct increase; Gabe watches by choice, and Dusty observes the site's response without participating. The growth is invitational and individually controlled, not a contest. Kirk and Nico's mutual touch and scent-based affection continue naturally within the camping scene. The group shares griddled sausages, onions, tortillas, beans, cheese, jalapeños, quesadillas, eggs, oranges, and coffee, sleeps in separate tents by prior agreement, and leaves the site clean. Nico's modest increase remains with him the next morning. The clearing's workings remain only partly understood; return is optional.

@@ -6675,3 +6675,217 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 &emsp;&emsp;The secret remained theirs. It had not become smaller because Kirk had allowed someone else to see an ordinary part of his tiredness. Nico was still the only person who knew the room, the stair, the three depths, and the key. But he was no longer being asked to be the only place where Kirk could put down the weight of being good.
 
 &emsp;&emsp;That was not the end of the descent. It was a reason to leave the door closed for now.
+
+
+## Chapter XLIV — The Inventory of Missing Things
+
+&emsp;&emsp;The orchard walk was over, but Chad had not quite accepted that it had ended. He stood beside the kitchen table with the clipboard under one arm and the measuring wheel leaning against his leg, explaining to anyone who would listen that the Boundary Beast had been denied a proper expedition. Dusty had placed the estate plan beside the breakfast dishes and was comparing Michael's measurements with the old boundary line. Robert had gone to ask the groundsman about the shallow depression. Nobody had found a tunnel, and nobody had been authorised to look for one.
+
+&emsp;&emsp;“We have a photograph of a damaged post,” Dusty said. “We have three measurements. We have a request outstanding for the survey. That's a complete site walk.”
+
+&emsp;&emsp;“It's an incomplete adventure,” Chad replied.
+
+&emsp;&emsp;“Those are not the same thing.”
+
+&emsp;&emsp;“They could be.”
+
+&emsp;&emsp;Kirk took the clipboard from him and looked at the heading. “You wrote the date twice.”
+
+&emsp;&emsp;“For emphasis.”
+
+&emsp;&emsp;“You also wrote ‘possible tunnel’ in the findings.”
+
+&emsp;&emsp;“It was possible.”
+
+&emsp;&emsp;“So is a submarine.”
+
+&emsp;&emsp;Ryan laughed from the doorway. “Depends how wet the orchard gets.”
+
+&emsp;&emsp;The estate manager arrived with a folder Robert had requested earlier in the week. He set it on the table and explained that the groundsman had remembered an old inventory entry concerning the handbell. It was not a location report, only a transfer record, but it might tell them where to ask next. Chad stopped arguing with Dusty and came closer. Even Michael put down the measuring wheel.
+
+&emsp;&emsp;The first entry was clear enough: the orchard handbell had been moved to the west tool room during a reorganisation of the estate stores. The date was old, the handwriting careful, and the item description matched Robert's photograph. The later register was less helpful. A second transfer had been entered in abbreviated form, with the destination recorded as “P. Store.”
+
+&emsp;&emsp;“Potting store?” Chad asked.
+
+&emsp;&emsp;“Possibly,” the estate manager said. “Or a private store. The abbreviation isn't defined in this book.”
+
+&emsp;&emsp;“There it is,” Chad said. “The next location.”
+
+&emsp;&emsp;“There is a question,” Dusty corrected. “Not a location.”
+
+&emsp;&emsp;The estate manager agreed. He would retrieve the original stores index and the disposal ledger, if they still existed. The west tool room was part of a workshop area under a separate lease, and no one was to enter it or open anything on the strength of an abbreviation in an old register. The manager would make the request through the proper contact. Chad looked as though he wanted to object, then glanced at Michael and decided against it.
+
+&emsp;&emsp;“So we have to wait for paperwork,” he said.
+
+&emsp;&emsp;“We have to wait for the person responsible for the records,” Robert replied. “That's how we avoid turning a handbell into a trespass problem.”
+
+&emsp;&emsp;Chad accepted a cup of coffee with the dignity of a man who had been denied a more exciting fate. Tyler, who had come in halfway through the discussion, photographed the inventory page with the manager's permission and wrote down the reference number. He did not photograph the signatures or the unrelated entries. The record was useful because it was specific, not because it gave them permission to collect everything around it.
+
+&emsp;&emsp;The morning settled into smaller conversations. Michael checked the measuring wheel for damage before returning it to the maintenance cupboard. Dusty wrote the discrepancy between the visible posts and the plan into his notes, clearly marking it as provisional until the survey arrived. Robert telephoned the groundsman and learned that the depression was consistent with an old tree removal. Chad asked whether a tree could conceal a tunnel. The groundsman said that almost anything could conceal a tunnel if someone dug one, but he had not seen one. Chad recorded this as “not disproven.”
+
+&emsp;&emsp;Kirk was reading the transfer entry again when Gabe came through the side door. He had a jacket folded over one arm and a small paper bag in his hand. He looked first at Kirk, then at the table, and took in the clipboard, the plan, the coffee cups, and the solemn little gathering around a handbell that had not been heard in years.
+
+&emsp;&emsp;“Have I interrupted a government inquiry?” Gabe asked.
+
+&emsp;&emsp;“A missing-property investigation,” Ryan said.
+
+&emsp;&emsp;“That's worse.”
+
+&emsp;&emsp;Kirk smiled. “We're waiting for a ledger.”
+
+&emsp;&emsp;Gabe came closer and set the paper bag beside him. It contained two pastries, one plain and one with a dark chocolate filling. “I was looking for you.”
+
+&emsp;&emsp;Kirk looked up. “I'm here.”
+
+&emsp;&emsp;“I noticed.” Gabe glanced at the folder. “Are you tied up?”
+
+&emsp;&emsp;Kirk checked the time. He had promised Robert he would help compare the old transfer references with the estate manager's index once it arrived. The manager had not yet said when that would be. Kirk could have told Gabe he was free and then left him waiting if the work began. He could also have made the opposite mistake and treated the request as an inconvenience.
+
+&emsp;&emsp;“I need to finish this comparison when the index comes,” Kirk said. “I don't know whether that's twenty minutes or an hour. If you're around after, I'd like to take a walk with you.”
+
+&emsp;&emsp;Gabe considered him. “You're not brushing me off?”
+
+&emsp;&emsp;“No. I'm telling you what I can actually promise.”
+
+&emsp;&emsp;“All right. I'll come back.”
+
+&emsp;&emsp;He did not linger to make the answer easier for Kirk. He took the chocolate pastry for himself, left the plain one beside Kirk's coffee, and went to find Joey and Micah in the back room. Kirk watched him go, then returned to the register. The exchange had been brief, but it had required both of them to do something different: Gabe had approached directly, and Kirk had answered without pretending that affection meant immediate availability.
+
+&emsp;&emsp;The index arrived forty minutes later. It confirmed that “P. Store” was used elsewhere for the potting store, but the entry did not establish whether the bell had remained there or been moved again. The disposal ledger was still missing from the current file. The estate manager would ask the archive clerk to check the older series. The handbell had gained a plausible second location and no confirmed present one.
+
+&emsp;&emsp;Kirk finished the comparison with Robert, then found Gabe outside with Joey and Micah. The three of them were standing near the low wall, discussing whether the pastry shop in town made a better almond croissant than the bakery near the station. Gabe had joined the argument with unusual seriousness. Micah said the station bakery had the better crust. Joey said both were perfectly adequate and that the argument had become a test of how long men could discuss butter.
+
+&emsp;&emsp;“You're free?” Gabe asked.
+
+&emsp;&emsp;“I'm free.”
+
+&emsp;&emsp;“Then walk with me.”
+
+&emsp;&emsp;Kirk nodded. Gabe did not ask him to apologise for the delay, and Kirk did not pretend that the wait had been nothing. They walked along the path behind the orchard, where the ground was firm and the old trees gave them a little shade. Gabe told him about a small change he wanted to make to the Canvas equipment layout. Kirk listened, asked what it would solve, and understood that Gabe had already thought through the practical consequences.
+
+&emsp;&emsp;“I wanted to practise coming to find you,” Gabe said after a while. “Not only leaving somewhere and hoping you notice.”
+
+&emsp;&emsp;“I like that you came.”
+
+&emsp;&emsp;“Even though you couldn't come immediately?”
+
+&emsp;&emsp;“Especially because we could say that plainly. You wanted to see me. I had something to finish. I gave you a time, and then I came.”
+
+&emsp;&emsp;Gabe looked down at the path. “It sounds obvious when you say it.”
+
+&emsp;&emsp;“It isn't always obvious when you're in it.”
+
+&emsp;&emsp;They reached the end of the orchard and turned back. Gabe asked whether Kirk wanted to get something to eat later in the week. Kirk said yes, then asked which day worked for him. They settled on Thursday, subject to the ordinary possibility that either might need to change it. There was no promise of constant access, only a plan they both wanted.
+
+&emsp;&emsp;By late afternoon, the men had dispersed. Chad had drawn a small bell beside the inventory reference in his notebook, then crossed it out when Dusty reminded him that no bell had been found. Robert left the records request with the estate manager. Michael put the measuring wheel away. Ryan took the remaining pastries to the kitchen, where Joey and Micah were still debating the merits of the station bakery.
+
+&emsp;&emsp;The handbell remained missing. The records had supplied a chain of custody with a gap in it, and the next step belonged to the people responsible for the archive and the leased workshop. The men had not found a hidden room or uncovered a forgotten fortune. They had learned where the question had to go next.
+
+&emsp;&emsp;Kirk was pleased with that. He had spent the morning with a group of men who could be ridiculous without becoming careless, and the afternoon with Gabe, who had come looking for him and accepted a truthful answer. The two things did not compete. The day had held both, and neither had needed to become the whole of it.
+
+
+## Chapter XLV — The Key's First Turn
+
+&emsp;&emsp;Kirk did not tell Nico about the key immediately. He carried it in the quiet part of his attention for two days, turning over the sentence from his envelope and remembering the way the drawer had opened. The note had not made the third depth harmless. It had made one distinction harder to avoid: wanting something did not mean he had to take it, and refusing to take it did not mean he had to pretend he had never wanted it.
+
+&emsp;&emsp;He had read the sentence in his own handwriting. That was what unsettled him. He could remember writing it, or believed he could, but the memory did not attach to a particular day, a desk, or a decision. The words felt familiar without feeling old. Nico's envelope was still closed to him. Kirk had not asked again.
+
+&emsp;&emsp;On the third evening, he found Nico in the small kitchen after most of the house had gone quiet. Nico was making coffee. Two cups stood beside the machine, although he had not yet asked whether Kirk wanted one.
+
+&emsp;&emsp;“You made two,” Kirk said.
+
+&emsp;&emsp;“I thought you might come.”
+
+&emsp;&emsp;“That's a dangerous assumption.”
+
+&emsp;&emsp;“It's coffee. We can survive the risk.”
+
+&emsp;&emsp;Kirk took the second cup. They stood at the counter while the machine finished, listening to the last few drops fall into the pot. The house beyond the kitchen was quiet, but not asleep. Somewhere upstairs a door closed. A pipe clicked in the wall.
+
+&emsp;&emsp;“I want to go back down,” Kirk said.
+
+&emsp;&emsp;Nico did not answer at once. “To the third depth?”
+
+&emsp;&emsp;“To the table. I want to see whether the drawer is still there.”
+
+&emsp;&emsp;“And the key?”
+
+&emsp;&emsp;“I want to use it. With you there.”
+
+&emsp;&emsp;Nico set his cup down. “Do you want to know what it opens, or do you want to know whether the note was meant for you?”
+
+&emsp;&emsp;Kirk thought about it. “Both. But I don't want to force an answer just because I finally have a key.”
+
+&emsp;&emsp;“Then we can go and stop if it feels wrong.”
+
+&emsp;&emsp;“You don't have to come.”
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;They finished their coffee before leaving the kitchen. Kirk did not want to turn the walk into a ceremony. He took the ordinary corridor, passed the dark window where the orchard was only a shape, and went down the narrow stair in his own mind. Nico followed. The first room waited as it had before: dark stone, no windows, no demand that Kirk make himself understandable. The second depth held its three doors. The third opened beyond them, immense and without walls.
+
+&emsp;&emsp;The low table was still there. The brass key lay beside the small drawer, exactly where Kirk remembered leaving it. He picked it up. It was warmer than he expected, though he could not say whether the warmth belonged to the metal or to his hand.
+
+&emsp;&emsp;“You can leave it,” Nico said.
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;“You can also put it down after you try.”
+
+&emsp;&emsp;Kirk looked at him. “I know that too.”
+
+&emsp;&emsp;There was a narrow lock in the underside of the table. Kirk had not noticed it on the first visit. He crouched, fitted the key, and turned it once. The sound was small: a bolt withdrawing somewhere far away. Nothing opened in the walls. The floor did not move. A shallow drawer slid out from the table.
+
+&emsp;&emsp;Inside lay two small black envelopes, each sealed with dark wax. One bore Kirk's name. The other bore Nico's.
+
+&emsp;&emsp;For a long time neither man touched them.
+
+&emsp;&emsp;“This was made for both of us,” Kirk said.
+
+&emsp;&emsp;“Or for two people who came here,” Nico replied. “We don't know who made it.”
+
+&emsp;&emsp;Kirk picked up his envelope. The wax broke easily. Inside was a narrow strip of paper with one sentence written in his own hand: *You are allowed to want what you do not intend to take.*
+
+&emsp;&emsp;He read it twice. The words did not accuse him of anything. They did not tell him what to do. They named a distinction he had spent years avoiding: desire could exist without becoming a claim, and resentment could be admitted without being acted out. He thought of the people he loved, the promises he had never made, the attention he sometimes wanted, and the attention he sometimes could not bear. The sentence did not solve those things. It gave him a way to hold them without turning them into demands.
+
+&emsp;&emsp;Nico opened his own envelope. He read it silently, then folded the paper and held it between two fingers.
+
+&emsp;&emsp;“Will you tell me?” Kirk asked.
+
+&emsp;&emsp;“Not tonight.”
+
+&emsp;&emsp;Kirk nodded. The answer did not feel like a door shut in his face. It felt like the same right he had been given when Nico first came down the stairs: the right to decide what could be spoken and when.
+
+&emsp;&emsp;“Does it frighten you?” Kirk asked.
+
+&emsp;&emsp;“A little.”
+
+&emsp;&emsp;“Mine did.”
+
+&emsp;&emsp;Nico put the paper back in its envelope. “Then we have something in common.”
+
+&emsp;&emsp;They left the drawer open for a moment, then closed it. The lock turned back without resistance. The key stayed with Kirk, but neither man treated it as his possession alone. The secret had changed. It was no longer only that Nico knew the room Kirk kept below the light. There was now a place beneath that place where each had been given a sentence by a hand that looked like his own, and neither knew whether the words had been written in the past or were waiting for them to arrive.
+
+&emsp;&emsp;They climbed back to the house with the coffees gone cold and the pastries untouched. At the top of the stairs, Nico asked whether Kirk wanted to walk a little before they went inside.
+
+&emsp;&emsp;“Yeah.”
+
+&emsp;&emsp;They took the long corridor past the dark windows. Neither asked to read the other's envelope. The key was no longer a question that had to be answered immediately. It had opened one small drawer, and the two men had discovered that a shared secret did not require them to surrender every private thing inside it.
+
+&emsp;&emsp;When they reached the kitchen, Kirk put the key in the small wooden bowl beside the door. He did not hide it, but he did not display it either. Nico's envelope remained in Nico's keeping. Kirk's sentence stayed with him.
+
+&emsp;&emsp;“Are we going to come back?” Kirk asked.
+
+&emsp;&emsp;“If we want to.”
+
+&emsp;&emsp;“And if we don't?”
+
+&emsp;&emsp;“Then we don't.”
+
+&emsp;&emsp;Kirk nodded. He was beginning to understand that the secret could deepen without becoming a command. The key had opened a drawer, not a contract. Nico had given him a new piece of himself and kept another. Kirk could be trusted with the difference.
+
+&emsp;&emsp;The next morning, the house was ordinary. Chad was still looking for the orchard handbell. Dusty was waiting for the survey. Michael had a list of repairs to check. Robert had the revised contractor estimate on his desk. Gabe had sent Kirk a message about Thursday. The world had not rearranged itself around the discovery.
+
+&emsp;&emsp;Kirk saw Nico across the breakfast table. Their eyes met briefly. Nico lifted his coffee. Kirk returned the gesture. The envelopes remained private. The key remained in the bowl. Neither man needed to prove that the night had happened by telling anyone else.
+
+&emsp;&emsp;There were still doors below the third depth, or the suggestion of doors, and a great deal neither man understood. For the first time, Kirk did not feel that understanding all of it was the price of being allowed to return. He had wanted to know what the key opened. He had learned one thing. The rest could wait.

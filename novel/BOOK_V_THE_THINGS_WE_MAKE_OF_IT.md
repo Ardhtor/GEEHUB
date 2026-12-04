@@ -7219,3 +7219,54 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 &emsp;&emsp;On the walk home, Gabe said he had liked the part where the trees seemed to have too many distances. “I wouldn't want it every day,” he added. “But I liked seeing something I couldn't immediately file away.” Dusty said that was fair, provided they kept the distinction between liking an experience and understanding its cause. Michael wanted the speaker charged before the next visit. Chad wanted a larger cooler and a better name for the expedition. Nico wanted to return only when they had a clear reason, and Kirk agreed. The clearing had given them a strange afternoon. It had not earned unlimited access to them.
 
 &emsp;&emsp;At the house, the others drifted into their separate evenings. Dusty sorted his notes. Michael checked a loose fitting on the porch rail. Chad sent Gabe a photograph of a measuring wheel wearing a paper crown. Kirk found Nico in the dim music room, where the silence felt chosen rather than imposed. He stood behind him and set both hands against Nico's chest. Nico covered one of Kirk's hands with his own and leaned back, smiling faintly beneath his beard. Outside, the woods were dark and entirely ordinary. Neither man needed them to be anything else tonight.
+
+
+## Chapter XLIX — The Wormhole Between Them
+
+&emsp;&emsp;They returned to the clearing with a plan that was mostly a list of things not to do. Robert had confirmed that the northern service path remained closed, and nobody intended to test the grounds manager's patience by approaching it. Michael brought a first-aid kit and a length of bright survey tape. Dusty brought the map and a notebook. Gabe brought a compass, though he admitted he did not expect it to settle anything. Chad arrived carrying two camping chairs, a bag of oranges, and a hand-painted sign that read EXPEDITION TO THE OTHER SIDE, with OTHER misspelled. “It's a working title,” he said. Nico brought water. Kirk brought the speaker, fully charged this time.
+
+&emsp;&emsp;The amber seam appeared before they had finished laying out the food. It ran across the stone, divided into five lines, and then did something none of them had seen before: the lines bent upward. They rose from the surface like fine threads of light, meeting above the stone in a narrow oval. The air inside the oval did not look dark. It looked farther away than the air around it, as if the clearing had acquired a second horizon and folded it upright. Beyond that horizon stood the same trees, but arranged at impossible distances. One branch seemed to extend for miles. A leaf drifted toward them and took several seconds to cross a space no wider than a hand.
+
+&emsp;&emsp;“That's a hole,” Chad said. “A wormhole. I knew the Boundary Beast was right.”
+
+&emsp;&emsp;“You knew no such thing,” Michael replied, though he had stepped closer to see whether the light cast a shadow. It did not. Dusty checked the compass. The needle turned once, paused, and pointed toward the oval; when he moved three paces to the left, it pointed down. Gabe wrote both observations without trying to reconcile them. Kirk felt the old pressure in the clearing, but this time it was not pulling at his chest. It seemed to be coming from the space between the men, as though the opening had formed around their shared attention rather than around the stone.
+
+&emsp;&emsp;Nico stood beside him. “We can leave it alone.”
+
+&emsp;&emsp;“Do you want to?”
+
+&emsp;&emsp;“I want to see what it is. I don't want any of us going in because the others are going in.” Nico looked around the circle. “One at a time, say what you actually want.”
+
+&emsp;&emsp;Michael wanted to inspect the edge, but not cross it until he understood whether it had a stable boundary. Dusty wanted a record of the opening and a way to mark their return point. Gabe wanted to go, provided the others agreed to come back together. Chad wanted to go immediately, but accepted the pause when Michael asked him to wait. Kirk wanted to cross with Nico, not ahead of him and not as a test of courage. Nico said he wanted the same. They agreed on a simple rule: if anyone called to turn back, everyone turned back. Michael tied the survey tape to a low branch beside the stone, not to the opening. Dusty marked their position on the map. It was not a guarantee. It was the best ordinary preparation they could make.
+
+&emsp;&emsp;The first step did not feel like stepping through a door. It felt like the instant after waking from a dream when the room is familiar but the distance to the ceiling has not yet settled. Kirk crossed beside Nico, their hands clasped. For one brief moment Kirk saw the clearing from above and below at once: the men entering, the men still standing outside, and a third view in which the trees formed a vast wheel turning slowly around a point that had no centre. Then his boots met soft ground. Nico's hand remained in his. The others came through close behind them, each with the same small pause of astonishment, and the oval closed without a sound.
+
+&emsp;&emsp;They were in a forest, but not the forest they had left. Its trunks were pale as old bone, with bands of amber light suspended inside the wood. Ferns grew in broad spirals. The sky held the colour of late afternoon, though the sun was nowhere to be found. A stream crossed the path and flowed upward over a low stone shelf, its water breaking into bright beads that hung in the air before joining the current again. In the distance, the trees curved inward like the ribs of an enormous vaulted hall. It was beautiful in a way that made Chad stop talking.
+
+&emsp;&emsp;“Everybody still here?” Michael asked.
+
+&emsp;&emsp;They answered in turn. Dusty checked the tape spool. Its loose end remained visible, trailing from the place where they had crossed, though the line stretched farther than the clearing could possibly contain. Gabe took a bearing. The compass needle spun, then settled on a direction that changed whenever he looked away. Chad crouched to inspect a patch of moss and discovered that the tiny leaves were shaped like open hands. “I am not touching the friendly floor,” he announced. “I have learned from previous expeditions.”
+
+&emsp;&emsp;They walked together, keeping the stream on their left. The place did not seem hostile, but it was not passive. When Michael stepped toward a low arch between two trees, the arch shifted farther away. When Dusty suggested they stop and record the change, it returned to its original distance. The forest seemed to answer attention, not force. Kirk noticed that the amber bands brightened when the group stayed close and dimmed when they spread too far apart. Nico noticed it too. He squeezed Kirk's hand once, not as a warning but as a quiet confirmation that they were seeing the same thing.
+
+&emsp;&emsp;The path opened onto a clearing with a round pool at its centre. Above the water hung a second oval, smaller than the first, showing their own clearing on the other side. They could see the blanket, the chairs, the bag of oranges, and the survey tape tied to the branch. Their world was close enough to recognise and far enough away to make the sight unsettling. Dusty approached the pool but stopped at its edge. The reflection did not show his face. It showed the group as they had been a few minutes earlier, standing around the first opening and deciding whether to cross.
+
+&emsp;&emsp;“It's showing the decision,” Gabe said.
+
+&emsp;&emsp;“Or recording it,” Dusty replied. “We shouldn't decide which.”
+
+&emsp;&emsp;Chad leaned toward the water. His reflection wore the paper crown he had once put on the Boundary Beast's measuring wheel. He straightened abruptly. “Right. That's enough personal commentary from the pond.”
+
+&emsp;&emsp;A low vibration passed through the clearing. The second oval narrowed. Michael said they should return while the route was visible. Nobody argued. Kirk looked at Nico. Nico looked back, and their clasped hands loosened only long enough for Kirk to brush his thumb across Nico's knuckles. They had come through together. They would leave together. The thought was not grand; it was simply the agreement they had made.
+
+&emsp;&emsp;The return path was not where they expected. The stream now ran on their right, and the pale trunks had rearranged themselves into a corridor. Dusty kept the map open. Gabe called out each change he noticed. Michael counted the men every few steps, while Chad, unusually quiet, walked close enough that his shoulder brushed Michael's. Nico stayed beside Kirk. Their hands met again when the corridor narrowed, and the familiar warmth of Nico's palm helped Kirk ignore the forest's attempt to make the distance ahead look endless.
+
+&emsp;&emsp;At the end of the corridor the first oval waited, showing the ordinary clearing. The survey tape still hung from the branch. The speaker sat on the blanket. The oranges had not moved. They crossed one after another, with Kirk and Nico together at the centre of the group. The light folded shut behind them. For several seconds no one spoke. Then Chad picked up the sign he had brought and turned it over. On the back, in his own handwriting, were the words WE WENT TO THE OTHER SIDE. He stared at them. “I don't remember writing that.”
+
+&emsp;&emsp;“You wrote it in the car,” Gabe said. “You were practising.”
+
+&emsp;&emsp;“Well, it's accurate now.”
+
+&emsp;&emsp;They did not try to reopen the wormhole. Michael checked everyone for injury or disorientation. Dusty recorded the time, the sequence, and the fact that the tape had remained attached to the same branch. Gabe wrote down the forest's details before conversation could blur them. The compass had returned to an ordinary north, though its needle trembled when pointed toward the stone. Kirk and Nico stood a little apart, still holding hands. Nico leaned down and pressed his forehead briefly to Kirk's. Neither needed to explain what the crossing had meant to them. They had chosen it separately, entered together, and come back by the same agreement.
+
+&emsp;&emsp;The picnic had become late lunch. They ate roast chicken sandwiches with sharp cheddar, lettuce, and pickled peppers; cold corn with butter and black pepper; orange wedges; and the last of Chad's brownies. The food was ordinary, and they were grateful for it. Chad declared that the Boundary Beast would require a proper expedition patch. Michael said the Beast could have one after it passed a safety inspection. Dusty closed his notebook only after every man had checked his account. The wormhole remained a fact they had experienced and a mystery they had not earned the right to command. When they finally packed up, the stone was plain, the trees were still, and the path home led where a path ought to lead.

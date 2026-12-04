@@ -433,3 +433,8 @@ A companion scene in `lore/IAN_GABE_KIRK_TRIANGLE.md` makes Kirk's initiative ex
 ## Kirk and Nico Parra — Shared Affinity for Darkness — 4 December 2026
 
 New lore record `lore/KIRK_AND_NICO_DARKNESS.md` establishes that Kirk and Nico Parra both like darkness. This adds dimension to, rather than overwrites, Kirk's established association with light. Kirk can value clarity, warmth, visibility, and recognition while also enjoying darkness as quiet, privacy, and freedom from performance. The record preserves Joey's distinct darkness motif and avoids treating light/darkness as moral opposites. Nico's preference is recorded without inventing further personality traits; its relational meaning is left to emerge through future scenes.
+
+
+## Kirk and Nico Parra — “The Room Below the Light” — 4 December 2026
+
+Expanded `lore/KIRK_AND_NICO_DARKNESS.md` with a consequential shared secret: Nico alone knows the sealed room in Kirk's mental space, a private place holding feelings Kirk fears will be mistaken for the whole of him. Kirk asked Nico to keep its existence private; Nico agreed, but refused an unconditional promise to conceal harm. The scene “The Door Under the Stairs” establishes their trust through honest limits rather than simple agreement. The room is not proof of hidden evil, and Nico is neither keeper nor cure. This deepens Kirk's own relationship to darkness without replacing his light motif or Joey's distinct darkness association. It also creates an unresolved ethical pressure: Nico carries a confidence that could affect how the others understand Kirk.

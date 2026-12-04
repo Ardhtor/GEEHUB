@@ -5974,3 +5974,106 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;He kissed Kirk once more, then went upstairs. In the morning he would read the contractor's breakdown, walk the north boundary, and decide whether the revised estimate deserved another meeting. Kirk would have his own day. The evening had mattered without becoming an obligation, and Robert was content to leave it that way.
 
+
+## Chapter XL — The Work That Could Be Signed
+
+&emsp;&emsp;The second week did not end with a ceremony. It ended with a truck waiting at the west gate while two men checked a revised dispatch sheet against the load that had actually arrived. The driver had been given the old bay number, the yard had received the corrected one, and the difference had cost them eleven minutes. Nobody called it a disaster. Nobody erased it either. Chad stood beside the clipboard with his beard still damp from the mist and read the entries twice, moving his thumb down the columns as if the numbers might improve under pressure. Ryan leaned against the rail with a paper cup of coffee, watching him work. He had learned not to fill every silence with help. Chad was perfectly capable of finding a mistake; what he sometimes needed was another man who would stay beside him while he did it.
+
+&emsp;&emsp;“It's the old bay on the driver's copy,” Chad said. “We changed it yesterday. I put it in the group message, and the office changed the board, but nobody sent the new sheet out.”
+
+&emsp;&emsp;Ryan looked at the two copies. “Then the board is right and the driver wasn't given the update.”
+
+&emsp;&emsp;“That's what I'm saying.”
+
+&emsp;&emsp;“I know. I'm making sure we say it the same way when we write it down.”
+
+&emsp;&emsp;Chad gave him a look. “You make everything sound like a meeting.”
+
+&emsp;&emsp;“Only when somebody's going to blame you for it.”
+
+&emsp;&emsp;“They can try.”
+
+&emsp;&emsp;Ryan smiled into his coffee. Chad wrote the discrepancy plainly, added the time the correction had been posted, and named the person responsible for sending the revised copy. He did not turn the note into a complaint about the office. The point was to find where the instruction had stopped travelling. The driver was directed to the correct bay, the load was checked again, and the movement continued. The eleven minutes remained in the record. By the time the truck cleared the gate, the crew had already sent the corrected sheet to every person who needed it.
+
+&emsp;&emsp;Michael arrived from the repair area carrying the failed cart component in one hand. He had spent the morning with the supplier's replacement part and had refused to let anyone put the cart back into service until the fit and retaining pin had been checked under load. The first attempt had been close but not right. A washer sat proud of the bracket, and the pin did not seat cleanly. Michael had put the assembly back on the bench rather than asking the crew to make it work by force. He was shorter than most of the men around him, but his shoulders and arms had the compact density of somebody who had spent years lifting, bracing, and carrying materials without wasting movement. He set the component on the table and tapped the edge of the washer.
+
+&emsp;&emsp;“This is the wrong thickness,” he said. “It'll look fine until it takes a side load. Then it'll walk.”
+
+&emsp;&emsp;The yard supervisor asked whether they could use the cart for one last movement and repair it afterward. Michael looked at him without raising his voice.
+
+&emsp;&emsp;“No. The part is not right. The cart stays out.”
+
+&emsp;&emsp;The supervisor glanced at the schedule. “That puts us behind.”
+
+&emsp;&emsp;“Then the schedule is behind. The cart isn't ready.”
+
+&emsp;&emsp;Nobody argued after that. The replacement was returned to the supplier with the measurements attached, and the cart remained tagged out. The crew moved the remaining load with a different approved trolley, which took longer but did not ask anyone to pretend that a faulty component had become safe because the afternoon was busy. Michael recorded the fit issue and the required specification. He did not sign the repair sheet. A correct part would come first; the inspection would come after.
+
+&emsp;&emsp;Dusty arrived just before lunch with the updated storage drawing. He had spent the previous afternoon walking the marked area with the yard team, measuring the clear width between the stacked materials and the vehicle path, then comparing it with the plan that had been used to calculate capacity. The old drawing had counted a strip of ground that had to remain open for turning access. It was not a large area, but the error had been multiplied across every proposed storage row. The yard had not been short of space in the way the first estimate suggested. It had been short of usable space because the plan treated a route as if it were a place to put things.
+
+&emsp;&emsp;Dusty spread the drawing on the table and held down one corner with a mug. He was tall and broad, dressed neatly enough for the property meeting he had come from, but there was dust on the side of one shoe. He pointed out the turning arc, the clear route, and the revised stack positions. The correction reduced the theoretical capacity on paper and increased the capacity they could actually use without blocking a vehicle or forcing a driver into a blind turn. It was the sort of improvement that looked smaller in a presentation and larger on the ground.
+
+&emsp;&emsp;“This is the number I want them to use,” he said. “Not the old one with the turning lane counted twice.”
+
+&emsp;&emsp;Chad leaned over the plan. “So we're saying less fits.”
+
+&emsp;&emsp;“We're saying the right amount fits.”
+
+&emsp;&emsp;“Management's going to like the first number better.”
+
+&emsp;&emsp;“Then management can come stand where the truck turns.”
+
+&emsp;&emsp;Ryan laughed. Dusty smiled but kept his finger on the drawing. He was not interested in winning an argument about a number. He wanted the next driver to be able to make the turn without being told that the plan had already accounted for a space that did not exist. The revised drawing went into the yard file with the measurements, the date, and the names of the people who had checked it. The old drawing was not destroyed. It was marked superseded and kept with the record so nobody could mistake the change for an unexplained reduction.
+
+&emsp;&emsp;At lunch, the crew took over the long table in the break room. Someone had brought roast chicken, still warm in its foil tray, with lemon and black pepper in the skin. There was herbed rice, roasted carrots, a bowl of black beans, chopped tomato and onion, pickled cabbage, sliced jalapeños, tortillas wrapped in a clean towel, and a tub of sour cream. Chad made a large plate and went back for another tortilla before he had finished the first. Ryan put chicken and rice into his, then added cabbage and a spoonful of beans. Michael ate standing for a while, reading the supplier's message on his phone, until Dusty told him the food would not become more useful if he stared at it. Michael sat down. Micah arrived with Kirk's lunch and a separate container for himself. He had brought Kirk a portion because he knew he had a long afternoon, not because anyone had assigned him to feed the room. He set the container down, asked Kirk whether he wanted the jalapeños kept separate, and accepted the answer without making a performance of remembering.
+
+&emsp;&emsp;Kirk joined them after the first round of plates had been filled. He had spent the morning reviewing the trial record with the people who would have to maintain it after the temporary schedule ended. He did not want a report that made the crew look flawless. He wanted a report that showed where the work had improved, where it had cost time, and where the system still depended on one person remembering something that should have been written down. The eleven-minute dispatch delay was included. So were the two late deliveries from the first week, the cart defect, the revised storage plan, and the decision to stop the cart rather than force the part into place. The record also showed the movements that had gone smoothly and the small adjustments the crew had made without needing a supervisor to tell them twice.
+
+&emsp;&emsp;Micah pulled out the chair beside him, but he did not assume Kirk would take it. Kirk chose the seat, set down his plate, and thanked him for bringing lunch. Micah nodded and returned to his own food. There was no need to turn a familiar kindness into an announcement. They ate with the others, listening to Chad argue that the yard needed a better way of getting corrected sheets to drivers, and Ryan suggest that the driver copy should be generated from the same approved record as the board. Dusty asked who would own the change. Michael said whoever maintained the dispatch system had to test it before the crew relied on it. The conversation moved from complaint to proposal because the men kept asking who would do the work and how they would know it had been done.
+
+&emsp;&emsp;After lunch, the review meeting took place in the small office beside the dispatch room. The crew came in together, but they did not speak as a single voice. Chad described the late delivery and the missing revision. Ryan explained the proposed way to keep the board and driver copy in step. Michael gave the repair status and stated the exact condition under which the cart could return to service: correct component, seated retaining pin, and a loaded inspection. Dusty explained the corrected capacity drawing and the turning route that had to remain clear. Each man answered questions about his own part. Nobody asked Micah to explain Kirk's lunch or his presence. Micah was there because he had helped with the provisions and had asked to hear the review; when the discussion turned to the yard's maintenance contract, he listened but did not offer himself as free labour.
+
+&emsp;&emsp;The supervisor proposed keeping the schedule as written and treating the eleven-minute delay as an exception. Chad disagreed. The schedule could remain, but the missing update was not an exception to be absorbed by the driver. The dispatch process had to change. Ryan supported him, adding that a correction was only useful if it reached the person expected to act on it. Michael said the cart could not be counted as available until the inspection was complete. Dusty said the capacity figure had to use the revised drawing. The supervisor looked at the four men and then at the report. He asked whether they were proposing a new schedule.
+
+&emsp;&emsp;“No,” Chad said. “We're proposing that the schedule stop pretending the paperwork updates itself.”
+
+&emsp;&emsp;The room laughed, including the supervisor. The laugh did not weaken the point. They agreed to keep the two-week schedule as the working pattern, with a dispatch correction process, a clear exception field, the cart excluded until its inspection passed, and the revised storage drawing adopted as the only current capacity plan. The crew would retain authority to stop a movement when the equipment, route, or instruction did not meet the agreed conditions. A further review would take place after a month of ordinary operation, not because the trial had failed but because two weeks was enough to identify changes and not enough to establish every seasonal condition.
+
+&emsp;&emsp;The decision was written into the minutes. Chad checked the spelling of the bay number twice and still missed a letter in the word “superseded.” Ryan saw it and quietly corrected the copy before it went out. Chad noticed, gave him a look, and let the correction stand. Michael signed only the repair status he could verify. Dusty signed the drawing he had measured. The supervisor signed the schedule and the review conditions. No one signed for the supplier's part, because it had not arrived. The blank space on that line was more accurate than a reassuring mark.
+
+&emsp;&emsp;Robert spent the morning at the estate office with the contractor's revised estimate open on his desk. The promised breakdown had arrived before breakfast. It was longer than the first version and no more convincing. The mobilisation charge appeared twice under different descriptions, and the drainage allowance had been calculated from an older site plan. Robert did not accuse anyone of dishonesty. He marked the lines, attached the current survey, and asked for a revised estimate that identified the work, the quantity, the responsible subcontractor, and the basis of each allowance. He also asked for a site meeting before any work began. The contractor called him shortly after ten and said the figures were standard.
+
+&emsp;&emsp;“Standard isn't the same as explained,” Robert replied. “I'm not asking you to make it cheaper. I'm asking you to tell me what I'm buying.”
+
+&emsp;&emsp;The contractor was quiet for a moment, then agreed to check the duplicate charge. Robert put the phone down and went outside to walk the north boundary. The drainage line crossed a shallow dip beyond the trees, and the old plan placed the outlet several feet from where the ground showed evidence of water. He took photographs from the same points as the survey and made a note of the wet ground. He would not approve the work until somebody qualified had checked the levels. It was not a dramatic refusal. It was the ordinary discipline of not paying for a drawing that did not describe the land.
+
+&emsp;&emsp;Michael came by later in the afternoon on his way back from a construction job. Robert asked whether he would look at the estimate with him. Michael agreed to read it, but said at once that he was not the person to certify the drainage design. He could tell Robert whether the quantities and sequence made sense as a construction proposal; he could not replace a surveyor or engineer. Robert appreciated the distinction. They sat at the kitchen table with the papers between them. Michael found a line that bundled excavation, spoil removal, and reinstatement into one allowance without giving a quantity for any of them. He marked it and wrote a question in the margin. He also noticed that the estimate assumed access for a small machine across a strip of ground that was not shown as a permitted route.
+
+&emsp;&emsp;“You need them to tell you where the machine goes,” Michael said. “And what they're taking out. If they can't give you that, you don't know whether the number is reasonable.”
+
+&emsp;&emsp;Robert nodded. “That's what I thought.”
+
+&emsp;&emsp;“I can help you read the sequence. I can't sign off the ground.”
+
+&emsp;&emsp;“I wouldn't ask you to.”
+
+&emsp;&emsp;Michael left the papers with Robert and went to wash the dust from his hands. Robert thanked him for the time and asked whether he wanted dinner. Michael said he had plans, but might come by another evening. Robert did not press him. He had asked for help with a defined question and received it. That was enough.
+
+&emsp;&emsp;Kirk heard about the review later, when Robert found him in the sitting room with a book open on his lap. Robert told him the crew had kept its schedule but refused to hide the paperwork failure inside the delay. He described Michael's help with the estimate and the limits Michael had set. Kirk listened, then asked whether Robert felt better about the contractor.
+
+&emsp;&emsp;“I feel better about the questions,” Robert said. “The answers still have to arrive.”
+
+&emsp;&emsp;Kirk closed the book around one finger. “That's a useful distinction.”
+
+&emsp;&emsp;“It's an expensive one if you get it wrong.”
+
+&emsp;&emsp;Robert sat beside him, leaving enough room for Kirk to decide whether to close the distance. Kirk moved nearer and rested his shoulder against Robert's arm. Robert put his hand over Kirk's for a moment, then let it settle between them. They did not turn the crew's decision or the contractor's estimate into a lesson about their relationship. They were simply two men sharing the end of a day, with work still waiting for each of them in the morning.
+
+&emsp;&emsp;At dinner, the kitchen served baked potatoes split and filled with butter, sharp cheddar, chopped scallions, and slow-cooked beef with onions. There was a bowl of green salad with cucumber and pickled red onion, warm rolls, and a dish of roasted broccoli with lemon. The men ate at the long table. Chad retold the dispatch problem with the letter in “superseded” as the funniest part, though Ryan pointed out that the missing update had cost more time than the spelling. Dusty said the corrected storage drawing had already been sent to the yard file. Michael said the cart was still out. Micah asked Kirk whether he wanted another roll and accepted his no. Robert listened more than he spoke. He had his own appointment to arrange, and the crew had its own month of ordinary operation ahead.
+
+&emsp;&emsp;When the meal was over, Kirk stepped out onto the terrace with Robert. The air had cooled, and the estate lights marked the drive without making the trees look less dark. Robert told him the contractor had agreed to return with a proper breakdown and the surveyor's details. Kirk asked whether he trusted him. Robert said he trusted the next document to be more useful than the last, which was not the same thing as trusting the contractor. Kirk laughed softly. Robert looked pleased that he had made him laugh, then turned back toward the house.
+
+&emsp;&emsp;The crew's trial had ended, but its work had not. The schedule remained in force, the cart remained out of service, the corrected plan had replaced the old capacity figure, and the dispatch process had a change to prove. Robert's estimate remained unsigned. Michael had helped without pretending to be an engineer. Chad had written the discrepancy down, Ryan had made the correction travel, Dusty had measured the space that existed, and the supervisor had accepted a limit he could not erase with a signature. The men had not finished everything. They had made it harder for unfinished work to disguise itself as completed work.
+
+&emsp;&emsp;Kirk stayed beside Robert until the terrace grew cold. Then he went inside when he was ready, and Robert followed a little later. Neither man had been waiting for the other to decide what the evening meant. It had been enough to share it, and to leave tomorrow open.
+

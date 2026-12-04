@@ -341,3 +341,92 @@ They stayed until the lamp began to feel too bright against the dark windows. Wh
 On the walk back, Ian fell into step beside him. Kirk walked on his other side. No one claimed the moment as proof of a settled arrangement. Gabe's connection with each man remained its own thing, and the three of them had not decided what shape the future would take.
 
 But Gabe had learned something more useful than certainty. He could want to be found without turning his absence into a trap. He could let someone come toward him, and he could meet them there.
+
+
+## Kirk Goes Looking
+
+The next time Gabe was absent, Kirk noticed it before anyone mentioned him.
+
+It was not a dramatic absence. His chair was empty after lunch, his mug had been rinsed and left upside down beside the sink, and the small adjustments he had been making to the Canvas equipment were still written on the board. There was no note asking anyone to look for him. No lamp left burning. Nothing that could be mistaken for an invitation.
+
+Kirk found himself looking toward the door anyway.
+
+He could have waited. He could have asked Ian whether he had heard from Gabe, or let the afternoon carry on until Gabe returned on his own. Instead, he put his jacket on and went to look.
+
+He began with the places Gabe used when he wanted to be near people without having to participate in every conversation. The practice room was empty. The courtyard had only a groundsman moving a hose. Kirk checked the small workroom where the Canvas equipment was kept and heard a faint scrape from behind the half-open door.
+
+Gabe was kneeling beside a case, sorting a set of fittings into separate trays. He looked up, surprised.
+
+“Kirk.”
+
+“Hey.”
+
+“Everything all right?”
+
+“Yeah. I was looking for you.”
+
+Gabe's hands paused over the tray. The old reflex crossed his face: the quick search for a reason, a problem, some explanation that would make the attention easier to receive.
+
+“Did something happen?”
+
+“No.” Kirk leaned against the doorframe. “I just wanted to see you.”
+
+Gabe looked back at the fittings. “You came all the way over here for that?”
+
+“Apparently.”
+
+A smile threatened at the corner of Gabe's mouth. “You could have sent a message.”
+
+“I could have. I wanted to find you.”
+
+The difference was small in wording and large in feeling. Kirk had not come because Gabe had gone missing, or because Ian had asked him to check. He had not come to resolve the previous evening or make sure Gabe was behaving more openly. He had simply wanted his company, and had followed that want through the building.
+
+Gabe set down the fitting he was holding. “I'm not very interesting when I'm sorting hardware.”
+
+“I've seen you do more interesting things. I still came.”
+
+“That sounds like a criticism.”
+
+“It's an observation.”
+
+Gabe laughed, and Kirk felt the room become easier. He stepped inside, careful not to crowd the open case.
+
+“Can I help?”
+
+“You can hand me the smaller tray. The one by your foot.”
+
+Kirk passed it over. Gabe showed him where the fittings belonged, and for a while they worked without needing to turn the visit into a conversation. Kirk was not especially good at identifying the pieces, but he listened when Gabe explained the differences. He asked a few questions, made one wrong guess, and accepted the correction without pretending he had meant something else.
+
+When the trays were finished, Gabe sat back on his heels.
+
+“Did you need something from me?” he asked.
+
+“No.”
+
+“Are you sure?”
+
+“Gabe, I came because I wanted to spend some time with you. That's the whole reason.”
+
+Gabe looked at him for a moment. “I'm not used to being looked for when nothing's wrong.”
+
+Kirk understood that he was being trusted with something small and unguarded. He did not turn it into a speech.
+
+“Then we can get used to it.”
+
+Gabe lowered his eyes, smiling now. “You say things like they're easy.”
+
+“I don't think they're easy. I think they're worth doing.”
+
+They carried the trays to the shelf together. Gabe locked the case and asked whether Kirk had eaten. Kirk said he had, although not very well. Gabe suggested they find something better, and Kirk agreed. They walked toward the kitchen at Gabe's pace, talking about an ordinary afternoon and the strange collection of parts that seemed to accumulate whenever anyone tried to improve the equipment.
+
+At the corridor, Gabe slowed.
+
+“I'm glad you came,” he said.
+
+“I'm glad I did.”
+
+Kirk did not ask him to promise that he would be easier to find next time. Gabe did not promise to leave a signal. The next time might be different; he might want solitude, or company, or the freedom to decide without explaining himself. Kirk could respect that without pretending his own desire had disappeared.
+
+He wanted to find Gabe. Not only when Gabe was missing, and not only when someone needed to make sure he was all right. He wanted the ordinary privilege of knowing where Gabe might be, of going to meet him, of being welcomed when he arrived.
+
+For that afternoon, Gabe let him have it.

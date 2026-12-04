@@ -58,3 +58,65 @@ Word counts below are whitespace counts of the chapter body, excluding the headi
 3. Resolve the LXXII/LXXIII title collision only after the two endings have been read as one continuous movement.
 4. Review the LXIII–LXVI alternate sequence separately; do not splice it into the rewritten opening merely because the numerals overlap.
 5. Only after those decisions, refresh the expansion register and the reader-facing contents.
+
+
+## Adjacent-sequence review: LXVI–LXXIII
+
+**Reviewed:** 4 December 2026. This pass reads the chapter endings and openings as one sequence, rather than treating matching numerals as evidence of continuity.
+
+### LXVI is the unresolved hinge
+
+The rewritten Chapter LXVI, “The Keeper of the First Stop,” is a short metafictional transition: Bill touches the metal stop, the chamber opens onto the accumulated world, and the stranger and the four men pass through. Continuation 02's LXVI, “The Chair,” belongs to a different LXIII–LXVI sequence: the men return to the dining room, find the faceless figure in the sixth chair, and the Serum rises as the eyes open below the seventh well. Continuation 03 begins LXVII at the abandoned building above that well, with the stranger carrying the wooden handle.
+
+These are not interchangeable versions of one scene. The rewritten LXVI's open-world transition does not currently establish the abandoned building, the old well, the chalk mark, or the stranger's arrival at the dining table. The expanded LXVII supplies those concrete details but does not bridge the rewritten LXVI. **Decision:** retain the rewritten LXVI as the principal branch text for now; preserve Continuation 02 LXVI and Continuation 03 LXVII as alternate sequence material. Before adopting the expanded LXVII, write or locate a transition that makes the abandoned building and the stranger's handle part of the same journey without erasing Bill's first-stop event.
+
+### LXVII — prefer the expanded scene as a development source, not yet as canon
+
+The 2,979-word Continuation 03 version gives the men a legible first encounter with the abandoned building: they mark the entrance, inspect the structure, distinguish what can and cannot be verified, and keep a route behind them. Kirk's structural caution, Tyler's observation, Luke's route-keeping, Joseph's restraint, and the stranger's perception of light below all contribute different information. It makes the later house sequence materially easier to follow. The 243-word rewritten version preserves the eyes and the Voice but removes nearly all of that orientation.
+
+**Decision:** the expanded version is the stronger scene-development candidate. Keep its building survey, chalk mark, and differentiated observations available for selective incorporation once the LXVI hinge is resolved. Do not promote it as a replacement yet.
+
+### LXVIII — preserve the unnamed man's agency and the first contact
+
+Both versions centre the figure in the sixth chair and Luke's contact with him. The rewritten version already includes the important response: Joseph steadies Luke, the others maintain contact, Luke stops trying to pull away, and the figure says he can stay. The expanded version develops the same event across several thousand words, with the figure receiving a first hand rather than being treated as an empty vessel to be filled. Its ending records the contact as a relation and deliberately leaves the figure unnamed.
+
+**Decision:** retain the rewritten version's clear consent-and-release beat as a required element. Use the expanded version as a source for the room's sequence logic and the figure's emerging agency, but compress repeated explanation. Neither version should imply that Luke's first contact grants ownership, identity, or a duty to follow the group.
+
+### LXIX — keep the contradiction; reduce the explanatory repetition
+
+The expanded version makes the first man's claim—“I was here before anyone looked”—a genuine epistemic problem. Tyler distinguishes an image shown to witnesses from an image that originated with a witness; Kirk sees that “above” and “below” may be locally accurate without being absolute; Joseph considers whether the host is protecting the house or its occupants. These are useful character-specific responses. The rewritten version compresses the event and contains an accidental repeated sentence about the host lowering his head.
+
+**Decision:** the expanded passage is the better source for character reasoning, but it needs a tightening pass. Preserve the unresolved distinction between the first man and the figure in the sixth chair. Do not explain the first man's origin or collapse the host's architectural “below” into the first man's different claim.
+
+### LXX — the ascent needs a structural edit before acceptance
+
+The expanded version's nine hours against one minute is a strong governing fact, and its repeated rooms allow each level to preserve a different observation. The 7,602-word treatment, however, risks making the ascent itself an inventory. The rewritten version is only 304 words and gives the chair episode a clear physical consequence for Luke, but it omits the larger traversal. The expanded chapter's ending says the ascent continues and that the men have reached a view of the house as part of a larger world; it does not yet deliver a clean transition to the mouth.
+
+**Decision:** retain the nine-hour/one-minute relationship and the idea that levels preserve distinct aspects of arrival. Edit the expanded version around a small number of consequential thresholds, keep the chair episode if it changes Luke's situation, and make the endpoint lead unmistakably into LXXI. Do not accept the full-length draft unchanged.
+
+### LXXI — the descent is a choice, not a verdict
+
+The expanded version makes the route to the mouth physical and inspectable: the lowest stair, the wall that opens, the underground city, and the stranger's continued attention to the route behind the group. It ends with the first man having entered the mouth and the group refusing to label the act a sacrifice, victory, or return. The rewritten version is shorter and more declarative; it preserves the essential exchange in which the first man chooses to go down despite Joseph asking him to stay.
+
+**Decision:** preserve the expanded version's physical route and the explicit refusal to impose a moral label. Preserve the rewritten version's directness about the man's choice. The next chapter must show consequences, not retroactively convert the choice into a sacrifice or rescue.
+
+### LXXII — the expanded ending gives the better bridge forward
+
+Both versions end with the first man returning, carrying the eyes/darkness of the lower place, and saying, “You left the door open.” The expanded version gives the room a more stable physical aftermath: water returns through the floors, the sixth place remains occupied, the stranger keeps the wooden handle, and each man notices a different part of the house's new level. Its final line, “The door remained open. The house continued to grow,” is a clean forward-facing beat. The rewritten version has the same core event in a much shorter form.
+
+**Decision:** prefer the expanded ending's differentiated reactions and explicit open-door image as the working base, subject to resolving the LXVI hinge and editing the preceding ascent. Keep the returned man distinct from the faceless figure; the text has not established that they are the same being.
+
+### LXXIII — title collision is real; the continuation itself is viable
+
+The Final Movement's LXXIII opens immediately after “You left the door open.” It develops the returned man's account of the discarded versions, the sixth figure's identity as the room, and the house as an archive of events. Joseph's distinction—remembering versus wanting to remember—leads the group to leave rather than feed the house more explanations. This is a direct continuation of the LXXII ending, not an unrelated chapter. The duplicated title obscures that progression.
+
+**Decision:** retain the LXXIII scene as the current continuation candidate. Recommend retitling it **“The House That Wanted to Remember”** when the final sequence is consolidated; preserve “The Door Left Open” as LXXII's title. This is an editorial recommendation, not a change to the source file.
+
+### Consolidated editorial position
+
+- Keep the Rewritten Opening as the principal branch and do not merge any alternate source yet.
+- The expanded Continuation 03 scenes are strongest as development material for LXVII–LXIX and LXXII; LXX requires a substantial structural edit; LXXI should retain its physical route and unforced account of the first man's choice.
+- The single blocking continuity issue is the jump from rewritten LXVI's first-stop chamber to Continuation 03's abandoned building. Resolve that transition before promoting the expanded run.
+- Retain the distinction between the first man and the sixth-chair figure, and retain the difference between the host's architectural account and the first man's claim about direction.
+- The LXXII/LXXIII title collision can be resolved by renaming the latter to “The House That Wanted to Remember” at consolidation. Do not alter the source file before the chapter sequence is accepted.
+- Continuation 02 LXIII–LXVI remains a coherent alternate dinner/house sequence and should be reviewed separately, not spliced into the rewritten branch.

@@ -1,0 +1,79 @@
+{
+  "id": "scheduled-recording-00260",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "common-table",
+  "position": {
+    "x": 50,
+    "y": 8,
+    "z": 0
+  },
+  "camera": {
+    "x": 50,
+    "y": 8,
+    "z": 1.7,
+    "heading": 220,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "chase",
+    "scale": 19.14,
+    "priorScale": 19.1,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 19.14,
+    "clearance": 0.0522,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 0.96,
+    "relation": "A TABLE IS SET"
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "cedar-house",
+      "name": "CEDAR HOUSE"
+    },
+    {
+      "type": "region",
+      "id": "common-table",
+      "name": "THE COMMON TABLE"
+    },
+    {
+      "type": "relation",
+      "title": "A TABLE IS SET"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 19.1,
+      "to": 19.14
+    },
+    {
+      "property": "location.regionId",
+      "from": "cedar-house",
+      "to": "common-table",
+      "relation": "A TABLE IS SET"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0524,
+      "to": 0.0522
+    }
+  ],
+  "intent": "LONG PLAY / CEDAR HOUSE → THE COMMON TABLE / CHASE",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 260,
+    "previousRegionId": "cedar-house",
+    "regionId": "common-table",
+    "relation": "A TABLE IS SET",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 19.1,
+    "scaleBaselineTo": 19.14
+  },
+  "timestamp": "2026-12-04T09:58:06.955Z"
+}

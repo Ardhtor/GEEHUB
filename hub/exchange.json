@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-03T19:24:51.588Z",
+  "generated": "2026-12-04T09:58:06.955Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00260",
+      "at": "2026-12-04T09:58:06.955Z",
+      "from": "geehub-long-play",
+      "to": "chase",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / CEDAR HOUSE → THE COMMON TABLE / CHASE",
+      "body": "The world crossed the existing relation \"A TABLE IS SET\" from CEDAR HOUSE into THE COMMON TABLE. Scale increased from 19.10× to 19.14×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00260",
+      "live": true,
+      "regionId": "common-table",
+      "previousRegionId": "cedar-house",
+      "relation": "A TABLE IS SET"
+    },
     {
       "id": "scheduled-long-play-00259",
       "at": "2026-12-03T19:24:51.588Z",
@@ -1482,21 +1497,6 @@
       "regionId": "deep-lore",
       "previousRegionId": "veyrthalis",
       "relation": "DEPARTURE LEAVES A SHAPE"
-    },
-    {
-      "id": "scheduled-long-play-00163",
-      "at": "2026-11-06T02:44:38.964Z",
-      "from": "geehub-long-play",
-      "to": "andrew",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / DISCOVERY → VEYRTHALIS / ANDREW",
-      "body": "The world crossed the existing relation \"THE DOOR REMEMBERS\" from DISCOVERY into VEYRTHALIS. Scale increased from 12.82× to 12.90×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00163",
-      "live": true,
-      "regionId": "veyrthalis",
-      "previousRegionId": "discovery",
-      "relation": "THE DOOR REMEMBERS"
     }
   ]
 }

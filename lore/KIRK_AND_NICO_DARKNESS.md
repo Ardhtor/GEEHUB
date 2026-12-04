@@ -270,3 +270,8 @@ They climbed back to the house with the coffees gone cold and the pastries untou
 “Yeah.”
 
 They took the long corridor past the dark windows. Neither asked to read the other's envelope. The key was no longer a question that had to be answered immediately. It had opened one small drawer, and the two men had discovered that a shared secret did not require them to surrender every private thing inside it.
+
+
+## Book V Consequence — The Key He Did Not Take
+
+Chapter XLIII, “The Key He Did Not Take,” carries the triple descent into ordinary life without converting the inner architecture into a literal public mystery. Kirk remembers the brass key and chooses not to treat it as a dare. Nico respects that choice and remains available without becoming the sole place where Kirk can be honest. Kirk tells Joey, without revealing the room or the secret, that he is tired of being the bright one that night. Joey accepts the statement without demanding an explanation; this is a separate, truthful intimacy, not a breach of Nico's confidence. The distinction is now canon: Nico alone knows the room and its three depths, while Kirk may share ordinary truths with others without disclosing the secret. The key remains below, unopened. Their next descent is a choice, not an obligation.

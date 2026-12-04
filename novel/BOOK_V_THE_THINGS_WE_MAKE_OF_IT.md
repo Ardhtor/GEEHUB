@@ -6889,3 +6889,104 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 &emsp;&emsp;Kirk saw Nico across the breakfast table. Their eyes met briefly. Nico lifted his coffee. Kirk returned the gesture. The envelopes remained private. The key remained in the bowl. Neither man needed to prove that the night had happened by telling anyone else.
 
 &emsp;&emsp;There were still doors below the third depth, or the suggestion of doors, and a great deal neither man understood. For the first time, Kirk did not feel that understanding all of it was the price of being allowed to return. He had wanted to know what the key opened. He had learned one thing. The rest could wait.
+
+
+## Chapter XLVI — The Clearing That Grew Back
+
+&emsp;&emsp;Chad proposed the camping trip because he had found a place in the woods where, according to his map, the old forestry track widened into a clearing beside a spring. He described it as “a proper wilderness situation,” which was difficult to take seriously when he arrived with three coolers, a cast-iron griddle, a battery lantern, and a folding table large enough to host a committee meeting. Michael inspected the tent poles before anyone began unloading. Dusty checked the weather and the access road. Gabe brought a small radio and a bag of coffee. Nico arrived last, wearing his dark baseball cap and carrying a pack that looked modest until he set it down and the ground gave a soft thump. Kirk watched him roll his shoulders beneath the straps. The forest seemed to make room for him.
+
+&emsp;&emsp;They pitched camp on the established site, not in the fern beds or among the young trees. Michael showed Chad how to tension the guy lines so the rain would run off the fly instead of pooling above the sleeping area. Chad insisted he had known that already, then tied a knot that looked like a frightened octopus. Gabe laughed hard enough to have to sit on a log. Nico fixed it without comment. Kirk helped him carry the last tent bag, and their hands brushed when they set it down. Nico leaned close, his beard near Kirk's temple, and Kirk caught the familiar clean scent of soap, pine air, and the faint warmth of the day still held in his shirt. He smiled before either of them said anything.
+
+&emsp;&emsp;The clearing had a second feature that Chad had omitted from his first description. At its far end, beyond the spring, stood a ring of old trees whose trunks widened in unusual, smooth bands. The growth rings were visible on the outside of the bark, broad as belts, each one recording a season in which the trees had added several inches of girth. There was no sign explaining them. A narrow footpath led between the trunks to a flat stone beside the water. Nico went still when he saw it. He had felt the same low, pleasant pressure in the ground that he sometimes noticed near the Growth Grounds: not a voice or a command, just a sense that the place had room for more.
+
+&emsp;&emsp;“This is the bit you left off the map,” Kirk said to Chad.
+
+&emsp;&emsp;“I didn't leave it off. I hadn't found it yet.”
+
+&emsp;&emsp;“You walked right past it.”
+
+&emsp;&emsp;“I was checking the campsite.”
+
+&emsp;&emsp;Dusty looked at the enormous trees. “Let's not assume the place is an attraction. We can look without taking anything from it.”
+
+&emsp;&emsp;They stayed on the path. The flat stone was warm despite the shade, and the spring ran clear over its edge. Nico crouched to touch the water. When he stood, the muscles across his shoulders shifted beneath his shirt, and the fabric pulled more firmly across his chest. Kirk noticed. Nico noticed him noticing.
+
+&emsp;&emsp;“It's a growth place,” Nico said. “But I don't know what kind.”
+
+&emsp;&emsp;Chad's expression brightened. “So you're saying we can get massive in the woods?”
+
+&emsp;&emsp;“I'm saying we don't know,” Nico replied. “And we're not going to find out by charging into it.”
+
+&emsp;&emsp;That became the rule for the afternoon. They would make camp, eat, and see whether the place offered anything voluntarily. Nobody would touch the trees, drink from the spring, or try to force a change. If there was a way to participate, they would decide together and one at a time. Chad called this “a controlled woodland beef-up,” and Michael told him to stop naming things until they had established what they were.
+
+&emsp;&emsp;Dinner was simple and substantial. Chad cooked thick sausages and onions on the griddle while Michael warmed tortillas and laid out beans, grated cheese, chopped tomatoes, and a bowl of pickled jalapeños. Gabe made coffee in a steel pot and managed to spill grounds into the sugar tin. Dusty produced a jar of smoky salsa from his pack and refused to say how long he had been carrying it. They ate outside as the light thinned between the trunks, with hot food in their hands and the smell of woodsmoke moving through the clearing. Nico sat close enough that his knee rested against Kirk's. Every so often Kirk's hand found the broad plane of Nico's chest, a quiet touch through the shirt. Nico leaned into it without interrupting his conversation with Michael about the best way to secure a tarp in a crosswind.
+
+&emsp;&emsp;After dinner, the ring of trees gave off a faint amber light. It was not bright enough to illuminate the campsite, only enough to show the raised bands in the bark. The spring made a soft, steady sound. Nico stood and looked toward it.
+
+&emsp;&emsp;“I want to try,” he said. “One small round. If it feels wrong, I stop.”
+
+&emsp;&emsp;Kirk rose with him. “Do you want me there?”
+
+&emsp;&emsp;“Yes. Close.”
+
+&emsp;&emsp;They walked to the flat stone together. Nico placed both hands on its surface and waited. The warmth moved through his palms and up his arms, a slow pressure like the beginning of a training pump, except it did not come from exertion. His shoulders broadened by a subtle measure. His chest thickened beneath the shirt, the seams drawing taut. He let out a breath, looked down at himself, then laughed once in disbelief.
+
+&emsp;&emsp;“That's new,” he said.
+
+&emsp;&emsp;Kirk set a hand against his chest. The muscle beneath it was fuller than it had been a moment earlier, warm and responsive. Nico covered Kirk's hand with his own. The growth continued for several breaths, then stopped. It had not made him enormous all at once. It had added a clear, satisfying increment, enough that his sleeves sat tighter around his arms and his cap looked smaller above his broad shoulders.
+
+&emsp;&emsp;“How do you feel?” Kirk asked.
+
+&emsp;&emsp;“Like I finished a very good set and skipped the part where I had to earn it.” Nico rolled one shoulder, testing the new range. “Good. No pain. No dizziness.”
+
+&emsp;&emsp;“Then that's enough for tonight.”
+
+&emsp;&emsp;Nico nodded. He stepped away from the stone, and the amber light dimmed. He did not ask for another round. Kirk touched his beard, then leaned in against him for a moment. Nico bent his head and breathed in the familiar scent of Kirk's hair. Their affection was easy in the dark, private without being hidden.
+
+&emsp;&emsp;Chad wanted a turn immediately. Michael made him wait until he had listened to Nico describe the sensation and agreed to stop at the first sign of discomfort. Chad placed one hand on the stone. The response was different: a quick tightening through his back and arms, then a measured increase in the breadth of his shoulders. He grinned so broadly that his beard shifted.
+
+&emsp;&emsp;“I knew the woods liked me.”
+
+&emsp;&emsp;“The woods have not expressed an opinion,” Dusty said.
+
+&emsp;&emsp;“Look at these shoulders.”
+
+&emsp;&emsp;“I am. They're in the way of the path.”
+
+&emsp;&emsp;Gabe declined a turn. He wanted to watch first, and nobody tried to persuade him. Michael chose a small increase in his arms, then stopped with a satisfied nod. Dusty did not participate at all; he was more interested in the spring's flow and whether the amber bands changed when someone approached. He noticed that the light faded when a participant stepped away and returned only when the next person deliberately placed a hand on the stone. The place was not pulling them in. It was answering.
+
+&emsp;&emsp;They made a game of measuring the changes without turning the evening into a contest. Chad stood beside a tree and tried to compare his shoulders to its trunk; Michael pointed out that he had chosen a tree with a pronounced bend. Nico let Kirk mark the new line of his sleeve with a piece of chalk, then laughed when Kirk's first mark came out crooked. Gabe kept score of the number of times Chad claimed to have grown “at least six inches,” though no one believed the estimate. The woods held their laughter and returned it as a soft echo.
+
+&emsp;&emsp;Later they sat around the fire with blankets over their knees. The men were larger by different amounts, but none of them had become a spectacle. Their bodies felt newly awake, as if the forest had lent them the afterglow of a hard workout. Chad made a second round of quesadillas with leftover sausage, beans, cheese, and jalapeños. The tortillas crisped at the edges; the cheese ran hot when they were folded. Nico ate three and gave Kirk the last piece without asking whether he wanted it. Kirk took it, then passed him the jar of salsa.
+
+&emsp;&emsp;When the fire had settled to coals, Kirk and Nico walked a little way toward the spring. The air was cold enough that their breath showed. Nico's cap was in his pocket now. Kirk rested his palm against Nico's chest again, feeling the added breadth beneath the fabric. Nico turned toward him and lowered his head. Kirk brushed his beard with his fingertips, and Nico nuzzled briefly against his cheek. They stood close, taking their time, with the spring moving over stone beside them.
+
+&emsp;&emsp;“I like that it doesn't decide for us,” Nico said.
+
+&emsp;&emsp;“The place?”
+
+&emsp;&emsp;“The growth. It offers. We choose.”
+
+&emsp;&emsp;Kirk looked back at the ring of trees. “Maybe that's why it feels different from the other places.”
+
+&emsp;&emsp;They slept in separate tents, as they had agreed before arriving. The night was full of small sounds: a branch settling, the spring, the occasional rustle of something moving through the undergrowth. At dawn, the clearing was silver with dew. Nico emerged from his tent broader than he had been the night before, though the increase was modest and seemed to have settled into him rather than fading. His shirt fitted differently across the chest. He stretched, looked down, and gave Kirk a quiet, pleased smile.
+
+&emsp;&emsp;“Still there,” Kirk said.
+
+&emsp;&emsp;“Looks like.”
+
+&emsp;&emsp;“How's it feel?”
+
+&emsp;&emsp;“Like mine.”
+
+&emsp;&emsp;Breakfast was eggs scrambled with onions, leftover sausage, tortillas warmed over the griddle, sliced oranges, and coffee strong enough to make Chad briefly reconsider his life choices. They packed slowly, leaving the campsite cleaner than they had found it. Michael checked the fire ring until it was cold. Dusty took a photograph of the spring from the path, not the stone. Gabe collected the spilled coffee grounds from the grass. Chad tried to persuade everyone that the trip needed a name and proposed “The Great Forest Beefening.” It was rejected unanimously.
+
+&emsp;&emsp;Before they left, Nico returned to the edge of the path. He did not touch the stone. He looked at the amber bands in the old trees and then at Kirk.
+
+&emsp;&emsp;“We'll come back,” Kirk said.
+
+&emsp;&emsp;“If we want to.”
+
+&emsp;&emsp;“If we want to,” Kirk agreed.
+
+&emsp;&emsp;They walked out together, carrying their tents and the smell of smoke in their clothes. Behind them, the clearing went quiet. The trees kept their rings. The spring kept running. Nothing in the woods had demanded that they stay, and that was why the invitation felt worth accepting.

@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-05T01:39:06.584Z",
+  "generated": "2026-12-05T09:49:16.505Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00263",
+      "at": "2026-12-05T09:49:16.505Z",
+      "from": "geehub-long-play",
+      "to": "andrew",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / BLUEWATER QUAY → LANTERN MARKET / ANDREW",
+      "body": "The world crossed the existing relation \"THE WATER OPENS THE VIEW\" from BLUEWATER QUAY into LANTERN MARKET. Scale increased from 19.22× to 19.30×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00263",
+      "live": true,
+      "regionId": "lantern-market",
+      "previousRegionId": "bluewater-quay",
+      "relation": "THE WATER OPENS THE VIEW"
+    },
     {
       "id": "scheduled-long-play-00262",
       "at": "2026-12-05T01:39:06.584Z",
@@ -1481,21 +1496,6 @@
       "live": true,
       "regionId": "male-harem",
       "previousRegionId": "bodylounger",
-      "relation": "THE ARCHIVE OPENS A ROOM"
-    },
-    {
-      "id": "scheduled-long-play-00166",
-      "at": "2026-11-06T18:24:34.309Z",
-      "from": "geehub-long-play",
-      "to": "luke",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / MALE HAREM → BODYLOUNGER / LUKE",
-      "body": "The world crossed the existing relation \"THE ARCHIVE OPENS A ROOM\" from MALE HAREM into BODYLOUNGER. Scale increased from 13.06× to 13.09×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00166",
-      "live": true,
-      "regionId": "bodylounger",
-      "previousRegionId": "male-harem",
       "relation": "THE ARCHIVE OPENS A ROOM"
     }
   ]

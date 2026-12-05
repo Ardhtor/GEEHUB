@@ -347,6 +347,10 @@ export async function composeGrowthFrameSequenceFiles({
   dropboxRoot,
   composeFrame = composeGrowthFrameFiles
 } = {}) {
+  if (typeof composeFrame !== "function") {
+    fail("sequence-composite-frame-composer-invalid",
+      "Frame compositor must be a function");
+  }
   const [batchFile, indexFile, segmentationFile] = await Promise.all([
     readRegularFile(batchReceiptPath, "Batch sequence receipt", MAX_JSON_BYTES),
     readRegularFile(sourceFrameIndexPath, "Source-frame index", MAX_JSON_BYTES),

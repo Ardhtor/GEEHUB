@@ -2,6 +2,48 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-sound-00262",
+      "type": "SOUND",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00262.json",
+      "route": {
+        "from": "lantern-market",
+        "to": "bluewater-quay",
+        "relation": "THE WATER OPENS THE VIEW"
+      },
+      "target": "sound",
+      "output": "inherited world sound state",
+      "created": "2026-12-05T01:39:06.584Z"
+    },
+    {
+      "id": "scheduled-video-00262",
+      "type": "VIDEO",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00262.json",
+      "route": {
+        "from": "lantern-market",
+        "to": "bluewater-quay",
+        "relation": "THE WATER OPENS THE VIEW"
+      },
+      "target": "video",
+      "output": "inherited world video state",
+      "created": "2026-12-05T01:39:06.584Z"
+    },
+    {
+      "id": "scheduled-space-00262",
+      "type": "SPACE",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00262.json",
+      "route": {
+        "from": "lantern-market",
+        "to": "bluewater-quay",
+        "relation": "THE WATER OPENS THE VIEW"
+      },
+      "target": "spatial-perception",
+      "output": "inherited world space state",
+      "created": "2026-12-05T01:39:06.584Z"
+    },
+    {
       "id": "scheduled-sound-00261",
       "type": "SOUND",
       "status": "QUEUED",
@@ -4158,48 +4200,6 @@
       "target": "spatial-perception",
       "output": "inherited world space state",
       "created": "2026-11-06T02:44:38.964Z"
-    },
-    {
-      "id": "scheduled-sound-00162",
-      "type": "SOUND",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00162.json",
-      "route": {
-        "from": "embodied-scale",
-        "to": "discovery",
-        "relation": "SCALE HAS HISTORY"
-      },
-      "target": "sound",
-      "output": "inherited world sound state",
-      "created": "2026-11-05T22:23:31.225Z"
-    },
-    {
-      "id": "scheduled-video-00162",
-      "type": "VIDEO",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00162.json",
-      "route": {
-        "from": "embodied-scale",
-        "to": "discovery",
-        "relation": "SCALE HAS HISTORY"
-      },
-      "target": "video",
-      "output": "inherited world video state",
-      "created": "2026-11-05T22:23:31.225Z"
-    },
-    {
-      "id": "scheduled-space-00162",
-      "type": "SPACE",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00162.json",
-      "route": {
-        "from": "embodied-scale",
-        "to": "discovery",
-        "relation": "SCALE HAS HISTORY"
-      },
-      "target": "spatial-perception",
-      "output": "inherited world space state",
-      "created": "2026-11-05T22:23:31.225Z"
     }
   ]
 }

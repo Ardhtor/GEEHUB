@@ -1,5 +1,5 @@
 {
-  "pulse": 434,
+  "pulse": 435,
   "events": [
     {
       "pulse": 1,
@@ -8565,6 +8565,28 @@
       "occurred_at": "2026-12-05T00:06:17.837115+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000435",
+      "pulse": 435,
+      "time": "2026-12-05T07:54:44.597668+00:00",
+      "actor": "LUKE",
+      "world": "BLUEWATER QUAY",
+      "region_id": "bluewater-quay",
+      "previous_region_id": "bluewater-quay",
+      "phase": "ATMOSPHERE",
+      "source": "worlds/bluewater-quay/README.md",
+      "desire_state": "attention",
+      "action": "SETH: The reservoir holds a wide silver reflection beneath the cloud. Reeds move at the edge of the promenade, and the tea room windows glow beside the old wooden landing.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "narrative_rule": "approach extends geography",
+      "relation": null,
+      "next_region": null,
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-05T07:54:44.597668+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -8615,7 +8637,7 @@
     "northgate-library": 360,
     "athletic-commons": 336.5
   },
-  "pressure": 1,
+  "pressure": 1.0,
   "memory": 1,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 11,
@@ -8634,16 +8656,16 @@
     "worlds/cat-gardens/README.md": 30,
     "worlds/founders-dormitory/README.md": 24,
     "worlds/northgate-university/README.md": 27,
-    "worlds/bluewater-quay/README.md": 16,
+    "worlds/bluewater-quay/README.md": 17,
     "worlds/lantern-market/README.md": 14,
     "worlds/northgate-library/README.md": 32,
     "worlds/athletic-commons/README.md": 13,
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 0,
+  "phase": 1,
   "active_region": "bluewater-quay",
-  "current_phase": "LONG_PLAY_CROSSING",
+  "current_phase": "ATMOSPHERE",
   "current_desire_state": "attention",
   "current_question": "What does this place do while nobody intervenes?",
   "current_narrative_rule": "approach extends geography",

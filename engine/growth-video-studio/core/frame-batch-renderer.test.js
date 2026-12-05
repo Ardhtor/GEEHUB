@@ -686,6 +686,13 @@ test("independently revalidates a real extracted sequence against its source vid
   assert.deepEqual(await readFile(input.sourcePath), sourceBytes);
 });
 
+test("rejects a non-function frame compositor before reading or creating outputs", async () => {
+  await assert.rejects(
+    composeGrowthFrameSequenceFiles({ composeFrame: null }),
+    error => error.code === "sequence-composite-frame-composer-invalid"
+  );
+});
+
 test("composes actual batch-renderer files after FFmpeg source revalidation", { skip: !hasFfmpegTools }, async t => {
   const input = await fixture(t);
   const stillPath = path.join(input.root, "static-source.png");

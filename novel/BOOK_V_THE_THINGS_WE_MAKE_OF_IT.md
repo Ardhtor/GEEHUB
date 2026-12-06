@@ -1566,6 +1566,44 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;When Kirk returned to his body, Joseph was still nearby, asleep in a chair after finishing his own work. He had not stayed as a guard or treated the journey as something to supervise. Kirk watched him, then woke him and asked whether he had eaten. Joseph said no. Kirk told him to get up. Some experiences needed language; others needed breakfast.
 
+&emsp;&emsp;The next afternoon Kirk found Santa and God Daddy in the small office, reviewing a route that had nothing to do with the winter country. Santa had spread a set of ordinary maps across the desk. God Daddy was marking a road closure with a red pencil and objecting to the map's cheerful claim that the detour was only a minor inconvenience.
+
+&emsp;&emsp;“I want to ask you something,” Kirk said.
+
+&emsp;&emsp;God Daddy put the pencil down. “Proceed. The department is listening.”
+
+&emsp;&emsp;“Next time, I'd like to choose where we go. Not because I disliked your road. I didn't. But I want to find out what it feels like to bring you somewhere.”
+
+&emsp;&emsp;Santa looked up from the map. His expression was pleased, but he did not immediately turn the request into an arrangement. “Have you somewhere in mind?”
+
+&emsp;&emsp;“Not a place with a name. There's a stretch of coast I remember from before all this. I don't know whether it exists in the same way now. I'd like to look for it.”
+
+&emsp;&emsp;“Then we can look,” Santa said. “You can decide how far we go.”
+
+&emsp;&emsp;“And if the road changes?” Kirk asked.
+
+&emsp;&emsp;“We stop and decide again,” God Daddy replied. “A route is not a contract to keep walking.”
+
+&emsp;&emsp;Kirk pulled a chair over and studied the map. He could not find the coast he remembered, but he recognised the shape of the inlet and the line of hills behind it. He traced the route with one finger, then stopped where the printed road ended. “Here. I'd like to begin here. If it doesn't lead anywhere, that's all right.”
+
+&emsp;&emsp;Santa folded the map along its old crease. “Then that is where we'll begin.”
+
+&emsp;&emsp;God Daddy wrote the starting point on a clean card. Beneath it he added three lines: Kirk chooses the direction; any of them may ask to pause; returning is always available. He handed the card to Kirk rather than keeping it with the office papers.
+
+&emsp;&emsp;“You don't need rules for a walk,” Kirk said.
+
+&emsp;&emsp;“No,” God Daddy replied. “You need to know that the rules are yours to change.”
+
+&emsp;&emsp;Kirk put the card in his pocket. He had thought the first journey might make him a passenger in something Santa and God Daddy already knew how to do. It had, in part. But the invitation had not fixed that role. He could now invite them into his uncertainty, and they could accept without pretending to know the destination.
+
+&emsp;&emsp;That evening he showed Joseph the card. Joseph read it once and gave it back. “You get to lead next time.”
+
+&emsp;&emsp;“If they come.”
+
+&emsp;&emsp;“They will if they want to.”
+
+&emsp;&emsp;Kirk smiled. “That's what I thought.” He slipped the card into the notebook, not as proof that the next journey would happen, but as a record of a choice he had made while fully awake.
+
 ## Chapter X — The People Who Read Between Them
 
 &emsp;&emsp;The first sign that the shipping community had taken the eastern room seriously was the arrival of a filing cabinet. It was a handsome old thing, dark wood with brass handles, and it appeared beside the long table one morning without anyone remembering having ordered it. A paper label had been fixed to the top drawer: **PAIRINGS, PROMPTS, AND OTHER RECURRING INTERESTS**. Beneath that, in smaller handwriting: **NOT A COURT OF LAW**.

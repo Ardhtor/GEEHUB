@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-06T00:36:10.583Z",
+  "generated": "2026-12-06T08:15:05.136Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00266",
+      "at": "2026-12-06T08:15:05.136Z",
+      "from": "geehub-long-play",
+      "to": "luke",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / LANTERN MARKET → BLUEWATER QUAY / LUKE",
+      "body": "The world crossed the existing relation \"THE WATER OPENS THE VIEW\" from LANTERN MARKET into BLUEWATER QUAY. Scale increased from 19.46× to 19.49×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00266",
+      "live": true,
+      "regionId": "bluewater-quay",
+      "previousRegionId": "lantern-market",
+      "relation": "THE WATER OPENS THE VIEW"
+    },
     {
       "id": "scheduled-long-play-00265",
       "at": "2026-12-06T00:36:10.583Z",
@@ -1482,21 +1497,6 @@
       "regionId": "cat-gardens",
       "previousRegionId": "cedar-house",
       "relation": "GOOD LUCK HAS WHISKERS"
-    },
-    {
-      "id": "scheduled-long-play-00169",
-      "at": "2026-11-06T22:16:24.309Z",
-      "from": "geehub-long-play",
-      "to": "joseph",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / THE COMMON TABLE → CEDAR HOUSE / JOSEPH",
-      "body": "The world crossed the existing relation \"A TABLE IS SET\" from THE COMMON TABLE into CEDAR HOUSE. Scale increased from 13.22× to 13.34×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00169",
-      "live": true,
-      "regionId": "cedar-house",
-      "previousRegionId": "common-table",
-      "relation": "A TABLE IS SET"
     }
   ]
 }

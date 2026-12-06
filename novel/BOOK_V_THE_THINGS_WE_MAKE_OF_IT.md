@@ -7361,3 +7361,44 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 &emsp;&emsp;Kirk and Nico drifted toward the music room after the others began arguing about whether the Boundary Beast should have a theme song. The door stayed open. Nico sat on the edge of the bench, and Kirk stood between his knees, hands resting on his shoulders. Their closeness was unhurried and plainly wanted. Kirk let his palms travel down Nico's upper chest, feeling the solid breadth there; Nico held his waist and drew him in for a kiss. It was warm, playful, and private without becoming a performance for the house. When they separated, Nico brushed a thumb along Kirk's side. “Still glad we went through?” he asked. “Yes.” “Even with Chad?” “Especially with Chad. He'll be telling that story incorrectly for the rest of our lives.” Nico laughed, and Kirk kissed him again.
 
 &emsp;&emsp;From the sitting room came a sudden crash, followed by Chad's voice announcing that the headphones had survived an incident involving a cushion, a chair, and “a minor tactical error.” Michael called back that nothing had happened to the headphones and everything had happened to Chad's dignity. Kirk rested his forehead against Nico's. “Come on,” he said. “They need supervision.” Nico stood, towering close beside him, and they returned together. The music was still playing. The shorts society had not adopted a constitution. The wormhole remained closed. For once, the emergency was only a household full of grown men making fools of themselves, pleased with their bodies, and comfortable enough to laugh.
+
+
+## Chapter LI — The Measure of a Man Against the Infinite
+
+&emsp;&emsp;The next morning, the music room was larger. Nobody noticed at first because nothing had moved in any ordinary sense. The piano remained beneath the window, the bench stood against the wall, and the headphones lay beside the speaker with their cable coiled neatly. But the room held a depth that had not been there the night before. The far wall seemed to recede whenever Kirk tried to judge its distance. The window showed the garden, then a line of hills, then a night sky crowded with stars. He called Nico in without explaining. Nico entered, took one look, and said, “It has followed us home.”
+
+&emsp;&emsp;Dusty arrived with a tape measure. Michael arrived with a level. Chad arrived wearing a robe and carrying a mug that said WORLD'S OKAYEST EXPLORER. Gabe came last, still buttoning his shirt. They measured the room from wall to wall and got the same dimensions twice. The instruments agreed. Their sense of the room did not. When Michael stood in the centre and raised his arms into a front double-biceps, the space behind him seemed to open like a vast dark amphitheatre. His reflection appeared at the far end, larger than life, holding the same pose with the same precise control. He lowered his arms. The reflection lowered its arms a moment later.
+
+&emsp;&emsp;“That's not a mirror,” Gabe said.
+
+&emsp;&emsp;“No,” Michael replied. “It's a response.”
+
+&emsp;&emsp;Nico stepped into the open floor. He rolled his shoulders once, then set his feet and spread his back. His physical shape was already immense, but the room did not simply enlarge him. It gave his presence a horizon. The lines of his shoulders seemed to define a distant ridge; the breadth of his chest became a great warm plain under a sky of amber cloud. Kirk could still see the man standing before him, the beard, the cap on the bench, the familiar expression. At the same time, he felt the room organising itself around Nico as if his self-possession had become a law of the place.
+
+&emsp;&emsp;Kirk moved closer. “Does it feel like growth?”
+
+&emsp;&emsp;“Not in my body,” Nico said. He looked down at his hands, then out toward the impossible horizon. “More like the world has finally made room for what was already here.”
+
+&emsp;&emsp;That answer changed the room again. A low amber line appeared across the floor, passing beneath each man's feet without touching them. The line divided into paths, one for each person present. Chad's ran in a crooked loop around a distant mountain shaped uncannily like a flexed arm. Michael's was straight and exact, crossing a field of dark stone. Dusty's traced a broad boundary around a city of glass towers and unfinished foundations. Gabe's went through a quiet valley full of doors, none of them locked. Kirk's and Nico's paths ran beside one another, close but not fused, toward a horizon where a pale light and a deeper blue met without cancelling each other.
+
+&emsp;&emsp;“Well,” Chad said, looking at his mountain, “mine is clearly the most impressive.” He flexed. The mountain flexed back, and a whole shelf of snow slid down its shoulder. Chad stopped immediately. “Okay. Respectfully, I withdraw the challenge.”
+
+&emsp;&emsp;Michael tested his path by walking three measured steps. The dark stone brightened beneath his shoes. Dusty watched the city and noticed that its towers were not built upward so much as outward, each one containing a different version of a decision he had once made. He did not enter. He simply recognised the architecture and let it stand. Gabe approached one of his doors, put a hand on the handle, and chose not to open it. The valley remained peaceful. Nobody's landscape demanded a performance.
+
+&emsp;&emsp;Kirk followed the line beside Nico's. Their two paths widened into a country that was neither the clearing nor the forest beyond the wormhole. There were enormous trees whose roots travelled through the stars; rivers that flowed between constellations; and distant cities whose lights looked like the windows of houses seen from a hill at night. Kirk understood, without being told, that this was not a place they had travelled to. It was the scale at which their lives had always been occurring, hidden beneath the practical measurements of rooms, roads, meals, and days.
+
+&emsp;&emsp;Nico's hand found his. The country brightened, but the two paths remained distinct. Kirk could feel the difference: closeness did not make either of them smaller, and love did not require their inner worlds to become one territory. He looked toward Nico's distant ridge and saw the shape of a man standing there, broad and steady beneath a sky full of moving stars. Nico looked toward Kirk's pale horizon and smiled as if he recognised the light without needing to possess it.
+
+&emsp;&emsp;“I used to think bigger meant more,” Kirk said. “More weight, more reach, more of everything.”
+
+&emsp;&emsp;“Sometimes it does,” Nico said. “But this feels like more room to be exactly what you are.”
+
+&emsp;&emsp;The amber line began to fade. The vast landscapes did not collapse; they receded gently, like a view remembered after turning away from a window. The music room returned to its familiar dimensions. Michael checked the tape measure again. Dusty wrote down the measurements and added a note that the instruments had remained consistent while perception had changed. Gabe recorded the doors and the choice not to open them. Chad drew his mountain in the margin of the notebook and gave it a name: Mount Absolutely Massive. Michael crossed out the name and wrote “unverified geological feature.”
+
+&emsp;&emsp;They took breakfast into the kitchen: thick slices of toast, scrambled eggs, crisp bacon, fried tomatoes, hash browns, orange marmalade, and coffee strong enough to make Chad reconsider his entire personality. Conversation returned to ordinary subjects. Michael had a job to inspect. Dusty needed to make two calls. Gabe had promised Ian an afternoon walk. Chad wanted to order embroidered expedition patches before anyone could veto him. Nico had plans of his own, and Kirk did not ask him to change them. The metaphysical country had not erased their separate days. It had made those days feel more substantial.
+
+&emsp;&emsp;Before leaving, Nico paused beside Kirk in the hall. Kirk put a hand against his chest, then rested his cheek briefly against Nico's shoulder. “Still here,” Kirk said.
+
+&emsp;&emsp;“More than here,” Nico replied, and kissed the top of his head.
+
+&emsp;&emsp;The room stayed ordinary after they left. Yet the map Dusty had drawn showed two paths running side by side beyond the edge of the page, and no one could say where the paper ended and the country began.

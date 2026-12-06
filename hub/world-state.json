@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00267.json",
+  "activeRecording": "./recordings/scheduled-recording-00268.json",
   "activeEncounter": {
-    "regionId": "lantern-market",
-    "regionName": "LANTERN MARKET",
+    "regionId": "bluewater-quay",
+    "regionName": "BLUEWATER QUAY",
     "subject": {
-      "agent": "tyler",
-      "scale": 19.54,
+      "agent": "andrew",
+      "scale": 19.62,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / BLUEWATER QUAY → LANTERN MARKET / TYLER",
+    "intent": "LONG PLAY / LANTERN MARKET → BLUEWATER QUAY / ANDREW",
     "continuity": [
       "face",
       "identity",
@@ -21,13 +21,13 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 19.49× → 19.54×",
-      "BLUEWATER QUAY → LANTERN MARKET",
+      "scale 19.54× → 19.62×",
+      "LANTERN MARKET → BLUEWATER QUAY",
       "relation: THE WATER OPENS THE VIEW",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
-    "previousRegionId": "bluewater-quay"
+    "previousRegionId": "lantern-market"
   },
   "rendererContract": "./renderer-contract.json",
   "rendererQueues": {
@@ -37,18 +37,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-12-06T17:16:30.337Z",
+  "snapshot": "2026-12-06T23:33:16.298Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 267,
-    "agent": "tyler",
-    "previousRegionId": "bluewater-quay",
-    "regionId": "lantern-market",
+    "cycle": 268,
+    "agent": "andrew",
+    "previousRegionId": "lantern-market",
+    "regionId": "bluewater-quay",
     "relation": "THE WATER OPENS THE VIEW",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 19.49,
-    "scale": 19.54,
-    "recording": "scheduled-recording-00267",
-    "at": "2026-12-06T17:16:30.337Z"
+    "previousScale": 19.54,
+    "scale": 19.62,
+    "recording": "scheduled-recording-00268",
+    "at": "2026-12-06T23:33:16.298Z"
   }
 }

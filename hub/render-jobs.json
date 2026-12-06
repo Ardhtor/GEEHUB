@@ -2,6 +2,48 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-sound-00268",
+      "type": "SOUND",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00268.json",
+      "route": {
+        "from": "lantern-market",
+        "to": "bluewater-quay",
+        "relation": "THE WATER OPENS THE VIEW"
+      },
+      "target": "sound",
+      "output": "inherited world sound state",
+      "created": "2026-12-06T23:33:16.298Z"
+    },
+    {
+      "id": "scheduled-video-00268",
+      "type": "VIDEO",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00268.json",
+      "route": {
+        "from": "lantern-market",
+        "to": "bluewater-quay",
+        "relation": "THE WATER OPENS THE VIEW"
+      },
+      "target": "video",
+      "output": "inherited world video state",
+      "created": "2026-12-06T23:33:16.298Z"
+    },
+    {
+      "id": "scheduled-space-00268",
+      "type": "SPACE",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00268.json",
+      "route": {
+        "from": "lantern-market",
+        "to": "bluewater-quay",
+        "relation": "THE WATER OPENS THE VIEW"
+      },
+      "target": "spatial-perception",
+      "output": "inherited world space state",
+      "created": "2026-12-06T23:33:16.298Z"
+    },
+    {
       "id": "scheduled-sound-00267",
       "type": "SOUND",
       "status": "QUEUED",
@@ -4158,48 +4200,6 @@
       "target": "spatial-perception",
       "output": "inherited world space state",
       "created": "2026-11-06T22:16:24.309Z"
-    },
-    {
-      "id": "scheduled-sound-00168",
-      "type": "SOUND",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00168.json",
-      "route": {
-        "from": "male-harem",
-        "to": "common-table",
-        "relation": "ROOM FOR ONE MORE"
-      },
-      "target": "sound",
-      "output": "inherited world sound state",
-      "created": "2026-11-06T18:35:57.193Z"
-    },
-    {
-      "id": "scheduled-video-00168",
-      "type": "VIDEO",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00168.json",
-      "route": {
-        "from": "male-harem",
-        "to": "common-table",
-        "relation": "ROOM FOR ONE MORE"
-      },
-      "target": "video",
-      "output": "inherited world video state",
-      "created": "2026-11-06T18:35:57.193Z"
-    },
-    {
-      "id": "scheduled-space-00168",
-      "type": "SPACE",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00168.json",
-      "route": {
-        "from": "male-harem",
-        "to": "common-table",
-        "relation": "ROOM FOR ONE MORE"
-      },
-      "target": "spatial-perception",
-      "output": "inherited world space state",
-      "created": "2026-11-06T18:35:57.193Z"
     }
   ]
 }

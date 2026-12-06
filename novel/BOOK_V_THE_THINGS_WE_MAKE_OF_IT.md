@@ -7402,3 +7402,48 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 &emsp;&emsp;“More than here,” Nico replied, and kissed the top of his head.
 
 &emsp;&emsp;The room stayed ordinary after they left. Yet the map Dusty had drawn showed two paths running side by side beyond the edge of the page, and no one could say where the paper ended and the country began.
+
+
+## Chapter LII — The Penguin's Occasional Decrees
+
+&emsp;&emsp;The penguin arrived during a discussion about whether Mount Absolutely Massive should be entered on Dusty's map as a geographical feature, a psychological event, or Chad's latest attempt to get his name into the record. Nobody saw him come through the door. One moment the kitchen was full of breakfast dishes and the low hum of the refrigerator; the next, a small black-and-white penguin stood on the table beside the marmalade, holding a polished brass trumpet. He wore no hat, sash, medal, or other sign of office. He looked at the men with the grave patience of someone who had been waiting for them to finish talking.
+
+&emsp;&emsp;Then he played three notes. The trumpet was much louder than its size suggested. The sound passed through the kitchen, through the hall, and into the music room, where the strange depth in the walls gave a faint answering shimmer. The penguin lifted one flipper. “By temporary decree,” he announced, in a clear voice that seemed entirely ordinary, “no mountain shall be named before it has been climbed, imagined, or adequately argued about.”
+
+&emsp;&emsp;Chad sat back. “I have done at least two of those.”
+
+&emsp;&emsp;The penguin considered him. “Your appeal is noted and denied.” He played a single confirming note, then took a small piece of toast from the plate. Nobody had offered it to him. Nobody objected. He ate it neatly, brushed a crumb from his chest, and looked toward Michael. “The man with the level shall not use it to measure a feeling.”
+
+&emsp;&emsp;Michael put the level down. “Wasn't planning to.”
+
+&emsp;&emsp;“Excellent. Compliance is easier when it precedes the decree.” The penguin turned to Dusty. “Maps may show roads that do not yet exist, provided they do not pretend the roads are finished.” Dusty glanced at the page where the parallel paths ran beyond the paper. He added a fine dotted line, labelled it provisional, and left its destination blank.
+
+&emsp;&emsp;Kirk watched the penguin with the attentive suspicion he usually reserved for doors that opened by themselves. “Do you have authority over the place?”
+
+&emsp;&emsp;“No,” said the penguin. “I have a trumpet.”
+
+&emsp;&emsp;Nico laughed, low and warm. “And that makes the difference?”
+
+&emsp;&emsp;“From time to time.” The penguin raised the instrument again, but did not play. He looked at Kirk and Nico's hands, resting close together on the table without quite touching. “Decree: no path shall be required to merge with another in order to count as a journey.”
+
+&emsp;&emsp;Neither man moved for a moment. Then Kirk turned his hand palm-up, and Nico placed his own beside it. The space between their fingers remained. It felt chosen rather than unfinished.
+
+&emsp;&emsp;Gabe asked whether decrees could be appealed. “Certainly,” said the penguin. “Appeals are heard on Tuesdays, except when Tuesday is feeling unwell.” Chad asked who decided that. The penguin played a tiny descending flourish. “The calendar.” Gabe nodded as though this clarified something important. He wrote the ruling in his notebook, then added a question mark beside the calendar's jurisdiction.
+
+&emsp;&emsp;The penguin finished the toast, folded a paper napkin into a precise square, and stood. “One final decree. Nobody is to mistake an announcement for an explanation.” He played a brief fanfare, not triumphant but oddly tender. For an instant, the kitchen window showed the enormous country beyond the room: distant trees rooted among stars, roads crossing the dark, and the faint amber line of paths continuing without hurry. Then it showed the garden again.
+
+&emsp;&emsp;“Will you be back?” Kirk asked.
+
+&emsp;&emsp;“When something requires decreeing.”
+
+&emsp;&emsp;“And when will that be?”
+
+&emsp;&emsp;The penguin gave him a look of professional restraint. “From time to time.” He stepped down from the table, crossed the floor with a dignified waddle, and disappeared around the corner. A final trumpet note sounded from somewhere outside the house.
+
+&emsp;&emsp;Chad waited. “I think he likes me.”
+
+&emsp;&emsp;“He denied your appeal,” Michael said.
+
+&emsp;&emsp;“That's how you know it's official.”
+
+&emsp;&emsp;Dusty left the dotted road on the map. Gabe kept the note about Tuesdays. Kirk and Nico returned to their breakfast, and the morning continued under no known jurisdiction. Still, whenever the house settled into silence, each of them found himself listening for three brass notes. None wanted the penguin to govern their lives. It was enough that, occasionally, he could make the world pause and pay attention.

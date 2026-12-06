@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-05T18:41:46.976Z",
+  "generated": "2026-12-06T00:36:10.583Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00265",
+      "at": "2026-12-06T00:36:10.583Z",
+      "from": "geehub-long-play",
+      "to": "chase",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / BLUEWATER QUAY → LANTERN MARKET / CHASE",
+      "body": "The world crossed the existing relation \"THE WATER OPENS THE VIEW\" from BLUEWATER QUAY into LANTERN MARKET. Scale increased from 19.42× to 19.46×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00265",
+      "live": true,
+      "regionId": "lantern-market",
+      "previousRegionId": "bluewater-quay",
+      "relation": "THE WATER OPENS THE VIEW"
+    },
     {
       "id": "scheduled-long-play-00264",
       "at": "2026-12-05T18:41:46.976Z",
@@ -1482,21 +1497,6 @@
       "regionId": "cedar-house",
       "previousRegionId": "common-table",
       "relation": "A TABLE IS SET"
-    },
-    {
-      "id": "scheduled-long-play-00168",
-      "at": "2026-11-06T18:35:57.193Z",
-      "from": "geehub-long-play",
-      "to": "andrew",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / MALE HAREM → THE COMMON TABLE / ANDREW",
-      "body": "The world crossed the existing relation \"ROOM FOR ONE MORE\" from MALE HAREM into THE COMMON TABLE. Scale increased from 13.14× to 13.22×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00168",
-      "live": true,
-      "regionId": "common-table",
-      "previousRegionId": "male-harem",
-      "relation": "ROOM FOR ONE MORE"
     }
   ]
 }

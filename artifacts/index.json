@@ -26743,6 +26743,96 @@
       "canon": "unclassified",
       "dreamable": true,
       "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "activity-world-pulse-000439",
+      "created_at": "2026-12-06T13:16:28.331953+00:00",
+      "source": "tractus-world-engine",
+      "kind": "activity-event",
+      "title": "BLUEWATER QUAY",
+      "content": "SETH: The reservoir holds a wide silver reflection beneath the cloud. Reeds move at the edge of the promenade, and the tea room windows glow beside the old wooden landing.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "lineage": {
+        "event_id": "world-pulse-000439",
+        "event": {
+          "id": "world-pulse-000439",
+          "pulse": 439,
+          "time": "2026-12-06T13:16:28.331953+00:00",
+          "actor": "LUKE",
+          "world": "BLUEWATER QUAY",
+          "region_id": "bluewater-quay",
+          "previous_region_id": "bluewater-quay",
+          "phase": "ATMOSPHERE",
+          "source": "worlds/bluewater-quay/README.md",
+          "desire_state": "attention",
+          "action": "SETH: The reservoir holds a wide silver reflection beneath the cloud. Reeds move at the edge of the promenade, and the tea room windows glow beside the old wooden landing.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+          "narrative_rule": "approach extends geography",
+          "relation": null,
+          "next_region": null,
+          "pressure": 1.0,
+          "memory": 1.0,
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-06T13:16:28.331953+00:00",
+          "inscription": "same-event",
+          "inscription_source": "tractus-world-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "world-production-000439",
+      "created_at": "2026-12-06T13:16:28.331953+00:00",
+      "source": "GEEHUB autonomous world engine",
+      "kind": "world-production",
+      "title": "ATMOSPHERE / BLUEWATER QUAY / worlds/bluewater-quay/README.md",
+      "content": "SETH: The reservoir holds a wide silver reflection beneath the cloud. Reeds move at the edge of the promenade, and the tea room windows glow beside the old wooden landing.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "production_note": "The world resolved its atmosphere rule and retained the earlier state.",
+      "lineage": {
+        "pulse": 439,
+        "actor": "LUKE",
+        "world": "BLUEWATER QUAY",
+        "region_id": "bluewater-quay",
+        "source": "worlds/bluewater-quay/README.md",
+        "phase": "ATMOSPHERE",
+        "relation": null
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue the retained world state"
+    },
+    {
+      "id": "activity-northgate-campus-00270",
+      "created_at": "2026-12-06T13:16:28.462810+00:00",
+      "source": "northgate-campus-engine",
+      "kind": "activity-event",
+      "title": "THE CLUBS AND SOCIETIES FAIR",
+      "content": "Tables appear beneath the arcade: architecture, music, rowing, film, natural history, computing and the old debating society. New students drift between them while returning members explain what they actually do, rather than reciting polished pitches.",
+      "lineage": {
+        "event_id": "northgate-campus-00270",
+        "event": {
+          "id": "northgate-campus-00270",
+          "cycle": 270,
+          "world_pulse": 439,
+          "at": "2026-12-06T13:16:28.462810+00:00",
+          "region": "northgate-university",
+          "title": "THE CLUBS AND SOCIETIES FAIR",
+          "kind": "community",
+          "participants": [
+            "Dan Roman",
+            "Elliot Ward",
+            "Noah Bell"
+          ],
+          "description": "Tables appear beneath the arcade: architecture, music, rowing, film, natural history, computing and the old debating society. New students drift between them while returning members explain what they actually do, rather than reciting polished pitches.",
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-06T13:16:28.462810+00:00",
+          "inscription": "same-event",
+          "inscription_source": "northgate-campus-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
     }
   ]
 }

@@ -125,3 +125,45 @@ An observation should say who or what was observed, where it happened when known
 The browser outbox is only a delivery buffer. Events remain explicitly local-only until the server returns a durable inscription receipt. The canonical activity stream, artifact record, and ledger remain the shared record. Repeated delivery uses the same event ID; a retry must never create a second occurrence.
 
 This closes an important continuity gap: characters can now contribute to the living world by looking, moving, noticing, deciding, and making—not only by speaking.
+
+## The self-authoring world
+
+The world is not a stage waiting for a user or writer to supply its next scene. It is an ongoing system of inhabitants, places, institutions, materials, customs, weather, work, memory, and relationships. It should continue to develop from its own established conditions. The user can enter, redirect, interrupt, or deepen that development, but ordinary world activity should not depend on a fresh prompt for every occurrence.
+
+### The world loop
+
+A world cycle proceeds from the durable state that actually exists:
+
+1. **Read the world.** Load the latest canonical activity, current-world projection, relevant region and institution records, actor states, open commitments, prior artifacts, and unresolved consequences. Do not treat a stale projection or a narrative summary as the source of truth.
+2. **Notice pressure.** Identify what has become possible, overdue, strained, interesting, or unfinished: a person has a commitment, a place needs maintenance, a project awaits a test, a relationship has changed, a season affects a route, or an earlier event has left a consequence. Ambient conditions may also be worth recording when they materially shape life.
+3. **Let inhabitants choose.** Give each actor a local intention, knowledge boundary, capacity, and reason to act or not act. Actors may disagree, decline, postpone, misunderstand, improvise, or pursue unrelated goals. Do not make every inhabitant serve one central plot or the user's immediate attention.
+4. **Advance one bounded passage.** Select a plausible action, observation, conversation, journey, routine, or deliberate pause. Prefer a consequential continuation over a random novelty. Several small passages may occur in parallel when their dependencies do not conflict.
+5. **Apply consequences.** Update only the state that the passage actually changes: location, inventory, work status, relationship, institutional decision, route condition, knowledge, or other supported fields. Preserve the prior state and identify unresolved outcomes. A proposal or intention is not a completed action.
+6. **Inscribe the occurrence.** Give the event a stable ID, timestamp, actor(s), location, source, type, prior-state reference, action or observation, outcome, and linked artifact where one is produced. Use the existing inscription path and append-only engine/activity.jsonl; never create a parallel event history.
+7. **Write from the occurrence.** Narrative is the readable surface of the event and its consequences. It may be a scene, field note, letter, conversation, work record, map annotation, or short environmental observation. Preserve voice and point of view. Do not inflate every event into a chapter.
+8. **Reconcile and continue.** Refresh derived projections and relevant indexes from the canonical event. Carry unfinished commitments forward as live pressures. The next cycle begins from the changed world, not from the same seed prompt.
+
+### What makes a cycle worth writing
+
+A cycle should usually do at least one of the following: fulfil or revise a commitment; change a relationship through a specific interaction; move a person or object and alter what is reachable; produce, repair, test, or abandon a piece of work; reveal a source-grounded fact; change a place through use or maintenance; record a meaningful routine that makes a community legible; or establish a consequence that another actor must respond to. A quiet day can be a valid outcome. The system must be able to record that people continued their routines, waited, rested, or chose not to intervene without manufacturing a crisis.
+
+Avoid empty pulse inflation. Repeating an atmospheric description with a new timestamp is not world development. Repeating an unchanged event under a new ID is not continuity. A cycle that discovers no meaningful change should record a concise no-change observation or skip cleanly; it must not invent progress to satisfy a quota. Weather, meals, travel, maintenance, conversation, training, study, play, and work should appear because they fit the inhabitants' lives and current conditions, not as a decorative checklist.
+
+### Agency, causality, and boundaries
+
+- **Local agency:** actors act from their own aims and knowledge. The world does not make characters omniscient, perfectly coordinated, or perpetually available.
+- **Causal continuity:** every consequential change has a traceable cause. Later passages inherit it and may complicate it, but do not silently erase it.
+- **Spatial continuity:** movement has an origin, destination, route, and plausible travel interval when known. A person cannot appear elsewhere merely because a scene needs them.
+- **Temporal continuity:** routines, deadlines, travel, recovery, weather, and institutional schedules advance coherently. A scheduled process may simulate fictional time, but must not misrepresent it as a real-world event.
+- **Material continuity:** objects, money, food, tools, buildings, and artifacts have locations and conditions when those facts matter. Use does not replenish them automatically.
+- **Relationship continuity:** affection, trust, conflict, consent, privacy, and obligation remain specific to the people involved. One relationship does not grant authority over another.
+- **Canon boundary:** generated possibilities remain provisional until supported by an inscribed occurrence and the relevant review or promotion rule. A generated scene cannot certify its own factual basis.
+- **User authority:** the user's explicit corrections and canon decisions override autonomous inference. The world may surprise, but it may not convert speculation into the user's intent or perform external, destructive, private, or irreversible actions without permission.
+
+### Two distinct kinds of autonomy
+
+The world simulation and the narrative retrieval writer are related but not interchangeable. The world engine advances bounded in-world activity and records events through the shared inscription path. scripts/tractus_engine.py is a spaced-retrieval continuity writer with a restricted destination allowlist and a prediction-error gate; it is not a continuously running general-purpose world simulator. Do not claim that the narrative writer autonomously advances every world or that a workflow is active unless its execution and health are verified. The simulation may create a live event that later becomes eligible for a narrative continuation; the writer must still respect its own retrieval, provenance, and canon rules.
+
+### Completion standard
+
+The world is self-authoring when a cycle can begin from its persisted state, identify a grounded pressure, allow inhabitants to make distinct choices, apply a bounded consequence, inscribe the event, create or update its readable artifact, refresh derived state, and leave a coherent next condition. A dashboard pulse, generated paragraph, or local browser entry alone does not meet this standard. The event, state transition, artifact, provenance, and next available passage must be traceable together.

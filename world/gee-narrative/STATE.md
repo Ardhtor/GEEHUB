@@ -392,3 +392,10 @@ Each item changes status only when evidence exists.
 - A focused test calls the worker with `composeFrame: null` and verifies rejection at the API boundary. This is input-contract hardening, not new image-processing behavior. GitHub Actions evidence is pending this commit.
 - Camera-to-donor reconstruction in the FFmpeg-backed test still uses a legacy partial plate without file-backed camera provenance. `readyForExport=false` and `pixelSemanticsVerified=false` remain unchanged. No local Mac, Dropbox mirror, Resolve session, or personal footage was accessed.
 - Next: replace the two-frame static source fixture with a three-frame textured scene and independently moving subject masks, then run file-backed camera registration and scene-plate reconstruction against the same extraction and batch artifacts.
+
+## Invalid compositor injection preserves pre-existing output — 2026-12-06
+- Extended sequence-compositor preflight regression coverage. When composeFrame is not a function, the worker must reject with sequence-composite-frame-composer-invalid while leaving an already-existing output directory and its sentinel file unchanged.
+- The test uses the existing frame-batch fixture and supplies the otherwise-valid input paths, so the assertion concerns side-effect ordering at the invalid dependency boundary.
+- Added to core/frame-batch-renderer.test.js. It has not been executed in this run; GitHub Actions evidence is pending. The previously recorded 221 Node and 14 Resolve Lua passes do not include this new assertion.
+- No production rendering behavior changed. No local Mac, Dropbox mirror, Resolve session, or personal footage was accessed.
+- Next: replace the two-frame static integration source with a three-frame textured room and moving subject masks, then use file-backed camera registration and donor reconstruction on the same extracted files.

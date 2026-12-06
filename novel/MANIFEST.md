@@ -531,3 +531,8 @@ The group returns to the redwood grove for an unstructured day of play rather th
 ## Ensemble Canon — “The Men and Their Ways of Touch” — 6 December 2026
 
 Added `lore/THE_MEN_AND_THEIR_WAYS_OF_TOUCH.md` to establish that the men have developed individual, recognisable styles of affectionate contact. Kirk's attentive, initiating touch and Nico's warm, steady, carefully calibrated contact are grounded in their existing intimacy. Chad's exuberant shoulder bumps and forearm clasps, Michael's precise practical steadiness, Dusty's restrained guiding touches, Gabe's increasingly confident sleeve and hand contact, and Micah's attentive offered assistance distinguish the ensemble without making every relationship equally intimate. A new Book V scene, Chapter LIV, “The Ways They Reached,” shows these patterns in ordinary group life. The governing rule is responsiveness: familiarity helps the men recognise what is welcome, but never turns a familiar gesture into entitlement.
+
+
+## Book V — Chapter LV, “The Weight of Being There” — 7 December 2026
+
+The men’s substantial physiques and their enjoyment of being large are brought into ordinary household and working life. Kirk openly admires Nico’s size, while Nico affirms that his body and any further growth are his own choices. Chad’s theatrical pride, Michael’s practical concern for safe furniture and lifting, and the ensemble’s cooperative work moving benches and clearing a delivery path make physical scale consequential without turning it into a contest. The chapter establishes a shared appreciation for broad, powerful male physiques, strength, and confident presence, while preserving individual agency and making clear that nobody’s standing depends on being the largest.

@@ -7234,3 +7234,94 @@ Joseph smiled. Kirk's answer had no performance in it. He was pleased to see him
 The final record was short. The closer and alarm sequence had failed their reliability test; the corridor light required a longer observation after repair. No key would be issued and no after-hours access trial would begin. The two-week staffed handoff could proceed under the existing shift, with a receipt time recorded and a review meeting already scheduled. The old stair reference remained a historical lead, not a building assessment.
 
 Joseph closed the volume. He wanted Kirk to stay, and he was glad Kirk had come. Both things were true. He let the moment end when Kirk left, then helped Andrew put the papers in the right folders. The Office had not granted the access people wanted. It had given them a smaller service that could be tested without quietly transferring risk to the wrong men. Joseph went back to his room with the old drawing still in its proper place: useful, incomplete, and not a promise.
+
+## Chapter XLIX — The Santa Who Stayed
+
+Santa had never been particularly interested in correcting people's assumptions about him. They saw the red suit, the beard, the broad middle, the enormous hands, and the cheerful authority, and thought they understood. He let them think it. There were advantages to being underestimated, especially by men who had never considered that the fellow bringing them presents might also be the most affectionate man in the room.
+
+Tonight, however, he had company.
+
+God Daddy occupied the largest chair in the great room, looking entirely too pleased with himself. Kirk sat nearby, one leg crossed over the other, enjoying the fire and the company. Santa had taken off his coat. Beneath it he wore a close-fitting red shirt, his sleeves pushed up over thick forearms. He looked less like an illustration and more like a man who had finally finished the day's work and intended to enjoy the evening.
+
+“You're staring,” Santa told Kirk.
+
+“I'm observing.”
+
+“That's what they all say.”
+
+God Daddy laughed. “Ten points to Gryffindor. He's caught you.”
+
+Santa turned toward him. “You aren't helping.”
+
+“I wasn't trying to.”
+
+There was something wonderfully peculiar about their relationship. God Daddy could tease Santa without diminishing him, and Santa could answer him without the slightest hesitation. They shared an intimacy that had outlived the need for explanation. They were not two offices arranged in a hierarchy, nor two versions of one authority competing for the same room. They were men who had chosen one another, repeatedly, and had become very good at making that choice visible in small ways.
+
+Kirk watched them with particular interest. He had come to understand that their affection was not a performance for the household. God Daddy knew when Santa was tired before Santa admitted it. Santa knew when God Daddy's jokes were covering a worry he had not yet decided how to express. Neither treated the other's habits as defects to be corrected. Their teasing worked because the care underneath it was dependable.
+
+“Come sit with us,” Kirk said.
+
+Santa looked at him. “I am sitting with you.”
+
+“Properly.”
+
+That got him. Santa crossed the room and settled beside Kirk, who made room without ceremony. God Daddy watched the exchange with a smile that suggested he had arranged the entire evening for precisely this reason.
+
+“I spend an extraordinary amount of time making other people feel welcome,” Santa said.
+
+“And who's making you feel welcome?” Kirk asked.
+
+Santa paused. He looked at Kirk, then across at God Daddy. The answer was not difficult, but he seemed to want to give it the attention it deserved.
+
+“Apparently, I've come to the right place.”
+
+God Daddy rose from his chair and came over. He did not make a speech or turn the moment into a declaration for the room. He rested a hand on Santa's shoulder, leaned down, and kissed him. Santa's hand closed briefly around his wrist before he returned the kiss. It was familiar, unhurried, and unmistakably romantic. Kirk looked away for a moment, not out of embarrassment but to give them the privacy that a shared room could still contain.
+
+When God Daddy straightened, Santa kept his hand for another second.
+
+“You're staying tonight,” God Daddy said.
+
+“Was that an invitation?”
+
+“It was a hope.”
+
+“Better.”
+
+Kirk smiled. “You two make everything sound like a negotiation.”
+
+“Only because he keeps trying to win,” Santa said.
+
+“I have never lost,” God Daddy replied.
+
+“You lost the argument about the sleigh bells.”
+
+“That was a technical ruling.”
+
+“It was a ruling you made after I had already hung them.”
+
+Kirk laughed. The sound loosened something in the room. Santa leaned back, pleased with himself, and God Daddy returned to his chair with the expression of a man who had lost an argument and considered the evening a success anyway.
+
+They talked about the day's work: the Office meeting, the door that still would not latch, the smaller document handoff that could proceed without pretending the building was ready for late access. Santa had brought food earlier and had stayed to help clear the table. God Daddy had insisted that the maintenance team eat before anyone resumed the test. Neither man claimed the practical work as a favour owed to the other. It was simply part of how they cared for the place and the people in it.
+
+Later, Santa brought out a plate of toasted rolls filled with ham, cheddar, and mustard, with pickled onions and sliced apples alongside. God Daddy poured coffee. Kirk took a roll and listened while they disagreed about whether the next gathering should be held in the great room or the smaller dining room. Their disagreement was serious enough to have reasons and light enough to end in laughter. Santa wanted room for everyone to move freely. God Daddy wanted the smaller room because it made conversation easier. Kirk suggested they ask the men who would actually be attending.
+
+“An outrageous proposal,” God Daddy said. “Consulting the people affected.”
+
+“Ten points,” Santa replied.
+
+“For what?”
+
+“Knowing what to do in the situation.”
+
+God Daddy raised his cup in surrender.
+
+The fire burned lower. Kirk eventually stood to leave them to the rest of their evening. Santa thanked him for staying, and God Daddy asked him to come back the next day if he wanted company. Neither made the invitation into a claim on his time.
+
+At the door, Kirk glanced back. Santa had settled close to God Daddy, their shoulders touching, one of Santa's large hands resting over God Daddy's. They were still talking, but quietly now. There was no audience to satisfy and no role to perform. The red shirt, the beard, the familiar jokes, the kiss, the hand that stayed where it had been placed: all of it belonged to Santa, not to the story other people told about him.
+
+He had presents to deliver, an enormous household to help, and an entire mythology to maintain. But for once, nobody needed him to be the magical old fellow from the stories.
+
+They wanted him there as himself.
+
+And he wanted that, too.
+

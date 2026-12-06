@@ -852,3 +852,23 @@ test("composes actual batch-renderer files after FFmpeg source revalidation", { 
   await assert.rejects(readdir(failedOutputDirectory), error => error.code === "ENOENT");
   assert.deepEqual(await readFile(input.sourcePath), sourceBytes);
 });
+
+test("preserves an existing output directory when the frame compositor dependency is invalid", async t => {
+  const input = await fixture(t);
+  await mkdir(input.outputDirectory);
+  const sentinel = path.join(input.outputDirectory, "keep.txt");
+  await writeFile(sentinel, "preserve existing output");
+  await assert.rejects(
+    composeGrowthFrameSequenceFiles({
+      composeFrame: null,
+      batchReceiptPath: input.batchReceiptPath,
+      sourceFrameIndexPath: input.sourceFrameIndexPath,
+      segmentationSidecarPath: input.segmentationSidecarPath,
+      scenePlateDirectory: input.scenePlateDirectory,
+      outputDirectory: input.outputDirectory,
+      dropboxRoot: input.dropboxRoot
+    }),
+    error => error.code === "sequence-composite-frame-composer-invalid"
+  );
+  assert.equal(await readFile(sentinel, "utf8"), "preserve existing output");
+});

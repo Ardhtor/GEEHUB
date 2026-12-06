@@ -7325,3 +7325,101 @@ They wanted him there as himself.
 
 And he wanted that, too.
 
+## Chapter L — The Distance They Didn't Leave
+
+Kirk had thought he understood what it meant to be welcome in their company. He had been wrong about the scale of it.
+
+The first sign was that neither man asked him what was wrong. Santa simply moved the chair beside him closer to the fire, and God Daddy put Kirk's untouched cup where his hand would naturally fall when he sat down. They had noticed the small things: that he had come in cold, that he was quieter than usual, that he had been turning his ring around his finger. They had not discussed these observations. They had acted on them with the ease of men who had been paying attention for a very long time.
+
+“Sit,” Santa said.
+
+“I was going to.”
+
+“We know.”
+
+Kirk looked from one to the other. “That's a rather alarming answer.”
+
+God Daddy smiled. “You say that as though you don't know us.”
+
+“I know you separately.”
+
+“Ah,” Santa said. “There's the difficulty.”
+
+He sat. Santa took the chair beside him, close enough that their shoulders touched. God Daddy remained opposite, but his attention did not wander. The two men seemed to have an arrangement that required no visible signals. Santa reached for the coffee just as God Daddy noticed the pot was empty. God Daddy began to rise, and Santa stopped him with a small movement of his hand, already knowing Kirk was about to offer to fetch it. The moment passed so smoothly that Kirk felt, absurdly, as if he had walked into the middle of a conversation that had begun years before he was born.
+
+“You do that constantly,” Kirk said.
+
+“Do what?” God Daddy asked.
+
+“Know what the other one is about to do.”
+
+Santa looked amused. “Not constantly.”
+
+“Frequently enough to be unsettling.”
+
+“We've had practice,” God Daddy said.
+
+“With each other,” Kirk replied.
+
+Santa turned toward him. “Not only with each other.”
+
+That was the part Kirk had not expected.
+
+Santa knew the difference between Kirk's silence when he wanted company and his silence when he wanted to be left alone. God Daddy knew when a joke would help and when it would only make Kirk feel observed. Neither man was infallible; they had misunderstood him before, and he had corrected them. What unsettled him was not that they could read his mind. They could not. It was that they remembered the corrections. They had kept the details without turning them into a file, a rule, or a claim.
+
+Santa's hand settled briefly against the back of Kirk's neck. It was a warm, ordinary touch, offered without ceremony. Kirk leaned into it before he had decided whether he meant to. Santa did not tighten his hand or draw him closer. He simply let the contact remain available.
+
+God Daddy watched them, and his expression softened in a way Kirk had seen only when Santa was tired or privately pleased. Then God Daddy held out his own hand. Kirk looked at it for a moment before placing his palm against it. God Daddy's thumb moved once across his knuckles.
+
+There they were: Santa beside him, God Daddy opposite, both giving him their attention without dividing it into turns. Their closeness with one another was already extraordinary. Their closeness with him was something else. It did not feel like being admitted to a secret club. It felt like discovering that a door he had assumed was merely open had never been closed at all.
+
+“Is this what you do?” Kirk asked. “Just make room until people forget there was ever any distance?”
+
+“Sometimes,” Santa said.
+
+“Only when they want us to,” God Daddy added.
+
+Kirk looked at him. “And if I don't?”
+
+“Then we move back,” Santa said. “We don't get to decide that for you.”
+
+The answer should have made the feeling less intense. Instead it made it harder to dismiss. They were not crowding him because they had mistaken affection for permission. They were close because they were attentive enough to notice when he stayed, and disciplined enough to let him leave.
+
+God Daddy rose and came around the table. He bent to kiss Santa's temple, then rested his hand on Kirk's shoulder. Santa reached up and caught God Daddy's wrist. For a moment the three of them were connected by nothing more dramatic than hands and the ordinary weight of a touch. Yet Kirk felt the room contract around that small arrangement. The fire, the cups, the quiet house beyond the door: everything seemed to have moved farther away.
+
+“That's almost frightening,” he said.
+
+God Daddy's eyebrows lifted. “Our excellent manners?”
+
+“Your being so close.”
+
+Santa's expression changed. The humour remained, but he took the words seriously. “Does it feel wrong?”
+
+Kirk considered it. “No. That's what makes it frightening.”
+
+Neither man laughed. Santa let his hand fall away so Kirk could choose whether to reach for it again. God Daddy kept his hand on Kirk's shoulder, light enough to remove at once. Kirk covered Santa's hand with his own and, after a moment, leaned back until his shoulder rested against God Daddy.
+
+The two men exchanged a glance. It was brief, private, and so full of recognition that Kirk almost laughed again. They had not needed to arrange anything. They had simply made room, and he had chosen where to sit inside it.
+
+“You're both impossible,” Kirk murmured.
+
+“Frequently,” Santa said.
+
+“Ten points,” God Daddy added.
+
+“For what?”
+
+“For staying.”
+
+Kirk closed his eyes. The touch at his shoulder remained steady; Santa's hand stayed beneath his. He could feel the years between the two men in the way they settled around one another, and now he could feel something of that same patience being offered to him. It was not identical. It did not need to be. Their bond had not become smaller to make room for him, and his place beside them did not require him to become someone else.
+
+That was what made the intimacy so unnerving: there was no grand invitation to accept, no oath, no sudden transformation of the world. There was only the terrible, gentle evidence that they had been paying attention, that they remembered, and that they intended to keep showing up.
+
+Kirk opened his eyes. “Don't get used to me being this comfortable.”
+
+Santa smiled. “We would never presume.”
+
+God Daddy's hand gave his shoulder one small squeeze. “We'll simply remember it happened.”
+
+And somehow that was worse. And better.
+

@@ -695,3 +695,8 @@ The file-backed sequence compositor publishes its final receipt only when every 
 
 
 The sequence compositor's injectable `composeFrame` seam is reserved for deterministic integration and fault-injection tests. Production calls use `composeGrowthFrameFiles`; callers supplying an override must provide a function. Invalid overrides are rejected before any input is read or output directory is created.
+
+
+## Donor-ledger cardinality validation
+
+When writing a temporal scene-plate artifact, every covered pixel's recorded donor count must be at least the configured minimum and no greater than the number of source frames in the plate. A larger count cannot describe the candidate set used by the reconstruction and is rejected with scene-plate-artifact-provenance-invalid before output-directory creation. This validates persisted provenance only; it does not change the donor-selection algorithm or establish anatomical mask correctness. The focused regression also checks that impossible counts leave no output directory behind. CI verification for this increment is pending.

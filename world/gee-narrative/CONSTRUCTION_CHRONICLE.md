@@ -478,3 +478,12 @@ The compositor's instrument port already rejects a missing frame-composition fun
 
 The test is committed in core/frame-batch-renderer.test.js. It has not yet run in GitHub Actions, so this is a newly written assertion rather than verified runtime behavior. The production compositor and normal sequence path are unchanged. No local Mac, Dropbox mirror, Resolve session, or personal footage was accessed. The next construction remains the three-frame moving-subject fixture joined to file-backed camera registration and donor reconstruction; the present test is only a narrow guard against unintended filesystem side effects.
 The package workflow [47693866172](https://github.com/Ardhtor/GEEHUB/actions/runs/47693866172) has now completed. Its job log confirms the growth-video core tests, Resolve Free bridge validation, package build, and artifact upload all succeeded. The pre-existing-output preservation assertion is therefore covered by a passing CI run. This verifies the guard under the repository test harness; it does not establish local Dropbox or Resolve execution.
+
+
+## 2026-12-07 — The donor ledger is bounded by the room's actual frames
+
+The reconstruction bench records, for each repaired pixel, the frame that supplied its colour, how many eligible frames agreed, and the greatest channel spread among those candidates. The ledger already rejected missing donors and samples whose disagreement exceeded the configured stability threshold. One impossible entry could still pass: a count larger than the number of frames that had entered the room.
+
+The artifact writer now checks that upper bound before opening its output directory. A covered pixel must have at least the required number of donors and no more than the number of registered source frames. A larger count cannot describe the candidate set used by the reconstruction. The new regression changes one covered pixel's count to frameCount + 1 and requires the stable provenance error while confirming that no destination directory is created.
+
+This change validates the arithmetic of the persisted evidence; it does not improve donor selection, create missing background, or establish that the masks describe the correct anatomy. The change and regression are committed, but a package workflow result has not yet been inspected, so runtime verification remains pending. The next construction is to bring the three-frame moving-subject file-backed camera and scene-plate path together with actual FFmpeg extraction and batch-render output, using the same source files throughout.

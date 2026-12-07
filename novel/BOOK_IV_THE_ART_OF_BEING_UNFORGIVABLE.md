@@ -7423,3 +7423,194 @@ God Daddy's hand gave his shoulder one small squeeze. “We'll simply remember i
 
 And somehow that was worse. And better.
 
+## Chapter LI — The Things They Remembered
+
+The next morning, Kirk found that they had remembered the comfort rather than the moment.
+
+That distinction mattered. Nobody greeted him with a knowing smile or asked whether he had slept well between them. Santa was at the kitchen counter, cutting thick slices of bread, and God Daddy was trying to persuade the coffee machine to accept a perfectly ordinary instruction. The room was bright with winter light. A pan of potatoes crackled on the stove, and a plate of eggs waited beneath a folded towel.
+
+“Morning,” Santa said.
+
+“Morning.”
+
+“Coffee?”
+
+Kirk nodded.
+
+Santa reached for the mug Kirk usually chose. It was not his favourite mug in any official sense; it was simply the one with the handle that sat comfortably in his hand. He had mentioned that once, months ago, in passing. Santa had remembered. God Daddy, without looking up from the machine, moved the sugar bowl away from the place Kirk would set his elbow.
+
+Kirk stood in the doorway. “You know, most people would find this excessive.”
+
+“Most people don't have to live with our standards,” God Daddy said.
+
+“Your standards are that the coffee machine should obey you?”
+
+“My standards are that it should know who it's dealing with.”
+
+Santa put the mug down in front of Kirk. “It knows. It just doesn't respect him.”
+
+God Daddy turned. “Ten points to Gryffindor. A vicious attack before breakfast.”
+
+Kirk sat. The chair beside Santa had been left open, but not conspicuously so. He could have taken the one opposite. He could have stood and eaten at the counter. The room offered him several ordinary choices, and that was part of what made the invitation feel so intimate: they had learned how to leave the choice visible.
+
+He sat beside Santa.
+
+Santa's knee touched his beneath the table. Neither man made anything of it. God Daddy brought over the potatoes, set the pan down, and leaned across Kirk to place the serving spoon beside Santa's plate. His hand rested for a second against Kirk's upper back as he passed. It was a familiar, unhurried contact, not a signal that Kirk had to answer. Kirk felt himself relax into it.
+
+“You've both got very comfortable,” he said.
+
+“We were comfortable before you arrived,” God Daddy replied. “Now we're comfortable with an additional person in the kitchen.”
+
+“That's a terrible way to describe it.”
+
+“It's an accurate way.”
+
+Santa nudged the plate toward Kirk. “Eat before he explains the household constitution.”
+
+They ate. Santa asked Kirk about the book he had been reading, and God Daddy remembered the argument Kirk had made about one of its characters. Not the conclusion—the objection. He remembered the precise point Kirk had disliked and asked whether the next chapter had changed his mind. Kirk had not expected either of them to retain it. He found himself explaining the whole thing, using his hands, interrupting himself, returning to an earlier passage.
+
+Santa listened with his chin resting on his knuckles. God Daddy asked one question that was so exact Kirk stopped halfway through his answer.
+
+“What?” God Daddy said.
+
+“You were listening.”
+
+“I do occasionally.”
+
+“No. You remembered what I said.”
+
+“Of course I remembered.”
+
+The answer was so plain that Kirk had nowhere to put his surprise. He looked down at his plate. Santa's hand found his beneath the table and gave it one brief squeeze. Kirk turned his palm upward. Santa threaded their fingers together and went on listening as though nothing unusual had happened.
+
+The frightening thing was beginning to acquire a shape. It was not simply that they noticed him. Plenty of people noticed. It was that their attention had continuity. Yesterday's quietness informed today's breakfast; a preference mentioned months ago altered the placement of a mug; a correction once offered in irritation had become part of how they treated him. They did not need him to repeat himself to prove that he still meant it.
+
+After breakfast, God Daddy took the plates to the sink. Santa stayed beside Kirk and brushed a crumb from the front of his shirt. He did it with the absent care of someone who had already decided the small task was worth doing.
+
+“You don't have to look after every little thing,” Kirk said.
+
+“I know.”
+
+“You do it anyway.”
+
+“Sometimes.”
+
+Kirk looked at him. Santa's face was open, but not expectant. There was no wounded expression waiting for gratitude, no suggestion that care created a debt. Santa had simply noticed the crumb.
+
+God Daddy came back with a dish towel over one shoulder. “He's like that.”
+
+“You say that as though you're not.”
+
+“I have other qualities.”
+
+“Name one,” Santa said.
+
+“Excellent shoulders.”
+
+“That's two shoulders, not a quality.”
+
+Kirk laughed. God Daddy looked pleased with himself, then came behind Santa and put both hands on his shoulders. Santa leaned back into him without interrupting the conversation. God Daddy bent and kissed the side of his head. The movement was so practised that it seemed less like a romantic display than a small piece of their shared grammar.
+
+Kirk watched. The two men did not become self-conscious under his attention. Santa covered one of God Daddy's hands with his own. God Daddy's thumb moved once along Santa's shoulder. Their affection was not being offered as a performance for Kirk, but neither did they hide it to make him comfortable. They trusted him to see it without being made responsible for it.
+
+“Come here,” God Daddy said.
+
+Kirk glanced up. “Why?”
+
+“Because I want to give you a hug. You can decline, obviously.”
+
+The qualification was so characteristic of the previous evening that Kirk nearly smiled. He stood and stepped toward him. God Daddy wrapped one arm around his back and the other across his shoulders, holding him with considerable strength but no pressure to stay. Kirk felt Santa come close at his side, a warm hand between his shoulder blades. For a few seconds he was held by both of them, with God Daddy's chest solid against his and Santa's beard brushing his temple.
+
+It was a simple embrace. That was the trouble. It did not announce itself as a milestone. It did not demand a name. It was just something they wanted to do, and something Kirk wanted to receive.
+
+When they separated, Santa straightened the collar of Kirk's shirt. God Daddy gave his shoulder a final pat.
+
+“There,” he said. “Now you're properly assembled.”
+
+“I was assembled before.”
+
+“Debatable.”
+
+Kirk looked between them. “Do you ever stop?”
+
+“Not often,” Santa said.
+
+“Especially when we're happy,” God Daddy added.
+
+The rest of the morning passed in ordinary tasks. Santa sorted a delivery list. God Daddy repaired a loose hinge on the pantry door, refusing help until Kirk pointed out that the screwdriver was on the wrong side of him. Santa made a note to ask the maintenance team for a better latch. Kirk read at the table, occasionally looking up to find one or the other already looking in his direction. Each time, they let him return to the page.
+
+At one point Santa crossed behind his chair and laid a hand on his shoulder. “Tea?”
+
+“Please.”
+
+“Same as yesterday?”
+
+Kirk looked up. “You remember that, too?”
+
+Santa's expression softened. “I remember you.”
+
+He went to make the tea. God Daddy, still crouched by the pantry hinge, glanced over his shoulder.
+
+“That's the whole problem,” he said.
+
+Kirk waited.
+
+“We remember people,” God Daddy continued. “Then we have to keep making room for what we remember. It's a terrible system. Very little efficiency.”
+
+“Sounds exhausting.”
+
+“Catastrophic. Ten points to whoever brings me the right screwdriver.”
+
+Kirk found it on the counter and passed it over. God Daddy accepted it with a solemn nod, as if Kirk had completed a formal initiation. Santa returned with the tea and set it down just beyond the edge of the book, exactly where it would not threaten the pages.
+
+Kirk looked at the cup, then at the two of them.
+
+“I'm going to start saying things just to see whether you remember them.”
+
+“That's fair,” Santa said.
+
+“Make them difficult,” God Daddy advised. “I like a challenge.”
+
+Kirk considered. “Tomorrow, ask me what I said about the last chapter.”
+
+Santa nodded. “I will.”
+
+“And don't write it down.”
+
+“I won't.”
+
+God Daddy stood, tested the repaired hinge, and gave it an approving push. “I'll ask him first.”
+
+“You'll get it wrong on purpose.”
+
+“Almost certainly.”
+
+Kirk smiled into his tea. He could already imagine the argument: God Daddy making an outrageous claim, Santa correcting him, both of them remembering the real answer and pretending not to. The thought was comforting. It was also a little alarming, because he could see how easily it might become part of the shape of his days.
+
+He did not want to be absorbed into their life. He did not want to become a permanent guest whose presence had to be maintained, or a third point in a private arrangement that had existed long before him. But he was beginning to understand that neither man was asking for that. They were not offering him a role to perform. They were offering him the repeated, unglamorous fact of being remembered.
+
+Before he left, Santa walked him to the door. God Daddy stayed in the kitchen, calling after them that the hinge was now better than new and that nobody was to touch it without a permit. Santa listened with the patient expression of a man who had heard this declaration before.
+
+At the threshold, Santa touched Kirk's cheek with the backs of his fingers.
+
+“Will you come by later?” he asked.
+
+“Do you want me to?”
+
+“Yes.”
+
+Kirk waited. Santa did not add a reason or make the invitation heavier.
+
+“I'd like to,” Kirk said.
+
+Santa kissed his forehead. Then he let him go.
+
+From the kitchen, God Daddy called, “And tell him the tea was good. He'll pretend not to care.”
+
+“I heard that,” Santa called back.
+
+“I intended you to.”
+
+Kirk stepped outside. The door closed gently behind him. He stood for a moment in the cold, carrying the warmth of the kitchen with him, and understood that the intimacy was not frightening because it was total. It was frightening because it was patient. It would be there again tomorrow, and the day after that, without requiring him to promise anything in return.
+
+He walked on, already thinking about what he might tell them next.

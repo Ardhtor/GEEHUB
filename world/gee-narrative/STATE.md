@@ -400,3 +400,11 @@ Each item changes status only when evidence exists.
 - No production rendering behavior changed. No local Mac, Dropbox mirror, Resolve session, or personal footage was accessed.
 - Next: replace the two-frame static integration source with a three-frame textured room and moving subject masks, then use file-backed camera registration and donor reconstruction on the same extracted files.
 - Package workflow [47693866172](https://github.com/Ardhtor/GEEHUB/actions/runs/47693866172) completed successfully after the new regression was committed. The job log shows the complete growth-video core test step, Resolve Free bridge validation, package build, and artifact upload all completed successfully. This is the first CI evidence covering the new pre-existing-output preservation assertion.
+
+
+## Scene-plate donor cardinality bound — 2026-12-07
+- The persisted scene-plate writer now rejects a covered pixel whose recorded donor count exceeds the number of frames in that plate. The donor ledger is a per-pixel count of eligible source frames; a larger value is impossible even when the count otherwise exceeds the configured minimum and the colour-spread threshold passes.
+- Added a regression that mutates one covered pixel to report frameCount + 1 donors and verifies rejection with scene-plate-artifact-provenance-invalid before the output directory is created.
+- This is a provenance-consistency guard, not a change to donor selection or image reconstruction. The package workflow for this revision has not yet been checked; no test pass is claimed here.
+- Camera-to-plate-to-sequence production remains synthetic in the full file-backed integration. Actual FFmpeg/batch output is separately tested through sequence composition, but not yet joined to the file-backed camera and donor reconstruction path. Anatomical mask semantics, clothing/depth response, and export remain unverified.
+- Next: combine the three-frame moving-subject file-backed camera/plate fixture with the actual FFmpeg extraction and batch renderer, then inspect donor coverage and unresolved regions across the same source files.

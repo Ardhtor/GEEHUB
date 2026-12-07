@@ -7,7 +7,7 @@
 
 | Source | Current blob SHA | Role in the source map |
 |---|---|---|
-| [Rewritten Opening](REWRITTEN_OPENING.md) | `7ff62c5d39e7c95d0b038cd2452747a54d0debb8` | Principal reader-facing candidate, Chapters I–LXXII |
+| [Rewritten Opening](REWRITTEN_OPENING.md) | `8d7f3f46afcfddefb11647e8554f0b1fb86b828e` | Principal reader-facing candidate, Chapters I–LXXII |
 | [Continuation 02](BOOK_I_CONTINUATION_02.md) | `6e5539820a81d8d1d878fc13c9171b4ae4050e74` | Alternate Chapters LXIII–LXVI |
 | [Continuation 03](BOOK_I_CONTINUATION_03.md) | `f95e025c92774c7ce4952d2ff0170c96f9848c4f` | Expanded alternate Chapters LXVII–LXXII |
 | [Missing Chapters / Continuity Pass](BOOK_I_CONTINUITY_CHAPTERS.md) | `2f82a59c489069d88e69bf1e3fb5b8bac6e16c03` | Supplemental Chapters XXIV–XXX, LVI, and LXVI |
@@ -127,3 +127,12 @@ The Final Movement's LXXIII opens immediately after “You left the door open.�
 A closer read of rewritten LXIV–LXV narrows the hinge issue. The stranger is already introduced in LXIV, and the wooden handle, seventh well, Sacred Fountain, and the group's passage into the unfinished novel are all established in LXV. It would be inaccurate to describe those elements as missing from the principal branch. What is not established in rewritten LXVI–LXVII is the **specific re-entry into the abandoned building**: the expanded LXVII begins there, marks its entrance with chalk, and proceeds into the dining room, while rewritten LXVI ends in the accumulated open field of the unfinished novel and rewritten LXVII begins directly at the table.
 
 The transition problem is therefore one of location and scene continuity, not character or artifact provenance. A bridge need only make clear how the group moves from the open field/pages and first-stop chamber into the abandoned building's dining room—or else the editorial choice must be to retain the rewritten branch's compressed table scene and not import the abandoned-building survey. The stranger, handle, old well, and fountain do not need to be reintroduced.
+
+
+### Bridge drafted in the principal branch — 8 December 2026
+
+Added approximately 888 words to the end of rewritten Chapter LXVI, after the first-stop chamber opens onto the accumulated world. The new passage carries the group across the field to the abandoned building, records the courtyard and entrance, gives Luke a visible chalk return mark, lets Kirk state the limit of his structural assessment, and follows the blue line through the dusty rooms into the dining room. It places the host and the faceless adult figure in the sixth chair, then seats the group by their own choices while keeping the exits visible.
+
+This resolves the previously identified **location transition** without reintroducing the stranger, handle, well, or fountain. The new text belongs to the principal rewritten branch; it does not copy the expanded Continuation 03 prose. The following Chapter LXVII now begins with the group already in the dining room, so its opening silence and warning about the floor follow the new arrival naturally.
+
+**Editorial status:** the bridge is now in the reader-facing candidate, but the expanded Continuation 03 chapters are still not promoted. Next review the revised LXVI–LXVII seam in one uninterrupted read, then compare the remaining LXVII–LXXII scene material for selective incorporation and compression. Keep the first man distinct from the faceless figure, and do not let the expanded draft's extra length become a reason to preserve repetition.

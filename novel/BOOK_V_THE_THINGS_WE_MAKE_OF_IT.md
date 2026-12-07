@@ -1436,6 +1436,44 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;Joey waited until the room emptied before asking Kirk what he saw when Joseph turned toward him. Kirk answered honestly: a familiar face, a history that could not be made harmless, and a happiness he would not deny. Joey did not soften it. “Keep the whole picture,” he said. “Light that erases the shadow is another kind of blindness.” Kirk understood that Joey's darkness did not ask to be mistaken for Joseph's. That distinction made the conversation possible.
 
+&emsp;&emsp;They met again the following evening because the far mirror had begun to flicker. The maintenance request had been left on the board, but nobody had claimed it; the lamp worked often enough that the problem kept slipping below more urgent repairs. Kirk found Joey standing beside the mirror, watching the reflection break into brief bands of brightness. A man at the cable station had moved twice to avoid the dark patch and was now waiting for someone else to take the machine. Joey had noticed the hesitation before anyone mentioned it.
+
+&emsp;&emsp;“It's not the lamp by itself,” Joey said. “People think they can see the whole floor, then that corner disappears for half a second.”
+
+&emsp;&emsp;Kirk looked at the machine, then at the angle of the mirror. “We could close this station until it's fixed.”
+
+&emsp;&emsp;“We could. Or we could move the station now and put the repair where it can be seen.”
+
+&emsp;&emsp;Kirk glanced at him. “You want the request on the board?”
+
+&emsp;&emsp;“I want the problem to stop being invisible just because it isn't dramatic.”
+
+&emsp;&emsp;They asked the man using the cable station whether he minded finishing elsewhere. He shrugged, relieved that somebody had finally said what he had been working around. Kirk moved the attachment pins and Joey helped shift the bench clear of the affected area. They put a simple notice on the machine and carried the repair request to the board together. Kirk wrote the practical issue; Joey added the observation about the intermittent loss of visibility. Neither tried to turn the other man's contribution into a footnote.
+
+&emsp;&emsp;“You saw the hesitation,” Kirk said as they stepped back.
+
+&emsp;&emsp;“You made it possible to do something about it.”
+
+&emsp;&emsp;“That sounds suspiciously like a compliment.”
+
+&emsp;&emsp;“It is. Don't make me repeat it.”
+
+&emsp;&emsp;Kirk laughed, then looked at the notice. It was plain, temporary, and useful. The station would remain closed until the lamp was repaired. Joey had not merely found a hidden problem; he had helped make it legible without demanding that everyone look at him for having found it. Kirk had not needed to take charge of the whole room. He had listened, acted, and left the repair in the hands of the people responsible for it.
+
+&emsp;&emsp;At the door Joey stopped. “You know, I don't mind when people come to you. I mind when they decide that means they don't have to think for themselves.”
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;“And I don't mind noticing what gets missed. I mind when people decide that means I should keep every uncomfortable thing to myself.”
+
+&emsp;&emsp;Kirk held his gaze. “Then we should keep telling them no.”
+
+&emsp;&emsp;“Separately, preferably.”
+
+&emsp;&emsp;“Naturally.”
+
+&emsp;&emsp;They left by different doors again. The repair notice stayed on the machine, where the next man would see it before reaching for the handle. It was a modest result, but it belonged to both of them: Joey's attention had caught what the room had learned to overlook, and Kirk's willingness to act had not turned that attention into another duty. Neither had to become the other's opposite to work beside him.
+
 ## Chapter IX — The Road the Spirit Took
 
 &emsp;&emsp;Kirk had not expected Santa to ask him to come along. The invitation came at the end of an ordinary evening, after the others had drifted away from the eastern room and Joseph had gone to put the kettle on. Santa stood by the open door with his coat over one arm. God Daddy was beside him, quiet for once, watching Kirk with the patient expression he wore when he already knew a question was forming.

@@ -193,6 +193,21 @@ test("rejects summary counts that do not match the pixel masks", async () => {
   });
 });
 
+test("rejects donor counts greater than the number of source frames", async () => {
+  await withTemporaryDirectory(async directory => {
+    const { plate, registration } = buildPlate();
+    plate.donorCount[0] = plate.frameNumbers.length + 1;
+    const output = path.join(directory, "impossible-donor-count");
+    await assert.rejects(
+      writeTemporalScenePlateArtifact({
+        plate, cameraRegistration: registration, outputDirectory: output
+      }),
+      { code: "scene-plate-artifact-provenance-invalid" }
+    );
+    await assert.rejects(readFile(output), { code: "ENOENT" });
+  });
+});
+
 test("rejects covered pixels whose donor provenance is missing", async () => {
   await withTemporaryDirectory(async directory => {
     const { plate, registration } = buildPlate();

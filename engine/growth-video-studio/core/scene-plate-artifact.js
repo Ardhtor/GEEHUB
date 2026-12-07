@@ -140,6 +140,7 @@ function validateArtifactInput(plate, cameraRegistration, maxPixels) {
       if (data[offset + 3] !== 255 ||
           !frameSet.has(provenance[pixel]) ||
           donors[pixel] < thresholds.minDonors ||
+          donors[pixel] > plate.frameNumbers.length ||
           spread[pixel] > thresholds.maxChannelSpread) {
         fail("scene-plate-artifact-provenance-invalid", "Every covered pixel needs an opaque sample and valid donor provenance");
       }

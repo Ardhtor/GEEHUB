@@ -59,7 +59,7 @@ This list is a location register, not a declaration that every file belongs to B
 5. Recalculate the Book I word count only after a canonical chapter sequence exists. A prior repository-level estimate is not the word count of a consolidated file.
 6. Update the table of contents, chapter index, continuation register, and three-book map together when a chapter is accepted.
 
-- [Book I Source Reconciliation Ledger](BOOK_I_RECONCILIATION_LEDGER.md) — overlap audit plus the 4 December adjacent-sequence review of LXVI–LXXIII. It records the unresolved LXVI-to-LXVII transition, chapter-level decisions for the expanded LXVII–LXXII material, and a proposed LXXIII retitle; no alternate text has been promoted.
+- [Book I Source Reconciliation Ledger](BOOK_I_RECONCILIATION_LEDGER.md) — overlap audit plus the 4 December adjacent-sequence review and the 8 December 888-word bridge added to rewritten LXVI. The bridge now carries the group from the first-stop chamber across the field and into the abandoned building's dining room; expanded LXVII–LXXII remain development candidates, not accepted replacements.
 
 ## Related maps
 
@@ -68,4 +68,4 @@ This list is a location register, not a declaration that every file belongs to B
 - [Narrative Continuity Audit](../docs/NARRATIVE_CONTINUITY_AUDIT.md)
 - [Book I continuation register](CONTINUATION_REGISTER_2026-11-20.md)
 
-**Current status:** source mapping and consolidation required. The [reconciliation ledger](BOOK_I_RECONCILIATION_LEDGER.md) now includes an adjacent-scene review of LXVI–LXXIII. The rewritten LXVI does not yet bridge to the abandoned-building opening in expanded LXVII; that hinge must be resolved before the expanded sequence can be promoted. No alternate text has been promoted and no complete Book I manuscript is claimed by this index.
+**Current status:** source mapping and consolidation required. The [reconciliation ledger](BOOK_I_RECONCILIATION_LEDGER.md) now includes an adjacent-scene review of LXVI–LXXIII. The rewritten LXVI now bridges into the abandoned-building dining room, matching the spatial setup required by the following LXVII. The transition is drafted but still needs a continuous seam review; no alternate chapter has been promoted and no complete Book I manuscript is claimed by this index.

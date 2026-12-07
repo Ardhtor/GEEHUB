@@ -7658,3 +7658,91 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;From across the room, Chad looked up. “I heard that. Finally, someone with a plan.”
 
+## Chapter LVII — The Doorway Test
+
+&emsp;&emsp;The delivery arrived before anyone had finished arguing about the dimensions.
+
+&emsp;&emsp;A long flatbed truck rolled up beside the house carrying the new dining table, its legs wrapped separately and its broad wooden top secured beneath canvas. The driver climbed down, looked at the doorway, then looked at Chad. “You ordered this?” Chad nodded. “We did.” The driver looked at the table again. “You sure?” Michael stepped forward with the paperwork. “We measured.” Chad spread his arms. “We measured greatness.” “We measured the hallway,” Michael said. “Please don't help.”
+
+&emsp;&emsp;The table was beautiful: thick oak, a broad surface with a warm grain, and legs built to take serious weight without making the whole thing look industrial. It had been made to their dimensions, with enough room for everyone to sit without knocking knees. The difficulty was getting it inside. The top cleared the porch, but the turn into the hall was tighter than the drawing had suggested. Robert checked the angle. Dusty measured the corner. Gabe stood at the far end and watched the clearance. Micah brought out the padded blocks. Chad, already rolling his sleeves up, was told to wait.
+
+&emsp;&emsp;“I am being restrained from contributing,” Chad said.
+
+&emsp;&emsp;“You're being asked not to turn a furniture delivery into a wrestling match,” Michael replied.
+
+&emsp;&emsp;Nico took one side of the top with Robert. The driver and Micah took the other. They lifted together, paused at the turn, and shifted the weight a few inches. The table moved through cleanly. Chad followed behind carrying the legs, looking personally disappointed that nothing had gone wrong.
+
+&emsp;&emsp;“There,” said Michael. “A successful operation.”
+
+&emsp;&emsp;“No heroics,” Chad muttered.
+
+&emsp;&emsp;“You can be heroic when you assemble it.”
+
+&emsp;&emsp;The new table transformed the dining room. It made the old chairs look suddenly undersized, and the broad surface gave the room a different centre of gravity. The men gathered around it, running their hands over the smooth edge and inspecting the joinery. Nico stood at one end, shoulders broad beneath his shirt, while Kirk came up beside him. The table made Nico look even larger by comparison. Kirk liked the contrast: the heavy oak, the breadth of Nico's chest, the calm way he rested one hand on the tabletop as if he had always belonged in a room built on this scale.
+
+&emsp;&emsp;“You look pleased,” Nico said.
+
+&emsp;&emsp;“I am.”
+
+&emsp;&emsp;“With the table?”
+
+&emsp;&emsp;“Among other things.”
+
+&emsp;&emsp;Nico gave him a look that was almost a smile. “You'll have to be more specific.”
+
+&emsp;&emsp;“I like how much room you take up.”
+
+&emsp;&emsp;“And I like that you say it plainly.” Nico moved closer, letting their shoulders meet. “But you don't have to make a spectacle of me.”
+
+&emsp;&emsp;“I wasn't planning to.”
+
+&emsp;&emsp;“Good. You can just stand here.”
+
+&emsp;&emsp;Kirk did. For a little while they watched the others assemble the legs. Michael checked the fittings, Robert held the frame steady, and Micah passed the correct wrench before anyone had to ask. Chad tried to take over the instructions, discovered that Michael had already read them, and settled for carrying away the packaging. Dusty and Gabe levelled the feet. The table stood firm.
+
+&emsp;&emsp;They tested it with dinner.
+
+&emsp;&emsp;There was roast beef, Yorkshire pudding, carrots glazed with butter, crisp potatoes, and a dish of horseradish cream. Micah brought out a basket of rolls and a bowl of pickled beets. The table held everything easily. There was room for serving dishes in the middle and space for each man to sit without folding himself into an awkward angle. Chad sat back and looked around with satisfaction.
+
+&emsp;&emsp;“Now this,” he said, “is a table for men who have become too big to handle.”
+
+&emsp;&emsp;“It's a table for dinner,” Michael said.
+
+&emsp;&emsp;“Dinner is an important institution.”
+
+&emsp;&emsp;Conversation moved around the table. Gabe told a story about a delivery that had gone to the wrong address. Dusty suggested that the driver had probably been following Chad's directions. Chad denied this, then admitted that he had once sent someone to the wrong end of the property. Robert asked whether the next project should be a wider garden gate. Michael said yes, but only after they checked the hinge posts. Micah quietly noted that the old gate had been sticking for weeks. The new table had not solved every problem, but it had made the next ones easier to see.
+
+&emsp;&emsp;Kirk listened, ate, and watched the men settle into the room. Their size was no longer an abstract promise or a joke about shirts that did not fit. It had weight against the chairs, presence in the doorway, and consequences for the way they arranged their lives. Yet the work of accommodating it was not a burden placed on one person. They measured, lifted, adjusted, and made decisions together. Nobody had to pretend he was smaller; nobody had to be the biggest.
+
+&emsp;&emsp;After dinner, Chad stood beside the table and flexed his arms. “I think the next purchase should be a bigger set of chairs.”
+
+&emsp;&emsp;Michael looked at him. “We haven't tested these.”
+
+&emsp;&emsp;“I am testing them now.”
+
+&emsp;&emsp;“You're standing.”
+
+&emsp;&emsp;Chad sat down. The chair held. He looked disappointed again.
+
+&emsp;&emsp;Nico laughed, a low sound that made Kirk turn toward him. Kirk reached across the space between their chairs and took his hand. Nico closed his fingers around Kirk's, then leaned close enough to speak without raising his voice.
+
+&emsp;&emsp;“You know,” he said, “there's a difference between being too big to handle and being too big to fit.”
+
+&emsp;&emsp;“Which one are you?”
+
+&emsp;&emsp;“Depends who is asking.”
+
+&emsp;&emsp;Kirk smiled. “I'm asking.”
+
+&emsp;&emsp;Nico looked around the room, at the table they had made space for and the men who had made space together. “I'm not interested in being handled. But I like being here.”
+
+&emsp;&emsp;Kirk brought their joined hands onto his knee. “That's a good distinction.”
+
+&emsp;&emsp;“It's an important one.”
+
+&emsp;&emsp;Across the table, Chad was explaining that the chairs needed to be “more ambitious.” Michael told him that the chairs needed to be properly specified. Dusty suggested a throne. Gabe said a throne would make it difficult to pass the potatoes. Robert wrote “no throne” in the notebook. Micah collected the empty serving dishes, smiling to himself.
+
+&emsp;&emsp;The room was full, but it did not feel crowded. The table had given them a centre that could take their weight, and the rest of the house would follow by degrees. Kirk looked at Nico, at the broad hands and steady shoulders, and felt the uncomplicated pleasure of being beside a man who did not want to be made smaller. Outside, the truck had gone, the porch was empty, and the evening settled around the house.
+
+&emsp;&emsp;For once, nobody proposed making anything bigger before morning.
+

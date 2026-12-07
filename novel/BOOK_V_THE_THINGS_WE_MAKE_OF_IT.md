@@ -7746,3 +7746,82 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;For once, nobody proposed making anything bigger before morning.
 
+
+## Chapter LVII — The Cathedral Carriage
+
+&emsp;&emsp;The train was older than any of them had expected. Its dark green paint had softened at the edges, the brass handles were polished by generations of hands, and the wooden seats carried the shallow shine of long use. It ran twice a week from the small station beyond the estate, following a line that curved into the redwood country and ended near a chapel built among the oldest trees. Robert had found the timetable; Dusty had checked the return service; Michael had inspected the platform steps and declared them acceptable. Chad had asked whether the train could be made to go faster. The conductor had told him it could, if Chad was prepared to push.
+
+&emsp;&emsp;They boarded with overnight bags, coats, and enough food to feed a work crew. Micah carried the thermos and a paper parcel of sandwiches. Gabe had packed apples, sharp cheddar, and little bags of salted almonds. Michael brought water and a compact first-aid kit. Chad brought a folded map on which he had drawn a heroic version of the route, complete with a red arrow labelled THE GREAT ADVANCE. Dusty examined it once and folded it back along its existing creases. “At least the direction is right,” he said. “That's the spirit,” Chad replied.
+
+&emsp;&emsp;Kirk took the window seat opposite Nico. The carriage was comfortable, though the aisle seemed narrower once the men had settled into it. Their shoulders made a broad, shifting landscape above the seat backs. Nico sat with his knees angled carefully, one forearm resting along the window ledge. Kirk leaned toward him as the train began to move. Their shoulders touched; Nico looked down, and Kirk let his hand rest briefly against his chest. Nothing needed to be announced. Around them, the others were finding their places: Michael checking the latch on the luggage rack, Dusty reading the chapel's printed schedule, Gabe watching the station recede, and Chad greeting every passing signal as if it were a rival.
+
+&emsp;&emsp;The first stretch was ordinary. Houses gave way to fields, then to low hills and dark stands of pine. The wheels made a steady rhythm beneath the floor. Micah poured coffee into the small cups, and the men passed around sandwiches filled with roast beef, provolone, mustard, and pickled peppers. Chad ate two and began negotiating for a third. Gabe gave him half of his own without comment. Chad accepted it with a solemn nod, as though a treaty had been signed.
+
+&emsp;&emsp;Then the redwoods appeared, and the train seemed to enter a different scale of time. The trunks rose on either side of the track, immense and straight, their crowns lost in high green shadow. Sunlight moved through them in long shafts. At first the men watched in silence. Then the spaces between the trees began to look impossibly deep. A trunk outside the left window seemed to remain beside them for several minutes, though the train was moving. The next tree appeared both farther away and larger than the one before it. The rails curved, but the forest did not seem to turn with them.
+
+&emsp;&emsp;“Is the track doing that?” Gabe asked.
+
+&emsp;&emsp;Michael looked out from the aisle. “The track is doing what tracks do.”
+
+&emsp;&emsp;“Helpful,” Dusty said.
+
+&emsp;&emsp;Kirk watched the reflection in the glass. The carriage behind them was full of men, but the reflected men seemed larger than the men themselves. Their shoulders extended beyond the seats; their heads rose toward the brass luggage racks. When Kirk turned, the real Nico was still beside him, broad and solid and smiling faintly at the oddness of the light. When he looked back, the reflection had grown again.
+
+&emsp;&emsp;The change began as a pressure of perspective. The seat seemed to narrow beneath Chad, then widen to accommodate him. His shirt drew close over his chest and arms. He looked down, blinked, and put both hands on his thighs. “Well,” he said. “That's new.”
+
+&emsp;&emsp;Nico's shoulders broadened beside Kirk. His chest rose against the fabric of his shirt, and the line of his upper arms thickened until his sleeves sat taut. He did not lunge or strain. He watched the change with an expression that was half wonder and half concentration, as though listening for a decision inside himself. Kirk touched his forearm. “All right?” Nico nodded. “I'm all right. It's happening whether I ask it to or not, but I'm here.” He covered Kirk's hand. “Stay close, if you want.” Kirk moved nearer.
+
+&emsp;&emsp;The carriage stretched. The windows climbed higher; the aisle lengthened and then seemed to fold back on itself. Michael stood, bracing one hand against a rail, and asked everyone to keep their feet clear of the bags. The men were becoming enormous, not merely muscular but outsized in a way that made their familiar proportions feel like an earlier draft. Chad's shoulders crowded the seat; Nico's back filled the space between window and aisle; Robert had to turn carefully to keep from striking the luggage rack. Their clothes changed with them, remaining intact and comfortable, though the old carriage looked increasingly absurd around their frames.
+
+&emsp;&emsp;“I believe,” Dusty said, looking at his own arms with measured disbelief, “we may have exceeded the original passenger specifications.”
+
+&emsp;&emsp;“We exceeded them ten minutes ago,” Michael replied. He had grown too, his shorter frame now carrying an extraordinary density of muscle. Even he had to duck beneath the rack. “Nobody panic. Don't force anything. Keep your hands where you can see them, and tell us if you feel unsteady.”
+
+&emsp;&emsp;Chad laughed, then stopped when the sound seemed to travel down the carriage and return from the forest. Outside, the redwoods had become columns of a vast cathedral. Their branches crossed high above the track like the ribs of a vaulted ceiling. Patches of sunlight opened and closed in the canopy, and each opening carried a different colour: amber, rose, blue-green, violet. The train moved through the middle of it all, a small wooden room travelling inside an immeasurable sanctuary.
+
+&emsp;&emsp;The growth continued in uneven waves. Gabe grew taller and broader, his initial alarm giving way to an intent curiosity. He held one hand against the seat back and looked at Dusty. “I don't want to be the only one pretending this is normal.” Dusty reached over and squeezed his forearm. “Then don't pretend. We're all seeing it.” Micah steadied the thermos before it could slide, then offered Gabe his free hand. Gabe took it. Chad, whose first instinct was to celebrate, caught Michael's warning look and settled for a disbelieving grin. Robert checked the carriage door and found it still openable, though the platform beyond seemed very far away.
+
+&emsp;&emsp;Kirk turned toward Nico. The man beside him had become so broad that the seat no longer made sense as a measure of him. His chest and shoulders held the shifting light; his beard framed a face Kirk knew well, even as the rest of him moved toward some impossible magnitude. Kirk placed both hands against Nico's upper chest. Nico lowered his head until their foreheads met. The gesture was familiar. The scale was not. “I like seeing you like this,” Kirk said. “I like being here,” Nico answered. “But I don't want the size to decide everything.” “It won't.” “Good.” He kissed Kirk gently, then looked out at the forest again.
+
+&emsp;&emsp;At the next bend, the train slowed without any visible signal. A bell sounded once, though no one had touched it. Through the forward window, the chapel appeared between the trees: a modest timber building with a steep roof, a simple cross above the entrance, and a broad clearing where the redwood roots made natural steps. The train came to a halt beside a small platform. The conductor walked through the carriage, looking at the men with professional calm. “End of the line,” he said. “The chapel is just up the path. Take your time getting down.”
+
+&emsp;&emsp;The men looked at one another. They were too large for the carriage in any ordinary sense, yet the door had widened enough to let them pass. Michael went first and checked the steps. Robert followed, then Dusty and Gabe. Micah carried the food parcel. Chad ducked beneath the doorframe and emerged into the clearing with a low whistle. Nico offered Kirk his hand, not because Kirk needed help but because they had grown used to meeting one another that way. Kirk took it.
+
+&emsp;&emsp;The chapel was open. Inside, the benches were plain, the floorboards worn, and a small arrangement of flowers stood near the altar. A printed notice announced the afternoon Mass. The priest, an older man with a clear voice and an unhurried manner, greeted them without making their size the centre of the encounter. He asked whether they wished to stay. Michael glanced around the room; the aisle was wide, the benches sturdy, and there was room at the back for anyone who preferred to stand. They agreed to attend.
+
+&emsp;&emsp;The Mass was simple. The congregation was small, mostly people from the nearby villages and a few travellers who had come for the redwoods. The men stood where there was space, their extraordinary bodies making the chapel feel even more intimate. They listened to the readings, followed the responses as best they could, and remained quiet through the prayers. Chad, for once, did not try to improve the occasion. Gabe watched the light on the timber wall. Dusty stood with his hands loosely clasped. Michael's attention settled into the order of the service. Micah remained beside Kirk, respectful and still. Nico's hand rested near Kirk's, close enough to be taken but not demanding it.
+
+&emsp;&emsp;During the final hymn, the colours in the windows began to move. They did not replace the glass or alter the words being sung. They passed over the chapel in slow bands, blue-green to gold, gold to rose, then a deep violet that seemed to gather in the rafters. The redwoods outside shimmered as if the entire forest were breathing. Kirk felt the sensation of becoming larger again, a vastness pressing outward through his shoulders and chest. He looked at Nico. Nico was still growing, but his expression remained his own: astonished, attentive, and free to choose his next movement. Around them, each man experienced the change differently. Some felt height; others felt weight, breadth, or a strange expansion of the space inside their own bodies. No single account explained the rest.
+
+&emsp;&emsp;When the service ended, the priest offered a quiet blessing and asked whether anyone needed assistance. Michael thanked him and said they were steady. The men stepped outside into the clearing. The train waited below, its windows reflecting the forest's impossible colours. They were now so large that the platform seemed like a child's toy, yet the path remained beneath their feet and the chapel stood undamaged behind them. The world had not broken. It had made room in a way none of them understood.
+
+&emsp;&emsp;Chad looked down at his hands, then at the redwoods. “I think I've reached the point where I need a bigger shirt.”
+
+&emsp;&emsp;“You needed one before lunch,” Dusty said.
+
+&emsp;&emsp;Gabe laughed, and the tension loosened. Michael proposed that they walk back to the platform slowly, keeping together and checking each step. Robert took the lead; Micah gathered the bags; Dusty stayed with Gabe; Chad made a point of not rushing. Kirk walked beside Nico, their hands joined. The forest towered above them, immense and coloured, but neither man mistook the spectacle for a command. They could admire it, fear it a little, and still decide how to proceed.
+
+&emsp;&emsp;At the station, the conductor looked at the train, then at the men, and rubbed his chin. “Well,” he said, “we'll have to see what the return journey thinks of this.”
+
+&emsp;&emsp;“Can it take us?” Gabe asked.
+
+&emsp;&emsp;“It can take you,” the conductor said. “Whether you'll fit is a separate question.”
+
+&emsp;&emsp;Chad spread his arms. “Finally, a challenge worthy of me.”
+
+&emsp;&emsp;“No,” Michael said. “A logistics problem. We'll solve it like one.”
+
+&emsp;&emsp;And so they did. They checked the carriage, spoke with the conductor, and found that the train's interior had stretched to match the dimensions of its passengers. The seats were broad enough; the aisle remained clear; the luggage racks had risen. It was still the same train, with the same brass handles and worn wood, only altered by a rule none of them could yet name. They boarded carefully. Nico waited for Kirk, Kirk waited for Gabe, and the others made room without being asked. As the train pulled away, the redwoods stood in their cathedral ranks and the chapel's small cross disappeared among the trunks.
+
+&emsp;&emsp;They ate the remaining sandwiches on the return journey, along with apples and cheddar. The men were quiet for a while, watching the colours move through the trees. Their bodies remained immense. Nothing had returned to its previous scale. Chad eventually asked whether the growth counted as a personal best. Michael told him that nobody had measured anything. Dusty said the train conductor might have a useful opinion. Gabe leaned back and smiled, no longer trying to hide how pleased he was to be there. Micah poured the last of the coffee. Robert wrote down the time and the station name, preserving the details before they blurred.
+
+&emsp;&emsp;Kirk rested against Nico, his hand spread over the enormous warmth of Nico's chest. “Do you think it'll keep happening?” he asked.
+
+&emsp;&emsp;“I don't know,” Nico said. “I hope I get a say.”
+
+&emsp;&emsp;“You do.”
+
+&emsp;&emsp;Nico turned his head and kissed his hair. “Then that's enough for tonight.”
+
+&emsp;&emsp;Outside, the forest receded in layers of green and gold. The train carried them home, larger than they had been when they left, with no explanation and no promise that the change had finished. They had attended Mass, witnessed a forest become a cathedral, and discovered that even an ordinary train could be made to accommodate the extraordinary. The next task would be to understand what had happened without allowing the spectacle to make decisions for them.
+

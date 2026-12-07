@@ -7561,3 +7561,100 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 &emsp;&emsp;Later, in the long room, the men settled into their usual scattered arrangement. Big frames occupied the broad chairs; Michael took the firmer seat near the window; Dusty stretched out with his feet on the low table until Michael reminded him that the table had just been levelled. Nico sat beside Kirk, their thighs touching. Kirk let his hand rest against Nico's chest, not to measure him or ask for more, but because he liked the solid warmth beneath his palm. Across from them, Chad had begun explaining a plan for a new expedition. His arms moved as he spoke, filling the space around the story. Gabe interrupted to ask where they would sleep. Chad stopped, considered it, and admitted he had not got that far. “Then that's the first thing to work out,” Gabe said. Chad nodded. The plan became more sensible without becoming less ambitious.
 
 &emsp;&emsp;Kirk looked around at the men and understood that size had become part of their shared language, but not its whole vocabulary. They liked broad shoulders, heavy chests, powerful backs, thick arms, the presence of men who could move something difficult and then handle a teacup gently. They liked the confidence that came when a man no longer tried to make himself smaller. But nobody had to compete for the largest body, and nobody's place in the room depended on another inch. Their admiration was real because it left each man free. Nico covered Kirk's hand with his own. “You're thinking loudly,” he murmured. Kirk smiled. “I'm appreciating the view.” Nico leaned over and touched his forehead to Kirk's. Around them, the conversation carried on: timber, deliveries, the expedition, and whether Chad had once again misread the map. The house held them all, and the men had no intention of making themselves less present in it.
+
+## Chapter LVI — Too Big to Handle
+
+&emsp;&emsp;Chad was the first to say it, although he had clearly been waiting for someone else to.
+
+&emsp;&emsp;“Some of us,” he announced, standing in the middle of the kitchen with a towel over one shoulder, “are becoming too big to handle.”
+
+&emsp;&emsp;Michael looked up from the counter. “You are not a shipment.”
+
+&emsp;&emsp;“I am a substantial undertaking.”
+
+&emsp;&emsp;“You're blocking the refrigerator.”
+
+&emsp;&emsp;Chad stepped aside. It took a moment longer than necessary, because he had to turn his shoulders and bring one arm in close. He looked down at himself, pleased. His shirt had become tight across the chest and upper back, and the sleeves stopped well above the thickest part of his arms. He gave the fabric a small tug. “This is what I'm talking about.”
+
+&emsp;&emsp;Nico came in behind him, ducking slightly beneath the hanging rack. He was broader still, with a heavy chest and shoulders that made the doorway seem narrower than it was. He carried a grocery bag in each hand. Kirk watched him set them down without knocking anything over, then reached out and pressed his palm briefly against Nico's side.
+
+&emsp;&emsp;“You heard him,” Kirk said. “Too big to handle.”
+
+&emsp;&emsp;“I can handle the groceries,” Nico replied.
+
+&emsp;&emsp;“That's not what he means,” Dusty said from the table.
+
+&emsp;&emsp;“I know what he means.” Nico glanced at Kirk, and the corner of his mouth lifted. “I'm not sure he does.”
+
+&emsp;&emsp;Chad put a hand over his chest. “I have never been more understood.”
+
+&emsp;&emsp;The joke followed them through breakfast. Michael had made a skillet of potatoes with peppers and onions, scrambled eggs, and thick slices of toast. Gabe brought out fruit; Dusty cut a ripe melon and arranged it on a plate; Micah set down coffee and a second pot of tea. The table was crowded with food and elbows. The men had grown accustomed to making room for one another, but the furniture was beginning to offer its own opinion. Chad's chair creaked when he leaned back. Michael told him to sit properly. Chad did, with theatrical dignity, and the chair stopped complaining.
+
+&emsp;&emsp;“We should get a bigger table,” Gabe said.
+
+&emsp;&emsp;“We should get a bigger kitchen,” Chad answered.
+
+&emsp;&emsp;“We should measure the doorway before we order anything,” Michael said.
+
+&emsp;&emsp;Nico passed Kirk the butter. “We can do both.”
+
+&emsp;&emsp;Kirk liked that answer. The size of the men had become impossible to treat as an incidental detail. It changed how they moved through a room, how they dressed, how much food they needed, and what kind of work they could do comfortably. It also made them laugh. They were not embarrassed by the adjustments, and they were not interested in pretending that every ordinary object would accommodate them forever. There was pleasure in becoming imposing; there was also satisfaction in solving the practical problems that came with it.
+
+&emsp;&emsp;After breakfast, Michael fetched the tape measure. Chad submitted to having his shoulders measured with the solemnity of a man being fitted for a ceremonial uniform. Nico stood next, relaxed and amused, while Kirk read the tape and called out the number. The figures went into Michael's notebook, alongside the dimensions of the doorway, the table, and the clear path to the back room. Nobody treated the measurements as a ranking. Chad still tried to make his number sound like a national achievement, but even he understood that the notebook was for planning, not declaring a winner.
+
+&emsp;&emsp;“What about you?” Kirk asked Dusty.
+
+&emsp;&emsp;Dusty looked at the tape. “I'm not the one who needs a structural survey.”
+
+&emsp;&emsp;“Everyone gets measured if we're ordering new furniture,” Michael said.
+
+&emsp;&emsp;“That's how they get you,” Dusty replied, but he stood up.
+
+&emsp;&emsp;The afternoon became a practical exercise in accommodating large men without making the house feel like a warehouse. They moved the narrow console away from the hall, shifted two chairs, and checked the route from the kitchen to the garden. Robert helped inspect the old bench supports. Micah brought the spare tools and held the far end steady while Michael tightened the fittings. Chad volunteered to lift the bench, then waited for Michael's instructions instead of simply grabbing it. Nico took the other end. Together they raised it cleanly and set it down where the floor was level.
+
+&emsp;&emsp;“There,” Michael said. “Strong is useful. Strong and coordinated is better.”
+
+&emsp;&emsp;“Put that on my monument,” Chad said.
+
+&emsp;&emsp;“Your monument would need planning permission,” Dusty told him.
+
+&emsp;&emsp;Kirk spent much of the work watching Nico. He liked the breadth of him, the weight and composure, the way his strength seemed to have settled into his movements rather than making them hurried. When Nico came over for a drink, Kirk handed him a glass and let his hand rest against the broad plane of his chest for a second.
+
+&emsp;&emsp;“You really do like this,” Nico said.
+
+&emsp;&emsp;“I do.”
+
+&emsp;&emsp;“The size?”
+
+&emsp;&emsp;“The size. The confidence. The fact that you seem comfortable being seen.”
+
+&emsp;&emsp;Nico looked at him for a moment. “I am. And I like that you notice. But I don't want to become a project you keep asking to get bigger.”
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;“Good.” Nico took a drink, then set the glass down. “If I grow, it'll be because I want to. If I stop, that's mine too.”
+
+&emsp;&emsp;Kirk nodded. The answer did not diminish the fantasy. It made the admiration more real. He could enjoy Nico's enormous presence without turning it into an instruction, and Nico could enjoy being admired without surrendering the right to decide what came next. Kirk leaned in and kissed him. Nico returned it, one hand warm at Kirk's back, before the others called them over to inspect the bench.
+
+&emsp;&emsp;By evening, the house had acquired a revised arrangement. The wider path made the garden easier to reach; the chairs had been redistributed; the old table was marked for replacement after they checked its construction. Chad had drawn a ridiculous sketch of a dining room with doors wide enough for a parade of giants. Gabe improved the sketch by adding measurements. Michael wrote “not to scale” across the top. Dusty added a small drawing of Chad getting stuck in the doorway.
+
+&emsp;&emsp;Dinner was a large tray of baked chicken thighs with crisp skin, roasted sweet potatoes, green beans, and a bowl of sharp pickled onions. There was enough for everyone to take a second helping. The men ate slowly, tired in the pleasant way that followed useful work. Conversation wandered from the new table to the next expedition, then to whether Chad's proposed giant's entrance should have a sign above it. Micah suggested that the sign might be more useful if it said which way the door opened. Chad called this an attack on his vision.
+
+&emsp;&emsp;Later, Kirk sat beside Nico on the long sofa. Their shoulders met, then their thighs. Nico's arm rested along the back cushion, leaving Kirk to choose whether to move closer. He did. Across the room, Chad was trying to persuade Dusty that a custom-built chair could be both practical and heroic. Michael was explaining load distribution. Gabe listened with a smile, occasionally offering a detail that made the proposal more workable. Robert had the notebook open again, adding the measurements they had forgotten.
+
+&emsp;&emsp;Kirk looked at the room: the broad men, the furniture under review, the absurd sketches, the dinner plates waiting to be cleared. Too big to handle, perhaps, if handling meant forcing them into the old dimensions. But they were not a problem to be contained. They were people making a place that could hold the lives they were actually living.
+
+&emsp;&emsp;Nico glanced down. “What?”
+
+&emsp;&emsp;“Nothing. I think we need a bigger sofa.”
+
+&emsp;&emsp;“We do.”
+
+&emsp;&emsp;“And a bigger table.”
+
+&emsp;&emsp;“Probably.”
+
+&emsp;&emsp;Kirk smiled. “And maybe a bigger Chad.”
+
+&emsp;&emsp;From across the room, Chad looked up. “I heard that. Finally, someone with a plan.”
+

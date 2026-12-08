@@ -2,6 +2,48 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-sound-00272",
+      "type": "SOUND",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00272.json",
+      "route": {
+        "from": "northgate-university",
+        "to": "athletic-commons",
+        "relation": "STRENGTH WITHOUT CONFLICT"
+      },
+      "target": "sound",
+      "output": "inherited world sound state",
+      "created": "2026-12-08T17:01:59.835Z"
+    },
+    {
+      "id": "scheduled-video-00272",
+      "type": "VIDEO",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00272.json",
+      "route": {
+        "from": "northgate-university",
+        "to": "athletic-commons",
+        "relation": "STRENGTH WITHOUT CONFLICT"
+      },
+      "target": "video",
+      "output": "inherited world video state",
+      "created": "2026-12-08T17:01:59.835Z"
+    },
+    {
+      "id": "scheduled-space-00272",
+      "type": "SPACE",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00272.json",
+      "route": {
+        "from": "northgate-university",
+        "to": "athletic-commons",
+        "relation": "STRENGTH WITHOUT CONFLICT"
+      },
+      "target": "spatial-perception",
+      "output": "inherited world space state",
+      "created": "2026-12-08T17:01:59.835Z"
+    },
+    {
       "id": "scheduled-sound-00271",
       "type": "SOUND",
       "status": "QUEUED",
@@ -4158,48 +4200,6 @@
       "target": "spatial-perception",
       "output": "inherited world space state",
       "created": "2026-11-07T19:38:53.326Z"
-    },
-    {
-      "id": "scheduled-sound-00172",
-      "type": "SOUND",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00172.json",
-      "route": {
-        "from": "founders-dormitory",
-        "to": "northgate-university",
-        "relation": "ROOMS ABOVE THE QUADRANGLE"
-      },
-      "target": "sound",
-      "output": "inherited world sound state",
-      "created": "2026-11-07T15:35:13.258Z"
-    },
-    {
-      "id": "scheduled-video-00172",
-      "type": "VIDEO",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00172.json",
-      "route": {
-        "from": "founders-dormitory",
-        "to": "northgate-university",
-        "relation": "ROOMS ABOVE THE QUADRANGLE"
-      },
-      "target": "video",
-      "output": "inherited world video state",
-      "created": "2026-11-07T15:35:13.258Z"
-    },
-    {
-      "id": "scheduled-space-00172",
-      "type": "SPACE",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00172.json",
-      "route": {
-        "from": "founders-dormitory",
-        "to": "northgate-university",
-        "relation": "ROOMS ABOVE THE QUADRANGLE"
-      },
-      "target": "spatial-perception",
-      "output": "inherited world space state",
-      "created": "2026-11-07T15:35:13.258Z"
     }
   ]
 }

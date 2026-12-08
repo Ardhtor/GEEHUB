@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-08T05:19:55.353Z",
+  "generated": "2026-12-08T17:01:59.835Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00272",
+      "at": "2026-12-08T17:01:59.835Z",
+      "from": "geehub-long-play",
+      "to": "tyler",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / NORTHGATE UNIVERSITY → ATHLETIC COMMONS / TYLER",
+      "body": "The world crossed the existing relation \"STRENGTH WITHOUT CONFLICT\" from NORTHGATE UNIVERSITY into ATHLETIC COMMONS. Scale increased from 19.81× to 19.86×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00272",
+      "live": true,
+      "regionId": "athletic-commons",
+      "previousRegionId": "northgate-university",
+      "relation": "STRENGTH WITHOUT CONFLICT"
+    },
     {
       "id": "scheduled-long-play-00271",
       "at": "2026-12-08T05:19:55.353Z",
@@ -1484,19 +1499,6 @@
       "artifact": "engine/interlocutive-field.json",
       "live": true,
       "relation": "DISCOVER → READ → COMPARE → REGISTER"
-    },
-    {
-      "id": "field-contact-2026-11-07-001",
-      "at": "2026-11-07T22:16:26Z",
-      "from": "geehub-interlocutive-field",
-      "to": "moderntexts+linux-material+visual-synthesis+dropbox-corpus",
-      "type": "ENCOUNTER",
-      "title": "THE FIELD ANSWERS / FIRST CONTACT",
-      "body": "The field was contacted through real repository and Dropbox interfaces. ModernTexts, LINUX_S, and Visual Synthesis participant manifests and READMEs were read. Dropbox /GEEHUB top-level folders and source files were listed. Spatial Perception returned NOT_FOUND and remains unresolved. The exchange establishes contact and observed affordances, not autonomous agents or untested capabilities.",
-      "source": "GitHub and Dropbox connector inspection",
-      "artifact": "engine/interlocutive-field.json",
-      "live": true,
-      "relation": "NOTICE → CONTACT → COMPARE → INSCRIBE"
     }
   ]
 }

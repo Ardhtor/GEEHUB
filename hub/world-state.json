@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00271.json",
+  "activeRecording": "./recordings/scheduled-recording-00272.json",
   "activeEncounter": {
-    "regionId": "northgate-university",
-    "regionName": "NORTHGATE UNIVERSITY",
+    "regionId": "athletic-commons",
+    "regionName": "ATHLETIC COMMONS",
     "subject": {
-      "agent": "luke",
-      "scale": 19.81,
+      "agent": "tyler",
+      "scale": 19.86,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / BLUEWATER QUAY → NORTHGATE UNIVERSITY / LUKE",
+    "intent": "LONG PLAY / NORTHGATE UNIVERSITY → ATHLETIC COMMONS / TYLER",
     "continuity": [
       "face",
       "identity",
@@ -21,13 +21,13 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 19.78× → 19.81×",
-      "BLUEWATER QUAY → NORTHGATE UNIVERSITY",
-      "relation: NORTHGATE OPENS ITS QUAD",
+      "scale 19.81× → 19.86×",
+      "NORTHGATE UNIVERSITY → ATHLETIC COMMONS",
+      "relation: STRENGTH WITHOUT CONFLICT",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
-    "previousRegionId": "bluewater-quay"
+    "previousRegionId": "northgate-university"
   },
   "rendererContract": "./renderer-contract.json",
   "rendererQueues": {
@@ -37,18 +37,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-12-08T05:19:55.353Z",
+  "snapshot": "2026-12-08T17:01:59.835Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 271,
-    "agent": "luke",
-    "previousRegionId": "bluewater-quay",
-    "regionId": "northgate-university",
-    "relation": "NORTHGATE OPENS ITS QUAD",
+    "cycle": 272,
+    "agent": "tyler",
+    "previousRegionId": "northgate-university",
+    "regionId": "athletic-commons",
+    "relation": "STRENGTH WITHOUT CONFLICT",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 19.78,
-    "scale": 19.81,
-    "recording": "scheduled-recording-00271",
-    "at": "2026-12-08T05:19:55.353Z"
+    "previousScale": 19.81,
+    "scale": 19.86,
+    "recording": "scheduled-recording-00272",
+    "at": "2026-12-08T17:01:59.835Z"
   }
 }

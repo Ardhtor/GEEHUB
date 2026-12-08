@@ -13,6 +13,7 @@ from tractus_memory import advance_thread, append_jsonl, iso_utc, parent_revisio
 ALLOWED_FILES = ("novel/BOOK_I_CONTINUATION_03.md", "lore/DEEP_LORE.md",
     "lore/INSTITUTE_OF_BECOMING.md", "lore/ECONOMY_OF_FAVOURS.md", "lore/GOD_PENIS_IDOL_CYCLE.md")
 CONTEXT_SOURCES = (
+    ("engine/tractus_preference_model.json",12000),("docs/TRACTUS_PREFERENCE_PRODUCTION.md",7000),
     ("FICTION_ENGINE.md",8000),("docs/TRACTUS_CONTINUITY_CONTRACT.md",6000),
     ("novel/EDITORIAL_DIRECTIVE.md",6000),("novel/PUBLISHING_STANDARD.md",6000),
     ("novel/RELATIONSHIP_CANON.md",4000),("lore/ASSET_INDEX.md",4000),
@@ -161,6 +162,9 @@ characters_and_locations, unresolved, last_change, prediction, confidence (0..1)
 
 def verify_and_write(key,model,retrieval,schedule,state,dry):
     prompt="""You are the Tractus narrative writer for GEEHUB. Treat this pass as an additional look at established material, not a replacement for it. Do not invent canon: a new version requires a concrete prediction error, provenance, and a verified retrieval score of at least 0.5. If a required field is absent, return an observation/skip rather than filling the gap.
+
+PREFERENCE-ALIGNED PRODUCTION
+Read engine/tractus_preference_model.json as the governing, evidence-based preference profile. Apply only preferences relevant to this selected thread and medium. Optimize for a finished artifact the user is likely to value, not output volume. Prefer consequential scenes, distinct adult characters, continuity, agency, ordinary intimacy and domestic life where the canon supports them, vivid whole-body transformation where relevant, and concrete lived-in details. Avoid repeating known corrections, generic summaries, unnecessary headings, and status language in the artifact. Treat silence as no feedback, not approval. If the selected lane cannot produce a meaningful, preference-aligned consequence without inventing canon, skip rather than manufacture activity.
 
 VOICE AND SCENE CRAFT
 Write substantial, connected American-English paragraphs. Develop each scene through what happened, what is seen, what changed, and what remains. Avoid staccato fragments and list-shaped narrative. Use concrete environmental detail—geography, architecture, light, atmosphere, surfaces, ambient sound, weather, distance, and scale—when it sharpens a character's immediate goal or changes how the scene is perceived; do not mechanically decorate every paragraph. Seth may wander into the narration as an in-world observer, with Nick as a second commentator when useful, but do not force a transcript or imitate any real person's distinctive voice. Preserve established relationships, unresolved questions, and existing canon unless evidence supports a specific change.

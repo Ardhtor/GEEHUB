@@ -128,6 +128,7 @@ def _update_current_world(
         "updated_at": None,
         "current_location": None,
         "focus": None,
+        "breath": None,
         "actors": {},
         "latest_event": None,
         "history": [],
@@ -187,6 +188,8 @@ def _update_current_world(
         if not any(saved.get("id") == event_id for saved in history if isinstance(saved, dict)):
             history.append(summary)
         state["latest_event"] = summary
+        if isinstance(item.get("breath"), dict):
+            state["breath"] = item["breath"]
         state["updated_at"] = occurred_at
 
         actor = item.get("actor") or item.get("from")

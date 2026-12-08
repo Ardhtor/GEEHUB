@@ -80,3 +80,22 @@ The latest explicit correction takes priority over this profile. Silence is not 
 ## Acceptance test
 
 A result fits this registry when it has substantial adult male muscular development, recognizable structure, convincing skin and anatomy, distinctive presence, and a clear reason for its scale or intensity. It should feel like a particular man inhabiting a particular situation—not a generic physique assembled from keywords.
+
+
+## Current explicit preference signals — December 2026
+
+These signals come from the user's direct selections in the current creative direction. They refine the general priorities above without replacing them.
+
+### Pectoral emphasis
+
+The selected illustrated reference establishes a chest-forward visual direction: exceptionally large, rounded pectoral muscle bellies; substantial forward projection and depth; a clear central separation; and natural chest hair treated as part of the subject's material appearance. The chest should read as a major structural feature of the torso, not merely as a by-product of broad shoulders or large arms. Preserve believable transitions into the sternum, shoulders, ribcage, and upper abdomen. Keep the reference's expressive, confident presentation as a possible compositional influence, not a mandatory personality.
+
+### Quadriceps and complete legs
+
+The user's response to Derek Lunsford's quadriceps identifies exceptional leg development as a priority: pronounced outer sweep, thick inner thighs/adductors, substantial muscle volume, and clear separation where the chosen condition supports it. Carry the development through the hamstrings, glutes, and calves so the legs remain a complete system rather than an isolated front-view feature. The reference is for physique qualities only; do not copy the real athlete's identity or imply fictional traits about him.
+
+### Combined application
+
+When the user asks for a bigger result, do not default to uniform enlargement. Identify the requested focal region first. If the chest is the focus, increase pectoral volume, depth, projection, and visual dominance while keeping the rest of the body coherent. If the legs are the focus, increase quad sweep and total leg mass while preserving hip, knee, and ankle structure. If the user asks for overall growth, combine these focal priorities with the existing full-body standard and check the resulting silhouette, posture, clothing, movement, and environmental scale.
+
+These are reusable defaults for relevant adult fictional subjects and visual studies, not compulsory traits for every man. A newer explicit direction takes precedence. User response to actual outputs—not the existence of this profile—determines whether a particular pass succeeds.

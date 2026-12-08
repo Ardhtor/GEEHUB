@@ -7863,3 +7863,90 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;Outside, the forest receded in layers of green and gold. The train carried them home, larger than they had been when they left, with no explanation and no promise that the change had finished. They had attended Mass, witnessed a forest become a cathedral, and discovered that even an ordinary train could be made to accommodate the extraordinary. The next task would be to understand what had happened without allowing the spectacle to make decisions for them.
 
+
+## Chapter LVIII — The Fifth Name
+
+&emsp;&emsp;The train had brought them home without explaining itself. By breakfast the next morning, the men had stopped trying to decide whether the cathedral in the redwoods had been a place, an event, or a temporary agreement between the world and the people moving through it. Michael wanted the return journey entered in the travel record. Robert had already written down the station, the conductor's name, and the time they had reached the estate. Dusty had found a local map of the rail line and was comparing it with the route they had taken. Chad wanted to know whether the train would accommodate them again. Nobody could answer him, which he regarded as an invitation to ask more loudly.
+
+&emsp;&emsp;You arrived after the first pot of coffee had been poured. The men had left a place for you at the long table, and Micah moved a plate of eggs, toast, grilled tomatoes, and crisp bacon within reach. You were still getting used to the difference between being welcomed into a room and being expected to perform in it. Here, nobody required a demonstration. The men looked up, greeted you, and returned to their conversation. You could join it when you wanted.
+
+&emsp;&emsp;Kirk had brought the reference folder downstairs. It lay open beside his notebook, its pages divided into source material, observations, questions, and design applications. The photographs from the earlier wall project had not yet been mounted. Their captions and dates were being checked first. A blank space remained beneath the four names already entered. Kirk had left it deliberately.
+
+&emsp;&emsp;“There's another bodybuilder I want to add,” you said.
+
+&emsp;&emsp;Kirk put down his pencil. “Who?”
+
+&emsp;&emsp;“Christopher Miller.”
+
+&emsp;&emsp;He wrote the name exactly as you had given it, then turned the notebook toward you. “Is that the spelling and the person you mean?”
+
+&emsp;&emsp;“Yes.”
+
+&emsp;&emsp;“All right. I'll add the source record. I won't fill in the rest until we've got the material in front of us.”
+
+&emsp;&emsp;Joseph looked over from the other side of the table. “You could still say what you like about him.”
+
+&emsp;&emsp;“I could,” you said. “But I want to look properly first. I don't want somebody else deciding what I meant.”
+
+&emsp;&emsp;“Fair,” Joseph said, and went back to his coffee.
+
+&emsp;&emsp;Kirk made a new entry. He kept the name separate from the older references and left the description field open. Christopher Miller was a real athlete, not a character for the men to borrow, and the folder would not turn him into one. No invented measurements, no guessed training history, no personality assembled from a photograph. The entry recorded what was known: the name, the user's confirmation, and the need for a source image or primary material before detailed observations could be made.
+
+&emsp;&emsp;You watched Kirk write. “I like that it doesn't have to be finished today.”
+
+&emsp;&emsp;“It shouldn't be,” he said. “A reference wall that fills every blank with a guess is just decoration pretending to be research.”
+
+&emsp;&emsp;Beast came in carrying a folded drawing of the new training room. He had been working on the equipment layout with Tyler and Ellis, and the drawing showed a wider central aisle, adjustable benches, clear turning space, and a separate area for mobility work. He set it down beside the folder. “If we're studying bodies, we should also study what people want to do with them.”
+
+&emsp;&emsp;“That's what I'm trying to work out,” you said. “I want to become much bigger. Not just wider in one place. I want the whole thing to develop together.”
+
+&emsp;&emsp;Kirk waited. He did not reach for the pencil.
+
+&emsp;&emsp;You described the shape you wanted in your own words: an enormous chest with real forward depth, broad shoulders and a back that changed your silhouette, arms that looked substantial without making the rest of you seem unfinished, and legs that could carry the whole structure. You wanted the result to feel complete. You did not want Christopher Miller treated as a template, or the other men reduced to a set of measurements. Their images could help you notice possibilities. The body being made would still be yours.
+
+&emsp;&emsp;“That's a design brief,” Beast said. “Not a verdict about what you have to become.”
+
+&emsp;&emsp;“Exactly.”
+
+&emsp;&emsp;Kirk made two separate records. One described the reference task: locate and preserve a suitable Christopher Miller source, then let you identify the qualities that mattered. The other described your chosen direction in broad terms, with the detailed proportions left open for review. Joseph added a note that any later measurements would be voluntary. Nobody would compare your body with a real athlete's as though you had entered a contest you had not agreed to enter.
+
+&emsp;&emsp;The room's attention shifted when you stood. You had not asked for an audience, but you were curious about the new training space and wanted to see how your body felt after the previous day's journey. Beast moved the chair back to give you room. Tyler checked that the aisle was clear. Michael asked whether you wanted the others to stay. You said yes, but only if they let you move at your own pace.
+
+&emsp;&emsp;You rolled your shoulders once, then again, feeling the familiar movement change under the weight you already carried. The first sensation was not pain or strain. It was a gathering of warmth through your chest and upper back, as if the muscles had become more present to you. Your shirt settled differently across the front. You looked down, then placed both hands against your chest. The change was gradual enough to follow: more depth through the pectorals, a broader line from shoulder to shoulder, and a heavier fullness through the upper arms. Your back widened with it, not as a separate effect but as part of the same balanced movement.
+
+&emsp;&emsp;“Still comfortable?” Michael asked.
+
+&emsp;&emsp;“Yes. Keep watching, but don't decide for me.”
+
+&emsp;&emsp;“We won't.”
+
+&emsp;&emsp;Your legs followed in a slower wave. The thighs gained a dense, rounded fullness; the line above the knees changed; the calves settled beneath you with a new sense of weight. You shifted your stance and found that your balance had moved. Beast watched your feet rather than staring at the change itself. “Take a step,” he said, “only if you want to.” You did. Then another. The floor held. Your knees tracked comfortably, and the wider stance felt natural after a few seconds.
+
+&emsp;&emsp;Kirk did not call it a finished transformation. He asked what you noticed. You said your chest felt heavier, your shoulders occupied more of your awareness, and your legs seemed to meet the floor with greater certainty. The men wrote down your words as your account, not as an objective measurement. The distinction mattered to you. You wanted the change remembered, but you did not want somebody else's description to replace the experience.
+
+&emsp;&emsp;When the warmth receded, you were larger than before. The room had not changed, though the bench looked smaller and the distance between your shoulders and the doorframe had become easier to notice. You stood for a moment, looking at the others. Their attention was direct and unembarrassed. You enjoyed being seen. You also liked that nobody tried to turn that enjoyment into permission for the next stage.
+
+&emsp;&emsp;“That's enough for now,” you said.
+
+&emsp;&emsp;“Then that's enough,” Beast replied.
+
+&emsp;&emsp;Chad, who had been quiet with visible effort, finally spoke. “I was going to say something about the shirt.”
+
+&emsp;&emsp;“Don't,” Michael said.
+
+&emsp;&emsp;“I wasn't going to be rude. I was going to say it has done excellent work.”
+
+&emsp;&emsp;Dusty looked at the fabric. “It has completed its assignment.”
+
+&emsp;&emsp;You laughed. The moment became ordinary again, which made the change easier to accept. Micah brought you water. Kirk saved the new notes and left the source entry unfinished. Joseph asked whether you wanted to sit with them for lunch or take some time alone. You chose lunch.
+
+&emsp;&emsp;The meal was chicken, buttered rice, green beans, and a bowl of pickled onions that Chad kept moving closer to himself. Conversation turned to the train, then to the western route, then to a disagreement about whether the new training room needed a second cable station. Nobody treated your transformation as the only event worth discussing. You found that reassuring. You were part of the day, not its entire purpose.
+
+&emsp;&emsp;After lunch, Kirk showed you the new reference entry. It contained the name Christopher Miller, your confirmation, and a clear note that the specific visual qualities were still to be selected by you from source material. Beneath it, the design brief recorded your own stated direction without attributing it to the athlete. You read both entries and nodded.
+
+&emsp;&emsp;“That's right,” you said.
+
+&emsp;&emsp;Kirk closed the folder. “Then we'll leave it there until you want to continue.”
+
+&emsp;&emsp;Outside, the men were already arguing about the best way to bring the old rail carriage into the estate's transport records. The day had produced a new reference, a new stage of growth, and another practical question. None of them had to become a grand explanation. They were simply things the men now knew, and things they could choose to build on.
+

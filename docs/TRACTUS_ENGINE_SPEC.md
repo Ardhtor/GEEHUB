@@ -62,3 +62,12 @@ The companion review adds practical refinements without replacing the adopted ar
 Innervation now names four reusable cue patterns: lock-in, threshold, reveal, and recall. They are optional patterns layered onto the existing scene-first action contract. The v2 schema and runtime validator check their timing and state consequences. A cue still cannot claim playback or physiological effect unless the corresponding production and evidence actually exist.
 
 The source review also proposes an observation for rejected writer output. The current implementation enforces rejection before any canon write and emits the reason in the workflow log; it does not yet promise that every preflight failure is itself appended to the activity ledger. This distinction remains explicit until a durable, non-recursive rejection-event path is tested.
+
+
+## World breathing and heartbeat
+
+The deterministic world runner advances on the existing 15-minute scheduled pulse. Its four causal phases form one four-pulse breathing cycle: ATMOSPHERE / INHALE receives the present conditions; MEMORY / HOLD retains a detail; ROUTE_OPEN / EXHALE opens only a route already supported by the world relation graph; and CROSSING / SETTLE moves through that route while preserving the prior location. A cycle therefore targets one hour, while each individual pulse remains independently useful and inscribed.
+
+The breath state is attached to the same occurrence event, artifact, and persistent world state. It is not a second synthetic event and does not inflate the activity count. engine/current-world.json carries the latest breath projection and is committed with the canonical activity log, so browser clients can restore the same phase rather than waking into stale state. The world performance check fails if the pulse, event, and projection disagree.
+
+The browser animation may pause in a hidden tab; the scheduled world runner is the durable heartbeat. Reopening the interface restores the latest persisted world state. The heartbeat does not enable paid narrative generation, publish externally, or promote experimental material to canon.

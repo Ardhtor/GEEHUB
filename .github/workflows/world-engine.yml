@@ -6,6 +6,7 @@ on:
     paths:
       - 'engine/run_world.py'
       - 'engine/inscription.py'
+      - 'engine/check_performance.py'
       - 'engine/migrate_activity.py'
       - 'engine/campus_life.py'
       - 'engine/campus_life.py'
@@ -167,7 +168,7 @@ jobs:
               python engine/campus_life.py
               python engine/check_performance.py world
             fi
-            git add engine/state.json engine/campus-life.json engine/activity.jsonl lore/AUTONOMOUS_STREAM.md novel/WORLDS.md worlds/northgate-university/CAMPUS_LIFE.md artifacts/ dropbox_outbox/
+            git add engine/state.json engine/current-world.json engine/campus-life.json engine/activity.jsonl lore/AUTONOMOUS_STREAM.md novel/WORLDS.md worlds/northgate-university/CAMPUS_LIFE.md artifacts/ dropbox_outbox/
             if [ -d assets/geography/generated ]; then
               git add assets/geography/generated/
             fi

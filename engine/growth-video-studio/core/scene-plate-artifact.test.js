@@ -193,6 +193,29 @@ test("rejects summary counts that do not match the pixel masks", async () => {
   });
 });
 
+test("rejects frame counts that exceed the uint16 donor-ledger capacity", async () => {
+  await withTemporaryDirectory(async directory => {
+    const { plate, registration } = buildPlate();
+    const frameCount = 0x10000;
+    plate.frameNumbers = Array.from({ length: frameCount }, (_, index) => index);
+    plate.frameTimesSeconds = Array.from({ length: frameCount }, (_, index) => index);
+    plate.frameRange = { firstFrame: 0, lastFrame: frameCount - 1, frameCount };
+    registration.frames = plate.frameNumbers.map(frame => ({
+      frame, timeSeconds: frame,
+      transform: { translateX: 0, translateY: 0, scale: 1, rotationDegrees: 0 }
+    }));
+    registration.checksum = cameraRegistrationChecksum(registration);
+    const output = path.join(directory, "oversized-frame-ledger");
+    await assert.rejects(
+      writeTemporalScenePlateArtifact({
+        plate, cameraRegistration: registration, outputDirectory: output
+      }),
+      { code: "scene-plate-artifact-frame-range-invalid" }
+    );
+    await assert.rejects(readFile(output), { code: "ENOENT" });
+  });
+});
+
 test("rejects donor counts greater than the number of source frames", async () => {
   await withTemporaryDirectory(async directory => {
     const { plate, registration } = buildPlate();

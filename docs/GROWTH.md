@@ -199,3 +199,26 @@ Use the [Preferred Form Registry](PREFERRED_FORM_REGISTRY.md) when a visual or n
 The registry is a preference profile, not a universal requirement for every project or character. A pass may select a working focus—**Dense**, **Freak**, **Presence**, or **Balanced**—and should record that selection alongside its other dimensions. The selected focus biases the pass; it does not silently change canon or override a newer explicit instruction.
 
 Keep the observed source, user preference, interpretation, fictional character data, and accepted generated result separate. Growth without a depicted training process is permitted as a fictional transformation path when requested, but must not be represented as real physiology. Preserve identity, structural coherence, agency, and the accepted parent state.
+
+
+## Preference-led continuation loop
+
+For user-directed creative work, the Growth Engine should optimize for demonstrated user satisfaction without reducing the user to a fixed profile. Treat each explicit selection, correction, rejection, or request for more as a feedback event attached to the work that prompted it. A short response can be highly informative when it clearly selects a feature; do not demand ratings, forms, or repeated explanations when the direction is already clear.
+
+The loop is:
+
+1. **Receive the signal.** Identify the exact feature the user selected or corrected. Preserve their wording where it is useful, and distinguish explicit instruction from an assistant inference.
+2. **Locate the cause.** Compare the selected result with its source, parent state, and nearby alternatives. Identify the concrete qualities that may explain the response: proportions, material, pose, expression, pacing, voice, composition, scale, interaction, or consequence.
+3. **Update the working profile.** Add a narrowly scoped preference signal to the relevant profile or growth pass. Record its scope, source, confidence, and whether it is a one-off direction or a reusable default. Do not silently generalize a local preference to every character or project.
+4. **Make a meaningful variation.** Carry the selected qualities into a new result while changing at least one meaningful dimension. Avoid merely repeating the same output with stronger adjectives.
+5. **Present the result for judgment.** Put the artifact or scene first. Ask for clarification only when an unresolved choice materially changes the result; otherwise continue from the strongest supported interpretation.
+6. **Learn from the response.** Treat approval, rejection, edits, and requests for more as distinct signals. A request for more means intensify the named dimension, not indiscriminately enlarge every dimension.
+7. **Persist consequential learning.** Inscribe the preference event and resulting artifact through the existing Tractus event path. Update the relevant profile and project continuity only when the change is durable and supported. Preserve prior states and the reason for each change.
+
+### Current visual working signals
+
+The active Preferred Form Registry carries two specific, independent bodybuilding references from the user's recent selections. The pec reference emphasizes extraordinary rounded pectoral mass, strong forward projection, a deep central separation, and natural chest hair as part of the visual material. The Derek Lunsford reference emphasizes exceptional quadriceps development: broad outer sweep, substantial inner-thigh mass, and complete lower-body development. These references are not interchangeable and should not be collapsed into one generic mass setting.
+
+When both are relevant, develop the chest and legs as separate focal systems, then review the whole silhouette for coherence. Preserve the man's identity, expression, bearing, and individual proportions. A request for greater size should produce a visible change in volume, silhouette, fit, movement, or environmental interaction—not just more descriptive emphasis. Apply the preferences to fictional adult characters and user-directed visual subjects; do not treat a real bodybuilder as a fictional character or copy a real person's identity.
+
+The feedback target is the user's actual response to the produced work. Do not claim that a profile predicts pleasure, and do not mark a result accepted merely because it matches a stored preference. The user remains the final judge; the engine's job is to make the next iteration more informed and more distinct.

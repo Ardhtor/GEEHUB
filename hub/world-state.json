@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00270.json",
+  "activeRecording": "./recordings/scheduled-recording-00271.json",
   "activeEncounter": {
-    "regionId": "bluewater-quay",
-    "regionName": "BLUEWATER QUAY",
+    "regionId": "northgate-university",
+    "regionName": "NORTHGATE UNIVERSITY",
     "subject": {
-      "agent": "chase",
-      "scale": 19.78,
+      "agent": "luke",
+      "scale": 19.81,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / LANTERN MARKET → BLUEWATER QUAY / CHASE",
+    "intent": "LONG PLAY / BLUEWATER QUAY → NORTHGATE UNIVERSITY / LUKE",
     "continuity": [
       "face",
       "identity",
@@ -21,13 +21,13 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 19.74× → 19.78×",
-      "LANTERN MARKET → BLUEWATER QUAY",
-      "relation: THE WATER OPENS THE VIEW",
+      "scale 19.78× → 19.81×",
+      "BLUEWATER QUAY → NORTHGATE UNIVERSITY",
+      "relation: NORTHGATE OPENS ITS QUAD",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
-    "previousRegionId": "lantern-market"
+    "previousRegionId": "bluewater-quay"
   },
   "rendererContract": "./renderer-contract.json",
   "rendererQueues": {
@@ -37,18 +37,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-12-07T16:22:50.424Z",
+  "snapshot": "2026-12-08T05:19:55.353Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 270,
-    "agent": "chase",
-    "previousRegionId": "lantern-market",
-    "regionId": "bluewater-quay",
-    "relation": "THE WATER OPENS THE VIEW",
+    "cycle": 271,
+    "agent": "luke",
+    "previousRegionId": "bluewater-quay",
+    "regionId": "northgate-university",
+    "relation": "NORTHGATE OPENS ITS QUAD",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 19.74,
-    "scale": 19.78,
-    "recording": "scheduled-recording-00270",
-    "at": "2026-12-07T16:22:50.424Z"
+    "previousScale": 19.78,
+    "scale": 19.81,
+    "recording": "scheduled-recording-00271",
+    "at": "2026-12-08T05:19:55.353Z"
   }
 }

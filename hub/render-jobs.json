@@ -2,6 +2,48 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-sound-00271",
+      "type": "SOUND",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00271.json",
+      "route": {
+        "from": "bluewater-quay",
+        "to": "northgate-university",
+        "relation": "NORTHGATE OPENS ITS QUAD"
+      },
+      "target": "sound",
+      "output": "inherited world sound state",
+      "created": "2026-12-08T05:19:55.353Z"
+    },
+    {
+      "id": "scheduled-video-00271",
+      "type": "VIDEO",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00271.json",
+      "route": {
+        "from": "bluewater-quay",
+        "to": "northgate-university",
+        "relation": "NORTHGATE OPENS ITS QUAD"
+      },
+      "target": "video",
+      "output": "inherited world video state",
+      "created": "2026-12-08T05:19:55.353Z"
+    },
+    {
+      "id": "scheduled-space-00271",
+      "type": "SPACE",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00271.json",
+      "route": {
+        "from": "bluewater-quay",
+        "to": "northgate-university",
+        "relation": "NORTHGATE OPENS ITS QUAD"
+      },
+      "target": "spatial-perception",
+      "output": "inherited world space state",
+      "created": "2026-12-08T05:19:55.353Z"
+    },
+    {
       "id": "scheduled-sound-00270",
       "type": "SOUND",
       "status": "QUEUED",
@@ -4158,48 +4200,6 @@
       "target": "spatial-perception",
       "output": "inherited world space state",
       "created": "2026-11-07T15:35:13.258Z"
-    },
-    {
-      "id": "scheduled-sound-00171",
-      "type": "SOUND",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00171.json",
-      "route": {
-        "from": "cat-gardens",
-        "to": "founders-dormitory",
-        "relation": "THE DORM GARDEN PATH"
-      },
-      "target": "sound",
-      "output": "inherited world sound state",
-      "created": "2026-11-07T08:55:40.646Z"
-    },
-    {
-      "id": "scheduled-video-00171",
-      "type": "VIDEO",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00171.json",
-      "route": {
-        "from": "cat-gardens",
-        "to": "founders-dormitory",
-        "relation": "THE DORM GARDEN PATH"
-      },
-      "target": "video",
-      "output": "inherited world video state",
-      "created": "2026-11-07T08:55:40.646Z"
-    },
-    {
-      "id": "scheduled-space-00171",
-      "type": "SPACE",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00171.json",
-      "route": {
-        "from": "cat-gardens",
-        "to": "founders-dormitory",
-        "relation": "THE DORM GARDEN PATH"
-      },
-      "target": "spatial-perception",
-      "output": "inherited world space state",
-      "created": "2026-11-07T08:55:40.646Z"
     }
   ]
 }

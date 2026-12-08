@@ -3461,3 +3461,11 @@ NICK: A detail returns in BLUEWATER QUAY: A rowboat rocks gently against its rop
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/bluewater-quay/README.md.
 
 Rule: comparison can become differentiation
+
+### Pulse 445 — ATMOSPHERE / NORTHGATE UNIVERSITY / 2026-12-08T14:13:25.373469+00:00
+
+SETH: Northgate University rises above the reservoir beneath old trees and open sky. The central quad is green and broad, enclosed by pale stone lecture halls, brick laboratories, timber galleries and workshops whose windows reveal models, instruments and small machines.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Rule: approach extends geography

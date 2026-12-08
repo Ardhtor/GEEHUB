@@ -1,5 +1,5 @@
 {
-  "pulse": 444,
+  "pulse": 445,
   "events": [
     {
       "pulse": 1,
@@ -8785,6 +8785,28 @@
       "occurred_at": "2026-12-08T03:00:07.478797+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000445",
+      "pulse": 445,
+      "time": "2026-12-08T14:13:25.373469+00:00",
+      "actor": "LUKE",
+      "world": "NORTHGATE UNIVERSITY",
+      "region_id": "northgate-university",
+      "previous_region_id": "northgate-university",
+      "phase": "ATMOSPHERE",
+      "source": "worlds/northgate-university/README.md",
+      "desire_state": "attention",
+      "action": "SETH: Northgate University rises above the reservoir beneath old trees and open sky. The central quad is green and broad, enclosed by pale stone lecture halls, brick laboratories, timber galleries and workshops whose windows reveal models, instruments and small machines.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "narrative_rule": "approach extends geography",
+      "relation": null,
+      "next_region": null,
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-08T14:13:25.373469+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -8835,7 +8857,7 @@
     "northgate-library": 360,
     "athletic-commons": 336.5
   },
-  "pressure": 1,
+  "pressure": 1.0,
   "memory": 1,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 11,
@@ -8853,7 +8875,7 @@
     "worlds/cedar-house/README.md": 26,
     "worlds/cat-gardens/README.md": 30,
     "worlds/founders-dormitory/README.md": 24,
-    "worlds/northgate-university/README.md": 27,
+    "worlds/northgate-university/README.md": 28,
     "worlds/bluewater-quay/README.md": 22,
     "worlds/lantern-market/README.md": 18,
     "worlds/northgate-library/README.md": 32,
@@ -8861,12 +8883,12 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 0,
+  "phase": 1,
   "active_region": "northgate-university",
-  "current_phase": "LONG_PLAY_CROSSING",
-  "current_desire_state": "recognition",
-  "current_question": "Which detail remains from the prior state?",
-  "current_narrative_rule": "comparison can become differentiation",
+  "current_phase": "ATMOSPHERE",
+  "current_desire_state": "attention",
+  "current_question": "What does this place do while nobody intervenes?",
+  "current_narrative_rule": "approach extends geography",
   "next_relation": null,
   "long_play": {
     "cycle": 271,

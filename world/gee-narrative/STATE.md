@@ -408,3 +408,9 @@ Each item changes status only when evidence exists.
 - This is a provenance-consistency guard, not a change to donor selection or image reconstruction. The package workflow for this revision has not yet been checked; no test pass is claimed here.
 - Camera-to-plate-to-sequence production remains synthetic in the full file-backed integration. Actual FFmpeg/batch output is separately tested through sequence composition, but not yet joined to the file-backed camera and donor reconstruction path. Anatomical mask semantics, clothing/depth response, and export remain unverified.
 - Next: combine the three-frame moving-subject file-backed camera/plate fixture with the actual FFmpeg extraction and batch renderer, then inspect donor coverage and unresolved regions across the same source files.
+
+## 2026-12-08 — Donor ledger serialization bound
+- The scene-plate artifact writer now caps frame count at 65,535 because the donor-provenance binary record stores each donor count as uint16. The prior upper-bound check against frameCount was insufficient for longer sequences: the in-memory typed array and serialized field could not represent a count above 65,535.
+- Added a regression with 65,536 frame and camera metadata records. It requires rejection with scene-plate-artifact-frame-range-invalid before output-directory creation.
+- This protects the existing v1 binary layout; it does not change donor selection, image pixels, or the reconstruction algorithm. CI execution is pending.
+- No local Mac, Dropbox mirror, Resolve session, or personal footage was accessed. Next: join the three-frame moving-subject FFmpeg fixture to file-backed camera registration and donor reconstruction, then carry the same files through batch rendering and sequence composition.

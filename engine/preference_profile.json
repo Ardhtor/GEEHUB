@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "purpose": "A provisional, evidence-grounded creative preference model for choosing and evaluating Tractus outputs. It is not canon, identity data, or proof of satisfaction.",
+  "updated_at": "2026-12-08",
+  "evidence_basis": "Repeated explicit requests and corrections across GEEHUB writing and production conversations, summarized into stable creative signals. Treat confidence as a prioritization aid, not a psychological measurement.",
+  "positive_signals": [
+    {
+      "id": "scale-and-presence",
+      "weight": 1,
+      "confidence": "high",
+      "signal": "Adult male characters with extraordinary, coherent full-body muscular scale; large chest, shoulders, back, arms, traps, and exceptionally developed legs; the whole physique changes together and remains recognizable."
+    },
+    {
+      "id": "witnessed-transformation",
+      "weight": 1,
+      "confidence": "high",
+      "signal": "Show the transformation happening, with other men present, watching, reacting, comparing impressions, and discovering how the new scale changes rooms, objects, movement, and social dynamics."
+    },
+    {
+      "id": "relational-intensity",
+      "weight": 1,
+      "confidence": "high",
+      "signal": "Close, charged male relationships, attention, admiration, teasing, loyalty, domestic intimacy, and the frightening or exhilarating feeling of being known; preserve consent, agency, and distinct relationship histories."
+    },
+    {
+      "id": "character-agency",
+      "weight": 1,
+      "confidence": "high",
+      "signal": "Characters have their own motives, voices, humour, pride, limits, and decisions. Their choices cause plot consequences; observers do not become a faceless audience."
+    },
+    {
+      "id": "continuity-and-consequence",
+      "weight": 1,
+      "confidence": "high",
+      "signal": "Build from actual manuscript endpoints and established canon. New scenes change relationships, places, routines, institutions, or practical conditions rather than merely restating a premise."
+    },
+    {
+      "id": "substantial-prose",
+      "weight": 0.95,
+      "confidence": "high",
+      "signal": "Publishable, substantial, connected paragraphs with restrained exposition, natural dialogue, distinct voices, and sustained scene development. Use indented paragraph starts with &emsp;&emsp; where appropriate."
+    },
+    {
+      "id": "ordinary-abundance",
+      "weight": 0.8,
+      "confidence": "high",
+      "signal": "Ground extraordinary events in lived detail: meals, food texture, kitchens, training routines, clothes, architecture, weather, sound, errands, and shared domestic life."
+    },
+    {
+      "id": "sound-and-atmosphere",
+      "weight": 0.75,
+      "confidence": "high",
+      "signal": "A coherent musical and environmental atmosphere, including sophisticated, warm, richly arranged instrumental sound where appropriate; sound should shape a scene rather than appear as an unrelated name-drop."
+    },
+    {
+      "id": "humour-and-social-play",
+      "weight": 0.75,
+      "confidence": "high",
+      "signal": "Dry, affectionate banter, dumb antics, teasing, competitive play, and men being funny in character without flattening their differences."
+    },
+    {
+      "id": "world-expansion",
+      "weight": 0.8,
+      "confidence": "high",
+      "signal": "A world that feels inhabited and generative: places, institutions, routes, meals, customs, work, and recurring encounters that can support further stories."
+    }
+  ],
+  "hard_constraints": [
+    "All romantic and intimate characters are adults.",
+    "Preserve established character identity, chronology, relationships, and source provenance.",
+    "Character agency and consent remain explicit; admiration does not create entitlement.",
+    "Keep experiments, drafts, and canon distinct; do not silently promote experiments to canon.",
+    "Do not claim a repository write, render, external action, or runtime capability unless it actually completed and was verified.",
+    "Do not replace substantial scenes with summaries, outlines, repetitive fragments, or promotional language."
+  ],
+  "anti_patterns": [
+    "Generic praise or an audience that only says a character is big without distinct reactions.",
+    "A transformation described as a static anatomy inventory instead of an unfolding event with movement and consequences.",
+    "Repetitive escalation without a new motive, relationship turn, practical consequence, or changed baseline.",
+    "Flattening every man into the same voice, personality, desire, or role.",
+    "Overexplaining the premise, announcing themes, or repeatedly telling the reader what a scene means.",
+    "Starting a continuation from a guessed endpoint or inventing research and source evidence.",
+    "Treating a user's attention as permission to override a character's agency or established relationship."
+  ],
+  "evaluation_dimensions": {
+    "taste_match": "Does the scene use one or more strong positive signals naturally and specifically?",
+    "character_specificity": "Do characters act from distinct motives, voices, and histories?",
+    "felt_intensity": "Does the scene create meaningful admiration, intimacy, humour, tension, wonder, or scale?",
+    "transformation_and_presence": "If physical change is present, is it coherent, visible in motion, and socially consequential?",
+    "continuity": "Does it inherit actual canon and preserve unresolved material?",
+    "consequence": "Does something materially change by the end?",
+    "prose_quality": "Is the prose substantial, restrained, connected, and publishable?",
+    "lived_detail": "Do ordinary sensory and domestic details make the world inhabited?"
+  },
+  "calibration_policy": {
+    "self_evaluation_is_not_user_feedback": true,
+    "only_explicit_user_feedback_changes_preference_weights": true,
+    "negative_feedback_is_specific_and_should_not_overgeneralize": true,
+    "preserve_conflicting_preferences_as_contextual_not_global": true,
+    "revisit_low_confidence_signals_after_repeated_evidence": true
+  }
+}

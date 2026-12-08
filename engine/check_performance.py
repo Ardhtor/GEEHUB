@@ -50,6 +50,15 @@ def check_world():
     region_ids = {item.get("id") for item in world["regions"]}
     require(event.get("region_id") in region_ids,
             f"latest event points to unknown region: {event.get('region_id')}")
+    breath = event.get("breath")
+    require(isinstance(breath, dict), "latest world pulse has no breath state")
+    require(breath.get("pulse") == pulse, "breath pulse does not match world pulse")
+    require(breath.get("world_phase") == event.get("phase"), "breath and world phases disagree")
+    require(breath.get("phase") in {"INHALE", "HOLD", "EXHALE", "SETTLE"},
+            "world breath has an unknown phase")
+    projection = load("engine/current-world.json")
+    require(projection.get("breath", {}).get("pulse") == pulse,
+            "current-world projection has not retained the latest breath")
     source = event.get("source")
     require(bool(source) and (ROOT / source).is_file(),
             f"latest event source is missing: {source}")
@@ -79,7 +88,7 @@ def check_world():
     require(bool(campus_event.get("participants")),
             "campus event has no participants")
     print(f"CAMPUS PASS | cycle={campus['cycle']} | event={campus_event.get('title')} | participants={len(campus_event['participants'])}")
-    print(f"WORLD PASS | pulse={pulse} | region={event['region_id']} | phase={event.get('phase')}")
+    print(f"WORLD PASS | pulse={pulse} | region={event['region_id']} | phase={event.get('phase')} | breath={breath['phase']} / cycle {breath['cycle']}")
     print(f"ARTIFACT PASS | {artifact_id} | source={source} | ledger=present | outbox=present")
 
 

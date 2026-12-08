@@ -7950,3 +7950,119 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;Outside, the men were already arguing about the best way to bring the old rail carriage into the estate's transport records. The day had produced a new reference, a new stage of growth, and another practical question. None of them had to become a grand explanation. They were simply things the men now knew, and things they could choose to build on.
 
+## Chapter LIX — Handsome
+
+&emsp;&emsp;The word appeared because Chad was looking for a mirror.
+
+&emsp;&emsp;He had come into the front room after training with a towel over one shoulder and his hair still damp. The tall mirror beside the bookcase had been moved during the furniture work, and he was trying to decide whether it belonged nearer the window or the stairs. He stood in front of it, turned sideways, squared his shoulders, and studied the result with the grave concentration of a man inspecting a building he might buy. “This is a handsome mirror,” he announced.
+
+&emsp;&emsp;“It's a mirror,” Michael said.
+
+&emsp;&emsp;“A handsome one.”
+
+&emsp;&emsp;Dusty looked up from the newspaper. “Are you complimenting the mirror because it can't disagree with you?”
+
+&emsp;&emsp;“I'm saying it has presence.” Chad turned again. “Good proportions. Solid frame. Doesn't make a man look like a haunted coat rack.”
+
+&emsp;&emsp;Kirk, sitting beside Nico on the broad sofa, smiled at that. “You mean handsome.”
+
+&emsp;&emsp;“Exactly,” Chad said. “Handsome. That's the word.”
+
+&emsp;&emsp;He said it as though he had found a tool he had misplaced years ago. The men let the joke settle, but the word stayed in the room. Robert repeated it quietly while writing something in his notebook. Gabe glanced toward the mirror. Micah, who had been collecting the empty glasses, looked at the men rather than at the frame.
+
+&emsp;&emsp;“What makes a man handsome?” Gabe asked.
+
+&emsp;&emsp;Chad answered at once. “Me, for a start.”
+
+&emsp;&emsp;“That isn't a definition,” Michael said.
+
+&emsp;&emsp;“It's an example.”
+
+&emsp;&emsp;“A biased example.”
+
+&emsp;&emsp;“All examples are biased. That's why they're examples.”
+
+&emsp;&emsp;Nico laughed, and Kirk felt the movement of it through his shoulder. He looked at Nico's reflection: the broad line of his back, the weight of his chest, the relaxed confidence with which he occupied the sofa. Kirk had always found him handsome, but the word had seemed too small when left to itself. It could describe Nico's face, certainly, or the way his hair fell after a shower. It could also describe the unforced steadiness with which he made room for Kirk without making a performance of generosity.
+
+&emsp;&emsp;“I think we've been using other words,” Kirk said. “Big. Strong. Beautiful. Good-looking. Impressive. But handsome is doing something slightly different.”
+
+&emsp;&emsp;“What's it doing?” Joseph asked from the doorway.
+
+&emsp;&emsp;“It's looking at the whole man.”
+
+&emsp;&emsp;Joseph came in and took the empty chair. “That sounds suspiciously like a definition.”
+
+&emsp;&emsp;“It isn't finished.”
+
+&emsp;&emsp;“Then let's not rush it.”
+
+&emsp;&emsp;They began, as they often did, by disagreeing over an ordinary thing. Chad thought handsome required a certain scale: broad shoulders, a substantial frame, a face that could hold its expression without becoming severe. Michael objected that this described a particular kind of man, not the word. Dusty said that Chad had mistaken his own preferences for a public standard. Gabe suggested that a man could be handsome when he was laughing, which made the others consider how much a face changed when it stopped trying to look impressive. Robert wrote down the competing descriptions, then crossed out the word *standard* and replaced it with *recognition*.
+
+&emsp;&emsp;“That's closer,” Kirk said.
+
+&emsp;&emsp;“Recognition?” Robert asked.
+
+&emsp;&emsp;“You see someone clearly. You aren't measuring him against a picture in your head. You're noticing what is already there.”
+
+&emsp;&emsp;Micah set the glasses on the sideboard. “And you can notice it without making him answer for it.”
+
+&emsp;&emsp;The remark quieted them more effectively than a lecture would have. Micah had a way of making a simple sentence sound like something he had tested in practice. He was a large man, imposing even when he stood still, but he did not use that fact to take the room from anyone. He looked at Kirk, then at the others. “A compliment can be a gift. It can also be a demand. Depends what you expect afterward.”
+
+&emsp;&emsp;“Then handsome ought to be a gift,” Joseph said.
+
+&emsp;&emsp;“It can be,” Nico replied. “If the person gets to keep being himself.”
+
+&emsp;&emsp;Kirk turned toward him. “You're handsome.”
+
+&emsp;&emsp;Nico's expression changed, not dramatically, but enough for Kirk to see that the words had reached him. “Thank you.”
+
+&emsp;&emsp;“Not because you're the biggest man in the room.”
+
+&emsp;&emsp;“Good. I'm not always going to be.”
+
+&emsp;&emsp;“Because you look like yourself. Because you're comfortable being seen. Because you pay attention.” Kirk rested his hand on Nico's forearm. “And because I like looking at you.”
+
+&emsp;&emsp;Nico covered Kirk's hand with his own. He did not turn the compliment into a joke or ask for another. He let it stand. The others noticed the exchange without intruding on it, and Kirk was glad of that too.
+
+&emsp;&emsp;Chad, meanwhile, had returned to the mirror. “I would also like the record to show that I am handsome.”
+
+&emsp;&emsp;“The record can show that you said it,” Dusty replied.
+
+&emsp;&emsp;“That's how records work.”
+
+&emsp;&emsp;Michael stood beside him and inspected the frame. “The mirror is level now. That's what matters.”
+
+&emsp;&emsp;“You're handsome when you're being useful,” Chad told him.
+
+&emsp;&emsp;“I'm useful when I'm being useful.”
+
+&emsp;&emsp;“And handsome.”
+
+&emsp;&emsp;Michael shook his head, but he was smiling. Gabe said that Michael looked especially handsome when he was concentrating, because his whole face became intent. Michael told him not to start. Gabe did not withdraw the compliment. He simply returned to his chair, pleased to have said something true.
+
+&emsp;&emsp;They tried the word on one another for the rest of the afternoon. Robert was handsome when he listened, because his attention made the person speaking feel that the thought was worth finishing. Dusty was handsome in his restraint, though he objected that this was a very elaborate way of calling him difficult. Chad was handsome when he stopped arranging his posture for the mirror and laughed at himself. Micah was handsome in the care he took with ordinary tasks. Joseph had a composed, open expression that became more striking when he was amused. Even Michael accepted that there might be more than one way to look handsome, provided nobody made him discuss it while he was checking the new shelf brackets.
+
+&emsp;&emsp;By evening, Robert had filled a page. He read the notes aloud, then asked whether they wanted a definition entered into the household record. Kirk considered it. The word did not need a rulebook, and he did not want it turned into another scale on which the men could compete.
+
+&emsp;&emsp;“Write that we discovered it,” he said. “Not that we settled it.”
+
+&emsp;&emsp;Robert wrote: *Handsome: a word the men began using for one another when they realised that admiration did not have to be a ranking. It could be specific, generous, and freely received. No single build, face, manner, or measure owns it.*
+
+&emsp;&emsp;Chad leaned over his shoulder. “Add that I was the first example.”
+
+&emsp;&emsp;“You were the first to mention the mirror,” Robert said.
+
+&emsp;&emsp;“History will sort it out.”
+
+&emsp;&emsp;Dinner was a large pan of baked ziti, with browned edges and a rich tomato sauce, a green salad, garlic bread, and roasted peppers dressed with vinegar. The men ate around the oak table, passing bowls and interrupting one another with the easy familiarity that had been growing there. Nico sat close enough for Kirk's knee to rest against his. Across from them, Chad was still finding reasons to catch his reflection in the dark window.
+
+&emsp;&emsp;When the plates were cleared, Kirk stood beside the mirror and looked at the room behind him. The men were not arranged for a portrait. They were talking over one another, carrying dishes, laughing, leaning against chairs, and moving through the warm light with the unselfconscious weight of people at home. He understood then that handsome was not the same as flawless. It did not require stillness, symmetry, or universal agreement. It was a way of seeing a person without reducing him to the parts that first caught the eye.
+
+&emsp;&emsp;“You look handsome,” Nico said from behind him.
+
+&emsp;&emsp;Kirk met his eyes in the glass. “So do you.”
+
+&emsp;&emsp;“I know,” Nico said, with just enough mischief to make Kirk laugh.
+
+&emsp;&emsp;The word had not made the men more beautiful. It had given them another way to say that they saw one another, and that they liked what they saw. That was enough to keep it.
+

@@ -79,6 +79,10 @@ A Tractus passage is connected when the relevant GEEHUB systems can discover its
 
 **GEEHUB is the living workspace. Tractus is its continuity. A passage is how one becomes the next.**
 
+## Preference-aware initiative
+
+The writer's creative selection and review rules are specified in [docs/TRACTUS_PREFERENCE_ENGINE.md](TRACTUS_PREFERENCE_ENGINE.md). Tractus should choose and develop work against the user's explicit, accumulated creative preferences rather than merely execute the latest isolated instruction. The preference profile is guidance, not canon. Direct feedback is retained in an append-only ledger; silence and generic acknowledgement are not treated as satisfaction. Model self-review is an editorial gate, not evidence that the user is pleased. Canon, provenance, and explicit promotion safeguards remain unchanged.
+
 
 ## The interlocutive field and larger-self dialogue
 

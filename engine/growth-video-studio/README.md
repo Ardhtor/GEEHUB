@@ -700,3 +700,8 @@ The sequence compositor's injectable `composeFrame` seam is reserved for determi
 ## Donor-ledger cardinality validation
 
 When writing a temporal scene-plate artifact, every covered pixel's recorded donor count must be at least the configured minimum and no greater than the number of source frames in the plate. A larger count cannot describe the candidate set used by the reconstruction and is rejected with scene-plate-artifact-provenance-invalid before output-directory creation. This validates persisted provenance only; it does not change the donor-selection algorithm or establish anatomical mask correctness. The focused regression also checks that impossible counts leave no output directory behind. CI verification for this increment is pending.
+
+
+### Donor-ledger format capacity
+
+The binary donor-provenance record stores donor counts as unsigned 16-bit values. Scene-plate artifacts therefore accept at most 65,535 registered frames; longer frame ranges are rejected before output creation rather than risking a count that the persisted format cannot represent. This is a serialization limit, not a reconstruction-quality threshold.

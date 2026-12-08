@@ -23,7 +23,7 @@ CONTEXT_SOURCES = (
     ("lore/INSTITUTE_OF_BECOMING.md",7000),("lore/ECONOMY_OF_FAVOURS.md",6000),
     ("lore/GOD_PENIS_IDOL_CYCLE.md",6000),("engine/campus-life.json",5000),
     ("engine/tractus_narrative_queue.json",8000),
-    ("engine/preference_profile.json",6000))
+    ("engine/preference_profile.json",6000),("engine/preference_feedback.jsonl",5000))
 MAX_CHAPTER_CHARS = 55000
 API_URL = "https://api.openai.com/v1/responses"
 SCHEDULE_PATH = ROOT / "engine/retrieval_schedule.json"
@@ -205,6 +205,26 @@ Canon and experiment remain distinct. Queued media jobs are queued, never comple
     if score<0.5:
         result["skip"]=True
         result["reason"]="Recall score below 0.5; record observation and repair thread before canon changes."
+    preference_review=result.get("preference_review")
+    profile=read_json(ROOT/"engine/preference_profile.json")
+    dimensions=profile.get("evaluation_dimensions",{})
+    if not isinstance(preference_review,dict):
+        fail("Writer must return a preference_review.")
+    for field in ("strongest_match","missed_opportunity","revision_made"):
+        if not isinstance(preference_review.get(field),str) or not preference_review[field].strip():
+            fail("Preference review missing "+field+".")
+    scores=preference_review.get("dimensions")
+    if not isinstance(scores,dict) or set(scores)!=set(dimensions):
+        fail("Preference review must score every configured evaluation dimension.")
+    numeric_scores=[]
+    for name,value in scores.items():
+        if not isinstance(value,int) or isinstance(value,bool) or not 0<=value<=5:
+            fail("Preference score must be an integer from 0 to 5: "+name)
+        numeric_scores.append(value)
+    preference_average=sum(numeric_scores)/len(numeric_scores) if numeric_scores else 0
+    if preference_average<3.5:
+        result["skip"]=True
+        result["reason"]="Preference self-review below 3.5/5; no canon addition. "+preference_review["missed_opportunity"]
     snap=result.get("verified_retrieval_snapshot")
     if not isinstance(snap,list) or len(snap)!=3: fail("Verification must return three updated retrieval snapshots.")
     review=result.get("recall_review")

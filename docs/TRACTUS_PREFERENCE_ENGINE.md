@@ -2,6 +2,10 @@
 
 **Status:** preference-aware generation foundation; not yet a fully autonomous satisfaction loop.
 
+## Research
+
+The current evidence review and implementation recommendations are in [Tractus Personalization Research](TRACTUS_PERSONALIZATION_RESEARCH.md). It identifies the opportunity selector—not another generation prompt—as the next major missing layer.
+
 ## Purpose
 
 Tractus should not merely wait for a prompt and execute it. It should choose useful creative work from the live project state, shape that work around the user's repeatedly expressed creative preferences, inspect its own result, and improve its next attempt from explicit feedback.

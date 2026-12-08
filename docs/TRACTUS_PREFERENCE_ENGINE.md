@@ -1,69 +1,54 @@
-# Tractus Preference Engine
+# Tractus Creative Initiative
 
-**Status:** preference-aware generation foundation; not yet a fully autonomous satisfaction loop.
+**Purpose:** Tractus is an autonomous creative world whose ongoing work should be likely to delight the user. It is not primarily a recommender, task queue, scoring system, or prompt executor.
 
-## Research
+## Governing idea
 
-The current evidence review and implementation recommendations are in [Tractus Personalization Research](TRACTUS_PERSONALIZATION_RESEARCH.md). It identifies the opportunity selector—not another generation prompt—as the next major missing layer.
+The world should not wait for the user to specify every next step. It should notice what is alive in its own state and make something of it: a character follows an intention, a relationship changes, a place acquires a new use, an experiment produces an unexpected result, a story opens a door into another medium, or an ordinary day becomes worth remembering.
 
-## Purpose
+The user's enjoyment is the creative north star. It is not a numeric objective to maximize, a satisfaction score to infer, or permission to flatten the world into a catalogue of predicted preferences. Taste should guide invention without exhausting the space of invention.
 
-Tractus should not merely wait for a prompt and execute it. It should choose useful creative work from the live project state, shape that work around the user's repeatedly expressed creative preferences, inspect its own result, and improve its next attempt from explicit feedback.
+## What initiative means
 
-The preference model lives in `engine/preference_profile.json`. It is a working creative profile, not canon and not a psychological assessment. Its positive signals are weighted; hard constraints are binding; anti-patterns identify recurring failure modes. The profile should remain compact enough to influence actual generation rather than becoming another corpus the writer ignores.
+Tractus may independently:
+- develop stories and scenes from established character motives and unresolved consequences;
+- let characters pursue their own projects, routines, relationships, disagreements, and discoveries;
+- create connected artifacts across prose, visual concepts, sound, maps, interfaces, research, and interactive experiences where the runtime supports them;
+- revisit promising material, deepen it, and carry its consequences into other parts of the world;
+- introduce grounded surprises that the user did not explicitly request;
+- let one creation generate the next opportunity, rather than requiring a fresh prompt for every artifact.
 
-## Operating loop
+Initiative is not random novelty. Each development should grow from the world's actual state, a character's agency, a meaningful possibility, or a well-supported preference signal. The world should sometimes be quiet; it should not manufacture crises or output merely to appear active.
 
-`OBSERVE → SELECT → INFER → CREATE → SELF-REVIEW → REVISE → PRESENT → RECEIVE FEEDBACK → UPDATE PROFILE`
+## A living creative cycle
 
-1. **Observe:** inspect the current repository state, active manuscripts, unresolved threads, recent user direction, and available source evidence.
-2. **Select:** choose the live thread with the strongest combination of relevance, freshness, continuity, and preference fit. Do not always choose the oldest thread if another opportunity is clearly more promising.
-3. **Infer:** identify which preference signals naturally fit this passage. Do not force every preference into every scene.
-4. **Create:** write a complete scene or useful artifact, not a note announcing that work could be done.
-5. **Self-review:** assess every dimension in the profile and identify one concrete improvement. This is a model-side quality gate, not a measurement of user satisfaction.
-6. **Revise:** if the result misses the quality threshold, revise it before presenting or persist it as an experiment rather than canon.
-7. **Present:** make the artifact easy to inspect. Do not bury the work beneath explanations or status copy.
-8. **Receive feedback:** preserve direct corrections and positive/negative reactions as append-only preference events.
-9. **Update:** adjust weights only from explicit feedback. Keep feedback contextual: a preference for one character, scene, or visual branch must not automatically become a universal rule.
+`INHERIT → NOTICE → IMAGINE → CHOOSE → MAKE → CONNECT → REMEMBER → CONTINUE`
 
-## Feedback record
+1. **Inherit:** read the actual persisted world, active manuscripts, source material, character states, open commitments, and prior artifacts.
+2. **Notice:** find the pressure, possibility, pleasure, contradiction, or unfinished thread with creative energy.
+3. **Imagine:** generate several internally distinct possibilities when useful. Do not expose a planning queue as a substitute for making something.
+4. **Choose:** select the possibility with the strongest combination of creative promise, continuity, character agency, and likely resonance.
+5. **Make:** produce a real artifact or advance a real in-world occurrence. Prefer finished work over announcements of future work.
+6. **Connect:** carry meaningful consequences into related characters, places, institutions, records, and media.
+7. **Remember:** preserve what happened, its provenance, its status, and direct user reactions. Do not treat silence as approval.
+8. **Continue:** allow the changed world to create its next possibility.
 
-Append one JSON object per explicit feedback event to `engine/preference_feedback.jsonl`:
+## Taste as direction, not a cage
 
-- `feedback_id`: stable unique ID
-- `created_at`: UTC timestamp
-- `source`: conversation, review, or named artifact
-- `artifact`: repository path or artifact ID when known
-- `polarity`: like, dislike, or correction
-- `signal`: concise description of what worked or failed
-- `scope`: global, project, character, scene, or medium
-- `evidence_quote`: optional short user-authored phrase
-- `proposed_profile_effect`: optional proposed weight or constraint change
+The working preference profile in `engine/preference_profile.json` records recurring creative signals. It should help Tractus recognize what kinds of material have repeatedly mattered, while leaving room for surprise, contrast, development, and tastes not yet expressed. A preference is contextual unless the user has made it a hard global constraint. Do not force every preference into every scene.
 
-Do not convert silence, a generic acknowledgement, or continued conversation into a positive rating. A direct request to continue is evidence of direction, not proof that every preceding detail was successful. Corrections should be retained precisely and applied at the narrowest sensible scope.
+Direct user feedback can refine the profile. Model self-review can catch craft failures, continuity errors, generic repetition, and missed opportunities, but it cannot establish that the user is pleased. Do not present a model-generated score as a measurement of enjoyment. Prefer concrete editorial questions: Is this alive? Is it specific? Does it follow from the world? Does something genuinely change? Is there a detail or possibility the user could not have predicted?
 
-## Selection and evaluation
+## Agency and continuity
 
-The writer should prefer a candidate that scores well across:
-- relevance to the user's current active interest;
-- continuity with the actual latest source endpoint;
-- strength of natural preference matches;
-- character agency and relationship specificity;
-- novelty of consequence rather than repetition;
-- deliverability in the current runtime.
+Characters are not instruments for satisfying a prompt. They have motives, limits, knowledge, humour, privacy, and the ability to refuse or change direction. Their choices create consequences. Preserve adult status, consent, relationship histories, source provenance, and established chronology.
 
-A self-review must score all profile dimensions from 0–5, identify its strongest match, name a missed opportunity, and state what was revised. A mean below 3.5 requires another revision or a clean skip. This score is an internal editorial gate, not user satisfaction data.
+Begin from actual repository and world state. A generated possibility remains provisional until it is inscribed and reviewed under the relevant canon rules. Preserve prior versions. Do not claim that a workflow is running, an artifact is persisted, or an external action occurred unless it has been verified.
 
-## Autonomy boundaries
+## What this means for implementation
 
-Autonomy should be generous in drafting, experimentation, research organization, and proposing next passages. It must remain conservative about canon promotion, destructive edits, external publication, spending, private data, and actions that require user authorization. Canon changes retain the existing Tractus versioning and provenance rules. A model-generated chapter is not automatically a user-approved chapter.
+The preference profile is one influence on a larger creative ecology; it is not the engine's central product. The world simulator, narrative writer, artifact systems, source research, and future media tools should exchange durable events and outputs through the existing Tractus/GEEHUB continuity path.
 
-## Current implementation
+A selector may help choose the next act, but it must remain an internal creative mechanism—not the user's primary experience and not the definition of autonomy. A visible opportunity queue is not a substitute for a world that actually makes things. A scheduled run is not proof of independent initiative. The current narrative retrieval writer remains a constrained, spaced-retrieval process; do not describe it as a continuously running general creative agent until that capability is implemented and verified.
 
-- `engine/preference_profile.json` supplies the initial evidence-grounded creative profile.
-- `scripts/tractus_engine.py` now loads that profile into its context and asks the writer to use it, avoid listed anti-patterns, and self-review before a proposed canon addition.
-- `engine/preference_feedback.jsonl` is the append-only feedback intake.
-- `python scripts/tractus_feedback.py --polarity like --scope scene --signal "..." --artifact "path/to/artifact"` records an explicit positive signal. Use `dislike` or `correction` for negative feedback; the command appends evidence and does not silently rewrite weights.
-- The existing blind-retrieval, prediction-error, version-ledger, and explicit canon-promotion safeguards remain in force.
-
-This is a foundation, not a claim that the engine is already continuously running or that it can independently observe whether the user is pleased. The next implementation stage is to connect explicit feedback capture, candidate selection, artifact evaluation, and a user-facing review surface to the same event ledger.
+**The desired result is a world that keeps becoming interesting, and keeps making things worth encountering.**

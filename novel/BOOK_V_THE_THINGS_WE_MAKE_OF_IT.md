@@ -1320,6 +1320,42 @@ The moment was simple. It belonged to them because Kirk had chosen it, not becau
 
 Behind them, the notice stayed level on the wall.
 
+
+
+&emsp;&emsp;Andrew reviewed the repair entry the following morning. He stood in front of the frame with the tablet in one hand and a cup of coffee in the other, reading the line twice before setting the cup down. “The frame is secure,” he said. “But this says Joseph repaired it.”
+
+&emsp;&emsp;Joseph looked at the entry. “I did the repair.”
+
+&emsp;&emsp;“You replaced the spacer and marked the fixing point. Kirk noticed the failure, held the frame, and found the angle was still wrong after your first adjustment.” Andrew tapped the screen. “I'm not disputing the work. I'm separating the steps.”
+
+&emsp;&emsp;Joseph felt the small defensive answer arrive before he had decided whether it was deserved. He had done most of the fiddly work. He had also written the entry, and he could see how its shorthand had made the sequence look simpler than it was. “All right,” he said. “What would you put?”
+
+&emsp;&emsp;Andrew handed him the tablet. “You both know what happened. Write it so the next person can tell what was checked, not just who touched the tools.”
+
+&emsp;&emsp;Kirk came in while Joseph was editing. He read the revised entry over his shoulder: *Kirk identified the loose fixing and supported the frame during removal. Joseph replaced the split spacer and adjusted the fixing. Kirk checked the alignment from the doorway; both confirmed the frame remained secure after the door was closed.* Beneath it were their names and the time of the check.
+
+&emsp;&emsp;“That's better,” Kirk said. “Though you make it sound as if I stood in the doorway issuing orders.”
+
+&emsp;&emsp;“You did say it was crooked,” Joseph replied.
+
+&emsp;&emsp;“It was crooked.”
+
+&emsp;&emsp;Andrew took his coffee again. “Then the record has survived contact with all three of you.”
+
+&emsp;&emsp;Joseph saved the correction. He had wanted the first entry to be accurate, but he had also wanted it to be finished. Andrew's revision made it more useful by leaving the sequence open to inspection. Nobody had lost credit. The work had become clearer, which was not quite the same satisfaction as being praised and, he found, a steadier one.
+
+&emsp;&emsp;Kirk reached past him to straighten the bottom edge of the notice. It did not move. “There,” he said. “Now you can stop checking it.”
+
+&emsp;&emsp;“I wasn't checking it.”
+
+&emsp;&emsp;“You were looking at it.”
+
+&emsp;&emsp;“That's different.”
+
+&emsp;&emsp;“Only if you say so.”
+
+&emsp;&emsp;Andrew left them to it. Joseph watched Kirk read the notice once more, not because he doubted the repair but because he wanted to know what else the room had put there. Then Kirk took the cup Andrew had forgotten on the sill and carried it out. Joseph followed, leaving the frame alone.
+
 &emsp;&emsp;Kirk read the public comments after Joseph had gone to bed. He laughed at the drawings, disliked the arguments over who had changed whom, and saved one observation because it was accurate: Joseph always turned toward him when a room became difficult. In the morning he told him. Joseph looked mortified. “I don't want to be predictable.” “You're not,” Kirk said. “You just know where I am.” He let the sentence stand.
 
 ## Chapter VIII — Where the Light Ends

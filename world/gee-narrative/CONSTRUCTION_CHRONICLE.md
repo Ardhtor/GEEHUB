@@ -487,3 +487,11 @@ The reconstruction bench records, for each repaired pixel, the frame that suppli
 The artifact writer now checks that upper bound before opening its output directory. A covered pixel must have at least the required number of donors and no more than the number of registered source frames. A larger count cannot describe the candidate set used by the reconstruction. The new regression changes one covered pixel's count to frameCount + 1 and requires the stable provenance error while confirming that no destination directory is created.
 
 This change validates the arithmetic of the persisted evidence; it does not improve donor selection, create missing background, or establish that the masks describe the correct anatomy. The change and regression are committed, but a package workflow result has not yet been inspected, so runtime verification remains pending. The next construction is to bring the three-frame moving-subject file-backed camera and scene-plate path together with actual FFmpeg extraction and batch-render output, using the same source files throughout.
+
+## 2026-12-08 — The donor ledger respects its fixed-width measure
+
+The scene-plate artifact stores each per-pixel donor count as an unsigned 16-bit integer. That gives the ledger a representable ceiling of 65,535, even though frame-range validation previously allowed a longer sequence. The writer now rejects a plate with more frames than the ledger can describe, before examining pixel provenance or creating the output directory. This prevents a valid-looking count from being confused with a wrapped or truncated value in the persisted binary format.
+
+A regression constructs a 65,536-frame metadata range with matching camera records and checksum, then verifies the stable frame-range rejection and absence of an output directory. This is a format-capacity guard; it does not alter donor selection or image reconstruction. Execution evidence is pending CI. No source footage, local Mac, Dropbox mirror, or Resolve session was accessed.
+
+Next: complete the three-frame moving-subject fixture that carries actual FFmpeg extraction through file-backed camera registration, donor reconstruction, batch rendering, and sequence composition.

@@ -8066,3 +8066,98 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;The word had not made the men more beautiful. It had given them another way to say that they saw one another, and that they liked what they saw. That was enough to keep it.
 
+
+
+## Chapter LX — The Larger Exhibition
+
+&emsp;&emsp;Luke agreed to the exhibition on one condition: the men could watch, but they could not turn watching into a vote. He wanted an audience because he liked the attention, and because the changes had become difficult to understand without seeing how they altered his place in a room. He did not want a committee deciding what his body ought to become. Michael accepted the condition. Robert wrote it at the top of the observation sheet. Chad asked whether applause counted as a vote and was told that it did not, provided he could keep it under control.
+
+&emsp;&emsp;The exhibition took place in the cleared training hall. Luke had asked for the floor rather than a stage. A row of chairs stood along the wall, with room behind them for anyone who wanted to move. Kirk sat beside Joseph. Nico stood near the open doors, his own immense frame making the scale of the room easier to judge. Gabe had brought a notebook. Dusty had brought no notebook and claimed this made him the most reliable observer.
+
+&emsp;&emsp;Luke came in wearing a plain dark tank and training shorts. He was already a large man, but the room had been arranged to show what changed when he moved rather than merely how much space he occupied while standing still. He rolled his shoulders, checked his footing, and looked around.
+
+&emsp;&emsp;“Ready?” Michael asked.
+
+&emsp;&emsp;“I'm ready. You all ready to behave?”
+
+&emsp;&emsp;“No,” Chad said.
+
+&emsp;&emsp;“At least he's honest,” Dusty replied.
+
+&emsp;&emsp;Luke began with a slow turn. The first change gathered through his chest: a deepening, rounded expansion that gave his pectorals pronounced forward presence. His shoulders widened to meet the new proportions; his upper back thickened beneath the shoulder blades and spread across his frame. It was not a collection of isolated enlargements. The whole upper body seemed to find a more substantial arrangement, each part changing in relation to the others.
+
+&emsp;&emsp;Kirk watched Luke's expression rather than the tank. He saw the moment Luke recognised the new balance, the slight lift of his chin and the careful shift of his feet. Luke looked pleased, but not surprised. He had chosen to see how far the change would go, and the choice was still his.
+
+&emsp;&emsp;“Keep going?” Joseph asked.
+
+&emsp;&emsp;“A little more.”
+
+&emsp;&emsp;His arms gained heavier fullness. Biceps and triceps grew together, making the upper arms look like a continuous mass of strength. His traps rose and broadened, changing the line of his neck and shoulders. His back developed another layer of thickness. When he turned again, the transformation carried through his torso rather than stopping at the most visible parts.
+
+&emsp;&emsp;“That's a serious amount of shoulder,” Chad said.
+
+&emsp;&emsp;“You say that about every shoulder,” Michael replied.
+
+&emsp;&emsp;“Because shoulders keep earning it.”
+
+&emsp;&emsp;Luke laughed. He was not holding a pose for approval. He was enjoying himself, especially when the attention came from people who knew him well enough to notice the difference between confidence and performance.
+
+&emsp;&emsp;The lower body changed more slowly. His thighs thickened from hip to knee, gaining a sweeping outer line and dense fullness that altered the way his shorts hung. The hamstrings followed, giving the backs of his legs the same weight as the fronts. His calves became more substantial beneath them. Luke tested his stance, then took three deliberate steps across the floor. His balance shifted, but he adjusted without panic.
+
+&emsp;&emsp;“How does it feel?” Beast asked.
+
+&emsp;&emsp;“Heavy. Good-heavy. Like I have to pay attention to where I put everything.”
+
+&emsp;&emsp;“Useful information,” Michael said. “Don't try to prove anything with it.”
+
+&emsp;&emsp;“I wasn't planning to.”
+
+&emsp;&emsp;Luke turned toward the chairs. The men looked smaller from where he stood, though none of them had changed. He took in their faces one by one. Kirk's attention was direct; Joseph's was thoughtful; Nico looked amused in a way that suggested recognition. Gabe had stopped writing. Chad was trying not to grin too broadly.
+
+&emsp;&emsp;“Well?” Luke asked.
+
+&emsp;&emsp;“You're getting bigger,” Chad said.
+
+&emsp;&emsp;Luke stared at him. “That's the report?”
+
+&emsp;&emsp;“I can add that you're handsome.”
+
+&emsp;&emsp;“That's better.”
+
+&emsp;&emsp;Kirk stood and approached, stopping at a distance that let Luke decide whether to close it. “You look more like the version you were trying to describe.”
+
+&emsp;&emsp;“That's what I wanted.”
+
+&emsp;&emsp;“Does it feel right?”
+
+&emsp;&emsp;Luke considered. “Mostly. I want to see how it settles before I ask for anything else.”
+
+&emsp;&emsp;“Then that's where we stop.”
+
+&emsp;&emsp;“That's where we stop.”
+
+&emsp;&emsp;The warmth of the change eased. His new proportions remained, but the sensation of expansion passed. Michael brought him water and asked him to walk once more, not as a test of worth but to make sure he was comfortable with the altered balance. Luke crossed the hall, turned, and came back. He moved more slowly than before, with a new awareness of his shoulders and thighs, but his steps were steady.
+
+&emsp;&emsp;“The hall needs another fitting,” Michael said. “Not because you're a problem. The turning space is too narrow for several people to pass comfortably.”
+
+&emsp;&emsp;“Put it on the list,” Luke said. “Don't redesign the whole place around me without asking.”
+
+&emsp;&emsp;Robert wrote that down too. Accommodation could be offered without turning one person's body into everyone's project. They could widen a route, replace a bench, or move equipment because it made the room work better. Luke could also decide that he did not need another change.
+
+&emsp;&emsp;The men stayed after the exhibition. Chad wanted a photograph, but Luke asked to see the framing first. They took one with the group standing loosely around him, nobody arranged as a scale marker. Luke stood in the middle because he wanted to, not because the others had placed him there. The image showed the difference in size clearly, but it also showed his expression: pleased, self-possessed, and still recognisably himself.
+
+&emsp;&emsp;Lunch was thick-cut roast beef sandwiches, sharp cheddar, tomato, pickled jalapeños, and mustard-dill potato salad. Luke ate two sandwiches and stole the last pickle from Chad's plate. Chad objected loudly. Nico said Luke had earned it. Dusty said nobody had earned a pickle; it was simply there. The argument continued until Michael moved the jar to the centre of the table.
+
+&emsp;&emsp;Later, Luke looked at the photograph again. “I like that you can tell I'm bigger without making it look like I swallowed the room.”
+
+&emsp;&emsp;“You haven't swallowed the room,” Kirk said.
+
+&emsp;&emsp;“Not yet.”
+
+&emsp;&emsp;“And if you ever want to take up more space, we'll ask what you want the space for.”
+
+&emsp;&emsp;Luke smiled. “That's a better question than how big can I get?”
+
+&emsp;&emsp;“It can be both questions,” Nico said. “Just don't let one answer pretend to be the other.”
+
+&emsp;&emsp;Luke folded the photograph into the exhibition folder. The men had watched him become larger, but the more consequential thing was that they had watched him choose the limit. The room would be adjusted where it needed to be. The record would preserve what had happened. And Luke would decide what came next.

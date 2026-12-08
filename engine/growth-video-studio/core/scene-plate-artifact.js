@@ -53,6 +53,7 @@ function validateArtifactInput(plate, cameraRegistration, maxPixels) {
     fail("scene-plate-artifact-dimensions-invalid", "Scene-plate dimensions are empty or exceed the artifact pixel limit");
   }
   if (!Array.isArray(plate.frameNumbers) || plate.frameNumbers.length < 2 ||
+      plate.frameNumbers.length > 0xffff ||
       !Array.isArray(plate.frameTimesSeconds) ||
       plate.frameTimesSeconds.length !== plate.frameNumbers.length ||
       plate.frameRange?.firstFrame !== plate.frameNumbers[0] ||

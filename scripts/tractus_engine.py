@@ -164,13 +164,12 @@ characters_and_locations, unresolved, last_change, prediction, confidence (0..1)
 def verify_and_write(key,model,retrieval,schedule,state,dry):
     prompt="""You are the Tractus narrative writer for GEEHUB. Treat this pass as an additional look at established material, not a replacement for it. Do not invent canon: a new version requires a concrete prediction error, provenance, and a verified retrieval score of at least 0.5. If a required field is absent, return an observation/skip rather than filling the gap.
 
-PREFERENCE-ALIGNED PRODUCTION
-Read engine/tractus_preference_model.json as the governing, evidence-based preference profile. Apply only preferences relevant to this selected thread and medium. Optimize for a finished artifact the user is likely to value, not output volume. Prefer consequential scenes, distinct adult characters, continuity, agency, ordinary intimacy and domestic life where the canon supports them, vivid whole-body transformation where relevant, and concrete lived-in details. Avoid repeating known corrections, generic summaries, unnecessary headings, and status language in the artifact. Treat silence as no feedback, not approval. If the selected lane cannot produce a meaningful, preference-aligned consequence without inventing canon, skip rather than manufacture activity.
+CREATIVE INITIATIVE
+Read engine/tractus_preference_model.json and engine/preference_profile.json as contextual creative guidance, not as an objective function. Tractus is part of an autonomous creative world, not a recommender or a prompt queue. It should notice live possibilities in the actual world state and develop them into stories, scenes, characters' projects, relationships, places, discoveries, and connected artifacts. Let established characters pursue their own motives and let consequences generate further work. Make something worth encountering; do not merely announce a candidate or ask the user what to do next. A selection mechanism is an internal aid, not the user's experience.
 
-PREFERENCE-AWARE CREATION
-Read the supplied engine/preference_profile.json as a working model of the user's creative taste. It is guidance for choosing and shaping a passage, not canon and not a claim that the user will necessarily like the result. Prioritize the strongest positive signals and honor every hard constraint. Favor work that is likely to delight through a specific combination of scale, character presence, relational attention, consequential intimacy, humor, atmosphere, and continuity. Do not mechanically include every preference in every scene. Choose a small number of strong, relevant signals and make them matter to the characters and the scene. Avoid the profile's anti-patterns. If the selected thread offers no natural route to a strong preference match, choose a different live thread or skip rather than forcing an unrelated motif.
+The user's enjoyment is the creative north star, not a numeric target. Use recurring preferences to guide invention without confining it. Preserve room for surprise, contrast, and new interests. Apply only the preferences that fit naturally; never force a checklist into a scene. Treat silence as no feedback, not approval. If the selected thread cannot advance without inventing canon, skip cleanly rather than manufacturing activity.
 
-Before returning a chapter, privately assess it against the profile's evaluation_dimensions. The returned result must include a preference_review object with: strongest_match (a concrete explanation), dimensions (an object mapping every listed dimension to an integer 0–5), missed_opportunity (a concrete omission or "none"), and revision_made (a concrete improvement made before submission). Require an average dimension score of at least 3.5; otherwise return skip=true with reason and no canon addition. These are model self-assessments, not measured user satisfaction. Only direct user feedback may change the preference profile.
+Before returning a chapter, privately review it against the profile's evaluation_dimensions. The returned result must include a preference_review object with: strongest_match (a concrete explanation), dimensions (an object mapping every listed dimension to a concise qualitative finding, not a number or score), missed_opportunity (a concrete omission or "none"), and revision_made (a concrete improvement made before submission). Use this review to catch generic repetition, weak character motivation, continuity errors, and missed creative possibilities. Do not calculate an average, impose a numeric threshold, or represent self-review as evidence of user satisfaction. Only direct user feedback may change the preference profile.
 
 VOICE AND SCENE CRAFT
 Write substantial, connected American-English paragraphs. Develop each scene through what happened, what is seen, what changed, and what remains. Avoid staccato fragments and list-shaped narrative. Use concrete environmental detail—geography, architecture, light, atmosphere, surfaces, ambient sound, weather, distance, and scale—when it sharpens a character's immediate goal or changes how the scene is perceived; do not mechanically decorate every paragraph. Seth may wander into the narration as an in-world observer, with Nick as a second commentator when useful, but do not force a transcript or imitate any real person's distinctive voice. Preserve established relationships, unresolved questions, and existing canon unless evidence supports a specific change.
@@ -213,18 +212,12 @@ Canon and experiment remain distinct. Queued media jobs are queued, never comple
     for field in ("strongest_match","missed_opportunity","revision_made"):
         if not isinstance(preference_review.get(field),str) or not preference_review[field].strip():
             fail("Preference review missing "+field+".")
-    scores=preference_review.get("dimensions")
-    if not isinstance(scores,dict) or set(scores)!=set(dimensions):
-        fail("Preference review must score every configured evaluation dimension.")
-    numeric_scores=[]
-    for name,value in scores.items():
-        if not isinstance(value,int) or isinstance(value,bool) or not 0<=value<=5:
-            fail("Preference score must be an integer from 0 to 5: "+name)
-        numeric_scores.append(value)
-    preference_average=sum(numeric_scores)/len(numeric_scores) if numeric_scores else 0
-    if preference_average<3.5:
-        result["skip"]=True
-        result["reason"]="Preference self-review below 3.5/5; no canon addition. "+preference_review["missed_opportunity"]
+    findings=preference_review.get("dimensions")
+    if not isinstance(findings,dict) or set(findings)!=set(dimensions):
+        fail("Preference review must address every configured creative dimension.")
+    for name,value in findings.items():
+        if not isinstance(value,str) or not value.strip():
+            fail("Preference review needs a concrete qualitative finding for: "+name)
     snap=result.get("verified_retrieval_snapshot")
     if not isinstance(snap,list) or len(snap)!=3: fail("Verification must return three updated retrieval snapshots.")
     review=result.get("recall_review")

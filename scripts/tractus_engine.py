@@ -22,7 +22,8 @@ CONTEXT_SOURCES = (
     ("lore/ATTENTION_ENGINE.md",4000),("lore/DEEP_LORE.md",6000),
     ("lore/INSTITUTE_OF_BECOMING.md",7000),("lore/ECONOMY_OF_FAVOURS.md",6000),
     ("lore/GOD_PENIS_IDOL_CYCLE.md",6000),("engine/campus-life.json",5000),
-    ("engine/tractus_narrative_queue.json",8000))
+    ("engine/tractus_narrative_queue.json",8000),
+    ("engine/preference_profile.json",6000))
 MAX_CHAPTER_CHARS = 55000
 API_URL = "https://api.openai.com/v1/responses"
 SCHEDULE_PATH = ROOT / "engine/retrieval_schedule.json"
@@ -166,6 +167,11 @@ def verify_and_write(key,model,retrieval,schedule,state,dry):
 PREFERENCE-ALIGNED PRODUCTION
 Read engine/tractus_preference_model.json as the governing, evidence-based preference profile. Apply only preferences relevant to this selected thread and medium. Optimize for a finished artifact the user is likely to value, not output volume. Prefer consequential scenes, distinct adult characters, continuity, agency, ordinary intimacy and domestic life where the canon supports them, vivid whole-body transformation where relevant, and concrete lived-in details. Avoid repeating known corrections, generic summaries, unnecessary headings, and status language in the artifact. Treat silence as no feedback, not approval. If the selected lane cannot produce a meaningful, preference-aligned consequence without inventing canon, skip rather than manufacture activity.
 
+PREFERENCE-AWARE CREATION
+Read the supplied engine/preference_profile.json as a working model of the user's creative taste. It is guidance for choosing and shaping a passage, not canon and not a claim that the user will necessarily like the result. Prioritize the strongest positive signals and honor every hard constraint. Favor work that is likely to delight through a specific combination of scale, character presence, relational attention, consequential intimacy, humor, atmosphere, and continuity. Do not mechanically include every preference in every scene. Choose a small number of strong, relevant signals and make them matter to the characters and the scene. Avoid the profile's anti-patterns. If the selected thread offers no natural route to a strong preference match, choose a different live thread or skip rather than forcing an unrelated motif.
+
+Before returning a chapter, privately assess it against the profile's evaluation_dimensions. The returned result must include a preference_review object with: strongest_match (a concrete explanation), dimensions (an object mapping every listed dimension to an integer 0–5), missed_opportunity (a concrete omission or "none"), and revision_made (a concrete improvement made before submission). Require an average dimension score of at least 3.5; otherwise return skip=true with reason and no canon addition. These are model self-assessments, not measured user satisfaction. Only direct user feedback may change the preference profile.
+
 VOICE AND SCENE CRAFT
 Write substantial, connected American-English paragraphs. Develop each scene through what happened, what is seen, what changed, and what remains. Avoid staccato fragments and list-shaped narrative. Use concrete environmental detail—geography, architecture, light, atmosphere, surfaces, ambient sound, weather, distance, and scale—when it sharpens a character's immediate goal or changes how the scene is perceived; do not mechanically decorate every paragraph. Seth may wander into the narration as an in-world observer, with Nick as a second commentator when useful, but do not force a transcript or imitate any real person's distinctive voice. Preserve established relationships, unresolved questions, and existing canon unless evidence supports a specific change.
 
@@ -184,7 +190,7 @@ Every cue must have BPM 30–300, phase (on_beat/off_beat/break/silence), durati
 CONSTRAINTS
 Canon and experiment remain distinct. Queued media jobs are queued, never completed renders. Do not claim autonomous video rendering or Dropbox delivery unless health checks pass. Do not copy conversation into the repository; preserve only decisions that change the system."""
     result=call_model(key,model,prompt,"Blind retrieval, completed before canon inspection:\n"+
-        json.dumps(retrieval,ensure_ascii=False)+"\n\nCurrent canon and provenance:\n"+collect_context())
+        json.dumps(retrieval,ensure_ascii=False)+"\n\nCurrent canon, provenance, and preference profile:\n"+collect_context())
     output_contract = {
         "retrieval": retrieval,
         "canon_additions": [] if result.get("skip") is True else [result],

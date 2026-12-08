@@ -12,6 +12,12 @@ This is an influence map for original GEEHUB writing and visual development. It 
 
 **Hulum's Cave — CG embodiment and motion.** Hulum's Cave describes its work as muscle-growth videos and has published progress material such as *Growth Serum X* and *Fantasy/Transformation Growth*. For GEEHUB, the useful visual principles are temporal: a body changes in a sequence, not as a static label; silhouette, pose, muscle volume, clothing tension, and the space around the body all change together. Give each stage a readable silhouette, and let transitions have duration, rhythm, anticipation, and a settling moment. The environment is a measuring instrument: a doorway, gym bench, screen frame, ceiling, or companion makes scale visible without a narrator needing to announce numbers.
 
+## Individual bodybuilding references
+
+**Christopher Miller** is now a user-confirmed reference subject alongside Eric Janicki, Ian Valliere, James Hollingshead, and Ryan Humiston. Keep the reference identity separate from fictional cast and from any generated likeness. At present, the user's interest in Miller is established, but no particular body-part emphasis, contest condition, training method, or personality claim has been specified here. Add those observations only from a selected source image, video, caption, or first-person statement, with date and provenance. A reference may be admired as a whole before its useful design features have been isolated.
+
+When several real athletes inform one fictional physique, preserve the distinctions between them. Do not silently assign one man's proportions or presentation to another. The user's broader design preferences—exceptional chest development and substantial, complete leg development—remain separate design requirements rather than claims about Christopher Miller.
+
 ## GEEHUB's original synthesis
 
 The body is not a detachable effect. Growth changes how a man occupies space, reaches for things, sits, stands, walks, dresses, trains, and shares a room with other men. Preserve his identity through the change: face, habitual expressions, voice, mannerisms, favorite clothes where possible, and familiar gestures. Then show what has become newly difficult, newly easy, or newly satisfying. Shoulders expand; the shirt's seam shifts; his arms hang farther from his sides; his legs alter the line of his stance; a chair sounds different under his weight; a friend notices the new distance between their faces. Use specific, cumulative physical evidence rather than repeating generic words like huge, massive, or gigantic.

@@ -21,6 +21,9 @@ ARTIFACT_INDEX = ROOT / "artifacts" / "index.json"
 OUTBOX = ROOT / "dropbox_outbox"
 
 PHASES = ("ATMOSPHERE", "MEMORY", "ROUTE_OPEN", "CROSSING")
+BREATH_PHASES = ("INHALE", "HOLD", "EXHALE", "SETTLE")
+BREATH_INTERVAL_MINUTES = 15
+BREATH_CYCLE_PULSES = len(BREATH_PHASES)
 PHASE_ACTORS = ("LUKE", "TYLER", "KIRK", "JOSEPH")
 PHASE_RULES = {
     "LUKE": "approach extends geography",
@@ -280,6 +283,21 @@ def main():
     now = utc_now()
     phase_index = int(state.get("phase", 0)) % len(PHASES)
     phase = PHASES[phase_index]
+    breath_phase = BREATH_PHASES[phase_index]
+    breath = {
+        "cycle": (pulse - 1) // BREATH_CYCLE_PULSES + 1,
+        "pulse": pulse,
+        "phase": breath_phase,
+        "world_phase": phase,
+        "target_interval_minutes": BREATH_INTERVAL_MINUTES,
+        "cycle_minutes": BREATH_INTERVAL_MINUTES * BREATH_CYCLE_PULSES,
+        "meaning": {
+            "INHALE": "take in the current place and its conditions",
+            "HOLD": "retain a detail without forcing change",
+            "EXHALE": "open a route supported by an existing relation",
+            "SETTLE": "cross the route and carry the prior state forward",
+        }[breath_phase],
+    }
     actor = PHASE_ACTORS[phase_index]
     desire_state = PHASE_DESIRES[phase_index]
     actor_rule = PHASE_RULES[actor]
@@ -385,6 +403,7 @@ def main():
         "region_id": current_id,
         "previous_region_id": initial_region_id,
         "phase": phase,
+        "breath": breath,
         "source": source,
         "desire_state": desire_state,
         "action": action,
@@ -399,6 +418,7 @@ def main():
     state["pulse"] = pulse
     state["active_region"] = current_id
     state["current_phase"] = phase
+    state["breath"] = breath
     state["current_desire_state"] = desire_state
     state["current_question"] = {
         "ATMOSPHERE": "What does this place do while nobody intervenes?",
@@ -419,7 +439,7 @@ def main():
         "kind": "world-production",
         "title": f"{phase} / {current['name']} / {source}",
         "content": action,
-        "production_note": f"The world resolved its {phase.lower()} rule and retained the earlier state.",
+        "production_note": f"The world resolved its {phase.lower()} rule and retained the earlier state. Breath {breath_phase.lower()} / cycle {breath['cycle']}.",
         "lineage": {
             "pulse": pulse,
             "actor": actor,
@@ -427,6 +447,7 @@ def main():
             "region_id": current_id,
             "source": source,
             "phase": phase,
+            "breath": breath,
             "relation": relation.get("title") if relation else None,
         },
         "canon": "unclassified",

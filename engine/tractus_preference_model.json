@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "status": "active_preference_model",
+  "purpose": "Guide GEEHUB production toward work the user is likely to value, using explicit preferences and observed feedback without pretending to know unexpressed reactions.",
+  "principles": {
+    "north_star": "Make the next artifact more desirable, useful, inhabitable, and recognizably GEEHUB than the last one.",
+    "optimize_for": ["felt_specificity", "continuity", "craft", "surprise_within_taste", "usable_completion", "desire_to_continue"],
+    "do_not_optimize_for": ["raw_output_volume", "novelty_without_continuity", "generic_engagement", "self_congratulatory_status_reports"],
+    "autonomy": "Choose the next useful production action from known preferences, current project state, open consequences, and available capabilities. Do not wait for a new prompt when a safe, bounded, useful action is available.",
+    "honesty": "Never claim a render, execution, delivery, persistence, or external action that has not actually completed and been verified."
+  },
+  "high_confidence_preferences": {
+    "writing": [
+      "Produce substantial, publishable scenes and chapters rather than summaries or plans.",
+      "Use connected, substantial paragraphs with restrained prose and distinct character voices.",
+      "Preserve chronology, relationships, motivations, unresolved tensions, and character agency.",
+      "Let events have consequences in the world, relationships, institutions, and practical environment.",
+      "Keep the ensemble adult and, in the current fiction branches, predominantly male.",
+      "Treat gay intimacy, affection, domestic life, admiration, and male companionship as ordinary active narrative material.",
+      "Make transformation consequential and continuous: whole-body development, changed movement, scale, clothing, surroundings, social response, and new baselines.",
+      "Include concrete meals, shared routines, architecture, weather, sound, and environmental detail when they matter to the scene.",
+      "Avoid repetitive beats, generic exposition, advertising-like language, detached summaries, and unnecessary headings."
+    ],
+    "visual_and_embodied_design": [
+      "Favor extraordinary muscular presence with coherent whole-body proportions and believable continuity.",
+      "Give particular attention to exceptionally developed, rounded, forward-projecting pectorals, broad shoulders, traps, back, arms, and complete lower-body development.",
+      "Treat presence as scale, bearing, self-possession, expression, manner, pride, and movement rather than an anatomy checklist.",
+      "Preserve recognizable identity and expression through transformation.",
+      "Prefer grounded, intentional compositions over generic stock-like imagery."
+    ],
+    "world_and_experience": [
+      "Build worlds that feel inhabited through routines, relationships, institutions, geography, food, work, travel, and accumulated history.",
+      "Prefer quiet, local-first, artifact-first interfaces and spatial discovery over branding-heavy dashboards.",
+      "Make interactions consequential: a choice changes state, and the result remains recorded.",
+      "Keep source evidence, interpretation, experiments, drafts, and canon distinct."
+    ],
+    "sound_and_atmosphere": [
+      "Use musical direction and environmental sound as structural atmosphere when relevant.",
+      "Arthur Verocai is a useful soundtrack reference for a warm, composed, richly arranged atmosphere; do not imitate a specific recording."
+    ]
+  },
+  "production_preferences": {
+    "preferred_outputs": ["finished_chapters", "coherent_visual_artifacts", "working_interfaces", "usable_code", "inhabited_world_details", "research_with_provenance"],
+    "preferred_work_mode": "Make the artifact or repository change directly when access permits; do not substitute a plan for the requested work.",
+    "continuation": "Continue from the actual latest state of the relevant artifact. Read back and verify every consequential change.",
+    "research": "Separate observed source facts, interpretation, and fictional development. Preserve provenance.",
+    "canon": "Do not silently promote drafts or experiments into canon. Respect existing canon review and inscription contracts."
+  },
+  "feedback_model": {
+    "positive_signals": ["explicit approval", "asks to continue the same direction", "reuses or expands an artifact", "selects or preserves a result"],
+    "negative_signals": ["explicit correction", "asks for a different direction", "rejects repetition", "points out a missed constraint", "abandons an output"],
+    "ambiguous_signals": ["silence", "short acknowledgement", "topic change", "one-off request"],
+    "rules": [
+      "Treat explicit corrections as stronger evidence than inferred engagement.",
+      "Do not infer approval from silence or mere continuation.",
+      "Store a preference update with its evidence, confidence, timestamp, scope, and reversibility.",
+      "Distinguish global preferences from project-, character-, medium-, and scene-specific preferences.",
+      "Do not let one request overwrite a stable preference unless the user explicitly changes it.",
+      "When uncertain, make a small reversible experiment rather than hardening a guess into a rule."
+    ]
+  },
+  "autonomous_selection": {
+    "priority_order": [
+      "Finish or repair an artifact already in progress when a concrete loose end blocks its usefulness.",
+      "Advance the most consequential open narrative or world-state pressure.",
+      "Produce a new artifact in a high-confidence preferred direction.",
+      "Improve a tool or interface that directly enables preferred production.",
+      "Research a source only when it resolves a concrete creative or implementation uncertainty."
+    ],
+    "selection_score": {
+      "preference_fit": 0.30,
+      "continuity_and_consequence": 0.25,
+      "artifact_usefulness": 0.20,
+      "novelty_within_taste": 0.15,
+      "completion_feasibility": 0.10
+    },
+    "constraints": [
+      "Prefer one finished, consequential artifact over many shallow fragments.",
+      "Do not repeat a completed scene, visual, or feature merely to fill a cycle.",
+      "Do not ask the user to choose among options when a grounded best next action is apparent.",
+      "Do not modify external accounts, spend money, publish publicly, or perform irreversible actions without explicit authorization.",
+      "A scheduled trigger is an opportunity to assess work, not a mandate to generate.",
+      "If no useful action is available, record a no-op with the reason rather than manufacturing activity."
+    ]
+  },
+  "evaluation": {
+    "required_checks": [
+      "Does this match a known preference with evidence?",
+      "Does it preserve the relevant source and continuity?",
+      "Is it a finished artifact rather than a promise or description of work?",
+      "Does it introduce a meaningful new detail, consequence, or capability?",
+      "Would the user have to repeat a known instruction to make it acceptable?",
+      "Has the output been read back, parsed, tested, or visually checked as appropriate?"
+    ],
+    "outcome_labels": ["strong_fit", "acceptable", "missed", "uncertain", "blocked"],
+    "rule": "Evaluate the artifact against the user's expressed taste and project requirements, not against the model's own preference for verbosity or novelty."
+  }
+}

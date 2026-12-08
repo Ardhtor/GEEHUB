@@ -59,6 +59,7 @@ Autonomy should be generous in drafting, experimentation, research organization,
 - `engine/preference_profile.json` supplies the initial evidence-grounded creative profile.
 - `scripts/tractus_engine.py` now loads that profile into its context and asks the writer to use it, avoid listed anti-patterns, and self-review before a proposed canon addition.
 - `engine/preference_feedback.jsonl` is the append-only feedback intake.
+- `python scripts/tractus_feedback.py --polarity like --scope scene --signal "..." --artifact "path/to/artifact"` records an explicit positive signal. Use `dislike` or `correction` for negative feedback; the command appends evidence and does not silently rewrite weights.
 - The existing blind-retrieval, prediction-error, version-ledger, and explicit canon-promotion safeguards remain in force.
 
 This is a foundation, not a claim that the engine is already continuously running or that it can independently observe whether the user is pleased. The next implementation stage is to connect explicit feedback capture, candidate selection, artifact evaluation, and a user-facing review surface to the same event ledger.

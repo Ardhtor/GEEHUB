@@ -8756,3 +8756,104 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 &emsp;&emsp;At lunch, the names had multiplied again. Chad called across the room for “the walking wardrobe,” and Luke told him to come and say it closer. Sal called him “my good-looking problem” while asking him to help move a delivery crate. Nico said “Lu, leave that; I've got it,” when Luke reached for a box that was awkwardly placed. Dusty called him “sunshine” after he made a dry remark that left Michael laughing into his drink. Nobody stopped to decide which name was official. The official record still said Luke. The life of the house was allowed to be less tidy than its records.
 
 &emsp;&emsp;Kirk wrote one sentence in the margin of the shared notebook: *A man's name is not always what people call him; sometimes it is the way they make room for him when they do.* He left the sentence there without turning it into a rule. From the kitchen came Sal's voice, calling Luke something new and plainly affectionate. Luke answered with a name of his own for Sal, one that made the older man stop in the doorway and laugh despite himself. Kirk did not catch the exact words. He liked that they had not been meant for him.
+
+
+## Chapter LXVII — The Table Had to Move
+
+&emsp;&emsp;By the third morning, Luke had stopped apologising to furniture. He still turned sideways at doorways, still looked down before sitting, and still had to remember that his shoulders occupied more of the world than they had on Monday, but he no longer said sorry to the chair when its arms caught him. The chair, as Sal observed, had made no such apology to Luke. It had simply complained in a long wooden groan and given up. Sal had carried it into the workshop, where it stood on its own like a witness awaiting cross-examination.
+
+&emsp;&emsp;“We need a new table,” he announced over breakfast. “Not because Luke is too big for the old one. Because the old one was rubbish before he got here.”
+
+&emsp;&emsp;“You said it was a family heirloom,” Nico said.
+
+&emsp;&emsp;“It is. My family has always had rubbish furniture.” Sal set down a platter of fried eggs, blistered tomatoes, sausage, and thick slices of bread rubbed with garlic. “Eat first. Then we build.”
+
+&emsp;&emsp;Chad looked at Luke, then at the table, then back at Luke. “You heard the man, skyscraper. You're on construction duty.”
+
+&emsp;&emsp;“I'm on breakfast duty,” Luke said, reaching for the bread. His hand made the serving plate look unexpectedly small. “And I'm not carrying anything until I've had coffee.”
+
+&emsp;&emsp;“That's fair, Big Fella.”
+
+&emsp;&emsp;“You have one nickname and you're using it badly.”
+
+&emsp;&emsp;“I have hundreds. You're just getting the premium package.”
+
+&emsp;&emsp;Kirk sat across from Luke and watched him eat. There was a new deliberateness to the movement: the careful way he lowered his fork, the pause before he leaned forward, the slight adjustment of his chair so his thighs had room beneath the table. None of it made him solemn. When Sal pushed the bread basket within reach, Luke took two pieces and passed the basket on without looking. He was learning the dimensions of himself by living in them, not by standing in front of a mirror and measuring every change.
+
+&emsp;&emsp;After breakfast, Sal led them to the workshop. The old table had been moved against the wall. Beside it lay salvaged oak boards, a stack of thick legs, a box of iron brackets, and a set of plans that looked as though someone had drawn them during an argument. Sal had already marked a larger rectangle on the floor. “We make it wide enough for everyone,” he said. “Not a special throne for our friend here. A table. People come and go, plates pass, somebody puts his elbows where they don't belong. That's the whole point.”
+
+&emsp;&emsp;“I don't need a special table,” Luke said.
+
+&emsp;&emsp;“Good. I don't have time to build one.” Sal handed him a pencil. “You do need to tell me where the knees go.”
+
+&emsp;&emsp;The work took most of the afternoon. Luke held the long boards steady while Michael measured and marked the joints. Chad was assigned sanding and immediately tried to turn it into a competition. Dusty cut the brackets to length. Nico checked every measurement twice, because he trusted Sal's instincts but not Sal's arithmetic. Kirk swept the shavings into a neat pile and listened to the small arguments that made the room feel inhabited. Sal moved between them, correcting a cut here, changing a support there, calling Luke “professor” when he asked why the cross-brace sat at that angle and “my mountain” when he lifted the heavy end without being asked.
+
+&emsp;&emsp;At one point Luke paused with the board balanced across his palms. His forearms had thickened again. It was not a dramatic surge, not the sudden spectacle of the first drink, but a quiet continuation: the sleeve pulled tighter above his elbow, the muscle beneath it rounding as he adjusted his grip. Kirk noticed first. Then Michael. Luke noticed their attention and looked down.
+
+&emsp;&emsp;“There it is,” he said.
+
+&emsp;&emsp;Sal put down his square. “Anything hurt?”
+
+&emsp;&emsp;“No. It feels like the last bit did. Warm, then heavy.” Luke flexed his fingers once. “A little more than yesterday.”
+
+&emsp;&emsp;Nobody rushed toward him. Michael asked whether he wanted to put the board down. Luke considered it, then lowered the timber onto the padded trestles himself. The change settled through his arms and shoulders, subtle but unmistakable. His shirt tightened across his back. His breathing deepened, then returned to normal.
+
+&emsp;&emsp;“Still all right?” Kirk asked.
+
+&emsp;&emsp;“Yes. I'm not frightened.” Luke glanced around the workshop. “I just don't want everyone pretending they didn't see it.”
+
+&emsp;&emsp;“We saw it,” Dusty said. “You look magnificent. You also look like you need a shirt with a little more ambition.”
+
+&emsp;&emsp;Luke laughed. “That's a terrible way to describe clothing.”
+
+&emsp;&emsp;“It's a terrible shirt.”
+
+&emsp;&emsp;Sal fetched the notebook from the shelf. They wrote down the time, the sensation, the visible change, and Luke's own account of it. No one tried to turn the note into a diagnosis. The metabod had not finished with him, but neither had it taken the decision away. Luke chose to stop work for the day. Sal accepted that without bargaining, and Chad carried the board Luke had been holding, although he made a theatrical show of nearly dropping it.
+
+&emsp;&emsp;“Easy, Hercules,” Sal said. “We need the table, not a funeral.”
+
+&emsp;&emsp;“I thought I was Hercules,” Luke said.
+
+&emsp;&emsp;“You're whatever gets the job done.”
+
+&emsp;&emsp;They left the workshop open to the evening air and ate outside. Sal made a broad pan of chicken scarpariello, with browned sausage, peppers, garlic, rosemary, and a sharp vinegar finish; there were potatoes crisped at the edges, a bowl of greens with lemon, and enough bread to make the table disappear beneath it. He had cooked too much, as usual, and insisted that the extra food was not extra but “insurance against idiots who say they're full.” Luke ate steadily. The others did too. The conversation wandered from the table to a ridiculous story about Chad's first job, then to the question of whether the new table should have a lazy Susan. Sal said absolutely not. Chad said it was because Sal feared innovation. Sal told him innovation was what people called a bad idea when they wanted somebody else to pay for it.
+
+&emsp;&emsp;When the plates had been cleared, Luke stood and stretched. The movement drew the shirt close across his chest and shoulders. His frame seemed broader than it had at lunch, but the change was not merely a matter of circumference. He carried the extra mass with a more settled balance now, feet planted comfortably, chin level, no longer trying to make himself smaller for the people around him. Kirk saw Sal watching him with a craftsman's attention, as if he were already thinking about the doorway, the chair, the table legs, and all the small accommodations that would make the house work.
+
+&emsp;&emsp;“What?” Luke asked.
+
+&emsp;&emsp;“Nothing,” Sal said. “I'm deciding whether I need to widen the workshop door.”
+
+&emsp;&emsp;“You don't.”
+
+&emsp;&emsp;“Then stop growing into my measurements.”
+
+&emsp;&emsp;“I'll try to be considerate.”
+
+&emsp;&emsp;“That's all I ask, champ.”
+
+&emsp;&emsp;Later, Kirk found Luke in the kitchen, drinking water with one hand resting on the counter. The house was quiet except for the dishwasher and the distant scrape of a chair being dragged across the terrace. Luke looked at the glass, then at Kirk. “I think it keeps going when I'm not watching for it,” he said. “Not constantly. Just enough that I can't call the first change the finished one.”
+
+&emsp;&emsp;“Does that bother you?”
+
+&emsp;&emsp;“Sometimes. Mostly it makes me curious.” He set the glass down. “I like what happened. I like being bigger. I like that they look at me and don't hide it. But I want to be the one who decides what happens next.”
+
+&emsp;&emsp;Kirk nodded. “Then that's what happens next.”
+
+&emsp;&emsp;Luke smiled at the simplicity of it. “You make it sound easy.”
+
+&emsp;&emsp;“It isn't easy. It's just yours.”
+
+&emsp;&emsp;Luke reached over and gave Kirk's shoulder a gentle squeeze. His hand was large enough now to make the gesture feel almost ceremonial, but he kept it light. “Good answer, sunshine.”
+
+&emsp;&emsp;Kirk raised an eyebrow. “That's Dusty's name for me.”
+
+&emsp;&emsp;“He can share.”
+
+&emsp;&emsp;“I don't think he shares anything.”
+
+&emsp;&emsp;“Then I'll find another.” Luke let go and picked up his glass. “Sleep well, Kirk.”
+
+&emsp;&emsp;The next morning the new table stood in the kitchen, unfinished but sturdy, its oak top broad enough for every plate and every elbow. Sal had left one corner unplaned, a rough patch he said he would smooth later. Luke ran his palm over it and said it could stay. A table did not have to be perfect to hold a meal. Around it, the men began arguing about where everyone should sit, and the argument changed twice before anyone had poured the coffee. Luke took the chair with the most room, not because it had been set aside for him, but because he liked it. Chad called him “Your Immensity.” Sal called him “Luigi” for no reason anyone could identify. Luke answered to both, rejected a third, and passed the butter to Nico.
+
+&emsp;&emsp;Kirk watched the room fill around the table. The metabod had changed Luke, and the change was still unfolding; now it was changing the ordinary arrangements of the house as well. A chair moved. A doorway was measured. A meal grew larger. Nobody made a shrine of the transformation. They made room, argued about the joinery, ate together, and let Luke decide when the next glass would be poured.

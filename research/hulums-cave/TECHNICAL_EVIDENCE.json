@@ -152,6 +152,33 @@
       "source": "https://www.patreon.com/hulumscave/posts/ultra-size-1-2-85223367",
       "related_source": "https://www.patreon.com/hulumscave/posts/ultra-size-3-4-5-85306577",
       "status": "archive existence and chapter grouping verified; page payloads and exact MEGA/host URLs not inspected"
+    },
+    {
+      "id": "quickie-collaboration-2009",
+      "work": "Quickie animation and derivative collaboration",
+      "date": "2009-10-31",
+      "layer": "collaboration-and-animation-reuse",
+      "creator_statement": "Hulumulu approved a collaborator's derivative made with the Quickie animation if animation credit was retained, offered further animation collaboration, and asked permission to repost the derivative.",
+      "source": "https://archive.musclegrowth.net/threads/11751-p7.html",
+      "status": "Creator statement visible in archived forum posts #264–265; derivative media and source animation not inspected.",
+      "questions": [
+        "Which motion segments were supplied as reusable animation versus authored by the collaborator?",
+        "Was the derivative assembled from a shared scene, exported animation, or another interchange format? Unknown until files or creator statement are available.",
+        "Did later creator posts document the offered follow-up collaboration?"
+      ]
+    },
+    {
+      "id": "interactive-growth-audience-proposal-2009",
+      "work": "Audience proposal for an interactive transformation selector",
+      "date": "2009-10-31",
+      "layer": "audience-design-feedback",
+      "audience_interpretation": "A forum participant proposed an interactive in which a plain model could be transformed into selectable archetypes. Other participants proposed simultaneous two-character growth and broader character representation.",
+      "source": "https://archive.musclegrowth.net/threads/11751-p7.html",
+      "status": "Individual audience proposals in post #266; no creator acceptance or implementation evidenced.",
+      "questions": [
+        "Do surviving Flash game posts or SWFs correspond to this requested interaction?",
+        "Can the proposal be linked to a later creator-authored game, or should it remain an unrealized audience request?"
+      ]
     }
   ],
   "material_inspection_fields": [

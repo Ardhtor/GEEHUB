@@ -7,7 +7,6 @@ This volume does not close the older books into a single line. It opens their do
 
 The university had never been designed around a single kind of intelligence. Its oldest building held the library, its newest held the athletic rooms, and between them ran a covered walk where students could talk without having to decide whether they were going somewhere. The long table stood beneath that walk. It was made from several pieces of timber that did not match, joined so carefully that the differences had become its ornament.
 
-
 &emsp;&emsp;The covered walk kept its own daily weather: the smell of wet stone after rain, the scrape of chairs, and the paper cups students carried between buildings. Groundskeepers swept the leaves from the table's legs before the first seminar. The university's most important conversations often began while someone was simply having breakfast.
 At first the table had been a practical answer to a shortage of rooms. Then it became the place where disputes were brought before they hardened into factions. Now it was where the university did its most important work. A student could arrive with a question about muscle mechanics and leave with a reading list on architecture. A groundskeeper could correct a professor's account of the drainage system. Dan Roman, who had once believed every institution eventually revealed its hierarchy, found himself spending mornings there because nobody asked him to perform certainty.
 
@@ -22,7 +21,6 @@ In the library, the scribe who kept the university's quiet records added a line:
 ## II. The City With Cats
 
 The cats had become part of the city's civic rhythm. They appeared on warm ledges above the bakeries, beneath the carts at the market, and in the stone recesses of the old tram stations. People left water where the summer heat gathered. Shopkeepers knew which cats preferred the back door and which would tolerate a hand near the ear. The city did not claim to own them. It learned to live alongside them.
-
 
 &emsp;&emsp;The bakers knew which cats liked the warm ledges and which preferred the shade beneath the carts. Market sellers left shallow bowls near the tram steps, and the cats moved through the city with the confidence of long-term residents. Their presence made the streets feel inhabited even before the shops opened.
 A new custom emerged at the Lantern Market. When a trader opened a stall for the first time, he placed a small dish of water near the entrance. It was not a superstition exactly. The cats did not guarantee prosperity. They simply made a new business feel as though it had entered a neighborhood rather than occupied a patch of pavement.
@@ -41,7 +39,6 @@ At dusk, the market's lamps came on in sequence. The scribe recorded the day's p
 
 The road to the convent had been repaired twice, but the rain still found the old seams. Dan Roman walked it with a bundle of plans under one arm. He had been asked to inspect the retaining wall, not to redesign the place. He took that instruction seriously. A building could be changed beyond recognition by people who arrived believing that every flaw was an invitation to display their taste.
 
-
 &emsp;&emsp;Dan stopped at the roadside bench to rearrange the plans and brush grit from their folded edges. A cart passed carrying bread toward the lower houses. He watched it go, then continued toward the convent at a pace that left room to notice where the rain had gathered.
 The convent's residents had different priorities. They wanted dry rooms, a kitchen that could serve everyone at once, a workshop with enough light for careful work, and a courtyard where the trees would not be cut down to make space for a grand entrance. Their requests were modest until Dan put them on paper. Then he saw the scale of the work: drainage, foundations, roof timbers, storage, heating, circulation.
 
@@ -58,7 +55,6 @@ They marked the drainage route in chalk. By the time they finished, the rain had
 ## IV. Veyrthalis — The Glass and the Guest
 
 In Veyrthalis, the fog did not conceal the woods so much as soften the distance between one thing and another. A lantern could seem close enough to touch and still be half a mile away. The old paths were named according to what a traveler might hear: the creek that sounded like paper being torn, the trees that clicked in the wind, the hollow where a voice returned a moment late.
-
 
 &emsp;&emsp;The fog softened the sounds of the Digitorium. A door closed somewhere beyond the trees, a lantern was trimmed, and the keeper set a warm cup beside the glass. The guest was allowed to sit with the place before anyone asked him what he thought it meant.
 The Digitorium had added a new room behind the archive. It contained no grand machine, only a long desk, a window of smoked glass, and shelves for objects whose histories were incomplete. The scribe called it the Room of Unfinished Provenance. A cracked lens sat beside a brass key. A strip of dark cloth had been folded around a small wooden token. Nobody knew who had placed the objects there.
@@ -78,7 +74,6 @@ That night, the Temple of Moon received a new visitor. No bell announced him. He
 ## V. Fur and Thunder — The Steps
 
 Daddy stood on the porch with Coach and looked down at the steps. The old boards had held through years of ordinary use, but the lower supports had begun to shift. Daddy's weight had increased again. His shoulders filled the doorway behind him, his arms hung heavy and relaxed at his sides, and his chest rose beneath the canvas shirt with the slow rhythm of a man who had learned not to hurry his own strength.
-
 
 &emsp;&emsp;Coach brought the tools out while Daddy checked the porch rail. The lower boards had held through years of ordinary use, and the repair would be easier if they did not rush it. They set the kettle on inside, then returned with the first screws and a dry cloth.
 "We can rebuild the whole porch," Brograntimax said.
@@ -109,7 +104,6 @@ That evening, the household ate outside. Daddy sat on the reinforced bench with 
 
 The Observation Ring had been built to watch the Growth Canvas, but the gods increasingly used it to watch one another. The canvas responded to attention, and attention had become a kind of weather. When Bryce entered, the instruments brightened. When Brock laughed, the floor registered a soft gravitational pulse. When Potestas approached, the whole ring seemed to brace itself.
 
-
 &emsp;&emsp;The gods had begun to recognise one another's routines. One arrived early and walked the outer ring; another preferred to sit near the water; a third always brought fruit to share. Their attention to the Growth Canvas was real, but so was the quiet pleasure of meeting without a task to perform.
 Gigathor had proposed a new system for recording these effects. He called it the Reciprocity Index. Every act of attention would be measured against the response it produced. Every bond would have a visible curve. Every visit could be translated into a pattern.
 
@@ -137,7 +131,6 @@ Herbarius noticed the alteration. He did not accuse Kummor. He placed the origin
 
 The men of Hrothgar had long been described by outsiders as a people of endurance. The description was not false, but it was incomplete. Endurance was only the visible surface of a much wider emotional life: grief carried into the forge, affection expressed through the repair of a neighbor's roof, pride that softened into embarrassment when praised, anger that had to be given a useful task before it could settle.
 
-
 &emsp;&emsp;In the hall, the morning work started with fires laid, benches wiped, and the store ledger opened beside the bread board. Men who had endured difficult journeys still needed dry socks and a decent meal. Hrothgar's strength was visible in the way its people looked after ordinary needs.
 Their hall had no official confessional. It had a fire, a long bench, and a rule that a man could speak without being interrupted unless he asked for help. The rule was old enough that nobody remembered who had made it.
 
@@ -153,7 +146,6 @@ The account entered the Hrothgar book the next morning: *A man's feelings are no
 
 The Common Table began as a place where people could leave what they had in excess and take what they lacked. It became more complicated when the first winter shortage arrived. There was enough grain, but not enough transport. There were skilled hands, but not enough time. There were tools, but several had been borrowed and not returned.
 
-
 &emsp;&emsp;The first winter shortage had not erased the table's everyday uses. Men still left onions, jars of preserves, spare gloves, and tools they no longer needed. A cook kept a small list of what was running low, and neighbours stopped to read it while collecting their supper.
 The stewards resisted the temptation to turn the table into a court. They created a public docket instead. Each entry named the need, the resource offered, the person responsible for the next step, and the date on which the entry would be reviewed. No one was asked to reveal private hardship. The table recorded what the community could do.
 
@@ -166,7 +158,6 @@ At the edge of the docket, the scribe wrote a new heading: *Return is not repaym
 ## IX. The Bluewater Quay
 
 The quay was built for cargo, but it had gradually become a place where people went to think. The water carried the city's noise away and returned it changed. At dawn, the cranes moved like slow mechanical animals. At night, their warning lights crossed the mist in patient red intervals.
-
 
 &emsp;&emsp;At dawn, the quay workers opened the workshop shutters and swept salt from the threshold. The cranes moved slowly above the water, and the first boat brought in its empty baskets. People came there to think because the work of the harbour continued without asking them to speak.
 A new workshop opened in an old warehouse. It repaired instruments used by ships, weather stations, and the university's research rooms. The owner, a quiet man with a habit of taking apart broken clocks, hired two apprentices and gave them a rule: never discard a component until you know what it was doing.
@@ -182,7 +173,6 @@ The apprentice who favored replacement watched the line for a long time. "It's n
 ## X. The Archive That Remembers Its Readers
 
 The archive's new index did not rank documents by importance. It recorded where a passage had traveled, which questions had brought readers to it, and what later work had grown nearby. A phrase from the university appeared beside a maintenance note from the quay. A description of the Hrothgar hall sat near a recipe from the cabin. The links were not claims of common origin. They were records of useful resemblance.
-
 
 &emsp;&emsp;The archivists still began the day by opening the high windows and checking the reading tables. A returned book was placed on its trolley; a small note was slipped into the repair folder. The new index had changed how they understood the collection, but not the care with which they handled it.
 The archivist called this *neighboring*. It allowed a reader to see that two things had touched without insisting they were the same thing.
@@ -213,7 +203,6 @@ Nobody removed it.
 
 The crate arrived at Lantern Market just after the morning bell, when the silk traders were lifting their awnings and the first carts were coming through the eastern lane. Its boards were still damp from the river crossing. A strip of blue paint marked one corner, and the maker's stamp had been pressed deeply into the end grain. The market steward recognised the mark from a set of oak fittings ordered for Northgate's old workshop. He signed the delivery slip, then noticed that the crate was heavier than the description suggested and that the cord around it had been tied twice, once by the quay and once by somebody farther inland.
 
-
 &emsp;&emsp;Lantern Market was waking around the crate. Traders lifted their awnings, the first carts found their places in the eastern lane, and a porter carried hot tea between two stalls. The delivery could be sorted out without making the whole market stop being a market.
 He opened it beneath the covered arcade. Inside lay a row of metal joints, each wrapped in oiled cloth. They were beautifully made, with broad fastening plates and a replaceable friction washer, but the length of the leaves did not match the drawing. The steward called one of the stallholders over. The man lifted a fitting, turned it in his hand, and said that it belonged to a door rather than a bench. The steward checked the docket again. The delivery was meant for Northgate. The crate had come to the wrong door, but the maker's mark was right.
 
@@ -237,7 +226,6 @@ The crate was finally opened in the Convent yard. The shortened hinges were set 
 ## XII. The Morning That Reached Every Door
 
 The next morning opened under a pale sky, with low cloud moving east above the Collegiate Belt. Northgate's Long Table was already crowded when the first workshop group arrived. Engineering students unrolled the bench drawing beside the athletics men, who had brought measurements from the old gym. A literature student sat at the far end with a notebook open, listening to the groundskeeper describe where people actually stopped in the afternoon. The first design had placed the bench in the brightest part of the courtyard. The groundskeeper said that nobody sat there after noon. The shade was on the other side, beside the library wall, where the stone stayed cool and the rainwater did not collect.
-
 
 &emsp;&emsp;Northgate's Long Table filled in stages. An engineer set down a travel mug, a literature student opened a notebook, and one of the groundskeepers brought in a bowl of apples. The first workshop group arrived while the coffee was still warm.
 The students shifted their drawing. One of them wanted to preserve the broad seat, another wanted a narrower frame so the service cart could pass, and a third argued that the bench ought to be made from a single piece of oak. The carpenter disagreed. A single piece would be difficult to replace if it split. They settled on a frame with separate slats and joints that could be repaired with ordinary tools. The first prototype was still too wide, and nobody pretended otherwise. They marked the fault in pencil and carried the drawing back to the workshop.
@@ -265,7 +253,6 @@ The messages did not arrive in one great delivery. They came by hand, by boat, b
 
 The men of Hrothgar had long been remembered for what they could endure: the winter crossing, the night watch, the contest, the difficult road. They did not abandon those accounts. They began, instead, to record the quieter work that made endurance possible.
 
-
 &emsp;&emsp;The hall was being restored to its everyday arrangement. Benches were moved back to the walls, the serving boards were washed, and the fire was banked for the afternoon. The men kept the memory of the feast without requiring the room to remain dressed for it.
 The change began with a late delivery, an over-salted stew, and an argument between two men who had worked together for months. One accused the other of leaving him to finish a job alone. The other admitted that he had been caring for his brother and had not known how to say so without making his private life a public matter. The missing tool was found beneath a folded tarp. They ate, then repaired the disagreement without pretending it had not hurt.
 
@@ -276,7 +263,6 @@ A side room acquired a kettle, two mismatched chairs, and a shelf of books. Men 
 ## XIV. Northgate — The Workshop Term
 
 Northgate's first shared workshop term began with an impossible timetable. Engineering students were assigned to the old gym, literature students to the fabrication room, and the athletic commons received a table large enough for drawings, food, and a disassembled rowing mechanism. Their common question was practical: how does a place support the bodies and minds that use it?
-
 
 &emsp;&emsp;The impossible timetable was pinned beside the kettle, where students could mark changes as they were agreed. Someone had brought a tin of biscuits; a technician was already laying out extension leads. The term began with a practical mess, and the men found it easier to improve together.
 The first project was a movable courtyard bench. Students interviewed groundskeepers and cleaners before drawing anything. They measured paths, watched where people rested, and discovered that the favored place was a narrow strip of shade beside the library. A literature student described its afternoon life; an engineering student translated the account into requirements; the athletics group tested seat height; a city carpenter taught them a repairable joint.
@@ -289,7 +275,6 @@ The instructors kept the disciplines distinct. Engineering did not become poetry
 
 The smoked glass remained on the Digitorium sill for nine nights. By day it reflected the room with a slight delay; by night it showed the window as it had appeared hours earlier. On the tenth morning the delay vanished, but a small image remained in its lower corner: a wooden table, a cup, and a hand beside an open book.
 
-
 &emsp;&emsp;On the tenth morning, the sill had a thin line of condensation beneath the glass. The keeper wiped it away, opened the shutters, and left the object where the changing light could reach it. No one watched it continuously. The room was permitted to have other uses.
 That afternoon a courier arrived from Northgate with workshop plans. In one drawing's margin was the same room, the same cup, and the same hand. The courier had copied the sketch from an older plan whose author was unknown. The scribes did not declare the glass a portal. They began tracing the drawings' provenance.
 
@@ -300,7 +285,6 @@ Herbarius called it an instrument of transmission. Privathor suggested it might 
 ## XVI. The Cabin — A Path That Fits
 
 Daddy's growth had made the cabin more comfortable indoors, but the path to the woodshed remained narrow and uneven. He discovered this while carrying split wood. The basket tilted; several pieces rolled into the wet grass. Coach retrieved them and pointed out that the cabin had widened its rooms without widening the route.
-
 
 &emsp;&emsp;Daddy carried the split wood in two trips and left the basket by the stove. Coach inspected the lower supports while the kettle warmed inside. The path had become inconvenient, not impossible; they could improve it with a level surface and a little time.
 Ursalon walked the path, marking the places where water collected. Brograntimax proposed moving a large stone. Daddy refused to move the old oak's roots for the sake of a demonstration. They widened the path around them instead. Pipethor designed a shallow drain, and the Bluewater Quay sent adjustable metal edging.
@@ -315,7 +299,6 @@ The path was not a monument to his size. It was an ordinary improvement made by 
 
 Gigathor's Reciprocity Index could record shared labor, repeated visits, exchanges of materials, and unequal obligations. It could count the hours Coach spent at the cabin, but not why he stayed after the work was done. It could list Ursalon's meals and shelter, but not the difference between an invitation and an obligation.
 
-
 &emsp;&emsp;The index could count visits, hours, and exchanged materials, but the men who used it still brought their own habits. Coach left his boots by the door; another god remembered which cup Gigathor preferred. The unmeasured parts of their companionship were not therefore absent.
 Gigathor called this a technical problem. Privathor called it a category error. Potestas called it weakness. Kummor suggested that a bond which could not be measured was imaginary.
 
@@ -326,7 +309,6 @@ The index was revised. It would record observable exchanges and mark what it cou
 ## XVIII. The Oak Thread — A Repair in Transit
 
 A crate of quay fittings arrived at Northgate with two conflicting measurements. The packing slip described shorter pieces than the manifest. The receiving clerk opened a repair docket instead of assigning blame. The quay sent the original drawing; Northgate sent photographs; Pipethor compared the fittings with the workshop joints.
-
 
 &emsp;&emsp;The receiving clerk set the crate on a clear bench and made tea while the repair docket was opened. The conflicting measurements could be checked against the actual fittings. Through the window, the yard continued its routine of carts, greetings, and the steady passing of goods.
 Dan Roman found that the crate had been repacked at the Convent after a storm damaged its casing. The Convent had shortened the frame to protect the fittings, but the updated measurement had not reached the manifest. The object had survived because someone altered it; the record had failed because the alteration was not carried forward.
@@ -339,7 +321,6 @@ The fittings were installed after a small adjustment. The Convent's packing meth
 
 The archive created a shelf for works too connected to remain in one catalog: the Gilgamesh tablet, the Veyrthalis glass drawings, Hrothgar's remembrance ledger, Northgate's workshop plans, and the Oak Thread repair docket. They remained separate records, each with its own origin and uncertainty.
 
-
 &emsp;&emsp;The archivists left a little space between the new shelf and the older catalogues. They labelled the compartments in pencil first, then brought the materials across one at a time. The work was slow and satisfying, like arranging a room for guests whose arrival had not yet been announced.
 A visitor asked why the archive did not make one master account. The archivist replied that a master account could be useful, but it could also make every difference look like an error. The shelf preserved routes between records without pretending they had always belonged together.
 
@@ -349,7 +330,6 @@ At closing, the lamp remained over the shelf. Beyond the archive, Hrothgar's men
 ## XX. Lantern Market — The Ledger of Small Favors
 
 The silk trader's docket had grown thick enough that its spine no longer closed. It contained orders, weights, colors, debts, repairs, and the names of men who had carried goods through rain. The trader refused to replace it with a cleaner book. The stains and folded corners were part of its evidence.
-
 
 &emsp;&emsp;The silk traders opened the ledger after the morning deliveries. A boy carried empty baskets back to the dye house, and an older merchant sat near the awning to mend a torn cuff. Small favors were already part of the market's economy before anyone gave them a name.
 A dispute over a bolt of blue silk was settled by a porter who remembered the agreement: the trader had promised to hold the cloth, not discount it. The clerk entered the witness account, and the men agreed on a later payment date. Soon the docket held other small favors: a cart repaired before dawn, a delivery carried upstairs, dry cloth lent after a roof leak, a meal sent to a man guarding a stall. These were not debts. They were evidence of how the market remained trustworthy.
@@ -362,7 +342,6 @@ A young porter asked whether the favors would eventually be priced. The trader s
 
 The first winter storm reached the Convent before Dan Roman had finished his roof survey. Wind drove rain beneath the western tiles, and the upper corridor began to smell of wet plaster. The residents had already placed buckets beneath the leaks, moved archive boxes away from the wall, and listed the blocked drain, loose flashing, and swollen window frame.
 
-
 &emsp;&emsp;Dan found a dry corner beneath the stair to spread the roof survey. The storm had passed, but the smell of wet plaster remained. He drank tea while the upper corridor aired, then returned to the tiles with the roofer who knew the building's older repairs.
 Dan arrived expecting to direct the repair. Instead, he found a maintenance record made by people who knew the building through daily use. He read it twice and revised his survey to include their observations. The work required a temporary scaffold, new flashing, and a drainage channel. Bluewater Quay supplied metal strips; Northgate sent a student who had worked on the courtyard bench; Pipethor provided a drainage diagram.
 
@@ -371,7 +350,6 @@ The first channel overflowed. The second carried water away from the foundation.
 ## XXII. Bluewater Quay — The Instrument Makers
 
 The quay's workshop had once produced fittings for ships, gates, and warehouse doors. Now it received requests from Northgate, the Convent, and the Digitorium. Each needed a joint that could move, hold, and be repaired.
-
 
 &emsp;&emsp;The workshop smelled of oil, wood shavings, and the salt that came in on the men's coats. They cleaned the measuring tools after each job and hung the small fittings by size. Requests from three different communities had made the place busier, but its old habits still held.
 The first instrument hinge was too tight and damaged its wooden frame. The second was too loose. The third used a replaceable friction washer and a broad fastening plate. It could be adjusted with an ordinary tool, and its worn part could be replaced without discarding the assembly. The makers left the fasteners visible and stamped their mark beside the repair point.
@@ -382,7 +360,6 @@ The Digitorium hinge allowed the scribes to angle the smoked glass without touch
 
 A storm knocked out the lanterns along the lower market lane. The city did not become dangerous all at once; it became difficult to read. Men returning from the warehouses slowed near the water steps. A baker carried a second lamp, and the night watch moved closer to the covered stalls.
 
-
 &emsp;&emsp;The storm left the lower market lane dark, and the shopkeepers carried lanterns to the doorways. Men returning from the warehouses walked together rather than pretending they could see every stone. A cat sat beneath the bakery awning, dry and untroubled by the weather.
 An orange cat crossed the lane and stopped beneath a broken lantern. A porter recognized it from the cooper's doorway and followed the wall. He found the cooper's awning loose, with a heavy beam hanging over the passage. The watch closed the lane and lowered the beam before anyone passed beneath it.
 
@@ -391,7 +368,6 @@ By morning, some said the cat had warned the porter. Others said it had followed
 ## XXIV. Gilgamesh — The Measure of the Return
 
 The Long Table held another reading of the return to Uruk. Students were asked to describe the city without beginning with the king's name. They wrote about walls, streets, gates, labor, water, and the lives that continued within them.
-
 
 &emsp;&emsp;The students left their first drafts on the table while they went to fetch lunch. When they returned, the room had filled with the smell of bread and lentil soup. The city could be described by gates and walls, but the discussion kept returning to the people who used them.
 The exercise was difficult. Without the returning hero, the city seemed to lose its center. Then the details accumulated. A gate had to be opened and closed. A wall required inspection. Water had to be carried. Goods had to be weighed. Disputes had to be heard. A city was not the possession of the man who could describe it most impressively.
@@ -403,7 +379,6 @@ The reading ended without a final moral. The clay model of Uruk remained on the 
 ## XXV. Coach — A Walk Through the Records
 
 Coach had appeared in the archive so often that the cataloger considered creating a dedicated entry. Coach objected. He was not a document, and if the archive wanted to know where he had been, it could ask the people who had seen him.
-
 
 &emsp;&emsp;Coach's usual route took him past the reading room, the repair bench, and the long window overlooking the river. He stopped to greet the cataloger, asked whether the loose hinge had been fixed, and carried a spare chair back to the table. The archive was not only a place he visited; it had become part of his day.
 The cataloger pointed out that this would produce inconsistent records.
@@ -421,7 +396,6 @@ Ursalon laughed from the hearth. Daddy set another place at the table. The archi
 ## XXVI. The Open Register
 
 The Archive's new book lay on the long table beneath a square of window light. Its cover was made from dark binding cloth, and the first pages had been left unruled so that the men could decide what belonged there before anyone drew columns across the paper. Dan Roman brought the Convent's latest roof note. The quay maker brought the shortened hinge and a tracing of its old paint. The Hrothgar scribe carried the winter remembrance book, while the Digitorium copyist set down the sleeve that now protected the smoked-glass drawing. Each man had brought something that had already passed through other hands.
-
 
 &emsp;&emsp;The unruled pages stayed open while the men brought in their first proposals. A bookbinder left a sample of dark cloth; a porter placed a pencil beside the spine. The register was not yet ready to impose a structure. It could begin by making room for people to contribute.
 The director opened the book. “What do we need to know when we find one of these things again?”
@@ -450,7 +424,6 @@ Its next page remained blank. The blank was not a failure to finish the book. It
 
 The power failed during the second week of the workshop term. It began with a flicker in the library's west wing, passed through the athletic commons, and left the old gym in darkness while the campus clock continued to run. The emergency lights came on in the newer buildings. In the older rooms, the men found themselves standing among half-finished projects, open books, and machines that had stopped in the middle of their work.
 
-
 &emsp;&emsp;The facilities crew divided the inspection and kept the students away from the open panels. A lamp was placed on the old gym bench, and someone brought the electrician a mug of tea. The power could be restored by careful work; nobody needed to make a spectacle of the outage.
 No one panicked. The facilities crew arrived with lamps and a cart of tools. The students were asked to leave the machines untouched until the circuits had been checked. A young engineer wanted to follow the fault immediately, but the chief electrician told him to begin by asking what had changed. The answer was not dramatic: a temporary heater had been connected to an old outlet, a cable had been moved to make room for a workbench, and a breaker had begun to fail intermittently.
 
@@ -470,7 +443,6 @@ The next morning, Northgate's workshop term resumed with a new project: a low-en
 
 The winter assembly was not a feast and not a contest. It was the meeting at which the men of Hrothgar decided what needed to be carried through the cold months. The stores were counted, roofs inspected, fuel divided, and travel plans compared. The old warriors still sat near the central fire, but the keeper had made room at the table for builders, cooks, messengers, younger men, and those whose work rarely appeared in the songs.
 
-
 &emsp;&emsp;The stores were counted in the morning while snow softened the sounds outside. Fuel was divided, roof repairs assigned, and extra blankets placed near the hall entrance. Once the practical matters were settled, the men stayed to eat, with no contest or ceremony required.
 A disagreement arose over the northern road. The bridge was usable, but the approaches had become slick, and one of the support stones had shifted. The men who used the road daily wanted it closed until repairs could be made. The traders argued that a closure would delay food and tools. A young guard suggested that the strongest men should simply escort every cart across.
 
@@ -487,7 +459,6 @@ That evening, the returned traveler sat by the fire. He did not speak much. Some
 ## XXIX. Veyrthalis — The House of Measures
 
 Beyond the Digitorium, on a slope where the fog thinned but never entirely lifted, stood a narrow building known as the House of Measures. It had been constructed for surveyors, instrument makers, map copyists, and men who needed to compare observations made at different times. Its windows faced the Dark Expanse. Its lower rooms held tables, calibrated rods, lenses, weights, and drawers of carefully labeled fragments.
-
 
 &emsp;&emsp;The House of Measures was already warm when the surveyors arrived. A copyist opened the drawers, a maker set out the tools, and the first kettle boiled beside the window. The building had been designed for careful work, and its occupants kept it that way.
 The House had been quiet for years. The glass from the Digitorium changed that. Its drawings could not be reconciled with ordinary reflection, and the scribes needed a place where several instruments could be used without crowding the original object. The keeper of the House agreed to receive copies, not the glass itself. He insisted that the original remain under the Digitorium's care.
@@ -506,7 +477,6 @@ The House of Measures began a new register titled *Observations Without a Common
 
 Dan Roman found the room behind the western stair while looking for a place to store the roof survey. It had once been a storeroom. The shelves held broken hinges, cracked bowls, a bundle of old keys, a small brass bell, two chairs with mismatched legs, and several boxes whose labels had faded. Nothing in it was valuable by the Convent's current accounting, but none of it had been thrown away.
 
-
 &emsp;&emsp;Dan set the roof survey on a clean shelf and began sorting the old hinges by size. The brass bell was polished where hands had touched it most. The room did not need to become a museum; its objects could be repaired, labelled, and used again.
 The residents called it the Room of Returned Things. When an object stopped serving its first purpose, it came here until someone decided whether it could be repaired, repurposed, or released. The rule had begun without a formal decision. A man had kept a cracked bowl because it still held nails. Another had stored a bent key because it matched a lock that might someday be found. Over time the room became a record of unfinished practical judgments.
 
@@ -523,7 +493,6 @@ Dan entered the discovery in the catalog. The Room of Returned Things gained a n
 ## XXXI. The Cabin — The Long Table Outside
 
 The first warm evening arrived after a week of rain. Daddy carried the long table from the common room to the clearing beyond the porch. It was heavy enough that he could have moved it alone, but he waited for Coach and Ursalon. The three of them took the legs, lifted together, and walked it slowly along the widened path.
-
 
 &emsp;&emsp;The men carried the table into the clearing before dusk and set it where the ground was level. Someone brought plates from the kitchen, another fetched a lantern, and Coach tested the bench before sitting. The warm evening gave them time to eat outside without making a special occasion of it.
 The table had been built for the cabin's growing household. Its surface held marks from meals, repairs, maps, and the occasional argument conducted over a plate of food. Outside, it looked larger against the trees. Daddy checked the ground before setting it down. One leg rested on a stone; another needed a small wooden shim.
@@ -542,7 +511,6 @@ Later, after the guests had gone, Coach and Daddy carried the table back under t
 
 The lesser gods came to the Observation Ring with a petition. They were tired of appearing only when a larger power required a service, a joke, a warning, or a brief demonstration. They wanted histories of their own.
 
-
 &emsp;&emsp;The petitioners waited beneath the open roof while the ring's attendants brought water. They had prepared their pages carefully, but nobody expected them to recite the whole case at once. The gods were offered seats and time to speak in their own order.
 The request unsettled the established order. Some of the major gods believed that a god's significance should be measured by the scale of the domain. Others argued that a minor domain could affect an entire world precisely because it was overlooked. Pipethor pointed out that pipes were rarely discussed until they failed. Privathor said that privacy was often treated as absence by those who benefited from intrusion. Herbarius observed that a seed did not become unimportant because it was small.
 
@@ -560,7 +528,6 @@ Potestas did not agree, but he did not prevent the record from being changed. Th
 
 The Oak Thread had been understood as a route between worlds. Its custodians were beginning to suspect that it had become a place in its own right. The evidence was small: a rest platform appeared between two familiar crossings; a weather shelter stood where no builder remembered placing it; a post carried notices written in hands from different cities.
 
-
 &emsp;&emsp;The new rest platform had a bench, a small roof, and a place to leave a message for the next traveler. The custodians tested its boards, then sat there with their lunch. It felt less like an interruption to the route than a useful place the route had been missing.
 The custodians did not announce a new realm. They mapped the platform, tested its supports, and asked travelers whether they had used it before. Some remembered passing through a grove. Others recalled a covered bridge. One man described a room with a cedar floor and a window that looked toward the sea. Their accounts did not agree.
 
@@ -576,7 +543,6 @@ The Oak Thread had acquired a resting place. Its purpose was no longer only to c
 
 The second Gilgamesh reading began with a disagreement over the memorial. The students had proposed a public inscription naming Gilgamesh and Enkidu together. A visiting scribe argued that the inscription would be too neat. Their lives were not symmetrical, their roles were not identical, and the story did not grant them equal time. A joint inscription could honor Enkidu while still making him an attachment to the king.
 
-
 &emsp;&emsp;The inscription was discussed over a modest lunch in the reading room. A scribe set the draft beside the bread basket, and the students compared the names in the old text. They disagreed without hurrying, allowing the memorial to remain a question until they had read enough.
 The class returned to the tablets. They read the passages that described Enkidu's life beyond the city, his encounter with Gilgamesh, their shared journey, and the grief that followed his death. They discussed the danger of treating a friendship as a device that exists only to improve the surviving friend.
 
@@ -591,7 +557,6 @@ The note was not treated as a final interpretation. It was entered as one reader
 ## XXXV. The Archive — A Day with Every Door Open
 
 The Archive opened its doors before the morning mist had lifted from the river. Its great hall had been swept, the high windows unlatched, and the long tables arranged beneath the exposed beams, but the building was not ready for the number of men who came through the entrance. Northgate sent students with rolled drawings and canvas bags. Hrothgar sent two keepers carrying a book of winter accounts. The Convent sent Dan Roman, who arrived with a bundle of drainage plans tied in dark cloth. Bluewater Quay sent a maker with a second case of hinge samples, the shortened leaves and their original lengths laid side by side. A folded note from Lantern Market was tucked beneath the lid. The Digitorium sent a copyist with a portfolio of smoked-glass drawings. From the City With Cats came a market clerk carrying the silk trader's docket, and from the cabin came Coach, Daddy, and Ursalon with enough food for a gathering twice the size of the one expected.
-
 
 &emsp;&emsp;The Archive had been swept before the doors opened. Staff placed water on the tables, checked the reading lamps, and greeted the first visitors from the river path. The building's generosity was visible in its practical details: a place to sit, a clear route, and someone ready to help.
 The Archive's director had arranged for each visitor to speak in turn. A low table stood at the front of the hall with a water jug, a brass bell, and a neat stack of name cards. The first speaker had not yet reached the table when the quay maker opened his crate. The hinges had shifted during the journey, and one of the wooden spacers had split. He placed the packing slip beside the lid and asked whether anyone could explain why the pieces were shorter than the manifest described. The question was practical enough to draw three men across the room. Dan Roman untied his plans. The market clerk took the docket from its leather cover. One of the Hrothgar keepers moved his chair closer so that he could see the marks on the metal. The director watched the planned order of the morning disappear beneath the first real problem and quietly moved the brass bell out of the way.
@@ -680,7 +645,6 @@ The men had gone home to different places. The same day continued in each of the
 
 The archivists realized that their catalog recorded objects and events more reliably than it recorded what followed them. A bridge repair appeared as a completed task. The catalog did not show that traders changed their routes, that a guard's watch became shorter, or that a man who had feared the crossing began using it again. A new bench appeared as an installation. The record did not show who sat there after receiving difficult news.
 
-
 &emsp;&emsp;The archivists compared the repair docket with the traders' later notes over a pot of tea. One record described the bridge; another showed how the route had changed people's work. The register was becoming more useful because its keepers allowed the day after an event to matter too.
 They created the Register of Consequences. It would not attempt to capture every effect. Instead, it would collect observations made after a change: what became easier, what became harder, who used the result, what unexpected problem appeared, and what should be reviewed later.
 
@@ -698,7 +662,6 @@ The register was carried to the Oak Thread platform and placed on the cedar benc
 ## XXXVII. The Chair's First Owner
 
 The chair remained in the west gallery after the Archive had closed. The director had asked for it to be left where it stood, not because it was fragile but because moving it would erase the one mark that had made the men look beneath it. A pale curve crossed the underside of the seat. It was the width of a hand, though no one could say whether the curve had been made by a palm, a tool, or the repeated pressure of a strap.
-
 
 &emsp;&emsp;The west gallery was quiet after the Archive closed. A cleaner swept around the chair without moving it, and a lamp was left on near the desk. The director returned once to look at the mark on the floor, then went home without asking anyone to erase it.
 The night porter found the first new detail. He was making his rounds before dawn when he noticed that the chair's rear left foot did not sit squarely on the stone. He fetched a thin wedge from the maintenance cupboard and slid it beneath the foot. The chair settled. When he crouched to check the fit, he saw two small holes in the underside of the seat, set too close together to belong to the present screws. He did not touch them. He wrote the location in the porter’s book and left the chair as he had found it.
@@ -773,7 +736,6 @@ The Archive kept the chair where it was. The next morning would bring the new pl
 ## XXXVIII. The Key on the Flat Tag
 
 The test plate reached the Convent before the morning bread. The quay maker had wrapped it in a length of canvas and marked the proposed screw position with a fine punch. Dan came with it, carrying the old plan and the keeper's rubbing of the stone seam. They did not remove the temporary plate. First they held the new one against the door and checked the clearance at the drain mouth. The screw had moved far enough to the right to avoid the patched stone. Its lower edge sat level with the old hinge leaf, and the door opened without scraping the threshold.
-
 
 &emsp;&emsp;The test plate arrived before the morning bread. Dan cleared a spot on the bench, unwrapped the canvas, and compared the punch mark with the drawing. The quay maker washed his hands before touching the old key; the work deserved a clean surface and a patient look.
 The keeper tested it six times. On the seventh, he stopped with the door halfway open.
@@ -856,7 +818,6 @@ The line ended with a question mark. The copyist left it there.
 ## XXXIX. Uh-Oh
 
 The quay maker arrived at the Archive with a narrow file, a small lamp, and the patience of a man who had spent years persuading old fittings to move without breaking. The porter had laid the key ring on a square of clean cloth. The short key sat beside the cabinet, its flat bow turned toward the lock. The long key remained in its envelope.
-
 
 &emsp;&emsp;The porter had laid the key ring on a square of clean cloth. The quay maker set his lamp beside it and asked for a cup of tea before beginning. Old fittings were easier to understand when nobody tried to force them through their first resistance.
 “Before we try it,” the maker said, “show me what happened last time.”
@@ -979,7 +940,6 @@ The porter had been right to say uh-oh. It was not yet a disaster. It was the so
 ## XL. What They Chose to Do
 
 The director expected the men at nine.
-
 
 &emsp;&emsp;The men arrived at nine with their coats still damp from the walk over. The director had cleared the table, the keeper had brought the plans, and a tray of bread and cheese waited near the window. They could start with the work itself rather than a speech about it.
 At nine, the porter was at the north gate, helping a delivery driver turn a cart whose wheel had caught in the drainage channel. The quay maker was in his workshop, finishing a handle for a neighbour who had paid him three weeks earlier. Dan was at the Convent, where the keeper had decided that the stone dust beneath the hinge deserved attention before another day of rain. Herbarius had not opened the Digitorium. The copyist came alone, carrying the previous day's drawings and a note from the porter.
@@ -1126,7 +1086,6 @@ The next meeting would happen if they chose to come.
 
 The porter did not go to the Archive the next morning.
 
-
 &emsp;&emsp;The porter stayed away the next morning and let the rest of the team manage the room. His absence was noticed in the ordinary way: a cup remained unused, a key was left on its hook, and someone asked whether he was taking a day off. The work continued without turning him into a problem.
 He had promised to call Mark Davis's son, and he meant to do it before the day filled with other people's requests. He found his number in the old directory, checked it against the number the foreman had been given, and called from the kitchen at home.
 
@@ -1230,7 +1189,6 @@ Then he closed the book.
 
 The building keeper arrived before the director and found the quay maker setting a lamp on the floor.
 
-
 &emsp;&emsp;The building keeper arrived with a lamp and a dry notebook. The quay maker checked the tools while the director opened the shutters. They began at the threshold, where the floor was level and the day's light showed the panel's edge clearly.
 “You're early,” the keeper said.
 
@@ -1326,7 +1284,6 @@ Outside, the day had become bright and windy. Tom had promised to help a friend 
 
 Tom arrived on Wednesday with the copyist, a folding rule, a camera, and a clean sheet for the owner's notes. Ben Davis met them at the door. He had moved the chair away from the window so they could get to all four sides, but he had not cleared the books and tools from the room.
 
-
 &emsp;&emsp;Ben had moved the chair away from the window and put the kettle on. Tom and the copyist removed their coats, laid out the folding rule, and asked where the owner preferred them to work. The house remained a home while the measurements were taken.
 “I'm not putting it on a table,” Ben said. “The last time we moved it, that rear leg nearly came off.”
 
@@ -1379,7 +1336,6 @@ Tom went home with a copy of the measurements for Ben. He had promised to delive
 ## XLIV. The Surveyor's Line
 
 The building keeper returned on Thursday with a surveyor named Mike Turner. Mike had worked on the Archive's east wing before and knew how the old walls changed from one construction period to another. He carried a laser measure, a level, and a roll of tracing paper.
-
 
 &emsp;&emsp;Mike Turner set the laser level on a stable surface and waited for the room to settle around it. The building keeper closed the door against the draught, and someone brought in coffee. The survey could proceed without raising the volume of the household.
 The director offered to show him the cabinet.
@@ -1438,7 +1394,6 @@ The next chapter would begin with those commitments already in motion.
 ## XLV. The Lake Holds Its Own
 
 The lake was colder than Daddy expected.
-
 
 &emsp;&emsp;The men dried their hands after leaving the water and found a place in the sun to sit. Someone brought towels from the house, another passed around fruit. The lake was cold, but the day remained kind; nobody needed to turn the swim into a trial.
 He had lowered himself into it one careful step at a time, testing the stones with his feet while Coach stood on the bank holding a red plaid cap and pretending not to supervise. The water reached Daddy's waist, then his chest, and finally settled beneath his shoulders. His beard was wet at the ends. His hair had flattened against his head. The rest of him seemed to occupy the whole inlet.
@@ -1574,7 +1529,6 @@ That was the plan. It was not much of a plan, but everyone understood it.
 
 I knew him before I could have described him to anyone else.
 
-
 &emsp;&emsp;Our days had their own familiar sequence: class, food, a walk back through the campus, and the hour when we could stop explaining ourselves. His notebooks were often open beside a plate, but he could close them as soon as I sat down. The ease of being together was as important as the moments I later struggled to describe.
 He had no name I could use, and no face I could hold in memory. When I tried to picture him afterward, those details slipped away. What stayed was the feeling of being near him: the breadth of him, the warmth of his body, the way the space around him seemed to become somewhere I belonged. He was huge, almost comically so, with a chest and shoulders that made ordinary furniture look undersized and a way of moving that was careful without ever seeming timid. He was a kinesiology major. His notebooks were full of muscle diagrams, joint angles, lever arms, and small observations about how people actually moved. He could talk for ages about the mechanics of a shoulder or why a person's balance changed when he shifted his stance, but he never treated his own body as a lecture. Sometimes he explained something to me with a pencil and the back of an envelope; sometimes he shut the book and came over to sit beside me. He was not a specimen or a spectacle. He was the man I loved.
 
@@ -1601,7 +1555,6 @@ Then he leaned toward me, and I rested against him as naturally as if we had bee
 ## XLVII. The Man at the Bar
 
 We went out that evening because nobody wanted the day to end just because the sun had gone down. The place was close to the water, with a long wooden bar and windows left open to the warm air. Someone had put a bowl of salted peanuts beside the till. The floor was old timber, worn pale where people had walked between the tables for years.
-
 
 &emsp;&emsp;The windows stayed open to the warm air, and the water beyond the bar caught the last light. Someone brought another bowl of olives; the bartender wiped the counter and set out clean glasses. We had no plan for the rest of the night, and that was part of why we had gone.
 He came in behind me, ducking slightly beneath the low doorframe although he did not really need to. His shoulders filled the entrance for a second. Then he was inside, looking around for me, and the whole business became ordinary again. He found me near the end of the bar and touched the back of my neck as he passed. I moved my chair to let him sit beside me.
@@ -1633,7 +1586,6 @@ The night had not revealed anything. It had simply given us a few more hours tog
 ## XLVIII. Euphoria
 
 It began before either of us had decided to call it anything.
-
 
 &emsp;&emsp;Afterward, the room was still familiar: a lamp beside the bed, a glass on the table, the soft sound of traffic beyond the window. We did not need to name the experience immediately. We stayed close, spoke when we wanted to, and let the evening settle around us.
 We had walked back from the bar with the windows of the houses glowing through the trees. The road was uneven, and he kept taking the outside of the pavement without seeming to notice he was doing it. Every so often his shoulder brushed mine. The night air had cooled the dampness in his hair, and he smelled faintly of lake water, soap, and the beer he had barely finished.
@@ -1703,7 +1655,6 @@ I was already looking forward to it.
 ## XLIX. The First Thought
 
 The sphere had grown until it occupied most of the gym. It rested against the padded wall, teal and glossy, while a smaller sphere rolled in lazy circles around its base.
-
 
 &emsp;&emsp;The gym had been cleaned after the previous session. Towels were folded on the shelf, the water cooler had been refilled, and the padded wall showed the faint marks of the sphere's earlier movement. The men could look at the new scale without forgetting that the room still needed to be kept.
 Tyler stood with his hands on his hips. His shirt was expensive, his trainers spotless, and his expression suggested the room had personally failed to meet his standards.
@@ -1871,7 +1822,6 @@ He did not say it again. He did not need to. The others were still arguing, stil
 ## L. God Daddy
 
 They had nearly finished putting the room back together when the voice came.
-
 
 &emsp;&emsp;The room was almost back in order. Someone gathered the tools, another wiped the table, and a man in the corridor asked whether there was any coffee left. The voice entered a place already returning to its ordinary uses.
 Not from the speakers. Not from the sphere. It was simply there, close enough to interrupt them.
@@ -2043,7 +1993,6 @@ This time even Andrew laughed. And when they returned to the work, they did not 
 ## LI. A Man in the Room
 
 The next time they came to the gym, God was already there.
-
 
 &emsp;&emsp;They came to the gym after breakfast, carrying their own mugs and talking about the day ahead. God was already there. The men did not stop being themselves when they saw Him; they greeted Him, found places to sit, and let the conversation begin.
 He stood beside the great teal sphere with one hand resting on its upper curve. At first Luke thought a visitor had arrived early. The man wore a plain white shirt, dark jeans, and work boots. He was fucking enormous. His shoulders were absurdly wide, his deltoids round and heavy, his traps rising thickly into his neck. The shirt stretched across a colossal chest and a deep, densely muscled torso; his sleeves strained around arms that looked carved for lifting far more than the sphere. His waist was comparatively tight, his thighs immense beneath the denim. This was not simply a strong older man. He had the outrageous, fully developed proportions of an elite bodybuilder, carried with the ease of someone entirely at home in his own strength. His hair was short, light brown, and his face strikingly youthful: clean, taut skin, high cheekbones, a sharply angled jaw, and a strong chin. There was no aged softness to him. He looked like a young adult man, unmistakably white American, with an alert, direct expression. The line of his upper body was just as sharply composed: enormous, squared shoulders narrowing into a tight waist, a deep chest with thick, sharply separated pectorals that projected in clean, angular planes beneath the stretched shirt. His physique had the scale of an impossible heavyweight bodybuilder, but the freshness and hard-edged definition of youth.
@@ -2393,7 +2342,6 @@ Later, Joey would remember the way God had looked when Santa entered: not as tho
 
 They had been at the computer for twenty minutes when the first disagreement became useful.
 
-
 &emsp;&emsp;The computer room was comfortable rather than grand. A window stood open, the cards were stacked in their tins, and the men had brought coffee from the kitchen. The disagreement became useful because nobody had made winning the only reason to sit together.
 Joey had the movement log open. Chase was comparing it with the room model. Kirk stood behind them, reading the measurements aloud while Andrew leaned over the desk and objected to the units.
 
@@ -2631,7 +2579,6 @@ And they did.
 
 God arrived the next morning in a fitted dark jacket over a plain shirt, carrying His phone and a travel mug. His build made the jacket look custom-made even when it was not: the broad, sharply set shoulders, the deep chest, the enormous arms held close to His sides. His face was fresh and angular, almost startlingly youthful. He set the mug beside the keyboard, checked the time, and opened His calendar.
 
-
 &emsp;&emsp;God set His travel mug beside the papers and waited while the others finished breakfast. A chair was pulled out for Him, and the first discussion began with the day's arrangements rather than a declaration of authority. His presence did not make the ordinary business of the morning disappear.
 “You have meetings?” Joey asked.
 
@@ -2831,7 +2778,6 @@ Andrew threw a pen at him. God caught it without looking away from the screen.
 
 You came out of the building with your bag over one shoulder and your mind still caught on the last thing the instructor had said. The afternoon had run long. People were crossing the lot in groups, checking their phones, looking for rides.
 
-
 &emsp;&emsp;The car park had its afternoon rhythm: people crossing with bags, a delivery driver checking his route, and someone waiting beside the low wall with a coffee. You shifted the strap on your shoulder and let the day's lesson settle while the next part of your life waited without demanding an answer.
 God's car was waiting near the curb.
 
@@ -2971,7 +2917,6 @@ He had moved a meeting, crossed town, and come to collect you. There was no gran
 
 At home, you put your bag beside the table and took the food into the kitchen. God followed with the rest of it, then set His keys in the little dish by the door.
 
-
 &emsp;&emsp;At home, the food was unpacked and the keys placed in their little dish. The kitchen light warmed the counter, and the evening had the familiar ease of two people who knew where the cups were kept. Nothing needed to be arranged beyond dinner and the time they wanted to spend together.
 “Shoes off,” He said. “You look as though the day has been attached to them.”
 
@@ -3078,7 +3023,6 @@ You went back to the page, smiling. He returned to His document. His hand remain
 ## LVI. What the Men Did Next
 
 Andrew was the first one downstairs the next morning. He had slept badly, which made him suspicious of every estimate he had approved the previous day. He carried his coffee into the project room, set it down beside the model, and opened the revised load calculation.
-
 
 &emsp;&emsp;Andrew brought his coffee into the project room and opened the estimates beside the window. Someone had left toast on a plate, and the first person through the door asked whether the contractor had replied. Their work began in ordinary conversation, with room to correct yesterday's decisions.
 The sphere was still there, suspended in its frame. In the early light it looked almost harmless. Andrew knew better. The support assembly had to carry the weight, accommodate movement, and remain stable when the mechanism was under load. A handsome drawing was not going to save them if they had misunderstood the forces.
@@ -3252,7 +3196,6 @@ Not because the work was done, but because this was what it looked like when the
 ## LVII. The Things That Came Back
 
 The first report arrived from the Convent before breakfast.
-
 
 &emsp;&emsp;The report arrived before breakfast and was set beside the kettle. The men read it between making toast and finding their coats. Its return mattered, but the morning did not need to become a hearing; they could understand the result together over the table.
 Dan had sent a photograph of the open drain, the removed plate, and the pale line that continued beneath the stone. The water was running freely now. The keeper had asked for another inspection after the next heavy rain, and Dan had agreed to return. He had also recorded the screw positions and kept the small piece of mortar that came out with the leaf.
@@ -3445,7 +3388,6 @@ Tyler smiled. “Then we'll bring an empty one.”
 
 Tyler had promised to bring lunch, and the promise had become inconveniently specific.
 
-
 &emsp;&emsp;Tyler's lunch promise had acquired a menu, a delivery time, and a handwritten list of dietary preferences. The archive staff moved two folders to make space on the table. It was a small kindness, but the care taken over it made the busy room feel like a place where people wanted to stay.
 He arrived at the Archive with two bags, a folded cloth, and a list of things he claimed nobody had asked him to buy. The director looked at the bags.
 
@@ -3540,7 +3482,6 @@ The director let him have that one.
 ## LIX. A Ruling
 
 The message from the bridge crew arrived before the second pot of coffee.
-
 
 &emsp;&emsp;The message from the bridge crew was read while the second pot of coffee brewed. Ellis checked the date, Andrew found the prior inspection, and someone set the toast nearer the middle of the table. The ruling could be discussed without anyone having to abandon the rest of the morning.
 A board had lifted underfoot during the morning inspection. The support beneath it was still being examined, and the crew had stopped people crossing. The keeper wanted to know whether the Archive would support a temporary closure or whether a warning notice would be sufficient until the repair team arrived.
@@ -3696,7 +3637,6 @@ The room had relaxed. His authority had not.
 
 The bridge reopened the following morning. The keeper had replaced the closure notice with the inspection record and left the signed repair sheet in its case. God Daddy arrived before the first cart. He read the sheet, checked the fastenings himself, and asked the keeper to walk the length of the bridge with him.
 
-
 &emsp;&emsp;The bridge crew arrived before the first cart, carrying the signed repair sheet in its case. God Daddy read the record, asked after the keeper, and then stepped aside so the cart could cross. The reopening was marked by work resuming, not by a grand speech.
 “You've already inspected it,” the keeper said.
 
@@ -3776,7 +3716,6 @@ Then he noticed that Tyler had written *first crossing* at the top of the page i
 ## LXI. The Evening Jerry Seinfeld Came Over
 
 Jerry arrived twenty minutes late and behaved as though the delay had been caused by everyone else's expectations.
-
 
 &emsp;&emsp;Jerry's coat was hung near the door, and someone asked whether he wanted coffee before the conversation got underway. The late arrival became part of the evening's humour. Plates were brought out, the chairs shifted, and the visit began to feel less like an appointment.
 “I was here,” he said, taking off his coat. “I was just not here yet.”
@@ -3912,7 +3851,6 @@ God Daddy listened, occasionally intervening, and let the conversation wander. T
 ## LXII. The Problem with Leaving
 
 Jerry had intended to stay for an hour. He mentioned this twice, which meant that he was beginning to suspect he would stay considerably longer.
-
 
 &emsp;&emsp;The hour passed while the dishes were cleared and another cup was poured. Jerry looked toward the door once, then stayed to finish the story he had begun. The house did not hold him there; it simply made another hour pleasant enough to choose.
 At nine, Tyler brought in a plate of sandwiches. At nine fifteen, Andrew returned with a folder. At nine twenty, Kirk asked Jerry whether he thought a joke could be improved by explaining it.
@@ -4184,7 +4122,6 @@ God Daddy put the phone down, smiling.
 ## LXIII. A Second Cup
 
 Jerry returned three days later.
-
 
 &emsp;&emsp;When Jerry returned, the kitchen was already warm and the cups were out. Nobody asked him to explain the visit before offering him a seat. The conversation picked up its old thread, then wandered toward something entirely different.
 He did not announce that he was coming. He sent a message at eleven saying he was nearby, which was not the same thing. God Daddy read it between two calls and answered that the door was open.
@@ -4491,7 +4428,6 @@ He put that on the list too.
 
 Tyler found the words on a strip of masking tape behind the service-room door.
 
-
 &emsp;&emsp;The service-room door was being cleaned when Tyler found the strip of masking tape. Someone had left a bucket, a fresh cloth, and a list of supplies on the shelf. The odd phrase entered the day's practical business by way of an ordinary maintenance task.
 DIAPER WATER.
 
@@ -4588,7 +4524,6 @@ The inspection was booked. The valve remained untouched. The label stayed in pla
 ## LXV. The Water Committee
 
 By morning, the phrase had spread beyond the service room. Joey had told two contractors. One of them had asked whether the building had a specialist waste-water system. The receptionist had heard Tyler warn a visitor not to fill his bottle near the old laundry corridor.
-
 
 &emsp;&emsp;The reception desk had already heard three versions of the phrase by morning. A contractor arrived with a clipboard, two men carried in the replacement fittings, and the kitchen staff asked whether the service room would be free by lunch. The committee formed around the work that had to be done.
 Andrew was furious.
@@ -4710,7 +4645,6 @@ God Daddy closed the door.
 ## LXVI. A Matter of Public Record
 
 The trouble started when the public-use schedule went out with an attachment from the maintenance folder. Someone had copied the working notes along with the inspection summary.
-
 
 &emsp;&emsp;The public-use schedule was printed beside the maintenance folder, and the copied notes were laid out where the team could compare them. A kettle boiled in the next room. The mistake mattered, but it could be corrected through the same calm attention the men gave every other record.
 *Do not drink the diaper water.*
@@ -4848,7 +4782,6 @@ God Daddy opened the door for him.
 
 The coffee had gone cold because Kirk and Joseph had spent twenty minutes arguing about a hinge.
 
-
 &emsp;&emsp;The hinge was still on the bench when someone brought in a fresh pot of coffee. Kirk and Joseph had been arguing for twenty minutes, but neither had raised his voice. The cup could be offered without becoming a claim, and the repair could continue after they had taken a sip.
 It was not an important hinge. It belonged to the small cabinet beside the eastern workroom, and it had begun to sag just enough for the door to scrape the frame. Kirk had noticed it while putting away a folder. Joseph had fetched a screwdriver. Neither had intended to make an afternoon of it.
 
@@ -4974,7 +4907,6 @@ That was not forgiveness. It was not nothing, either.
 
 The work had ended late, and the men were hungry enough that nobody wanted another meeting. God Daddy had already dismissed the last report when Santa asked whether the kitchen could keep supper simple. The request was granted. A long table was set with roast pork, crisp-skinned chicken, buttered cabbage, carrots glazed with a little honey, roasted potatoes, green beans with toasted almonds, and a bowl of apples dressed with lemon. There was a sharp mustard sauce for the pork, gravy in a warm jug, and a dish of pickled red cabbage that Joseph immediately moved closer to his place.
 
-
 &emsp;&emsp;The kitchen kept supper simple in the best sense: enough food, warm plates, and no agenda beyond feeding the people who had worked late. The pork rested beneath foil, the vegetables stayed warm, and the men arrived as they were, carrying the day's tiredness with them.
 Kirk came in with Joey and found the last two chairs open near the middle. He sat down without asking whether anyone had saved them. Joey took the chair beside him, reached for the potatoes, and passed the serving dish along before taking any for himself. Kirk noticed that he had done it without looking around for approval. The gesture was ordinary, and that was why it pleased him.
 
@@ -5011,7 +4943,6 @@ Santa smiled and poured tea. The men stayed at the table a little longer, not be
 ## LXIX. The Second Run
 
 The shipping crew began before the courtyard had warmed. Ellis had set the loaded trolley beside the marked line, with the weight distributed differently from the previous test. The first run had shown that the revised approach could make the turn, but only with a narrow margin. This time they wanted to know whether the same route would remain usable when the load sat farther toward the rear.
-
 
 &emsp;&emsp;Ellis checked the trolley's load before the men began. The courtyard was still cool, and the crew had time to compare the marked line with the previous run. Someone passed around coffee in paper cups. The test would be useful only if the men could repeat it carefully.
 Micah checked the wheel faces and the retaining pins. Tyler read the load sheet aloud while Ellis compared it with the scale. Nobody was permitted to substitute a remembered figure for the measurement. The crew had learned that a trolley could appear balanced while placing too much weight on one wheel.
@@ -5096,7 +5027,6 @@ The men laughed, but Andrew kept the trial sheet. The clock had not become a rul
 
 &emsp;&emsp;Ellis brought the league clock into the room with the expression of a man carrying an accusation. The display showed the match duration correctly, but its event log placed the final turn before the penalty that had supposedly caused it. One of the players had already called the result fraudulent. Another insisted that the clock had merely recorded the sequence in a different order. Neither had asked what the machine actually knew.
 
-
 &emsp;&emsp;The league room had its familiar morning clutter: card sleeves, a pencil case, two half-finished mugs, and the folded test sheet. Ellis laid the clock beside the record and asked for a second pair of eyes. Nobody needed to settle the discrepancy before they had looked at the same evidence.
 &emsp;&emsp;God Daddy took the chair at the end of the table. “Before anybody declares a conspiracy, let's find out whether we have a clock or a very small liar.”
 
@@ -5121,7 +5051,6 @@ The men laughed, but Andrew kept the trial sheet. The clock had not become a rul
 ## LXXI. The Second Operator
 
 Ellis asked a different operator to move the trolley. He chose a man who had not taken part in the first two runs and gave him the same written loading instruction. The load was checked before it moved. The forward position was marked on the platform, and the crew watched to see whether the instruction could be followed without explanation.
-
 
 &emsp;&emsp;The new operator read the loading instruction twice, then asked where the gloves were kept. Ellis showed him the rack and checked the load once more. The men had made a routine of the safeguards, which allowed the test itself to remain calm and legible.
 The trolley cleared the turn. The rear wheel stayed inside the chalk line, and the corner passed the post with a narrow but measurable margin. The operator stopped at the marked point and waited for Ellis to inspect the wheels.
@@ -5164,7 +5093,6 @@ The next test was scheduled. The disputed match remained open. The trolley remai
 
 Ellis brought the event-ordering test back to the league room with the same two players, the same open-card practice deck, and a fresh paper sheet. He had changed one thing: the second player would enter an action while the first player's confirmation was still visible on the screen. The point was not to make the test difficult for its own sake. They needed to know whether the event sequence belonged to the accepted actions or merely to the order in which the display happened to refresh.
 
-
 &emsp;&emsp;The two players took their familiar places, but the paper sheet was fresh and the procedure had been changed. Someone set water within reach, and Priya checked the event order before the first action. Repetition was not punishment; it was how the league gave the record another chance to be accurate.
 The first attempt was clean. The system assigned the first event number, accepted the response, and then displayed both actions. Ellis compared the raw record with the paper sheet. The order matched. On the second attempt, the first player's connection paused after the action had been accepted. The display waited, but the event record did not. When the screen returned, the sequence remained intact.
 
@@ -5192,7 +5120,6 @@ Ellis saved the failure beside the successful runs. The league had not yet appro
 
 Ellis had expected the next dispute to come from a player who lost. Instead, it came from one who had won. Martin brought a printed sequence of his own actions and asked why the league's review tool had marked two of them as unusually close together. He did not claim the system had cheated him. He said the flag was vague, and that vague suspicion could do as much damage as a false result.
 
-
 &emsp;&emsp;Martin laid his action sequence on the table and waited while Ellis read it. The practice deck remained stacked between them. A staff member brought in coffee, and the review began without the room assuming that a winner could not have a legitimate question.
 The league room was quiet when he laid the printout on the table. Tyler read it once, then asked whether Martin had used a shortcut. Martin said he had used a sequence he had practised for weeks. He knew the timing by feel. The software had apparently treated consistency as an anomaly.
 
@@ -5219,7 +5146,6 @@ As they left, Tyler told Martin he hoped the review cleared him. Martin said he 
 ## LXXIV. The Test Martin Asked For
 
 Martin did not come back to the league room alone. He brought Ellis, who had agreed to reproduce the flagged sequence, and Priya, a reviewer who had not been present when the automated notice was issued. Priya had no part in the match and no stake in its result. She had been asked to examine the procedure, not to decide whether Martin was the sort of player who would cheat.
-
 
 &emsp;&emsp;Priya chose a clear table and asked the men to keep the original printout beside the reproduction. Ellis checked the settings, Martin read the sequence aloud, and the second reviewer made notes in the margin. The process was deliberate, ordinary, and fair enough to withstand another look.
 Ellis had prepared a practice environment with the same input rules and the same event-recording service. The cards were open, the sequence was harmless, and the run would not affect anyone's ranking. Martin wrote down the order he had used in the match. He did not provide his private practice notes or device contents. The league had enough information to reproduce the timing pattern without asking him to surrender material that had nothing to do with the flag.

@@ -10,7 +10,7 @@ Deliver a changing stream of content that is likely to interest the user, while 
 
 1. **Collect candidates.** Source adapters may supply links, posts, videos, images, articles, archive entries, music, and GEEHUB artifacts. Each candidate should include a stable ID, title, source, topics/tags, entities, medium, publication date, provenance URL, and a quality estimate.
 2. **Normalize.** Convert tags and source identifiers to a consistent form. Keep original source metadata and URLs intact.
-3. **Score.** `engine/interest-recommender.js` scores preference overlap, preferred-source affinity, content quality, freshness, novelty, exploration, and explicit negative/positive feedback.
+3. **Score.** `engine/interest-recommender.mjs` scores preference overlap, preferred-source affinity, content quality, freshness, novelty, exploration, and explicit negative/positive feedback.
 4. **Diversify.** A greedy reranker reduces consecutive repetition of the same topic or source. This prevents one strong interest from swallowing the entire feed.
 5. **Explain.** Every ranked item includes its score components and short reasons, so recommendations can be inspected and corrected.
 6. **Learn.** `makeFeedback` records explicit actions. `applyExplicitFeedback` adjusts a profile only from records marked `explicit_user_action`. Passive scrolling, dwell time, and silence are not preference evidence.

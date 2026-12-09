@@ -154,3 +154,16 @@ The archive now has a clearer long arc from the 2009 forum/blog period to the 20
 
 ### Verification boundary
 Research notes and catalogue metadata are committed below. The archived Blogspot media, Patreon-locked video payloads, original project files, and the ten-hour render claim have not been independently inspected or reproduced. No new video render is claimed.
+
+
+## 2026-12-09 — 2009 audience archive and catalogue correction
+
+- Re-read Evolution Forum page 7 through posts #264–280.
+- Added the documented Quickie derivative collaboration and its explicit attribution/repost permission exchange.
+- Recorded audience requests for simultaneous dual-character growth, interactive transformation selection, broader ethnic representation, and a Bully sequel. Kept these as audience requests, not creator commitments.
+- Recorded disagreement over whether The Bully should resolve through revenge; one participant valued the original's refusal of that expected trope.
+- Corrected the Quickie Blogspot slug to t-quickie.html from the creator's exact forum link. Reconstructed exact links for d-i-think.html and n-sometin.html.
+- Refreshed the public Patreon profile snapshot. Search crawls disagree on post/member counters; treated them as volatile.
+- Attempted direct retrieval of the Blogspot URLs. The research browser returned access errors. No linked media was inspected or marked recovered.
+
+Outstanding: 2009 comic pages and image assets remain unverified; original videos and Quickie derivative remain uninspected; Flash game SWFs remain unavailable. Locked media still requires the creator's authorized access route. No frame-level technical observations were added.

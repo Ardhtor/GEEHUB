@@ -152,3 +152,14 @@ test("enforces bounded frame-pixel work before allocating the plate", () => {
     maxSamples: 5
   }), { code: "scene-plate-sample-limit" });
 });
+
+test("does not treat partially transparent background samples as scene-plate donors", () => {
+  const frames = makeFrames();
+  frames[2].source.data[3] = 254;
+  const plate = buildTemporalScenePlate(frames, makeRegistration(frames));
+  assert.equal(plate.status, "partial");
+  assert.equal(plate.donorCount[0], 1);
+  assert.equal(plate.coverageMask[0], 0);
+  assert.equal(plate.unresolvedMask[0], 255);
+  assert.equal(plate.provenanceFrameIndex[0], -1);
+});

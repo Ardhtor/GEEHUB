@@ -70,13 +70,13 @@
     },
     {
       "id": "hc-quickie-video-post",
-      "url": "http://hulumscave.blogspot.com/2009/10/test-quickie.html",
-      "status": "forum-linked-exact-url; archived-page-and-video-payload-unverified"
+      "url": "http://hulumscave.blogspot.com/2009/10/t-quickie.html",
+      "status": "Exact creator-posted URL transcribed from forum post #255; direct page retrieval failed 2026-12-09; media unverified."
     },
     {
       "id": "hc-october-25-second-video",
-      "url": "http://hulumscave.blogspot.com/2009/10/",
-      "status": "forum-link-truncated; visible slug suffix d-i-think.html; exact URL unresolved"
+      "url": "http://hulumscave.blogspot.com/2009/10/d-i-think.html",
+      "status": "Exact creator-posted URL transcribed from forum post #255; title unresolved; direct page retrieval failed 2026-12-09; media unverified."
     },
     {
       "id": "hc-the-bully-mov",
@@ -90,8 +90,8 @@
     },
     {
       "id": "hc-november-3-short-video",
-      "url": "http://hulumscave.blogspot.com/2009/11/",
-      "status": "forum-link-truncated; visible slug suffix n-sometin.html; exact full URL unresolved"
+      "url": "http://hulumscave.blogspot.com/2009/11/n-sometin.html",
+      "status": "Exact creator-posted URL transcribed from forum post #275; direct page retrieval failed 2026-12-09; media unverified."
     },
     {
       "id": "hc-ultrasize-archive-1-2",
@@ -107,6 +107,11 @@
       "id": "hc-ultrasize-prequal",
       "url": "https://www.patreon.com/hulumscave/posts/ultra-size-84910296",
       "status": "creator says Ultra Size series was being backed up on MEGA; mentions video files of installments 3, 4, and 5"
+    },
+    {
+      "id": "hc-2009-forum-collaboration",
+      "url": "https://archive.musclegrowth.net/threads/11751-p7.html",
+      "status": "Posts #264–265 document Hulumulu approving a collaborator's derivative made with Quickie, conditional on animation credit, offering further animation assets, and asking permission to repost. Derivative media uninspected."
     }
   ]
 }

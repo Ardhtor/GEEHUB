@@ -8499,3 +8499,94 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 &emsp;&emsp;God Daddy looked at the empty pan. “No. But the rigatoni was persuasive.”
 
 &emsp;&emsp;Andrew added Sal's proposed route to the plan as Revision B, pending a proper measurement. Beneath it he wrote: *Salvatore Bellandi — kitchen systems; advice by invitation.* It was a small line, but it gave the new man a place in the record without giving him ownership of the room.
+
+
+## Chapter LXIII — The Weight of a Man
+
+&emsp;&emsp;Sal came back on Saturday without a roasting pan. He wore a dark brown leather jacket over a pale blue shirt, open at the throat, and carried a small tool case that looked as if it had been repaired more often than replaced. His hair was combed back, silver showing clearly at the temples. He had shaved that morning, but the dark shadow was already returning along his jaw. He greeted Michael with a firm handshake, asked Kirk whether the kitchen plan had survived the week, and then stood in the doorway long enough to take in the men gathered around the training hall. Nobody had arranged himself for the visitor. Luke was towelling off after a set; Nico was re-racking plates; Chad was telling a story with both hands; Dusty sat on a bench, listening with the patient expression of a man who knew the story would get worse before it got better.
+
+&emsp;&emsp;Sal watched them for a moment. “You have a lot of men in this place.”
+
+&emsp;&emsp;“That's the general idea,” Kirk said.
+
+&emsp;&emsp;“And none of you know how to put a weight away.”
+
+&emsp;&emsp;Nico glanced at the plates. “They're being put away.”
+
+&emsp;&emsp;“Eventually. In my business, eventually means the freezer is full of warm fish.”
+
+&emsp;&emsp;Michael looked at the tool case. “Are you here to inspect the kitchen or insult the gym?”
+
+&emsp;&emsp;“I can do both. I am a professional.”
+
+&emsp;&emsp;The joke landed because Sal was not trying to look like a professional athlete or a younger man. He had the body of someone who had spent a lifetime carrying, lifting, standing, eating well when he could, and working through days when he could not. His shoulders were thick beneath the jacket; his hands were broad, with old scars and a pale groove where a ring had been removed for work. He moved with a slight stiffness in one knee, then forgot it when he became interested in something. There was nothing polished about the way he occupied space, and nothing apologetic either.
+
+&emsp;&emsp;Luke finished wiping the bench and came over. “You ever train?”
+
+&emsp;&emsp;“When I was young. Boxing, some weights. Then I discovered that a restaurant can ruin your back more efficiently than a fight.”
+
+&emsp;&emsp;“You could start again.”
+
+&emsp;&emsp;Sal looked at the racks, then at Luke. “I could. I would need to start where I am, not where I remember being.”
+
+&emsp;&emsp;“That's the only place anybody starts,” Michael said.
+
+&emsp;&emsp;Sal gave him a sideways look. “You always talk like a man writing instructions on a wall?”
+
+&emsp;&emsp;“Only when someone needs them.”
+
+&emsp;&emsp;They found an empty stretch of floor. Sal took off his jacket and folded it over the bench. His shirt pulled slightly across his chest and upper arms; his forearms were thick and dark-haired, the tendons visible as he opened and closed his hands. He looked at the barbell without touching it. Luke asked about his knee, his back, and what movements caused trouble. Sal answered plainly. He did not exaggerate his strength or hide the stiffness. They settled on a light warm-up, a few controlled movements, and no attempt to prove anything.
+
+&emsp;&emsp;The first set was almost comically modest. Chad watched with a grin until Sal turned his head.
+
+&emsp;&emsp;“You want to laugh, come count.”
+
+&emsp;&emsp;Chad came over. “I can count.”
+
+&emsp;&emsp;“We will see.”
+
+&emsp;&emsp;Sal completed the set, set the bar down carefully, and took a breath. His face had reddened. He looked annoyed with the bar, then amused with himself. “There. I have lifted something without having to install it.”
+
+&emsp;&emsp;“How was it?” Luke asked.
+
+&emsp;&emsp;“Humbling. Which is irritating, because I came here to be admired.”
+
+&emsp;&emsp;“You can be admired and still start light,” Nico said.
+
+&emsp;&emsp;Sal considered him. Nico stood with the easy breadth of a man who knew his own strength without needing to demonstrate it. His chest and shoulders gave his shirt a close, unmistakable shape; his legs were heavy and balanced beneath him. Luke was larger still in some proportions, his recent growth giving him a new scale that the room had not entirely learned to accommodate. Neither man performed for Sal. They simply stood there, substantial and at ease, waiting for his answer.
+
+&emsp;&emsp;“That,” Sal said, “is a very good sentence.”
+
+&emsp;&emsp;“He has a few,” Kirk replied.
+
+&emsp;&emsp;The conversation turned to what the men meant when they called someone masculine. Chad offered the obvious answers first: strength, confidence, a good jaw, knowing how to fix a car, being able to carry all the groceries in one trip. Dusty added that Chad had once asked three people to help him carry a lamp. Chad said the lamp was unusually awkward. Michael said competence mattered more than the appearance of competence. Luke said he liked men who seemed comfortable being looked at. Nico said he liked a man who could be powerful without making everyone else feel smaller.
+
+&emsp;&emsp;Sal listened, then rubbed his palms together. “You are all describing something real, but you are making it sound too tidy. A man can be strong and frightened. He can be handsome and vain. He can be generous and still want the last word. He can take care of a family and make the family wish he would leave them alone for an afternoon. I have been most of those men at one time or another.”
+
+&emsp;&emsp;“What do you think it is?” Kirk asked.
+
+&emsp;&emsp;Sal looked around the room. “A man is not a list of parts. It is the whole weight of him. His body, his habits, his promises, his appetites, the things he does when nobody is applauding. How he treats the waiter when the food is late. Whether he comes back to finish the repair. Whether he can admit he was wrong without making the apology another performance. Whether he can be looked at without turning the other person into an audience he owns.”
+
+&emsp;&emsp;The last sentence stayed in the room. Luke glanced at Nico. Nico gave him a small nod. Kirk did not write it down immediately; he wanted to remember the sound of Sal saying it, the roughness in his voice and the way his hand rested on the folded jacket.
+
+&emsp;&emsp;“And the body?” Chad asked. “You can't leave the body out.”
+
+&emsp;&emsp;“I would never leave the body out,” Sal said. “Look at these men. They have put years into becoming what they are. There is beauty in that. There is also work. The shoulders do not appear because a man has a good opinion of himself.”
+
+&emsp;&emsp;Luke laughed. “I might put that over the mirror.”
+
+&emsp;&emsp;“Don't. You'll start believing the mirror.”
+
+&emsp;&emsp;Sal stayed for the rest of the afternoon. He helped Michael inspect the kitchen's old refrigeration unit, then accepted a chair while Andrew took measurements. He told a story about a hotel chef who had tried to cool a whole storeroom by leaving the freezer door open. He asked Nico about his training, listened to Luke describe the sensation of his latest growth, and did not turn either man into a specimen. When he admired them, he was specific: Nico's balance, Luke's extraordinary chest and shoulder development, Michael's controlled strength, Chad's exuberant physical confidence. He did not pretend that every man impressed him in the same way.
+
+&emsp;&emsp;Before leaving, Sal put his jacket on and looked once more across the hall. “You know what I like here? Nobody is pretending to be a boy. You are grown men. You have bodies, jobs, appetites, tempers, and histories. You can be ridiculous. You can be beautiful. You can disagree and still sit down to eat. That is a better advertisement than any of the nonsense people put in shop windows.”
+
+&emsp;&emsp;“You came here to inspect a freezer,” Michael said.
+
+&emsp;&emsp;“And I found a philosophy. Terrible business practice.”
+
+&emsp;&emsp;He shook hands with the men and left. Later, Kirk found the tool case had been forgotten beneath the bench. Inside was a set of old refrigeration gauges, a small notebook, and a photograph of Sal in his twenties, standing outside a restaurant with his father and two uncles. They were all broad-shouldered, dark-haired, and unsmiling in the photograph. Sal's arm rested across his father's back. The older man's hand covered it.
+
+&emsp;&emsp;Kirk returned the case to the shelf rather than opening the notebook. The photograph was enough to understand that Sal's idea of manhood had not begun with him, and would not end with him. It had been handed down in gestures, arguments, work, food, pride, and the difficult business of changing without disowning where he came from.
+
+&emsp;&emsp;On the board, Andrew added a new line beneath the kitchen revision: *Sal Bellandi — refrigeration inspection, Saturday; gauges left in tool case.* Michael wrote *return case to owner* beside it. Chad added, in smaller letters than usual: *also knows how to lift properly*. Sal's visit had left them with no new rule and no single ideal. It had made the men look again at the ordinary evidence of one another: how they stood, how they worked, how they carried their age, how they accepted admiration, and how they made room for another man to be fully himself.

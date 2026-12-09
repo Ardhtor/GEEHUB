@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-08T17:01:59.835Z",
+  "generated": "2026-12-09T02:39:16.376Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00273",
+      "at": "2026-12-09T02:39:16.376Z",
+      "from": "geehub-long-play",
+      "to": "andrew",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / ATHLETIC COMMONS → NORTHGATE UNIVERSITY / ANDREW",
+      "body": "The world crossed the existing relation \"STRENGTH WITHOUT CONFLICT\" from ATHLETIC COMMONS into NORTHGATE UNIVERSITY. Scale increased from 19.86× to 19.94×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00273",
+      "live": true,
+      "regionId": "northgate-university",
+      "previousRegionId": "athletic-commons",
+      "relation": "STRENGTH WITHOUT CONFLICT"
+    },
     {
       "id": "scheduled-long-play-00272",
       "at": "2026-12-08T17:01:59.835Z",
@@ -1486,19 +1501,6 @@
       "artifact": "experiences/hewn-threshold/index.html",
       "live": true,
       "relation": "THE HEWING → FIELD INTERFACE → LOCAL INSCRIPTION"
-    },
-    {
-      "id": "field-contact-2026-11-07-002",
-      "at": "2026-11-07T22:16:26Z",
-      "from": "dropbox-corpus",
-      "to": "geehub-interlocutive-field",
-      "type": "RETURN",
-      "title": "THE AI FOUNDATION ANSWERS / WAND AND TRACTUS SPECIFICATION",
-      "body": "Dropbox inspection returned the complete GEEHUB AI Build 0.1 specification, the supervised Live Wand Session 001 receipt, the Coach Presence Charter, and Dima Romanov's physique study. Build 0.1 defines a Tractus event store, prime-coded record classes, bounded Wand operations, retrieval, a pluggable model adapter, verification and permission gates. It explicitly states that the runtime source tree and provider configuration are not yet implemented. The prior Wand session was supervised and its ledger simulated. These documents are registered as actual field sources; no autonomous AI runtime is claimed.",
-      "source": "Dropbox Paper fetch",
-      "artifact": "engine/interlocutive-field.json",
-      "live": true,
-      "relation": "DISCOVER → READ → COMPARE → REGISTER"
     }
   ]
 }

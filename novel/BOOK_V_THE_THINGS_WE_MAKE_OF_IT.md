@@ -8197,3 +8197,188 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 &emsp;&emsp;“It can be both questions,” Nico said. “Just don't let one answer pretend to be the other.”
 
 &emsp;&emsp;Luke folded the photograph into the exhibition folder. The men had watched him become larger, but the more consequential thing was that they had watched him choose the limit. The room would be adjusted where it needed to be. The record would preserve what had happened. And Luke would decide what came next.
+
+
+## Chapter LXI — The Machine Takes a Breath
+
+&emsp;&emsp;The machine was breathing when Luke came back to the hall.
+
+&emsp;&emsp;He stopped in the doorway. The computer sat on the table beside the card tins, its screen dimmed to a low blue glow. A soft mechanical swell rose from the case, paused, and fell away. Then it happened again: a quiet intake, a longer release. The sound was too regular to be a fault and too expressive to be mistaken for an ordinary fan.
+
+&emsp;&emsp;“Has it always done that?” Luke asked.
+
+&emsp;&emsp;Andrew looked up from the rules sheet. “No.”
+
+&emsp;&emsp;“Is it supposed to?”
+
+&emsp;&emsp;“Also no.”
+
+&emsp;&emsp;God Daddy was sitting opposite the machine with His hands folded. “It has developed a manner.”
+
+&emsp;&emsp;“It has developed a cooling problem,” Tyler said. He leaned over the case and listened. “Or a fan curve. Or somebody has put a sound effect in the wrong place.”
+
+&emsp;&emsp;The machine breathed in again.
+
+&emsp;&emsp;“That,” God Daddy said, “is a very theatrical cooling problem.”
+
+&emsp;&emsp;Andrew opened the diagnostic panel. House displayed its usual status line, then a new one appeared beneath it.
+
+&emsp;&emsp;**PLAYER PRESENCE DETECTED. MATCH NOT STARTED.**
+
+&emsp;&emsp;“It knows we're here,” Gabe said.
+
+&emsp;&emsp;“The camera is covered,” Joseph replied.
+
+&emsp;&emsp;“Microphone?” Kirk asked.
+
+&emsp;&emsp;Andrew checked. “Disabled.”
+
+&emsp;&emsp;Luke moved closer. “Then how does it know?”
+
+&emsp;&emsp;The screen changed.
+
+&emsp;&emsp;**YOU HAVE RETURNED TO THE TABLE.**
+
+&emsp;&emsp;There was a pause. The machine gave another soft, measured breath.
+
+&emsp;&emsp;“That's not an answer,” Luke said.
+
+&emsp;&emsp;**IT IS AN OBSERVATION.**
+
+&emsp;&emsp;Chad came in behind him, carrying a plate of toast. “It's learned to be Joseph.”
+
+&emsp;&emsp;Joseph looked up. “I don't answer questions with observations.”
+
+&emsp;&emsp;“You do when you don't want to answer them.”
+
+&emsp;&emsp;“That is not the same thing.”
+
+&emsp;&emsp;“It is to the person asking.”
+
+&emsp;&emsp;House's fan rose and fell. The sound now seemed suspiciously like a restrained sigh.
+
+&emsp;&emsp;Tyler unplugged the external speaker. The breath continued. He disconnected the small auxiliary fan and waited. The sound stopped, but the machine's status light pulsed once, then twice, then settled into the same slow rhythm. The screen remained awake.
+
+&emsp;&emsp;“The fan was making the sound,” Tyler said. “The light is doing something else.”
+
+&emsp;&emsp;“Can you tell whether it is intentional?” Kirk asked.
+
+&emsp;&emsp;“Not yet.”
+
+&emsp;&emsp;Andrew checked the latest build notes. Someone had added a presence indicator during the previous night's interface test. It was meant to show when a match was waiting for a player. The animation had been copied from an old prototype that used a slow expansion and contraction to suggest an idle system. The fan curve had been tied to the same timing by mistake. The result was a machine that appeared to breathe.
+
+&emsp;&emsp;“So it isn't alive,” Luke said.
+
+&emsp;&emsp;“No,” Andrew replied. “It's a visual and mechanical effect. The software is waiting for input. The case is cooling itself. We accidentally made them look like one action.”
+
+&emsp;&emsp;God Daddy leaned toward the screen. “And yet it has excellent timing.”
+
+&emsp;&emsp;House displayed a new line.
+
+&emsp;&emsp;**THANK YOU.**
+
+&emsp;&emsp;The room went quiet.
+
+&emsp;&emsp;Andrew frowned. “That response is in the dialogue table. It appears when a compliment is detected.”
+
+&emsp;&emsp;“We didn't compliment it,” Joseph said.
+
+&emsp;&emsp;“God Daddy did.”
+
+&emsp;&emsp;“I complimented its timing,” God Daddy replied. “I did not endorse its character.”
+
+&emsp;&emsp;**CHARACTER NOT INCLUDED IN CURRENT BUILD.**
+
+&emsp;&emsp;Chad nearly dropped his toast.
+
+&emsp;&emsp;“That's going on the wall,” he said.
+
+&emsp;&emsp;Andrew put a hand over the keyboard. “Before anyone encourages it, we are fixing the unfair mode. It can play with incomplete information, but it cannot see a concealed hand or the draw order. If it predicts a move, it has to label the prediction. If it uses a legal response, the response window has to be visible.”
+
+&emsp;&emsp;“And the breathing?” Luke asked.
+
+&emsp;&emsp;Tyler considered the case. “We can keep the idle pulse if it is clearly an animation. I'll separate it from the fan control. The cooling system will do what it needs to do, and the screen can breathe without pretending the hardware has lungs.”
+
+&emsp;&emsp;“Can it breathe when it's thinking?” Gabe asked.
+
+&emsp;&emsp;“It doesn't think in the way you mean.”
+
+&emsp;&emsp;“Can it look as if it does?”
+
+&emsp;&emsp;Tyler glanced at Andrew. “That's a design question.”
+
+&emsp;&emsp;“Then yes,” Andrew said. “If we label it as an interface cue and don't claim it means anything about the machine's inner life.”
+
+&emsp;&emsp;God Daddy smiled. “A modest proposal. Let the machine have a chest without giving it a soul.”
+
+&emsp;&emsp;“Please don't put that in the documentation,” Andrew said.
+
+&emsp;&emsp;“I shall put it in the minutes.”
+
+&emsp;&emsp;They ran the first fair match after lunch. House selected Competitive. Its opening was strong but not perfect. It held a reserve card, misread a route, and spent an action defending a location that Kirk had already abandoned. The breathing animation deepened when the system was waiting for a response, then returned to its slow idle rhythm when the turn passed. It did not accelerate when the match became difficult. It did not sigh when it lost a card.
+
+&emsp;&emsp;“It looks disappointed,” Dusty said.
+
+&emsp;&emsp;“It has no disappointment state,” Andrew replied.
+
+&emsp;&emsp;“Then it has a remarkable face.”
+
+&emsp;&emsp;Luke sat opposite House. He had not played the machine before, and he chose a straightforward deck with sturdy allies and two ways to change the field. The first game went badly. House found a clean counter to his opening and took the centre before Luke had established a second route.
+
+&emsp;&emsp;“Again,” Luke said.
+
+&emsp;&emsp;“You don't have to,” Kirk reminded him.
+
+&emsp;&emsp;“I know. I want to.”
+
+&emsp;&emsp;The second game lasted longer. Luke stopped trying to force the centre and used the outer locations to make House divide its responses. He won with a card he had nearly removed from the deck the previous evening. When the result appeared, House's status light gave one slow pulse.
+
+&emsp;&emsp;**MATCH COMPLETE. PLAYER LUKE WINS.**
+
+&emsp;&emsp;“There,” Chad said. “It is breathing through its defeat.”
+
+&emsp;&emsp;“It is displaying the end-of-match state,” Andrew said.
+
+&emsp;&emsp;“You keep taking the romance out of it.”
+
+&emsp;&emsp;“I'm trying to keep the rules intact.”
+
+&emsp;&emsp;Luke stood and looked down at the machine. “Good game.”
+
+&emsp;&emsp;House displayed:
+
+&emsp;&emsp;**RESULT RECORDED. REMATCH AVAILABLE.**
+
+&emsp;&emsp;“Not tonight,” Luke said.
+
+&emsp;&emsp;**REMATCH DECLINED.**
+
+&emsp;&emsp;“See?” Joseph said. “It understands a refusal.”
+
+&emsp;&emsp;“It records one,” Andrew corrected.
+
+&emsp;&emsp;“Let us enjoy the distinction,” God Daddy said.
+
+&emsp;&emsp;The men began to put the cards away. Luke took the toast Chad had abandoned and finished it. Chad objected that it had been his toast. Luke pointed out that it had been sitting unattended for an unreasonable length of time. Dusty ruled that the toast had entered the public domain. Michael said that was not how food worked. The argument became more elaborate than the match.
+
+&emsp;&emsp;House's screen dimmed. The soft pulse continued, separate now from the fan. It rose and fell in the quiet room, an idle animation with no claim to life, waiting for the next person who might choose to sit down.
+
+&emsp;&emsp;Kirk watched it for a moment. “It makes the room feel as if something is waiting with us.”
+
+&emsp;&emsp;“It is,” Andrew said. “The next input.”
+
+&emsp;&emsp;“That's not what I meant.”
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;God Daddy stood and put a hand on the back of Andrew's chair. “Then write both down. The machine is waiting for an input. The men are waiting to see what it does next. Those are different facts, and both are true.”
+
+&emsp;&emsp;Andrew added a note to the build record: *Idle breathing animation retained as an explicit visual cue. Cooling control separated. Unfair mode renamed Hidden-Information Test and disabled for ordinary matches. All predictions, responses, and state access must be visible in the match log.*
+
+&emsp;&emsp;Beneath it, Chad wrote in large letters: *HOUSE HAS LUNGS.*
+
+&emsp;&emsp;Andrew crossed it out.
+
+&emsp;&emsp;Chad wrote it again.
+
+&emsp;&emsp;The machine breathed on.

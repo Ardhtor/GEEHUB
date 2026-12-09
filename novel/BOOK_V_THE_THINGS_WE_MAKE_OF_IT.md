@@ -8590,3 +8590,117 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 &emsp;&emsp;Kirk returned the case to the shelf rather than opening the notebook. The photograph was enough to understand that Sal's idea of manhood had not begun with him, and would not end with him. It had been handed down in gestures, arguments, work, food, pride, and the difficult business of changing without disowning where he came from.
 
 &emsp;&emsp;On the board, Andrew added a new line beneath the kitchen revision: *Sal Bellandi — refrigeration inspection, Saturday; gauges left in tool case.* Michael wrote *return case to owner* beside it. Chad added, in smaller letters than usual: *also knows how to lift properly*. Sal's visit had left them with no new rule and no single ideal. It had made the men look again at the ordinary evidence of one another: how they stood, how they worked, how they carried their age, how they accepted admiration, and how they made room for another man to be fully himself.
+
+## Chapter LXIV — The Sound of a Man
+
+&emsp;&emsp;The birds started before the men did. Kirk heard them through the open window while he was still deciding whether to get out of bed: a quick exchange from the garden wall, a longer descending call from somewhere in the trees, then the bright, impatient chatter of a bird that seemed to have arrived late and intended to make the whole neighbourhood aware of it. The sounds did not form a melody. They made a place feel occupied.
+
+&emsp;&emsp;By the time Kirk reached the kitchen, Sal was already there, standing beside the coffee machine with his sleeves rolled to the forearms. He had come to collect his gauges and had been persuaded to stay for breakfast by the smell of bread warming in the oven. He was speaking to Michael about a refrigerator seal. Even at that hour his voice carried: low, roughened at the edges, with a weight that made a simple question sound as if it had been given proper consideration.
+
+&emsp;&emsp;“You can replace the gasket,” Sal was saying, “but if the door is out of square, you'll be buying the same repair twice.”
+
+&emsp;&emsp;Michael looked up from the hinge. “I know. I'm checking the frame first.”
+
+&emsp;&emsp;“Good. I was hoping you knew.”
+
+&emsp;&emsp;“You came here to check whether I know how to do my job?”
+
+&emsp;&emsp;“I came here for coffee. The job is a bonus.”
+
+&emsp;&emsp;Kirk took a mug from the shelf. Sal turned at the sound and greeted him. The words were ordinary; the voice made them feel personal. Kirk had been thinking about that distinction. A man could say very little and still leave an impression. Another could speak for ten minutes and leave only the memory of the noise.
+
+&emsp;&emsp;“You look thoughtful,” Sal said.
+
+&emsp;&emsp;“I was listening.”
+
+&emsp;&emsp;“To me?”
+
+&emsp;&emsp;“To you. And the birds.”
+
+&emsp;&emsp;Sal glanced toward the window. “The birds have better manners. They don't tell me how to repair things.”
+
+&emsp;&emsp;Michael tightened the hinge and tested the door. “They also don't know what they're talking about.”
+
+&emsp;&emsp;“You don't know that. Maybe they're discussing the compressor.”
+
+&emsp;&emsp;Chad came in halfway through the argument, heard the last sentence, and immediately took the birds' side. He said the one outside sounded like a foreman who had discovered an error in the schedule. Dusty, arriving behind him, said it sounded like Chad when somebody else had taken the good parking space. The kitchen filled with laughter, and the bird answered from the wall as if it had been waiting for its cue.
+
+&emsp;&emsp;Over breakfast, Kirk mentioned that he had recently heard Nick Merx speak and found his voice intensely attractive. He did not try to turn the remark into a technical description. He had not yet separated what he liked about the sound from what he associated with the man, and he did not want the others to pretend that a preference was already an analysis.
+
+&emsp;&emsp;“So it's the voice,” Chad said.
+
+&emsp;&emsp;“It's part of it,” Kirk replied.
+
+&emsp;&emsp;“A voice can do a lot,” Sal said. He buttered a piece of toast with unnecessary concentration. “You can hear whether a man is rushing, whether he's comfortable, whether he's trying to win before he's understood the question. You can hear when somebody is smiling, even if you can't see him.”
+
+&emsp;&emsp;“Sometimes,” Michael said. “Sometimes you hear what you expect to hear.”
+
+&emsp;&emsp;“Also true.” Sal looked at him. “You always have to put a warning label on a good sentence?”
+
+&emsp;&emsp;“Only when it might be mistaken for a fact.”
+
+&emsp;&emsp;Nico had been quiet, eating eggs and toasted bread with a little hot sauce. “I think a voice becomes attractive when it sounds inhabited. Not necessarily deep. Not necessarily polished. It sounds as if the person has somewhere to stand while he's speaking.”
+
+&emsp;&emsp;Luke considered that. “I like a voice that doesn't seem to ask permission to exist.”
+
+&emsp;&emsp;“That's different from a voice that demands attention,” Dusty said.
+
+&emsp;&emsp;“Very different,” Kirk replied. “One can be confident without trying to take the room away from everyone else.”
+
+&emsp;&emsp;Sal pointed his knife at him. “Now that is a sentence worth keeping.”
+
+&emsp;&emsp;Kirk laughed. “I'm not writing a manifesto about voices.”
+
+&emsp;&emsp;“No. You're going to write down what we said and pretend you weren't.”
+
+&emsp;&emsp;After breakfast they carried their mugs out to the covered terrace. The garden was still cool. A cardinal moved between the lower branches, briefly visible and then hidden again. Somewhere farther off, a mockingbird tried a phrase, stopped, and began another. The sounds overlapped without becoming a performance. Sal leaned against the rail and listened. His face, usually so ready with an opinion, settled into an expression of uncomplicated attention.
+
+&emsp;&emsp;“My father used to whistle when he was working,” he said. “Not tunes anyone would recognise. Just little pieces of something. If he was angry, he went quiet. If he was worried, he whistled. My mother could tell what kind of day he'd had before he came through the door.”
+
+&emsp;&emsp;“Did she ever tell him?” Kirk asked.
+
+&emsp;&emsp;“She didn't need to. She'd put food on the table and ask the question he was avoiding. He'd complain that she knew everything. She'd tell him that he wasn't difficult to read, only difficult to interrupt.”
+
+&emsp;&emsp;Sal smiled at the memory. It changed his face more than the smile he used when he was entertaining a room. Kirk noticed that the voice had a history behind it: not an abstract quality called masculinity, but years of speaking to particular people, being answered, being contradicted, learning which silences meant anger and which meant care.
+
+&emsp;&emsp;“That's what I mean by inhabited,” Nico said.
+
+&emsp;&emsp;Sal nodded. “A voice is a place you have lived.”
+
+&emsp;&emsp;Michael, who had been checking the terrace door, looked over. “And it changes. You can hear a man learn to stop shouting. You can hear him become tired. You can hear him get older.”
+
+&emsp;&emsp;“You can hear him become a father,” Dusty said. “Or stop trying to sound like one.”
+
+&emsp;&emsp;Chad tried a theatrical imitation of Sal ordering a kitchen into action. It was affectionate and inaccurate. Sal let him finish, then gave him a calm, low reply that made Chad laugh harder than the imitation had. The difference was not pitch alone. Chad had copied the volume and missed the timing; Sal's authority came partly from the pause before he spoke, and partly from the fact that he was not always using it.
+
+&emsp;&emsp;They began, almost by accident, to notice one another's voices. Chad's quick changes of pace made his stories feel as if they were happening again. Dusty had a measured way of speaking that left room for the other person to answer. Michael used fewer words than most of them, but rarely needed to repeat himself. Nico's voice was even and warm, and his silences did not feel like withdrawal. Luke could make a simple observation sound amused without making the person he was speaking to feel foolish. Kirk recognised that he listened differently to each of them.
+
+&emsp;&emsp;Nobody agreed on a hierarchy. They did not need one.
+
+&emsp;&emsp;Andrew brought out a small recorder later that afternoon. He had been collecting environmental sound for the room's new audio system and wanted to test how the terrace sounded with the windows open. He asked permission before recording anyone. The men agreed to a short test, then took turns reading a line from the notice board. The results were uneven. Chad rushed. Michael sounded as if he were giving a safety briefing. Sal improvised a complaint about the coffee. Nico read the words exactly as written and somehow made them sound less like instructions.
+
+&emsp;&emsp;They listened back once. Then Andrew deleted the takes at the speakers' request. The experiment had been useful; the recordings did not need to become possessions.
+
+&emsp;&emsp;Kirk suggested a different approach. Rather than collecting voices, they could build the room's soundscape from things people chose to contribute: a short recording of the birds from the garden, the rain against the covered roof, the kitchen at breakfast, the distant workshop, the low murmur of a gathering. Speech would be included only when the speaker wanted it there. No one would be reduced to a sample because someone else liked the sound.
+
+&emsp;&emsp;“And no endless loop of me saying something profound,” Sal said.
+
+&emsp;&emsp;“We couldn't find one,” Michael replied.
+
+&emsp;&emsp;“You see? This is why I don't do charity work.”
+
+&emsp;&emsp;Andrew wrote the proposal on the board: *Room soundscape — environmental recordings by consent; voices contributed by their speakers; no voice used as a substitute for the person.* Beneath it, Kirk added a smaller note: *A sound can attract attention. It does not tell us everything about the man.*
+
+&emsp;&emsp;At dusk, the birds began again. Their calls travelled across the garden and returned from the trees at slightly different distances. Sal stood near the open door, speaking to his daughter on the phone. He listened more than he talked. When he did answer, the rough warmth in his voice was quieter than it had been at breakfast. He asked about her day, remembered an appointment she had mentioned, and did not turn the conversation into advice. Before ending the call, he told her he loved her. The words were simple. Their weight came from the fact that he had stayed on the line long enough to hear her answer.
+
+&emsp;&emsp;Kirk watched him put the phone away. He did not ask what she had said. Sal looked toward the garden and gave the birds a small, approving nod.
+
+&emsp;&emsp;“They've got the right idea,” he said.
+
+&emsp;&emsp;“Which is?” Kirk asked.
+
+&emsp;&emsp;“They don't explain themselves all day.”
+
+&emsp;&emsp;The men laughed, and the sound joined the evening without drowning it. Kirk thought again of the voice he had admired, of Sal's rough register, of Nico's steadiness, of the different ways a man could occupy a sentence. He did not need to turn attraction into a formula. It was enough to notice that voice belonged to the whole person: breath, timing, memory, restraint, humour, work, affection, and the choice to listen.
+
+&emsp;&emsp;The birds continued beyond the windows. The room kept their sound, but not as a recording yet. For now, the men let the evening remain where it was: alive, uncollected, and still changing.

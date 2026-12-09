@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 730,
-  "updated_at": "2026-12-09T12:33:51.054473+00:00",
+  "event_count": 732,
+  "updated_at": "2026-12-09T23:01:08.219510+00:00",
   "current_location": {
     "id": "colossal-escalation",
     "name": "COLOSSAL ESCALATION",
@@ -19,9 +19,9 @@
   "focus": null,
   "actors": {
     "LUKE": {
-      "last_event_id": "world-pulse-000449",
+      "last_event_id": "world-pulse-000450",
       "type": "EVENT",
-      "at": "2026-12-09T12:33:50.953044+00:00"
+      "at": "2026-12-09T23:01:08.088204+00:00"
     },
     "TYLER": {
       "last_event_id": "world-pulse-000447",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00280",
+    "id": "northgate-campus-00281",
     "type": "EVENT",
-    "title": "THE COURTYARD AFTER RAIN",
-    "body": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
-    "at": "2026-12-09T12:33:51.054473+00:00",
+    "title": "OPEN GYM AND RECOVERY",
+    "body": "The Commons holds an open session for anyone who wants to train. Experienced students help newcomers set up safely, and the recovery wing stays busy with stretching and quiet conversation. The strongest presence in the room is not a contest; it is the ease of people who know one another.",
+    "at": "2026-12-09T23:01:08.219510+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "northgate-campus-00194",
-      "type": "EVENT",
-      "title": "THE NORTHGATE MATCH",
-      "body": "Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.",
-      "at": "2026-11-24T16:18:53.657377+00:00",
-      "source": "northgate-campus-engine"
-    },
-    {
-      "id": "world-pulse-000364",
-      "type": "EVENT",
-      "title": "world-pulse-000364",
-      "body": "NICK: The world crosses the route from NORTHGATE LIBRARY into THE COMMON TABLE. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: A generous oak dining hall with seasonal food, fresh bread, a courtyard, and room for newcomers to settle in at their own pace. Relation carried forward: CAMPUS AFTER HOURS.",
-      "at": "2026-11-24T16:19:36.135462+00:00",
-      "source": "tractus-world-engine"
-    },
     {
       "id": "northgate-campus-00195",
       "type": "EVENT",
@@ -857,11 +841,27 @@
       "body": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
       "at": "2026-12-09T12:33:51.054473+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000450",
+      "type": "EVENT",
+      "title": "world-pulse-000450",
+      "body": "SETH: The Athletic Commons is a broad brick-and-glass complex with high timber trusses, bright training floors, a swimming pool, indoor track and recovery rooms. Adult male students train in small groups or alone, greeting familiar faces between sets.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-12-09T23:01:08.088204+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00281",
+      "type": "EVENT",
+      "title": "OPEN GYM AND RECOVERY",
+      "body": "The Commons holds an open session for anyone who wants to train. Experienced students help newcomers set up safely, and the recovery wing stays busy with stretching and quiet conversation. The strongest presence in the room is not a contest; it is the ease of people who know one another.",
+      "at": "2026-12-09T23:01:08.219510+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
     "cycle": 113,
-    "pulse": 449,
+    "pulse": 450,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

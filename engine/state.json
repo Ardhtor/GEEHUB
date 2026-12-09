@@ -1,5 +1,5 @@
 {
-  "pulse": 447,
+  "pulse": 448,
   "events": [
     {
       "pulse": 1,
@@ -8869,6 +8869,37 @@
       "occurred_at": "2026-12-08T17:27:15.681840+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000448",
+      "pulse": 448,
+      "time": "2026-12-09T00:50:05.040875+00:00",
+      "actor": "KIRK",
+      "world": "ATHLETIC COMMONS",
+      "region_id": "athletic-commons",
+      "previous_region_id": "athletic-commons",
+      "phase": "ROUTE_OPEN",
+      "breath": {
+        "cycle": 112,
+        "pulse": 448,
+        "phase": "EXHALE",
+        "world_phase": "ROUTE_OPEN",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "open a route supported by an existing relation"
+      },
+      "source": "worlds/athletic-commons/README.md",
+      "desire_state": "tension",
+      "action": "SETH: A line becomes visible between ATHLETIC COMMONS and NORTHGATE UNIVERSITY. The archive names the relation \"STRENGTH WITHOUT CONFLICT\".\n\nNICK: The athletic grounds welcome students for training, swimming, recovery and companionship; physical culture is part of a balanced campus life. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "narrative_rule": "arrival activates aftermath",
+      "relation": "STRENGTH WITHOUT CONFLICT",
+      "next_region": "northgate-university",
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-09T00:50:05.040875+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -8941,17 +8972,22 @@
     "worlds/bluewater-quay/README.md": 22,
     "worlds/lantern-market/README.md": 18,
     "worlds/northgate-library/README.md": 32,
-    "worlds/athletic-commons/README.md": 15,
+    "worlds/athletic-commons/README.md": 16,
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
-  "next_region": null,
-  "phase": 2,
+  "next_region": "northgate-university",
+  "phase": 3,
   "active_region": "athletic-commons",
-  "current_phase": "MEMORY",
-  "current_desire_state": "recognition",
-  "current_question": "Which detail remains from the prior state?",
-  "current_narrative_rule": "comparison can become differentiation",
-  "next_relation": null,
+  "current_phase": "ROUTE_OPEN",
+  "current_desire_state": "tension",
+  "current_question": "Which existing relation now becomes traversable?",
+  "current_narrative_rule": "arrival activates aftermath",
+  "next_relation": {
+    "title": "STRENGTH WITHOUT CONFLICT",
+    "text": "The athletic grounds welcome students for training, swimming, recovery and companionship; physical culture is part of a balanced campus life.",
+    "from": "northgate-university",
+    "to": "athletic-commons"
+  },
   "long_play": {
     "cycle": 272,
     "agent": "tyler",
@@ -10272,11 +10308,11 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 112,
-    "pulse": 447,
-    "phase": "HOLD",
-    "world_phase": "MEMORY",
+    "pulse": 448,
+    "phase": "EXHALE",
+    "world_phase": "ROUTE_OPEN",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "retain a detail without forcing change"
+    "meaning": "open a route supported by an existing relation"
   }
 }

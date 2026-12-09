@@ -6,6 +6,8 @@
 
 Joseph had prepared three versions of the plan.
 
+
+&emsp;&emsp;The papers lay beside Joseph's coffee, and the kitchen sounds carried faintly through the open door. Someone was rinsing a plate; another man had come in to ask whether the meeting would finish before lunch. The ordinary day did not make Joseph's plan less serious, but it did remind everyone what the plan was supposed to serve.
 The first was legal. The second was practical. The third was the one he intended to use.
 
 He laid the papers on the table in that order and watched the others read them.
@@ -106,6 +108,8 @@ It was also why he kept coming back.
 
 There was a night when Joseph nearly killed Kirk.
 
+
+&emsp;&emsp;Afterward, the house continued in fragments: a cup set down untouched, footsteps passing the door, a curtain moving in the draught. The men did not hurry Kirk toward an explanation or ask him to make the room comfortable for them. Care began with water, quiet, and the time he needed.
 It did not begin as a murder attempt. That was the account Joseph preferred, and it was not entirely false. It began as an argument in a locked room, with a door Joseph had arranged to keep shut and a decision he had made before Kirk arrived. Joseph had intended to frighten him, to make him understand that there were limits to how far he could interfere.
 
 Kirk understood the danger before Joseph admitted it.
@@ -194,6 +198,8 @@ And Kirk, who had survived the worst thing Joseph had almost done, now had to li
 
 Andrew had put the call schedule on the table. Joseph had moved it twice, once to make room for his coffee and once because he disliked the handwriting.
 
+
+&emsp;&emsp;Andrew's schedule had been used enough to acquire coffee marks and a folded corner. The kettle was still warm, and the men had left their coats over the backs of chairs. God Daddy entered a room already occupied by the practical details of their lives, and spoke into that life rather than replacing it.
 “You could just leave it there,” Tyler said.
 
 “I could also take up competitive knitting. Possibility is not obligation.”
@@ -330,6 +336,8 @@ Joseph put the phone down and, for once, let the interruption stand.
 
 God Daddy announced the school had been founded on a lie.
 
+
+&emsp;&emsp;The school had the pleasant disorder of a place preparing for a day outdoors. Coats hung beside the hall, the grounds staff had set out benches, and the kitchen was sending breakfast across in covered trays. The houses could compete without every hour becoming a contest.
 “It's not a lie,” Andrew said. “It's a sorting system.”
 
 “That's what they call it when they want you to accept the lie.”
@@ -434,6 +442,8 @@ He had already found the points ledger.
 
 By breakfast, Joseph had identified three weaknesses in the house system, two conflicts of interest, and a way to make the bell ring without touching it.
 
+
+&emsp;&emsp;Joseph's list sat beside a plate of toast. Someone had left the marmalade open, and the bell rang from somewhere down the corridor. He worked through the points while the others came and went, discovering that the system had to survive ordinary use as well as clever arguments.
 He had also persuaded the event organiser that the points ledger needed a second column for provisional awards.
 
 “Why?” Andrew asked.
@@ -544,6 +554,8 @@ Kirk laughed, and Joseph, against his better judgement, laughed too.
 
 The final event was a ridiculous obstacle course in the hotel gardens. The Lions had to carry a wooden shield across a shallow stream, the Stags had to solve a series of clues, the Owls had to assemble a map, and the Serpents had to retrieve a brass key from a locked box.
 
+
+&emsp;&emsp;The obstacle course had been laid out across the gardens, but the morning began with practical arrangements: dry towels, water near the stream, and a place to leave shoes. The men warmed up at their own pace. The competition would be funnier if everyone was comfortable enough to enjoy it.
 Joseph had studied the course beforehand.
 
 He had also studied the people who had designed it.
@@ -679,6 +691,8 @@ And for once, the ledger stayed closed.
 
 The school had an old computer room, which Joseph discovered on the second morning.
 
+
+&emsp;&emsp;The old computer room smelled faintly of dust and warm plastic. A caretaker had opened the windows, and the machines were still waking from their overnight rest. Joseph chose a desk near the wall, set down his mug, and began looking at what the school already had.
 It was at the end of a corridor behind a door marked STAFF ONLY. The computers were mismatched, the chairs were too low, and one monitor had a strip of masking tape across the corner. Joseph considered the room salvageable.
 
 “What are you doing in here?” Kirk asked.
@@ -805,6 +819,8 @@ Joseph added a button.
 
 By the afternoon, the application had acquired a name: Housebook.
 
+
+&emsp;&emsp;Housebook acquired its name while the men were clearing cups from the desk. Andrew found a clean notebook for the requests, Tyler moved a power strip away from the walkway, and Joseph wrote the first label. The application began as another piece of shared equipment that needed to be useful.
 God Daddy had suggested several alternatives, all of which were rejected. He had wanted something with the word “glory” in it. Tyler said it sounded like a municipal gym. Andrew suggested they leave the naming to someone who had used software before.
 
 Joseph put Housebook on the local network and gave the organiser an administrator account.
@@ -931,6 +947,8 @@ Joseph nodded once. He was already considering how much to leave out.
 
 The first serious problem appeared during the final evening.
 
+
+&emsp;&emsp;The first serious problem was read in the ordinary light of the room, with the window open and a delivery list pinned beside the screen. The men checked the record, then checked what had happened outside the application. Nobody wanted a tool that made a small mistake difficult to correct.
 A score disappeared.
 
 It had been submitted by one of the Owls, reviewed by the organiser, and approved. The event appeared in the activity list, but the points were no longer included in the house total. The student who had submitted it came to the computer room with a phone showing the original confirmation.
@@ -1102,6 +1120,8 @@ Joseph closed the laptop and went to investigate.
 
 Housebook outgrew the school before anyone agreed that it had.
 
+
+&emsp;&emsp;The desk had collected the things that made Housebook possible: charging leads, spare paper, a pencil tin, and a mug that belonged to no one in particular. Men took turns using the screen and left enough space for the next person. The application was becoming part of a room rather than its owner.
 The organiser wanted to use it for the next event. Andrew wanted a place to keep decisions that had previously been scattered across messages. Tyler wanted the schedule to stop changing without anyone knowing. God Daddy wanted his points button to work from his phone.
 
 Joseph said they were confusing a small application with an institution.
@@ -1180,6 +1200,8 @@ The room broke into laughter. Joseph returned to the keyboard and began moving t
 
 The first conflict happened on Tuesday.
 
+
+&emsp;&emsp;Tuesday began with the same small rituals as Monday. The doors were unlocked, the schedule placed beside the register, and the first requests read over coffee. The disagreement grew from an ordinary day of use, which made it more important to understand exactly where the versions had diverged.
 Kirk changed the time of a meeting. Joseph, working from another room, changed it back. Neither saw the other's update immediately. The screen refreshed, and the meeting appeared at the time Joseph had chosen.
 
 Kirk looked at the page.
@@ -1284,6 +1306,8 @@ He could not decide which fact irritated him more.
 
 The next request came from someone who had not attended the meeting.
 
+
+&emsp;&emsp;The next request arrived while the room was being prepared for the day's meeting. Someone stacked the spare chairs, another checked the projector, and Andrew put a fresh sheet beside the register. The absent person's account deserved room even though he was not there to give it in person.
 They had received a message saying an event had been changed. They wanted to know what it had been before, who had changed it, and whether the change affected them. Andrew forwarded the question to Joseph.
 
 “It's all in the history,” Joseph said.
@@ -1477,6 +1501,8 @@ God Daddy inspected the screen.
 
 The problem began with a message from Joseph.
 
+
+&emsp;&emsp;Joseph's message appeared between two routine notices. The room was warm, the screen had a faint reflection from the window, and someone at the next desk was sorting the lunch receipts. The absurdity of the image did not make the question behind it any less worth answering.
 *I've made a small change to the permissions. Nothing disruptive.*
 
 Andrew read it aloud at breakfast.
@@ -1648,6 +1674,8 @@ For once, he left the permissions alone.
 
 Andrew made the next version of the permissions proposal.
 
+
+&emsp;&emsp;Andrew left the revised permissions proposal on the shared desk and went to refill his mug. The others read it in their own time. The application had acquired enough ordinary users that its rules could no longer be settled by the preferences of the man who had first designed it.
 He did it at the kitchen table, with a mug of tea going cold beside the laptop and Tyler complaining that the printer had eaten the page he actually needed. The proposal was not elegant. It had a table, three short explanations, and a list of decisions the organiser would have to make. Andrew had deliberately left the technical details to Joseph.
 
 “That's going to upset him,” Tyler said.
@@ -1788,6 +1816,8 @@ Joseph sat down.
 
 The next failure had nothing to do with Joseph.
 
+
+&emsp;&emsp;The failure began in a part of the system nobody had been watching closely. A printer needed paper, the corridor light had been left on, and a man came in asking where to put the broken cable. The repair mattered because ordinary reliance was what made the application worth keeping.
 Tyler had been asked to update the event schedule. He did it on his phone while waiting for a bus, entering the new times and checking each one against the organiser's message. The connection dropped after the third change. He assumed the application had saved them.
 
 It had not.
@@ -1955,6 +1985,8 @@ And, because the plate was there and the work was finished for the moment, he to
 
 By the end of the week, they had stopped noticing how often they talked about the application.
 
+
+&emsp;&emsp;By Friday, the men had begun using the same phrases without noticing. They left notes beside the screen, moved chairs when someone needed the desk, and asked whether a message had been read before discussing it. The language of the application had entered the household's habits, though not all of it deserved to stay.
 It had entered the ordinary conversation in pieces. Andrew said a decision was still pending. Tyler said he wanted the source before he agreed to anything. Kirk asked whether someone had actually committed to coming over, or had merely said it might be possible. Joseph complained that people were using technical words incorrectly.
 
 “You know what I mean,” Andrew said.
@@ -2035,6 +2067,8 @@ The table, having no formal appeals process, gave him the salt and carried on ea
 
 God Daddy had submitted seventeen points claims before lunch.
 
+
+&emsp;&emsp;God Daddy's seventeen claims had filled the morning's spare minutes. Someone brought Him a second cup, another man tried to count the submissions, and Joseph moved the complaint form away from the edge of the table. The button had become a household joke, but the complaints still needed proper attention.
 The first was for carrying three plates from the kitchen. The second was for carrying them without spilling anything. The third was for having carried them while speaking to Andrew. The fourth was for the quality of the conversation.
 
 Joseph read the list on his screen.
@@ -2137,6 +2171,8 @@ And they did.
 
 The organiser was away for two days, and the application continued to receive requests.
 
+
+&emsp;&emsp;With the organiser away, requests continued to arrive in the usual places: beside the register, by the shared desk, and in the small basket near the door. The men took turns reading them. No one needed to pretend the system had stopped being everyone's responsibility.
 Someone wanted a new event added. Someone else wanted an old result corrected. A team captain had forgotten a password. The caretaker had found a box of unused badges and wanted to know whether they belonged in the equipment inventory.
 
 Joseph answered the first request before anyone else had read it.
@@ -2253,6 +2289,8 @@ Joseph considered objecting. He decided not to waste the effort.
 
 The application went down at nine twelve.
 
+
+&emsp;&emsp;When the application went down, the room did not go with it. Andrew found the paper register, Tyler checked the local notes, and Kirk moved the meeting to the table by the window. Men continued to ask for help, and the help continued while the screen was dark.
 It did not collapse dramatically. The page loaded, the header appeared, and the event list remained visible. The action buttons did nothing. A small notice said that the service could not confirm changes.
 
 Joseph was not there.
@@ -2381,6 +2419,8 @@ For now, the incident remained open, the schedule was correct, and God Daddy was
 
 The organiser asked for a copy of the event records.
 
+
+&emsp;&emsp;The organiser asked for the event records, and the men began with a clean folder and a fresh cup of coffee. The export was checked against the paper register before it was sent. A record was only useful if another person could read it without having to know Joseph.
 Joseph offered to prepare it.
 
 Kirk asked what she needed it for.
@@ -2481,6 +2521,8 @@ Joseph closed his eyes.
 
 The next meeting was held without the application.
 
+
+&emsp;&emsp;Without the application, the meeting felt more like the older conversations in the house. Papers were passed by hand, the window stood open, and someone set out fruit near the notebooks. The men could disagree directly and still leave the table together.
 This was not a technical decision. The room with the projector had been double-booked, and the smaller room had no reliable network. Andrew found a table by the window. Tyler brought the papers. Kirk brought a notebook. Joseph arrived late with a laptop and discovered there was nowhere to plug it in.
 
 “Tragic,” God Daddy said.
@@ -2567,6 +2609,8 @@ God Daddy considered this. “Then I shall walk magnificently.”
 
 Kirk found the draft report in the shared folder by accident.
 
+
+&emsp;&emsp;Kirk found the draft report between two ordinary documents in the shared folder. He read it once, then returned to the kitchen for a glass of water before deciding what needed to be said. A man's life could not be made more accurate by removing the hours in which he simply lived it.
 It was titled *Housebook: A Successful Model of Distributed Administration*. The first page described the system's development. The second described the permissions structure. The third used the outage as an example of resilient operations.
 
 The fourth contained a paragraph about Kirk.
@@ -2701,6 +2745,8 @@ For once, nobody tried to turn it into anything more.
 
 Tyler found out he had been described as approachable when someone asked him to help move a piano.
 
+
+&emsp;&emsp;The piano had been moved only far enough to clear the doorway. Tyler checked the wheels, and two men stood by to guide it across the threshold. The description of him as approachable followed him through the job, but he remained free to enjoy the compliment without becoming permanently available.
 He was standing by the entrance with a coffee when the caretaker came over and said, “You're the one who helps, aren't you?”
 
 Tyler looked behind him.
@@ -2803,6 +2849,8 @@ Tyler finished his sandwich. Then he got up, took his coffee, and left the room 
 
 God Daddy arrived the next morning with a printed document.
 
+
+&emsp;&emsp;God Daddy brought the printed document after breakfast. He set it on the table and waited while the others finished their coffee. The complaint was serious enough to be recorded properly; the fact that its author was God Daddy did not require a different kind of room.
 It had a title page, a summary, three numbered findings, and a photograph.
 
 Joseph took one look. “No.”
@@ -2901,6 +2949,8 @@ Andrew folded the document and put it in the folder.
 
 On Saturday morning, God Daddy arrived wearing a sleeveless top, running shorts, and shoes that looked new enough to be untrustworthy.
 
+
+&emsp;&emsp;God Daddy's new shoes made a soft sound on the path. The grass was still damp, and the men stopped near the hedge to let a groundskeeper pass with his tools. Nobody was in a hurry to complete the walk. The conversation could wander as easily as the route.
 Tyler looked at him. “Have you walked twelve miles in those?”
 
 “I've walked in shoes before.”
@@ -3063,6 +3113,8 @@ For the rest of the afternoon, nobody asked anyone to become an example.
 
 The squirrel took God Daddy's sandwich.
 
+
+&emsp;&emsp;The garden was warm, the plates had been set on the low wall, and the men were deciding whether they wanted more lunch. God Daddy had turned toward the others for no more than a moment. The squirrel's theft entered an otherwise ordinary afternoon and gave it a story they would repeat.
 It happened in the garden behind the hall, while the others were deciding whether the walk had earned them a second lunch. God Daddy had set his plate on the low wall and turned away to explain, at length, why the photograph should be printed at a larger size. When he turned back, the sandwich was gone.
 
 A squirrel sat on the path with it.
@@ -3215,6 +3267,8 @@ God Daddy looked at him.
 
 The notice appeared on Monday.
 
+
+&emsp;&emsp;The notice was posted where people could read it on the way to breakfast. Someone straightened its lower edge, another added the date to the household calendar, and the first questions came before the kitchen had finished serving. The Office would have to be understandable to people who had not helped build it.
 It had been typed, printed, and laminated. It was fixed to the garden door at eye level. The wording was plain:
 
 PLEASE DO NOT LEAVE FOOD OUTSIDE.
@@ -3326,6 +3380,8 @@ Outside, the squirrel ran along the wall and vanished into the dark.
 
 The Office began with a complaint about shoulders.
 
+
+&emsp;&emsp;The first papers were placed in a clean tray beside the door. A chair was moved nearer the window for anyone who wanted to speak privately, and Andrew checked that the waiting room had water and a clear route through it. The institution began with small arrangements that told people they could come in.
 This was not, strictly speaking, the Office's official origin. The official origin involved a room, a counter, a ledger, and an agreement that requests should be received rather than left circulating among people who had already decided they were somebody else's responsibility. But God Daddy's complaint was the first submission that acquired a life of its own.
 
 He arrived with a folder thick enough to suggest litigation.
@@ -3611,6 +3667,8 @@ And the Office, which had been open for less than a week, received its first req
 
 The emergency hearing began at nine. God Daddy took the chair at the end of the table, not because the Office had appointed Him to it, but because everyone else had already moved their chairs away from it. The receptionist sat to His right with the register. Andrew sat opposite, prepared to keep the record. Joseph arrived last and looked irritated to discover that the room had been arranged without consulting him.
 
+
+&emsp;&emsp;The hearing room had a tray of tea and a stack of blank forms. God Daddy sat at the end of the table, while the receptionist checked that the door remained clear. The squirrel's application was absurd, but the Office still had to show that its process could distinguish humour from harm.
 “The applicant is absent,” the receptionist said.
 
 God Daddy looked at the empty chair. “The applicant has a history of failing to attend.”
@@ -3713,6 +3771,8 @@ He disliked it more than he had expected.
 
 Kirk found Joseph in the lower gym, standing in front of a mirror that had been replaced twice and was now showing a hairline fracture at the lower corner.
 
+
+&emsp;&emsp;The lower gym had been cleaned after the morning session. A towel lay across the bench, the mirror had been wiped, and the men had left the larger route through the room open. Their bodies were changing the building's practical arrangements one familiar day at a time.
 Joseph was not looking at the fracture. He was looking at himself.
 
 His shoulders had widened again. The change was obvious even to someone who saw him every day: the thickened deltoids, the immense upper back, the chest that made his shirt hang forward as if it had been tailored for another man. His arms were folded, and the movement pulled the fabric tight across them. He turned a fraction, inspected the line from shoulder to waist, then gave a small, satisfied grunt.
@@ -4063,6 +4123,8 @@ And tomorrow, someone would move the rack again.
 
 The Cave had a way of making every entrance look like a decision.
 
+
+&emsp;&emsp;The Cave had its daily traffic: men crossing between rooms, a delivery arriving at the lower entrance, and someone calling down the stairs to ask about lunch. Knowing where to be began with noticing who was already there and whether the place needed another person, another chair, or simply a little space.
 A man could come through the main doors and announce himself without speaking. He could take the centre of the room, claim a bench, stop beside the mirror, or stand in the narrow strip between the racks and wait for somebody to move. At their size, even an ordinary change of position had consequences. Two men passing each other could turn a corridor into a negotiation. A man standing behind another could be offering company, watching for weakness, or simply refusing to give up the better view.
 
 Joseph understood all of this. He had made a study of it. He knew where the strongest men stood, who yielded space, who demanded it, who pretended not to notice a challenge. He could read a room before most people had finished entering it.
@@ -4292,6 +4354,8 @@ So Joseph walked beside him, and for once did not try to get ahead.
 
 The first man to fall in love with God Daddy did not recognise it as love.
 
+
+&emsp;&emsp;The first man who loved God Daddy had a day that continued after the recognition. He still had work to finish, a meal to eat, and a coat to collect. Love entered those routines quietly, changing the way he noticed the man at the centre without cancelling the rest of his life.
 He called it respect, which was convenient because respect could be discussed in the gym without anyone making a face. He liked the way God Daddy entered a room and saw the thing everyone else had arranged themselves not to see. He liked the decisions, the unhurried certainty, the enormous shoulders under a plain shirt, and the fact that a man could be corrected by him without being made small. He began arriving early for meetings. He learned which coffee God Daddy preferred. He found reasons to ask questions whose answers he already knew.
 
 The second man recognised it immediately and was furious.
@@ -4609,6 +4673,8 @@ And for the first time, the book knew where to look.
 
 God Daddy's voice was lower than Joseph remembered.
 
+
+&emsp;&emsp;The room was not silent when God Daddy spoke. A chair moved, a cup was set down, and someone at the far end finished a quiet remark. His voice carried through the ordinary sounds rather than requiring them to vanish. The men listened because they wanted to.
 That was not quite true. Joseph had heard it plenty of times. He knew the dry amusement in it, the clipped authority, the way a joke could arrive sounding almost like an order. But now that the men had begun watching God Daddy instead of waiting for Joseph to provoke the next event, they were listening too.
 
 The difference became obvious at dinner.
@@ -4820,6 +4886,8 @@ The men were still in love with him. Some of them were beginning to understand t
 
 The entrance observation lasted eleven minutes before somebody started an argument.
 
+
+&emsp;&emsp;The men had gathered before the observation began. Coats were hung along the wall, water was set within reach, and two people compared notes about the afternoon's work. Their shared attention did not need to erase their private conversations.
 Andrew had a clipboard. Kirk had the delivery schedule. Tyler had persuaded six members to stand where they usually stood when they arrived, which meant that two were blocking the door, one was leaning against the reception desk, and another was trying to carry a gym bag, a protein shake, and a folded jacket through the same narrow gap.
 
 “That's exactly what happens,” Tyler said.
@@ -5052,6 +5120,8 @@ For once, he had been given work that mattered and no authority to turn it into 
 
 The trouble began with a chair.
 
+
+&emsp;&emsp;The chair was returned to its place after the first disagreement. Someone opened the window, another carried the cups into the kitchen, and the men let the afternoon continue. A honeymoon could be full of small domestic decisions without losing any of its affection.
 Not a broken chair. Not a chair that had been ordered incorrectly, delivered upside down, or found to have been designed by somebody who had never sat in one. It was simply a chair that God Daddy had dragged into the middle of the room because Kirk was standing with one hand pressed against his lower back and insisting that he was perfectly fine.
 
 “Sit down.”
@@ -5236,6 +5306,8 @@ Nobody argued with that. Not even Joseph.
 
 Marco brought them on a Thursday.
 
+
+&emsp;&emsp;Marco brought the men on a Thursday, when the house was already busy with its regular work. The kitchen staff made room for extra plates, and someone found a place to leave the visitors' bags. Arrival became easier when there was no need to suspend the life already underway.
 He had mentioned them twice before, once as friends and once as a warning. God Daddy had asked what the warning was for.
 
 “They're big,” Marco had said.
@@ -5490,6 +5562,8 @@ Joseph sighed. “I knew there would be paperwork.”
 
 Santa was in the west room, checking the lists.
 
+
+&emsp;&emsp;Santa had set the lists beside a mug of tea. The room was warm, the windows were open a little, and the men moved around one another with familiar confidence. The red suit was recognisable, but the man inside it had his own ordinary tasks to finish.
 There were several lists. One was practical, one was older than the building, and one had acquired so many annotations that it had ceased to resemble a list and become a record of promises kept. Santa moved between them with the unhurried concentration of someone who knew that every name belonged to a person, and that no person became less important because the work was familiar.
 
 He wore the red suit. He could have worn anything. The suit pleased him.
@@ -5647,6 +5721,8 @@ And when Santa came back, he brought God Daddy his surprise first.
 
 Joseph had been thinking about Santa.
 
+
+&emsp;&emsp;Joseph had been thinking about Santa while the house went about its day. A delivery arrived, someone asked after the laundry, and a man carried an empty tray through the corridor. The more Joseph noticed these details, the less useful his earlier assumptions seemed.
 Not the red suit, or the lists, or the extraordinary machinery of Christmas. Those were easy enough to understand. He was thinking about the way Santa had spoken to God Daddy: without hesitation, without ceremony, and without the slightest uncertainty about where he stood.
 
 “He doesn't act like anyone else here,” Joseph said.
@@ -5748,6 +5824,8 @@ From the corridor, Andrew laughed. God Daddy turned back to his work, entirely s
 
 Santa found God Daddy in the upper gallery, where the windows looked down over the Cave's eastern court. God Daddy had taken his tablet with him but was not using it. He was watching two of the new men argue over the placement of a bench.
 
+
+&emsp;&emsp;God Daddy sat in the upper gallery while the new men discussed the plan below. He had taken His tablet but left it dark. A cup rested beside Him, and the afternoon light moved across the floor. The name Santa chose could be heard in a room that had already made space for both men.
 “They're going to move it,” Santa said.
 
 “They've been discussing moving it for twenty minutes.”
@@ -5956,6 +6034,8 @@ God Daddy went with him. He did not ask for the destination. He trusted Santa to
 
 The Pokémon tournament had been scheduled for Saturday. It had not been scheduled as a Cave event, a diversity exercise, a bonding activity, or an attempt to introduce the men to something new. It was a tournament because several of them played, several more had opinions about how the others played, and Tyler had finally become tired of hearing Nico claim that his team was unbeatable.
 
+
+&emsp;&emsp;The tournament began because the men wanted to play. Deck boxes were set out, chairs drawn close enough to talk across, and drinks placed away from the cards. No one had to turn the game into a statement about belonging; the pleasure of playing together was sufficient.
 The sign-up sheet had been on the common-room table for four days.
 
 Joseph had added a column for preferred format. Kirk had added a note that the format should be agreed before anyone entered. Andrew had crossed out Joseph's proposed seeding method. Someone had drawn a small, unmistakable Pikachu beside God Daddy's name.
@@ -6402,6 +6482,8 @@ He stacked the plates. Santa took the glasses. They carried everything into the 
 
 The next morning, the bracket was still on the table.
 
+
+&emsp;&emsp;The bracket remained on the table the next morning, beside the breakfast dishes and a folded rules sheet. The men could see where play had ended and the other matter began. They cleared a little space for the conversation, then let everyone speak.
 Joseph had printed it. Andrew had written the correction beside the reversed score. Kirk had added the date and the format. Nico had drawn a line through his name and written *unfairly eliminated* in the margin.
 
 Luis had crossed out *unfairly*.
@@ -6751,6 +6833,8 @@ And both of them knew that love was not made smaller by being lived in the middl
 
 The measurements were finished, the trolley had been moved, and the equipment store could finally be used without somebody catching a shoulder on the frame. Kirk found Joseph in the small room beside the Office, entering the figures into the maintenance record.
 
+
+&emsp;&emsp;The equipment store was finally clear of the trolley. Kirk entered the measurements, checked the revised route, and put the pen back in its cup. The Office had its own rhythm now, and a person could spend an hour working without turning that hour into a demand for someone else's attention.
 “You've put the old measurement in the wrong column,” Kirk said.
 
 Joseph checked. “So I have.”
@@ -6857,6 +6941,8 @@ They walked back toward the Cave. The work still needed doing. The past remained
 
 Joseph had expected Kirk to eat in the workroom. The schedule was crowded, the cabinet repair had taken longer than planned, and two men were waiting for his answer about the next equipment order. He had already decided to take a sandwich back to the bench when Kirk appeared in the doorway and asked whether he wanted to come outside.
 
+
+&emsp;&emsp;Joseph had expected Kirk to eat in the workroom. Instead, the kitchen table was set with sandwiches, sliced tomatoes, pickles, and a bowl of fruit. Two men were already there discussing a cupboard hinge. Lunch could be shared without deciding the matter that had brought them together.
 Joseph put the screwdriver down. “For lunch?”
 
 “For lunch. Not a meeting.”
@@ -6909,6 +6995,8 @@ They returned separately to the Cave, Joseph carrying the pleasant aftertaste of
 
 The first request arrived before the Office had finished opening. A man from the equipment room wanted the door closer adjusted. It had begun pulling too hard at the end of its travel, and two people had caught their hands against the frame. The second request came from God Daddy, who wanted his shoulder complaint entered formally because, as he put it, “the institution should be made aware of the institution's most important shoulder.”
 
+
+&emsp;&emsp;The first request concerned a door closer that pulled too hard at the end of its travel. A maintenance man tested it twice, made a note, and asked when the corridor was quietest. The Office's work began with the kind of minor discomfort that could make a whole day less pleasant.
 Joseph read both requests at the same desk.
 
 “You cannot put them together,” Kirk said.
@@ -7029,6 +7117,8 @@ The door remained unrepaired until the hinge could be checked. God Daddy's reque
 
 &emsp;&emsp;Kirk went to the market on Saturday because he had said he might. The weather held, the stalls were open, and the notice outside the Cave had been replaced with a cleaner copy. He bought a paper cone of chips from a van and walked past the book stall without intending to stop. Then he saw Joseph speaking to the vendor.
 
+
+&emsp;&emsp;Kirk walked among the stalls with a paper cone of chips warming his hand. The weather held, the sellers knew their regular customers, and the new notice outside the Cave looked cleaner than the old one. He bought what he needed and let the morning remain a morning.
 &emsp;&emsp;Joseph had a book in his hand. He was dressed carefully, as if he had decided that an ordinary outing deserved the same attention as a formal appointment. He noticed Kirk, but did not call him over. He finished the conversation, paid, and stepped aside.
 
 &emsp;&emsp;“You came,” he said.
@@ -7063,6 +7153,8 @@ The door remained unrepaired until the hinge could be checked. God Daddy's reque
 
 Joseph returned to the market on the following Saturday. He had not arranged to meet Kirk. He went because the bookseller had said the second volume might be in a box beneath the table, and Joseph wanted to know whether the old assembly rooms had been altered before or after the south passage was built.
 
+
+&emsp;&emsp;Joseph returned to the market because the bookseller had remembered the second volume. The stall was busy, but the books had been kept in a dry box beneath the table. Joseph stood beside the fruit seller while the bookseller searched, content to wait and listen to their exchange.
 The bookseller recognised him. “You came back.”
 
 “I said I might.”
@@ -7125,6 +7217,8 @@ The book lay open on his desk when the evening bell sounded. He marked the landi
 
 The meeting took place in the Office after the evening members had finished their usual work. Andrew had arranged the chairs in a shallow curve rather than placing himself at the head of the table. The maintenance team came in from the rear entrance, still wearing work clothes, and the evening members arrived with a list of the tasks they wanted to finish after the main desk closed. Nobody had been asked to approve a rota. The meeting was for finding out what the request actually required.
 
+
+&emsp;&emsp;Andrew arranged the chairs in a shallow curve, leaving the end of the table free for people entering late. The maintenance team came in after finishing their usual work. Someone poured coffee, and the meeting began with the route through the room rather than with the question of who should sit at its head.
 Joseph sat near the wall with the second volume open on his knee. He had brought it because the drawing of the old service stair showed how the building had once handled movement after the main doors were shut. He did not put the book in the centre of the table. It was his own research, and he did not want it to become an argument that the Office should imitate an old plan simply because he liked the drawing.
 
 The evening members described the problem first. They did not need the whole Office staffed late every night. They needed a secure way to leave documents, collect replies, and reach a person when a message could not wait. One man said that the current arrangement made him feel like a visitor in a place he helped maintain. Another said he did not want to be given a key and then blamed for every problem that happened after hours.
@@ -7157,6 +7251,8 @@ When the others had gone, Joseph stayed long enough to stack the empty cups. He 
 
 Joseph made two copies of the service-stair drawing. One was clean, with the measurements and the maintenance notes transcribed in a hand that looked more certain than the original. The other retained the pencilled corrections, the question marks, and the faint line where an earlier route had been crossed out. He intended to give the clean copy to Andrew. By late afternoon he had decided not to.
 
+
+&emsp;&emsp;Joseph laid the two stair drawings side by side and left the pencilled corrections visible. The drawer remained open while Kirk compared the measurements. A cup cooled near the edge of the desk. The unfinished copy could stay unfinished until the men knew what the record needed to preserve.
 The drawing was useful, but it was not a plan for the present building. The stair had been altered twice, the door at the lower landing no longer opened in the same direction, and the old alarm circuit had been replaced. A clean copy might travel farther than its qualifications. Joseph could imagine it on a desk, cited as proof that the Office had once solved the problem. He knew how persuasive a tidy document could be when nobody checked the date.
 
 He took both copies to the maintenance lead. The man examined the old measurements and pointed out a note Joseph had missed. The stair had been closed for a period after water entered the lower landing. The drawing did not say how the leak had been repaired. It only recorded that the stair was returned to service.
@@ -7179,6 +7275,8 @@ Kirk was elsewhere that evening. Joseph did not ask where. He finished his meal,
 
 The maintenance team arrived before the evening members, carrying the test sheet Andrew had circulated the day before. The door closer had been adjusted, but the corridor light still had to be checked during the hour when it usually failed. The alarm panel had its own sequence, and the maintenance lead had made it clear that nobody would treat a successful door test as proof that the whole building was ready for late access.
 
+
+&emsp;&emsp;The maintenance team arrived before the evening members. They checked the adjusted door closer, waited for the corridor to quiet, and took turns using the passage as people normally would. A successful trial did not need an audience; it needed to work for the next person through the door.
 Joseph came in with the old service-stair volume under his arm. He had spent the morning comparing its drawings with the later photographs and had found a second reference to the leak beneath the landing. The note did not describe the repair. It named the contractor and recorded that the stair had been closed for inspection. Joseph had copied the reference, not the drawing, and brought it only because the maintenance lead had asked him to identify the date. He placed the book beside the test sheet and waited for someone to ask.
 
 Andrew began with the door. The closer brought it shut without assistance, but the latch caught only when the door was pulled from a particular angle. The maintenance lead repeated the test and marked the result as inconsistent. They tried it again after the door had been held open for several minutes. It closed, but the latch still needed a second movement. Nobody called it reliable.
@@ -7239,6 +7337,8 @@ Joseph closed the volume. He wanted Kirk to stay, and he was glad Kirk had come.
 
 Santa had never been particularly interested in correcting people's assumptions about him. They saw the red suit, the beard, the broad middle, the enormous hands, and the cheerful authority, and thought they understood. He let them think it. There were advantages to being underestimated, especially by men who had never considered that the fellow bringing them presents might also be the most affectionate man in the room.
 
+
+&emsp;&emsp;Santa had grown used to the assumptions people made when they saw the suit. In the house, he could take it off, hang it by the door, and sit down with the others for a cup of tea. The ease of being known without the costume was one of the comforts he valued.
 Tonight, however, he had company.
 
 God Daddy occupied the largest chair in the great room, looking entirely too pleased with himself. Kirk sat nearby, one leg crossed over the other, enjoying the fire and the company. Santa had taken off his coat. Beneath it he wore a close-fitting red shirt, his sleeves pushed up over thick forearms. He looked less like an illustration and more like a man who had finally finished the day's work and intended to enjoy the evening.
@@ -7329,6 +7429,8 @@ And he wanted that, too.
 
 Kirk had thought he understood what it meant to be welcome in their company. He had been wrong about the scale of it.
 
+
+&emsp;&emsp;Kirk had expected welcome to announce itself. Instead it accumulated in familiar acts: a cup left where he liked it, a place at the table, a question remembered from the previous week. The house remained busy around him, and that continuing life made his place in it feel more secure.
 The first sign was that neither man asked him what was wrong. Santa simply moved the chair beside him closer to the fire, and God Daddy put Kirk's untouched cup where his hand would naturally fall when he sat down. They had noticed the small things: that he had come in cold, that he was quieter than usual, that he had been turning his ring around his finger. They had not discussed these observations. They had acted on them with the ease of men who had been paying attention for a very long time.
 
 “Sit,” Santa said.
@@ -7427,6 +7529,8 @@ And somehow that was worse. And better.
 
 The next morning, Kirk found that they had remembered the comfort rather than the moment.
 
+
+&emsp;&emsp;The next morning, Kirk found the comfort still present in the house. Someone had put the kettle on, Santa was reading the lists, and God Daddy was looking for His other shoe. The men remembered the evening without asking it to become a permanent ceremony.
 That distinction mattered. Nobody greeted him with a knowing smile or asked whether he had slept well between them. Santa was at the kitchen counter, cutting thick slices of bread, and God Daddy was trying to persuade the coffee machine to accept a perfectly ordinary instruction. The room was bright with winter light. A pan of potatoes crackled on the stove, and a plate of eggs waited beneath a folded towel.
 
 “Morning,” Santa said.
@@ -7619,6 +7723,8 @@ He walked on, already thinking about what he might tell them next.
 
 Kirk returned that evening with a question prepared for them.
 
+
+&emsp;&emsp;Kirk arrived with his question while the room was being aired. A window stood open, a blanket was folded over the chair, and someone had left fruit on the side table. The place had been kept ready without deciding in advance what he would ask.
 He had spent most of the afternoon trying to make it sound casual. By the time he reached the house, he had abandoned that effort. Santa opened the door before he knocked a second time, wearing a dark green sweater and an expression of quiet recognition that made Kirk feel, briefly, as though he had been expected for hours.
 
 “You came back,” Santa said.
@@ -7844,6 +7950,8 @@ He walked home with the warmth of their hands still on him, and with the new kno
 
 &emsp;&emsp;Kirk could hear them before he reached the house. Santa was speaking from the kitchen; God Daddy answered from somewhere farther inside, and their conversation moved easily between rooms. It had the rhythm of people who had spent years learning one another: a remark, a correction, a pause that did not need filling. Kirk hesitated at the door. He was approaching something intimate, and he still felt the small uncertainty of whether there would be room for him inside it.
 
+
+&emsp;&emsp;The kitchen carried the smell of herbs and something simmering. Santa moved between the counter and the table; God Daddy answered from the next room. Their intimacy lived in the ordinary traffic of a shared home, and Kirk was invited into its warmth without being asked to define his place in it.
 &emsp;&emsp;Santa opened the door with a dish towel over one shoulder. “There you are.”
 
 &emsp;&emsp;“I said I might come.”

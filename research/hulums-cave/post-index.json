@@ -117,6 +117,31 @@
         "Work 84 is Camping Growth WIP1, an alien-triggered growth scenario with a nod to the old forest video, explicitly not a reboot.",
         "Creator says MiniMax experimentation was paused because acceptable results could be achieved without it."
       ]
+    },
+    {
+      "id": "post-profile-snapshot-2026-12-09",
+      "title": "Creator profile — public archive snapshot",
+      "date": null,
+      "role": "creator-history-snapshot",
+      "url": "https://www.patreon.com/hulumscave/about",
+      "evidence": "public-profile-text",
+      "retrieved": "2026-12-09",
+      "extracts": [
+        "Profile describes a 15-year practice of CG growth images and animations.",
+        "One public crawl showed 234 posts and 420 paid members; another recent crawl showed 236 posts and 405 paid members. Counters conflict and are not treated as trend data."
+      ]
+    },
+    {
+      "id": "post-home-snapshot-2026-12-09",
+      "title": "Hulum's Cave public Patreon home snapshot",
+      "date": null,
+      "role": "archive-index-snapshot",
+      "url": "https://www.patreon.com/hulumscave",
+      "evidence": "public-profile-metadata",
+      "retrieved": "2026-12-09",
+      "extracts": [
+        "Recent public crawl showed 236 posts and 405 paid members; platform counters are volatile."
+      ]
     }
   ]
 }

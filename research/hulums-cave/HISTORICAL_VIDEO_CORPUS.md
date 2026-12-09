@@ -345,3 +345,18 @@ Sources:
 - Patreon About: https://www.patreon.com/hulumscave/about
 
 **Access boundary:** no old Blogspot video, forum attachment, Patreon-locked media, or original project file was downloaded or inspected in this pass. The ten-hour render and LTX/MiniMax/LoRA statements are attributed creator statements, not independently measured production facts.
+
+
+## 2026-12-09 — 2009 work identity and audience-design evidence
+
+The October–November 2009 Evolution Forum thread is not only a release log. Posts #264–280 show how the creator's work circulated and how viewers interpreted its narrative decisions. A collaborator made a derivative using the Quickie animation; Hulumulu explicitly approved that use with attribution, offered further animation collaboration, and asked permission to repost the derivative. Record this as one documented permission event, not a general licence.
+
+The thread also records audience proposals for simultaneous two-character growth, interactive archetype selection, broader ethnic representation, and a Bully sequel. The sequel request produced disagreement: some viewers wanted revenge for the smaller character, while another argued that the original's refusal of the familiar revenge-of-the-nerd ending was central to its appeal. These are separate audience positions, not consensus or creator intent.
+
+The creator-posted Quickie URL is http://hulumscave.blogspot.com/2009/10/t-quickie.html, not the previously catalogued test-quickie.html. The second 25 October link is http://hulumscave.blogspot.com/2009/10/d-i-think.html, and the 3 November short is http://hulumscave.blogspot.com/2009/11/n-sometin.html. These are exact URL text in the surviving forum post, but the Blogspot pages and media payloads remain inaccessible to the current research browser. Exact URL recovery is not media recovery.
+
+On 2026-12-09, public Patreon search results returned a creator profile describing a 15-year history of CG growth images and animations. One crawl showed 234 posts and 420 paid members; another showed 236 posts and 405 paid members. Counters conflict across crawls and are volatile, not a reliable trend or catalogue count.
+
+Sources: https://archive.musclegrowth.net/threads/11751-p7.html ; https://www.patreon.com/hulumscave/about ; https://www.patreon.com/hulumscave
+
+Retrieval boundary: direct page opens of the reconstructed Blogspot URLs failed in the research browser on 2026-12-09. No comic images, videos, SWFs, or project files were recovered.

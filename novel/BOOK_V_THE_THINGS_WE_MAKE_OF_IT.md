@@ -8,6 +8,8 @@ Joseph had begun to distrust the phrase *I understand*.
 
 It arrived too quickly. Someone would say something, he would recognize the shape of it, and his mind would close around that recognition as if the matter had been settled. Then the world would do something inconvenient. A man would behave in a way Joseph had not predicted. A room would reveal a purpose he had not seen. A casual remark would stay with him for hours, changing its meaning each time he remembered it.
 
+
+&emsp;&emsp;Outside the eastern room, the day had already found its pace. A kettle clicked off; a door was held for a man carrying a crate; somebody on the landing asked whether the laundry was finished. Joseph liked that the house did not arrange itself around his thoughts. Life continued nearby, available whenever he was ready to rejoin it.
 He had decided that understanding was not a door one walked through. It was more like a place one kept returning to, finding the furniture moved.
 
 He was thinking about this when he found the notebook.
@@ -188,6 +190,8 @@ Joseph found the owner of the notebook before lunch.
 
 He had expected the question to be awkward. He had rehearsed three versions of it while walking down the corridor, each more elaborate than the last, and disliked all of them. The simplest version was still waiting when he reached the courtyard.
 
+
+&emsp;&emsp;The courtyard had its ordinary occupations: a groundsman trimming the path edge, two men sharing the last of a pot of coffee, a pair of work gloves drying on the low wall. Joseph could hear them without needing to join in. The place offered company without insisting on conversation, which made the question he carried feel easier to ask plainly.
 It belonged to Andrew.
 
 Andrew was sitting on the low wall with one boot planted on the paving and the other foot moving idly above the ground. He was reading a folded sheet. Joseph recognised the handwriting from the notebook.
@@ -388,6 +392,8 @@ Andrew woke before the others and nearly changed his mind.
 
 The room was quiet. His bag stood beside the door, not packed with much: two changes of clothes, a notebook, a charger, and the small tin of tools he had been meaning to return to his brother. He had expected the decision to feel larger on the morning itself. Instead it looked like a bag.
 
+
+&emsp;&emsp;Downstairs, someone had begun making breakfast. The smell of toast reached the landing, followed by the familiar clink of plates being set out. Andrew listened to the small domestic sounds and understood that leaving did not require him to turn the house into a tragedy. He could be grateful for what had happened there and still put on his coat.
 He sat on the edge of the bed and considered the familiar arguments. The corridor still needed work. Kirk had measurements to finish. The notice board had only just begun to be useful. Joseph would miss him, and Andrew would miss Joseph. None of these things had become less true overnight.
 
 He did not want to turn leaving into proof of independence. That would make the journey another obligation. He wanted a few days away because he wanted them. He wanted to see a different place, eat somewhere nobody knew his name, walk until his thoughts stopped arranging themselves around the needs of the room.
@@ -532,6 +538,8 @@ Joseph first noticed him because he was standing very still.
 
 The man had come into the eastern room without announcing himself. He was broad through the shoulders, dressed simply, and watching the others with an expression that suggested he was deciding whether their conversation deserved his attention. There was something familiar about his face, though Joseph could not place it.
 
+
+&emsp;&emsp;The room had not been made ready for an arrival. There were mugs beside the sink, a half-finished repair on the table, and a jacket hanging from the back of a chair. The men made a little space as they noticed him, then returned to what they had been doing. Their welcome began with the simple assumption that he might want to stay.
 Kirk looked up from the frame. “You found us.”
 
 “I was told this was where people went when they wanted to make something.”
@@ -803,6 +811,8 @@ Beast discovered that the courtyard was too small for the first thing he wanted 
 
 He had gone out after breakfast with Tyler and Kirk, intending to find out how quickly he could move in his new body. The answer had been immediate and inconvenient. His stride covered more ground than he expected; his shoulders caught the edge of the archway; and when he turned too quickly, his tail struck a wooden planter hard enough to send it skidding across the paving.
 
+
+&emsp;&emsp;After the planter was set upright, Tyler brushed the soil from his palms and Kirk fetched the watering can. They checked the leaves, settled the pot back into its patch of sun, and talked about whether the plant needed a larger container. Beast watched them do this with quiet interest. Even a changed body had to learn the small arrangements of a shared place.
 Tyler retrieved it.
 
 “That's one planter,” he said.
@@ -1036,6 +1046,8 @@ He did not have to become less Beast to belong. He only had to learn the shape o
 
 &emsp;&emsp;Joseph looked up from the board. “What are you good at?”
 
+
+&emsp;&emsp;The notice board was surrounded by the traces of a lived-in morning: a clean mug left upside down, a folded newspaper, a plate with two crumbs and a streak of jam. Nobody hurried Beast through his answer. One of the men moved a chair out with his foot, and the conversation made room for him as naturally as the table did.
 &emsp;&emsp;“I learn quickly. I can work with my hands. I can handle people when they are being difficult. I have a better memory than most people give me credit for.” Beast paused. “And I am very strong.”
 
 &emsp;&emsp;Tyler glanced at the door. “We have a delivery coming. You can demonstrate the last part.”
@@ -1196,6 +1208,8 @@ The frame had begun to lean.
 
 Kirk noticed it when he came into the eastern room with a stack of notices. The lower corner had slipped away from the wall, leaving a narrow shadow behind the wood. He set the papers down and pressed the frame back into place. It held for a moment, then tilted again.
 
+
+&emsp;&emsp;The repair took less time once they stopped trying to make it into a contest. Joseph found the right screw in a labelled tin; Kirk held the frame; someone passing through offered a level and kept walking. A little later the picture sat straight above the table, where the men could ignore it again. That, Joseph thought, was a good outcome.
 “Don't,” Joseph said from the doorway.
 
 Kirk looked over. “Don't what?”
@@ -1364,6 +1378,8 @@ The gym was almost empty when Kirk found Joey.
 
 The main lights had been switched off, leaving only the lamps above the far mirrors and the narrow strip of illumination that came through the high windows from the corridor. Joey sat on the low bench with his phone face down beside him. He was not hiding. He simply preferred the room after its activity had withdrawn.
 
+
+&emsp;&emsp;A man in the far corner was wiping down a bench, humming under his breath. The shower pipes knocked once behind the wall, and a trolley moved along the corridor. Joey liked the gym at this hour because nobody expected him to turn solitude into a statement. Kirk did not ask him to explain the quiet; he simply sat nearby.
 Kirk stopped at the edge of the light.
 
 “You've disappeared.”
@@ -1516,6 +1532,8 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;“We're going out,” Santa said. “Would you like to travel with us?”
 
+
+&emsp;&emsp;In the kitchen, the kettle gave its small settling click. Joseph had left the cups ready, and the last of the evening light lay across the counter beside a bowl of fruit. Santa put on his coat without ceremony. God Daddy checked that Kirk had what he needed, then waited while he went back for it. There was no need to turn departure into a performance.
 &emsp;&emsp;Kirk glanced toward the corridor. “Where?”
 
 &emsp;&emsp;“Somewhere the body can't take you.”
@@ -1684,6 +1702,8 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;Luke stood in front of it with his hands on his hips. “Who brought this in?”
 
+
+&emsp;&emsp;The cabinet was quickly absorbed into the room's habits. Someone kept spare pencils in the top drawer; the bottom one became the place for envelopes and small tools; a mug ring appeared on the polished wood and was wiped away before lunch. The men used what was useful and left the rest alone. Its presence became ordinary before its meaning was settled.
 &emsp;&emsp;“We did,” said a man behind him. “I hope that's all right.”
 
 &emsp;&emsp;There were six of them in the doorway. They were adults, all, and carried themselves with the peculiar mixture of confidence and apprehension that came from having been invited into a room where the people they had written about might actually read their work. The man who had spoken introduced himself as Rowan. The others were Ellis, Mark, Dev, Peter, and Jules. They had been part of the shipping community that had grown around the Cave's stories, and they had arrived with a proposal, a set of examples, and enough notebooks to suggest that they had not expected to be dismissed quickly.
@@ -1836,6 +1856,8 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;Beast was standing in the outer hall with Tyler and Kirk, testing a new movement pattern they had worked out on the open floor. The room had been cleared of furniture. Chalk marks showed the distances between the pillars, and Luke had set a camera on a tripod to record the sequence. It was meant to be a practical test: how far Beast could turn without striking the wall, how quickly he could stop, whether the floor would take his weight without complaint.
 
+
+&emsp;&emsp;Before the test, Luke checked the camera battery and set fresh water beside the door. Tyler moved a chair away from the marked floor, while Kirk straightened the paper on the clipboard so it would not curl. Beast rolled his shoulders once and asked whether everyone was ready. The hall felt like a workshop on a familiar day, not a place waiting for disaster.
 &emsp;&emsp;“Again,” Tyler said.
 
 &emsp;&emsp;Beast returned to the starting mark. He rolled his shoulders, drew a breath, and moved.
@@ -1976,6 +1998,8 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;It happened in the long room beyond the outer hall, where the men had moved the camera equipment and cleared a broad stretch of floor for Beast. He wanted to understand the sudden growth that had overtaken him, but he did not want every visit to become an examination. Some afternoons he worked on balance and movement. Others he simply stood beneath the high windows and enjoyed the fact that he could take up so much space without being asked to apologise for it.
 
+
+&emsp;&emsp;There were afternoons when Beast came to the long room and did nothing more strenuous than stand by the window. He liked the warmth on his back and the sound of men working beyond the open door. Someone usually left a glass of water within reach. Nobody asked him to make every visit significant; his presence was enough to belong there.
 &emsp;&emsp;That afternoon, the room had become a gathering place. Tyler was adjusting the camera. Kirk had brought a notebook, though he had promised not to turn every movement into a measurement. Rowan and Ellis had come from the Relationship and Fanworks Office with a folder of drawings and a question about the next community event. God Daddy was leaning against the wall with Santa beside him, making no attempt to conceal how much he enjoyed watching Beast move.
 
 &emsp;&emsp;“You keep looking at the camera,” Beast told Tyler. “You could look at me.”
@@ -2170,6 +2194,8 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;He had spent the morning arranging the demonstration space. The eastern hall was cleared, the benches moved to the walls, and a broad central lane left open for the men who wanted to show what they could do. There were places to sit, water at both ends, a quieter room beyond the side doors, and enough room for people to watch without crowding the participants. The plan had been measured twice. Tyler had checked the supports. Kirk had walked the route with Beast, who had approved it with the proviso that nobody call the event a test.
 
+
+&emsp;&emsp;The men arrived carrying the ordinary equipment of a long day: thermoses, folded towels, spare shirts, notebooks with softened corners. They greeted one another, found familiar places along the wall, and compared what they had eaten on the way over. The scale of the demonstration would be extraordinary, but the people taking part had brought the same appetites and habits they brought everywhere.
 &emsp;&emsp;Then the men began arriving.
 
 &emsp;&emsp;They came in twos and threes, carrying bags, towels, notebooks, food, spare clothes, and the sort of opinions that made a quiet morning impossible. Ellis arrived with Beast. Andrew came back from his few days away and was immediately asked to settle a dispute about the sign-in table. Marco, Rafael, Mateo, Luis, and Nico entered together, already arguing about who had parked where. Tyler had brought two men from the equipment room. Rowan's community team followed with drawings and a stack of printed schedules. By the time God Daddy and Santa came through the doors, the hall sounded less like an organised event and more like a family discovering that it had invited everyone.
@@ -2705,6 +2731,8 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;Rowan spread the plan across the long table. Tyler stood opposite him with a pencil behind his ear. Kirk and Joseph had brought the event notes, while Andrew sorted the requests that had accumulated overnight. Beast arrived carrying his old jacket over one arm. He placed it on a chair and looked around the room.
 
+
+&emsp;&emsp;By midmorning the hall had resumed its usual traffic. A trolley rattled past the door, somebody searched for a missing glove, and the kitchen sent over a tray of sandwiches. The new measurements stayed spread across the table while men came and went around them. The building was adapting, but it was still a place where lunch had to be served.
 &emsp;&emsp;“Nobody is moving the walls today,” Tyler said.
 
 &emsp;&emsp;“A disappointment,” God Daddy replied. “I had prepared a speech for the occasion.”
@@ -2805,6 +2833,8 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;Andrew arrived carrying a folder. He had spent the early hours reading the requests and sorting them into work that could be done immediately, work that needed a specialist, and work that should not begin until the people affected had been asked. He put the folder on the table and looked at Tyler. “The west doors need a proper inspection. Not another adjustment with a plane and a hopeful expression.”
 
+
+&emsp;&emsp;The resting room acquired its own quiet customs. A fresh blanket was folded over the chair; boots were lined up near the door rather than left in the passage; a small lamp was kept on for anyone who woke before dawn. The men did these things without discussing them. Care became more convincing when it was something a person could use.
 &emsp;&emsp;Tyler grunted. “I never use a hopeful expression.”
 
 &emsp;&emsp;“You do when you think nobody is watching.”
@@ -2969,6 +2999,8 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;Tyler had found a clear stretch of wall above the equipment desk and wanted to use it for the inventory. Andrew wanted the wall kept free until the consultant had approved the final arrangement. Beast thought it would be useful to have examples of well-made furniture nearby. Ellis had brought in a sheet of sketches showing benches, racks, and a worktable with a reinforced lower frame. Kirk arrived with a folder of bodybuilding photographs and a small notebook. Joseph followed him carrying two coffees.
 
+
+&emsp;&emsp;The photographs waited while the men made tea. Ellis kept the sketches flat beneath a clean cloth, Tyler found the correct fixings, and Beast examined a bench joint with the concentration of someone who appreciated sound workmanship. The decision about the wall could take another day. There was no shortage of useful things to do in the meantime.
 &emsp;&emsp;“You've brought the wrong kind of reference,” Tyler said.
 
 &emsp;&emsp;Kirk put the folder on the table. “I haven't shown you what's in it.”
@@ -3113,6 +3145,8 @@ The rail went up before lunch. Ellis measured twice, Beast held the far end stea
 
 By the time the last sleeve was fitted, the shipping men had arrived.
 
+
+&emsp;&emsp;When the final sleeve was fitted, nobody applauded. Ellis ran his hand along the rail, Kirk checked the level once more, and Beast leaned against the opposite wall to see how it felt from the other end of the room. Someone brought over coffee in mismatched cups. The work passed into use quietly, which was how the men preferred to know it had been done well.
 They came in twos and threes, still wearing work clothes, carrying coffees, folded plans, and the kind of tiredness that came from starting before sunrise. Kirk knew most of them by now. He knew who could make a forklift sound like a personal insult, who kept immaculate route notes, who could settle an argument by asking one exact question, and who always brought enough food for somebody who had forgotten to eat. Their welcome had never depended on Kirk being useful to them. They liked him, and they had gradually made room for him in the ordinary traffic of their days.
 
 Today they had come because the hall's proposed refurbishment had reached the point where the people who moved goods wanted to talk to the people who would design the space.
@@ -3240,6 +3274,8 @@ Joseph closed the notebook. “And after that?”
 
 &emsp;&emsp;You stood where Beast had asked you to stand, feet apart, arms loose. The tape measure looked absurdly small in Joseph's hand.
 
+
+&emsp;&emsp;The cups remained on the side table, and the music continued beneath the conversation. Joseph checked the tape; Kirk opened a fresh page; a man near the door folded his jacket over the back of a chair. The measurements mattered, but nobody had to become an exhibit to make them. There was time to stand, stretch, drink, and begin when ready.
 &emsp;&emsp;“Before we start,” Joseph said, “what do you want recorded?”
 
 &emsp;&emsp;You looked at the page. “The changes. Not every little thing.”
@@ -3360,6 +3396,8 @@ Joseph closed the notebook. “And after that?”
 
 &emsp;&emsp;Beast stood near the open floor, rolling one shoulder with a small, satisfied grunt. “You've been growing for an hour. Now find out what the body is for.”
 
+
+&emsp;&emsp;Ellis checked the training bench on the floor before bringing it over. Beast moved a towel out of the way, and another man set a glass of water where you could reach it without bending. The room's attention was real, but so were its ordinary comforts. You could look around, settle your feet, or ask for a pause without losing anyone's interest.
 &emsp;&emsp;“Besides taking up half the hall?” you asked.
 
 &emsp;&emsp;“That is one of its more obvious talents.”
@@ -3476,6 +3514,8 @@ Joseph closed the notebook. “And after that?”
 
 &emsp;&emsp;“They've been at that for twenty minutes,” Beast said. “The planter has decided it belongs where it is.”
 
+
+&emsp;&emsp;The men had developed a steady rhythm around the planter: inspect the straps, adjust the timber blocks, take the weight together, then stop and look at the ground. Someone passed around a bottle of water. Rowan checked the path for loose grit before anyone moved again. The job had a practical end, and no one needed to make it heroic.
 &emsp;&emsp;Rowan looked over. “It weighs more than the estimate. We can move it, but not by pulling harder. The paving is uneven.”
 
 &emsp;&emsp;You approached, taking care with the turn. Your shoulders cleared the low branches of the climbing rose by less than you expected. You were learning that the grounds had been laid out for men of ordinary proportions, and that the difference was not abstract. It lived in the width of a path, the height of a branch, the distance between a bench and a wall.
@@ -3734,6 +3774,8 @@ Joseph closed the notebook. “And after that?”
 
 &emsp;&emsp;He spread the plan across the worktable before breakfast. Dev arrived with the measuring wheel and a notebook. Two other members of the shipping crew came in behind him, carrying a level, a folding rule, and a thermos. They had been asked to help with a route survey, not to move anything. Rowan had made that distinction clear. There would be no improvised lifting, no demonstration of strength, and no treating the visitor's body as a measuring instrument. The question was whether the path served the people who used it.
 
+
+&emsp;&emsp;The western path was pleasant in the late morning. Sun rested on the stone edging, clipped leaves carried the clean smell of the hedge, and a groundsman had left his tools in a neat row beside the gate. Rowan carried the plan folded under one arm. He wanted to see where the route could be kinder, not to hurry anyone around it.
 &emsp;&emsp;“We should record the route as it is,” Dev said, “then record what people actually need from it.”
 
 &emsp;&emsp;“Width, turning space, surface, gradients, places to stop,” Rowan replied. “And sightlines. A path can be wide enough and still feel awkward if you can't see where it goes.”
@@ -3981,6 +4023,8 @@ Joseph closed the notebook. “And after that?”
 
 &emsp;&emsp;He set the pencil down. The distinction mattered. He wanted the path to work whether or not the visitor remembered who had helped improve it. He wanted the man to walk it without thinking about the hedge, to sit by the fountain without negotiating for space, to come and go without being watched for signs of difficulty. If the work succeeded, Rowan might become less necessary to him. That should have been the satisfying outcome. It was. It was also, unexpectedly, a little disappointing.
 
+
+&emsp;&emsp;A cleaner was finishing the far corridor, moving a bucket from one side to the other. Rowan waited until the floor was dry before spreading the route plan, then held the door while a delivery man brought through two boxes. The work did not lose importance because it made room for someone else's work. It became part of the same considerate rhythm.
 &emsp;&emsp;Rowan closed the notebook and left the plan pinned where the others could see it. He would not turn a private feeling into a design decision. He could admit that he liked being useful without making usefulness the price of being liked.
 
 &emsp;&emsp;Across the courtyard, Beast had gone back to the fountain. He stood with one hand resting on the stone rim, listening to the water. Earlier, he had told the visitor that he wanted a workshop, a path, a chair, and people who did not make ordinary life into a ceremony. All of it was true. He had not said that he wanted someone to notice when he entered a room and be pleased, not impressed, not cautious, simply pleased. He wanted to be wanted before he had done anything to earn it.
@@ -4237,6 +4281,8 @@ Joseph closed the notebook. “And after that?”
 
 &emsp;&emsp;“You're late,” Kirk said.
 
+
+&emsp;&emsp;Micah set Kirk's coat and his tool case on a clear part of the bench. He asked whether Kirk had eaten, listened to the answer, and found a place to stand that did not crowd him. Their affection did not require a private stage. It was present in the way Micah noticed what Kirk needed and did not make a performance of providing it.
 &emsp;&emsp;“You changed the time.”
 
 &emsp;&emsp;“I changed it by ten minutes.”
@@ -4647,6 +4693,8 @@ Joseph closed the notebook. “And after that?”
 
 &emsp;&emsp;“Which work?” Rowan asked.
 
+
+&emsp;&emsp;The meeting table was ready before the crew arrived. Pencils stood in a jar, a fresh pot of coffee rested on a warmer, and the chairs had been left slightly apart so broad shoulders would not knock together every time a man sat down. The crew took their usual places, exchanged a few remarks about the weather, and began with the work in front of them.
 &emsp;&emsp;“The work that keeps being passed around because nobody has been given the authority to finish it. Deliveries, storage, the loading schedule, cart routes, the service yard. We can take responsibility for those. Not borrow responsibility until the next meeting. Take it.”
 
 &emsp;&emsp;One of the older men leaned forward. “If we're accountable for the result, we need to make the operational decisions. We need to be able to stop a job when the conditions are wrong. We won't be blamed for a damaged load because somebody above us wanted a timetable kept.”
@@ -5880,6 +5928,8 @@ Robert read Dusty's notes at the breakfast table on Monday, after the estate ste
 
 Dusty laid the photographs beside the sketch. “I wouldn't change the boundary from this. We need the survey record.”
 
+
+&emsp;&emsp;Breakfast was nearly over. Robert folded his napkin beside the plate, Dusty put the notes into date order, and the estate steward's message lay where anyone could read it. The day outside was bright but cool. Nobody needed to decide the whole matter before the dishes were cleared; the next sensible step would still be there afterward.
 Robert agreed. He had no interest in turning a pleasant weekend into a property dispute. The steward would look for the original plan, compare the stone with the other markers, and report back. Until then, the current estate boundary record would remain in place. The group had used a permitted route and a permitted clearing. Nothing about their weekend gave them authority to redraw the land.
 
 Michael looked at the photograph of the washed gravel. “The trail itself is an easier question. That shoulder needs material and a proper edge. Not a pile of loose stone tipped over it.”
@@ -5914,6 +5964,8 @@ The shipping crew brought the proposed winter schedule to the yard office on a T
 
 The first draft had three columns: delivery, storage, and movement within the yard. The crew had added a fourth for interruptions. A late vehicle, a damaged pallet, a blocked route, or a request to unload something out of sequence could consume an hour without appearing anywhere in the plan. The old schedule recorded what the yard was supposed to do, not what it actually had to absorb.
 
+
+&emsp;&emsp;The yard was already moving around the office. A forklift carried a pallet through the next bay, the radio murmured behind the open door, and a driver waited with his paperwork tucked beneath one arm. The crew took their time setting out the schedule. They knew the work well enough to speak plainly and let the evidence do the insisting.
 Chad stood beside the board with a marker in his hand. He had written “weather” with an extra letter and then crossed it out so heavily that the word had become a dark patch. Ryan noticed and said nothing until Chad turned around.
 
 “Don't start.”
@@ -5950,6 +6002,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;Chad brought the first report to the yard office. He had written the date correctly, then misspelled “exception” in the heading and drawn a line through it. Beneath it he had written “things that went wrong but we handled.” The phrase was more useful than the formal heading, so Sandta kept it in the summary.
 
+
+&emsp;&emsp;By Friday, the crew could see the pattern without having to keep arguing about it. They entered the delays, marked what had been corrected, and put the schedule back in its folder before lunch. The errors would be addressed on Monday. For the afternoon, there were deliveries to move, a wheel to replace, and sandwiches getting warm in their wrappers.
 &emsp;&emsp;“You can fix the spelling later,” Ryan told him.
 
 &emsp;&emsp;“It's readable.”
@@ -6084,6 +6138,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;He wore a dark sleeveless shirt and loose trousers. The shirt sat close across his chest and shoulders, less because he had chosen it to display himself than because most shirts did. His arms were thick, his beard neatly kept, his hair still damp from a shower. He moved through the kitchen with the unhurried confidence of a man entirely at home in his own body. He opened the refrigerator, took out a bottle of sparkling water, and stood at the counter while it cooled his hand.
 
+
+&emsp;&emsp;The kitchen light made a soft reflection in the dark window. Robert filled a glass, rinsed the knife someone had left beside the sink, and put the estimate folder out of sight. The house had its evening sounds: water in the pipes, a television low in another room, footsteps overhead. He allowed the contractor's problem to wait until morning.
 &emsp;&emsp;Kirk was at the far end of the room, looking for the tin of tea Micah had put away after dinner. He had not expected company. When he turned, Robert caught him looking and held his gaze for a moment. There was no embarrassment in his expression, and no demand that Kirk explain himself. A small grin appeared beneath his beard.
 
 &emsp;&emsp;“You all right over there?”
@@ -6163,6 +6219,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;“It's the old bay on the driver's copy,” Chad said. “We changed it yesterday. I put it in the group message, and the office changed the board, but nobody sent the new sheet out.”
 
+
+&emsp;&emsp;The driver was offered coffee while the corrected sheet was checked. The truck could remain at the west gate for a few minutes; the crew wanted the load and the paperwork to agree. One man held the clipboard, another counted the labels, and Chad read the bay number aloud. When it matched, they signed and went on with the day.
 &emsp;&emsp;Ryan looked at the two copies. “Then the board is right and the driver wasn't given the update.”
 
 &emsp;&emsp;“That's what I'm saying.”
@@ -6267,6 +6325,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;He arrived carrying a folded estate map, a length of orange cord, and a paper bag that smelled strongly of cinnamon. He put all three on the table beside Kirk's plate.
 
+
+&emsp;&emsp;Chad had packed enough food for an outing that might last until supper. Robert checked the map, Dusty folded the paper napkins into the side pocket, and Michael made sure the water bottles were full. The expedition had no timetable worth obeying. They could follow the track, stop when the light was good, and come back with the same number of men.
 &emsp;&emsp;“We're going to find the old bell,” he said.
 
 &emsp;&emsp;Robert looked up from his coffee. “What old bell?”
@@ -6496,6 +6556,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;“I'm not disputing that the vehicle came twice,” Robert said. “I'm disputing that I should pay twice for a journey you scheduled twice without asking me.” He listened, looking through the kitchen window at the wet stone terrace. “Send me the revised breakdown. No, don't take anything off the work order yet. I want the drainage allowance separated from the paving. Michael has looked at the sequence, not the design, and I am not treating his opinion as an engineering certificate.”
 
+
+&emsp;&emsp;The stone samples were laid in a row where the morning light could reach them. Robert compared the estimates with his coffee beside him, making a small pencil mark each time a figure needed explaining. The contractor would arrive later. For now, the house was still waking, and the decision could wait until the information was complete.
 &emsp;&emsp;The call ended without agreement, but with a document promised by noon. Robert wrote the time beside the contractor's name and put the folder away. He had no interest in turning a Saturday into a quarrel. The work needed to be done correctly, the price needed to be intelligible, and the people doing it needed to know what they had actually been asked to build. That was enough to occupy him.
 
 &emsp;&emsp;Kirk's message arrived while Robert was outside checking the sample delivery. “I'm in.” Robert read it once, smiled, and put the phone back in his pocket. He did not abandon the inspection to reply immediately. The stone had been left beneath a tarp, and one pallet was sitting too close to the turning line for the small loader. He asked the driver to move it before unloading the second batch, then checked the labels against the schedule. The samples were right. The placement was not. He corrected the placement and only then sent his answer.
@@ -6583,6 +6645,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;“You found it?” Michael asked.
 
+
+&emsp;&emsp;The breakfast dishes stayed on the table while Chad explained the handbell. Michael turned the photocopy toward the window, Dusty found his glasses, and someone pushed the marmalade away from the paper. The old inventory had become an object of shared attention, but nobody treated it as urgent enough to spoil a perfectly good breakfast.
 &emsp;&emsp;“I found where it went.”
 
 &emsp;&emsp;“That's not the same thing,” Dusty said.
@@ -6684,6 +6748,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;He had spent the day being easy to be with. That was not false; he had enjoyed Robert's company, the roast beef, the ridiculous argument about stone colours, and the music in the back room. But there was a difference between being comfortable and being available without limit. Kirk knew the difference. He was less certain that the people who loved him always remembered it.
 
+
+&emsp;&emsp;The orchard was familiar enough for Kirk to sit without watching the road. A bird worked among the branches, and the old shed held the mild smell of timber, dust, and damp soil. He left the engine off and let the last warmth of the afternoon remain in the car. The key could stay where it was until he understood what he wanted.
 &emsp;&emsp;His phone showed two messages. One was from Ryan, a photograph of a badly assembled shelf with the caption, *Michael says this is structurally sound*. The other was from Nico: *Still awake?* Kirk typed *yes*, then put the phone down before he could add an explanation.
 
 &emsp;&emsp;Nico was in the old music room when Kirk arrived. The lamps were off. A narrow strip of light from the corridor caught the edge of a chair and the dark gloss of the piano. Nico sat on the floor with his back against the wall, one knee raised, listening to a record at a low volume. The music had a patient bass line, soft percussion, and a few warm chords that seemed to leave more space than they occupied.
@@ -6865,6 +6931,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;“We have a photograph of a damaged post,” Dusty said. “We have three measurements. We have a request outstanding for the survey. That's a complete site walk.”
 
+
+&emsp;&emsp;The walk ended in the ordinary way: muddy shoes by the door, coats over chair backs, and a map spread beside the breakfast things. Chad was still explaining his theory about the bell. Dusty was already checking the boundary notes. Nobody had found a tunnel, and the absence of one did not prevent them from enjoying the afternoon.
 &emsp;&emsp;“It's an incomplete adventure,” Chad replied.
 
 &emsp;&emsp;“Those are not the same thing.”
@@ -6972,6 +7040,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;He had read the sentence in his own handwriting. That was what unsettled him. He could remember writing it, or believed he could, but the memory did not attach to a particular day, a desk, or a decision. The words felt familiar without feeling old. Nico's envelope was still closed to him. Kirk had not asked again.
 
+
+&emsp;&emsp;Kirk left the key in its drawer while he made tea. The small domestic sequence helped him think: fill the kettle, choose a mug, find the tin, wait for the water. He could return to the question afterward, or the next day. Giving himself time did not make the choice less honest.
 &emsp;&emsp;On the third evening, he found Nico in the small kitchen after most of the house had gone quiet. Nico was making coffee. Two cups stood beside the machine, although he had not yet asked whether Kirk wanted one.
 
 &emsp;&emsp;“You made two,” Kirk said.
@@ -7079,6 +7149,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;They pitched camp on the established site, not in the fern beds or among the young trees. Michael showed Chad how to tension the guy lines so the rain would run off the fly instead of pooling above the sleeping area. Chad insisted he had known that already, then tied a knot that looked like a frightened octopus. Gabe laughed hard enough to have to sit on a log. Nico fixed it without comment. Kirk helped him carry the last tent bag, and their hands brushed when they set it down. Nico leaned close, his beard near Kirk's temple, and Kirk caught the familiar clean scent of soap, pine air, and the faint warmth of the day still held in his shirt. He smiled before either of them said anything.
 
+
+&emsp;&emsp;The camp was arranged around comfort as much as discovery. Michael checked the tent pegs, Dusty found level ground for the coolers, and Chad made sure the griddle stood well clear of the canvas. Someone shook out the blankets; someone else collected the fallen twigs. The clearing looked less like a mystery to solve than a place they had decided to enjoy.
 &emsp;&emsp;The clearing had a second feature that Chad had omitted from his first description. At its far end, beyond the spring, stood a ring of old trees whose trunks widened in unusual, smooth bands. The growth rings were visible on the outside of the bark, broad as belts, each one recording a season in which the trees had added several inches of girth. There was no sign explaining them. A narrow footpath led between the trunks to a flat stone beside the water. Nico went still when he saw it. He had felt the same low, pleasant pressure in the ground that he sometimes noticed near the Growth Grounds: not a voice or a command, just a sense that the place had room for more.
 
 &emsp;&emsp;“This is the bit you left off the map,” Kirk said to Chad.
@@ -7180,6 +7252,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;Nico stood in the middle of the clearing in a sleeveless shirt, his baseball cap turned backwards. The extra growth from the night before had settled into his frame. His chest looked heavier, his shoulders rounder, and his arms filled the armholes more completely. He rolled his shoulders once, then brought his hands together in front of him and flexed. The movement travelled through him in a slow, controlled sequence: chest tightening, arms swelling against the fabric, back widening as he opened into a broad double-biceps pose. He held it without strain, beard lifted, expression quietly pleased.
 
+
+&emsp;&emsp;The spring kept running beside them, indifferent to the discussion. One man cut fruit, another shook crumbs from a blanket, and the coffee moved from hand to hand. Chad continued to argue that the flat patch of ground was a natural stage. Michael continued to call it dirt. The argument improved the morning without needing to be resolved.
 &emsp;&emsp;Kirk watched from a fallen log. “You look like you know exactly what you're doing.”
 
 &emsp;&emsp;“I know what this pose is supposed to look like.”
@@ -7270,6 +7344,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;Chad took this as an invitation to bring the Boundary Beast out of retirement. He had replaced its wobbly wheel and added a little brass pointer that he claimed made it a precision instrument. Michael looked at the pointer, turned it once with a finger, and told him it was a bent coat hanger. Chad said precision was a state of mind. Gabe arrived carrying a notebook and a thermos. Kirk brought sandwiches from the kitchen, and Nico came with the same dark cap he had worn on the first trip. He and Kirk exchanged a brief look at the door. The key was still in the wooden bowl at home. Neither had suggested bringing it.
 
+
+&emsp;&emsp;They returned with no need to recreate the first visit. The coffee was poured, the photograph passed around, and Dusty began with the details that could be measured before anyone offered a theory. Nico sat with his cap on the table and listened. The clearing had become familiar enough to be remembered without turning it into a legend.
 &emsp;&emsp;They had permission to revisit the established clearing and make a simple survey, provided they stayed on the marked path and left the spring and trees undisturbed. Robert had arranged that much after Dusty explained the first visit. No one was to cut bark, drive stakes, or take samples. Michael packed a tape measure, a folding rule, and a small first-aid kit. Dusty carried the map and a pencil. Chad carried the Boundary Beast. Gabe carried the food. Kirk carried the extra water, which Chad said made him the expedition's quartermaster.
 
 &emsp;&emsp;The walk in was easier the second time. They knew where the path narrowed and where the ground dipped beneath the ferns. The clearing looked ordinary at first, with the old trees standing around the spring and the flat stone half in shadow. Then the amber bands appeared, faintly, along the trunks. They were not lit as brightly as they had been on the first evening. The morning was overcast, and the glow seemed to be waiting for something rather than trying to attract attention.
@@ -7384,6 +7460,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;The afternoon was unusually still. Even the birds seemed to have moved farther out into the trees. The amber bands were visible before the men reached the stone, and the narrow seam across it had returned. It divided into three fine lines, then five, then a branching pattern that looked less like a map than the veins in a leaf held up to a lamp. Chad stared at it for a while. “That is either a very sophisticated invitation or the world's least practical pizza.” Michael told him not to put his hands on it. Chad said he had not planned to eat the woods.
 
+
+&emsp;&emsp;The closed path remained closed, and the picnic went ahead. They chose a familiar place beneath the trees, laid out the food, and let Chad's disappointment become a story that was already getting funnier with each retelling. The map stayed folded beside the cooler. There were oranges to peel and a long afternoon to spend.
 &emsp;&emsp;Kirk put on a track from the speaker: warm, loose percussion, a bass line that seemed to stroll rather than march, and a soft, wandering keyboard phrase. The sound settled into the clearing. The light moved with it, though not in time. It lagged, doubled back, and made a second version of the same pattern a few inches away. For a moment the trunks seemed impossibly tall, their upper branches gathered into a dark ceiling that had not been there a second earlier. The men looked at one another. Nobody was sure whether the change belonged to the place, the music, or their own eyes.
 
 &emsp;&emsp;“Okay,” Gabe said, quietly. “That's properly weird.”
@@ -7409,6 +7487,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;The amber seam appeared before they had finished laying out the food. It ran across the stone, divided into five lines, and then did something none of them had seen before: the lines bent upward. They rose from the surface like fine threads of light, meeting above the stone in a narrow oval. The air inside the oval did not look dark. It looked farther away than the air around it, as if the clearing had acquired a second horizon and folded it upright. Beyond that horizon stood the same trees, but arranged at impossible distances. One branch seemed to extend for miles. A leaf drifted toward them and took several seconds to cross a space no wider than a hand.
 
+
+&emsp;&emsp;The chairs were set in a loose circle, with room between them for people to move. Michael checked the first-aid kit, Dusty opened the map, and Chad passed around oranges while explaining a theory no one had requested. The boundaries were clear, the return plan was in place, and nobody had to prove their courage by ignoring either one.
 &emsp;&emsp;“That's a hole,” Chad said. “A wormhole. I knew the Boundary Beast was right.”
 
 &emsp;&emsp;“You knew no such thing,” Michael replied, though he had stepped closer to see whether the light cast a shadow. It did not. Dusty checked the compass. The needle turned once, paused, and pointed toward the oval; when he moved three paces to the left, it pointed down. Gabe wrote both observations without trying to reconcile them. Kirk felt the old pressure in the clearing, but this time it was not pulling at his chest. It seemed to be coming from the space between the men, as though the opening had formed around their shared attention rather than around the stone.
@@ -7460,6 +7540,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;The men had changed into shorts after the afternoon's heat. It made the next half hour less formal and more ridiculous. Chad had chosen a pair with a loud tropical print; Michael wore plain athletic shorts that fitted his compact, heavily built frame; Dusty had something understated and expensive; Gabe wore old grey ones that looked as if they had survived several moves. Nico came down last in dark shorts and a loose sleeveless shirt, his shoulders and chest filling it without effort. Kirk looked him over, took his time, and smiled. Nico caught the look. “What?” “Nothing.” “That was not a nothing look.” “I was appreciating the view.” Nico's grin arrived slowly. “You can do that closer.”
 
+
+&emsp;&emsp;The porch had the comfortable disorder of a long afternoon: charging leads, two mugs, a folded towel, and Chad's abandoned paper bag. The headphones could finish charging while the men talked about the weather and argued over music. The other side of the wormhole was not going anywhere. Michael preferred to begin when every battery and every person was ready.
 &emsp;&emsp;Chad, who had been attempting to connect the headphones to the speaker, turned around at precisely the wrong moment. “Right, so this is now a shorts appreciation society.” Gabe said it had been one for years, but membership had been informal. Michael asked them to keep the cable away from the wet glasses. Dusty, with the composure of a man refusing to be recruited into nonsense, said that the household might benefit from a rule against unsolicited commentary on anyone's body. “Agreed,” Nico said. “Compliments are fine. Inspection reports require permission.” Chad raised a hand. “Can I submit a voluntary inspection of the Boundary Beast?” “Denied,” Michael said.
 
 &emsp;&emsp;The music began: a warm bass figure, brushed percussion, a keyboard line that seemed to wander through the room and return by a different route. The headphones were passed around so each man could hear the mix. Kirk took one side and Nico the other, their shoulders touching as they listened. When the bass came in, Nico's chest moved with a small laugh. Kirk's hand settled briefly against it, a familiar touch that Nico welcomed. “You are very pleased with yourself,” Nico murmured. “I'm pleased with you.” “Better answer.” Nico turned enough to brush his beard against Kirk's temple, then let him go back to the music.
@@ -7481,6 +7563,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;Dusty arrived with a tape measure. Michael arrived with a level. Chad arrived wearing a robe and carrying a mug that said WORLD'S OKAYEST EXPLORER. Gabe came last, still buttoning his shirt. They measured the room from wall to wall and got the same dimensions twice. The instruments agreed. Their sense of the room did not. When Michael stood in the centre and raised his arms into a front double-biceps, the space behind him seemed to open like a vast dark amphitheatre. His reflection appeared at the far end, larger than life, holding the same pose with the same precise control. He lowered his arms. The reflection lowered its arms a moment later.
 
+
+&emsp;&emsp;The piano remained where it had always been. Kirk noticed the folded music, the warm wood, and the garden beyond the glass before he tried to make sense of the room's new depth. Nico came in carrying two cups. He set one beside Kirk and stood with him for a while, allowing the strange view to become part of a familiar morning.
 &emsp;&emsp;“That's not a mirror,” Gabe said.
 
 &emsp;&emsp;“No,” Michael replied. “It's a response.”
@@ -7522,6 +7606,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;Then he played three notes. The trumpet was much louder than its size suggested. The sound passed through the kitchen, through the hall, and into the music room, where the strange depth in the walls gave a faint answering shimmer. The penguin lifted one flipper. “By temporary decree,” he announced, in a clear voice that seemed entirely ordinary, “no mountain shall be named before it has been climbed, imagined, or adequately argued about.”
 
+
+&emsp;&emsp;The breakfast dishes had not been cleared, and the marmalade was still open. A man was halfway through buttering toast when the penguin appeared. For a moment everyone simply looked; then somebody moved the jam jar out of the way so the little visitor had room on the table. Even the extraordinary had to coexist with breakfast.
 &emsp;&emsp;Chad sat back. “I have done at least two of those.”
 
 &emsp;&emsp;The penguin considered him. “Your appeal is noted and denied.” He played a single confirming note, then took a small piece of toast from the plate. Nobody had offered it to him. Nobody objected. He ate it neatly, brushed a crumb from his chest, and looked toward Michael. “The man with the level shall not use it to measure a feeling.”
@@ -7568,6 +7654,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;They walked in without hurry. The air cooled under the canopy, carrying the smell of damp bark, fern, and old leaves. Dusty chose a broad route that stayed on the established trail; Michael checked the small bridge over the stream before anyone crossed, then declared it sound for ordinary walking and not for Chad's proposed dramatic entrance. Chad crossed normally, which he described as an act of heroic restraint. On the other side, the forest opened into a wide redwood glade. Sunlight reached the ground in broken gold patches. Ferns crowded the margins, and a shallow run of clear water moved over smooth stones. The old trees made the men look temporary without making them feel unwelcome.
 
+
+&emsp;&emsp;They packed at the same easy pace as before. Water went into the cooler, the map stayed folded until it was needed, and Michael checked the car doors while Chad counted the bags incorrectly for the third time. Nobody minded. The redwoods would still be there when they arrived, and the day did not need to be won.
 &emsp;&emsp;Chad was the first to run. He took off across the open ground with a yell that startled a pair of birds from the lower branches. Gabe followed at a more sensible pace, then accelerated when Chad looked back and called him slow. Nico went after them with long, easy strides, his size giving the run a rolling steadiness rather than the frantic quality of Chad's sprint. Kirk watched him for a second, then went too. Dusty shook his head, put his jacket over a low branch, and joined in. Michael waited until everyone had cleared the streambank before setting off, careful even in play not to put a foot where the ground was soft. They ran between the ferns, curved around the old stump, and came back laughing, breathless, and pleased with the foolishness of it.
 
 &emsp;&emsp;“Again,” Chad said immediately. “No,” Michael replied. “We have not established a course.” “The course is the forest.” “The forest is not a course.” Gabe pointed to a fallen redwood limb lying well clear of the trail. “Start there, run to the stump, circle the fern patch, and come back. No climbing, no cutting across the stream, no tackling.” Chad looked wounded by the last condition. “I wasn't going to tackle anybody.” “You were thinking about it,” Dusty said. “I was thinking about a respectful shoulder-check.” “No,” said Michael. “Then we have rules,” Chad conceded. “Fine. The Redwood Grand Prix. Winner gets first choice of snacks.” That was enough to secure unanimous participation.
@@ -7593,6 +7681,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;Dusty passed behind Gabe's chair and touched two fingers lightly to his shoulder as he went by. Gabe looked up, and Dusty tilted his head toward the open space beside the window. It was an invitation to move, not an instruction. Gabe finished what he was saying, then stood and went over. A moment later he caught Dusty's sleeve to make a point about the view outside. Dusty stopped and turned back. Gabe had become more willing to begin these small contacts himself. They no longer looked like apologies for interrupting.
 
+
+&emsp;&emsp;The room had settled after dinner. A glass waited on the sideboard, the last plates stood beside the sink, and someone had turned the music down enough to hear the garden outside. The men moved close to one another with the ease of people who had shared many evenings. Their gestures needed no audience and no explanation.
 &emsp;&emsp;Michael was helping Chad shift the low table away from the heater. He put a hand near Chad's elbow and indicated the angle. “Lift from there. Keep your wrist straight.” Chad obeyed, then tried to turn the instruction into a joke about Michael's bedside manner. Michael let him finish. When the table was settled, he checked Chad's hand for a scrape where the wood had caught it. Chad held still, surprisingly patient. Michael looked up. “You're fine.” “I know. Just enjoying the attention.” “Don't.” “There he is.” Michael let go, and Chad bumped his shoulder once, gently this time.
 
 &emsp;&emsp;Kirk had begun to understand that each of them had a different grammar. Chad announced affection with movement and noise, then learned to soften it when the answer asked for less. Michael's hands were exact; they steadied, corrected, and released. Dusty rarely needed more than a small point of contact, but the gesture was never accidental. Gabe had learned to reach out without first preparing himself to be refused. None of these ways was a lesser version of another. They belonged to the men who had developed them.
@@ -7624,6 +7714,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;Chad stood in front of the hall mirror, turning from side to side with the grave concentration of a man inspecting a newly acquired vehicle. “I am getting absolutely enormous,” he announced. “You said that last week,” Michael replied, setting a mug on the counter. “And I was right last week.” Chad flexed one arm, then the other, as if the mirror might have missed something. His beard shifted when he grinned. “Look at these shoulders.” Dusty glanced up from his phone. “They are difficult to miss.” Gabe laughed into his coffee. Chad accepted the remark as confirmation and stepped aside to let Nico pass. Nico's shoulders filled the doorway more completely, but he did not make a show of it. He simply reached past Chad for the bread, his arm moving with the unhurried certainty of someone entirely at home in his own strength.
 
+
+&emsp;&emsp;Morning arrived through the familiar sequence: curtains drawn back, a shower running, coffee poured, shirts chosen from the backs of chairs. The house had learned the men's sizes gradually, one small adjustment at a time. Someone had left a towel over the bannister; someone else folded it and carried it downstairs without making a point of the favour.
 &emsp;&emsp;Kirk watched Nico butter a thick slice of toast. There was something appealing about the ordinary scale of him: the breadth of his back beneath a plain shirt, the heavy forearm resting against the counter, the careful way he handled a small knife. Nico caught him looking. “What?” “Nothing.” “That's not your nothing face.” Kirk came closer and placed a hand against Nico's upper arm, feeling the firm curve beneath the fabric. “I like a big man,” he said. Nico's expression softened, but he kept his voice level. “I know. I like being one.” That distinction mattered to Kirk. Nico was not large as a service to anyone else's appetite. He enjoyed his size, the strength it gave him, the way he occupied a room, and the freedom to decide whether he wanted to grow further. Kirk's admiration met a choice Nico already owned.
 
 &emsp;&emsp;Michael had been listening while preparing breakfast. He set down a plate of eggs, potatoes, and sausage, then looked at Chad. “If you're going to keep getting bigger, you need to stop treating every chair like a challenge.” “The chairs should rise to meet me.” “The chairs are not load-rated for your philosophy.” Dusty laughed. Gabe moved his mug before Chad could lean against the table. “I think this one is already nervous,” he said. Chad put both hands on the table and lowered himself carefully onto the bench. It held. “See?” Michael gave the bench a brief inspection anyway. “For now.” Their teasing was affectionate, but the practical point remained: strength did not excuse carelessness, and being large did not mean the world had to absorb every impact.
@@ -7642,6 +7734,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;“Some of us,” he announced, standing in the middle of the kitchen with a towel over one shoulder, “are becoming too big to handle.”
 
+
+&emsp;&emsp;Michael kept making breakfast while Chad made his announcement. The kettle boiled, the refrigerator door opened and closed, and a slice of toast landed on the floor before anyone could catch it. Chad picked it up, inspected it, and threw it away under Michael's look. The joke became part of the morning rather than stopping it.
 &emsp;&emsp;Michael looked up from the counter. “You are not a shipment.”
 
 &emsp;&emsp;“I am a substantial undertaking.”
@@ -7738,6 +7832,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;A long flatbed truck rolled up beside the house carrying the new dining table, its legs wrapped separately and its broad wooden top secured beneath canvas. The driver climbed down, looked at the doorway, then looked at Chad. “You ordered this?” Chad nodded. “We did.” The driver looked at the table again. “You sure?” Michael stepped forward with the paperwork. “We measured.” Chad spread his arms. “We measured greatness.” “We measured the hallway,” Michael said. “Please don't help.”
 
+
+&emsp;&emsp;The driver had time to look over the entrance while Michael checked the paperwork. Someone offered him coffee; Chad was still explaining the dimensions, and the table waited under its canvas. They checked the route once more, not because anyone expected trouble but because a large piece of furniture deserved a little care on its way inside.
 &emsp;&emsp;The table was beautiful: thick oak, a broad surface with a warm grain, and legs built to take serious weight without making the whole thing look industrial. It had been made to their dimensions, with enough room for everyone to sit without knocking knees. The difficulty was getting it inside. The top cleared the porch, but the turn into the hall was tighter than the drawing had suggested. Robert checked the angle. Dusty measured the corner. Gabe stood at the far end and watched the clearance. Micah brought out the padded blocks. Chad, already rolling his sleeves up, was told to wait.
 
 &emsp;&emsp;“I am being restrained from contributing,” Chad said.
@@ -7827,6 +7923,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;They boarded with overnight bags, coats, and enough food to feed a work crew. Micah carried the thermos and a paper parcel of sandwiches. Gabe had packed apples, sharp cheddar, and little bags of salted almonds. Michael brought water and a compact first-aid kit. Chad brought a folded map on which he had drawn a heroic version of the route, complete with a red arrow labelled THE GREAT ADVANCE. Dusty examined it once and folded it back along its existing creases. “At least the direction is right,” he said. “That's the spirit,” Chad replied.
 
+
+&emsp;&emsp;They reached the platform with time to spare. Robert checked the tickets, Dusty read the small station notice, and Michael stood with the bags while the train made its unhurried approach. The men chose seats together but left the aisle clear. Their conversation drifted from the journey to lunch, then back again when the conductor appeared.
 &emsp;&emsp;Kirk took the window seat opposite Nico. The carriage was comfortable, though the aisle seemed narrower once the men had settled into it. Their shoulders made a broad, shifting landscape above the seat backs. Nico sat with his knees angled carefully, one forearm resting along the window ledge. Kirk leaned toward him as the train began to move. Their shoulders touched; Nico looked down, and Kirk let his hand rest briefly against his chest. Nothing needed to be announced. Around them, the others were finding their places: Michael checking the latch on the luggage rack, Dusty reading the chapel's printed schedule, Gabe watching the station recede, and Chad greeting every passing signal as if it were a rival.
 
 &emsp;&emsp;The first stretch was ordinary. Houses gave way to fields, then to low hills and dark stands of pine. The wheels made a steady rhythm beneath the floor. Micah poured coffee into the small cups, and the men passed around sandwiches filled with roast beef, provolone, mustard, and pickled peppers. Chad ate two and began negotiating for a third. Gabe gave him half of his own without comment. Chad accepted it with a solemn nod, as though a treaty had been signed.
@@ -7906,6 +8004,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;You arrived after the first pot of coffee had been poured. The men had left a place for you at the long table, and Micah moved a plate of eggs, toast, grilled tomatoes, and crisp bacon within reach. You were still getting used to the difference between being welcomed into a room and being expected to perform in it. Here, nobody required a demonstration. The men looked up, greeted you, and returned to their conversation. You could join it when you wanted.
 
+
+&emsp;&emsp;The return journey had left them tired in a pleasant way. Coats were hung up, bags put away, and the travel record left open on the table for the following morning. Kirk had no need to make an account of the cathedral before sleeping. Some experiences became clearer after the body had rested.
 &emsp;&emsp;Kirk had brought the reference folder downstairs. It lay open beside his notebook, its pages divided into source material, observations, questions, and design applications. The photographs from the earlier wall project had not yet been mounted. Their captions and dates were being checked first. A blank space remained beneath the four names already entered. Kirk had left it deliberately.
 
 &emsp;&emsp;“There's another bodybuilder I want to add,” you said.
@@ -7992,6 +8092,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;He had come into the front room after training with a towel over one shoulder and his hair still damp. The tall mirror beside the bookcase had been moved during the furniture work, and he was trying to decide whether it belonged nearer the window or the stairs. He stood in front of it, turned sideways, squared his shoulders, and studied the result with the grave concentration of a man inspecting a building he might buy. “This is a handsome mirror,” he announced.
 
+
+&emsp;&emsp;Chad had all the time he wanted with the mirror. The room was warm from the afternoon sun, and Michael passed through with a basket of clean laundry without interrupting the inspection. Chad turned once more, adjusted the hem of his shirt, and looked pleased with what he saw. The mirror reflected a man at home with being admired.
 &emsp;&emsp;“It's a mirror,” Michael said.
 
 &emsp;&emsp;“A handsome one.”
@@ -8110,6 +8212,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;The exhibition took place in the cleared training hall. Luke had asked for the floor rather than a stage. A row of chairs stood along the wall, with room behind them for anyone who wanted to move. Kirk sat beside Joseph. Nico stood near the open doors, his own immense frame making the scale of the room easier to judge. Gabe had brought a notebook. Dusty had brought no notebook and claimed this made him the most reliable observer.
 
+
+&emsp;&emsp;The hall had been prepared for comfort as well as attention: water nearby, chairs at an easy distance, and clear space for Luke to leave whenever he chose. The men had settled into their places with the ease of an audience at a friend's house. Their interest was genuine, but Luke did not owe them a performance beyond what he had freely chosen.
 &emsp;&emsp;Luke came in wearing a plain dark tank and training shorts. He was already a large man, but the room had been arranged to show what changed when he moved rather than merely how much space he occupied while standing still. He rolled his shoulders, checked his footing, and looked around.
 
 &emsp;&emsp;“Ready?” Michael asked.
@@ -8205,6 +8309,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;He stopped in the doorway. The computer sat on the table beside the card tins, its screen dimmed to a low blue glow. A soft mechanical swell rose from the case, paused, and fell away. Then it happened again: a quiet intake, a longer release. The sound was too regular to be a fault and too expressive to be mistaken for an ordinary fan.
 
+
+&emsp;&emsp;The card tins were still on the table from the previous evening. Andrew had left the rules sheet beside them, and two mugs stood near the computer, one with a faint ring of tea at the bottom. The machine's low sound entered a room that otherwise held the ordinary quiet of a game waiting to begin.
 &emsp;&emsp;“Has it always done that?” Luke asked.
 
 &emsp;&emsp;Andrew looked up from the rules sheet. “No.”
@@ -8390,6 +8496,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;He was in his late fifties, broad through the middle and shoulders, with thick dark hair going silver at the temples, a handsome face that had grown more expressive with age, and the settled confidence of a man who had spent decades walking into rooms where people were already arguing. His coat was expensive but worn at the cuffs. His rings were old gold. He had a deep, slightly rough voice, and when he laughed the sound seemed to come from somewhere lower than his chest.
 
+
+&emsp;&emsp;The roasting pan was still warm when Sal set it down. He greeted the men one at a time, asked who had eaten, and made himself at home without asking the room to stop being itself. A chair was pulled out, a dish towel passed over, and somebody found a place in the refrigerator for what remained.
 &emsp;&emsp;“I was told there were hungry men here,” he said. “I have brought food. If I have been misinformed, I will take it home and eat it myself.”
 
 &emsp;&emsp;Chad appeared from the corridor. “How many hungry men?”
@@ -8507,6 +8615,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;Sal watched them for a moment. “You have a lot of men in this place.”
 
+
+&emsp;&emsp;Saturday had opened slowly. Sal set down his case, greeted Michael, and looked over the kitchen plan while the others finished their coffee. His jacket went over the back of a chair; his rings clicked softly against the mug when he lifted it. He had no need to fill every pause. The room was comfortable with him in it.
 &emsp;&emsp;“That's the general idea,” Kirk said.
 
 &emsp;&emsp;“And none of you know how to put a weight away.”
@@ -8597,6 +8707,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;By the time Kirk reached the kitchen, Sal was already there, standing beside the coffee machine with his sleeves rolled to the forearms. He had come to collect his gauges and had been persuaded to stay for breakfast by the smell of bread warming in the oven. He was speaking to Michael about a refrigerator seal. Even at that hour his voice carried: low, roughened at the edges, with a weight that made a simple question sound as if it had been given proper consideration.
 
+
+&emsp;&emsp;The birds had the first part of the morning to themselves. Sal worked at the counter, the coffee brewed, and Kirk listened without trying to turn every call into a message. A car passed on the road beyond the garden; the refrigerator clicked on. The world kept its own gentle accompaniment beneath the men's voices.
 &emsp;&emsp;“You can replace the gasket,” Sal was saying, “but if the door is out of square, you'll be buying the same repair twice.”
 
 &emsp;&emsp;Michael looked up from the hinge. “I know. I'm checking the frame first.”
@@ -8712,6 +8824,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;The note described the drink as a metabod catalyst: a story-world substance built around the familiar ritual of muscle milk, with transformation treated as an event rather than a vague promise of improvement. Kirk knew the visual territory. He had spent time with muscle-milk transformation sequences, including the kind of material he associated with Hulum's Cave, and what held his attention was not simply the final size. It was the progression: the ordinary glass, the first unexpected warmth, the pause when a shirt began to fit differently, the gradual arrival of a body that seemed to have been waiting just beyond the limits of the old one. Sometimes the change was smooth; sometimes it gathered in distinct waves, each one leaving the man to reconsider his balance, his reach, and the amount of space he occupied. He liked that the transformation had a beginning one could recognise and a middle that refused to hurry.
 
+
+&emsp;&emsp;The cartons sat beside ordinary groceries, and the cold room hummed as it always did. Kirk could look at the emblem, put the carton back, and return to breakfast before deciding whether it interested him. The men did not need to gather around every possibility. The catalyst could wait among the milk and orange juice until someone chose it.
 &emsp;&emsp;“You have that look,” Luke said, coming in from the hall. He had a towel around his neck and the broad, settled build that had made even the wide kitchen doorway seem a little narrower. Kirk handed him the carton. “I want to see what this does.” Luke read the note, then looked at Andrew. Andrew explained that the drink belonged to a controlled fictional trial: one serving, one volunteer, a clear stop signal, and no attempt to turn an unexpected effect into an obligation. The room's sensors would record changes in the test space, not make a medical claim about a real body. Luke asked what would happen if he changed his mind halfway through. “Then we stop the scene,” Andrew said. “No argument, no penalty.” Luke nodded. “All right. I'll try it. But if I grow through the ceiling, Sal is paying for the repair.”
 
 &emsp;&emsp;Sal put down his wrench. “I am not paying for a ceiling damaged by a man who ignored the height of the room.”
@@ -8735,6 +8849,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;“Big Man, move your elbow,” Chad said, reaching past him for the coffee.
 
+
+&emsp;&emsp;The names came and went while the household did its usual work. Toast browned, cups were rinsed, and Luke was free to enjoy the attention without having to perform for it. Chad's jokes arrived between mouthfuls; Sal's affection sounded gruff; Nico's quieter names were easy to miss unless one was listening for them.
 &emsp;&emsp;“You could say please.”
 
 &emsp;&emsp;“Please, Big Man.”
@@ -8772,6 +8888,8 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;“We need a new table,” he announced over breakfast. “Not because Luke is too big for the old one. Because the old one was rubbish before he got here.”
 
+
+&emsp;&emsp;The workshop had been left ready from the previous day: boards stacked by length, the square returned to its hook, a pencil beside the plans. Sal liked finding tools where he had left them. Luke arrived after breakfast, already in an old shirt he did not mind getting dusty, and moved the first board into the light.
 &emsp;&emsp;“You said it was a family heirloom,” Nico said.
 
 &emsp;&emsp;“It is. My family has always had rubbish furniture.” Sal set down a platter of fried eggs, blistered tomatoes, sausage, and thick slices of bread rubbed with garlic. “Eat first. Then we build.”

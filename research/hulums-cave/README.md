@@ -33,3 +33,10 @@ Hulum's Cave is a central GEEHUB lineage, not a peripheral reference collection.
 Every iteration should, where applicable, update HISTORICAL_VIDEO_CORPUS.md and at least one relevant structured record (works.json, post-index.json, comics.json, relations.json, or a timestamped annotation). New video inspection should produce source metadata, checksum, shot/timestamp observations, and audio notes where available. New archive discoveries should record exact URLs, capture dates, payload status, and confidence. Do not mark inaccessible material as recovered or inspected.
 
 - FORUM_AND_AUDIENCE_HISTORY.md — dated forum reception, creator/audience exchanges, requests, disagreements, and research leads.
+
+
+## 2026-12-09 research update
+
+The 2009 Evolution Forum page 7 now has a structured reception record through posts #264–280: the attributed Quickie derivative collaboration, audience requests for interactive and simultaneous growth formats, the Bully sequel disagreement, and repeated face/teeth critique. Exact creator-posted Blogspot slugs have been corrected in the recovery catalogue. The current research browser could not open the old Blogspot pages.
+
+A current public Patreon profile snapshot is recorded, but crawl counters conflict and are not used as a trend. Continue prioritizing authorized retrieval of Ultra Size comic images, old videos, and Flash SWFs before making visual or technical claims.

@@ -8382,3 +8382,120 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 &emsp;&emsp;Chad wrote it again.
 
 &emsp;&emsp;The machine breathed on.
+
+
+## Chapter LXII — The Man Who Knew the Owner
+
+&emsp;&emsp;Salvatore Bellandi arrived carrying a covered roasting pan and behaving as though the building had been expecting him.
+
+&emsp;&emsp;He was in his late fifties, broad through the middle and shoulders, with thick dark hair going silver at the temples, a handsome face that had grown more expressive with age, and the settled confidence of a man who had spent decades walking into rooms where people were already arguing. His coat was expensive but worn at the cuffs. His rings were old gold. He had a deep, slightly rough voice, and when he laughed the sound seemed to come from somewhere lower than his chest.
+
+&emsp;&emsp;“I was told there were hungry men here,” he said. “I have brought food. If I have been misinformed, I will take it home and eat it myself.”
+
+&emsp;&emsp;Chad appeared from the corridor. “How many hungry men?”
+
+&emsp;&emsp;Sal looked him over. “You look like two.”
+
+&emsp;&emsp;“I like him,” Chad said.
+
+&emsp;&emsp;Sal set the pan on the table and took in the room. The cards were stacked beside House, whose screen had returned to its slow, breathing pulse. Sal watched it for a few seconds.
+
+&emsp;&emsp;“That thing needs a doctor.”
+
+&emsp;&emsp;“It's an animation,” Andrew said.
+
+&emsp;&emsp;“That's what my cousin said about his marriage.”
+
+&emsp;&emsp;Dusty made a small choking sound. God Daddy smiled without looking up.
+
+&emsp;&emsp;Sal had been introduced to Kirk by a mutual acquaintance who had described the household as a place where people made things, argued about them, and occasionally became too large for the furniture. He had taken the last detail as a joke. Looking at Nico, Luke, and the others, he was beginning to suspect the description had been understated.
+
+&emsp;&emsp;“Sal Bellandi,” he said, offering his hand. “I run Bellandi Kitchen and Refrigeration. Restaurants, hotels, institutional kitchens. If it needs to stay cold or feed a hundred people, somebody in my family has probably repaired it.”
+
+&emsp;&emsp;“And if it needs feeding?” Michael asked.
+
+&emsp;&emsp;Sal lifted the lid. Beneath it sat a broad pan of baked rigatoni, browned at the edges, with sausage, tomato, ricotta, and a thick layer of mozzarella. Beside it were roasted peppers, a bowl of fennel and orange salad, and a paper parcel of bread still warm enough to fog its wrapping.
+
+&emsp;&emsp;“Then I am the right man.”
+
+&emsp;&emsp;He did not wait for praise. He found plates, asked who was vegetarian, listened to the answer, and sent Chad to fetch another serving spoon. When Chad returned with two, Sal took one and handed the other to Luke. “You look like you know how to serve a proper portion.” Luke did. Sal approved the result.
+
+&emsp;&emsp;At the table, Sal asked questions in a manner that made them sound like observations. Who had built the long table? Who kept the accounts? Who had decided the kitchen layout? Who was responsible for the machine? He remembered every answer and immediately began offering improvements. Michael let him finish, then explained which suggestions were useful and which would require measurements. Sal listened with the grave attention of a man unused to being interrupted and unexpectedly pleased to find someone who would do it.
+
+&emsp;&emsp;“You don't have to agree with me,” Sal said.
+
+&emsp;&emsp;“I wasn't planning to,” Michael replied.
+
+&emsp;&emsp;Sal laughed. “Good. I would have worried about you.”
+
+&emsp;&emsp;He had a forceful manner, but it was not simple bluster. He could make a room move by speaking as though the decision had already been made. That habit had helped him build a business and had cost him friendships. He knew this. He also knew that knowing a fault did not mean he had stopped using it.
+
+&emsp;&emsp;Kirk asked him what had brought him here beyond the food.
+
+&emsp;&emsp;Sal leaned back. “My daughter says I have become impossible to visit. She says every conversation turns into a meeting and every meeting turns into a list of things I think she should do. She is probably right. I came because she told me to find somewhere I could be useful without running the place.”
+
+&emsp;&emsp;“And you chose a room full of men who are building a world?” Dusty asked.
+
+&emsp;&emsp;“I have never claimed to be good at following instructions.”
+
+&emsp;&emsp;“That may be the first honest thing you've said,” Michael told him.
+
+&emsp;&emsp;Sal pointed his fork at Michael. “You and I are going to get along badly.”
+
+&emsp;&emsp;“We can work with that.”
+
+&emsp;&emsp;After lunch, Sal found the kitchen plan pinned near the doorway. He studied it, asked about the delivery route, and identified a problem with the cold-storage placement. Andrew explained that the plan was provisional. Sal began to dictate a revised arrangement, then stopped when he saw Andrew's pencil poised above the page.
+
+&emsp;&emsp;“No,” Sal said. “Let me do that again. What are you trying to make possible?”
+
+&emsp;&emsp;Andrew described the intended flow: deliveries, inspection, storage, preparation, service, cleaning. Sal listened, then marked a second route in a different pencil. It was better, but not obviously so until Michael checked the turning clearance and found that the new arrangement would keep two people from meeting head-on beside the freezer.
+
+&emsp;&emsp;“There,” Sal said. “I can still be useful.”
+
+&emsp;&emsp;“You were useful before,” Andrew replied. “You just needed to ask what we were making.”
+
+&emsp;&emsp;Sal looked at the plan for a long moment. “My daughter would enjoy hearing you say that.”
+
+&emsp;&emsp;House pulsed softly from the table. Sal glanced over. “Does it play cards?”
+
+&emsp;&emsp;“It plays Common Ground,” Luke said.
+
+&emsp;&emsp;“Then it can play me.”
+
+&emsp;&emsp;Andrew explained the rules. Sal listened with the same concentration he had given the kitchen plan, though he interrupted twice to ask whether a particular card was worth keeping. Luke offered him a starter deck. Sal declined it and asked for the one with the most difficult decisions.
+
+&emsp;&emsp;He lost the first match because he treated every contested location as a matter of pride. He won the second by allowing Luke to take the centre and quietly securing the outer routes. When the result appeared, Sal looked at the screen and nodded.
+
+&emsp;&emsp;“All right. The machine has taught me something.”
+
+&emsp;&emsp;“It hasn't,” Andrew said. “You changed your strategy.”
+
+&emsp;&emsp;“Let me have the lesson.”
+
+&emsp;&emsp;At the door, Sal called his daughter. He did not put the call on speaker. The men heard only his side: an apology, a question, a pause long enough to suggest he was listening rather than preparing his reply. He told her he had met some good people and that nobody had let him take over. She said something that made him smile.
+
+&emsp;&emsp;“No, sweetheart. I am not bringing home a committee. I am bringing home an empty pan.”
+
+&emsp;&emsp;He ended the call and looked faintly embarrassed to find the room quiet.
+
+&emsp;&emsp;“You can come back,” Kirk said. “But the kitchen plan stays with Andrew and Michael.”
+
+&emsp;&emsp;“Naturally,” Sal replied. “I have no interest in being responsible for a freezer.”
+
+&emsp;&emsp;“You were interested ten minutes ago,” Dusty said.
+
+&emsp;&emsp;“I have grown as a person.”
+
+&emsp;&emsp;Chad carried the empty roasting pan to the sink. Sal corrected the way he held it, then caught himself and let Chad choose his own grip. The correction was small. Chad noticed anyway.
+
+&emsp;&emsp;When Sal left, the room felt as if a large piece of furniture had been moved through it: not damaged, not displaced, but newly aware of its own dimensions. He had brought appetite, authority, old-fashioned charm, and a talent for making his preferences sound like public policy. He had also left a better kitchen route, a number on Andrew's board, and the promise to return only if invited to help.
+
+&emsp;&emsp;“He's a lot,” Luke said.
+
+&emsp;&emsp;“He's Italian,” Chad replied.
+
+&emsp;&emsp;“That is not an engineering explanation,” Michael said.
+
+&emsp;&emsp;God Daddy looked at the empty pan. “No. But the rigatoni was persuasive.”
+
+&emsp;&emsp;Andrew added Sal's proposed route to the plan as Revision B, pending a proper measurement. Beneath it he wrote: *Salvatore Bellandi — kitchen systems; advice by invitation.* It was a small line, but it gave the new man a place in the record without giving him ownership of the room.

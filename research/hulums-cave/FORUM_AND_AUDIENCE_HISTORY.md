@@ -149,3 +149,16 @@ Source: https://www.patreon.com/hulumscave/posts/multiple-video-173400472 (publi
 The public Patreon About page describes Hulum's Cave as a 15-year CG growth-image and animation practice. The opened page showed 231 posts and 413 paid members at retrieval; a separate search-index snapshot showed a different post/member count. These are volatile platform counters and must not be used as a precise growth series without dated, method-consistent captures.
 
 Source: https://www.patreon.com/hulumscave/about (retrieved 2026-12-02).
+
+
+## 2026-12-09 — Audience requests, creator boundaries, and the Bully debate
+
+A closer pass through posts #264–280 adds a distinct reception layer. On 31 October 2009, another animator says they made a video using Hulumulu's Quickie animation. Hulumulu approves the derivative because credit for the animation is retained, offers to make additional animations for the collaborator, and asks whether the derivative may be reposted on the Hulum's Cave blog. This is direct evidence of one negotiated collaboration and one permission condition, not a general licence.
+
+The same discussion records specific audience proposals: a two-man simultaneous growth sequence, a user-controlled transformation with selectable archetypes, broader ethnic representation, and a continuation of The Bully. These are requests made by individual forum members; there is no evidence here that the creator accepted or implemented them. Retain them as a historical audience-design wishlist, not a roadmap.
+
+The Bully discussion is especially revealing because viewers disagree about what would make a satisfying sequel. Some ask for revenge for the smaller character; another argues that the original's refusal of the expected revenge-of-the-nerd scenario is precisely what makes it distinctive. This is a documented disagreement about narrative payoff, not a settled audience consensus.
+
+The 3 November short also receives focused criticism: multiple commenters mention the character's teeth and facial expression, specifically that the face does not appear to communicate enjoyment. This is reception evidence, not proof of a rig or facial-animation defect.
+
+Source: Evolution Forum archive, a little video, page 7, posts #264–280: https://archive.musclegrowth.net/threads/11751-p7.html. Retrieved 2026-12-09. Linked Blogspot and derivative media were not inspected.

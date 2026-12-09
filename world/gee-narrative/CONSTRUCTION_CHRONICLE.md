@@ -495,3 +495,11 @@ The scene-plate artifact stores each per-pixel donor count as an unsigned 16-bit
 A regression constructs a 65,536-frame metadata range with matching camera records and checksum, then verifies the stable frame-range rejection and absence of an output directory. This is a format-capacity guard; it does not alter donor selection or image reconstruction. Execution evidence is pending CI. No source footage, local Mac, Dropbox mirror, or Resolve session was accessed.
 
 Next: complete the three-frame moving-subject fixture that carries actual FFmpeg extraction through file-backed camera registration, donor reconstruction, batch rendering, and sequence composition.
+
+## 2026-12-09 — The donor bench refuses translucent witnesses
+
+The room-reconstruction bench already skipped source samples whose alpha channel was not fully opaque. That rule matters at the edge of a matte: a half-transparent pixel may contain a blend of the room and the body that occupied it. Copying that blend into the empty room would leave a faint remnant of the subject behind.
+
+A new regression gives a body-hidden pixel one opaque background observation and one otherwise stable observation whose alpha is 254. The plate must count only the opaque witness. Because the configured minimum is two donors, the pixel remains unresolved, its donor-frame index stays empty, and the plate remains partial. The test is added to `core/temporal-scene-plate.test.js`; it confirms the intended guard in the existing algorithm rather than claiming a new reconstruction capability.
+
+The test has been committed, but its package workflow has not yet been inspected. This evidence does not establish that a segmentation model identifies the correct body boundary, and it does not make a partial plate suitable for export. The next construction remains the complete three-frame file-backed path, with the same extracted source frames and masks carried through camera registration, donor reconstruction, batch rendering, and sequence composition.

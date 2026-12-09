@@ -414,3 +414,10 @@ Each item changes status only when evidence exists.
 - Added a regression with 65,536 frame and camera metadata records. It requires rejection with scene-plate-artifact-frame-range-invalid before output-directory creation.
 - This protects the existing v1 binary layout; it does not change donor selection, image pixels, or the reconstruction algorithm. CI execution is pending.
 - No local Mac, Dropbox mirror, Resolve session, or personal footage was accessed. Next: join the three-frame moving-subject FFmpeg fixture to file-backed camera registration and donor reconstruction, then carry the same files through batch rendering and sequence composition.
+
+
+## Partially transparent samples are excluded from background donors — 2026-12-09
+- Added a focused regression to `core/temporal-scene-plate.test.js`: a body-hidden pixel has one eligible opaque background observation and one otherwise-stable observation with alpha 254. The reconstruction must count only the opaque sample, leave the pixel unresolved, and record no donor frame.
+- This locks down the existing conservative rule in `buildTemporalScenePlate()`: only fully opaque source pixels may become background donors. A partially transparent edge/composite sample must not be promoted into a supposedly clean room pixel.
+- This is test evidence authored on the branch; execution is pending the package workflow. It does not change the reconstruction algorithm, mask semantics, or export readiness. No source footage or local production environment was accessed.
+- Next: complete the three-frame file-backed camera → scene-plate → batch-layer → sequence integration using one unchanged synthetic source exchange.

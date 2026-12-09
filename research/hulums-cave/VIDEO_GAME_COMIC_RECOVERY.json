@@ -5,7 +5,7 @@
     "A title or post excerpt is not a video inspection.",
     "Mark locked or inaccessible media as uninspected.",
     "Do not treat third-party reposts as canonical or authorized.",
-    "Never guess truncated Blogspot slugs.",
+    "Use exact creator-posted URLs when visible in surviving sources; never invent a suffix when the forum link is truncated or only partially visible.",
     "Keep videos, games, and comics in separate asset records."
   ],
   "videos": [
@@ -21,25 +21,25 @@
       "id": "hc-quickie",
       "title": "Quickie",
       "kind": "video",
-      "source_url": "http://hulumscave.blogspot.com/2009/10/test-quickie.html",
+      "source_url": "http://hulumscave.blogspot.com/2009/10/t-quickie.html",
       "source_type": "creator-linked Blogspot post",
-      "status": "exact post URL known; page and video payload unverified"
+      "status": "Exact creator-posted URL transcribed from forum post #255; direct page retrieval failed 2026-12-09; video unverified."
     },
     {
       "id": "hc-oct25-video-2",
       "title": "October 25, 2009 second video — title unresolved",
       "kind": "video",
-      "source_url": "http://hulumscave.blogspot.com/2009/10/",
+      "source_url": "http://hulumscave.blogspot.com/2009/10/d-i-think.html",
       "source_type": "truncated forum link",
-      "status": "slug suffix d-i-think.html; exact URL unresolved"
+      "status": "Exact creator-posted URL transcribed from forum post #255; title unresolved; direct page retrieval failed 2026-12-09; media unverified."
     },
     {
       "id": "hc-nov3-short",
       "title": "November 3, 2009 short video — title unresolved",
       "kind": "video",
-      "source_url": "http://hulumscave.blogspot.com/2009/11/",
+      "source_url": "http://hulumscave.blogspot.com/2009/11/n-sometin.html",
       "source_type": "truncated forum link",
-      "status": "slug suffix n-sometin.html; exact URL unresolved"
+      "status": "Exact creator-posted URL transcribed from forum post #275; title unresolved; direct page retrieval failed 2026-12-09; media unverified."
     },
     {
       "id": "hc-after-glow-growth",
@@ -160,6 +160,7 @@
     "Search creator post archive backwards by video title and WIP/final pairs.",
     "Resolve the Reddit outbound link for the first Flash game and inspect the SWF metadata.",
     "Query Internet Archive for the exact Ultrasize post URLs and recover original page images in sequence.",
-    "Locate the creator's earlier site URL from the September 2009 forum migration announcement."
+    "Locate the creator's earlier site URL from the September 2009 forum migration announcement.",
+    "Retry exact 2009 Blogspot URLs through URL-specific archive indexes; verify page captures and embedded image/video payloads separately."
   ]
 }

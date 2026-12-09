@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Starting profile for the Tractus personal content feed. This is a revisable set of interest directions, not an identity model or a hard filter.",
+  "updatedAt": "2026-12-08",
+  "interests": [
+    {
+      "id": "bodybuilding-and-physique",
+      "topics": [
+        "bodybuilding",
+        "physique",
+        "muscle",
+        "training",
+        "bodybuilding photography",
+        "athlete profiles",
+        "Derek Lunsford",
+        "Eric Janicki"
+      ],
+      "tags": [
+        "bodybuilding",
+        "physique",
+        "muscle",
+        "training",
+        "transformation",
+        "bodybuilding photography"
+      ],
+      "weight": 1,
+      "confidence": "high",
+      "scope": "global"
+    },
+    {
+      "id": "visual-transformation-and-scale",
+      "topics": [
+        "visual transformation",
+        "CGI",
+        "3D character art",
+        "Blender",
+        "scale",
+        "presence",
+        "rendering"
+      ],
+      "tags": [
+        "visual transformation",
+        "cgi",
+        "3d",
+        "blender",
+        "rendering",
+        "scale",
+        "presence"
+      ],
+      "weight": 0.95,
+      "confidence": "high",
+      "scope": "global"
+    },
+    {
+      "id": "character-led-fiction",
+      "topics": [
+        "character-led fiction",
+        "adult male ensemble",
+        "transformation fiction",
+        "relationships",
+        "worldbuilding",
+        "dialogue"
+      ],
+      "tags": [
+        "fiction",
+        "character",
+        "transformation fiction",
+        "relationships",
+        "worldbuilding",
+        "dialogue",
+        "adult male ensemble"
+      ],
+      "weight": 1,
+      "confidence": "high",
+      "scope": "global"
+    },
+    {
+      "id": "visual-archives-and-research",
+      "topics": [
+        "Hulum's Cave",
+        "BodyLounger",
+        "visual archives",
+        "source provenance",
+        "internet history",
+        "research"
+      ],
+      "tags": [
+        "hulum's cave",
+        "bodylounger",
+        "archive",
+        "provenance",
+        "research",
+        "internet history"
+      ],
+      "weight": 0.9,
+      "confidence": "high",
+      "scope": "global"
+    },
+    {
+      "id": "music-and-soundtrack",
+      "topics": [
+        "Arthur Verocai",
+        "Brazilian jazz",
+        "instrumental music",
+        "soundtrack",
+        "orchestration"
+      ],
+      "tags": [
+        "arthur verocai",
+        "brazilian jazz",
+        "instrumental",
+        "soundtrack",
+        "orchestration",
+        "warm arrangements"
+      ],
+      "weight": 0.8,
+      "confidence": "high",
+      "scope": "global"
+    },
+    {
+      "id": "games-and-dueling-systems",
+      "topics": [
+        "Yu-Gi-Oh-inspired dueling",
+        "custom card games",
+        "game systems",
+        "competitive strategy"
+      ],
+      "tags": [
+        "yu-gi-oh",
+        "card games",
+        "dueling",
+        "deckbuilding",
+        "game design",
+        "strategy"
+      ],
+      "weight": 0.65,
+      "confidence": "medium",
+      "scope": "global"
+    },
+    {
+      "id": "food-and-local-cuisine",
+      "topics": [
+        "soul food",
+        "ribs",
+        "Dallas Tex-Mex",
+        "Italian-Tex-Mex fusion",
+        "ready-to-order food"
+      ],
+      "tags": [
+        "soul food",
+        "ribs",
+        "tex-mex",
+        "italian food",
+        "fusion cuisine",
+        "takeout"
+      ],
+      "weight": 0.6,
+      "confidence": "medium",
+      "scope": "global"
+    }
+  ],
+  "sources": [
+    {
+      "id": "cum-passionately",
+      "name": "@CumPassionately",
+      "aliases": [
+        "x",
+        "twitter"
+      ],
+      "weight": 0.8
+    },
+    {
+      "id": "eric-janicki",
+      "name": "Eric Janicki",
+      "aliases": [
+        "bodybuilding",
+        "training"
+      ],
+      "weight": 0.9
+    },
+    {
+      "id": "gravesbroden-youtube",
+      "name": "@GravesBroden",
+      "aliases": [
+        "youtube",
+        "video archive"
+      ],
+      "weight": 0.8
+    }
+  ],
+  "exclusions": [
+    "Do not treat silence, scrolling, dwell time, or a topic change as positive feedback.",
+    "Do not repeat near-identical items merely because they match a strong interest.",
+    "Do not infer that every interest applies to every medium or project.",
+    "Keep source observations, interpretations, generated fiction, and recommendations distinct."
+  ],
+  "feedbackPolicy": {
+    "onlyExplicitActionsUpdateProfile": true,
+    "openingAnItemIsNeutral": true,
+    "correctionsAreScoped": true,
+    "preserveAppendOnlyFeedbackLedger": true,
+    "explorationRemainsEnabled": true
+  }
+}

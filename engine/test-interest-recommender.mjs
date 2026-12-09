@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import {rankContent, scoreContent, makeFeedback, applyExplicitFeedback} from "./interest-recommender.js";
+import {rankContent, scoreContent, makeFeedback, applyExplicitFeedback} from "./interest-recommender.mjs";
 const profile={interests:[
   {id:"bodybuilding",tags:["bodybuilding","physique","muscle","derek lunsford"],weight:1,confidence:"high"},
   {id:"music",tags:["arthur verocai","instrumental","soundtrack"],weight:.8,confidence:"high"}

@@ -1,6 +1,25 @@
 {
-  "cycle": 282,
+  "cycle": 283,
   "events": [
+    {
+      "id": "northgate-campus-00283",
+      "cycle": 283,
+      "world_pulse": 452,
+      "at": "2026-12-09T23:04:45.798494+00:00",
+      "region": "northgate-university",
+      "title": "THE CLUBS AND SOCIETIES FAIR",
+      "kind": "community",
+      "participants": [
+        "Dan Roman",
+        "Elliot Ward",
+        "Noah Bell"
+      ],
+      "description": "Tables appear beneath the arcade: architecture, music, rowing, film, natural history, computing and the old debating society. New students drift between them while returning members explain what they actually do, rather than reciting polished pitches.",
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-09T23:04:45.798494+00:00",
+      "inscription": "same-event",
+      "inscription_source": "northgate-campus-engine"
+    },
     {
       "id": "northgate-campus-00282",
       "cycle": 282,
@@ -4577,50 +4596,31 @@
       "occurred_at": "2026-11-09T16:54:21.726422+00:00",
       "inscription": "same-event",
       "inscription_source": "northgate-campus-engine"
-    },
-    {
-      "id": "northgate-campus-00043",
-      "cycle": 43,
-      "world_pulse": 212,
-      "at": "2026-11-09T16:54:09.860071+00:00",
-      "region": "northgate-library",
-      "title": "THE LATE READING ROOM",
-      "kind": "research",
-      "participants": [
-        "Marek Ionescu",
-        "Elliot Ward",
-        "Noah Bell"
-      ],
-      "description": "The oak reading hall settles into its evening rhythm. A student edits a short film in the lower media suite while two others compare notes at a green-shaded lamp. Someone finds a reference that had eluded the group all week and quietly sends the page number around.",
-      "status": "OCCURRED_AND_INSCRIBED",
-      "occurred_at": "2026-11-09T16:54:09.860071+00:00",
-      "inscription": "same-event",
-      "inscription_source": "northgate-campus-engine"
     }
   ],
   "attendance": {
-    "Dan Roman": 216,
+    "Dan Roman": 217,
     "Marek Ionescu": 152,
-    "Elliot Ward": 173,
-    "Noah Bell": 174,
+    "Elliot Ward": 174,
+    "Noah Bell": 175,
     "Adrian Varga": 174
   },
   "last_event": {
-    "id": "northgate-campus-00282",
-    "cycle": 282,
-    "world_pulse": 451,
-    "at": "2026-12-09T23:03:57.744648+00:00",
-    "region": "northgate-library",
-    "title": "THE FILM ARCHIVE CLUB",
-    "kind": "film",
+    "id": "northgate-campus-00283",
+    "cycle": 283,
+    "world_pulse": 452,
+    "at": "2026-12-09T23:04:45.798494+00:00",
+    "region": "northgate-university",
+    "title": "THE CLUBS AND SOCIETIES FAIR",
+    "kind": "community",
     "participants": [
+      "Dan Roman",
       "Elliot Ward",
-      "Marek Ionescu",
-      "Adrian Varga"
+      "Noah Bell"
     ],
-    "description": "The media room screens a short sequence from the university archive. The group pauses on a camera move, rewinds it, and talks about light, scale and continuity. One student makes a note to try the same movement in the campus workshop.",
+    "description": "Tables appear beneath the arcade: architecture, music, rowing, film, natural history, computing and the old debating society. New students drift between them while returning members explain what they actually do, rather than reciting polished pitches.",
     "status": "OCCURRED_AND_INSCRIBED",
-    "occurred_at": "2026-12-09T23:03:57.744648+00:00",
+    "occurred_at": "2026-12-09T23:04:45.798494+00:00",
     "inscription": "same-event",
     "inscription_source": "northgate-campus-engine"
   },

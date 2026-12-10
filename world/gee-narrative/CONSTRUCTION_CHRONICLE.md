@@ -503,3 +503,12 @@ The room-reconstruction bench already skipped source samples whose alpha channel
 A new regression gives a body-hidden pixel one opaque background observation and one otherwise stable observation whose alpha is 254. The plate must count only the opaque witness. Because the configured minimum is two donors, the pixel remains unresolved, its donor-frame index stays empty, and the plate remains partial. The test is added to `core/temporal-scene-plate.test.js`; it confirms the intended guard in the existing algorithm rather than claiming a new reconstruction capability.
 
 The test has been committed, but its package workflow has not yet been inspected. This evidence does not establish that a segmentation model identifies the correct body boundary, and it does not make a partial plate suitable for export. The next construction remains the complete three-frame file-backed path, with the same extracted source frames and masks carried through camera registration, donor reconstruction, batch rendering, and sequence composition.
+
+
+## 2026-12-10 — The room remains when the figure moves
+
+The donor bench now has a small three-frame scene in which the room's colours stay fixed while the body mask crosses three different positions. Each covered location is hidden once and visible twice. The reconstruction must return the original textured colour from those two surviving observations, record two donors, and point to a frame other than the one in which the body occupied that place.
+
+The test also keeps a copy of every source buffer and checks that reconstruction leaves them untouched. This gives the in-memory donor rule a moving silhouette rather than a static hole. It is still a synthetic strip, not a full image or a file-backed production exchange, and it does not prove that an upstream segmentation model finds the correct anatomy.
+
+The test and its construction-state entry are committed as source changes; execution evidence is pending. The existing opacity rule remains in place, so translucent edge samples cannot become donors. The workshop's next practical task is to make this same moving-room arrangement travel through the persisted camera measurement, file-backed scene plate, actual batch renderer, and sequence compositor without changing the source files between stages.

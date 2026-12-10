@@ -705,3 +705,8 @@ When writing a temporal scene-plate artifact, every covered pixel's recorded don
 ### Donor-ledger format capacity
 
 The binary donor-provenance record stores donor counts as unsigned 16-bit values. Scene-plate artifacts therefore accept at most 65,535 registered frames; longer frame ranges are rejected before output creation rather than risking a count that the persisted format cannot represent. This is a serialization limit, not a reconstruction-quality threshold.
+
+
+### Moving-subject donor regression
+
+The temporal scene-plate core test suite includes a three-frame, fixed-camera textured strip with the body mask moving to a different pixel in each frame. Each hidden pixel must be reconstructed from the two frames in which that location is visible, with the exact stationary background colour, two-donor provenance, no unresolved pixels, and unchanged source buffers. This is a synthetic core test; the file-backed camera/plate/batch/sequence chain and real footage remain separate verification work.

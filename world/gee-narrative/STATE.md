@@ -421,3 +421,13 @@ Each item changes status only when evidence exists.
 - This locks down the existing conservative rule in `buildTemporalScenePlate()`: only fully opaque source pixels may become background donors. A partially transparent edge/composite sample must not be promoted into a supposedly clean room pixel.
 - This is test evidence authored on the branch; execution is pending the package workflow. It does not change the reconstruction algorithm, mask semantics, or export readiness. No source footage or local production environment was accessed.
 - Next: complete the three-frame file-backed camera → scene-plate → batch-layer → sequence integration using one unchanged synthetic source exchange.
+
+
+## Moving-subject temporal donor fixture — 2026-12-10
+
+- Added a three-frame synthetic scene-plate regression with a stationary, spatially textured background and a one-pixel body mask that moves across three distinct locations.
+- Each location is hidden in exactly one frame and visible in the other two. The core must reconstruct the original per-location colour from those two opaque observations, record donor count 2, identify a donor frame other than the frame where the body occupied the pixel, and leave no unresolved pixels.
+- The test snapshots all source RGBA buffers and confirms they remain unchanged.
+- This exercises the existing temporal donor algorithm with a moving mask rather than changing its pixel-selection behavior. It is an in-memory synthetic test, not the outstanding file-backed FFmpeg → camera registration → scene plate → batch renderer → sequence compositor integration.
+- Test execution and CI status are not yet verified in this run. readyForExport and pixelSemanticsVerified remain false; no anatomical mask semantics, personal footage, local Mac, Dropbox, or Resolve runtime is claimed.
+- Next: carry a three-frame moving-subject source exchange through file-backed camera registration and scene-plate construction, then join the actual batch renderer and sequence compositor using those same extracted files.

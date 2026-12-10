@@ -9259,3 +9259,154 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 &emsp;&emsp;After dinner, Luke wrote in the notebook while Kirk sat nearby and Chase finally corrected the shelf. He recorded the onset, the sequence, the places where the change had been strongest, and the pleasure he had felt when the others saw it. He noted the creak in the floor, his steady balance, his increased appetite, and the chair that needed replacing. He did not declare himself finished or ready for another wave. Both statements would have been premature.
 
 &emsp;&emsp;When he closed the notebook, Kirk asked if he wanted company upstairs. Luke said yes. Chase called after them that the shelf was level now. Kirk answered that they would believe him when the spirit level confirmed it. Luke shook his head, smiling, and followed Kirk out of the kitchen. Behind them, the house carried on: water running, a cupboard closing, Sal putting away the food. It had made room for another change without needing to become a different house.
+
+## Chapter LXX — The Long Way Home
+
+&emsp;&emsp;The idea was Chase's, which is how Kirk knew it would become expensive, inconvenient, or both. He arrived at Luke's door after ten with a jacket over one shoulder and the expression of a man who had already decided that objections were part of the entertainment. Luke was at the kitchen counter, eating cold roasted potatoes from a bowl. Kirk had been trying to repair the latch on a cupboard. The latch had defeated him in a way that suggested a personal grudge.
+
+&emsp;&emsp;“Shoes,” Chase said.
+
+&emsp;&emsp;Luke looked down at his bare feet. “I admire the confidence with which you assume I own them.”
+
+&emsp;&emsp;“You own several pairs. I've seen them.”
+
+&emsp;&emsp;“You have no idea what happens to shoes in this house.”
+
+&emsp;&emsp;Kirk put the screwdriver down. “Where are we going?”
+
+&emsp;&emsp;“Out.”
+
+&emsp;&emsp;“That's not a place.”
+
+&emsp;&emsp;“It's a direction. Put on a coat.”
+
+&emsp;&emsp;Luke looked at Kirk. Kirk looked at the cupboard, then at the screwdriver, then back at Luke. It was an old exchange between them, almost wordless: the recognition that a bad idea could be improved by having two witnesses, and that Chase was usually worth following even when he had neglected to explain the destination. Luke set the bowl in the sink. The potatoes, he later insisted, were not cold. Kirk remembered them as cold. Chase claimed there had been no potatoes at all.
+
+&emsp;&emsp;They took one car and drove east, away from the bright roads and the familiar places where somebody would know them well enough to ask what they were doing. Chase gave directions in fragments. Kirk objected to every third turn. Luke, in the back seat, kept leaning forward between them to ask whether the plan had a name. It did not. At one point Chase called it Operation Good Judgement, which made Kirk laugh so hard he missed the turn.
+
+&emsp;&emsp;The destination was an old riverside amusement park that had been closed for years, or so Chase said. There was no fence across the service lane, only a chain hanging loose from one post. Beyond it, the park lay in a long, dim arrangement of paths and shuttered stalls, the old carousel roof pale beneath the moon. The river moved beyond the trees. A maintenance light burned near the far end, and somewhere metal tapped gently against metal.
+
+&emsp;&emsp;“This is trespassing,” Kirk said.
+
+&emsp;&emsp;“This is walking,” Chase replied.
+
+&emsp;&emsp;“Walking somewhere we aren't supposed to be.”
+
+&emsp;&emsp;“You make everything sound so prosecutable.”
+
+&emsp;&emsp;Luke stood between them, taking in the empty midway. His shoulders nearly filled the space between the two men, and the jacket Chase had brought for him was already too small across the back. He wore it anyway, unbuttoned, because he liked the weight of it and because Chase had offered it without making a performance of the offer. “How did you find this place?”
+
+&emsp;&emsp;“I have hobbies.”
+
+&emsp;&emsp;“You have browser history,” Kirk said.
+
+&emsp;&emsp;“A rich and varied inner life.”
+
+&emsp;&emsp;They did not go far before a voice called from the maintenance building. A man stepped into the light, older than them, carrying a thermos and wearing a work jacket with a faded park emblem. He did not look frightened or especially surprised. He looked tired, and then amused, as if the three of them were a familiar kind of problem. Chase began an explanation. Kirk interrupted it twice. Luke, who had the advantage of being the largest person present and the least inclined to lie, simply said they had come to look.
+
+&emsp;&emsp;The man listened, took a drink from his thermos, and told them the park was closed because the river path had washed out. The carousel was not safe to enter. The old arcade had flooded. The far footbridge was missing two boards. He had already called the police once that month over teenagers trying to climb the ferris wheel, and he had no desire to do it again.
+
+&emsp;&emsp;“We're not climbing anything,” Luke said.
+
+&emsp;&emsp;“Good,” the man said. “You look like you'd bring the whole thing down.”
+
+&emsp;&emsp;Chase put a hand over his heart. “That's the nicest thing anyone's said to us.”
+
+&emsp;&emsp;The man studied them for another moment, then pointed toward the river overlook. It was outside the damaged section, he said, and the path was sound. They could stand there for a while if they stayed on the lit side and did not touch the equipment. He gave no permission to wander. They accepted the boundary without argument, which surprised Kirk enough that he kept quiet for nearly a minute.
+
+&emsp;&emsp;The overlook had a bench, a low stone wall, and a view of the river bending away beneath the dark. The city lights trembled in it. They sat in a row, Luke in the middle because the bench was broadest there, Chase with one boot on the lower rail, Kirk leaning forward with his hands clasped. Their shoulders touched. The night smelled of wet leaves, river mud, and the faint sweetness of something flowering along the path.
+
+&emsp;&emsp;“You brought us here to look at water,” Kirk said.
+
+&emsp;&emsp;“I brought you here to get out of the house.”
+
+&emsp;&emsp;“We could have gone to a diner.”
+
+&emsp;&emsp;“You always want a diner.”
+
+&emsp;&emsp;“Diners have coffee.”
+
+&emsp;&emsp;“The river has atmosphere.”
+
+&emsp;&emsp;Luke watched the current. “I like it.”
+
+&emsp;&emsp;Chase looked pleased, but tried not to show it. Kirk noticed and let him have the moment. They had all become skilled at seeing the small bids underneath one another's foolishness. Chase could make a night out of a bad turn and a locked gate. Kirk could make a plan out of almost nothing. Luke could make both of them feel that there was room to be exactly as they were, even when they were being unbearable. It was not a balanced arrangement. It was better than balanced.
+
+&emsp;&emsp;“Do you remember the motel?” Chase asked.
+
+&emsp;&emsp;Kirk closed his eyes. “No.”
+
+&emsp;&emsp;“You absolutely do.”
+
+&emsp;&emsp;“I remember a vending machine.”
+
+&emsp;&emsp;“You tried to fix the ice machine with a room key.”
+
+&emsp;&emsp;“That cannot be right.”
+
+&emsp;&emsp;Luke turned toward them. “What motel?”
+
+&emsp;&emsp;“There wasn't a motel,” Kirk said.
+
+&emsp;&emsp;“There was,” Chase said. “There was a storm. There was a wedding reception in the next room. There was a man named Dennis who kept calling Kirk ‘Kevin.’”
+
+&emsp;&emsp;“I was Kevin that weekend,” Kirk said, with the calm of a man who had accepted a false identity for practical reasons and would not be explaining them.
+
+&emsp;&emsp;Luke laughed. “You two went away without me?”
+
+&emsp;&emsp;“You were busy,” Chase said.
+
+&emsp;&emsp;“I was not.”
+
+&emsp;&emsp;“You were emotionally unavailable to the motel.”
+
+&emsp;&emsp;The story grew as they told it. In one version, Kirk had saved a stranded bride's veil from a storm drain. In another, Chase had been mistaken for the groom. Luke claimed to remember receiving a phone call from a payphone at four in the morning, although there had been no payphones at that motel. Kirk said the whole weekend had happened in a different year. Chase insisted they had been there only one night, then described three breakfasts. They did not settle the facts. The memory belonged to all three of them now, which meant it could not be trusted to any one of them.
+
+&emsp;&emsp;A gust came off the water. Luke pulled the jacket closed, and the seams strained across his chest. Kirk reached over to straighten the collar. Luke let him, then caught his wrist gently before he withdrew.
+
+&emsp;&emsp;“I'm glad you came,” Luke said.
+
+&emsp;&emsp;Kirk looked at him. “We came because Chase said shoes.”
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;“And because you looked like you wanted to.”
+
+&emsp;&emsp;“I did.”
+
+&emsp;&emsp;Chase had gone quiet. It was rare enough that both men looked over. He shrugged, embarrassed by their attention. “I thought we should have a night that wasn't about the next thing. No measurements. No repairs. No one trying to work out what a change means before it's happened. Just us being out somewhere.”
+
+&emsp;&emsp;“You could have said that,” Kirk told him.
+
+&emsp;&emsp;“Then you'd have made it a whole thing.”
+
+&emsp;&emsp;“It is a whole thing.”
+
+&emsp;&emsp;“See?”
+
+&emsp;&emsp;Luke put an arm along the back of the bench, behind both of them. It was not a gesture meant to hold them in place. It made a shelter of the space, and they leaned into it as they pleased. For a while nobody spoke. The river carried the lights away and brought them back in broken pieces. Somewhere behind the trees the maintenance man shut a door.
+
+&emsp;&emsp;When they finally stood, Chase suggested they take the long path back. Kirk said the long path was the one with the missing bridge. Chase said he meant the other long path. Luke said there was only one other path and it went directly to the car. They argued about this until the maintenance man called out that the gate would be locked in five minutes. Then they walked briskly, three grown men trying not to look as though they had been told to leave.
+
+&emsp;&emsp;At the car, Chase discovered that he had left his keys on the bench. Kirk stared at him. Luke leaned both hands on the roof and laughed until he had to catch his breath. Chase went back for them, accompanied by a lecture from Kirk that began before he had even shut the door. The keys were not on the bench. They were in Chase's jacket pocket. He returned with them held aloft, offering no defence.
+
+&emsp;&emsp;“I knew that,” he said.
+
+&emsp;&emsp;“Of course,” Kirk replied.
+
+&emsp;&emsp;They found a diner on the way home. It was nearly empty, with a counter polished to a dull shine and a waitress who called everyone sweetheart without looking at them. Luke ordered eggs, sausage, toast, and pancakes, then added another side when Chase said he was going to regret not ordering enough. Kirk had coffee and a plate of fries. Chase ordered pie first and dinner second. The waitress wrote it all down without comment.
+
+&emsp;&emsp;They talked about nothing that needed to be remembered. A ridiculous advert on the television. A man Chase had once worked with who kept a second wallet for coupons. The exact number of times Kirk had been wrong about a road sign. Luke listened, occasionally interrupting to ask for a bite of something, and they passed plates around without ceremony. At some point Chase reached across the table and took Luke's hand, squeezing once before letting go. Kirk put his foot against Chase's under the table. Neither gesture was explained.
+
+&emsp;&emsp;Years later, Luke would say the best part was the river. Kirk would say it was the diner, because the coffee had been unexpectedly good. Chase would remember the maintenance man as a retired magician who had recognized them from television. None of these accounts would be accurate. The night had been a little colder, the park a little less beautiful, and the pie much worse than they claimed. What remained true was that they had gone out together without needing a reason grand enough to justify it. They had been foolish, careful when it mattered, generous with one another, and entirely at home in the company of their friends.
+
+&emsp;&emsp;At the house, the cupboard latch was still broken. Kirk picked up the screwdriver. Chase took the bowl from the sink and put it away. Luke stood in the kitchen with the borrowed jacket over his shoulders, looking at the two men as if he had brought something back from the river that he could not quite name.
+
+&emsp;&emsp;“Same time next week?” Chase asked.
+
+&emsp;&emsp;“No,” Kirk said.
+
+&emsp;&emsp;“Absolutely not,” Luke added.
+
+&emsp;&emsp;They looked at each other, then started suggesting places.
+

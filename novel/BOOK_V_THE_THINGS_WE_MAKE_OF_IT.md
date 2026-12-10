@@ -998,7 +998,6 @@ He did not have to become less Beast to belong. He only had to learn the shape o
 &emsp;&emsp;“I know where I started,” Beast said.
 
 &emsp;&emsp;“You also know where you ended up yesterday. The planter knows too.”
-
 &emsp;&emsp;Beast gave him a look, but there was no real heat in it. He walked the length of the field first, testing the ground. His hooves pressed shallow marks into the damp turf. At the far end he turned and came back more slowly, attending to the way his weight travelled through his hips and shoulders. The field was broad enough, but the ditch narrowed one side and the gate stood at an angle. He pointed both out before anyone suggested a route.
 
 &emsp;&emsp;Joseph unrolled the tape. “Would you like a distance record?”
@@ -1998,7 +1997,6 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 &emsp;&emsp;“We'll need a new baseline,” he said.
 
 &emsp;&emsp;“For me,” Beast replied. “Not for everybody.”
-
 &emsp;&emsp;“For you,” Kirk agreed. “One record, one person, one decision at a time.”
 
 &emsp;&emsp;After the first wave of growth, Tyler asked whether the equipment could still be used safely. He checked the floor, rack, door clearance, and distance between benches. Beast caught him looking at his shoulders. “You can say it.” Tyler shook his head. “I was wondering whether the rack needs moving.” Beast laughed and helped him measure. Their bodies had changed; the work still required a tape, a level surface, and somebody willing to admit a plan was wrong.
@@ -2997,7 +2995,6 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 &emsp;&emsp;The corps had grown together, but it would not have to work as one body. Its strength would be in the differences: men who could measure, build, organise, question, record, teach, negotiate, and make something worth keeping. Some would take the paid work. Some would use the space. Some would do neither. Nobody had to turn a shared event into a permanent occupation.
 
 &emsp;&emsp;Joseph closed the notebook. “We have a project.”
-
 &emsp;&emsp;Kirk looked at the open hall, the half-finished plans, and the men still arguing over the placement of a bench. “We have the beginning of one.”
 
 &emsp;&emsp;“You always leave room for correction.”
@@ -3996,7 +3993,6 @@ Joseph closed the notebook. “And after that?”
 &emsp;&emsp;“I saw.”
 
 &emsp;&emsp;“Rowan likes a plan.”
-
 &emsp;&emsp;“He listens before he makes one.”
 
 &emsp;&emsp;Beast nodded. “He does. I used to think being accommodated meant somebody had decided what was best for me and then arranged the room around it. This is different. They ask, and then they still have to do the work.”
@@ -9042,3 +9038,111 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 &emsp;&emsp;The next morning the new table stood in the kitchen, unfinished but sturdy, its oak top broad enough for every plate and every elbow. Sal had left one corner unplaned, a rough patch he said he would smooth later. Luke ran his palm over it and said it could stay. A table did not have to be perfect to hold a meal. Around it, the men began arguing about where everyone should sit, and the argument changed twice before anyone had poured the coffee. Luke took the chair with the most room, not because it had been set aside for him, but because he liked it. Chad called him “Your Immensity.” Sal called him “Luigi” for no reason anyone could identify. Luke answered to both, rejected a third, and passed the butter to Nico.
 
 &emsp;&emsp;Kirk watched the room fill around the table. The metabod had changed Luke, and the change was still unfolding; now it was changing the ordinary arrangements of the house as well. A chair moved. A doorway was measured. A meal grew larger. Nobody made a shrine of the transformation. They made room, argued about the joinery, ate together, and let Luke decide when the next glass would be poured.
+
+## Chapter LXVIII — More Than Their Hands Could Hold
+
+&emsp;&emsp;The new table had been in use for four days when Luke discovered that the chair at its end no longer fitted him. It was not a dramatic failure. The chair stood squarely on the floor, the joints were sound, and the seat was broad enough; the trouble was that his thighs had grown wider again, and the arms pressed against them whenever he settled back. He tried sitting forward, then sideways, then with one arm resting along the table. Sal watched him experiment over breakfast without saying anything. The others were discussing a delivery, and Luke was grateful that nobody made the chair into a public emergency. When he finally pushed it back, Sal looked over. “That one was never a good chair,” he said. “It has been waiting years for an excuse.” Luke laughed. “You blame the furniture for everything.” “I blame it for what it does.”
+
+&emsp;&emsp;The change had continued overnight. Luke could feel it in the weight of his shoulders when he reached for his coffee, in the way his shirt pulled across his upper back, and in the extra effort required to turn through the narrow passage between the counter and the pantry. His chest had become so broad that the front of his shirt sat farther forward than he expected; his arms had thickened in proportion, and his thighs pressed firmly against the edge of the chair. The growth was not painful. It came with the same warmth and heavy settling he had described before, except that the sensation now seemed to travel through his whole frame at once. He liked the result. He liked it more than he had expected to admit, and he liked that the men were no longer pretending their attention was accidental. What unsettled him was the speed with which an ordinary morning could become a measurement problem.
+
+&emsp;&emsp;“I want to see what changed,” he said. “Not a committee. Just the mirror and whoever wants to come.”
+
+&emsp;&emsp;Kirk rose first. Nico followed, then Dusty, while Sal stayed behind to finish his coffee and promised to bring a tape measure only if Luke asked for one. The full-length mirror in the adjoining room had been moved away from the wall to make space for the new table plans. Luke stood before it in his undershirt and training shorts, looking at himself without trying to pose. His shoulders had become immense, rounded and high, with the traps rising into a thick slope at either side of his neck. His chest projected farther forward, full and heavy, while the separation between the pectorals remained clear. His arms hung with a dense weight beside his torso; his forearms looked almost too substantial for the casual way he held his hands. Below, his thighs had widened again, giving his stance a powerful, planted quality. Nothing had become unfinished or neglected. The change had arrived across him, not as one isolated feature but as a whole new scale.
+
+&emsp;&emsp;“Well,” Dusty said, quietly enough that it did not break the room. “That is a considerable morning.”
+
+&emsp;&emsp;Luke looked at him in the mirror. “You can say what you think.”
+
+&emsp;&emsp;“I think you look extraordinary. I also think that shirt has lost its argument.”
+
+&emsp;&emsp;Nico smiled, but he was looking at Luke's face rather than the shirt. “How do you feel?”
+
+&emsp;&emsp;“Pleased. A little strange. I keep expecting to reach for something and find my old arm there.” Luke lifted one hand, turned it, and watched the movement. “I don't want to be handled like a fragile thing because I'm changing. But I don't want everyone to act as if there are no practical limits either.”
+
+&emsp;&emsp;“Those are not opposites,” Kirk said. “We can admire you and still ask what you need.”
+
+&emsp;&emsp;Luke turned from the mirror. “Then come closer. I want to know what it feels like to stand here with you looking at me, without everyone pretending they have somewhere else to be.”
+
+&emsp;&emsp;They came nearer, but not all at once. Kirk stopped within Luke's reach; Nico stood beside him; Dusty remained a little farther back, giving the others room. Luke looked from one face to another. Their attention was unmistakable, and for once he did not feel obliged to make a joke of it. Kirk's gaze moved over his shoulders and chest, then returned to his eyes. Nico seemed quietly astonished. Dusty looked delighted, though he kept his hands to himself. Luke felt the pleasure of being seen settle into him, warm and direct. He was not an exhibit. He was a man among men who liked what they saw.
+
+&emsp;&emsp;“You can touch my shoulder,” Luke told Kirk. “Just there.”
+
+&emsp;&emsp;Kirk placed his hand against the curve of Luke's deltoid. The contact was brief and careful, not because Luke might break but because Kirk was learning the new scale of him. His palm covered less of the shoulder than he expected. Luke watched Kirk register that fact and smiled. “Still me,” he said. “Just more of me.”
+
+&emsp;&emsp;“I know,” Kirk replied. His hand fell away. “I like seeing you enjoy it.”
+
+&emsp;&emsp;Nico asked whether Luke wanted him to check the fit of the new training harness. Luke said not yet. Dusty asked whether he could take a photograph, and Luke agreed on the condition that it stay in the household archive until he had seen it. The photograph was taken without a scale prop or a staged comparison. Luke stood naturally, one hand resting at his side, his expression open and faintly amused. When Dusty showed him the image, Luke studied it for a long moment. “That's bigger than I thought,” he said. “I mean, I can feel it. But seeing the whole shape at once is different.”
+
+&emsp;&emsp;“Do you want it kept?” Dusty asked.
+
+&emsp;&emsp;“Yes. Keep the original. No edits.”
+
+&emsp;&emsp;By late morning the practical limits had begun to announce themselves. Luke reached for the upper shelf in the pantry and found that his shoulder met the doorframe before his hand reached the jar. He stopped, backed out, and laughed at himself. Sal appeared with a step stool, then paused when Luke gave him a look. “I can get it,” Luke said. “I just need to turn.” Sal moved the stool aside. Luke changed his angle, reached around the frame, and brought the jar down. The small success pleased him more than it should have. He was not interested in having every difficulty solved by another man before he had tried. At the same time, he understood that some things would require new tools, wider passages, or help. The difference was whether the help was offered as collaboration or imposed as a conclusion.
+
+&emsp;&emsp;The training hall gave them a clearer measure of the change. Luke's old bench was still sturdy, but the supports sat too close to his hips, and the bar path no longer matched his comfortable range. Michael checked the equipment while Nico watched Luke's movement. They did not attempt a heavy lift. Instead, Luke tested the empty bar, adjusted his grip, and stopped when his shoulders met the limits of the rack. He was not defeated by it. He was learning what the room could safely accommodate, and what would need to be redesigned. Michael marked the dimensions on a fresh sheet. Luke asked him to keep the old measurements alongside the new ones, not as a record of loss but as a record of change.
+
+&emsp;&emsp;“There will be a point,” Chad said from the doorway, “when we need to build the entire gym around you.”
+
+&emsp;&emsp;“There will be a point when you need to stop talking and help me move this bench,” Luke replied.
+
+&emsp;&emsp;Chad came in at once. “I have been waiting my whole life to be useful to a giant.”
+
+&emsp;&emsp;“You're doing very well.”
+
+&emsp;&emsp;They moved the bench together. Luke took one end and Chad the other, with Michael guiding the feet clear of the floor markings. The bench was heavy, but Luke's new strength made the movement almost effortless. He felt the difference and did not hide his satisfaction. When they set it down, Chad looked up at him. “You could have moved that by yourself.”
+
+&emsp;&emsp;“I could have,” Luke said. “But then I wouldn't have had you to complain to.”
+
+&emsp;&emsp;The men laughed. It was an ordinary exchange, but it mattered to Luke that the others still had a place beside him. He did not want his growth to turn companionship into spectatorship. He wanted to lift with them, argue with them, eat with them, and be interrupted by them. He wanted the room to become larger without the people in it becoming smaller.
+
+&emsp;&emsp;At lunch, Sal served baked rigatoni with sausage and ricotta, a sharp green salad, roasted peppers, and bread warmed with garlic and olive oil. Luke ate more than he had the previous day, though not so much that anyone needed to comment. Sal put another portion near him and said, “You look like a man who has work to do.” Luke accepted it. The conversation moved between the training hall, a delivery that had arrived with the wrong brackets, and Chad's increasingly implausible account of a job he had held in college. Luke listened, laughed, and found that the table felt different beneath his forearms. He could not quite rest them in the old way. He shifted his chair, found a comfortable angle, and continued eating.
+
+&emsp;&emsp;After lunch, the warmth returned. It began in Luke's chest and spread outward through his shoulders, down his arms, and into his back. He set his glass down before the sensation became distracting. The men noticed, but nobody crowded him. Kirk asked whether he wanted the others to stay. Luke said yes. He wanted witnesses, not supervisors.
+
+&emsp;&emsp;The next change was slow enough to watch. His shoulders broadened by degrees, the outer curves becoming fuller as his upper back thickened behind them. His pectorals gained another layer of mass and forward projection, stretching the fabric across his chest. His arms grew heavier, the biceps and triceps filling out together, while his forearms developed a dense, balanced thickness. The change continued through his torso and thighs, preserving the proportion of the whole body even as the scale became difficult to compare with anything in the room. Luke kept his feet planted and breathed steadily. When the warmth faded, he was taller in his bearing if not in height, wider through the frame, and unmistakably more imposing.
+
+&emsp;&emsp;“That's enough for today,” he said.
+
+&emsp;&emsp;No one asked him to continue. Michael brought water. Nico asked whether his balance felt normal. Dusty told him, with complete sincerity, that he looked magnificent. Chad started to say something about needing a larger postcode, then saw Luke's expression and changed it to, “A larger shirt budget.” Luke laughed and drank. The moment did not need a grand announcement. It had happened; they had seen it; Luke had chosen where it ended.
+
+&emsp;&emsp;Later, when the others had gone to put the training hall back in order, Kirk stayed with him in the quiet room. Luke sat on the broad couch, his knees apart, his hands resting heavily on his thighs. The couch had enough room for him, though the cushions sank farther than they had before. Kirk sat beside him, close but not touching.
+
+&emsp;&emsp;“You were watching me,” Luke said.
+
+&emsp;&emsp;“I was.”
+
+&emsp;&emsp;“Did it make you nervous?”
+
+&emsp;&emsp;“A little. Not because I wanted you to stop. Because I could see how much was changing, and I didn't want to assume that liking it meant you weren't allowed to have a difficult moment.”
+
+&emsp;&emsp;Luke looked down at his hands. “I like the difficult parts when they're mine to deal with. I don't like being told what they mean before I've had a chance to find out.”
+
+&emsp;&emsp;“Then I'll try not to do that.”
+
+&emsp;&emsp;“You don't have to be perfect, Kirk.”
+
+&emsp;&emsp;“Good. I wasn't planning to be.”
+
+&emsp;&emsp;Luke turned toward him. “Come closer.”
+
+&emsp;&emsp;Kirk moved in, and Luke put an arm around his shoulders. The embrace was careful at first, then settled when Kirk leaned against him. Luke could feel how much larger his arm had become, how easily it enclosed Kirk without needing to squeeze. He loosened his hold and let Kirk choose the pressure. They stayed that way for a while, listening to the house: a cupboard closing, footsteps overhead, Sal calling to Chad about the missing brackets. Luke liked the contrast between the scale of his body and the ordinary sounds around them. He did not need the world to become grand every time he changed.
+
+&emsp;&emsp;“I don't think the old furniture is going to survive you,” Kirk said.
+
+&emsp;&emsp;“It was never very good furniture.”
+
+&emsp;&emsp;“Sal will be pleased to hear that.”
+
+&emsp;&emsp;“Sal already knows.”
+
+&emsp;&emsp;Kirk rested his head briefly against Luke's shoulder. “You are getting difficult to accommodate.”
+
+&emsp;&emsp;Luke looked toward the doorway, where the new table could just be seen. “Maybe. But I'm not difficult to know.”
+
+&emsp;&emsp;“No,” Kirk said. “You're not.”
+
+&emsp;&emsp;That evening, Michael added the day's measurements to the equipment sheet, Dusty filed the unedited photograph, and Luke wrote his own account in the shared notebook. He described the warmth, the growth, the pleasure of being watched, the annoyance of the pantry frame, and the difference between being helped and being managed. He also wrote that he wanted to continue, though not tonight. The next step would be his to choose. The men could make room, build what was needed, and tell him honestly what they saw. They could admire him without deciding for him.
+
+&emsp;&emsp;Before bed, Luke stood once more before the mirror. His reflection filled more of it than it had that morning. He looked at the width of his shoulders, the heavy sweep of his chest, the thickness of his arms and thighs, and the settled confidence in his stance. He smiled, not because he had reached an endpoint, but because he had stopped expecting one. Somewhere beyond the room, the house continued its small noises. The table would hold breakfast. The old chair would be repaired or retired. The training hall would be measured again. Tomorrow, somebody would need him to pass the salt.
+
+&emsp;&emsp;He switched off the light and left the mirror behind.

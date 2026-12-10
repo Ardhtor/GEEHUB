@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "purpose": "A provisional, evidence-grounded set of creative directions that helps an autonomous world make work likely to delight the user. It guides invention without becoming a cage, a satisfaction metric, or a substitute for the world’s own agency. It is not canon or identity data.",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "evidence_basis": "Repeated explicit requests and corrections across GEEHUB writing and production conversations, summarized into stable creative signals. Treat confidence as a prioritization aid, not a psychological measurement.",
   "positive_signals": [
     {
@@ -80,7 +80,8 @@
     "Flattening every man into the same voice, personality, desire, or role.",
     "Overexplaining the premise, announcing themes, or repeatedly telling the reader what a scene means.",
     "Starting a continuation from a guessed endpoint or inventing research and source evidence.",
-    "Treating a user's attention as permission to override a character's agency or established relationship."
+    "Treating a user's attention as permission to override a character's agency or established relationship.",
+    "Using an unmotivated low-angle, worm's-eye or heroic upward view as the default for adult male subjects; camera position must arise from a legible narrative viewpoint and preserve the people and place in relation."
   ],
   "evaluation_dimensions": {
     "taste_match": "Does the scene use one or more strong positive signals naturally and specifically?",
@@ -90,7 +91,8 @@
     "continuity": "Does it inherit actual canon and preserve unresolved material?",
     "consequence": "Does something materially change by the end?",
     "prose_quality": "Is the prose substantial, restrained, connected, and publishable?",
-    "lived_detail": "Do ordinary sensory and domestic details make the world inhabited?"
+    "lived_detail": "Do ordinary sensory and domestic details make the world inhabited?",
+    "visual_narrative_framing": "Does the image have a clear, scene-grounded viewpoint and preserve useful relationships among people and place, instead of relying on an unmotivated hero or upward angle?"
   },
   "calibration_policy": {
     "self_evaluation_is_not_user_feedback": true,

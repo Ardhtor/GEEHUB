@@ -9146,3 +9146,116 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 &emsp;&emsp;Before bed, Luke stood once more before the mirror. His reflection filled more of it than it had that morning. He looked at the width of his shoulders, the heavy sweep of his chest, the thickness of his arms and thighs, and the settled confidence in his stance. He smiled, not because he had reached an endpoint, but because he had stopped expecting one. Somewhere beyond the room, the house continued its small noises. The table would hold breakfast. The old chair would be repaired or retired. The training hall would be measured again. Tomorrow, somebody would need him to pass the salt.
 
 &emsp;&emsp;He switched off the light and left the mirror behind.
+
+
+## Chapter LXIX — Fuck It's Starting
+
+&emsp;&emsp;“Fuck, it's starting.”
+
+&emsp;&emsp;Luke said it beside the kitchen island, halfway through an argument with Chase about a shelf. Kirk had the spirit level; Chase had the shelf; neither had managed to establish a convincing case for competence.
+
+&emsp;&emsp;“You can't announce that in the middle of a measurement,” Chase said.
+
+&emsp;&emsp;Luke put a hand against his chest. The warmth had returned, stronger than before, gathering behind his shoulders and along his ribs. He looked down, then at Kirk.
+
+&emsp;&emsp;“I wasn't scheduling it.”
+
+&emsp;&emsp;“Thirty seconds would have been enough,” Kirk said. “We were close to finding out whether Chase knows what level means.”
+
+&emsp;&emsp;“I know what level means.”
+
+&emsp;&emsp;“You're holding it upside down.”
+
+&emsp;&emsp;Chase turned the tool around. “I was checking the other side.”
+
+&emsp;&emsp;Luke laughed, and the sound caught as the warmth deepened. Kirk set the level aside. Chase lowered the shelf and stepped back, looking to Luke rather than asking Kirk what to do. The three of them were contemporaries, close enough in age to share the same cultural embarrassments and old arguments. Whatever separated them was temperament and history, not a generational divide. Chase was quicker to turn a difficulty into a joke; Kirk watched more closely before speaking; Luke could do both, usually while pretending he was doing neither.
+
+&emsp;&emsp;“Stay,” Luke said. “Both of you. I want to see what happens.”
+
+&emsp;&emsp;“All right,” Kirk said. “You tell us if that changes.”
+
+&emsp;&emsp;“I will.”
+
+&emsp;&emsp;The change began across Luke's shoulders. They widened by degrees as his upper back thickened behind them, giving his frame a heavier, more imposing breadth. His chest followed, gaining depth and forward projection until his shirt pulled taut. His arms filled out in balance, biceps and triceps growing together, forearms acquiring a dense thickness that made his hands look almost understated. The growth travelled through his torso and legs, keeping the whole body proportionate even as the scale became difficult to compare with anything in the kitchen.
+
+&emsp;&emsp;Chase watched, openly impressed. “That's more than last time.”
+
+&emsp;&emsp;“I had noticed.”
+
+&emsp;&emsp;“I was trying to be supportive.”
+
+&emsp;&emsp;“Try being quiet.”
+
+&emsp;&emsp;Kirk was watching Luke's face as much as his changing body. Luke looked astonished and pleased, but he was not pretending that the experience was effortless. He opened and closed his hands, rolled his shoulders, and adjusted his stance as his weight changed. The floor gave a faint creak beneath him.
+
+&emsp;&emsp;“How does it feel?” Kirk asked.
+
+&emsp;&emsp;“Like my body has made a decision without consulting the furniture.”
+
+&emsp;&emsp;“The furniture has been difficult for some time,” Chase said. “I wouldn't take it personally.”
+
+&emsp;&emsp;Luke looked at them. “You're both very brave from over there.”
+
+&emsp;&emsp;“We're respecting the process,” Chase said.
+
+&emsp;&emsp;“You're respecting the counter.”
+
+&emsp;&emsp;“It's a good counter.”
+
+&emsp;&emsp;Another wave passed through Luke. His chest grew heavier; his back spread; his thighs thickened beneath his shorts. He shifted his feet and tested his balance. The scale pleased him. So did the way Kirk stayed near without assuming that closeness gave him permission to take charge.
+
+&emsp;&emsp;“Do you want a hand?” Kirk asked.
+
+&emsp;&emsp;“Not yet.”
+
+&emsp;&emsp;“Then I'm here.”
+
+&emsp;&emsp;Chase glanced at the abandoned shelf. “I can move this.”
+
+&emsp;&emsp;“You can finish measuring it,” Kirk said.
+
+&emsp;&emsp;“I was doing that before the event.”
+
+&emsp;&emsp;“You were holding it upside down.”
+
+&emsp;&emsp;Luke laughed again. He was grateful that neither man had become solemn simply because something extraordinary had happened. They could pay attention without hovering, admire him without turning him into an assessment, and remain irritating in the familiar ways. It made the room feel like itself.
+
+&emsp;&emsp;When the warmth eased, Luke looked at his reflection in the dark kitchen window. His shoulders occupied more of the frame; his chest projected farther; his arms and legs carried another unmistakable degree of mass. He turned slightly to study his back.
+
+&emsp;&emsp;“I want a photograph,” he said. “Not a posed one. Just what I look like now.”
+
+&emsp;&emsp;“I'll take it,” Chase said.
+
+&emsp;&emsp;“And don't make me look like I'm being presented at a county fair.”
+
+&emsp;&emsp;“There goes my whole concept.”
+
+&emsp;&emsp;Chase took the picture and showed it to Luke before saving it. Kirk stood beside him, their shoulders touching. The kitchen looked smaller in the photograph, and the unfinished shelf remained visible behind them.
+
+&emsp;&emsp;“Keep the shelf in it,” Luke said.
+
+&emsp;&emsp;“For historical accuracy?”
+
+&emsp;&emsp;“For evidence.”
+
+&emsp;&emsp;They finished the shelf after Luke had rested. It took longer than necessary because Chase insisted the spirit level had been right all along, and Kirk refused to let the claim pass unchallenged. Luke sat at the table with water, listening to them argue. The chair was less accommodating than it had been that morning, but he found an angle that worked and made a note to replace it. Nobody rushed to solve every inconvenience before he had decided whether it bothered him.
+
+&emsp;&emsp;Sal brought chicken cutlets with lemon, buttered peas, crisp roasted potatoes, bread, and the last of the peppers from lunch. Chase ate standing up until Sal reminded him that the table was not decorative. Kirk asked whether the warmth had passed. Luke said it had, for now, then stole a potato from Kirk's plate. Kirk let him have it and took the larger cutlet.
+
+&emsp;&emsp;“You saw that,” Luke said.
+
+&emsp;&emsp;“I did.”
+
+&emsp;&emsp;“And you're comfortable with it?”
+
+&emsp;&emsp;“I'm comfortable with you being enormous. I'm less comfortable with theft.”
+
+&emsp;&emsp;“Then guard your dinner.”
+
+&emsp;&emsp;Chase looked between them. “This is what I admire about the household. A man can undergo an unexplained physical transformation and still be held accountable for potatoes.”
+
+&emsp;&emsp;“It's how we maintain standards,” Sal said.
+
+&emsp;&emsp;After dinner, Luke wrote in the notebook while Kirk sat nearby and Chase finally corrected the shelf. He recorded the onset, the sequence, the places where the change had been strongest, and the pleasure he had felt when the others saw it. He noted the creak in the floor, his steady balance, his increased appetite, and the chair that needed replacing. He did not declare himself finished or ready for another wave. Both statements would have been premature.
+
+&emsp;&emsp;When he closed the notebook, Kirk asked if he wanted company upstairs. Luke said yes. Chase called after them that the shelf was level now. Kirk answered that they would believe him when the spirit level confirmed it. Luke shook his head, smiling, and followed Kirk out of the kitchen. Behind them, the house carried on: water running, a cupboard closing, Sal putting away the food. It had made room for another change without needing to become a different house.

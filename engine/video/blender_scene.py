@@ -311,19 +311,22 @@ def build_scene(manifest, output_path, timeline=None, growth_profile=None, previ
     camera = bpy.data.objects.new("Director camera", camera_data)
     scene.collection.objects.link(camera)
     camera_mode = manifest.get("direction", {}).get("camera", "medium")
-    camera_data.lens = float(timeline.get("camera", {}).get("lens_mm", 35)) if timeline else (45 if camera_mode == "low" else 55 if camera_mode == "close" else 48)
+    camera_data.lens = float(timeline.get("camera", {}).get("lens_mm", 50)) if timeline else (55 if camera_mode == "close" else 50)
     scene.camera = camera
+    # Default: a steady standing-height witness position across the room.
+    # Small lateral adjustments preserve spatial continuity instead of staging an orbit.
     camera_shots = [
-        (3.0, -10.0, 3.15),
-        (1.7, -8.6, 2.55),
-        (2.2, -9.0, 2.35),
-        (3.1, -10.2, 2.05),
-        (3.8, -9.8, 2.45),
+        (2.5, -11.4, 2.35),
+        (2.5, -11.4, 2.35),
+        (2.35, -11.55, 2.35),
+        (2.35, -11.55, 2.35),
+        (2.5, -11.4, 2.35),
     ]
     if camera_mode == "low":
-        camera_shots = [(x, y, z - 0.55) for x, y, z in camera_shots]
+        # A low view is a deliberate shot choice, never the baseline camera language.
+        camera_shots = [(x, y, z - 1.15) for x, y, z in camera_shots]
     elif camera_mode == "close":
-        camera_shots = [(x * 0.78, y * 0.82, z) for x, y, z in camera_shots]
+        camera_shots = [(x * 0.82, y * 0.84, z) for x, y, z in camera_shots]
 
     if timeline:
         from timeline_growth import animate_timeline_camera

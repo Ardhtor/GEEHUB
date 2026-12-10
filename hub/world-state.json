@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00274.json",
+  "activeRecording": "./recordings/scheduled-recording-00275.json",
   "activeEncounter": {
-    "regionId": "athletic-commons",
-    "regionName": "ATHLETIC COMMONS",
+    "regionId": "northgate-library",
+    "regionName": "NORTHGATE LIBRARY",
     "subject": {
-      "agent": "joseph",
-      "scale": 20.06,
+      "agent": "chase",
+      "scale": 20.1,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / NORTHGATE UNIVERSITY → ATHLETIC COMMONS / JOSEPH",
+    "intent": "LONG PLAY / NORTHGATE UNIVERSITY → NORTHGATE LIBRARY / CHASE",
     "continuity": [
       "face",
       "identity",
@@ -21,9 +21,9 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 19.94× → 20.06×",
-      "NORTHGATE UNIVERSITY → ATHLETIC COMMONS",
-      "relation: STRENGTH WITHOUT CONFLICT",
+      "scale 20.06× → 20.10×",
+      "NORTHGATE UNIVERSITY → NORTHGATE LIBRARY",
+      "relation: THE LATE LAMPS OF NORTHGATE",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
@@ -37,18 +37,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-12-09T15:32:32.431Z",
+  "snapshot": "2026-12-10T05:57:34.936Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 274,
-    "agent": "joseph",
+    "cycle": 275,
+    "agent": "chase",
     "previousRegionId": "northgate-university",
-    "regionId": "athletic-commons",
-    "relation": "STRENGTH WITHOUT CONFLICT",
+    "regionId": "northgate-library",
+    "relation": "THE LATE LAMPS OF NORTHGATE",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 19.94,
-    "scale": 20.06,
-    "recording": "scheduled-recording-00274",
-    "at": "2026-12-09T15:32:32.431Z"
+    "previousScale": 20.06,
+    "scale": 20.1,
+    "recording": "scheduled-recording-00275",
+    "at": "2026-12-10T05:57:34.936Z"
   }
 }

@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-09T15:32:32.431Z",
+  "generated": "2026-12-10T05:57:34.936Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00275",
+      "at": "2026-12-10T05:57:34.936Z",
+      "from": "geehub-long-play",
+      "to": "chase",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / NORTHGATE UNIVERSITY → NORTHGATE LIBRARY / CHASE",
+      "body": "The world crossed the existing relation \"THE LATE LAMPS OF NORTHGATE\" from NORTHGATE UNIVERSITY into NORTHGATE LIBRARY. Scale increased from 20.06× to 20.10×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00275",
+      "live": true,
+      "regionId": "northgate-library",
+      "previousRegionId": "northgate-university",
+      "relation": "THE LATE LAMPS OF NORTHGATE"
+    },
     {
       "id": "scheduled-long-play-00274",
       "at": "2026-12-09T15:32:32.431Z",
@@ -1488,21 +1503,6 @@
       "regionId": "cat-gardens",
       "previousRegionId": "founders-dormitory",
       "relation": "THE DORM GARDEN PATH"
-    },
-    {
-      "id": "scheduled-long-play-00175",
-      "at": "2026-11-07T23:05:22.869Z",
-      "from": "geehub-long-play",
-      "to": "chase",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / NORTHGATE UNIVERSITY → FOUNDERS DORMITORY / CHASE",
-      "body": "The world crossed the existing relation \"ROOMS ABOVE THE QUADRANGLE\" from NORTHGATE UNIVERSITY into FOUNDERS DORMITORY. Scale increased from 13.66× to 13.70×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00175",
-      "live": true,
-      "regionId": "founders-dormitory",
-      "previousRegionId": "northgate-university",
-      "relation": "ROOMS ABOVE THE QUADRANGLE"
     }
   ]
 }

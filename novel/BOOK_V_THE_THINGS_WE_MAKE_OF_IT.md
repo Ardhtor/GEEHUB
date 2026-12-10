@@ -185,6 +185,40 @@ He left the sentence unfinished in his mind. Tomorrow would change it.
 
 &emsp;&emsp;Kirk stayed after the others had gone and checked the repaired corner with his thumb. Joseph's notes had caught the repair, but not the irritation that had preceded it: the split wood, the wasted first attempt, the stubborn belief that the piece could still be useful. “Keep the word decision,” Kirk said, reading Joseph's page, “but don't make it sound as if I knew what I was doing.” Joseph crossed out an adjective. Kirk approved. That, more than the sentence, made him stay.
 
+&emsp;&emsp;A little later, Kirk brought the frame to the window and asked Joseph to hold it upright while he checked the repaired corner against the light. The wood had dried unevenly. At first glance the joint looked sound; from the side, a thin line showed where the two pieces met. Joseph reached for the filler on the work surface. Kirk caught the movement.
+
+“What's wrong with the line?” he asked.
+
+“Nothing, if the joint is strong.”
+
+“Then why hide it?”
+
+Joseph looked again. He had assumed the finished object should conceal the evidence of its difficulty. Kirk was not asking for praise, and he was not defending a poor repair. He ran a finger along the edge, found a small splinter, and shaved it away with the plane. The seam stayed. The sharpness did not.
+
+“That's the distinction?” Joseph asked.
+
+“That's one of them. I don't want a man catching his sleeve on it. I also don't need the wood to pretend it was never split.”
+
+They tested the frame against the wall. One corner sat proud, so Joseph fetched a narrow offcut and held it behind the lower rail while Kirk checked the level. The frame settled. It would need two proper fixings before anything valuable went inside, but it could stand safely for a short test. Kirk asked Joseph to mark the fixing points; Joseph measured twice, then made the marks lightly enough that they could still be changed.
+
+A groundsman passing the doorway stopped to look. “You putting up a picture?”
+
+“Not yet,” Kirk said.
+
+“Then don't drill until you know what you're showing. That wall gets damp when the weather turns.” He pointed to a faint stain near the skirting. “Paper will curl there.”
+
+Kirk lowered the frame. Joseph looked at the stain, then at the wall on the other side of the room. The first position had seemed obvious because it was empty and well lit. It was not necessarily suitable. They carried the frame to the opposite wall and checked the light there. It was less direct, but the plaster was dry and the passage remained clear.
+
+“That's better,” the groundsman said, and continued on his way.
+
+Joseph had already begun composing a note about the man's useful observation. He stopped himself. The man had not offered to become part of the project, and the information did not need to be turned into a portrait of him. Joseph wrote only the practical point on the back of the measurement sheet: *Check wall condition before fixing; avoid damp patch.*
+
+Kirk read it. “Good. That's something we can use.”
+
+They put the frame flat on the table again. It was still unfinished, still waiting for a purpose, but now they knew where it could go and what would have to be checked before it was mounted. Joseph noticed how different that felt from completing an explanation. The work had not answered what the frame would hold. It had made a future use less likely to fail.
+
+He wrote that down too, then left enough space beneath it for Kirk to disagree.
+
 ## Chapter II — The Name on the Page
 
 Joseph found the owner of the notebook before lunch.

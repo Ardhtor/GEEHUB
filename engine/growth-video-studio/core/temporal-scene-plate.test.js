@@ -163,3 +163,44 @@ test("does not treat partially transparent background samples as scene-plate don
   assert.equal(plate.unresolvedMask[0], 255);
   assert.equal(plate.provenanceFrameIndex[0], -1);
 });
+
+
+test("reconstructs a stationary textured strip as a subject mask moves across three frames", () => {
+  const colors = [[12, 34, 56], [48, 70, 92], [104, 126, 148]];
+  const frames = [0, 1, 2].map((frameIndex) => {
+    const data = new Uint8Array(3 * 4);
+    for (let pixel = 0; pixel < 3; pixel += 1) {
+      data.set([...colors[pixel], 255], pixel * 4);
+    }
+    // A different body location in each frame; the room stays fixed.
+    const body = new Uint8Array(3);
+    body[frameIndex] = 255;
+    return {
+      frame: 20 + frameIndex,
+      timeSeconds: frameIndex * 0.5,
+      source: { width: 3, height: 1, data },
+      bodyMask: { width: 3, height: 1, pixels: body },
+      faceMask: { width: 3, height: 1, pixels: new Uint8Array(3) }
+    };
+  });
+  const original = frames.map(frame => Buffer.from(frame.source.data));
+  const plate = buildTemporalScenePlate(frames, makeRegistration(frames));
+
+  assert.equal(plate.status, "ready-for-composite");
+  assert.equal(plate.counts.hiddenPixels, 3);
+  assert.equal(plate.counts.reconstructedPixels, 3);
+  assert.equal(plate.counts.unresolvedPixels, 0);
+  for (let pixel = 0; pixel < 3; pixel += 1) {
+    assert.deepEqual(
+      Array.from(plate.plate.data.slice(pixel * 4, pixel * 4 + 4)),
+      [...colors[pixel], 255]
+    );
+    assert.equal(plate.donorCount[pixel], 2);
+    assert.equal(plate.coverageMask[pixel], 255);
+    assert.equal(plate.unresolvedMask[pixel], 0);
+    assert.notEqual(plate.provenanceFrameIndex[pixel], 20 + pixel);
+  }
+  frames.forEach((frame, index) => {
+    assert.deepEqual(Buffer.from(frame.source.data), original[index]);
+  });
+});

@@ -665,3 +665,8 @@ Luke, Chase, and Kirk slip away together for an unplanned late-night excursion t
 ## The Kirk Expedition — Chapter XIV, “The Quiet Place He Kept” — 10 December 2026
 
 Kirk invites Michael to spend a private evening together after a difficult, tiring day. Michael responds with practical kindness rather than interrogation: he brings food, asks what kind of company Kirk wants, shares domestic work, matches Kirk's pace on a familiar walk, and speaks plainly about his own limits without making affection conditional. Kirk says he loves Michael; Michael returns the declaration without pressing for promises or disclosure. Their secret relationship remains private, and the chapter does not define exclusivity, reveal the bond to other residents, or alter Kirk's other established relationship continuities. The western shelf investigation proceeds independently.
+
+
+## The Kirk Expedition — Chapter XV, “The Weight He Didn't Have to Carry” — 10 December 2026
+
+The care between Kirk and Michael becomes reciprocal. Michael has a tiring day of being treated as the obvious strong man and expected answer; Kirk invites him privately, prepares supper, listens without demanding an explanation, asks before offering physical comfort, and lets Michael rest without diminishing his strength. Michael accepts care and names the pressure of being assigned a role before he has chosen it. Their private relationship remains secret, and no other relationship continuity is altered. The chapter establishes that neither man is permanently the caretaker or the one who needs care.

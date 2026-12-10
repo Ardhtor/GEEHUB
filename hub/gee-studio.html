@@ -33,11 +33,11 @@ footer{padding:10px 16px;border-top:1px solid var(--line);display:flex;justify-c
 <div class="playhead" id="playhead" style="left:86px"></div></div>
 </section>
 <aside class="side">
-<div><h2 id="pageTitle">THE NEW BASELINE</h2><p id="directorNote">A man discovers that his body is changing. He begins to enjoy the new presence, then deliberately shows it off. The camera remains close enough to witness the duration.</p></div>
+<div><h2 id="pageTitle">THE NEW BASELINE</h2><p id="directorNote">A man notices a change while sharing an ordinary room with other people. The camera stays at a human height and lets their relationships, movement and surroundings explain the scale.</p></div>
 <label class="field">TAKE DURATION <select id="duration"><option value="30">30 seconds</option><option value="45" selected>45 seconds</option><option value="60">60 seconds</option><option value="90">90 seconds</option></select></label>
 <label class="field">GROWTH CEILING / PHASE FOUR <input id="ceiling" type="range" min="2.2" max="4.8" step=".1" value="3.8"><b id="ceilingValue">3.8×</b></label>
-<label class="field">CAMERA DISTANCE <select id="camera"><option value="close">Intimate / close</option><option value="medium">Medium / full figure</option><option value="low">Low angle / monumental</option></select></label>
-<label class="field">DIRECTION / STORY<textarea id="story">He begins uncertain, notices the change, and tests his new strength. The growth is continuous and measured. At phase four he stops growing, admires the result, and turns to show the new silhouette. Slightly unsettling, but beautiful and intentional.</textarea></label>
+<label class="field">CAMERA POSITION <select id="camera"><option value="medium" selected>Eye-level / shared scene</option><option value="close">Close / relational detail</option><option value="low">Low viewpoint / deliberate story beat</option></select></label>
+<label class="field">DIRECTION / STORY<textarea id="story">During an ordinary shared afternoon, a man notices that his body is changing. His friends remain part of the room and continue responding as themselves. He tests how he stands, reaches and moves; they notice what changes between them. The transformation is continuous and physically legible. The final image belongs to the people and place, not to a staged hero reveal.</textarea></label>
 <label class="field">SOURCE FOOTAGE / CHARACTER PERFORMANCE<input id="sourceVideo" type="file" accept="video/*"></label><label class="field">SCORE / ORIGINAL AUDIO<input id="sourceAudio" type="file" accept="audio/*"></label><video id="sourcePlayer" playsinline loop crossorigin="anonymous" style="display:none"></video><audio id="scorePlayer" loop style="display:none"></audio><div class="readout"><div><span>GROWTH RECORD</span><b>CONTINUOUS / NO CUTAWAY</b></div><div><span>MAX PHASE</span><b>04 / LOCKED</b></div><div><span>MEASUREMENTS</span><b id="measure">1.00× / BASELINE</b></div><div><span>RECORD STATE</span><b id="recordState">READY</b></div></div>
 <div class="notice">The take preserves its full authored duration. The final growth ceiling is phase four; no runaway phase-six escalation. Render creates a real WebM recording in this browser.</div>
 <button id="script" type="button">EXPORT DIRECTOR'S SCRIPT</button>
@@ -50,11 +50,11 @@ footer{padding:10px 16px;border-top:1px solid var(--line);display:flex;justify-c
 const $=s=>document.querySelector(s),canvas=$('#picture'),ctx=canvas.getContext('2d'),W=canvas.width,H=canvas.height;
 const state={duration:45,t:0,playing:false,raf:0,recorder:null,chunks:[],audio:null,rendering:false,ceiling:3.8,videoUrl:null,audioUrl:null,videoReady:false,prepPackage:null};
 const scenes=[
-{from:0,to:.1556,name:'ARRIVAL',caption:'He notices the new weight before he understands it.',note:'Establish the man, the room, and the first involuntary change.'},
-{from:.1556,to:.3556,name:'RECOGNITION',caption:'He looks down, then back at the reflection. Something has shifted.',note:'The body begins to register its new proportions. The camera stays with him.'},
-{from:.3556,to:.7111,name:'SUSTAINED GROWTH',caption:'The change continues. Breath, balance, fabric and posture all respond.',note:'One uninterrupted inflation passage. Measurements are sampled throughout.'},
-{from:.7111,to:.8667,name:'PHASE FOUR / HOLD',caption:'The growth settles. He discovers that he likes what he has become.',note:'The phase-four ceiling is locked. The new baseline is retained.'},
-{from:.8667,to:1,name:'DISPLAY',caption:'He turns slowly, letting the room—and the camera—take in the result.',note:'A quiet, confident display. The final state is held rather than inflated further.'}
+{from:0,to:.1556,name:'ARRIVAL',caption:'He is already in the room when the change begins.',note:'Shared-room master at standing eye height. Include his full figure, nearby companions and stable room references; keep the horizon level.'},
+{from:.1556,to:.3556,name:'RECOGNITION',caption:'He tests the unfamiliar weight in his shoulders and stance.',note:'Stay on the same side of the room. Move closer only if an expression or action needs to be read, and keep companions in context.'},
+{from:.3556,to:.7111,name:'SUSTAINED GROWTH',caption:'The change continues through his posture, balance, clothing and movement.',note:'Hold a stable master view. Keep the full-body silhouette, floor contact and room geometry legible; no gratuitous orbit or muscle-only cutaways.'},
+{from:.7111,to:.8667,name:'PHASE FOUR / HOLD',caption:'The growth settles. The others have time to take in what changed.',note:'Keep the established camera position. Let people move naturally; do not manufacture a reveal.'},
+{from:.8667,to:1,name:'DISPLAY',caption:'He turns toward the men with him, pleased with their reaction.',note:'Keep the shared-room composition. Show the relationship and changed proportions together; no low-angle hero pose.'}
 ];
 function fmt(s){const m=Math.floor(s/60),sec=Math.floor(s%60),f=Math.floor((s%1)*24);return String(m).padStart(2,'0')+':'+String(sec).padStart(2,'0')+':'+String(f).padStart(2,'0')}
 function growth(t){const a=state.duration*.3556,b=state.duration*.7111,u=Math.max(0,Math.min(1,(t-a)/(b-a)));return t<a?1:t<b?1+(state.ceiling-1)*(u*u*(3-2*u)):state.ceiling}
@@ -143,25 +143,44 @@ $('#record').addEventListener('click',()=>render().catch(e=>{$('#status').textCo
 function buildProductionPackage(){
  const brief=$('#story').value.trim()||'A subject undergoes a continuous physical transformation and discovers a new presence.';
  const dur=state.duration,ceiling=state.ceiling,camera=$('#camera').value;
- const concept='A controlled, intimate transformation in which the subject becomes increasingly imposing without losing recognizable identity.';
+ const concept='A scene-led transformation shown from a stable standing, human-height viewpoint. The man remains in relation to nearby people and objects; scale is legible through full-body change, movement and room geometry rather than a heroic upward view.';
  const production={
   project:'GEEHUB / '+(brief.slice(0,54).toUpperCase()),brief,audio_file:($('#scoreAsset')?.value.trim()?('assets/'+$('#scoreAsset').value.trim().replaceAll(String.fromCharCode(92),'/').split('/').pop()):null),format:{duration_seconds:dur,fps:24,frame:'16:9',growth_ceiling:ceiling,phase_limit:4},
-  concept:{logline:brief,emotional_arc:['uncertainty','recognition','strain','acceptance','deliberate display'],visual_principle:'slightly off-putting emphasis; intimate scale; grounded physical continuity'},
+  concept:{logline:brief,emotional_arc:['uncertainty','recognition','strain','acceptance','shared response'],visual_principle:'scene-led observation; stable human-height perspective; natural spatial relationships; full-body physical continuity; no unmotivated hero framing'},
   continuity:{identity:'Preserve the recognizable face and baseline identity throughout',body:'Track height, limb length, torso, shoulders, chest, arms and legs proportionally',surface:'Realistic skin response, fabric tension, contact shadow and environmental interaction',record:'Retain uninterrupted source-duration evidence and per-frame timecode'},
-  direction:{camera,language:['establishing full-body scale','intimate observation','slow controlled push-in','continuous locked growth passage','phase-four hold','three-quarter reveal'],movement:'Movement evolves from mechanical precision toward heavier organic confidence'},
+  direction:{
+   camera,
+   camera_language:[
+    'Default viewpoint: standing human eye height, level horizon and natural perspective.',
+    'Establishing composition: medium-wide shared scene with the subject, nearby men and useful room references.',
+    'Transformation composition: stable master view that keeps full-body movement, floor contact and the room legible.',
+    'Move closer only when a particular expression, touch or action becomes the scene focus; return to the shared view afterwards.',
+    'Keep the camera on the same side of the scene unless a character movement gives a reason to change position.',
+    'Use a low viewpoint only when the scene establishes who is looking from below and why.'
+   ],
+   avoid:[
+    'unmotivated low-angle or worm-eye view',
+    'hero-shot dominance',
+    'extreme wide-angle distortion',
+    'tilted horizon',
+    'cropped feet or heads',
+    'isolated physique display when companions are part of the event'
+   ],
+   movement:'Camera movement follows a person or action in the scene; otherwise hold the established view.'
+  },
   scenes:[
-   {id:1,name:'BASELINE / THE ROOM',share:.1556,action:'Establish subject, identity, room geometry and scale references',camera:'wide, still, slight low angle'},
-   {id:2,name:'RECOGNITION',share:.2,action:'Subject notices the first physical deviation; tests posture and balance',camera:'slow push toward face and upper body'},
-   {id:3,name:'CONTINUOUS TRANSFORMATION',share:.3555,action:'Sustain full-duration growth; record silhouette, breath, tension, clothing and balance',camera:'continuous take; no growth cutaways'},
-   {id:4,name:'PHASE FOUR / HOLD',share:.1556,action:'Stop at the defined ceiling; settle the new baseline',camera:'hold; measured orbit or three-quarter angle'},
-   {id:5,name:'DISPLAY / REVEAL',share:.1333,action:'Subject begins to enjoy the new form and deliberately shows it',camera:'slow reveal; close enough to preserve intimacy'}
+   {id:1,name:'BASELINE / THE ROOM',share:.1556,action:'Establish who is present, what they are doing, and the subject’s baseline in the room',camera:'standing eye height; level horizon; medium-wide shared view; natural perspective'},
+   {id:2,name:'RECOGNITION',share:.2,action:'Subject notices the physical change and tests posture and balance while others remain in the scene',camera:'hold the same side and height; modest push-in only if expression or action requires it'},
+   {id:3,name:'CONTINUOUS TRANSFORMATION',share:.3555,action:'Sustain full-duration growth with visible silhouette, breath, fabric, balance and environmental contact',camera:'stable master view; no orbit, tilt, upward angle or growth cutaways unless motivated by an observed action'},
+   {id:4,name:'PHASE FOUR / HOLD',share:.1556,action:'Stop at the defined ceiling and let the people register the new baseline',camera:'hold the established view; let people move naturally within it'},
+   {id:5,name:'DISPLAY / REVEAL',share:.1333,action:'Subject turns toward companions or resumes an ordinary action; their responses carry the moment',camera:'shared three-quarter view from human height; no staged hero reveal'}
   ],
   asset_requirements:[
    {type:'character reference',purpose:'identity and baseline body proportions',generation:'front, three-quarter and side views with consistent face and anatomy'},
    {type:'environment',purpose:'room geometry, floor contact, scale references',generation:'clinical industrial interior with cold blue light and restrained amber accents'},
    {type:'wardrobe',purpose:'fabric response and fit progression',generation:'consistent garment, material detail, tension and deformation states'},
    {type:'growth states',purpose:'intermediate visual continuity',generation:'ordered phase references from baseline through phase four, never skipping intermediate states'},
-   {type:'camera and lighting',purpose:'consistent spatial and photographic grammar',generation:'locked lens and lighting reference across all stages'}
+   {type:'camera and lighting',purpose:'consistent narrative viewpoint and spatial grammar',generation:'locked 50 mm natural perspective at standing eye height, level horizon, enough distance for full figures and companions; vary framing only when the action gives a reason'}
   ],
   motion:{primary:'continuous physically legible transformation',secondary:['breathing','posture adjustment','weight shift','muscle tension','fabric stretch','foot and floor contact','micro-expression'],constraint:'phase four is the maximum; do not inflate into phase six'},
   sound:{layers:['original score','room tone','low mechanical resonance','breath and fabric detail','subtle transition accents'],rule:'music follows the emotional arc and remains synchronized to the uninterrupted growth duration'},
@@ -176,6 +195,9 @@ function buildProductionPackage(){
   '',
   'SCENE PLAN',
   ...production.scenes.map(x=>String(x.id).padStart(2,'0')+' / '+x.name+' — '+x.action+' ['+Math.round(x.share*dur)+'s]'),
+  '',
+  'CAMERA LANGUAGE / '+production.direction.camera_language.join(' '),
+  'CAMERA AVOID / '+production.direction.avoid.join('; '),
   '',
   'ASSET GENERATION',
   ...production.asset_requirements.map(x=>'• '+x.type+' — '+x.purpose),
@@ -225,11 +247,11 @@ function directAndCreate(){
  const lower=brief.toLowerCase();
  const subject=lower.includes('machine')?'the machine-born figure':lower.includes('giant')?'the giant':lower.includes('man')?'the man':'the subject';
  const arc=[
-  {from:0,to:.1556,name:'THE ROOM',caption:'The room holds its breath. '+subject+' enters the frame.',note:'Wide establishing shot. Establish scale, room tone and baseline proportions.'},
-  {from:.1556,to:.3556,name:'FIRST DEVIATION',caption:'A small movement reveals that the old proportions no longer quite apply.',note:'Slow push-in. First measurable deviation; preserve the face and baseline reference.'},
-  {from:.3556,to:.7111,name:'CONTINUOUS GROWTH',caption:'The change gathers force. Every second remains visible; the camera refuses to look away.',note:'One uninterrupted growth passage. Track silhouette, posture, breath, clothing tension and scale.'},
-  {from:.7111,to:.8667,name:'PHASE FOUR / STILLNESS',caption:'At the limit, the movement stops. The new form settles into itself.',note:'Lock phase four. Hold long enough to register the new baseline; no escalation beyond the ceiling.'},
-  {from:.8667,to:1,name:'THE REVEAL',caption:'He turns toward the light, then toward the camera. The new presence is deliberate.',note:'Slow three-quarter reveal, restrained confidence, slightly unsettling intimacy.'}
+  {from:0,to:.1556,name:'THE ROOM',caption:subject+' is already among the others when the scene begins.',note:'Establish the shared space from standing eye height. Keep people, floor and room references together in frame.'},
+  {from:.1556,to:.3556,name:'FIRST DEVIATION',caption:'A small movement reveals that the old proportions no longer quite apply.',note:'Hold the established viewpoint. Move closer only to preserve a meaningful expression or action.'},
+  {from:.3556,to:.7111,name:'CONTINUOUS GROWTH',caption:'The change continues through his balance, clothing and movement as the others respond.',note:'One uninterrupted growth passage in a stable master view. Keep the full-body silhouette and spatial relationships visible.'},
+  {from:.7111,to:.8667,name:'PHASE FOUR / STILLNESS',caption:'At the limit, the movement stops. The new form settles into itself.',note:'Keep the shared view and allow a quiet response from the people present; no camera orbit or forced reveal.'},
+  {from:.8667,to:1,name:'THE REVEAL',caption:'He turns toward his companions. Their response, not the lens, completes the moment.',note:'Shared three-quarter view from human height. The camera holds its place unless the action requires it.'}
  ];
  scenes.splice(0,scenes.length,...arc);
  $('#pageTitle').textContent='DIRECTOR / '+(lower.includes('machine')?'MACHINE TO BEAST':'THE NEW BASELINE');
@@ -243,7 +265,7 @@ function directAndCreate(){
 $('#createVideo').addEventListener('click',directAndCreate);
 
 function download(name,text,type){const blob=new Blob([text],{type}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
-$('#script').addEventListener('click',()=>{const script={project:'GEEHUB / THE NEW BASELINE',director:'GEEHUB',duration_seconds:state.duration,frame_rate:24,continuous_growth_record:true,phase_ceiling:4,growth_ceiling:state.ceiling,camera:$('#camera').value,story:$('#story').value,scenes:scenes.map(s=>({...s})),recording_contract:{preserve_full_duration:true,no_growth_cutaways:true,retain_baseline_reference:true,timecode_per_frame:true,measure_growth_continuously:true},aesthetic:{mood:'slightly off-putting, intimate, clinical, monumental',lighting:'cold blue with restrained amber measurement accents',sound:'low mechanical drone and room resonance'}};download('GEEHUB-directors-script.json',JSON.stringify(script,null,2),'application/json')});
+$('#script').addEventListener('click',()=>{const script={project:'GEEHUB / THE NEW BASELINE',director:'GEEHUB',duration_seconds:state.duration,frame_rate:24,continuous_growth_record:true,phase_ceiling:4,growth_ceiling:state.ceiling,camera:$('#camera').value,story:$('#story').value,scenes:scenes.map(s=>({...s})),recording_contract:{preserve_full_duration:true,no_growth_cutaways:true,retain_baseline_reference:true,timecode_per_frame:true,measure_growth_continuously:true},aesthetic:{mood:'observational, socially situated, physically grounded; intimate only when the action warrants it',lighting:'motivated by the established location and practical sources; no generic clinical grade unless the scene is a laboratory',sound:'scene-specific room tone and physical detail; score follows the emotional movement without a generic drone'}};download('GEEHUB-directors-script.json',JSON.stringify(script,null,2),'application/json')});
 $('#automation').addEventListener('click',()=>{const script=`// GEEHUB RENDER AUTOMATION / browser console or Studio automation hook
 // This automation reproduces the current authored take. It does not replace the editable project.
 (async()=>{

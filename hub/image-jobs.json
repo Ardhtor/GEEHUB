@@ -2,6 +2,23 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-image-00276",
+      "status": "QUEUED",
+      "type": "IMAGE",
+      "sourceRecording": "./recordings/scheduled-recording-00276.json",
+      "map": "./spatial-world.json",
+      "target": "visual-synthesis",
+      "title": "NORTHGATE LIBRARY → THE COMMON TABLE / LUKE",
+      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00276. Travel from NORTHGATE LIBRARY into THE COMMON TABLE through the relation \"CAMPUS AFTER HOURS\". Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 20.10× to 20.13× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
+      "created": "2026-12-10T22:23:49.655Z",
+      "lineage": {
+        "from": "northgate-library",
+        "to": "common-table",
+        "relation": "CAMPUS AFTER HOURS",
+        "cycle": 276
+      }
+    },
+    {
       "id": "scheduled-image-00275",
       "status": "QUEUED",
       "type": "IMAGE",
@@ -3382,23 +3399,6 @@
         "to": "male-harem",
         "relation": "A RELATIONSHIP HAS GEOMETRY",
         "cycle": 77
-      }
-    },
-    {
-      "id": "scheduled-image-00076",
-      "status": "QUEUED",
-      "type": "IMAGE",
-      "sourceRecording": "./recordings/scheduled-recording-00076.json",
-      "map": "./spatial-world.json",
-      "target": "visual-synthesis",
-      "title": "VEYRTHALIS → DEEP LORE / LUKE",
-      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00076. Travel from VEYRTHALIS into DEEP LORE through the relation \"DEPARTURE LEAVES A SHAPE\". Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 7.30× to 7.33× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
-      "created": "2026-10-19T17:07:20.015Z",
-      "lineage": {
-        "from": "veyrthalis",
-        "to": "deep-lore",
-        "relation": "DEPARTURE LEAVES A SHAPE",
-        "cycle": 76
       }
     }
   ]

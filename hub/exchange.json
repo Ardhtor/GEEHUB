@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-10T05:57:34.936Z",
+  "generated": "2026-12-10T22:23:49.655Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00276",
+      "at": "2026-12-10T22:23:49.655Z",
+      "from": "geehub-long-play",
+      "to": "luke",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / NORTHGATE LIBRARY → THE COMMON TABLE / LUKE",
+      "body": "The world crossed the existing relation \"CAMPUS AFTER HOURS\" from NORTHGATE LIBRARY into THE COMMON TABLE. Scale increased from 20.10× to 20.13×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00276",
+      "live": true,
+      "regionId": "common-table",
+      "previousRegionId": "northgate-library",
+      "relation": "CAMPUS AFTER HOURS"
+    },
     {
       "id": "scheduled-long-play-00275",
       "at": "2026-12-10T05:57:34.936Z",
@@ -1488,21 +1503,6 @@
       "regionId": "cedar-house",
       "previousRegionId": "cat-gardens",
       "relation": "GOOD LUCK HAS WHISKERS"
-    },
-    {
-      "id": "scheduled-long-play-00176",
-      "at": "2026-11-08T02:31:23.996Z",
-      "from": "geehub-long-play",
-      "to": "luke",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / FOUNDERS DORMITORY → CAT GARDENS / LUKE",
-      "body": "The world crossed the existing relation \"THE DORM GARDEN PATH\" from FOUNDERS DORMITORY into CAT GARDENS. Scale increased from 13.70× to 13.73×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00176",
-      "live": true,
-      "regionId": "cat-gardens",
-      "previousRegionId": "founders-dormitory",
-      "relation": "THE DORM GARDEN PATH"
     }
   ]
 }

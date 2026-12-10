@@ -28,6 +28,18 @@ Use substantial continuous prose that can inhabit a place over time. Paragraphs 
 
 Narration should feel as if Seth and Nick have held their position long enough to notice a second-order change: not only that a figure is larger, but that the room now reads differently; not only that the light is blue, but that it catches a familiar surface in a changed way; not only that a scene ended, but that its sound or composition remains in the next one. The viewer is invited to look with them, not inserted into a character's private experience.
 
+## Camera grammar — narratively motivated, not heroic by default
+
+The camera is a witness to an event, not a device for announcing how impressive a man is. Its first responsibility is to make the scene understandable: who is present, where they are, what they are doing, and what changes between them.
+
+Use a standing human-height viewpoint, level horizon and natural perspective as the default. Begin with a medium-wide composition that keeps the relevant people, the subject's full body when physical change matters, and useful room or landscape references together. Keep the camera on one side of the scene. Hold that position while the action remains legible. Change distance, height or side only when a person's movement, a new point of attention, or a clearly established observer gives the change a reason.
+
+A low viewpoint is not a shorthand for size, masculinity, admiration or importance. Use it only when the narrative establishes who is looking from below and why: a seated companion, someone on the floor, a stair, a deliberate act of looking up, or a specific dramatic beat. Do not make every man look like a hero towering over the viewer. Avoid unmotivated worm's-eye views, extreme wide-angle distortion, tilted horizons, cropped feet, and frames that isolate a physique when the story is about a group.
+
+Translate mood into visible direction rather than treating mood words as camera instructions. “Monumental” describes a possible impression, not an angle. “Intimate” must identify whose attention anchors the frame and what distance makes sense. “Reveal” must name what new information becomes visible and to whom. “The camera responds” is incomplete until it says whether the camera holds, tracks a person, moves closer, or changes viewpoint—and what action motivates that move.
+
+When the story contains several men, compose them as people in relation: speaking across a table, working beside one another, waiting, watching, teasing, touching, or carrying on with their own business. Their difference in scale can remain visible through posture, spacing, furniture, doorways, reach, clothing and movement. Do not replace those relationships with a single upward portrait. If no camera movement is needed, keep the camera still.
+
 ## Hulum's Cave / Shared Inertia
 
 The goal is to reproduce the felt experience of the source clips, then expand it deliberately. Do not treat Hulum's Cave as a generic label for muscular imagery or as a list of effects. Study actual available source clips and provenance, and distinguish direct observation from inference.

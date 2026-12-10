@@ -88,6 +88,9 @@
       'Immersive fictional game-world scene.',
       'Adult male bodybuilder, recognizable and continuous.',
       'The subject remains continuous while scale changes are visible through body and surroundings.',
+      'Default viewpoint: standing human eye height, level horizon and natural perspective; frame the action as a moment happening in a real place.',
+      'Keep companions and useful environmental references in frame when they belong to the scene; show the subject in relation to people and objects rather than isolating him as a hero portrait.',
+      'Hold the camera on one side of the scene unless movement or a clearly situated observer motivates a change. No upward or worm-eye view unless the scene explicitly establishes who is looking up from below and why.',
       'Direct in-world scene, not a poster, not an infographic.',
       String(title || CONFIG.defaultEncounter.title) + '.',
       (tags || CONFIG.defaultEncounter.tags).join(', ') + '.'

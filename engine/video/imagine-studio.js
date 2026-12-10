@@ -53,7 +53,9 @@ function interpretNaively(raw){
  const additions=[
   "Treat the sentence above as the complete creative intention; do not ask for missing production details.",
   "Make one coherent six-second event with continuous motion, not a slideshow or a sequence of unrelated shots.",
-  "Choose a restrained camera angle and movement that make the action easy to read; keep the subject visible and spatially consistent.",
+  "Use a standing human-height viewpoint, level horizon and natural perspective. Compose a readable shared scene that keeps relevant people, the subject and useful environmental references together.",
+  "Keep the camera on the same side of the scene and hold its position unless a character's movement or a clear point of attention motivates a change.",
+  "Do not use an upward, worm's-eye or heroic low-angle view unless the description establishes who is looking up from below and why.",
   motion ? "Animate the stated action from a clear beginning through a readable middle to a natural settling point; use believable weight, momentum and follow-through." : "Invent a small, plausible physical action that expresses the idea without changing its subject or premise.",
   environment ? "Let the environment respond subtly and continuously to the event; maintain stable geography and consistent lighting." : "Give the scene a coherent, understated environment and consistent lighting.",
   physical ? "Preserve anatomy, proportions, identity and material continuity; use natural deformation and grounded contact." : "Keep shapes, identity, materials and spatial relationships consistent throughout.",

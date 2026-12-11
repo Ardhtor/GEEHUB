@@ -29,6 +29,7 @@ The Tractus is the continuity model underneath that work. It connects events, pl
 
 - [Novel index](novel/README.md) — manuscripts, chapters, continuity, and current writing direction.
 - [Lore index](lore/README.md) — durable motifs, places, mechanisms, and provisional branches.
+- [The Open Country](worlds/OPEN_COUNTRY.md) — the inhabited fictional world and its connected territories.
 - [Worlds](worlds/README.md) — world records and geographic systems.
 - [Characters](characters/README.md) — character records and ensemble continuity.
 - [Deep lore](deep-lore/README.md) — source-rooted mythic and conceptual material.

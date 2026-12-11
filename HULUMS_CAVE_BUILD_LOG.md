@@ -167,3 +167,21 @@ Research notes and catalogue metadata are committed below. The archived Blogspot
 - Attempted direct retrieval of the Blogspot URLs. The research browser returned access errors. No linked media was inspected or marked recovered.
 
 Outstanding: 2009 comic pages and image assets remain unverified; original videos and Quickie derivative remain uninspected; Flash game SWFs remain unavailable. Locked media still requires the creator's authorized access route. No frame-level technical observations were added.
+
+
+## 2026-12-11 — Multi-format index and provenance correction
+
+### Catalogue structure
+- Added `research/hulums-cave/media-index.json` as the master index, separated into videos, Flash games, standalone still images, and comics.
+- Made the X creator timeline and Media tab (`@HulumsCave`) the primary active discovery sources. Original post metadata and the attached media payload are separate evidence records.
+- Added `Maxxgasm` as a user-supplied title lead with unresolved media type and X permalink. It is not merged with `GrowthMaxxx` or `Max-Gazm`.
+- Retained historical 2009 Blogspot/forum leads and the existing game/comic recovery records; Patreon is secondary commentary, not the primary media catalogue.
+
+### Provenance correction
+- Removed `22.mp4` and `3333.mp4` from Hulum-specific inspected clips and moved `22`, `3333`, `4444`, and `/3333.mp4` to an explicitly external general-reference category.
+- Reclassified the former 22/3333 visual reading as analysis of external examples, not Hulum's Cave evidence.
+- Reclassified the SnapVid and WhatsApp Dropbox entries as provenance-unverified candidates. No direct Hulum attribution is established.
+
+### Video inspection boundary
+- The X profile and Media timeline are identified, but this research connection did not retrieve original X video payloads. Mirror/search snippets for “Gym Growth — Public Release” and “Daddy Growth — Public Release” remain post-discovery leads only.
+- No new Hulum video, Flash game, still image, or comic payload is claimed as directly inspected in this update. Original video frame/audio inspection and Flash/SWF recovery remain open tasks.

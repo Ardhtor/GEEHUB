@@ -162,5 +162,22 @@
     "Query Internet Archive for the exact Ultrasize post URLs and recover original page images in sequence.",
     "Locate the creator's earlier site URL from the September 2009 forum migration announcement.",
     "Retry exact 2009 Blogspot URLs through URL-specific archive indexes; verify page captures and embedded image/video payloads separately."
+  ],
+  "source_priority": {
+    "primary_active": "https://x.com/HulumsCave and https://x.com/HulumsCave/media",
+    "note": "X is the primary current public discovery surface. Existing older Blogspot/forum and archive links remain historical recovery leads; Patreon is secondary commentary only."
+  },
+  "stills": {
+    "scope": "Standalone still images, render outputs, previews, and creator-posted image works, excluding comic panels.",
+    "source_url": "https://x.com/HulumsCave/media",
+    "items": [],
+    "status": "not yet enumerated item-by-item; each still requires an original post permalink and image payload"
+  },
+  "unclassified_title_leads": [
+    {
+      "title": "Maxxgasm",
+      "status": "user-supplied title lead; X permalink and media type unresolved",
+      "note": "Do not merge with GrowthMaxxx or Max-Gazm without a creator post linking the names."
+    }
   ]
 }

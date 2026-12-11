@@ -1,0 +1,189 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://geehub.local/schemas/transformation-model.schema.json",
+  "title": "GEEHUB Continuous Transformation Model",
+  "type": "object",
+  "required": [
+    "schema",
+    "id",
+    "version",
+    "status",
+    "character_model",
+    "timebase",
+    "stages",
+    "identity_policy",
+    "environment_response",
+    "evaluation"
+  ],
+  "properties": {
+    "schema": {
+      "const": "geehub.transformation-model/1"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "status": {
+      "enum": [
+        "concept",
+        "blocked",
+        "prototype",
+        "validated",
+        "production"
+      ]
+    },
+    "character_model": {
+      "type": "string"
+    },
+    "timebase": {
+      "type": "object",
+      "required": [
+        "fps",
+        "duration_seconds"
+      ],
+      "properties": {
+        "fps": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "duration_seconds": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "frame_count": {
+          "type": "integer",
+          "minimum": 2
+        }
+      },
+      "additionalProperties": false
+    },
+    "stages": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "start_seconds",
+          "end_seconds",
+          "function",
+          "regional_intensity"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "start_seconds": {
+            "type": "number",
+            "minimum": 0
+          },
+          "end_seconds": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "function": {
+            "enum": [
+              "baseline",
+              "trigger",
+              "onset",
+              "sustain",
+              "escalate",
+              "settle",
+              "continue"
+            ]
+          },
+          "regional_intensity": {
+            "type": "object",
+            "minProperties": 1,
+            "additionalProperties": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "pose_adaptation": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "environment_cues": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "camera_intent": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "identity_policy": {
+      "type": "object",
+      "required": [
+        "preserve_character_identity",
+        "continuous_interpolation",
+        "no_unmotivated_mesh_swap"
+      ],
+      "properties": {
+        "preserve_character_identity": {
+          "const": true
+        },
+        "continuous_interpolation": {
+          "const": true
+        },
+        "no_unmotivated_mesh_swap": {
+          "const": true
+        },
+        "landmarks": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "environment_response": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evaluation": {
+      "type": "object",
+      "required": [
+        "tested",
+        "checks"
+      ],
+      "properties": {
+        "tested": {
+          "type": "boolean"
+        },
+        "checks": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "issues": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

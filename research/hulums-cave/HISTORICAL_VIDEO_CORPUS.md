@@ -4,9 +4,13 @@
 
 **Status:** Active, source-led historical extraction. This document separates creator-documented facts, public archive metadata, directly inspected video evidence, and engineering hypotheses. It is an evolving corpus, not a definitive account of the creator's private production methods.
 
+## Catalogue structure
+
+The master media-type index is [media-index.json](./media-index.json). It separates videos, Flash games, standalone still images, and comics. X / @HulumsCave is the primary active discovery surface; original payload inspection is tracked separately from post metadata. Do not treat a still image or comic page as a video, or a video capture as a playable Flash game.
+
 ## Why this corpus exists
 
-Hulum's Cave is not merely a visual style reference. The creator describes a 15-year practice of CG growth images and animation. The public Patreon archive exposes a substantial sequence of finished videos, work-in-progress posts, archived older works, technical experiments, and a later transition into generative video. GEEHUB should reconstruct that development as a history of works and techniques, then use the actual videos as primary evidence for motion, staging, character continuity, sound, and production grammar.
+Hulum's Cave is not merely a visual style reference. The creator describes a 15-year practice of CG growth images and animation. The creator's X timeline and Media tab are the primary active catalogue: posts are titled and carry the creator's stills, videos, and other media. Historical Blogspot pages, forum links, and surviving source-file archives are recovery routes for early works. Patreon material is secondary commentary only and is not the corpus to inspect. GEEHUB should reconstruct that development as a history of works and techniques, then use the actual videos as primary evidence for motion, staging, character continuity, sound, and production grammar.
 
 The corpus is organized around individual works and their production histories. Other creators are comparative references only.
 
@@ -56,13 +60,26 @@ The public archive includes numbered projects such as Blackridge 1, Blackridge 2
 
 The latest multi-video update identifies three numbered items: 86 Cock Growth Training, 85 After Glow Growth MM, and 84 Camping Growth WIP1. Capture these as archive identifiers, not as an exact chronology of production without further evidence.
 
-## Directly inspected GEEHUB source readings
+## External reference clips — not Hulum's Cave
 
-The repository's media/HULUMS_CAVE_FIRST_READINGS_2026-11-03.md records two supplied short vertical clips, 22.mp4 and 3333.mp4, both 6.04 seconds, 24 fps, 448×672, sampled at 8 and then 24 frames. The observed character is an adult bald, bearded, blue-green male figure in dark grey shorts, staged in a warm industrial-gym environment. The camera is predominantly low and frontal. The action is a sequence of deliberate bodybuilding poses: arms lowered, raised/spread, double-biceps display, hands-at-waist reset, repeated flex hold; the second clip ends with an oblique/near-side turn.
+The clips `22`, `3333`, `4444`, and `/3333.mp4` were explicitly classified by the user as general research examples, not Hulum's Cave material. They are excluded from this historical corpus. The former visual-reading notes for `22.mp4` and `3333.mp4` describe only those external examples; they must not be used as evidence about Hulum's Cave characters, style, staging, or production methods. See `media/HULUMS_CAVE_FIRST_READINGS_2026-11-03.md`, now explicitly classified as external-reference analysis.
 
-The critical finding is that these two clips are pose showcases, not verified progressive growth animations. Apparent changes in size must not be mislabeled as growth: arm position, orientation, framing, and camera crop change the apparent silhouette. The clips provide useful character, pose, and staging evidence, but do not reveal the creator's private rig or software stack.
+The Dropbox files `SnapVid.Net_YPBbLkvp9AQAKdpS_672p.mp4` and `WhatsApp Video 2026-10-31 at 02.10.14.mp4` are source candidates with unverified provenance. No creator-post attribution or direct visual inspection has established that either file is Hulum's Cave media. They remain outside the Hulum corpus.
 
-Dropbox currently contains /3333.mp4 (file id id:tbdqPXHGULQAAAAAAAACSg, 2,340,964 bytes) and a separate source register for the SnapVid and WhatsApp clips. The repository's media/HULUMS_CAVE_SOURCE_REGISTER.json records the latter as canonical originals with same-size possible duplicates. Matching size or filename is not proof of duplication. The 22.mp4 file was not found by exact-name Dropbox search during this pass. The existence of /3333.mp4 does not prove it is byte-for-byte identical to the earlier inspected local clip; verify checksum and media metadata.
+Accordingly, the Hulum-specific `inspected_clips` list is empty until an original creator post and its attached source media have been retrieved and inspected. A filename, Dropbox location, matching file size, mirrored excerpt, or archive title is not proof of provenance or inspection.
+
+## Current X media retrieval boundary
+
+Primary active discovery surfaces:
+
+- Creator timeline: https://x.com/HulumsCave
+- Creator media timeline: https://x.com/HulumsCave/media
+
+The X timeline is where current titles and creator posts should be enumerated. The Media timeline should be walked item by item and each post classified as video, still image, GIF, or mixed-media post. For every video, retain the original X status URL and the attached media payload/file identity separately. Only after the video payload is retrieved should it be probed, checksummed, sampled, and annotated with timestamps and audio notes. For each still, retain its original post, full-resolution image payload, dimensions, and role. Do not infer visual content from text snippets or thumbnails.
+
+In this research environment, the X profile/media pages and several public mirrors did not return retrievable page or media payloads. Search-result snippets for posts such as “Gym Growth — Public Release” and “Daddy Growth — Public Release” are title/creator-text leads only; no source video frames or audio have been inspected from those posts. The old Box.net and Blogspot links likewise remain retrieval leads, not recovered media. This is a retrieval limitation, not evidence that the works or files do not exist.
+
+The previous priority is therefore corrected: identify original X posts and obtain their public attached media payloads first; use historical creator-linked files for earlier eras; keep Patreon-only statements in secondary context. Never mark a work as directly inspected before examining its actual image, video, or playable game payload.
 
 ## Extraction program: every video becomes a historical specimen
 

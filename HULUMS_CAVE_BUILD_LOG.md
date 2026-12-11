@@ -228,3 +228,16 @@ Outstanding: 2009 comic pages and image assets remain unverified; original video
 - Defined their roles, interfaces, feedback loop, evidence/provenance boundaries, generation/evaluation principles, and minimum production-manifest fields.
 - Linked the framework from the Hulum's Cave corpus README. Hulum's Cave remains a historical source lineage; the framework is explicitly GEEHUB's own generative architecture and does not attribute its taxonomy to the original creator.
 - This preserves the current direction as a durable build contract: the objective is cumulative model generation and reusable artifacts, not isolated reference collection or disconnected image output.
+
+
+## 2026-12-11 — First reusable character and transformation models
+
+### Implemented
+- Added `engine/video/schemas/character-model.schema.json` and the first model record at `engine/models/characters/adult-bodybuilder-foundation.json`.
+- Bound the character specification to the existing Blender builder `build_rigged_character` in `engine/video/rigged_character.py`. Captured identity locks, regional body variation ranges, surface/deformation requirements, review checks, and known rig limitations.
+- Added `engine/video/schemas/transformation-model.schema.json` and `engine/models/transformations/progressive-bodybuilder-escalation.json`.
+- The transformation specification defines a 30-second, 24 fps progression with baseline, trigger, sustained growth, escalation, and settle stages; each stage carries regional intensity, pose adaptation, environment cues, and camera intent.
+- Updated the model-generation framework to point to these concrete contracts and records.
+
+### Verification boundary
+The JSON artifacts were written through GitHub. They are prototype specifications only: no Blender execution, rendered mesh, animation, or deformation test is claimed. The current rig builder's growth animation is coarse and uniform; regional intensity from the transformation model is not yet wired into the rig. That integration and a real Blender deformation review are the next engineering tasks.

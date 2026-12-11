@@ -91,6 +91,14 @@ Structured records and searchable aliases are in [HISTORICAL_ANALOGUES.json](./H
 
 Treat the user's remembered viewing period as a user-provided temporal relation, not an independently verified publication chronology. Record similarities as observations; record influence only when separate evidence supports it.
 
+### Recovered analogue-source traces (2026-12-11)
+
+The `#muscru` search now resolves to a MyMusclevideo uploader label `muscru` on public work pages for *heat*, *MUSCLESHOW !!*, and *BIG DADDY*. A separate October 2015 repost page uses the phrase “Jacked-BodyBuilders: home of MUS-CRU” and credits several bodybuilding-photo posts to `uberswol`. This is a useful connective lead, but the identity relationship between MyMusclevideo's `muscru`, the `MUS-CRU` label, and Jacked-BodyBuilders remains unresolved.
+
+The `#uberswol` search finds Tumblr reblog credits under `uberswol-deactivated20181217` and `uberswol2-deactivated20181217`, preserved on a third-party Tumblr mirror in May 2018. The two handles may represent separate or alternate accounts; do not merge them without further evidence. The 2015 aggregation page independently attributes posts to `uberswol`, including bodybuilder-photo entries. This is provenance trail evidence, not original post or media recovery.
+
+See [HISTORICAL_ANALOGUES.json](./HISTORICAL_ANALOGUES.json) for exact source URLs and indexed work leads, and [HISTORICAL_ANALOGUES.md](./HISTORICAL_ANALOGUES.md) for notes. The user's recollection establishes these as sources they viewed during Hulum's earlier active years; this research does not establish that Hulum was influenced by them. The MyMusclevideo video files and Tumblr originals have not been directly inspected.
+
 ## Extraction program: every video becomes a historical specimen
 
 For every work, build a linked record with these layers:

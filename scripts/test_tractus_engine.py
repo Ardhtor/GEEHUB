@@ -1,6 +1,6 @@
 import unittest
 
-from tractus_engine import int_to_roman, roman_to_int
+from tractus_engine import int_to_roman, next_manuscript_heading, roman_to_int
 
 
 class RomanNumeralTests(unittest.TestCase):
@@ -18,6 +18,20 @@ class RomanNumeralTests(unittest.TestCase):
         for number in (1, 12, 49, 73, 99, 2026):
             with self.subTest(number=number):
                 self.assertEqual(roman_to_int(int_to_roman(number)), number)
+
+    def test_book_v_heading_follows_actual_latest_chapter(self):
+        existing = "# The Things We Make of It\n\n## Chapter LXXI — Illud Tempus\n"
+        self.assertEqual(
+            next_manuscript_heading("novel/BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md", "Chapter I: The Morning", existing),
+            "Chapter LXXII — The Morning",
+        )
+
+    def test_book_i_heading_keeps_colon_style(self):
+        existing = "## Chapter LXXII: The Door Left Open\n"
+        self.assertEqual(
+            next_manuscript_heading("novel/BOOK_I_CONTINUATION_03.md", "A New Room", existing),
+            "Chapter LXXIII: A New Room",
+        )
 
 
 if __name__ == "__main__":

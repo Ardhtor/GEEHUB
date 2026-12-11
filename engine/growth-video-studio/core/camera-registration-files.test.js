@@ -776,8 +776,8 @@ test("rejects a mask changed after camera measurement and scene-plate constructi
 
 test("keeps a file-backed scene-plate pixel unresolved when one of two temporal donors is translucent", async () => {
   await withFixture(async fixture => {
-    const pixelX = 20;
-    const pixelY = 30;
+    const pixelX = 8;
+    const pixelY = 50;
     const pixel = pixelY * WIDTH + pixelX;
     const donorFrame = fixture.index.frames[1];
     const sourcePath = path.join(fixture.frameDirectory, donorFrame.file);

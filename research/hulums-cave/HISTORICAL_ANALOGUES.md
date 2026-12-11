@@ -58,8 +58,8 @@ The newly located MyMusclevideo and Tumblr traces are consistent with the user's
 
 ## hispeace — corrected search lead
 
-Correct spelling: `hispeace`. Do not use the erroneous form `hispannc`.
+Canonical spelling: `hispeace`.
 
-The user supplied this correction while refining the historical-analogue search vocabulary on 11 December 2026. The term is indexed as an unresolved parallel-source search lead, not yet as a verified creator identity or work. No platform, creator account, publication date, work title, or original media payload has been established. Do not merge it with `#muscru` or `#uberswol`, and do not infer a relationship to Hulum's Cave beyond its place in the user's ongoing historical search.
+The user supplied this spelling while refining the historical-analogue search vocabulary on 11 December 2026. The term is indexed as an unresolved parallel-source search lead, not yet as a verified creator identity or work. No platform, creator account, publication date, work title, or original media payload has been established. Do not merge it with `#muscru` or `#uberswol`, and do not infer a relationship to Hulum's Cave beyond its place in the user's ongoing historical search.
 
 An initial broad web search returned mostly unrelated uses of the word. Those results were not imported as source evidence. Search the exact forms `hispeace` and `#hispeace` and only promote a result after identifying its original creator post and media.

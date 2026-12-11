@@ -7,6 +7,7 @@ This is the local navigation page for `worlds/`. The lists below link to immedia
 ## The shared world
 
 - [The Open Country](./OPEN_COUNTRY.md) — the inhabited world connecting the territorial societies and places recorded here.
+- [Shabbat and the Shared Day of Rest](./SABBATH_AND_THE_DAY_OF_REST.md) — Jewish Shabbat and God Daddy's chosen weekly Sabbath, with shared protection for rest.
 
 ## Subdirectories
 

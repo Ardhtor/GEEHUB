@@ -21,7 +21,7 @@ Creator activity status and evidence verification are separate fields. A public 
 
 1. **Research.** Search public surfaces, archives, supplied media, and connected file stores. Save each research run under `research/discovery/RESEARCH_RUNS/YYYY-MM-DD/`.
 2. **Provenance.** Record the exact source, date, access state, observed properties, and any missing evidence. Preserve original files and distinguish public metadata from inaccessible or locked media.
-3. **Relationship.** Connect creators, works, characters, references, and production assets with typed edges: `created_by`, `references`, `derived_from`, `depicts`, `continues`, `influences`, or `interpreted_as`. Mark interpretive edges as such.
+3. **Relationship.** Connect creators, works, characters, references, and production assets with typed edges: `created_by`, `references`, `derived_from`, `depicts`, `continues`, `historical_analogue_of`, `influences`, or `interpreted_as`. Use `historical_analogue_of` for parallel historical material; it does not imply influence. Mark interpretive edges as such.
 4. **Production.** Promote only reviewed material into frame studies, audio studies, growth-stage presets, character rigs, Imagine Studio, Blender, or a new production brief.
 
 ## Discovery as part of the active task
@@ -41,6 +41,8 @@ This is an operating rule for the single task instance. It does not claim that e
 Hulum's Cave is the primary historical video corpus for this subsystem. The archive should be read as a production history: early shorts and Flash-era material; forest work and its later echoes; Ultra Size; Laboratory, Loft, Storeroom and Locker Room sequences; WIP-to-final development; remakes; GrowthMaxxx; Growth Serum X; After Glow; Blackridge; and later generative experiments. Comparative creators are useful, but they do not displace this chronology.
 
 The Hulum's Cave corpus is maintained in `research/hulums-cave/`. Public post text, titles, dates, and creator statements are evidence of the public record. They are not substitutes for inspecting the actual video, audio, or project files. Every direct media analysis must identify the exact file or post inspected and what was actually observable.
+
+The comparative analogue layer includes the user-remembered tags `#muscru` and `#uberswol`, recorded in `research/hulums-cave/HISTORICAL_ANALOGUES.json`. They were viewed by the user during Hulum's earlier active years. Keep them as separate historical analogue sources, not as Hulum works or confirmed influences. Search these literal tags when extending the early-era discovery pass; resolve individual creator identities and works before making comparisons.
 
 ## Teal Titan relationship record
 

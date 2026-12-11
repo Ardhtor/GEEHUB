@@ -21,6 +21,10 @@ The Mexiancas are one of the Latino peoples of this world. Their identity should
 
 The world also contains places whose nature is not simply territorial: universities, athletic commons, houses, markets, archives, mythic regions, and environments shaped by transformation. Their relationship to the shared geography should be made clear in the scenes and records that connect them, rather than forced into a single political map.
 
+## A weekly Sabbath
+
+The Open Country protects the Jewish Shabbat from Friday sundown through Saturday nightfall. God Daddy keeps a distinct Sabbath during the same period by his own choice, setting aside command and nonessential work. The wider world makes room for rest without requiring everyone to adopt Jewish religious practice. The lived observance, household variation, and public arrangements are recorded in [Shabbat and the Shared Day of Rest](./SABBATH_AND_THE_DAY_OF_REST.md).
+
 ## How it grows
 
 The Open Country grows by accumulation of lived detail and consequential events. A new settlement begins with people who need somewhere to sleep, a source of water, a route for supplies, and a reason to stay. A road becomes important because people use it. A custom becomes recognizable because it is repeated, questioned, adapted, and passed on. A boundary matters because someone has to maintain it or negotiate across it.

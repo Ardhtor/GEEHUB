@@ -185,3 +185,10 @@ Outstanding: 2009 comic pages and image assets remain unverified; original video
 ### Video inspection boundary
 - The X profile and Media timeline are identified, but this research connection did not retrieve original X video payloads. Mirror/search snippets for “Gym Growth — Public Release” and “Daddy Growth — Public Release” remain post-discovery leads only.
 - No new Hulum video, Flash game, still image, or comic payload is claimed as directly inspected in this update. Original video frame/audio inspection and Flash/SWF recovery remain open tasks.
+
+
+### X video intake route added — 2026-12-11
+- Added `engine/video/fetch_hulums_x_video.py`: accepts a specific public X status URL, attempts original video retrieval with yt-dlp, records post metadata and file SHA-256, probes audio/video streams, extracts timestamped reference frames, and invokes the temporal analyzer.
+- Added `engine/video/HULUMS_X_VIDEO_INTAKE.md` with the primary X source route, commands, authorized fallback, and required human visual/audio review.
+- The intake route is committed but has not yet been run against a verified Hulum status URL. The available X mirrors exposed two titled video leads—“Gym Growth — Public Release” and “Daddy Growth — Public Release”—but no stable original X permalink or retrievable video payload.
+- Current yt-dlp source code includes a Twitter/X status extractor, but current issue reports document X-side JSON and 403 failures. The script records retrieval failure rather than treating a mirror or thumbnail as an inspected video.

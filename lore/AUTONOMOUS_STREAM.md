@@ -3541,3 +3541,11 @@ SETH: Northgate Library opens into an old reading hall of oak galleries, green-s
 NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
 
 Rule: approach extends geography
+
+### Pulse 455 — ATMOSPHERE / THE COMMON TABLE / 2026-12-11T09:40:48.953028+00:00
+
+SETH: Fresh bread is cooling at the end of the oak table. Soup, roasted vegetables, fruit, and water are set out beneath the high windows, with the courtyard doors open to the evening air.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Rule: approach extends geography

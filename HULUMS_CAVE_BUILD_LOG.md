@@ -198,3 +198,10 @@ Outstanding: 2009 comic pages and image assets remain unverified; original video
 - Added `#muscru` and `#uberswol` to `research/hulums-cave/HISTORICAL_ANALOGUES.json` and `.md` as parallel historical analogues the user remembers viewing during Hulum's earlier active years.
 - Added both tags and their normalized spellings to the master media index search layer. Linked the analogue catalogue from the Hulum corpus README and historical video corpus; added the non-causal `historical_analogue_of` relationship type to the Discovery Protocol.
 - Provenance is explicitly user recollection (provided 2026-12-11). Creator identities, platforms, individual works, dates, and source media remain unresolved. No claim of Hulum authorship, collaboration, or influence is made.
+
+
+### Analogue source traces recovered — 2026-12-11
+- Expanded `#muscru` to include the public MyMusclevideo uploader label `muscru` and three page-level video leads: `heat`, `MUSCLESHOW !!`, and `BIG DADDY`. A separate 2015 repost page uses “Jacked-BodyBuilders: home of MUS-CRU” and includes `uberswol` source credits; identity links remain unresolved.
+- Expanded `#uberswol` with Tumblr reblog-source labels `uberswol-deactivated20181217` and `uberswol2-deactivated20181217`, a 2018 third-party reblog mirror, and a 2015 aggregator containing further source credits.
+- Added the located terms and individual work leads to the master media index and documented the retrieval in `HISTORICAL_ANALOGUES.md` and the historical corpus.
+- Search-result and mirror metadata are discovery evidence only. Original MyMusclevideo video payloads and original Tumblr posts/images were not retrieved or visually inspected. No influence/collaboration claim is made.

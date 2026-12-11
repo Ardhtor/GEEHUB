@@ -1,0 +1,45 @@
+{
+  "id": "activity-world-pulse-000463",
+  "created_at": "2026-12-11T16:53:37.081898+00:00",
+  "source": "tractus-world-engine",
+  "kind": "activity-event",
+  "title": "NORTHGATE LIBRARY",
+  "content": "NICK: The world crosses the route from THE COMMON TABLE into NORTHGATE LIBRARY. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: An oak-galleried university library with reading rooms, archives, editing suites, sound collections and late-night study. Relation carried forward: CAMPUS AFTER HOURS.",
+  "lineage": {
+    "event_id": "world-pulse-000463",
+    "event": {
+      "id": "world-pulse-000463",
+      "pulse": 463,
+      "time": "2026-12-11T16:53:37.081898+00:00",
+      "actor": "JOSEPH",
+      "world": "NORTHGATE LIBRARY",
+      "region_id": "northgate-library",
+      "previous_region_id": "common-table",
+      "phase": "CROSSING",
+      "breath": {
+        "cycle": 116,
+        "pulse": 463,
+        "phase": "SETTLE",
+        "world_phase": "CROSSING",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "cross the route and carry the prior state forward"
+      },
+      "source": "worlds/northgate-library/README.md",
+      "desire_state": "continuity",
+      "action": "NICK: The world crosses the route from THE COMMON TABLE into NORTHGATE LIBRARY. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: An oak-galleried university library with reading rooms, archives, editing suites, sound collections and late-night study. Relation carried forward: CAMPUS AFTER HOURS.",
+      "narrative_rule": "meaningful change becomes an outward-facing signal",
+      "relation": "CAMPUS AFTER HOURS",
+      "next_region": null,
+      "pressure": 0.88,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-11T16:53:37.081898+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
+    }
+  },
+  "canon": "unclassified",
+  "dreamable": true,
+  "next_action": "continue from this event's changed world state"
+}

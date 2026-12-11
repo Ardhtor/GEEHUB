@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 756,
-  "updated_at": "2026-12-11T16:53:18.931591+00:00",
+  "event_count": 758,
+  "updated_at": "2026-12-11T16:53:37.227321+00:00",
   "current_location": {
     "id": "colossal-escalation",
     "name": "COLOSSAL ESCALATION",
@@ -34,9 +34,9 @@
       "at": "2026-12-11T16:53:18.803926+00:00"
     },
     "JOSEPH": {
-      "last_event_id": "world-pulse-000459",
+      "last_event_id": "world-pulse-000463",
       "type": "EVENT",
-      "at": "2026-12-11T16:48:52.497942+00:00"
+      "at": "2026-12-11T16:53:37.081898+00:00"
     },
     "GEEHUB": {
       "last_event_id": "world-pulse-000146",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00293",
+    "id": "northgate-campus-00294",
     "type": "EVENT",
-    "title": "THE COURTYARD AFTER RAIN",
-    "body": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
-    "at": "2026-12-11T16:53:18.931591+00:00",
+    "title": "OPEN GYM AND RECOVERY",
+    "body": "The Commons holds an open session for anyone who wants to train. Experienced students help newcomers set up safely, and the recovery wing stays busy with stretching and quiet conversation. The strongest presence in the room is not a contest; it is the ease of people who know one another.",
+    "at": "2026-12-11T16:53:37.227321+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "northgate-campus-00207",
-      "type": "EVENT",
-      "title": "THE NORTHGATE MATCH",
-      "body": "Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.",
-      "at": "2026-11-25T02:58:40.807886+00:00",
-      "source": "northgate-campus-engine"
-    },
-    {
-      "id": "world-pulse-000377",
-      "type": "EVENT",
-      "title": "world-pulse-000377",
-      "body": "SETH: A cat sleeps on the warm stone beside the rosemary bed. Water bowls catch the pale sky, and the sheltered passages remain open between the planted courtyards.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
-      "at": "2026-11-25T12:38:06.096007+00:00",
-      "source": "tractus-world-engine"
-    },
     {
       "id": "northgate-campus-00208",
       "type": "EVENT",
@@ -857,15 +841,31 @@
       "body": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
       "at": "2026-12-11T16:53:18.931591+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000463",
+      "type": "EVENT",
+      "title": "world-pulse-000463",
+      "body": "NICK: The world crosses the route from THE COMMON TABLE into NORTHGATE LIBRARY. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: An oak-galleried university library with reading rooms, archives, editing suites, sound collections and late-night study. Relation carried forward: CAMPUS AFTER HOURS.",
+      "at": "2026-12-11T16:53:37.081898+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00294",
+      "type": "EVENT",
+      "title": "OPEN GYM AND RECOVERY",
+      "body": "The Commons holds an open session for anyone who wants to train. Experienced students help newcomers set up safely, and the recovery wing stays busy with stretching and quiet conversation. The strongest presence in the room is not a contest; it is the ease of people who know one another.",
+      "at": "2026-12-11T16:53:37.227321+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
     "cycle": 116,
-    "pulse": 462,
-    "phase": "EXHALE",
-    "world_phase": "ROUTE_OPEN",
+    "pulse": 463,
+    "phase": "SETTLE",
+    "world_phase": "CROSSING",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "open a route supported by an existing relation"
+    "meaning": "cross the route and carry the prior state forward"
   }
 }

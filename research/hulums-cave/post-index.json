@@ -1,6 +1,6 @@
 {
   "schema": "geehub.hulums-cave.post-index.v1",
-  "source": "https://www.patreon.com/hulumscave/sitemap",
+  "source": "https://x.com/HulumsCave",
   "note": "Curated index of publicly visible post records. Archive post dates are dates of publication, not necessarily dates of production. Locked post/video contents remain uninspected unless separately available.",
   "posts": [
     {
@@ -143,5 +143,42 @@
         "Recent public crawl showed 236 posts and 405 paid members; platform counters are volatile."
       ]
     }
-  ]
+  ],
+  "source_priority": {
+    "primary_active": [
+      {
+        "platform": "X",
+        "account": "@HulumsCave",
+        "url": "https://x.com/HulumsCave",
+        "role": "creator timeline and titled post discovery"
+      },
+      {
+        "platform": "X",
+        "account": "@HulumsCave",
+        "url": "https://x.com/HulumsCave/media",
+        "role": "primary active enumeration of videos, still images, and GIFs"
+      }
+    ],
+    "historical_recovery": [
+      {
+        "platform": "Blogspot",
+        "url": "http://hulumscave.blogspot.com/",
+        "role": "creator-linked early video and comic posts; payload recovery pending"
+      },
+      {
+        "platform": "Evolution Forum archive",
+        "url": "https://archive.musclegrowth.net/threads/11751-p7.html",
+        "role": "creator-authored historical links and publication context"
+      }
+    ],
+    "secondary_only": [
+      {
+        "platform": "Patreon",
+        "url": "https://www.patreon.com/hulumscave",
+        "role": "secondary creator commentary and historic archive metadata; not the primary media index"
+      }
+    ],
+    "access_note": "X profile and Media timeline URLs are known, but individual original X permalinks and attached payload files have not yet been captured in this index."
+  },
+  "secondary_source": "https://www.patreon.com/hulumscave/sitemap"
 }

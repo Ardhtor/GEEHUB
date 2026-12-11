@@ -4,12 +4,24 @@
   "status": "ACTIVE",
   "rule": "Each scheduled cycle advances the inherited world one step. Nothing is reset; each cycle appends memory and queues concrete renderer work.",
   "cadence": "15 minutes",
-  "cycle": 276,
-  "currentAgent": "luke",
-  "currentRegion": "common-table",
-  "scale": 20.13,
-  "lastRun": "2026-12-10T22:23:49.655Z",
+  "cycle": 277,
+  "currentAgent": "tyler",
+  "currentRegion": "northgate-library",
+  "scale": 20.18,
+  "lastRun": "2026-12-11T11:43:13.273Z",
   "history": [
+    {
+      "cycle": 277,
+      "agent": "tyler",
+      "previousRegion": "common-table",
+      "region": "northgate-library",
+      "relation": "CAMPUS AFTER HOURS",
+      "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+      "priorScale": 20.13,
+      "scale": 20.18,
+      "recording": "scheduled-recording-00277",
+      "at": "2026-12-11T11:43:13.273Z"
+    },
     {
       "cycle": 276,
       "agent": "luke",
@@ -1197,21 +1209,9 @@
       "scale": 13.86,
       "recording": "scheduled-recording-00178",
       "at": "2026-11-08T16:22:02.774Z"
-    },
-    {
-      "cycle": 177,
-      "agent": "tyler",
-      "previousRegion": "cat-gardens",
-      "region": "cedar-house",
-      "relation": "GOOD LUCK HAS WHISKERS",
-      "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-      "priorScale": 13.73,
-      "scale": 13.78,
-      "recording": "scheduled-recording-00177",
-      "at": "2026-11-08T09:31:18.045Z"
     }
   ],
-  "previousRegion": "northgate-library",
+  "previousRegion": "common-table",
   "relation": "CAMPUS AFTER HOURS",
   "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
   "regionVisits": {
@@ -1236,7 +1236,7 @@
     "northgate-university": 18,
     "bluewater-quay": 14,
     "lantern-market": 15,
-    "northgate-library": 11,
+    "northgate-library": 12,
     "athletic-commons": 10
   },
   "lastRegionAt": {
@@ -1259,14 +1259,14 @@
     "asset-intake-2026-11-03": "2026-11-03T23:58:00+01:00",
     "procession-of-two-accounts": "2026-11-04T12:02:15+01:00",
     "the-unentered-place": "2026-11-04T18:08:00+01:00",
-    "common-table": "2026-12-10T22:23:49.655Z",
+    "common-table": "2026-12-11T09:40:48.953028+00:00",
     "cedar-house": "2026-12-04T08:25:38.671395+00:00",
     "cat-gardens": "2026-11-26T04:06:09.712770+00:00",
     "founders-dormitory": "2026-11-25T21:59:42.212161+00:00",
     "northgate-university": "2026-12-10T03:44:14.205441+00:00",
     "bluewater-quay": "2026-12-08T03:00:07.478797+00:00",
     "lantern-market": "2026-12-07T13:00:12.606153+00:00",
-    "northgate-library": "2026-12-10T18:59:07.139081+00:00",
+    "northgate-library": "2026-12-11T11:43:13.273Z",
     "athletic-commons": "2026-12-09T23:04:45.689370+00:00"
   }
 }

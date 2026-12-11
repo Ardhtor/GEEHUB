@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00276.json",
+  "activeRecording": "./recordings/scheduled-recording-00277.json",
   "activeEncounter": {
-    "regionId": "common-table",
-    "regionName": "THE COMMON TABLE",
+    "regionId": "northgate-library",
+    "regionName": "NORTHGATE LIBRARY",
     "subject": {
-      "agent": "luke",
-      "scale": 20.13,
+      "agent": "tyler",
+      "scale": 20.18,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / NORTHGATE LIBRARY → THE COMMON TABLE / LUKE",
+    "intent": "LONG PLAY / THE COMMON TABLE → NORTHGATE LIBRARY / TYLER",
     "continuity": [
       "face",
       "identity",
@@ -21,13 +21,13 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 20.10× → 20.13×",
-      "NORTHGATE LIBRARY → THE COMMON TABLE",
+      "scale 20.13× → 20.18×",
+      "THE COMMON TABLE → NORTHGATE LIBRARY",
       "relation: CAMPUS AFTER HOURS",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
-    "previousRegionId": "northgate-library"
+    "previousRegionId": "common-table"
   },
   "rendererContract": "./renderer-contract.json",
   "rendererQueues": {
@@ -37,18 +37,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-12-10T22:23:49.655Z",
+  "snapshot": "2026-12-11T11:43:13.273Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 276,
-    "agent": "luke",
-    "previousRegionId": "northgate-library",
-    "regionId": "common-table",
+    "cycle": 277,
+    "agent": "tyler",
+    "previousRegionId": "common-table",
+    "regionId": "northgate-library",
     "relation": "CAMPUS AFTER HOURS",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 20.1,
-    "scale": 20.13,
-    "recording": "scheduled-recording-00276",
-    "at": "2026-12-10T22:23:49.655Z"
+    "previousScale": 20.13,
+    "scale": 20.18,
+    "recording": "scheduled-recording-00277",
+    "at": "2026-12-11T11:43:13.273Z"
   }
 }

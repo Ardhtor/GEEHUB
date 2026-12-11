@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-10T22:23:49.655Z",
+  "generated": "2026-12-11T11:43:13.273Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00277",
+      "at": "2026-12-11T11:43:13.273Z",
+      "from": "geehub-long-play",
+      "to": "tyler",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / THE COMMON TABLE → NORTHGATE LIBRARY / TYLER",
+      "body": "The world crossed the existing relation \"CAMPUS AFTER HOURS\" from THE COMMON TABLE into NORTHGATE LIBRARY. Scale increased from 20.13× to 20.18×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00277",
+      "live": true,
+      "regionId": "northgate-library",
+      "previousRegionId": "common-table",
+      "relation": "CAMPUS AFTER HOURS"
+    },
     {
       "id": "scheduled-long-play-00276",
       "at": "2026-12-10T22:23:49.655Z",
@@ -1488,21 +1503,6 @@
       "regionId": "common-table",
       "previousRegionId": "cedar-house",
       "relation": "A TABLE IS SET"
-    },
-    {
-      "id": "scheduled-long-play-00177",
-      "at": "2026-11-08T09:31:18.045Z",
-      "from": "geehub-long-play",
-      "to": "tyler",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / CAT GARDENS → CEDAR HOUSE / TYLER",
-      "body": "The world crossed the existing relation \"GOOD LUCK HAS WHISKERS\" from CAT GARDENS into CEDAR HOUSE. Scale increased from 13.73× to 13.78×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00177",
-      "live": true,
-      "regionId": "cedar-house",
-      "previousRegionId": "cat-gardens",
-      "relation": "GOOD LUCK HAS WHISKERS"
     }
   ]
 }

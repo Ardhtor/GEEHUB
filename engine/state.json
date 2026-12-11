@@ -9112,7 +9112,7 @@
       "relation": null,
       "next_region": null,
       "pressure": 0.98,
-      "memory": 1.0,
+      "memory": 1,
       "status": "OCCURRED_AND_INSCRIBED",
       "occurred_at": "2026-12-11T09:40:48.953028+00:00",
       "inscription": "same-event",
@@ -9140,7 +9140,7 @@
     "northgate-university": 18,
     "bluewater-quay": 14,
     "lantern-market": 15,
-    "northgate-library": 11,
+    "northgate-library": 12,
     "athletic-commons": 10
   },
   "last_visits": {
@@ -9164,7 +9164,7 @@
     "northgate-university": 453,
     "bluewater-quay": 442.5,
     "lantern-market": 441.5,
-    "northgate-library": 453.5,
+    "northgate-library": 455.5,
     "athletic-commons": 449.5
   },
   "pressure": 0.98,
@@ -9193,29 +9193,42 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 1,
-  "active_region": "common-table",
-  "current_phase": "ATMOSPHERE",
+  "phase": 0,
+  "active_region": "northgate-library",
+  "current_phase": "LONG_PLAY_CROSSING",
   "current_desire_state": "attention",
   "current_question": "What does this place do while nobody intervenes?",
   "current_narrative_rule": "approach extends geography",
   "next_relation": null,
   "long_play": {
-    "cycle": 276,
-    "agent": "luke",
-    "previous_region_id": "northgate-library",
-    "region_id": "common-table",
-    "region_name": "THE COMMON TABLE",
+    "cycle": 277,
+    "agent": "tyler",
+    "previous_region_id": "common-table",
+    "region_id": "northgate-library",
+    "region_name": "NORTHGATE LIBRARY",
     "relation": "CAMPUS AFTER HOURS",
     "route_mode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previous_scale": 20.1,
-    "scale": 20.13,
-    "recording": "scheduled-recording-00276",
-    "at": "2026-12-10T22:23:49.655Z"
+    "previous_scale": 20.13,
+    "scale": 20.18,
+    "recording": "scheduled-recording-00277",
+    "at": "2026-12-11T11:43:13.273Z"
   },
-  "last_world_change": "2026-12-10T22:23:49.655Z",
-  "scale": 20.13,
+  "last_world_change": "2026-12-11T11:43:13.273Z",
+  "scale": 20.18,
   "external_events": [
+    {
+      "id": "long-play-00277",
+      "type": "CROSSING",
+      "title": "THE COMMON TABLE → NORTHGATE LIBRARY",
+      "body": "The world crossed \"CAMPUS AFTER HOURS\". Scale increased from 20.13× to 20.18×; the earlier location and baseline remain recorded.",
+      "from": "common-table",
+      "to": "northgate-library",
+      "previous_region_id": "common-table",
+      "region_id": "northgate-library",
+      "relation": "CAMPUS AFTER HOURS",
+      "source": "long-play",
+      "at": "2026-12-11T11:43:13.273Z"
+    },
     {
       "id": "long-play-00276",
       "type": "CROSSING",
@@ -10502,19 +10515,6 @@
       "relation": "A TABLE IS SET",
       "source": "long-play",
       "at": "2026-11-08T16:22:02.774Z"
-    },
-    {
-      "id": "long-play-00177",
-      "type": "CROSSING",
-      "title": "CAT GARDENS → CEDAR HOUSE",
-      "body": "The world crossed \"GOOD LUCK HAS WHISKERS\". Scale increased from 13.73× to 13.78×; the earlier location and baseline remain recorded.",
-      "from": "cat-gardens",
-      "to": "cedar-house",
-      "previous_region_id": "cat-gardens",
-      "region_id": "cedar-house",
-      "relation": "GOOD LUCK HAS WHISKERS",
-      "source": "long-play",
-      "at": "2026-11-08T09:31:18.045Z"
     }
   ],
   "last_action": "write-the-unentered-place",

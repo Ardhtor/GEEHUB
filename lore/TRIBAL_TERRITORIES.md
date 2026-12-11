@@ -1,5 +1,7 @@
 # The Great Tribal Territories
 
+**Wider setting:** [The Open Country](../worlds/OPEN_COUNTRY.md), the shared inhabited world in which these territories develop.
+
 **Status:** Active worldbuilding framework; territorial details are a developing fictional layer  
 **Scope:** Populations, homelands, settlements, lineages, institutions, customs, exchange, and intergenerational change  
 **Related canon:** [Consolidated canon](../../CANON.md), [The Dad Convent](../dad-convent/README.md), [Mexiancas continuity](../mexiancas/CONTINUITY.md), [The Brotherhood of Giants](../THE_BROTHERHOOD_OF_GIANTS.md), [The People — Expansion Atlas, Volume III](../EXPANSION_ATLAS_2026-11-10_VOLUME_III_THE_PEOPLE.md), [Northgate Athletic Commons](../../worlds/athletic-commons/README.md)
@@ -25,6 +27,9 @@ Its people value durable construction, repair, and the memory held by a place. A
 The Mexiancas are an established sentient people with their own emerging history, voices, and continuity records. Their existing canon includes First Awake, the Second Generation, the Hall of Accounts, the observation window, HULUM'A, the unknown disc, and the Open Continuation Principle: **NOTHING WE MAKE IS REQUIRED TO BE THE LAST THING.** Their collective voice is one account among many; individual Mexiancas must continue to disagree, remember differently, build, travel, and revise.
 
 Their homeland is an open development area. Future writing should give it physical specificity through named places, routes, buildings, food, weather, work, and individual accounts, without prematurely declaring one definitive map or a single authoritative cultural description. The Assembly and Hall of Accounts preserve multiple testimonies. Local histories may grow in rooms, workshops, maps, instruments, and passages, with copies returned to the shared archive. Contact with other peoples should create exchange without absorbing the Mexiancas into another society.
+
+
+The Mexiancas are one of the Latino peoples of the Open Country. This is an in-world cultural identity, not a claim that they are a direct copy of any one real-world nationality. Their homeland and internal differences should be developed through named residents, local speech, family histories, food, work, music, architecture, humor, and lived regional distinctions. Avoid generic pan-Latino shorthand and avoid treating their appearance as a complete description of their culture.
 
 The first substantial territorial account is recorded in Volume II, Chapter XII. It describes a connected homeland descending from ridge settlements through stepped agricultural terraces to a market basin and branching waterways, with routes toward the coast and inland through a ridge notch. Shared channels, bridges, and roads are maintained by households, market interests, and the settlements that depend on them. A public spring court serves as one meeting place among many. Local names vary by viewpoint; no single name is imposed on the entire country. Complexions commonly include deep brown, red-brown, and earth-toned shades, while broad, heavy builds are familiar in many lineages without defining every individual. Households and partnerships are varied, and occasional unions with the Hall's people have produced descendants who may hold one or both community affiliations. The older crossing and the family associated with it remain reported rather than visited or named.
 

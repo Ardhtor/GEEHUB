@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 754,
-  "updated_at": "2026-12-11T16:53:06.644065+00:00",
+  "event_count": 756,
+  "updated_at": "2026-12-11T16:53:18.931591+00:00",
   "current_location": {
     "id": "colossal-escalation",
     "name": "COLOSSAL ESCALATION",
@@ -29,9 +29,9 @@
       "at": "2026-12-11T16:53:06.488877+00:00"
     },
     "KIRK": {
-      "last_event_id": "world-pulse-000458",
+      "last_event_id": "world-pulse-000462",
       "type": "EVENT",
-      "at": "2026-12-11T16:48:34.053901+00:00"
+      "at": "2026-12-11T16:53:18.803926+00:00"
     },
     "JOSEPH": {
       "last_event_id": "world-pulse-000459",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00292",
+    "id": "northgate-campus-00293",
     "type": "EVENT",
-    "title": "THE MUSIC SOCIETY REHEARSAL",
-    "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
-    "at": "2026-12-11T16:53:06.644065+00:00",
+    "title": "THE COURTYARD AFTER RAIN",
+    "body": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
+    "at": "2026-12-11T16:53:18.931591+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "northgate-campus-00206",
-      "type": "EVENT",
-      "title": "A ROOM FULL OF PROJECTS",
-      "body": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
-      "at": "2026-11-25T01:26:15.587172+00:00",
-      "source": "northgate-campus-engine"
-    },
-    {
-      "id": "world-pulse-000376",
-      "type": "EVENT",
-      "title": "world-pulse-000376",
-      "body": "SETH: A line becomes visible between FOUNDERS DORMITORY and CAT GARDENS. The archive names the relation \"THE DORM GARDEN PATH\".\n\nNICK: A quiet path from the residential courtyard joins the Cat Gardens, where the resident cats are considered a good sign for the day. The current place remains visible; the route is open, but nobody has crossed it yet.",
-      "at": "2026-11-25T02:58:40.724113+00:00",
-      "source": "tractus-world-engine"
-    },
     {
       "id": "northgate-campus-00207",
       "type": "EVENT",
@@ -857,15 +841,31 @@
       "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
       "at": "2026-12-11T16:53:06.644065+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000462",
+      "type": "EVENT",
+      "title": "world-pulse-000462",
+      "body": "SETH: A line becomes visible between THE COMMON TABLE and NORTHGATE LIBRARY. The archive names the relation \"CAMPUS AFTER HOURS\".\n\nNICK: Students drift from the library to the Common Table for supper, carrying conversations from the reading rooms into the evening. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "at": "2026-12-11T16:53:18.803926+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00293",
+      "type": "EVENT",
+      "title": "THE COURTYARD AFTER RAIN",
+      "body": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
+      "at": "2026-12-11T16:53:18.931591+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
     "cycle": 116,
-    "pulse": 461,
-    "phase": "HOLD",
-    "world_phase": "MEMORY",
+    "pulse": 462,
+    "phase": "EXHALE",
+    "world_phase": "ROUTE_OPEN",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "retain a detail without forcing change"
+    "meaning": "open a route supported by an existing relation"
   }
 }

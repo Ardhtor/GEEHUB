@@ -1,0 +1,165 @@
+{
+  "schema": "geehub.character-model/1",
+  "id": "adult-bodybuilder-foundation",
+  "version": 1,
+  "status": "prototype",
+  "identity": {
+    "display_name": "Adult Bodybuilder Foundation",
+    "adult": true,
+    "identity_locks": [
+      "adult male subject",
+      "stable head and face identity",
+      "recognizable shoulder-to-waist relationship",
+      "consistent limb pairing"
+    ],
+    "visual_references": [],
+    "expression_profile": [
+      "calm",
+      "self-possessed",
+      "responsive"
+    ],
+    "bearing": [
+      "grounded stance",
+      "confident balance",
+      "natural weight distribution"
+    ]
+  },
+  "body_model": {
+    "representation": "unified-mesh",
+    "regions": {
+      "chest": {
+        "baseline": 1,
+        "variation": [
+          1,
+          1.8
+        ],
+        "priority": "signature",
+        "notes": "Rounded, forward-projecting pectoral mass with a clear central separation; preserve natural transition into deltoids and torso."
+      },
+      "shoulders": {
+        "baseline": 1,
+        "variation": [
+          1,
+          1.7
+        ],
+        "priority": "high"
+      },
+      "back": {
+        "baseline": 1,
+        "variation": [
+          1,
+          1.7
+        ],
+        "priority": "high"
+      },
+      "arms": {
+        "baseline": 1,
+        "variation": [
+          1,
+          1.7
+        ],
+        "priority": "high"
+      },
+      "quadriceps": {
+        "baseline": 1,
+        "variation": [
+          1,
+          1.8
+        ],
+        "priority": "signature",
+        "notes": "Full swept development; retain knee landmarks and believable gait mechanics."
+      },
+      "lower_body": {
+        "baseline": 1,
+        "variation": [
+          1,
+          1.7
+        ],
+        "priority": "high"
+      }
+    },
+    "deformation_policy": {
+      "identity_preservation": true,
+      "continuity": "continuous",
+      "balance_adaptation": true,
+      "surface_quality": [
+        "smooth continuous skin surface",
+        "natural anatomical transitions",
+        "stable silhouette through motion"
+      ],
+      "forbidden_artifacts": [
+        "detached muscle balloons",
+        "visible weight seams",
+        "triangular lattice surface texture",
+        "unmotivated mesh popping"
+      ]
+    }
+  },
+  "rig": {
+    "builder": "engine/video/rigged_character.py",
+    "entrypoint": "build_rigged_character",
+    "coordinate_system": "Z-up; subject faces -Y",
+    "required_controls": [
+      "root",
+      "pelvis",
+      "spine",
+      "chest",
+      "neck",
+      "head",
+      "clavicle.L/R",
+      "upper_arm.L/R",
+      "forearm.L/R",
+      "hand.L/R",
+      "thigh.L/R",
+      "shin.L/R",
+      "foot.L/R"
+    ],
+    "known_limitations": [
+      "Current growth pass scales selected torso and limb bones uniformly; it is not yet region-specific.",
+      "Distance-weighted nearest-segment skinning is a prototype and requires deformation testing.",
+      "Facial rig, hands, feet, muscle sliding, and corrective shapes need dedicated development."
+    ]
+  },
+  "continuity": {
+    "same_subject_across_states": true,
+    "preserve_face": true,
+    "preserve_proportional_relationships": true,
+    "allowed_changes": [
+      "muscle volume",
+      "overall scale",
+      "regional proportions",
+      "posture adapted to mass",
+      "wardrobe fit",
+      "expression"
+    ],
+    "review_checks": [
+      "compare head and face landmarks across keyframes",
+      "inspect front, side, and three-quarter silhouettes",
+      "check feet remain grounded",
+      "check joints and skinning at shoulders, elbows, hips, and knees",
+      "review intermediate frames for popping"
+    ]
+  },
+  "provenance": {
+    "classification": "original-geehub",
+    "sources": [
+      {
+        "ref": "engine/video/rigged_character.py",
+        "relationship": "implementation",
+        "verification": "verified"
+      },
+      {
+        "ref": "engine/MODEL_GENERATION_FRAMEWORK.md",
+        "relationship": "implementation",
+        "verification": "verified"
+      }
+    ],
+    "notes": "A reusable GEEHUB procedural foundation. This record is a specification, not a claim that the Blender mesh has been rendered or deformation-tested."
+  },
+  "evaluation": {
+    "tested_in_blender": false,
+    "issues": [
+      "First implementation pass requires Blender execution and visual review before status can advance to validated."
+    ]
+  }
+}

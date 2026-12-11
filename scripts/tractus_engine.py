@@ -26,7 +26,7 @@ CONTEXT_SOURCES = (
     ("lore/ATTENTION_ENGINE.md",4000),("lore/DEEP_LORE.md",6000),
     ("lore/INSTITUTE_OF_BECOMING.md",7000),("lore/ECONOMY_OF_FAVOURS.md",6000),
     ("lore/GOD_PENIS_IDOL_CYCLE.md",6000),("engine/campus-life.json",5000),
-    ("engine/tractus_narrative_queue.json",8000),
+    ("engine/tractus_narrative_queue.json",12000),
     ("engine/preference_profile.json",6000),("engine/preference_feedback.jsonl",5000))
 MAX_CHAPTER_CHARS = 55000
 API_URL = "https://api.openai.com/v1/responses"
@@ -48,11 +48,24 @@ def read_json(path):
     if not isinstance(value,dict): fail(f"Expected JSON object: {path}")
     return value
 
+def extract_heading_section(content, marker):
+    """Return one manifest section without importing unrelated later sections."""
+    start=content.find(marker)
+    if start<0:
+        return ""
+    end=content.find("\n### ",start+len(marker))
+    return content[start:end if end>=0 else None].strip()
+
 def collect_context():
     parts=[]
     for rel,limit in CONTEXT_SOURCES:
         p=ROOT/rel
         if p.is_file(): parts.append("===== "+rel+" =====\n"+p.read_text(encoding="utf-8")[-limit:])
+    manifest=ROOT/"novel/MANIFEST.md"
+    if manifest.is_file():
+        section=extract_heading_section(manifest.read_text(encoding="utf-8"),"### Book V")
+        if section:
+            parts.append("===== Book V manifest continuity =====\n"+section)
     parts.append("===== Recent narrative commits =====\n"+git("log","-6","--format=%h %s","--",*ALLOWED_FILES,check=False).stdout)
     return "\n\n".join(parts)
 

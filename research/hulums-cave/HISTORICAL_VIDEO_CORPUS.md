@@ -83,6 +83,14 @@ In this research environment, the X profile/media pages and several public mirro
 
 The previous priority is therefore corrected: identify original X posts and obtain their public attached media payloads first; use historical creator-linked files for earlier eras; keep Patreon-only statements in secondary context. Never mark a work as directly inspected before examining its actual image, video, or playable game payload.
 
+## Comparative historical analogues
+
+The user identifies `#muscru` and `#uberswol` as historical analogues they viewed during Hulum's earlier active years. They belong in the comparative discovery layer because they were part of the historical viewing context around the Hulum material. They are not Hulum's Cave works, and this recollection does not establish collaboration, authorship, endorsement, or influence.
+
+Structured records and searchable aliases are in [HISTORICAL_ANALOGUES.json](./HISTORICAL_ANALOGUES.json); the accompanying [historical analogue notes](./HISTORICAL_ANALOGUES.md) preserve the provenance boundary. Current search terms are `#muscru` / `muscru` and `#uberswol` / `uberswol`. Individual creator identities, platforms, titles, dates, and original media have not yet been established. Future retrieval should enumerate the individual works and classify each as video, playable game, still image, comic, or another media type before comparing it with Hulum's Cave.
+
+Treat the user's remembered viewing period as a user-provided temporal relation, not an independently verified publication chronology. Record similarities as observations; record influence only when separate evidence supports it.
+
 ## Extraction program: every video becomes a historical specimen
 
 For every work, build a linked record with these layers:

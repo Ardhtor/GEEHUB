@@ -205,3 +205,10 @@ Outstanding: 2009 comic pages and image assets remain unverified; original video
 - Expanded `#uberswol` with Tumblr reblog-source labels `uberswol-deactivated20181217` and `uberswol2-deactivated20181217`, a 2018 third-party reblog mirror, and a 2015 aggregator containing further source credits.
 - Added the located terms and individual work leads to the master media index and documented the retrieval in `HISTORICAL_ANALOGUES.md` and the historical corpus.
 - Search-result and mirror metadata are discovery evidence only. Original MyMusclevideo video payloads and original Tumblr posts/images were not retrieved or visually inspected. No influence/collaboration claim is made.
+
+
+## 2026-12-11 — Historical analogue spelling correction
+
+- Corrected the search vocabulary to `hispeace`; the erroneous spelling `hispannc` is not retained as an alias or query.
+- Added `hispeace` as an unresolved historical-analogue search lead in `research/hulums-cave/HISTORICAL_ANALOGUES.json` and the media index.
+- No creator identity, platform, work, or original media payload is yet verified. It is not merged with `#muscru`, `#uberswol`, or Hulum's Cave.

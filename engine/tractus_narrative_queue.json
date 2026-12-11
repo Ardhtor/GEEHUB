@@ -6,9 +6,9 @@
     {
       "id": "main-manuscript",
       "priority": 2,
-      "target": "novel/BOOK_I_CONTINUATION_03.md",
-      "state": "The latest chapter is LXXII, The Door Left Open. The first man has returned from beneath the seventh well carrying the eyes of the darkness. Continue with the consequences of his return and the altered house; allow the characters to respond before escalating again.",
-      "next_pressure": "What does the returned man remember, what has changed in his relationship with Luke and Joseph, and how does the house accommodate a person who is both familiar and newly changed?"
+      "target": "novel/BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md",
+      "state": "Book V, The Things We Make of It, currently ends at Chapter LXXI, “Illud Tempus.” Kirk, Nico, Luke, Chase, Michael, Dusty, Gabe, Chad, and Joseph spent an afternoon among the redwoods, shared food and jokes, and returned to the cabin for supper and a quiet evening on the porch. The clearing has become a place they can return to. The experience did not solve anything or sever ordinary life; the men expect to make coffee, pack, and return to their familiar routines in the morning.",
+      "next_pressure": "Continue from the actual morning after the redwood afternoon. Let the men wake, make coffee, pack, discover who left a jacket or other small object outside, and decide how the experience changes their ordinary plans. Give the men different memories and interpretations rather than a single group conclusion. Let any decision to revisit the grove become practical and voluntary. Preserve established relationships and distinct voices. Make a new consequence emerge from what they choose; do not manufacture a revelation or repeat the previous chapter's atmosphere."
     },
     {
       "id": "romance-and-domestic-life",

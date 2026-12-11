@@ -497,5 +497,38 @@
       "provenance-unverified"
     ],
     "rule": "Never move a record to directly-inspected without inspecting the actual original payload."
+  },
+  "x_post_leads": [
+    {
+      "title": "Gym Growth — Public Release",
+      "media_type": "video",
+      "creator_handle": "@HulumsCave",
+      "discovery_source": "Sotwe mirror result on a third-party profile",
+      "discovery_url": "https://www.sotwe.com/SimnBarrnAcua1?lang=en",
+      "discovery_excerpt": "Creator post describes a quick LTX video testing a new LoRA.",
+      "canonical_x_permalink": null,
+      "payload_url": null,
+      "status": "mirror snippet found; original X status permalink and video bytes not retrieved"
+    },
+    {
+      "title": "Daddy Growth — Public Release",
+      "media_type": "video",
+      "creator_handle": "@HulumsCave",
+      "discovery_source": "TwStalker mirror result on a third-party profile",
+      "discovery_url": "https://twstalker.com/obsessionfodder",
+      "discovery_excerpt": "Creator post describes a redo of an older Maya video that begins similarly and then diverges.",
+      "canonical_x_permalink": null,
+      "payload_url": null,
+      "status": "mirror snippet found; original X status permalink and video bytes not retrieved"
+    }
+  ],
+  "video_intake_procedure": {
+    "document": "../../engine/video/HULUMS_X_VIDEO_INTAKE.md",
+    "script": "../../engine/video/fetch_hulums_x_video.py",
+    "downstream_tools": [
+      "../../engine/video/source_inspector.py",
+      "../../engine/video/analyze_source.py"
+    ],
+    "status": "implemented in repository; not yet run against a verified Hulum X status URL"
   }
 }

@@ -1,0 +1,358 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://geehub.local/schemas/character-model.schema.json",
+  "title": "GEEHUB Character Model",
+  "type": "object",
+  "required": [
+    "schema",
+    "id",
+    "version",
+    "status",
+    "identity",
+    "body_model",
+    "rig",
+    "continuity",
+    "provenance"
+  ],
+  "properties": {
+    "schema": {
+      "const": "geehub.character-model/1"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "status": {
+      "enum": [
+        "concept",
+        "blocked",
+        "prototype",
+        "validated",
+        "production"
+      ]
+    },
+    "identity": {
+      "type": "object",
+      "required": [
+        "display_name",
+        "adult",
+        "identity_locks"
+      ],
+      "properties": {
+        "display_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "adult": {
+          "const": true
+        },
+        "identity_locks": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "visual_references": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "asset_id",
+              "role",
+              "provenance_ref"
+            ],
+            "properties": {
+              "asset_id": {
+                "type": "string"
+              },
+              "role": {
+                "enum": [
+                  "face",
+                  "body",
+                  "pose",
+                  "style",
+                  "wardrobe",
+                  "other"
+                ]
+              },
+              "provenance_ref": {
+                "type": "string"
+              },
+              "notes": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "expression_profile": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "bearing": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "body_model": {
+      "type": "object",
+      "required": [
+        "representation",
+        "regions",
+        "deformation_policy"
+      ],
+      "properties": {
+        "representation": {
+          "enum": [
+            "unified-mesh",
+            "metarig",
+            "blendshape-stack",
+            "procedural",
+            "external-sculpt",
+            "hybrid"
+          ]
+        },
+        "regions": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "baseline",
+              "variation"
+            ],
+            "properties": {
+              "baseline": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "variation": {
+                "type": "array",
+                "prefixItems": [
+                  {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                  },
+                  {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                  }
+                ],
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "priority": {
+                "enum": [
+                  "low",
+                  "normal",
+                  "high",
+                  "signature"
+                ]
+              },
+              "notes": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "deformation_policy": {
+          "type": "object",
+          "required": [
+            "identity_preservation",
+            "continuity",
+            "balance_adaptation"
+          ],
+          "properties": {
+            "identity_preservation": {
+              "const": true
+            },
+            "continuity": {
+              "enum": [
+                "continuous",
+                "hybrid",
+                "discrete-approved"
+              ]
+            },
+            "balance_adaptation": {
+              "const": true
+            },
+            "surface_quality": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "forbidden_artifacts": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "rig": {
+      "type": "object",
+      "required": [
+        "builder",
+        "entrypoint",
+        "coordinate_system"
+      ],
+      "properties": {
+        "builder": {
+          "type": "string"
+        },
+        "entrypoint": {
+          "type": "string"
+        },
+        "coordinate_system": {
+          "const": "Z-up; subject faces -Y"
+        },
+        "required_controls": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "known_limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "continuity": {
+      "type": "object",
+      "required": [
+        "same_subject_across_states",
+        "preserve_face",
+        "preserve_proportional_relationships"
+      ],
+      "properties": {
+        "same_subject_across_states": {
+          "const": true
+        },
+        "preserve_face": {
+          "const": true
+        },
+        "preserve_proportional_relationships": {
+          "const": true
+        },
+        "allowed_changes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "review_checks": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "classification",
+        "sources"
+      ],
+      "properties": {
+        "classification": {
+          "enum": [
+            "original-geehub",
+            "user-reference-derived",
+            "historical-source-informed",
+            "mixed"
+          ]
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "ref",
+              "relationship"
+            ],
+            "properties": {
+              "ref": {
+                "type": "string"
+              },
+              "relationship": {
+                "enum": [
+                  "implementation",
+                  "direct-reference",
+                  "inspiration",
+                  "historical-evidence",
+                  "user-approved-reference"
+                ]
+              },
+              "verification": {
+                "enum": [
+                  "verified",
+                  "metadata-only",
+                  "unverified",
+                  "not-applicable"
+                ]
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "evaluation": {
+      "type": "object",
+      "properties": {
+        "tested_in_blender": {
+          "type": "boolean"
+        },
+        "identity_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "deformation_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "issues": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "last_tested": {
+          "type": "string",
+          "format": "date"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

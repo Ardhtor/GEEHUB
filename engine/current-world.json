@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 744,
-  "updated_at": "2026-12-11T16:43:51.313182+00:00",
+  "event_count": 746,
+  "updated_at": "2026-12-11T16:44:03.520513+00:00",
   "current_location": {
     "id": "colossal-escalation",
     "name": "COLOSSAL ESCALATION",
@@ -24,9 +24,9 @@
       "at": "2026-12-11T16:43:51.181877+00:00"
     },
     "TYLER": {
-      "last_event_id": "world-pulse-000451",
+      "last_event_id": "world-pulse-000457",
       "type": "EVENT",
-      "at": "2026-12-09T23:03:57.629035+00:00"
+      "at": "2026-12-11T16:44:03.398188+00:00"
     },
     "KIRK": {
       "last_event_id": "world-pulse-000452",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00287",
+    "id": "northgate-campus-00288",
     "type": "EVENT",
-    "title": "THE QUAD BETWEEN LECTURES",
-    "body": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
-    "at": "2026-12-11T16:43:51.313182+00:00",
+    "title": "SUPPER IN THE COMMON KITCHEN",
+    "body": "The kitchen fills gradually. Someone has put rice on, another is chopping vegetables, and a third is trying to rescue a pan from yesterday. The conversation moves between coursework, a new record, and who has borrowed the good screwdriver. Nobody eats alone unless he wants to.",
+    "at": "2026-12-11T16:44:03.520513+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "northgate-campus-00201",
-      "type": "EVENT",
-      "title": "THE MUSIC SOCIETY REHEARSAL",
-      "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
-      "at": "2026-11-24T18:47:00.131833+00:00",
-      "source": "northgate-campus-engine"
-    },
-    {
-      "id": "world-pulse-000371",
-      "type": "EVENT",
-      "title": "world-pulse-000371",
-      "body": "SETH: A line becomes visible between CEDAR HOUSE and CAT GARDENS. The archive names the relation \"GOOD LUCK HAS WHISKERS\".\n\nNICK: A cat crosses the garden path and settles in the last warm patch of sun; the city takes it as a small sign of good fortune. The current place remains visible; the route is open, but nobody has crossed it yet.",
-      "at": "2026-11-24T19:18:17.476206+00:00",
-      "source": "tractus-world-engine"
-    },
     {
       "id": "northgate-campus-00202",
       "type": "EVENT",
@@ -857,15 +841,31 @@
       "body": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
       "at": "2026-12-11T16:43:51.313182+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000457",
+      "type": "EVENT",
+      "title": "world-pulse-000457",
+      "body": "NICK: A detail returns in NORTHGATE LIBRARY: At night the lamps make the reading hall feel like a ship anchored in the dark. Students browse the archive, review films, share discoveries and return to familiar window seats.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/northgate-library/README.md.",
+      "at": "2026-12-11T16:44:03.398188+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00288",
+      "type": "EVENT",
+      "title": "SUPPER IN THE COMMON KITCHEN",
+      "body": "The kitchen fills gradually. Someone has put rice on, another is chopping vegetables, and a third is trying to rescue a pan from yesterday. The conversation moves between coursework, a new record, and who has borrowed the good screwdriver. Nobody eats alone unless he wants to.",
+      "at": "2026-12-11T16:44:03.520513+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
-    "cycle": 114,
-    "pulse": 456,
-    "phase": "INHALE",
-    "world_phase": "ATMOSPHERE",
+    "cycle": 115,
+    "pulse": 457,
+    "phase": "HOLD",
+    "world_phase": "MEMORY",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "take in the current place and its conditions"
+    "meaning": "retain a detail without forcing change"
   }
 }

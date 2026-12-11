@@ -68,6 +68,17 @@ User-supplied references from other sources remain separate from Hulum's Cave wo
 - Record what was actually generated, tested, inspected, or committed; never report an intended operation as completed.
 - Keep model versions and source lineage traceable so improvements do not erase earlier evidence or authored decisions.
 
+## First executable model contracts
+
+The first model records now exist as machine-readable artifacts:
+
+- `engine/video/schemas/character-model.schema.json` defines persistent adult character identity, body regions and variation ranges, rig binding, continuity requirements, provenance, and evaluation.
+- `engine/models/characters/adult-bodybuilder-foundation.json` is the first reusable character specification, bound to the existing `build_rigged_character` entry point.
+- `engine/video/schemas/transformation-model.schema.json` defines a timed sequence of semantic stages with per-region intensity, pose adaptation, environment response, and identity policy.
+- `engine/models/transformations/progressive-bodybuilder-escalation.json` is the first transformation specification, linked to the character model.
+
+These are prototype specifications, not validated 3D assets. The transformation record explicitly identifies the current integration gap: `rigged_character.py` still applies a coarse uniform growth pass and does not yet consume per-region intensity. The next implementation step is to connect these model fields to rig controls and test actual Blender deformations before marking either model validated.
+
 ## Practical artifact structure
 
 Each production should link its model inputs and outputs through a manifest. A useful minimum record includes:

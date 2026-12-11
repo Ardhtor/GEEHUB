@@ -65,6 +65,10 @@ Every people should develop its own combination of:
 
 No territory needs to fill every category immediately. Missing information remains an open field rather than an invitation to invent certainty. Distinctiveness should arise from concrete practices and lived history, not from assigning one personality to an entire population.
 
+## Weekly rest across territories
+
+The territories participate in the Open Country's protection of Shabbat from Friday sundown through Saturday nightfall. Jewish residents and households determine their own observance; other residents are not required to adopt Jewish ritual. Local schedules should make room for rest, family meals, visits, and quiet, while essential care and genuine emergencies continue. God Daddy observes the same period as his own distinct Sabbath, by choice rather than by claiming or redefining Jewish practice. See [Shabbat and the Shared Day of Rest](../worlds/SABBATH_AND_THE_DAY_OF_REST.md).
+
 ## The intertribal world
 
 The territories form a network, not a ladder. A settlement may depend on another for materials, food, expertise, access, or companionship without becoming subordinate to it. Trade routes create repeated encounters; shared construction projects produce practical alliances; athletic events bring reputations across regional boundaries; travelers carry techniques and stories home. Disagreements over land, resources, representation, and responsibility can endure, but rivalry does not erase the possibility of kinship or future cooperation.

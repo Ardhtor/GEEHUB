@@ -543,7 +543,9 @@
       "#uberswol",
       "uberswol",
       "uberswol-deactivated20181217",
-      "uberswol2-deactivated20181217"
+      "uberswol2-deactivated20181217",
+      "hispeace",
+      "#hispeace"
     ],
     "entries": [
       {
@@ -579,6 +581,19 @@
         "work_records": [
           "Jacked-BodyBuilders reblog trail",
           "NakedMuscle reblog trail"
+        ],
+        "record_file": "HISTORICAL_ANALOGUES.json"
+      },
+      {
+        "id": "analogue-hispeace",
+        "label": "hispeace",
+        "tags": [
+          "hispeace",
+          "#hispeace"
+        ],
+        "status": "corrected search lead; source identity and original media unverified",
+        "media_types": [
+          "unresolved"
         ],
         "record_file": "HISTORICAL_ANALOGUES.json"
       }

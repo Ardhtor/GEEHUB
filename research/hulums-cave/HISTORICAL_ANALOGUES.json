@@ -9,7 +9,9 @@
       "label": "muscru",
       "search_terms": [
         "#muscru",
-        "muscru"
+        "muscru",
+        "MUS-CRU",
+        "Jacked-BodyBuilders"
       ],
       "category": "historical-analogue",
       "temporal_relation": "User remembers viewing this analogue during Hulum's earlier active years.",
@@ -19,11 +21,16 @@
         "provided_on": "2026-12-11",
         "detail": "User identified #muscru as a historical analogue viewed during Hulum's early active years."
       },
-      "creator_identity": "not established in this record",
-      "platform": "not established in this record",
-      "works_and_media": "not yet enumerated or inspected",
-      "source_urls": [],
-      "status": "memory-indexed; source discovery and work-level identification pending",
+      "creator_identity": "Unresolved. Search results identify a MyMusclevideo uploader label 'muscru' and a separate Tumblr-style repost page calling Jacked-BodyBuilders the 'home of MUS-CRU'; whether these are one identity/ecosystem is unverified.",
+      "platform": "MyMusclevideo uploader label 'muscru' is visible on indexed item pages; Tumblr/Jacked-BodyBuilders connection is a separate historical lead.",
+      "works_and_media": "Three video-page leads ('heat', 'MUSCLESHOW !!', 'BIG DADDY') are indexed; source payloads not inspected.",
+      "source_urls": [
+        "https://mymusclevideo.com/55576/heat/",
+        "https://mymusclevideo.com/146363/muscleshow/",
+        "https://mymusclevideo.com/133681/big-daddy/?playlist=14215",
+        "https://musculacionejercita.blogspot.com/2015/10/pulse-gimnasio-mar-del-plata.html"
+      ],
+      "status": "memory-indexed; several public metadata leads located; original identities/media still require verification and inspection",
       "do_not_infer": [
         "Hulum's Cave authorship",
         "collaboration",
@@ -37,7 +44,9 @@
       "label": "uberswol",
       "search_terms": [
         "#uberswol",
-        "uberswol"
+        "uberswol",
+        "uberswol-deactivated20181217",
+        "uberswol2-deactivated20181217"
       ],
       "category": "historical-analogue",
       "temporal_relation": "User remembers viewing this analogue during Hulum's earlier active years.",
@@ -47,11 +56,17 @@
         "provided_on": "2026-12-11",
         "detail": "User identified #uberswol as a historical analogue viewed during Hulum's early active years."
       },
-      "creator_identity": "not established in this record",
-      "platform": "not established in this record",
-      "works_and_media": "not yet enumerated or inspected",
-      "source_urls": [],
-      "status": "memory-indexed; source discovery and work-level identification pending",
+      "creator_identity": "Historical Tumblr source account evidenced by reblog credits under uberswol-deactivated20181217; a second label uberswol2-deactivated20181217 also appears, with its relationship unresolved.",
+      "platform": "Tumblr; preserved third-party reblog/index traces exist.",
+      "works_and_media": "Third-party repost trails attribute bodybuilding-image posts to uberswol, including named bodybuilder posts; original Tumblr posts and image payloads not inspected.",
+      "source_urls": [
+        "https://uberswol.tumblr.com/",
+        "https://www.tumlook.com/uberswol-deactivated20181217",
+        "https://www.tumlook.com/uberswol2-deactivated20181217",
+        "https://www.tumlook.com/naked-muscle",
+        "https://musculacionejercita.blogspot.com/2015/10/pulse-gimnasio-mar-del-plata.html"
+      ],
+      "status": "memory-indexed; Tumblr account and reblog-source traces located; original posts/media still require recovery and inspection",
       "do_not_infer": [
         "Hulum's Cave authorship",
         "collaboration",
@@ -69,5 +84,133 @@
     "original source payload and provenance",
     "direct visual/audio/playable inspection notes",
     "specific comparison to Hulum's Cave works, keeping resemblance separate from influence"
+  ],
+  "discovery_updates": [
+    {
+      "search_date": "2026-12-11",
+      "query_terms": [
+        "#muscru",
+        "muscru",
+        "MUS-CRU",
+        "Jacked-BodyBuilders"
+      ],
+      "findings": [
+        {
+          "title": "heat",
+          "platform": "MyMusclevideo",
+          "source_url": "https://mymusclevideo.com/55576/heat/",
+          "observed_metadata": {
+            "uploader": "muscru",
+            "category": "Muscle-Videos",
+            "tag": "bodybuilder",
+            "displayed_added_age": "11 years ago at retrieval"
+          },
+          "evidence": "search-indexed public page metadata",
+          "status": "candidate work lead; original video not inspected",
+          "note": "The displayed age is relative crawl metadata, not an exact publication date."
+        },
+        {
+          "title": "MUSCLESHOW !!",
+          "platform": "MyMusclevideo",
+          "source_url": "https://mymusclevideo.com/146363/muscleshow/",
+          "observed_metadata": {
+            "uploader": "muscru",
+            "category": "Muscle-Videos",
+            "tags": [
+              "airon",
+              "boymusclebrazil"
+            ],
+            "displayed_added_age": "2 years ago at retrieval"
+          },
+          "evidence": "search-indexed public page metadata",
+          "status": "candidate work lead; original video not inspected"
+        },
+        {
+          "title": "BIG DADDY",
+          "platform": "MyMusclevideo",
+          "source_url": "https://mymusclevideo.com/133681/big-daddy/?playlist=14215",
+          "observed_metadata": {
+            "uploader": "muscru",
+            "category": "Muscle-Videos",
+            "tag": "Gym",
+            "displayed_added_age": "3 years ago at retrieval"
+          },
+          "evidence": "search-indexed public page metadata",
+          "status": "candidate work lead; original video not inspected"
+        },
+        {
+          "title": "Jacked-BodyBuilders / MUS-CRU",
+          "platform": "Tumblr reblog trail preserved by a third-party blog",
+          "source_url": "https://musculacionejercita.blogspot.com/2015/10/pulse-gimnasio-mar-del-plata.html",
+          "observed_metadata": {
+            "post_date": "2015-10-26",
+            "excerpt": "Jacked-BodyBuilders: home of MUS-CRU",
+            "credited_source": "uberswol"
+          },
+          "evidence": "third-party repost/archive page text",
+          "status": "discovery lead; original Tumblr post and account relationship unverified",
+          "note": "Keep MUS-CRU, MyMusclevideo uploader muscru, and Jacked-BodyBuilders associated as search leads but do not merge as one identity without corroboration."
+        }
+      ]
+    },
+    {
+      "search_date": "2026-12-11",
+      "query_terms": [
+        "#uberswol",
+        "uberswol",
+        "uberswol-deactivated20181217",
+        "uberswol2-deactivated20181217"
+      ],
+      "findings": [
+        {
+          "title": "uberswol-deactivated20181217",
+          "platform": "Tumblr",
+          "source_url": "https://uberswol.tumblr.com/",
+          "mirror_url": "https://www.tumlook.com/uberswol-deactivated20181217",
+          "evidence": "Tumlook reblog-source labels and third-party repost trails",
+          "status": "historical Tumblr account lead; original account deactivated or unavailable",
+          "note": "The Tumblr URL is a handle-based locator; canonical posts and original archive export still need recovery."
+        },
+        {
+          "title": "uberswol2-deactivated20181217",
+          "platform": "Tumblr",
+          "mirror_url": "https://www.tumlook.com/uberswol2-deactivated20181217",
+          "evidence": "Tumlook reblog-source labels",
+          "status": "possible second/alternate account lead; relationship to uberswol unresolved"
+        },
+        {
+          "title": "NakedMuscle reblog trail",
+          "platform": "Tumlook mirror of Tumblr posts",
+          "source_url": "https://www.tumlook.com/naked-muscle",
+          "observed_metadata": {
+            "reblog_source": "uberswol-deactivated20181217",
+            "visible_dates": [
+              "2018-05-25",
+              "2018-05-27"
+            ]
+          },
+          "evidence": "directly opened mirror page lines 213-227",
+          "status": "reblog-credit evidence; original Tumblr payloads not inspected"
+        },
+        {
+          "title": "Cachorrazo / Jacked-BodyBuilders source citations",
+          "platform": "Tumblr-style aggregation reproduced by Blogspot",
+          "source_url": "https://musculacionejercita.blogspot.com/2015/10/pulse-gimnasio-mar-del-plata.html",
+          "observed_metadata": {
+            "post_date": "2015-10-26",
+            "credited_source": "uberswol",
+            "named_bodybuilder_posts": [
+              "Stefan Havlik",
+              "Gary Bognar",
+              "Joey Sergo",
+              "Hans Hoffmann",
+              "Brad Hollibaugh"
+            ]
+          },
+          "evidence": "third-party repost/archive page text",
+          "status": "source-credit lead; individual original posts uninspected"
+        }
+      ]
+    }
   ]
 }

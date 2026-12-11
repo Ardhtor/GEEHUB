@@ -512,3 +512,13 @@ The donor bench now has a small three-frame scene in which the room's colours st
 The test also keeps a copy of every source buffer and checks that reconstruction leaves them untouched. This gives the in-memory donor rule a moving silhouette rather than a static hole. It is still a synthetic strip, not a full image or a file-backed production exchange, and it does not prove that an upstream segmentation model finds the correct anatomy.
 
 The test and its construction-state entry are committed as source changes; execution evidence is pending. The existing opacity rule remains in place, so translucent edge samples cannot become donors. The workshop's next practical task is to make this same moving-room arrangement travel through the persisted camera measurement, file-backed scene plate, actual batch renderer, and sequence compositor without changing the source files between stages.
+
+## 2026-12-11 — A translucent witness is refused at the file-backed bench
+
+The three-frame room has moved one step closer to the actual exchange. The subject mask occupies a different horizontal band in each frame, while the textured room remains stationary. At one chosen point, the first frame is occupied by the figure. Two later frames can see the room there, but the first of those observations is deliberately made translucent: its alpha is 254, not 255.
+
+The new regression rewrites that indexed PNG, updates its digest in the source-frame index, and then asks the ordinary file-backed workers to measure the camera and build the plate. The expected ledger is severe and simple. The translucent observation is not a donor. The remaining frame is only one witness, below the minimum of two. The plate must stay partial, with donor count one and no provenance frame claimed.
+
+This is a test authored in the repository, not a test run. Its purpose is to carry the already-established opacity rule across PNG decoding, source-index digest checks, camera registration, and persisted scene-plate writing. No change to the reconstruction algorithm is claimed, and no segmentation model has been shown to identify anatomy correctly. CI has not yet supplied execution evidence; no local Resolve, Mac, Dropbox mirror, or personal footage was used.
+
+The next construction is to carry one three-frame exchange through the actual batch renderer and sequence compositor while retaining the file-backed camera and donor evidence. The bench should not accept a convenient plate made from a different set of frames.

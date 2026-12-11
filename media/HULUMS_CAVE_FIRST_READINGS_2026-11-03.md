@@ -1,15 +1,15 @@
-# Hulum's Cave — First Video Readings
+# External Reference Clip Readings — 22.mp4 and 3333.mp4
 Date: 2026-11-03
-Status: First-pass visual observations from two supplied source clips; not a claim about the creator's private rig or node graph.
+Status: Visual observations of user-supplied general research examples. These clips are NOT Hulum's Cave works and are excluded from Hulum's Cave source evidence. Do not use this document to infer Hulum's Cave character design, visual style, or production methods.
 
-## Sources inspected
+## External reference examples (not Hulum's Cave)
 
 | Source | Duration | Frame rate | Frame size | Sampling |
 |---|---:|---:|---:|---|
 | `22.mp4` | 6.04 s | 24 fps | 448 × 672 | 8 evenly spaced frames |
 | `3333.mp4` | 6.04 s | 24 fps | 448 × 672 | 8 evenly spaced frames |
 
-Both are short vertical-format CG character clips. The visual samples show the same broad character design and warm industrial-gym setting. They appear related, but should remain separate source records until a full-frame comparison establishes whether they are alternate edits, related generations, or different takes.
+Both are short vertical-format CG character clips supplied as general references. No Hulum's Cave authorship or provenance is established. The visual samples show the same broad character design and warm industrial-gym setting. They appear related, but should remain separate source records until a full-frame comparison establishes whether they are alternate edits, related generations, or different takes.
 
 ## Reading 01 — Shared character construction
 
@@ -100,3 +100,8 @@ The clips preserve a recognizable overall character design, clothing, color trea
 For GEEHUB reference analysis, tag every interval with one or more explicit labels:
 `POSE`, `CAMERA_CROP`, `ORIENTATION`, `EXPRESSION`, `TRUE_SHAPE_CHANGE`, `UNCERTAIN`.
 Only use `TRUE_SHAPE_CHANGE` when comparable landmarks and silhouette regions change after accounting for pose, perspective and framing.
+
+
+## Attribution boundary
+
+The user explicitly classified 22, 3333, 4444, and /3333.mp4 as general research examples, not Hulum's Cave material. This document records only observations about the supplied 22.mp4 and 3333.mp4 examples. It is not part of the Hulum's Cave video corpus. Any earlier use of these clips as Hulum's Cave evidence is withdrawn. The separate Dropbox SnapVid and WhatsApp files also remain unverified and are not attributed to Hulum's Cave.

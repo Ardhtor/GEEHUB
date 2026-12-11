@@ -162,3 +162,12 @@ The Bully discussion is especially revealing because viewers disagree about what
 The 3 November short also receives focused criticism: multiple commenters mention the character's teeth and facial expression, specifically that the face does not appear to communicate enjoyment. This is reception evidence, not proof of a rig or facial-animation defect.
 
 Source: Evolution Forum archive, a little video, page 7, posts #264–280: https://archive.musclegrowth.net/threads/11751-p7.html. Retrieved 2026-12-09. Linked Blogspot and derivative media were not inspected.
+
+
+## 2026-12-11 — Earlier creator post: commissions and archive-building
+
+A search-result recovery of the same archived Evolution Forum thread exposes an earlier creator statement quoted in post #242 (29 September 2009): Hulumulu had invited requests and commissions and said he would continue posting new work while archiving older work on a new site. The quotation is preserved inside another participant's reply, so it is evidence of the creator statement as quoted in the archived discussion, not a recovered copy of the original post itself.
+
+This adds an important distinction to the 2009 record: the blog was presented not only as a release outlet but also as a place where older work would be gathered. Requests and commissions were openly invited at that moment; this does not establish that any particular request was accepted or completed. The new-site archive mentioned in the quote is a concrete recovery lead. Search for the site's original domain/name, archived directory listings, and creator-linked pages before assuming the Blogspot blog contains the complete early catalogue.
+
+Source: Evolution Forum archive, “a little video,” page 7, post #242 quoting Hulumulu's statement: https://archive.musclegrowth.net/threads/11751-p7.html. Retrieved 2026-12-11. The original post and the referenced new site have not yet been independently located.

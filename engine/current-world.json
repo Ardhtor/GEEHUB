@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 752,
-  "updated_at": "2026-12-11T16:49:04.769295+00:00",
+  "event_count": 754,
+  "updated_at": "2026-12-11T16:53:06.644065+00:00",
   "current_location": {
     "id": "colossal-escalation",
     "name": "COLOSSAL ESCALATION",
@@ -24,9 +24,9 @@
       "at": "2026-12-11T16:49:04.659624+00:00"
     },
     "TYLER": {
-      "last_event_id": "world-pulse-000457",
+      "last_event_id": "world-pulse-000461",
       "type": "EVENT",
-      "at": "2026-12-11T16:44:03.398188+00:00"
+      "at": "2026-12-11T16:53:06.488877+00:00"
     },
     "KIRK": {
       "last_event_id": "world-pulse-000458",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00291",
+    "id": "northgate-campus-00292",
     "type": "EVENT",
-    "title": "THE BODY CULTURE CONVERSATION",
-    "body": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
-    "at": "2026-12-11T16:49:04.769295+00:00",
+    "title": "THE MUSIC SOCIETY REHEARSAL",
+    "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
+    "at": "2026-12-11T16:53:06.644065+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "northgate-campus-00205",
-      "type": "EVENT",
-      "title": "THE CLUBS AND SOCIETIES FAIR",
-      "body": "Tables appear beneath the arcade: architecture, music, rowing, film, natural history, computing and the old debating society. New students drift between them while returning members explain what they actually do, rather than reciting polished pitches.",
-      "at": "2026-11-25T01:25:58.244868+00:00",
-      "source": "northgate-campus-engine"
-    },
-    {
-      "id": "world-pulse-000375",
-      "type": "EVENT",
-      "title": "world-pulse-000375",
-      "body": "NICK: A detail returns in FOUNDERS DORMITORY: Someone has returned from the library with a stack of books; another is making supper; two friends are carrying a model upstairs. The residential houses have different habits, but each makes room for its people.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/founders-dormitory/README.md.",
-      "at": "2026-11-25T01:26:15.514603+00:00",
-      "source": "tractus-world-engine"
-    },
     {
       "id": "northgate-campus-00206",
       "type": "EVENT",
@@ -857,15 +841,31 @@
       "body": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
       "at": "2026-12-11T16:49:04.769295+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000461",
+      "type": "EVENT",
+      "title": "world-pulse-000461",
+      "body": "NICK: A detail returns in THE COMMON TABLE: A late arrival finds a place without ceremony. The conversation continues around the table, and a serving bowl is passed down to make room for one more.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/common-table/README.md.",
+      "at": "2026-12-11T16:53:06.488877+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00292",
+      "type": "EVENT",
+      "title": "THE MUSIC SOCIETY REHEARSAL",
+      "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
+      "at": "2026-12-11T16:53:06.644065+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
-    "cycle": 115,
-    "pulse": 460,
-    "phase": "INHALE",
-    "world_phase": "ATMOSPHERE",
+    "cycle": 116,
+    "pulse": 461,
+    "phase": "HOLD",
+    "world_phase": "MEMORY",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "take in the current place and its conditions"
+    "meaning": "retain a detail without forcing change"
   }
 }

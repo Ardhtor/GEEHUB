@@ -2,7 +2,7 @@
 
 These are separate historical analogues from the user's own viewing context. The user remembers encountering them during the earlier period when Hulum's Cave was active. They belong in the comparative search layer because they formed part of the surrounding historical media landscape the user was actually looking at.
 
-They are **not Hulum's Cave works**. This record does not claim that Hulum created, collaborated with, endorsed, or was influenced by either source. It does not yet establish the creator identities, platforms, individual titles, publication dates, or surviving media payloads.
+They are **not Hulum's Cave works**. This record does not claim that Hulum created, collaborated with, endorsed, or was influenced by any of these sources. The user's recollection establishes that all three were part of the surrounding media landscape they viewed during Hulum's earlier active years. It does not independently establish creator identities, platforms, individual titles, publication dates, or surviving media payloads.
 
 ## #muscru
 
@@ -20,6 +20,14 @@ Classification: historical analogue
 Temporal context: remembered by the user as viewed during Hulum's earlier active years.  
 Current state: the memory is indexed; creator identity, source URLs, individual works, and original media remain to be located and inspected.
 
+## hispeace
+
+Indexed label: `hispeace`  
+Search terms: `hispeace`, `#hispeace`  
+Classification: historical analogue  
+Temporal context: explicitly remembered by the user as viewed during Hulum's earlier active years, alongside `#muscru` and `#uberswol`.  
+Current state: historical viewing context is user-confirmed; creator/account identity, platform, individual works, media types, original URLs, and media payloads remain to be located and inspected.
+
 ## Retrieval and comparison rule
 
 Search the literal tags as well as normalized spellings. Locate individual works rather than treating either tag as a single work. Classify every recovered item by media type—video, playable game, still image, comic, or other—and inspect its original payload before writing visual or technical observations.
@@ -28,7 +36,7 @@ Compare these analogues with Hulum's Cave only as parallel historical material u
 
 ## Provenance
 
-The temporal relation above is user-provided recollection, recorded 2026-12-11. No independent source or primary media has yet been attached to either entry.
+The temporal relation for all three analogues is user-provided recollection, recorded 2026-12-11. Public metadata and repost traces are recorded separately where found. No original primary-media payload has yet been recovered and inspected for these entries.
 
 
 ## Search findings — 2026-12-11
@@ -60,6 +68,6 @@ The newly located MyMusclevideo and Tumblr traces are consistent with the user's
 
 Canonical spelling: `hispeace`.
 
-The user supplied this spelling while refining the historical-analogue search vocabulary on 11 December 2026. The term is indexed as an unresolved parallel-source search lead, not yet as a verified creator identity or work. No platform, creator account, publication date, work title, or original media payload has been established. Do not merge it with `#muscru` or `#uberswol`, and do not infer a relationship to Hulum's Cave beyond its place in the user's ongoing historical search.
+The user corrected the spelling to `hispeace` on 11 December 2026 and explicitly confirmed that this was a separate historical analogue they viewed during Hulum's active years, alongside `#muscru` and `#uberswol`. That viewing context is established by the user's recollection. No platform, creator account, publication date, work title, media type, or original media payload has been established. Keep it separate from the other analogues; do not infer shared identity, authorship, collaboration, or influence.
 
 An initial broad web search returned mostly unrelated uses of the word. Those results were not imported as source evidence. Search the exact forms `hispeace` and `#hispeace` and only promote a result after identifying its original creator post and media.

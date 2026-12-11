@@ -4,6 +4,10 @@ This is the local navigation page for `worlds/`. The lists below link to immedia
 
 **Up:** [parent directory](../README.md) · [repository root](../README.md) · [full directory map](../docs/REPOSITORY_NAVIGATION.md)
 
+## The shared world
+
+- [The Open Country](./OPEN_COUNTRY.md) — the inhabited world connecting the territorial societies and places recorded here.
+
 ## Subdirectories
 
 - [`athletic-commons/`](./athletic-commons/README.md)

@@ -220,3 +220,11 @@ Outstanding: 2009 comic pages and image assets remain unverified; original video
 - Added the statement to `research/hulums-cave/FORUM_AND_AUDIENCE_HISTORY.md` with its evidence limitation: the archived page preserves another participant's quotation of the creator statement, not the original post itself.
 - New recovery lead: identify the “new site” referenced in that statement and search its archived domain/path structure. Do not assume the Blogspot blog is the complete historical corpus.
 - No original media payload was recovered or inspected in this pass. The user-supplied Dropbox `/3333.mp4` remains explicitly external general-reference material, not a Hulum's Cave source.
+
+
+## 2026-12-11 — GEEHUB model-generation framework preserved
+
+- Added `engine/MODEL_GENERATION_FRAMEWORK.md` as the production architecture for five connected model families: character, transformation, scene, experience, and production.
+- Defined their roles, interfaces, feedback loop, evidence/provenance boundaries, generation/evaluation principles, and minimum production-manifest fields.
+- Linked the framework from the Hulum's Cave corpus README. Hulum's Cave remains a historical source lineage; the framework is explicitly GEEHUB's own generative architecture and does not attribute its taxonomy to the original creator.
+- This preserves the current direction as a durable build contract: the objective is cumulative model generation and reusable artifacts, not isolated reference collection or disconnected image output.

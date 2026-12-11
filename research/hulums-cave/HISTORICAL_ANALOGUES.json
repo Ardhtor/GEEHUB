@@ -83,24 +83,24 @@
         "hispeace",
         "#hispeace"
       ],
-      "category": "historical-analogue-search-lead",
-      "temporal_relation": "Raised by the user in the context of correcting the historical-analogue search vocabulary. Whether this is another source personally viewed during Hulum's early active years remains to be explicitly tied to a specific creator/account or work.",
-      "relation_to_hulums_cave": "Unresolved parallel-source search lead; not a Hulum's Cave work and not a confirmed influence, collaboration, or shared identity.",
+      "category": "historical-analogue",
+      "temporal_relation": "User explicitly remembers viewing this separate analogue during Hulum's earlier active years, alongside the Hulum's Cave material.",
+      "relation_to_hulums_cave": "Parallel historical analogue in the user's viewing context; not a Hulum's Cave work and not a confirmed influence, collaboration, or shared identity.",
       "evidence": {
-        "type": "user-spelling-correction",
+        "type": "user-recollection-and-spelling-correction",
         "provided_on": "2026-12-11",
-        "detail": "User supplied the canonical spelling for this search lead."
+        "detail": "User corrected the search spelling to 'hispeace' and clarified that it, like #muscru and #uberswol, was a historical analogue viewed during Hulum's active years."
       },
       "creator_identity": "Unresolved.",
       "platform": "Unresolved.",
       "works_and_media": "No specific work or media payload identified.",
       "source_urls": [],
-      "status": "corrected search term indexed; source identity and primary media not yet located",
+      "status": "historical viewing context confirmed by user; creator/account identity, platform, individual works, and original media remain unverified",
       "do_not_infer": [
         "creator identity",
         "historical publication date",
         "media type",
-        "relationship to #muscru or #uberswol",
+        "relationship or shared identity with #muscru or #uberswol",
         "Hulum's Cave authorship",
         "collaboration or influence"
       ]
@@ -250,7 +250,8 @@
       ],
       "correction": "Use the canonical spelling 'hispeace'.",
       "findings": [],
-      "status": "Initial broad web search returned unrelated generic uses; no relevant creator, work, or original media was verified."
+      "status": "historical analogue classification confirmed by user; primary source discovery and media inspection remain pending",
+      "user_recollection_update": "User clarified on 2026-12-11 that hispeace was among the historical analogues viewed during Hulum's active years, alongside #muscru and #uberswol. This confirms its place in the user's historical viewing context, not creator identity, platform, individual works, media type, publication date, or influence."
     }
   ]
 }

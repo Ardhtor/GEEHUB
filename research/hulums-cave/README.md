@@ -7,7 +7,9 @@ This directory is the source-led historical record for Hulum's Cave. It takes pr
 - [X video intake procedure](../../engine/video/HULUMS_X_VIDEO_INTAKE.md) and [fetch/inspect script](../../engine/video/fetch_hulums_x_video.py) — retrieve an original public X video post and generate technical metadata, reference frames, and temporal analysis.
 - HISTORICAL_VIDEO_CORPUS.md — historical synthesis, evidence policy, extraction schema, and priority research batches.
 - RIGGING_STRUCTURE_EXPERIENCE.md — detailed synthesis of rigging/deformation requirements, scenario choreography, experiential grammar, sound, and GEEHUB production consequences.
-- [GEEHUB Model Generation Framework](../../engine/MODEL_GENERATION_FRAMEWORK.md) — the five connected model families (character, transformation, scene, experience, production) and their evidence, generation, and evaluation loop.
+- [GEEHUB Model Generation Framework](../../engine/MODEL_GENERATION_FRAMEWORK.md) — the five connected model families and their evidence, generation, and evaluation loop.
+- Character model contract and first specification: `../../engine/video/schemas/character-model.schema.json` and `../../engine/models/characters/adult-bodybuilder-foundation.json`.
+- Transformation model contract and first specification: `../../engine/video/schemas/transformation-model.schema.json` and `../../engine/models/transformations/progressive-bodybuilder-escalation.json`.
 - works.json — normalized catalogue of works, currently known relationships, inspected clips, and status.
 - post-index.json — curated public archive post index with canonical URLs and post roles.
 - annotations/ — timestamped visual/audio annotations for individual original videos (to be populated).

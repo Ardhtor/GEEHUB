@@ -29,3 +29,28 @@ Compare these analogues with Hulum's Cave only as parallel historical material u
 ## Provenance
 
 The temporal relation above is user-provided recollection, recorded 2026-12-11. No independent source or primary media has yet been attached to either entry.
+
+
+## Search findings — 2026-12-11
+
+### #muscru / MUS-CRU
+
+Publicly indexed MyMusclevideo pages identify the uploader label `muscru` on several video entries:
+
+- [heat](https://mymusclevideo.com/55576/heat/) — uploader `muscru`, category Muscle-Videos, tag `bodybuilder`; the page displayed “Added: 11 years ago” in the 2026-12-11 search snapshot. This is relative crawl metadata, not an exact publication date.
+- [MUSCLESHOW !!](https://mymusclevideo.com/146363/muscleshow/) — uploader `muscru`, with tags `airon` and `boymusclebrazil`; displayed as added two years ago.
+- [BIG DADDY](https://mymusclevideo.com/133681/big-daddy/?playlist=14215) — uploader `muscru`, tag `Gym`; displayed as added three years ago.
+
+A separate [2015 repost/aggregation page](https://musculacionejercita.blogspot.com/2015/10/pulse-gimnasio-mar-del-plata.html) includes the phrase “Jacked-BodyBuilders: home of MUS-CRU” and lists posts credited to `uberswol`. This creates a useful search connection between the terms, but does not prove that the MyMusclevideo uploader, the MUS-CRU label, and Jacked-BodyBuilders are one account or organization.
+
+The public pages expose metadata and playback interfaces, but the search/retrieval pass did not recover the original video files or inspect their content. Keep them as video leads, not completed inspections.
+
+### #uberswol
+
+A [Tumlook mirror of NakedMuscle](https://www.tumlook.com/naked-muscle) preserves reblog-source labels `uberswol-deactivated20181217` on entries dated 25 and 27 May 2018, and a second label `uberswol2-deactivated20181217` appears on 25 May. A separate [2015 aggregation page](https://musculacionejercita.blogspot.com/2015/10/pulse-gimnasio-mar-del-plata.html) attributes several bodybuilding-photo posts to `uberswol`, including entries naming Stefan Havlik, Gary Bognar, Joey Sergo, Hans Hoffmann, and Brad Hollibaugh.
+
+These are preserved source-credit traces, not recovered originals. The account(s) appear deactivated in the mirrored handles; the relationship between the two handles is unresolved. No canonical Tumblr URL has been verified, so the structured record deliberately retains the mirror locators rather than guessing an account URL.
+
+### Research boundary
+
+The newly located MyMusclevideo and Tumblr traces are consistent with the user's recollection that these were parallel historical analogues in the period when they were viewing Hulum's Cave. The user's viewing context remains the source for that temporal relationship. Public page/reblog metadata supports the existence of the named source labels and work leads, but does not prove direct influence, collaboration, or an exact shared active period. Original videos, stills, and Tumblr posts still need payload recovery and inspection.

@@ -1,0 +1,152 @@
+{
+  "schema": "geehub.transformation-model/1",
+  "id": "progressive-bodybuilder-escalation",
+  "version": 1,
+  "status": "prototype",
+  "character_model": "adult-bodybuilder-foundation",
+  "timebase": {
+    "fps": 24,
+    "duration_seconds": 30,
+    "frame_count": 720
+  },
+  "stages": [
+    {
+      "id": "baseline",
+      "start_seconds": 0,
+      "end_seconds": 4,
+      "function": "baseline",
+      "regional_intensity": {
+        "chest": 0,
+        "shoulders": 0,
+        "back": 0,
+        "arms": 0,
+        "quadriceps": 0
+      },
+      "pose_adaptation": [
+        "neutral stance",
+        "feet fully grounded"
+      ],
+      "environment_cues": [
+        "establish fixed room scale"
+      ],
+      "camera_intent": "full-body three-quarter view with feet and room landmarks visible"
+    },
+    {
+      "id": "trigger",
+      "start_seconds": 4,
+      "end_seconds": 7,
+      "function": "trigger",
+      "regional_intensity": {
+        "chest": 0.08,
+        "shoulders": 0.05,
+        "back": 0.04,
+        "arms": 0.03,
+        "quadriceps": 0.02
+      },
+      "pose_adaptation": [
+        "subtle breath and balance response"
+      ],
+      "environment_cues": [
+        "small material or light response"
+      ],
+      "camera_intent": "hold identity and first visible onset"
+    },
+    {
+      "id": "sustain",
+      "start_seconds": 7,
+      "end_seconds": 22,
+      "function": "sustain",
+      "regional_intensity": {
+        "chest": 0.62,
+        "shoulders": 0.52,
+        "back": 0.48,
+        "arms": 0.45,
+        "quadriceps": 0.5
+      },
+      "pose_adaptation": [
+        "shoulder girdle accommodates added mass",
+        "stance widens gradually",
+        "arms settle farther from torso as volume increases"
+      ],
+      "environment_cues": [
+        "wardrobe tension accumulates",
+        "room scale remains a stable comparison"
+      ],
+      "camera_intent": "slow continuous move; retain full-body scale cues"
+    },
+    {
+      "id": "escalate",
+      "start_seconds": 22,
+      "end_seconds": 28,
+      "function": "escalate",
+      "regional_intensity": {
+        "chest": 1,
+        "shoulders": 0.9,
+        "back": 0.86,
+        "arms": 0.82,
+        "quadriceps": 0.92
+      },
+      "pose_adaptation": [
+        "weight shifts visibly through feet",
+        "knees and hips compensate",
+        "subject retains controlled balance"
+      ],
+      "environment_cues": [
+        "furniture and architecture register proximity and scale"
+      ],
+      "camera_intent": "measured pull-back reveals the changed relationship to the room"
+    },
+    {
+      "id": "settle",
+      "start_seconds": 28,
+      "end_seconds": 30,
+      "function": "settle",
+      "regional_intensity": {
+        "chest": 1,
+        "shoulders": 0.9,
+        "back": 0.86,
+        "arms": 0.82,
+        "quadriceps": 0.92
+      },
+      "pose_adaptation": [
+        "breath and balance settle",
+        "new stance remains physically supported"
+      ],
+      "environment_cues": [
+        "hold the new scale against unchanged room landmarks"
+      ],
+      "camera_intent": "steady full-body hold"
+    }
+  ],
+  "identity_policy": {
+    "preserve_character_identity": true,
+    "continuous_interpolation": true,
+    "no_unmotivated_mesh_swap": true,
+    "landmarks": [
+      "head silhouette",
+      "face landmarks",
+      "sternum",
+      "pelvis center",
+      "elbow and knee positions",
+      "foot contact points"
+    ]
+  },
+  "environment_response": [
+    "retain fixed room dimensions as scale references",
+    "allow wardrobe response only when explicitly authored",
+    "do not imply damage without a corresponding event"
+  ],
+  "evaluation": {
+    "tested": false,
+    "checks": [
+      "review all stage boundaries and intermediate frames",
+      "compare face and head landmarks",
+      "check shoulder, elbow, hip, knee and ankle deformation",
+      "verify feet remain grounded and balance shifts are visible",
+      "verify continuous regional change with no abrupt mesh substitution"
+    ],
+    "issues": [
+      "This is a semantic prototype; the current rig builder does not yet consume regional_intensity directly."
+    ]
+  }
+}

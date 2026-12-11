@@ -60,7 +60,6 @@
       "platform": "Tumblr; preserved third-party reblog/index traces exist.",
       "works_and_media": "Third-party repost trails attribute bodybuilding-image posts to uberswol, including named bodybuilder posts; original Tumblr posts and image payloads not inspected.",
       "source_urls": [
-        "https://uberswol.tumblr.com/",
         "https://www.tumlook.com/uberswol-deactivated20181217",
         "https://www.tumlook.com/uberswol2-deactivated20181217",
         "https://www.tumlook.com/naked-muscle",
@@ -73,7 +72,9 @@
         "creator influence or direct borrowing",
         "exact publication dates",
         "specific media titles or formats"
-      ]
+      ],
+      "mirror_url": "https://www.tumlook.com/uberswol-deactivated20181217",
+      "tumblr_identity_note": "The deactivated username appears in reblog-source labels; no canonical Tumblr URL has been verified, so do not synthesize one from the handle."
     }
   ],
   "future_inspection_fields": [

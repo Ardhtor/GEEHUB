@@ -209,6 +209,6 @@ Outstanding: 2009 comic pages and image assets remain unverified; original video
 
 ## 2026-12-11 — Historical analogue spelling correction
 
-- Corrected the search vocabulary to `hispeace`; the erroneous spelling `hispannc` is not retained as an alias or query.
+- Corrected the search vocabulary to the canonical spelling `hispeace`; no alternate query spelling is retained.
 - Added `hispeace` as an unresolved historical-analogue search lead in `research/hulums-cave/HISTORICAL_ANALOGUES.json` and the media index.
 - No creator identity, platform, work, or original media payload is yet verified. It is not merged with `#muscru`, `#uberswol`, or Hulum's Cave.

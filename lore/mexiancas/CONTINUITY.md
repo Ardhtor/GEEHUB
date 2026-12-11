@@ -65,3 +65,14 @@ Before continuing, read this file and the chronicle. After meaningful work, upda
 **Canon boundaries:** Mateo has not returned in this chapter. His brother has not visited. The second doorway remains unresolved. The new traveller is not identified. The Open Table's procedures are established through use, but its long-term governance remains open.
 
 **Next operation:** continue with the Hall's response to the unknown traveller and allow Mateo's return to occur on its own timeline. Develop the homeland through further practical details, named places, and individual accounts rather than a single definitive map. Keep permission attached to every borrowed, copied, or retained artifact.
+
+
+## Latest continuation — Volume II, Chapter XII
+
+**Chapter:** [The Road That Holds Water](CHRONICLE_II_CHAPTER_XII_THE_ROAD_THAT_HOLDS_WATER.md). Mateo brings a permitted copy of a woven route map and a tasting jar from his homeland. The Hall's first substantial territorial account now includes the ridge settlements, stepped terraces, market basin, branching waterways, spring court, coast road, inland notch, and an older crossing associated with prior contact between the Mexiancas and the Hall's people.
+
+**New canon:** The homeland is a network of settlements and shared-use routes rather than a single bounded district. The ridge, terraces, basin, and coast have distinct local perspectives and names. Water channels, bridges, and roads are maintained through overlapping household and market responsibilities. Mexiancas commonly include deep brown, red-brown, and earth-toned complexions; broad, heavy builds are familiar in many households, with substantial variation in physique and temperament. The public spring court is a meeting place but not the centre of all social life. Households may include kin, companions, and friends; partnerships and child-rearing arrangements vary. Occasional unions with people from the Hall have produced descendants who may belong to either community or both. No family names have been disclosed or claimed.
+
+**Artifacts and boundaries:** Izel's map is a permitted copy, not the original. The recipe for *sombra* is retained only within Mateo's stated permission. The old crossing is reported, not yet visited. The family near the shared well remains unnamed pending Mateo's request for permission to introduce them.
+
+**Next continuation:** Let Mateo ask the family whether they wish to receive visitors. Develop a specific settlement through a visit, with its own household routines, local disagreements, food, work, and architecture. Extend the map only where someone has walked or given an account, keeping reported, observed, inferred, and proposed places distinct.

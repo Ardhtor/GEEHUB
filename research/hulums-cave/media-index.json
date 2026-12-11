@@ -530,5 +530,42 @@
       "../../engine/video/analyze_source.py"
     ],
     "status": "implemented in repository; not yet run against a verified Hulum X status URL"
+  },
+  "historical_analogues": {
+    "source_file": "HISTORICAL_ANALOGUES.json",
+    "reading_file": "HISTORICAL_ANALOGUES.md",
+    "relation": "parallel historical material remembered by the user from Hulum's early active years; not Hulum-authored works or confirmed influences",
+    "search_terms": [
+      "#muscru",
+      "muscru",
+      "#uberswol",
+      "uberswol"
+    ],
+    "entries": [
+      {
+        "id": "analogue-muscru",
+        "label": "muscru",
+        "tags": [
+          "#muscru"
+        ],
+        "status": "user-memory-indexed; source discovery pending",
+        "media_types": [
+          "unresolved"
+        ],
+        "work_records": []
+      },
+      {
+        "id": "analogue-uberswol",
+        "label": "uberswol",
+        "tags": [
+          "#uberswol"
+        ],
+        "status": "user-memory-indexed; source discovery pending",
+        "media_types": [
+          "unresolved"
+        ],
+        "work_records": []
+      }
+    ]
   }
 }

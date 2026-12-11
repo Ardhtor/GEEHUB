@@ -212,3 +212,11 @@ Outstanding: 2009 comic pages and image assets remain unverified; original video
 - Corrected the search vocabulary to the canonical spelling `hispeace`; no alternate query spelling is retained.
 - Added `hispeace` as an unresolved historical-analogue search lead in `research/hulums-cave/HISTORICAL_ANALOGUES.json` and the media index.
 - No creator identity, platform, work, or original media payload is yet verified. It is not merged with `#muscru`, `#uberswol`, or Hulum's Cave.
+
+
+## 2026-12-11 — Earlier creator archive-building lead
+
+- Recovered an earlier creator statement quoted in Evolution Forum page 7, post #242 (29 September 2009): Hulumulu invited requests and commissions and said he was posting new work while archiving older work on a new site.
+- Added the statement to `research/hulums-cave/FORUM_AND_AUDIENCE_HISTORY.md` with its evidence limitation: the archived page preserves another participant's quotation of the creator statement, not the original post itself.
+- New recovery lead: identify the “new site” referenced in that statement and search its archived domain/path structure. Do not assume the Blogspot blog is the complete historical corpus.
+- No original media payload was recovered or inspected in this pass. The user-supplied Dropbox `/3333.mp4` remains explicitly external general-reference material, not a Hulum's Cave source.

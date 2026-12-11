@@ -410,6 +410,32 @@ Andrew's face softened. “That's a better answer.”
 
 They stood together for another moment, not needing to turn the exchange into a ceremony. Then Andrew went inside to write the handover.
 
+&emsp;&emsp;He did not begin with a list of everything he had ever touched. He took the current measurements from the folder and laid them beside the board. Kirk came over first, still carrying the pencil he used for marking timber. Tyler followed after putting the tools away. Joseph stayed at the other end of the table until Andrew looked up and asked him to join them.
+
+&emsp;&emsp;“I want this to be useful,” Andrew said. “Not a catalogue of unfinished things that makes it look as though somebody has to inherit my life.”
+
+&emsp;&emsp;Tyler pulled the chair closer. “Start with what will actually stop the work if nobody knows it.”
+
+&emsp;&emsp;Andrew marked the corridor measurements as current, with the date and the conditions under which they had been taken. The west wall still needed checking after the next delivery; that was not a defect in the measurements, just a condition that had not yet occurred. Kirk would keep the drawing and add the new clearance when it was available. Tyler would take the inspection request, but not promise a repair before the specialist had looked at the door. Joseph offered to keep the board legible. Andrew made him write that as maintenance, not ownership.
+
+&emsp;&emsp;“You don't have to give every job a person,” Kirk said. “Some things can wait for whoever is here.”
+
+&emsp;&emsp;“That's what I needed to hear,” Andrew replied. “I don't want Friday to become a deadline everyone else has to spend the weekend meeting.”
+
+&emsp;&emsp;Tyler tapped the paper. “Then put that on it.”
+
+&emsp;&emsp;Andrew wrote: *Open work is not automatically urgent. Check the reason before taking it on.* He read it once, then passed the pencil to Joseph. Joseph added the date, but did not add his own name beneath the sentence. It was Andrew's instruction, and the board did not need to turn it into Joseph's contribution.
+
+&emsp;&emsp;A little later, the man with the tool box returned. He had read the new headings and wanted to know whether the table move had been approved permanently. Kirk explained that it was a trial until the delivery route had been checked. The man nodded, shifted the box to the clear side of the passage, and said he would tell the late crew. Andrew watched the exchange without stepping in. The room was beginning to carry information without needing him to stand beside it.
+
+&emsp;&emsp;“That's the part I wanted,” he said quietly.
+
+&emsp;&emsp;Joseph looked at the board. “A place that can keep working when the person who started a task isn't here.”
+
+&emsp;&emsp;“A place that doesn't pretend the person was never here, either.”
+
+&emsp;&emsp;Kirk put the pencil down. “We can manage both.”
+
 That night Joseph added a final entry to the day's notes. He did not write that the men had built a system. They had made a board, moved a table, and arranged for one man to leave on Friday. He did not know yet what any of it would become.
 
 He wrote:

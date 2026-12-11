@@ -773,3 +773,42 @@ test("rejects a mask changed after camera measurement and scene-plate constructi
     await assert.rejects(readFile(outputDirectory), { code: "ENOENT" });
   });
 });
+
+test("keeps a file-backed scene-plate pixel unresolved when one of two temporal donors is translucent", async () => {
+  await withFixture(async fixture => {
+    const pixelX = 20;
+    const pixelY = 30;
+    const pixel = pixelY * WIDTH + pixelX;
+    const donorFrame = fixture.index.frames[1];
+    const sourcePath = path.join(fixture.frameDirectory, donorFrame.file);
+    const sourceBytes = await readFile(sourcePath);
+    const source = decodeRgbaPng(sourceBytes);
+    source.data[pixel * 4 + 3] = 254;
+    const changedBytes = encodeRgbaPng(source);
+    await writeFile(sourcePath, changedBytes);
+
+    donorFrame.sha256 = digest(changedBytes);
+    fixture.index.frames[1] = donorFrame;
+    await writeFile(fixture.indexPath, JSON.stringify(fixture.index, null, 2) + "\n");
+
+    const camera = await runRegistration(fixture);
+    assert.equal(camera.registration.status, "verified");
+
+    const plate = await buildTemporalScenePlateFromFiles({
+      manifestPath: fixture.manifestPath,
+      segmentationFrameSetId: "segmentation-camera-file-test",
+      sourceFrameIndexPath: fixture.indexPath,
+      cameraRegistrationPath: fixture.outputPath,
+      dropboxRoot: fixture.dropboxRoot,
+      outputDirectory: path.join(fixture.directory, "translucent-donor-plate")
+    });
+    assert.equal(plate.readyForComposite, false);
+    assert.equal(plate.repairStatus, "partial");
+
+    const provenance = await readFile(path.join(plate.outputDirectory, "donor-provenance.bin"));
+    const recordOffset = pixel * 7;
+    assert.equal(provenance.readInt32LE(recordOffset), -1);
+    assert.equal(provenance.readUInt16LE(recordOffset + 4), 1);
+  });
+});
+

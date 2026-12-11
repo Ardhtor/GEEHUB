@@ -438,3 +438,9 @@ Each item changes status only when evidence exists.
 - This extends the existing alpha-edge rule across PNG decoding, indexed-file verification, camera registration, and persisted scene-plate artifact writing. It does not alter the repair algorithm or prove anatomical segmentation quality.
 - The regression is committed but has not been executed in this run. CI evidence is pending. No local Mac, Resolve session, Dropbox mirror, or personal footage was accessed.
 - `readyForExport=false` and `pixelSemanticsVerified=false` remain the conservative boundary. Next: extend the same three-frame file-backed source exchange through actual batch rendering and sequence composition, without substituting a separately assembled plate fixture.
+
+## File-backed donor probe corrected to body-only territory — 2026-12-11
+- The first package run for the new file-backed alpha-edge regression failed in the core test step. Inspection of the fixture geometry showed the selected coordinate was inside the protected-face cutout of the first frame, not inside its body-only mask. The test therefore was not exercising the intended hidden-background pixel.
+- Moved the probe to source pixel (8, 50), which lies inside the first frame's body-only region and outside the subject masks in the later two frames. One later donor remains fully opaque; the other is alpha 254. The expected persisted ledger remains one donor and no selected provenance frame.
+- This is a fixture correction, not a production-code change. The corrected package workflow is pending; no pass is claimed yet. The prior failed workflow did not reach Resolve validation or packaging.
+- Next: inspect the corrected CI run, then continue the same-source three-frame path into actual batch rendering and sequence composition.

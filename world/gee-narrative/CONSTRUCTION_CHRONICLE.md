@@ -522,3 +522,11 @@ The new regression rewrites that indexed PNG, updates its digest in the source-f
 This is a test authored in the repository, not a test run. Its purpose is to carry the already-established opacity rule across PNG decoding, source-index digest checks, camera registration, and persisted scene-plate writing. No change to the reconstruction algorithm is claimed, and no segmentation model has been shown to identify anatomy correctly. CI has not yet supplied execution evidence; no local Resolve, Mac, Dropbox mirror, or personal footage was used.
 
 The next construction is to carry one three-frame exchange through the actual batch renderer and sequence compositor while retaining the file-backed camera and donor evidence. The bench should not accept a convenient plate made from a different set of frames.
+
+## 2026-12-11 — The probe is moved out of the face aperture
+
+The first package run stopped in the new test. The cause was not the file reader or the plate worker. The chosen pixel sat in the first frame's protected-face cutout, where the fixture deliberately removes the body mask. It was therefore the wrong place to ask whether a body-hidden room pixel could be repaired.
+
+The probe has been moved to a point inside the first frame's body-only region and outside the subject in the two later frames. One of those later observations is made translucent; the other remains opaque. The intended result is still a partial plate with a single donor and no selected donor frame. The test correction is committed, but its new run is pending. The failed run did not reach Resolve validation or package creation.
+
+This is the sort of distinction the workshop needs to preserve: a test can be structurally valid and still point its instrument at the wrong part of the image. The next evidence must come from the corrected run, not from confidence in the fixture's intention.

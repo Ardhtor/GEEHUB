@@ -1,7 +1,7 @@
 {
   "schema": "geehub.hulums-cave.historical-analogues.v1",
   "title": "Historical analogues remembered from Hulum's early active years",
-  "evidence_policy": "The viewing context and contemporaneity recorded here come from the user's recollection. These entries are discovery targets, not independently verified creator biographies, titles, dates, or influence claims.",
+  "evidence_policy": "The viewing context and contemporaneity recorded here come from the user's recollection. User corrections establish exact search vocabulary, not independent creator identity, dates, works, or influence claims.",
   "relation_definition": "historical-analogue means a separate work/source the user remembers viewing alongside Hulum's Cave during the earlier active period; it does not imply authorship by Hulum's Cave, collaboration, endorsement, or influence.",
   "entries": [
     {
@@ -75,6 +75,35 @@
       ],
       "mirror_url": "https://www.tumlook.com/uberswol-deactivated20181217",
       "tumblr_identity_note": "The deactivated username appears in reblog-source labels; no canonical Tumblr URL has been verified, so do not synthesize one from the handle."
+    },
+    {
+      "id": "analogue-hispeace",
+      "label": "hispeace",
+      "search_terms": [
+        "hispeace",
+        "#hispeace"
+      ],
+      "category": "historical-analogue-search-lead",
+      "temporal_relation": "Raised by the user in the context of correcting the historical-analogue search vocabulary. Whether this is another source personally viewed during Hulum's early active years remains to be explicitly tied to a specific creator/account or work.",
+      "relation_to_hulums_cave": "Unresolved parallel-source search lead; not a Hulum's Cave work and not a confirmed influence, collaboration, or shared identity.",
+      "evidence": {
+        "type": "user-spelling-correction",
+        "provided_on": "2026-12-11",
+        "detail": "User corrected the term to 'hispeace', not 'hispannc'. Only the corrected spelling is retained."
+      },
+      "creator_identity": "Unresolved.",
+      "platform": "Unresolved.",
+      "works_and_media": "No specific work or media payload identified.",
+      "source_urls": [],
+      "status": "corrected search term indexed; source identity and primary media not yet located",
+      "do_not_infer": [
+        "creator identity",
+        "historical publication date",
+        "media type",
+        "relationship to #muscru or #uberswol",
+        "Hulum's Cave authorship",
+        "collaboration or influence"
+      ]
     }
   ],
   "future_inspection_fields": [
@@ -212,6 +241,16 @@
           "status": "source-credit lead; individual original posts uninspected"
         }
       ]
+    },
+    {
+      "search_date": "2026-12-11",
+      "query_terms": [
+        "hispeace",
+        "#hispeace"
+      ],
+      "correction": "Use 'hispeace'; do not use the erroneous spelling 'hispannc'.",
+      "findings": [],
+      "status": "Initial broad web search returned unrelated generic uses; no relevant creator, work, or original media was verified."
     }
   ]
 }

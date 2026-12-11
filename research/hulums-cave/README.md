@@ -2,6 +2,7 @@
 
 This directory is the source-led historical record for Hulum's Cave. It takes precedence over generic creator discovery when the task concerns Hulum's Cave, its videos, or the development of its production methods.
 
+- media-index.json — master catalogue grouped by videos, Flash games, still images, and comics; X is the primary active discovery source.
 - HISTORICAL_VIDEO_CORPUS.md — historical synthesis, evidence policy, extraction schema, and priority research batches.
 - RIGGING_STRUCTURE_EXPERIENCE.md — detailed synthesis of rigging/deformation requirements, scenario choreography, experiential grammar, sound, and GEEHUB production consequences.
 - works.json — normalized catalogue of works, currently known relationships, inspected clips, and status.
@@ -11,13 +12,13 @@ This directory is the source-led historical record for Hulum's Cave. It takes pr
 
 ## Working rule
 
-The Patreon sitemap is the archive index, not the video corpus. Each work must be tied to its original post and original media. The post establishes title/date/work-in-progress context; the media establishes visual and audio facts. Keep the two evidence streams linked but distinct.
+X / @HulumsCave and its Media timeline are the primary active discovery surface. Index the creator's titled posts by attached media type: video, playable Flash/game, still image, comic, or mixed media. Capture the original post permalink and original payload as separate evidence. Historical Blogspot pages, forum links, and surviving original files are recovery sources for earlier works. Patreon excerpts are secondary creator commentary only; they are not the media corpus and do not replace inspection of the original payload. Keep the two evidence streams linked but distinct.
 
-The first inspected clips, 22.mp4 and 3333.mp4, are pose-showcase references rather than verified growth passages. Do not treat them as representative of every Hulum's Cave work. The historical archive includes much older works, long-form sequences, remakes, audio experiments, and generative-era projects that still require direct inspection.
+Source boundary: 22, 3333, 4444, and /3333.mp4 are general research examples supplied by the user, not Hulum's Cave works. They are excluded from this corpus and must not be used to infer Hulum's Cave style or production methods. The SnapVid and WhatsApp Dropbox clips remain provenance-unverified and are not Hulum source assets unless tied to an original creator post.
 
 ## Next operation
 
-Retrieve original media in priority order: The Forest / in the woods, Laboratory Growth, Loft Growth with sound, Flash Games / Old Shorts, then the long WIP-to-final project sequences. Preserve originals, compute checksums, probe media metadata, extract contact sheets and audio features, and annotate each shot with timestamps. Use the Dropbox source register as the canonical file identity record.
+Enumerate X / @HulumsCave and its Media timeline by post, then retrieve the attached original payloads. Inspect all four media classes: videos, Flash games, standalone still images, and comics. For videos, preserve the original file, checksum, media probe, contact sheet, shot timestamps, and audio notes. For games, preserve SWF files and playable interaction. For stills/comics, preserve original image files and page/panel order. Historical priority includes The Forest / in the woods, Laboratory Growth, Loft Growth with sound, Flash Games / Old Shorts, Ultra Size, and long WIP-to-final sequences. Preserve originals, compute checksums, probe media metadata, extract contact sheets and audio features, and annotate each shot with timestamps. Use the Dropbox source register as the canonical file identity record.
 
 - INTRINSIC_PLOTLINES.json — five recurring narrative structures encoded for Discovery Engine classification and production planning.
 - [Timeline integration guide](../../engine/video/HULUMS_CAVE_TIMELINE_INTEGRATION.md) — plotline semantics, manifest structure, and rig/renderer mapping.

@@ -192,3 +192,9 @@ Outstanding: 2009 comic pages and image assets remain unverified; original video
 - Added `engine/video/HULUMS_X_VIDEO_INTAKE.md` with the primary X source route, commands, authorized fallback, and required human visual/audio review.
 - The intake route is committed but has not yet been run against a verified Hulum status URL. The available X mirrors exposed two titled video leads—“Gym Growth — Public Release” and “Daddy Growth — Public Release”—but no stable original X permalink or retrievable video payload.
 - Current yt-dlp source code includes a Twitter/X status extractor, but current issue reports document X-side JSON and 403 failures. The script records retrieval failure rather than treating a mirror or thumbnail as an inspected video.
+
+
+### Historical viewing analogues indexed — 2026-12-11
+- Added `#muscru` and `#uberswol` to `research/hulums-cave/HISTORICAL_ANALOGUES.json` and `.md` as parallel historical analogues the user remembers viewing during Hulum's earlier active years.
+- Added both tags and their normalized spellings to the master media index search layer. Linked the analogue catalogue from the Hulum corpus README and historical video corpus; added the non-causal `historical_analogue_of` relationship type to the Discovery Protocol.
+- Provenance is explicitly user recollection (provided 2026-12-11). Creator identities, platforms, individual works, dates, and source media remain unresolved. No claim of Hulum authorship, collaboration, or influence is made.

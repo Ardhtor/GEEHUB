@@ -89,7 +89,7 @@
       "evidence": {
         "type": "user-spelling-correction",
         "provided_on": "2026-12-11",
-        "detail": "User corrected the term to 'hispeace', not 'hispannc'. Only the corrected spelling is retained."
+        "detail": "User supplied the canonical spelling for this search lead."
       },
       "creator_identity": "Unresolved.",
       "platform": "Unresolved.",

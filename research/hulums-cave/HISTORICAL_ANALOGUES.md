@@ -54,3 +54,12 @@ These are preserved source-credit traces, not recovered originals. The account(s
 ### Research boundary
 
 The newly located MyMusclevideo and Tumblr traces are consistent with the user's recollection that these were parallel historical analogues in the period when they were viewing Hulum's Cave. The user's viewing context remains the source for that temporal relationship. Public page/reblog metadata supports the existence of the named source labels and work leads, but does not prove direct influence, collaboration, or an exact shared active period. Original videos, stills, and Tumblr posts still need payload recovery and inspection.
+
+
+## hispeace — corrected search lead
+
+Correct spelling: `hispeace`. Do not use the erroneous form `hispannc`.
+
+The user supplied this correction while refining the historical-analogue search vocabulary on 11 December 2026. The term is indexed as an unresolved parallel-source search lead, not yet as a verified creator identity or work. No platform, creator account, publication date, work title, or original media payload has been established. Do not merge it with `#muscru` or `#uberswol`, and do not infer a relationship to Hulum's Cave beyond its place in the user's ongoing historical search.
+
+An initial broad web search returned mostly unrelated uses of the word. Those results were not imported as source evidence. Search the exact forms `hispeace` and `#hispeace` and only promote a result after identifying its original creator post and media.

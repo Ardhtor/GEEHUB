@@ -9444,3 +9444,125 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;They looked at each other, then started suggesting places.
 
+
+
+## Chapter LXXI — Illud Tempus
+
+&emsp;&emsp;Chase suggested the redwoods as if he had just remembered they existed. He was standing in the kitchen with a mug in one hand and his phone in the other, looking at a photograph of the grove from their earlier visit. The picture showed the clearing beneath the old trees, the stream crossing the lower edge, and a patch of afternoon light that made the ferns look almost silver.
+
+&emsp;&emsp;“We should go back,” he said.
+
+&emsp;&emsp;Kirk looked over from the counter. “We have been back.”
+
+&emsp;&emsp;“Not properly.”
+
+&emsp;&emsp;Luke, seated at the table with a plate of toast, considered this. “What would make it proper?”
+
+&emsp;&emsp;“An overnight stay. No work. No measurements. No one bringing a notebook and pretending it isn't a notebook.”
+
+&emsp;&emsp;“You brought a phone,” Kirk said.
+
+&emsp;&emsp;Chase put it face down. “I am already improving.”
+
+&emsp;&emsp;The plan widened over breakfast. Nico wanted to come. So did Michael, Gabe, Dusty, and Chad. Joseph said he could join them for the afternoon and stay for supper. Nobody turned the invitation into a roll call or asked for a reason from the men who could not make it. They found a small cabin at the edge of the redwood country, arranged the overnight stay, and agreed that nobody would drive after the evening began. The point was to remain there, not to make an adventure of getting home.
+
+&emsp;&emsp;Chase brought the cannabis in a sealed tin from a licensed shop. He set it on the table when they arrived and left it there while everyone unpacked. There was no ceremony and no pressure. They had talked about it beforehand; each man knew what was being offered and could decide for himself. They would keep the evening private, avoid mixing it with alcohol, and leave the keys alone. Michael put the keys in the cabin drawer. Chad asked whether that made Michael the sheriff. Michael said it made him the man who did not want to spend the night explaining a bad decision to a deputy. That was accepted as sufficient.
+
+&emsp;&emsp;The cabin was plain and comfortable, with a wide porch, a stone hearth, and windows that looked toward the trees. They put the food away, carried blankets outside, and made a late lunch of roast chicken sandwiches, sharp cheddar, tomatoes, pickles, apples, and a bowl of crisps that Chad claimed he had been assigned to guard. He ate enough of them to make the assignment questionable. After lunch they walked into the grove.
+
+&emsp;&emsp;The redwoods did not announce themselves. The path simply passed beneath them, and the scale of the world changed. The trunks rose in long red columns, their bark folded and dark in the shade. Ferns crowded the damp ground. A fallen branch lay across a slope like a beam from some older building. Above, the canopy gathered the light into a high green dusk, though the afternoon was still bright beyond the trees.
+
+&emsp;&emsp;They found the clearing they remembered. The stream ran over its stones with the same unhurried sound. The old stump remained near the fern patch, and the broad roots at the far edge still made a natural place to sit. They left the path clear, chose a dry patch well away from the water, and spread the blankets. Nobody had brought a speaker. Nobody asked for music.
+
+&emsp;&emsp;The tin came out after they had settled. A few of the men took their time deciding; others already knew. They shared it without turning the act into a performance. The afternoon moved on around them. The first change was small: Chad laughed at a squirrel crossing the path, then laughed again because the squirrel had continued its business without acknowledging him. Gabe leaned back against a root and said that the animal had shown excellent discipline. Michael passed around water. Dusty watched the canopy with a quiet expression that Kirk could not immediately read.
+
+&emsp;&emsp;Kirk felt the effects arrive gradually. His shoulders loosened. The little running commentary in his mind grew less insistent. He could still follow the conversation, but he no longer felt obliged to add something to every pause. Nico sat beside him, one knee raised, his broad hand resting on the blanket between them. Kirk placed his own hand over it. Nico turned his palm upward and let their fingers settle together.
+
+&emsp;&emsp;Luke was lying on his back, looking up. His size made the roots look smaller around him, but the trees did the opposite: they made even Luke seem like a temporary visitor. He watched a high branch move in the wind.
+
+&emsp;&emsp;“I think that tree has been here longer than every argument I've ever had,” he said.
+
+&emsp;&emsp;“Not the one about the cupboard latch,” Kirk replied. “That one is older than the house.”
+
+&emsp;&emsp;“The latch was defective.”
+
+&emsp;&emsp;“The latch was innocent.”
+
+&emsp;&emsp;Chase laughed from the next blanket. “This is why we needed to come out here. The forest has finally provided a neutral jurisdiction.”
+
+&emsp;&emsp;“The forest has declined to hear the case,” Dusty said.
+
+&emsp;&emsp;They laughed, and then the laughter faded without anyone having to rescue it. A bird called somewhere above them. Water passed over stone. The breeze moved through the canopy in several layers, a low stirring first and then a finer sound higher up. Kirk realised he had stopped trying to locate every noise. They were simply happening.
+
+&emsp;&emsp;Joseph arrived later with a paper bag of pastries and a thermos of coffee. He had chosen not to partake, and nobody made that choice into a joke or a concern. He settled on the edge of the group, listened to the conversation, and passed the pastries around. They were still faintly warm: peach turnovers with sugar along the folded edges. Chad ate one too quickly and had to brush the flakes from his shirt. Joseph watched him with the patient look of a man who had expected this.
+
+&emsp;&emsp;“You brought the right thing,” Luke said.
+
+&emsp;&emsp;“I brought what the bakery had.”
+
+&emsp;&emsp;“Then the bakery made the right thing.”
+
+&emsp;&emsp;Joseph poured coffee for himself and sat with his back against a root. He did not need to share the altered mood to be part of the afternoon. He had come because he wanted their company, and the men made room for him without asking him to explain the difference.
+
+&emsp;&emsp;The phrase *illud tempus* came back to Kirk from a book he had read years ago. He had kept the words without quite knowing where to put them. The time before time; the first time; the time in which the world was not yet divided into the ordinary sequence of appointments, errands, and consequences. He looked up at the redwoods and wondered whether the phrase belonged here, not because the trees were magical, but because they made human time feel like one small layer laid over something much older.
+
+&emsp;&emsp;“What are you thinking?” Nico asked.
+
+&emsp;&emsp;“That this place feels older than the idea of going somewhere.”
+
+&emsp;&emsp;Nico followed his gaze. “Like it was already here before anyone decided to visit.”
+
+&emsp;&emsp;“Exactly.”
+
+&emsp;&emsp;“And it'll be here after we leave.”
+
+&emsp;&emsp;Kirk smiled. “That's the part I like.”
+
+&emsp;&emsp;Chase had heard them. “I have a theory that the redwoods are the original audience, and the rest of us are a very long-running support act.”
+
+&emsp;&emsp;“They've seen better,” Dusty said.
+
+&emsp;&emsp;“They've seen worse,” Michael added.
+
+&emsp;&emsp;“They've seen Chad,” Gabe said.
+
+&emsp;&emsp;Chad put a hand to his chest. “Then they have seen greatness.”
+
+&emsp;&emsp;The joke passed around the blankets and settled into the afternoon. The men began inventing histories for the clearing. One tree had supposedly watched the first person cross the stream. Another had witnessed a wedding, a quarrel, a lost dog, and the invention of the sandwich, though Chad insisted the sandwich had been invented elsewhere and brought here in triumph. Luke imagined an ancient gathering beneath the canopy, not a ceremony but a group of people sharing food because they had found a place that held them out of the rain. Joseph suggested that perhaps they had been arguing about something equally trivial. Michael said that if they had been sensible, they would have checked the bridge before crossing. Nobody could establish whether the imagined people had been happy. They agreed that they had probably been hungry.
+
+&emsp;&emsp;Time loosened. It did not disappear; the light continued to shift, and the stream kept its direction. But the men stopped dividing the afternoon into useful and wasted parts. A long silence could be a whole event. A joke could take ten minutes because nobody was in a hurry to reach its ending. Kirk watched a patch of sunlight move along the bark of a nearby trunk. He had the peculiar sense that he was seeing the same afternoon as someone who had stood there centuries before, though he knew that was an image, not a memory. The feeling did not need to be proved.
+
+&emsp;&emsp;Luke sat up and looked around the group. “I don't want to go back yet.”
+
+&emsp;&emsp;“We don't have to,” Michael said. “We've got the cabin.”
+
+&emsp;&emsp;“I know. I mean back to the usual shape of things.”
+
+&emsp;&emsp;Nobody answered immediately. It was not a complaint about their lives. The house, the work, the arguments, the meals, and the people waiting for them were all wanted. But here, under the trees, none of those things was calling for an answer. Luke could sit with his enormous hands resting on his knees and be no one's solution. Chase could be quiet without having to explain that he was thinking. Kirk could enjoy Nico's shoulder against his and let the pleasure remain uncomplicated. Michael could stop checking the condition of every object. Gabe could laugh without turning the sound into a bid for attention. Dusty could watch the light. Joseph could drink his coffee and be included.
+
+&emsp;&emsp;“We can come back,” Joseph said. “It doesn't have to be the last afternoon.”
+
+&emsp;&emsp;Luke nodded. “I know. I just wanted to say it.”
+
+&emsp;&emsp;Nico leaned closer to Kirk. “This is what you meant by the time before time?”
+
+&emsp;&emsp;“Partly. Not a different world. More like being allowed to stand inside this one without immediately asking what comes next.”
+
+&emsp;&emsp;“I can do that.”
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;They stayed until the light thinned. Michael and Joseph began gathering the food wrappers and empty containers. They checked the clearing carefully, leaving no litter and disturbing nothing that belonged there. Chad wanted to name the afternoon. Dusty suggested “Tuesday.” Chad said that was too modest. Gabe proposed “The Great Intermission.” Luke said it sounded like a theatre production. Chase offered “Illud Tempus,” pronouncing it with confidence and getting one syllable wrong. Joseph corrected him gently. Chase repeated it, then said he preferred his version.
+
+&emsp;&emsp;They walked back to the cabin at an easy pace. Nobody was in a condition to drive, and nobody needed to. The evening had been arranged around staying. Inside, the men made a simple supper: soup warmed on the stove, thick bread, butter, sliced cheese, tomatoes, and the remaining pastries. They ate at the long table with the windows open to the forest air. The conversation had become softer, but not solemn. Chad was still arguing that the squirrel had recognised him. Michael said the squirrel had shown sound judgement by leaving. Gabe asked whether anyone had seen the thermos lid. Joseph found it beneath the bread basket.
+
+&emsp;&emsp;Later, they took blankets to the porch. The trees were dark shapes against a sky that had not yet become fully black. Their trunks were no longer red, only deeper columns of shadow. Somewhere in the grove, a branch shifted with a sound like a door closing very far away.
+
+&emsp;&emsp;Kirk rested against Nico. Luke sat on the step with Chase beside him. Michael had finally stopped inspecting things. Dusty was almost asleep. Gabe and Joseph were talking quietly about nothing they would need to remember in the morning.
+
+&emsp;&emsp;The redwoods did not keep them. They did not ask for a promise, offer a revelation, or make the men into something else. They gave them scale, shade, and enough quiet to hear themselves without the usual interruptions. The men had brought their own laughter, their own appetites, their own complicated histories. For a few hours, all of it could rest beneath the trees.
+
+&emsp;&emsp;In the morning they would return to ordinary time. They would make coffee, pack the car, and decide who had left a jacket on the porch. The house would be waiting with its unfinished work and familiar voices. Nothing had been solved, and nothing had been lost.
+
+&emsp;&emsp;But the grove had become a place they could return to when they wanted to remember that life was not only the sequence of things they had to do. There was also the time in which they simply belonged to the world, together, before anyone thought to name it.
+

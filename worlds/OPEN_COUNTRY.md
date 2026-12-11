@@ -19,7 +19,7 @@ The territorial framework in [The Great Tribal Territories](../lore/TRIBAL_TERRI
 
 The Mexiancas are one of the Latino peoples of this world. Their identity should be expressed through their own people and places: regional variation, family and household life, speech, food, music, work, humor, memory, and relationships with neighbors. They are not a generic composite of every Latino culture, nor a direct substitute for one real-world nationality. Their homeland belongs to them; visitors are guests, and contact does not erase their autonomy.
 
-The world also contains places whose nature is not simply territorial: universities, athletic commons, houses, markets, archives, mythic regions, and environments shaped by transformation. Their relationship to the shared geography should be made clear in the scenes and records that connect them, rather than forced into a single political map.
+The world also contains places whose nature is not simply territorial: universities, athletic commons, houses, markets, archives, mythic regions, and environments shaped by transformation. Their relationship to the shared geography should be made clear in the scenes and records that connect them, rather than forced into a single political map. The Underworld is a second inhabited country beneath the familiar roads: Earth-like in its towns, farms, railways, and domestic life, but darker in its light and atmosphere. Its inhabitants are living adult men with their own communities and choices. See [The Underworld](./UNDERWORLD_OF_MEN.md).
 
 ## A weekly Sabbath
 

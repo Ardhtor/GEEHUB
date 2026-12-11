@@ -1,5 +1,5 @@
 {
-  "pulse": 455,
+  "pulse": 456,
   "events": [
     {
       "pulse": 1,
@@ -9117,6 +9117,37 @@
       "occurred_at": "2026-12-11T09:40:48.953028+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000456",
+      "pulse": 456,
+      "time": "2026-12-11T16:43:51.181877+00:00",
+      "actor": "LUKE",
+      "world": "NORTHGATE LIBRARY",
+      "region_id": "northgate-library",
+      "previous_region_id": "northgate-library",
+      "phase": "ATMOSPHERE",
+      "breath": {
+        "cycle": 114,
+        "pulse": 456,
+        "phase": "INHALE",
+        "world_phase": "ATMOSPHERE",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "take in the current place and its conditions"
+      },
+      "source": "worlds/northgate-library/README.md",
+      "desire_state": "attention",
+      "action": "SETH: Northgate Library opens into an old reading hall of oak galleries, green-shaded lamps and deep window seats. Long tables are marked by generations of study, and the lower floor holds editing suites, scanning stations and a sound library.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "narrative_rule": "approach extends geography",
+      "relation": null,
+      "next_region": null,
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-11T16:43:51.181877+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -9167,7 +9198,7 @@
     "northgate-library": 455.5,
     "athletic-commons": 449.5
   },
-  "pressure": 0.98,
+  "pressure": 1.0,
   "memory": 1,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 11,
@@ -9188,14 +9219,14 @@
     "worlds/northgate-university/README.md": 30,
     "worlds/bluewater-quay/README.md": 22,
     "worlds/lantern-market/README.md": 18,
-    "worlds/northgate-library/README.md": 33,
+    "worlds/northgate-library/README.md": 34,
     "worlds/athletic-commons/README.md": 19,
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 0,
+  "phase": 1,
   "active_region": "northgate-library",
-  "current_phase": "LONG_PLAY_CROSSING",
+  "current_phase": "ATMOSPHERE",
   "current_desire_state": "attention",
   "current_question": "What does this place do while nobody intervenes?",
   "current_narrative_rule": "approach extends geography",
@@ -10520,7 +10551,7 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 114,
-    "pulse": 455,
+    "pulse": 456,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

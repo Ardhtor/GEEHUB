@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 742,
-  "updated_at": "2026-12-11T09:40:49.105724+00:00",
+  "event_count": 744,
+  "updated_at": "2026-12-11T16:43:51.313182+00:00",
   "current_location": {
     "id": "colossal-escalation",
     "name": "COLOSSAL ESCALATION",
@@ -19,9 +19,9 @@
   "focus": null,
   "actors": {
     "LUKE": {
-      "last_event_id": "world-pulse-000455",
+      "last_event_id": "world-pulse-000456",
       "type": "EVENT",
-      "at": "2026-12-11T09:40:48.953028+00:00"
+      "at": "2026-12-11T16:43:51.181877+00:00"
     },
     "TYLER": {
       "last_event_id": "world-pulse-000451",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00286",
+    "id": "northgate-campus-00287",
     "type": "EVENT",
-    "title": "THE ARCHIVE IS OPEN",
-    "body": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
-    "at": "2026-12-11T09:40:49.105724+00:00",
+    "title": "THE QUAD BETWEEN LECTURES",
+    "body": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
+    "at": "2026-12-11T16:43:51.313182+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "northgate-campus-00200",
-      "type": "EVENT",
-      "title": "THE BODY CULTURE CONVERSATION",
-      "body": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
-      "at": "2026-11-24T18:09:48.614541+00:00",
-      "source": "northgate-campus-engine"
-    },
-    {
-      "id": "world-pulse-000370",
-      "type": "EVENT",
-      "title": "world-pulse-000370",
-      "body": "NICK: A detail returns in CEDAR HOUSE: Someone has set an extra place at the kitchen table. The house is busy with ordinary things—bread cooling, a chair being repaired, a book left open—and nobody is asked to explain why they came.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/cedar-house/README.md.",
-      "at": "2026-11-24T18:47:00.014937+00:00",
-      "source": "tractus-world-engine"
-    },
     {
       "id": "northgate-campus-00201",
       "type": "EVENT",
@@ -857,11 +841,27 @@
       "body": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
       "at": "2026-12-11T09:40:49.105724+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000456",
+      "type": "EVENT",
+      "title": "world-pulse-000456",
+      "body": "SETH: Northgate Library opens into an old reading hall of oak galleries, green-shaded lamps and deep window seats. Long tables are marked by generations of study, and the lower floor holds editing suites, scanning stations and a sound library.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-12-11T16:43:51.181877+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00287",
+      "type": "EVENT",
+      "title": "THE QUAD BETWEEN LECTURES",
+      "body": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
+      "at": "2026-12-11T16:43:51.313182+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
     "cycle": 114,
-    "pulse": 455,
+    "pulse": 456,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

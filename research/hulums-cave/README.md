@@ -3,6 +3,7 @@
 This directory is the source-led historical record for Hulum's Cave. It takes precedence over generic creator discovery when the task concerns Hulum's Cave, its videos, or the development of its production methods.
 
 - media-index.json — master catalogue grouped by videos, Flash games, still images, and comics; X is the primary active discovery source.
+- [X video intake procedure](../../engine/video/HULUMS_X_VIDEO_INTAKE.md) and [fetch/inspect script](../../engine/video/fetch_hulums_x_video.py) — retrieve an original public X video post and generate technical metadata, reference frames, and temporal analysis.
 - HISTORICAL_VIDEO_CORPUS.md — historical synthesis, evidence policy, extraction schema, and priority research batches.
 - RIGGING_STRUCTURE_EXPERIENCE.md — detailed synthesis of rigging/deformation requirements, scenario choreography, experiential grammar, sound, and GEEHUB production consequences.
 - works.json — normalized catalogue of works, currently known relationships, inspected clips, and status.

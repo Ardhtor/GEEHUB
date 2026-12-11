@@ -42,7 +42,7 @@ Hulum's Cave is the primary historical video corpus for this subsystem. The arch
 
 The Hulum's Cave corpus is maintained in `research/hulums-cave/`. Public post text, titles, dates, and creator statements are evidence of the public record. They are not substitutes for inspecting the actual video, audio, or project files. Every direct media analysis must identify the exact file or post inspected and what was actually observable.
 
-The comparative analogue layer includes the user-remembered tags `#muscru` and `#uberswol`, recorded in `research/hulums-cave/HISTORICAL_ANALOGUES.json`. They were viewed by the user during Hulum's earlier active years. Keep them as separate historical analogue sources, not as Hulum works or confirmed influences. Search these literal tags when extending the early-era discovery pass; resolve individual creator identities and works before making comparisons.
+The comparative analogue layer includes the user-remembered tags `#muscru` and `#uberswol`, recorded in `research/hulums-cave/HISTORICAL_ANALOGUES.json`. They were viewed by the user during Hulum's earlier active years. The corrected search lead `hispeace` is also recorded there; its exact source identity and connection to that viewing period remain unresolved. Use the exact spelling `hispeace`, not `hispannc`. Keep these as separate historical analogue searches, not as Hulum works or confirmed influences. Resolve individual creator identities and works before making comparisons.
 
 ## Teal Titan relationship record
 

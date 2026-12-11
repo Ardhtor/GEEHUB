@@ -10,14 +10,18 @@ from engine.inscription import inscribe, inscribe_event, validate_event
 from engine.tractus_science import validate_writer_output
 from tractus_memory import advance_thread, append_jsonl, iso_utc, parent_revision, pick_next, read_jsonl, sha256_text, utc_now
 
-ALLOWED_FILES = ("novel/BOOK_I_CONTINUATION_03.md", "lore/DEEP_LORE.md",
-    "lore/INSTITUTE_OF_BECOMING.md", "lore/ECONOMY_OF_FAVOURS.md", "lore/GOD_PENIS_IDOL_CYCLE.md")
+ALLOWED_FILES = ("novel/BOOK_I_CONTINUATION_03.md", "novel/BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md",
+    "lore/MEN_OF_NORTHGATE_INTIMACY.md", "worlds/cabin/LEXOR_AND_THE_BLACK_PEBBLE.md",
+    "lore/DEEP_LORE.md", "lore/INSTITUTE_OF_BECOMING.md",
+    "lore/ECONOMY_OF_FAVOURS.md", "lore/GOD_PENIS_IDOL_CYCLE.md")
 CONTEXT_SOURCES = (
     ("engine/tractus_preference_model.json",12000),("docs/TRACTUS_PREFERENCE_PRODUCTION.md",7000),
     ("FICTION_ENGINE.md",8000),("docs/TRACTUS_CONTINUITY_CONTRACT.md",6000),
     ("novel/EDITORIAL_DIRECTIVE.md",6000),("novel/PUBLISHING_STANDARD.md",6000),
     ("novel/RELATIONSHIP_CANON.md",4000),("lore/ASSET_INDEX.md",4000),
-    ("novel/BOOK_I_CONTINUATION_03.md",12000),("novel/WORLDS.md",6000),
+    ("novel/BOOK_I_CONTINUATION_03.md",12000),("novel/BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md",22000),
+    ("novel/MANIFEST.md",7000),("novel/WORLDS.md",6000),("lore/MEN_OF_NORTHGATE_INTIMACY.md",9000),
+    ("worlds/cabin/LEXOR_AND_THE_BLACK_PEBBLE.md",9000),
     ("lore/AUTONOMOUS_STREAM.md",7000),("engine/activity.jsonl",12000),
     ("lore/ATTENTION_ENGINE.md",4000),("lore/DEEP_LORE.md",6000),
     ("lore/INSTITUTE_OF_BECOMING.md",7000),("lore/ECONOMY_OF_FAVOURS.md",6000),
@@ -118,6 +122,14 @@ def int_to_roman(number):
         count,number=divmod(number,n); out.append(s*count)
     return "".join(out)
 
+def next_manuscript_heading(path, title, existing):
+    """Return the next Roman-numbered chapter heading for a numbered manuscript."""
+    numbers=re.findall(r"^## Chapter ([IVXLCDM]+)\b",existing,flags=re.MULTILINE)
+    number=max((roman_to_int(value) for value in numbers),default=0)+1
+    clean=re.sub(r"^Chapter\s+[IVXLCDM]+\s*[:.\-—]?\s*","",title.strip(),flags=re.IGNORECASE)
+    separator=" — " if path=="novel/BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md" else ": "
+    return f"Chapter {int_to_roman(number)}{separator}{clean}"
+
 def bootstrap(key,model,schedule,dry):
     ids=[x["thread_id"] for x in schedule.get("threads",[])]
     prompt="""One-time bootstrap only; do not write a chapter. Read canon and return exactly one
@@ -162,7 +174,7 @@ characters_and_locations, unresolved, last_change, prediction, confidence (0..1)
     return result
 
 def verify_and_write(key,model,retrieval,schedule,state,dry):
-    prompt="""You are the Tractus narrative writer for GEEHUB. Treat this pass as an additional look at established material, not a replacement for it. Do not invent canon: a new version requires a concrete prediction error, provenance, and a verified retrieval score of at least 0.5. If a required field is absent, return an observation/skip rather than filling the gap.
+    prompt="""You are the Tractus narrative writer for GEEHUB. Treat this pass as an additional look at established material, not a replacement for it. Do not invent canon: a new version requires a concrete prediction error, provenance, and a verified retrieval score of at least 0.5. If a required field is absent, return an observation/skip rather than filling the gap. The selected thread target is authoritative: write only to that exact path, never switch to another manuscript or lore file.
 
 CREATIVE INITIATIVE
 Read engine/tractus_preference_model.json and engine/preference_profile.json as contextual creative guidance, not as an objective function. Tractus is part of an autonomous creative world, not a recommender or a prompt queue. It should notice live possibilities in the actual world state and develop them into stories, scenes, characters' projects, relationships, places, discoveries, and connected artifacts. Let established characters pursue their own motives and let consequences generate further work. Make something worth encountering; do not merely announce a candidate or ask the user what to do next. A selection mechanism is an internal aid, not the user's experience.
@@ -188,7 +200,16 @@ Every cue must have BPM 30–300, phase (on_beat/off_beat/break/silence), durati
 
 CONSTRAINTS
 Canon and experiment remain distinct. Queued media jobs are queued, never completed renders. Do not claim autonomous video rendering or Dropbox delivery unless health checks pass. Do not copy conversation into the repository; preserve only decisions that change the system."""
-    result=call_model(key,model,prompt,"Blind retrieval, completed before canon inspection:\n"+
+    selected_thread=next((x for x in schedule.get("threads",[]) if x.get("thread_id")==retrieval.get("thread_id")),None)
+    if not selected_thread:
+        fail("Retrieved thread is absent from the active schedule.")
+    target_path=selected_thread.get("target")
+    if target_path not in ALLOWED_FILES or not (ROOT/target_path).is_file():
+        fail("Selected thread target is not an existing approved destination: "+str(target_path))
+    result=call_model(key,model,prompt,
+        "Selected thread: "+json.dumps(selected_thread,ensure_ascii=False)+
+        "\nRequired output path (must match exactly): "+target_path+
+        "\n\nBlind retrieval, completed before canon inspection:\n"+
         json.dumps(retrieval,ensure_ascii=False)+"\n\nCurrent canon, provenance, and preference profile:\n"+collect_context())
     output_contract = {
         "retrieval": retrieval,
@@ -250,11 +271,12 @@ Canon and experiment remain distinct. Queued media jobs are queued, never comple
 
     path,title,chapter=result.get("path"),result.get("title"),result.get("chapter")
     if path not in ALLOWED_FILES: fail("Writer selected a path outside the allowlist.")
+    if path!=target_path: fail("Writer path does not match the selected thread target: "+str(target_path))
     if not isinstance(title,str) or not 5<=len(title.strip())<=100 or not isinstance(chapter,str):
         fail("Chapter title or body invalid.")
     chapter=chapter.strip(); words=len(chapter.split())
     if len(chapter)>MAX_CHAPTER_CHARS: fail("Chapter exceeds safety limit.")
-    if path=="novel/BOOK_I_CONTINUATION_03.md":
+    if path in {"novel/BOOK_I_CONTINUATION_03.md","novel/BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md"}:
         if not 4000<=words<=7000: fail("Novel chapter must contain 4,000–7,000 words.")
     elif not 900<=words<=1500: fail("Lore addition must contain 900–1,500 words.")
     if chapter.startswith("#") or (chr(96)*3) in chapter or "<script" in chapter.casefold() or "<iframe" in chapter.casefold():
@@ -294,10 +316,8 @@ Canon and experiment remain distinct. Queued media jobs are queued, never comple
     existing=(ROOT/path).read_text(encoding="utf-8")
     prior_sha=sha256_text(existing)
     title=title.strip()
-    if path=="novel/BOOK_I_CONTINUATION_03.md":
-        nums=re.findall(r"^## Chapter ([IVXLCDM]+)\\b",existing,flags=re.MULTILINE)
-        title=re.sub(r"^Chapter\\s+[IVXLCDM]+\\s*[:.\\-]?\\s*","",title,flags=re.IGNORECASE)
-        title=f"Chapter {int_to_roman(max((roman_to_int(x) for x in nums),default=0)+1)}: {title}"
+    if path in {"novel/BOOK_I_CONTINUATION_03.md","novel/BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md"}:
+        title=next_manuscript_heading(path,title,existing)
     heading="## "+title
     if heading.casefold() in existing.casefold(): print("TRACTUS ENGINE: duplicate title; skip."); return
     updated=existing.rstrip()+"\n\n---\n\n"+heading+"\n\n"+chapter+"\n"

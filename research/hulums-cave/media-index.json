@@ -1,0 +1,501 @@
+{
+  "schema": "geehub.hulums-cave.media-index.v1",
+  "title": "Hulum's Cave — primary media catalogue",
+  "source_policy": {
+    "primary_active_discovery": "X / @HulumsCave",
+    "primary_active_sources": [
+      {
+        "platform": "X",
+        "handle": "@HulumsCave",
+        "url": "https://x.com/HulumsCave",
+        "role": "creator's public timeline; title and post discovery"
+      },
+      {
+        "platform": "X",
+        "handle": "@HulumsCave",
+        "url": "https://x.com/HulumsCave/media",
+        "role": "creator's media timeline; enumerate stills, videos, and GIFs"
+      }
+    ],
+    "original_payload_rule": "A public post establishes attribution and context; the original attached media file is required for visual/audio inspection. Record the post permalink, attachment URL or file identity, and payload access state separately.",
+    "historical_recovery": "Use creator-linked Blogspot pages, archived forum links, and original archive files to recover earlier work. Third-party mirrors and community discussion are discovery leads only.",
+    "secondary_context": "Previously indexed Patreon creator commentary is secondary technical context only; it is not the primary work catalogue or a substitute for inspecting media.",
+    "do_not_attribute": [
+      "22",
+      "3333",
+      "4444",
+      "/3333.mp4",
+      "SnapVid.Net_YPBbLkvp9AQAKdpS_672p.mp4",
+      "WhatsApp Video 2026-10-31 at 02.10.14.mp4"
+    ]
+  },
+  "media_types": {
+    "videos": {
+      "description": "Creator-attributed moving-image works, series, shorts, WIPs, remakes, and public releases.",
+      "records": [
+        {
+          "id": "hc-old-shorts",
+          "title": "Old Shorts (Archive)",
+          "status": "archive-title-known; individual works and payloads not yet enumerated",
+          "evidence": "creator archive metadata",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-forest",
+          "title": "The Forest / Forest Growth / in the woods",
+          "status": "work and WIP/final sequence known; original media retrieval pending",
+          "evidence": "creator archive metadata and later creator reference",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-marine-growth",
+          "title": "Marine Growth",
+          "status": "archive title known; original media retrieval pending",
+          "evidence": "creator archive metadata",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-laboratory-growth",
+          "title": "Laboratory Growth",
+          "status": "WIP/final sequence metadata known; original media retrieval pending",
+          "evidence": "creator archive metadata",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-loft-growth",
+          "title": "Loft Growth",
+          "status": "final post title says 'with sound'; original media retrieval pending",
+          "evidence": "creator archive metadata",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-storeroom-growth",
+          "title": "Storeroom Growth",
+          "status": "WIP and final sequence metadata known; original media retrieval pending",
+          "evidence": "creator archive metadata",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-locker-room-growth",
+          "title": "Locker Room Growth",
+          "status": "archive title known; original media retrieval pending",
+          "evidence": "creator archive metadata and third-party circulation lead",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-hairy-grower",
+          "title": "Hairy Grower",
+          "status": "archive title known; original media retrieval pending",
+          "evidence": "creator archive metadata",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-quality-assurance-growth-counsellor",
+          "title": "Quality Assurance Growth Counsellor",
+          "status": "archive title known; original media retrieval pending",
+          "evidence": "creator archive metadata",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-bulls-gym-series",
+          "title": "Bulls Gym Series",
+          "status": "archive title known; individual installments and payloads not yet enumerated",
+          "evidence": "creator archive metadata",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-max-gazm-archive",
+          "title": "Max-Gazm (Archive)",
+          "status": "archive title known; relationship to Maxxgasm unverified",
+          "evidence": "creator archive metadata",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-valentines-day-growth",
+          "title": "Valentine's Day Growth",
+          "status": "archive title known; original media retrieval pending",
+          "evidence": "creator archive metadata",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-bedroom-growth-technical-study",
+          "title": "Bedroom Growth Technical Study",
+          "status": "archive/technical post known; whether its payload is a standalone video or technical demonstration requires verification",
+          "evidence": "creator archive metadata",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-quick-growth",
+          "title": "Quick Growth",
+          "status": "archive post and external MEGA payload lead known; payload not retrieved",
+          "evidence": "creator archive post",
+          "post_permalink": "https://www.patreon.com/hulumscave/posts/quick-growth-84281684",
+          "payload_url": "https://mega.nz/file/yZQ3wbTC",
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-daddy-growth-part-1",
+          "title": "Daddy Growth Part 1",
+          "status": "archive post and external MEGA payload lead known; payload not retrieved",
+          "evidence": "creator archive post",
+          "post_permalink": "https://www.patreon.com/hulumscave/posts/daddy-growth-1-2-84269204",
+          "payload_url": "https://mega.nz/file/eQhlFILa",
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-daddy-growth-part-2",
+          "title": "Daddy Growth Part 2",
+          "status": "archive post and external MEGA payload lead known; payload not retrieved",
+          "evidence": "creator archive post",
+          "post_permalink": "https://www.patreon.com/hulumscave/posts/daddy-growth-1-2-84269204",
+          "payload_url": "https://mega.nz/file/vI4ETKab",
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-ultrasize-video-files",
+          "title": "Ultra Size 3, 4 & 5 — video-file lead",
+          "status": "creator archive text mentions video files; exact relationship to comic installments and individual payloads unresolved",
+          "evidence": "creator archive text",
+          "post_permalink": "https://www.patreon.com/hulumscave/posts/ultra-size-84910296",
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-quickie",
+          "title": "Quickie",
+          "status": "creator-linked 2009 Blogspot video post; page and media payload unavailable in current retrieval",
+          "evidence": "creator forum post linking exact URL",
+          "post_permalink": "http://hulumscave.blogspot.com/2009/10/t-quickie.html",
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-oct25-video-2",
+          "title": "October 25, 2009 second video — title unresolved",
+          "status": "creator-linked 2009 Blogspot video post; title and payload unresolved",
+          "evidence": "creator forum post linking exact URL",
+          "post_permalink": "http://hulumscave.blogspot.com/2009/10/d-i-think.html",
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-the-bully",
+          "title": "The Bully",
+          "status": "historical Box.net MOV lead; availability and creator provenance unverified",
+          "evidence": "historical forum link",
+          "payload_url": "https://www.box.net/shared/static/yz3u77msfe.mov",
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-nov3-short",
+          "title": "November 3, 2009 short video — title unresolved",
+          "status": "creator-linked Blogspot post; page and media payload unavailable in current retrieval",
+          "evidence": "creator forum post linking exact URL",
+          "post_permalink": "http://hulumscave.blogspot.com/2009/11/n-sometin.html",
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-deal-with-the-devil",
+          "title": "Deal with the Devil / Deal with the Devil Part 2",
+          "status": "WIP/sequel metadata known; original media retrieval pending",
+          "evidence": "creator archive metadata",
+          "post_permalink": "https://www.patreon.com/hulumscave/posts/deal-with-devil-101449167",
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-fantasy-transformation",
+          "title": "Fantasy/Transformation Growth",
+          "status": "final-post metadata known; original media retrieval pending",
+          "evidence": "creator archive post dated 2024-09-04",
+          "post_permalink": "https://www.patreon.com/hulumscave/posts/fantasy-growth-111378864",
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-bedroom-remake",
+          "title": "Bedroom Growth Remake / Bed Growth Remake",
+          "status": "remake titles known; source and remake payload comparison pending",
+          "evidence": "creator archive metadata",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-office-remake",
+          "title": "Office Growth Remake",
+          "status": "remake title known; original media retrieval pending",
+          "evidence": "creator archive metadata",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-hairy-grower-reboot",
+          "title": "Hairy Grower Reboot",
+          "status": "reboot title known; predecessor pairing and media retrieval pending",
+          "evidence": "creator archive metadata",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-bus-stop-growth",
+          "title": "Bus Stop Growth",
+          "status": "archive title known; original media retrieval pending",
+          "evidence": "creator archive metadata",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-edging-growth",
+          "title": "Edging Growth",
+          "status": "WIP/final metadata known; audio contribution noted in a later creator post; original media retrieval pending",
+          "evidence": "creator archive metadata",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-growthmaxxx",
+          "title": "GrowthMaxxx",
+          "status": "final-post metadata known; original media locked/unretrieved in prior research",
+          "evidence": "creator archive post dated 2025-05-06",
+          "post_permalink": "https://www.patreon.com/posts/growthmaxxx-128246237",
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-growth-serum-x",
+          "title": "Growth Serum X",
+          "status": "WIP sequence and final archive lead known; original media retrieval pending",
+          "evidence": "creator archive metadata",
+          "post_permalink": "https://www.patreon.com/hulumscave/posts/growth-serum-x-1-134297752",
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-military-growth",
+          "title": "Military Growth",
+          "status": "archive title known; original media retrieval pending",
+          "evidence": "creator archive metadata",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-quick-gym-growth",
+          "title": "Gym Growth / Quick Gym Growth",
+          "status": "X public-release title surfaced in a mirror; original X permalink and media payload not captured",
+          "evidence": "X mirror excerpt; attribution requires primary post capture",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-after-glow-growth",
+          "title": "After Glow Growth",
+          "status": "creator statement identifies original LTX version; original X post and media payload retrieval pending",
+          "evidence": "creator technical statement",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-after-glow-growth-mm",
+          "title": "After Glow Growth MM",
+          "status": "comparison-version title known from creator statement; original post and payload retrieval pending",
+          "evidence": "creator technical statement",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-neighborhood-growth",
+          "title": "Neighborhood Growth",
+          "status": "archive title known; original media retrieval pending",
+          "evidence": "creator archive metadata",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-daddy-growth-public-redo",
+          "title": "Daddy Growth — Public Release",
+          "status": "X public-release title surfaced in a mirror; described as redo of older Maya video; original X permalink and media payload not captured",
+          "evidence": "X mirror excerpt; attribution requires primary post capture",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-blackridge-1",
+          "title": "Blackridge 1",
+          "status": "serialized-video entry; primary post and media retrieval pending",
+          "evidence": "creator archive metadata",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-blackridge-2",
+          "title": "Blackridge 2",
+          "status": "final-post text describes continuity with Bane; original media retrieval pending",
+          "evidence": "creator archive post",
+          "post_permalink": "https://www.patreon.com/hulumscave/posts/89-blackridge-2-169196706",
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-growing-with-coach",
+          "title": "Growing with Coach",
+          "status": "work-in-progress title; primary post and media retrieval pending",
+          "evidence": "creator archive metadata",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-camping-growth",
+          "title": "Camping Growth",
+          "status": "WIP title; alien-triggered premise and non-remake Forest connection appear in creator commentary; original media retrieval pending",
+          "evidence": "creator technical statement",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-cock-growth-training",
+          "title": "Cock Growth Training (Work 86)",
+          "status": "creator-described LTX LoRA experiment; media retrieval pending",
+          "evidence": "creator technical statement",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        },
+        {
+          "id": "hc-maxxgasm",
+          "title": "Maxxgasm",
+          "status": "title supplied by user; original X post and media type not yet resolved",
+          "evidence": "user-provided title lead",
+          "post_permalink": null,
+          "inspection": "not inspected"
+        }
+      ],
+      "x_enumeration": {
+        "status": "not yet enumerated item-by-item",
+        "profile_url": "https://x.com/HulumsCave",
+        "media_timeline_url": "https://x.com/HulumsCave/media",
+        "rule": "Capture each X post permalink and classify the attached payload as video, still image, GIF, or mixed-media post. Do not infer an original file from search snippets."
+      }
+    },
+    "flash_games": {
+      "description": "Playable Flash/SWF works and the creator's archived game collection; preserve the playable binary and browser/Ruffle behavior separately from screen-recorded video.",
+      "records": [
+        {
+          "id": "hc-flash-games-collection",
+          "title": "Flash Games",
+          "status": "collection confirmed by creator archive metadata; individual titles/SWFs and original payloads not yet enumerated",
+          "evidence": "creator archive metadata",
+          "inspection": "not recovered or played"
+        },
+        {
+          "id": "hc-first-flash-game",
+          "title": "First Hulum's Cave Flash game — title unknown",
+          "status": "lost-media lead from 2019; outbound game link unresolved; game not identified",
+          "evidence": "community recovery lead only",
+          "source_url": "https://www.reddit.com/r/u_girthandpower/comments/bu5s3o/",
+          "inspection": "not recovered or played"
+        }
+      ],
+      "x_enumeration": {
+        "status": "awaiting item-level pass",
+        "rule": "Capture each game title, original SWF filename/URL, title screen, controls, interaction paths, frame rate, assets, and playable preservation route. A video capture is not an adequate substitute for the SWF."
+      }
+    },
+    "still_images": {
+      "description": "Standalone creator-posted images, render stills, previews, character images, thumbnails, and image sequences that are not catalogued as comic pages.",
+      "records": [],
+      "status": "category established; individual X still-image posts have not yet been enumerated or inspected",
+      "source_url": "https://x.com/HulumsCave/media",
+      "inspection_rule": "For each image preserve the original post permalink, original image URL/file identity, dimensions, full-resolution variant when publicly available, caption/context, and whether it is a standalone work, WIP, render, promotional thumbnail, or comic panel. Do not relabel comic pages as still-image works."
+    },
+    "comics": {
+      "description": "Sequential page-based or panel-based narrative works. Keep chapter/page order and source image payloads; distinguish a comic from a slideshow or video.",
+      "records": [
+        {
+          "id": "hc-ultrasize-chapter-1",
+          "title": "Ultrasize — Chapter 1",
+          "status": "creator-linked 2009 Blogspot URL; page and image payload unverified",
+          "source_url": "http://hulumscave.blogspot.com/2009/10/ultrasize-chapter-1.html"
+        },
+        {
+          "id": "hc-ultrasize-chapter-2",
+          "title": "Ultrasize — Chapter 2",
+          "status": "creator-linked 2009 Blogspot URL; page and image payload unverified",
+          "source_url": "http://hulumscave.blogspot.com/2009/10/ultrasize-chapter-2.html"
+        },
+        {
+          "id": "hc-ultrasize-chapter-3",
+          "title": "Ultrasize — Chapter 3",
+          "status": "creator-linked 2009 Blogspot URL; page and image payload unverified",
+          "source_url": "http://hulumscave.blogspot.com/2009/11/ultrasize-chapter-3.html"
+        },
+        {
+          "id": "hc-ultrasize-chapter-4",
+          "title": "Ultra Size — Chapter 4",
+          "status": "creator archive grouping confirms chapter; individual page links hidden/unverified",
+          "source_url": "https://www.patreon.com/hulumscave/posts/ultra-size-3-4-5-85306577"
+        },
+        {
+          "id": "hc-ultrasize-chapter-5",
+          "title": "Ultra Size — Chapter 5",
+          "status": "creator archive grouping confirms chapter; individual page links hidden/unverified",
+          "source_url": "https://www.patreon.com/hulumscave/posts/ultra-size-3-4-5-85306577"
+        }
+      ],
+      "inspection": "No page image payloads have yet been recovered and inspected."
+    }
+  },
+  "unclassified_title_leads": [
+    {
+      "title": "Maxxgasm",
+      "source": "user-provided",
+      "status": "indexed as an important title; media type and original X post unresolved; not merged with GrowthMaxxx or Max-Gazm"
+    },
+    {
+      "title": "Max-Gazm (Archive)",
+      "source": "creator archive metadata",
+      "status": "kept separate; relationship to Maxxgasm unresolved"
+    }
+  ],
+  "external_reference_material": {
+    "status": "excluded from Hulum's Cave works and technical evidence",
+    "items": [
+      "22",
+      "3333",
+      "4444",
+      "/3333.mp4"
+    ],
+    "note": "User explicitly identified these as general research examples, not Hulum's Cave material."
+  },
+  "inspection_record_schema": {
+    "required_fields": [
+      "work_id",
+      "canonical_title",
+      "media_type",
+      "x_post_url_or_historical_source_url",
+      "post_date",
+      "original_media_url_or_file_id",
+      "payload_sha256",
+      "duration_or_dimensions",
+      "frame_rate_if_video",
+      "inspection_status",
+      "visual_or_interaction_observations",
+      "timestamped_shot_or_page_notes",
+      "audio_notes_if_applicable",
+      "provenance_confidence"
+    ],
+    "statuses": [
+      "title-lead",
+      "post-located",
+      "payload-link-located",
+      "payload-retrieved",
+      "directly-inspected",
+      "inaccessible",
+      "provenance-unverified"
+    ],
+    "rule": "Never move a record to directly-inspected without inspecting the actual original payload."
+  }
+}

@@ -538,33 +538,49 @@
     "search_terms": [
       "#muscru",
       "muscru",
+      "MUS-CRU",
+      "Jacked-BodyBuilders",
       "#uberswol",
-      "uberswol"
+      "uberswol",
+      "uberswol-deactivated20181217",
+      "uberswol2-deactivated20181217"
     ],
     "entries": [
       {
         "id": "analogue-muscru",
-        "label": "muscru",
+        "label": "muscru / MUS-CRU",
         "tags": [
-          "#muscru"
+          "#muscru",
+          "MUS-CRU"
         ],
-        "status": "user-memory-indexed; source discovery pending",
+        "status": "memory-indexed; MyMusclevideo and Tumblr repost leads found; original videos not inspected",
         "media_types": [
-          "unresolved"
+          "video",
+          "still-image"
         ],
-        "work_records": []
+        "work_records": [
+          "heat",
+          "MUSCLESHOW !!",
+          "BIG DADDY"
+        ],
+        "record_file": "HISTORICAL_ANALOGUES.json"
       },
       {
         "id": "analogue-uberswol",
         "label": "uberswol",
         "tags": [
-          "#uberswol"
+          "#uberswol",
+          "uberswol-deactivated20181217"
         ],
-        "status": "user-memory-indexed; source discovery pending",
+        "status": "memory-indexed; Tumblr source-credit trails found; original posts/media not recovered",
         "media_types": [
-          "unresolved"
+          "still-image"
         ],
-        "work_records": []
+        "work_records": [
+          "Jacked-BodyBuilders reblog trail",
+          "NakedMuscle reblog trail"
+        ],
+        "record_file": "HISTORICAL_ANALOGUES.json"
       }
     ]
   }

@@ -1,0 +1,73 @@
+{
+  "schema": "geehub.hulums-cave.historical-analogues.v1",
+  "title": "Historical analogues remembered from Hulum's early active years",
+  "evidence_policy": "The viewing context and contemporaneity recorded here come from the user's recollection. These entries are discovery targets, not independently verified creator biographies, titles, dates, or influence claims.",
+  "relation_definition": "historical-analogue means a separate work/source the user remembers viewing alongside Hulum's Cave during the earlier active period; it does not imply authorship by Hulum's Cave, collaboration, endorsement, or influence.",
+  "entries": [
+    {
+      "id": "analogue-muscru",
+      "label": "muscru",
+      "search_terms": [
+        "#muscru",
+        "muscru"
+      ],
+      "category": "historical-analogue",
+      "temporal_relation": "User remembers viewing this analogue during Hulum's earlier active years.",
+      "relation_to_hulums_cave": "Parallel historical analogue in the user's viewing context; not a Hulum's Cave work.",
+      "evidence": {
+        "type": "user-recollection",
+        "provided_on": "2026-12-11",
+        "detail": "User identified #muscru as a historical analogue viewed during Hulum's early active years."
+      },
+      "creator_identity": "not established in this record",
+      "platform": "not established in this record",
+      "works_and_media": "not yet enumerated or inspected",
+      "source_urls": [],
+      "status": "memory-indexed; source discovery and work-level identification pending",
+      "do_not_infer": [
+        "Hulum's Cave authorship",
+        "collaboration",
+        "creator influence or direct borrowing",
+        "exact publication dates",
+        "specific media titles or formats"
+      ]
+    },
+    {
+      "id": "analogue-uberswol",
+      "label": "uberswol",
+      "search_terms": [
+        "#uberswol",
+        "uberswol"
+      ],
+      "category": "historical-analogue",
+      "temporal_relation": "User remembers viewing this analogue during Hulum's earlier active years.",
+      "relation_to_hulums_cave": "Parallel historical analogue in the user's viewing context; not a Hulum's Cave work.",
+      "evidence": {
+        "type": "user-recollection",
+        "provided_on": "2026-12-11",
+        "detail": "User identified #uberswol as a historical analogue viewed during Hulum's early active years."
+      },
+      "creator_identity": "not established in this record",
+      "platform": "not established in this record",
+      "works_and_media": "not yet enumerated or inspected",
+      "source_urls": [],
+      "status": "memory-indexed; source discovery and work-level identification pending",
+      "do_not_infer": [
+        "Hulum's Cave authorship",
+        "collaboration",
+        "creator influence or direct borrowing",
+        "exact publication dates",
+        "specific media titles or formats"
+      ]
+    }
+  ],
+  "future_inspection_fields": [
+    "creator or project identity, only once corroborated",
+    "platform/account and canonical URLs",
+    "individual work titles and publication dates",
+    "media type: video, playable game, still image, comic, or other",
+    "original source payload and provenance",
+    "direct visual/audio/playable inspection notes",
+    "specific comparison to Hulum's Cave works, keeping resemblance separate from influence"
+  ]
+}

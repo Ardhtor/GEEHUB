@@ -246,33 +246,7 @@
       "notes": "Creator says an LTX LoRA was trained for this growth effect and used in several videos; MiniMax experiments were explored then paused. The full media and training material remain access-limited and uninspected."
     }
   ],
-  "inspected_clips": [
-    {
-      "id": "hc-clip-22",
-      "filename": "22.mp4",
-      "duration_seconds": 6.04,
-      "fps": 24,
-      "width": 448,
-      "height": 672,
-      "status": "first-pass-visual-reading",
-      "reading": "media/HULUMS_CAVE_FIRST_READINGS_2026-11-03.md",
-      "classification": "pose-showcase-not-verified-growth"
-    },
-    {
-      "id": "hc-clip-3333",
-      "filename": "3333.mp4",
-      "duration_seconds": 6.04,
-      "fps": 24,
-      "width": 448,
-      "height": 672,
-      "status": "first-pass-visual-reading",
-      "reading": "media/HULUMS_CAVE_FIRST_READINGS_2026-11-03.md",
-      "classification": "pose-showcase-not-verified-growth",
-      "dropbox_path": "/3333.mp4",
-      "dropbox_file_id": "id:tbdqPXHGULQAAAAAAAACSg",
-      "dropbox_size_bytes": 2340964
-    }
-  ],
+  "inspected_clips": [],
   "relationships": [
     {
       "from": "hc-forest",
@@ -296,6 +270,60 @@
       "to": "hc-growthmaxxx",
       "type": "audio-collaboration-link",
       "detail": "GrowthMaxxx final post credits patron audio contributor associated with Edging Growth"
+    }
+  ],
+  "catalogue_policy": {
+    "primary_active_source": "https://x.com/HulumsCave and https://x.com/HulumsCave/media",
+    "media_types": [
+      "video",
+      "flash-game",
+      "still-image",
+      "comic"
+    ],
+    "inspection_rule": "A title or post preview is not direct media inspection. Mark a work inspected only after retrieving and examining its original payload.",
+    "provenance_rule": "Separate creator originals, creator statements, archive metadata, user-supplied generic references, third-party circulation, and engineering interpretation."
+  },
+  "external_reference_clips": [
+    {
+      "id": "external-ref-22",
+      "title": "22",
+      "kind": "general-research-example",
+      "status": "excluded-not-Hulum's-Cave",
+      "evidence": "user clarification",
+      "notes": "Not a Hulum's Cave work; no Hulum provenance."
+    },
+    {
+      "id": "external-ref-3333",
+      "title": "3333",
+      "kind": "general-research-example",
+      "status": "excluded-not-Hulum's-Cave",
+      "evidence": "user clarification",
+      "notes": "Not a Hulum's Cave work; no Hulum provenance."
+    },
+    {
+      "id": "external-ref-4444",
+      "title": "4444",
+      "kind": "general-research-example",
+      "status": "excluded-not-Hulum's-Cave",
+      "evidence": "user clarification",
+      "notes": "Not a Hulum's Cave work; no Hulum provenance."
+    },
+    {
+      "id": "external-ref-3333-dropbox",
+      "title": "/3333.mp4",
+      "kind": "general-research-example",
+      "status": "excluded-not-Hulum's-Cave",
+      "evidence": "user clarification",
+      "notes": "Dropbox presence does not establish Hulum provenance."
+    }
+  ],
+  "unclassified_title_leads": [
+    {
+      "id": "hc-maxxgasm",
+      "title": "Maxxgasm",
+      "status": "title supplied by user; individual X post and media type not resolved",
+      "source": "user-provided lead",
+      "merge_status": "not merged with GrowthMaxxx or Max-Gazm"
     }
   ]
 }

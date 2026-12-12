@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 760,
-  "updated_at": "2026-12-11T16:53:48.350302+00:00",
+  "event_count": 762,
+  "updated_at": "2026-12-12T02:54:49.937908+00:00",
   "current_location": {
     "id": "colossal-escalation",
     "name": "COLOSSAL ESCALATION",
@@ -24,9 +24,9 @@
       "at": "2026-12-11T16:53:48.270514+00:00"
     },
     "TYLER": {
-      "last_event_id": "world-pulse-000461",
+      "last_event_id": "world-pulse-000465",
       "type": "EVENT",
-      "at": "2026-12-11T16:53:06.488877+00:00"
+      "at": "2026-12-12T02:54:49.829561+00:00"
     },
     "KIRK": {
       "last_event_id": "world-pulse-000462",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00295",
+    "id": "northgate-campus-00296",
     "type": "EVENT",
-    "title": "THE FILM ARCHIVE CLUB",
-    "body": "The media room screens a short sequence from the university archive. The group pauses on a camera move, rewinds it, and talks about light, scale and continuity. One student makes a note to try the same movement in the campus workshop.",
-    "at": "2026-12-11T16:53:48.350302+00:00",
+    "title": "THE CLUBS AND SOCIETIES FAIR",
+    "body": "Tables appear beneath the arcade: architecture, music, rowing, film, natural history, computing and the old debating society. New students drift between them while returning members explain what they actually do, rather than reciting polished pitches.",
+    "at": "2026-12-12T02:54:49.937908+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "northgate-campus-00209",
-      "type": "EVENT",
-      "title": "THE QUAD BETWEEN LECTURES",
-      "body": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
-      "at": "2026-11-25T16:41:58.997452+00:00",
-      "source": "northgate-campus-engine"
-    },
-    {
-      "id": "world-pulse-000379",
-      "type": "EVENT",
-      "title": "world-pulse-000379",
-      "body": "NICK: A detail returns in FOUNDERS DORMITORY: Someone has returned from the library with a stack of books; another is making supper; two friends are carrying a model upstairs. The residential houses have different habits, but each makes room for its people.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/founders-dormitory/README.md.",
-      "at": "2026-11-25T21:59:42.212161+00:00",
-      "source": "tractus-world-engine"
-    },
     {
       "id": "northgate-campus-00210",
       "type": "EVENT",
@@ -857,15 +841,31 @@
       "body": "The media room screens a short sequence from the university archive. The group pauses on a camera move, rewinds it, and talks about light, scale and continuity. One student makes a note to try the same movement in the campus workshop.",
       "at": "2026-12-11T16:53:48.350302+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000465",
+      "type": "EVENT",
+      "title": "world-pulse-000465",
+      "body": "NICK: A detail returns in NORTHGATE LIBRARY: At night the lamps make the reading hall feel like a ship anchored in the dark. Students browse the archive, review films, share discoveries and return to familiar window seats.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/northgate-library/README.md.",
+      "at": "2026-12-12T02:54:49.829561+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00296",
+      "type": "EVENT",
+      "title": "THE CLUBS AND SOCIETIES FAIR",
+      "body": "Tables appear beneath the arcade: architecture, music, rowing, film, natural history, computing and the old debating society. New students drift between them while returning members explain what they actually do, rather than reciting polished pitches.",
+      "at": "2026-12-12T02:54:49.937908+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
-    "cycle": 116,
-    "pulse": 464,
-    "phase": "INHALE",
-    "world_phase": "ATMOSPHERE",
+    "cycle": 117,
+    "pulse": 465,
+    "phase": "HOLD",
+    "world_phase": "MEMORY",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "take in the current place and its conditions"
+    "meaning": "retain a detail without forcing change"
   }
 }

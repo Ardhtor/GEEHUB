@@ -530,3 +530,11 @@ The first package run stopped in the new test. The cause was not the file reader
 The probe has been moved to a point inside the first frame's body-only region and outside the subject in the two later frames. One of those later observations is made translucent; the other remains opaque. The intended result is still a partial plate with a single donor and no selected donor frame. The test correction is committed, but its new run is pending. The failed run did not reach Resolve validation or package creation.
 
 This is the sort of distinction the workshop needs to preserve: a test can be structurally valid and still point its instrument at the wrong part of the image. The next evidence must come from the corrected run, not from confidence in the fixture's intention.
+
+## 2026-12-12 — The registration plate is cut to the room's measure
+
+The package run finally gave the workshop a precise failure instead of a vague red light. Two hundred and twenty-seven tests passed. The remaining one stopped before the scene plate could be built: the moving strip was three pixels wide, but its camera-registration card still described a room two pixels wide. The plate reader refused the mismatch, as it should. It had no reason to trust a measurement made for a different-sized room.
+
+The test fixture now takes its registration dimensions from the source frame it is meant to describe. This is a correction to the instrument's test setup, not a new reconstruction feature. The moving-mask test can now ask its intended question—whether each hidden room pixel is recovered from the two other frames—without presenting contradictory camera evidence.
+
+The correction and its state entry are committed. The next package run has not yet supplied a result, so the bench is not yet declared clear. The failure prevented Resolve validation and packaging from running. No footage was altered, and no local Resolve or Dropbox session was used. The next work remains to carry one unchanged file-backed exchange through batch rendering and sequence composition.

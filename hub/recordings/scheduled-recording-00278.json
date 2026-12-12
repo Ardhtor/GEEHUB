@@ -1,0 +1,79 @@
+{
+  "id": "scheduled-recording-00278",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "northgate-university",
+  "position": {
+    "x": 49,
+    "y": 92,
+    "z": 0
+  },
+  "camera": {
+    "x": 49,
+    "y": 92,
+    "z": 1.7,
+    "heading": 274,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "andrew",
+    "scale": 20.26,
+    "priorScale": 20.18,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 20.26,
+    "clearance": 0.0494,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 0.9400000000000001,
+    "relation": "THE LATE LAMPS OF NORTHGATE"
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "northgate-library",
+      "name": "NORTHGATE LIBRARY"
+    },
+    {
+      "type": "region",
+      "id": "northgate-university",
+      "name": "NORTHGATE UNIVERSITY"
+    },
+    {
+      "type": "relation",
+      "title": "THE LATE LAMPS OF NORTHGATE"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 20.18,
+      "to": 20.26
+    },
+    {
+      "property": "location.regionId",
+      "from": "northgate-library",
+      "to": "northgate-university",
+      "relation": "THE LATE LAMPS OF NORTHGATE"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0496,
+      "to": 0.0494
+    }
+  ],
+  "intent": "LONG PLAY / NORTHGATE LIBRARY → NORTHGATE UNIVERSITY / ANDREW",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 278,
+    "previousRegionId": "northgate-library",
+    "regionId": "northgate-university",
+    "relation": "THE LATE LAMPS OF NORTHGATE",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 20.18,
+    "scaleBaselineTo": 20.26
+  },
+  "timestamp": "2026-12-12T04:33:15.535Z"
+}

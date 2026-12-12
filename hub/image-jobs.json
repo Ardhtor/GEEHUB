@@ -2,6 +2,23 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-image-00278",
+      "status": "QUEUED",
+      "type": "IMAGE",
+      "sourceRecording": "./recordings/scheduled-recording-00278.json",
+      "map": "./spatial-world.json",
+      "target": "visual-synthesis",
+      "title": "NORTHGATE LIBRARY → NORTHGATE UNIVERSITY / ANDREW",
+      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00278. Travel from NORTHGATE LIBRARY into NORTHGATE UNIVERSITY through the relation \"THE LATE LAMPS OF NORTHGATE\". Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 20.18× to 20.26× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
+      "created": "2026-12-12T04:33:15.535Z",
+      "lineage": {
+        "from": "northgate-library",
+        "to": "northgate-university",
+        "relation": "THE LATE LAMPS OF NORTHGATE",
+        "cycle": 278
+      }
+    },
+    {
       "id": "scheduled-image-00277",
       "status": "QUEUED",
       "type": "IMAGE",
@@ -3382,23 +3399,6 @@
         "to": "male-harem",
         "relation": "THE ARCHIVE OPENS A ROOM",
         "cycle": 79
-      }
-    },
-    {
-      "id": "scheduled-image-00078",
-      "status": "QUEUED",
-      "type": "IMAGE",
-      "sourceRecording": "./recordings/scheduled-recording-00078.json",
-      "map": "./spatial-world.json",
-      "target": "visual-synthesis",
-      "title": "MALE HAREM → BODYLOUNGER / ANDREW",
-      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00078. Travel from MALE HAREM into BODYLOUNGER through the relation \"THE ARCHIVE OPENS A ROOM\". Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 7.38× to 7.46× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
-      "created": "2026-10-20T00:41:53.145Z",
-      "lineage": {
-        "from": "male-harem",
-        "to": "bodylounger",
-        "relation": "THE ARCHIVE OPENS A ROOM",
-        "cycle": 78
       }
     }
   ]

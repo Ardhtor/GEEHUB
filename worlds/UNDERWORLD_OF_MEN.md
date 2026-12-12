@@ -46,6 +46,36 @@ A man at the next table has been listening without pretending otherwise. His nam
 
 Cal is going to walk the river road in the morning. He offers to show the traveler the way as far as the old pumping station. He makes clear that he has errands of his own and will turn back when he is done. The offer is modest, and therefore easy to accept.
 
+## The river road
+
+Cal is already outside the boarding house when the traveler comes down in the morning. He has two paper cups of coffee and a canvas bag with a split handle.
+
+"You said you'd show me the river," the traveler says.
+
+"I said I'd go that way. Showing you is extra." Cal hands him the less full cup. "Come on. There's a place where the path drops behind the old pumping station. If the rain hasn't taken it."
+
+They walk through the lower end of town. A man in a green sweatshirt is hosing sawdust from the entrance of a joiner's shop. Two others are arguing over a delivery of window frames, not angrily, but with the confidence of men who have had the same argument every Thursday for years. Cal calls one of them Eddie. Eddie calls Cal a thief because the canvas bag is his, then asks the traveler whether Cal has been behaving himself.
+
+"Not especially," the traveler says.
+
+Eddie laughs as if this is the correct answer. He is a compact, thick-armed man with a close-cropped head and a pencil tucked behind one ear. His companion, Martin, is taller and softer around the middle, with a careful way of setting each frame down so its corners do not strike the pavement. They are repairing the windows of the old pumping station. The town has agreed to turn its dry upper floor into a public room: somewhere for meetings, classes, warm afternoons, and the occasional dance when somebody brings a record player.
+
+The traveler offers to help carry a frame. Martin looks at his hands, then at the narrow turn in the path.
+
+"You can take the light end," he says. "Don't be a hero with it. The corner catches there."
+
+They carry it together. The frame is awkward rather than heavy. At the turn, Eddie stops them, shifts his grip, and shows the traveler how to angle it without scraping the brick. No one makes a performance of the lesson. They set the frame down inside, drink water from a jug, and talk about the room.
+
+By the river, the pumping station's old wheel is still turning, though it no longer drives anything. Water slips through the dark channel beneath it. Across the bank, men are unloading vegetables from a small truck. A dog sleeps under the bench. The town is not waiting to be discovered; it is getting on with its morning.
+
+Cal has to go back for his bag. Eddie asks whether the traveler is staying in Lowbridge another night. When he says he hasn't decided, Martin tells him about a communal supper on Friday. It is not a formal invitation on behalf of the whole town. Martin says he will be there, and that the traveler can come if he wants. Eddie adds that he should bring nothing unless he feels like it; the kitchen already has enough onions.
+
+Then Cal returns, having found the bag behind the joiner's shop. He could walk the traveler back to the station, but instead asks whether he wants to see the mill road before lunch. It will take most of the morning. Cal has a reason to go that way, and he would like the company.
+
+The traveler looks at the river, the open door of the pumping station, and the men returning to their work. He says yes.
+
+Cal does not make the answer into a promise. He just starts walking, at a pace that leaves room for the other man to come alongside.
+
 ## Choosing and being chosen
 
 The Underworld's invitations are specific. A man may invite someone to a meal, a walk, a game, a night at his house, or a longer journey. Each invitation means what it says. No one is expected to infer a permanent bond from a single kindness. If two men want more, they say so in their own time and discover whether the feeling is returned.

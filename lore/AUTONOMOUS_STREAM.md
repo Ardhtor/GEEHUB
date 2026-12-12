@@ -3629,3 +3629,11 @@ NICK: A detail returns in NORTHGATE LIBRARY: At night the lamps make the reading
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/northgate-library/README.md.
 
 Rule: comparison can become differentiation
+
+### Pulse 466 — ATMOSPHERE / NORTHGATE UNIVERSITY / 2026-12-12T15:11:42.886288+00:00
+
+SETH: Northgate University rises above the reservoir beneath old trees and open sky. The central quad is green and broad, enclosed by pale stone lecture halls, brick laboratories, timber galleries and workshops whose windows reveal models, instruments and small machines.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Rule: approach extends geography

@@ -1,0 +1,30 @@
+{
+  "id": "world-production-000466",
+  "created_at": "2026-12-12T15:11:42.886288+00:00",
+  "source": "GEEHUB autonomous world engine",
+  "kind": "world-production",
+  "title": "ATMOSPHERE / NORTHGATE UNIVERSITY / worlds/northgate-university/README.md",
+  "content": "SETH: Northgate University rises above the reservoir beneath old trees and open sky. The central quad is green and broad, enclosed by pale stone lecture halls, brick laboratories, timber galleries and workshops whose windows reveal models, instruments and small machines.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+  "production_note": "The world resolved its atmosphere rule and retained the earlier state. Breath inhale / cycle 117.",
+  "lineage": {
+    "pulse": 466,
+    "actor": "LUKE",
+    "world": "NORTHGATE UNIVERSITY",
+    "region_id": "northgate-university",
+    "source": "worlds/northgate-university/README.md",
+    "phase": "ATMOSPHERE",
+    "breath": {
+      "cycle": 117,
+      "pulse": 466,
+      "phase": "INHALE",
+      "world_phase": "ATMOSPHERE",
+      "target_interval_minutes": 15,
+      "cycle_minutes": 60,
+      "meaning": "take in the current place and its conditions"
+    },
+    "relation": null
+  },
+  "canon": "unclassified",
+  "dreamable": true,
+  "next_action": "continue the retained world state"
+}

@@ -29537,6 +29537,115 @@
       "canon": "unclassified",
       "dreamable": true,
       "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "activity-world-pulse-000466",
+      "created_at": "2026-12-12T15:11:42.886288+00:00",
+      "source": "tractus-world-engine",
+      "kind": "activity-event",
+      "title": "NORTHGATE UNIVERSITY",
+      "content": "SETH: Northgate University rises above the reservoir beneath old trees and open sky. The central quad is green and broad, enclosed by pale stone lecture halls, brick laboratories, timber galleries and workshops whose windows reveal models, instruments and small machines.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "lineage": {
+        "event_id": "world-pulse-000466",
+        "event": {
+          "id": "world-pulse-000466",
+          "pulse": 466,
+          "time": "2026-12-12T15:11:42.886288+00:00",
+          "actor": "LUKE",
+          "world": "NORTHGATE UNIVERSITY",
+          "region_id": "northgate-university",
+          "previous_region_id": "northgate-university",
+          "phase": "ATMOSPHERE",
+          "breath": {
+            "cycle": 117,
+            "pulse": 466,
+            "phase": "INHALE",
+            "world_phase": "ATMOSPHERE",
+            "target_interval_minutes": 15,
+            "cycle_minutes": 60,
+            "meaning": "take in the current place and its conditions"
+          },
+          "source": "worlds/northgate-university/README.md",
+          "desire_state": "attention",
+          "action": "SETH: Northgate University rises above the reservoir beneath old trees and open sky. The central quad is green and broad, enclosed by pale stone lecture halls, brick laboratories, timber galleries and workshops whose windows reveal models, instruments and small machines.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+          "narrative_rule": "approach extends geography",
+          "relation": null,
+          "next_region": null,
+          "pressure": 0.96,
+          "memory": 1.0,
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-12T15:11:42.886288+00:00",
+          "inscription": "same-event",
+          "inscription_source": "tractus-world-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "world-production-000466",
+      "created_at": "2026-12-12T15:11:42.886288+00:00",
+      "source": "GEEHUB autonomous world engine",
+      "kind": "world-production",
+      "title": "ATMOSPHERE / NORTHGATE UNIVERSITY / worlds/northgate-university/README.md",
+      "content": "SETH: Northgate University rises above the reservoir beneath old trees and open sky. The central quad is green and broad, enclosed by pale stone lecture halls, brick laboratories, timber galleries and workshops whose windows reveal models, instruments and small machines.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "production_note": "The world resolved its atmosphere rule and retained the earlier state. Breath inhale / cycle 117.",
+      "lineage": {
+        "pulse": 466,
+        "actor": "LUKE",
+        "world": "NORTHGATE UNIVERSITY",
+        "region_id": "northgate-university",
+        "source": "worlds/northgate-university/README.md",
+        "phase": "ATMOSPHERE",
+        "breath": {
+          "cycle": 117,
+          "pulse": 466,
+          "phase": "INHALE",
+          "world_phase": "ATMOSPHERE",
+          "target_interval_minutes": 15,
+          "cycle_minutes": 60,
+          "meaning": "take in the current place and its conditions"
+        },
+        "relation": null
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue the retained world state"
+    },
+    {
+      "id": "activity-northgate-campus-00297",
+      "created_at": "2026-12-12T15:11:43.044786+00:00",
+      "source": "northgate-campus-engine",
+      "kind": "activity-event",
+      "title": "A ROOM FULL OF PROJECTS",
+      "content": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
+      "lineage": {
+        "event_id": "northgate-campus-00297",
+        "event": {
+          "id": "northgate-campus-00297",
+          "cycle": 297,
+          "world_pulse": 466,
+          "at": "2026-12-12T15:11:43.044786+00:00",
+          "region": "founders-dormitory",
+          "title": "A ROOM FULL OF PROJECTS",
+          "kind": "making",
+          "participants": [
+            "Dan Roman",
+            "Marek Ionescu",
+            "Adrian Varga",
+            "Elliot Ward"
+          ],
+          "description": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-12T15:11:43.044786+00:00",
+          "inscription": "same-event",
+          "inscription_source": "northgate-campus-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
     }
   ]
 }

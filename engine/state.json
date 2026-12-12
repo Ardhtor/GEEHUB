@@ -1,5 +1,5 @@
 {
-  "pulse": 466,
+  "pulse": 467,
   "events": [
     {
       "pulse": 1,
@@ -9458,6 +9458,37 @@
       "occurred_at": "2026-12-12T15:11:42.886288+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000467",
+      "pulse": 467,
+      "time": "2026-12-12T15:11:53.097777+00:00",
+      "actor": "TYLER",
+      "world": "NORTHGATE UNIVERSITY",
+      "region_id": "northgate-university",
+      "previous_region_id": "northgate-university",
+      "phase": "MEMORY",
+      "breath": {
+        "cycle": 117,
+        "pulse": 467,
+        "phase": "HOLD",
+        "world_phase": "MEMORY",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "retain a detail without forcing change"
+      },
+      "source": "worlds/northgate-university/README.md",
+      "desire_state": "recognition",
+      "action": "NICK: A detail returns in NORTHGATE UNIVERSITY: Adult male students cross the grass in loose groups, carrying books, sketch rolls and coffee. Music drifts from a rehearsal room while a group gathers beneath the trees to argue over a design. The campus is busy without being hurried.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/northgate-university/README.md.",
+      "narrative_rule": "comparison can become differentiation",
+      "relation": null,
+      "next_region": null,
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-12T15:11:53.097777+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -9508,8 +9539,8 @@
     "northgate-library": 463,
     "athletic-commons": 449.5
   },
-  "pressure": 0.9600000000000001,
-  "memory": 1,
+  "pressure": 1.0,
+  "memory": 1.0,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 11,
     "creative/luke-bwomph.json": 24,
@@ -9526,7 +9557,7 @@
     "worlds/cedar-house/README.md": 26,
     "worlds/cat-gardens/README.md": 30,
     "worlds/founders-dormitory/README.md": 24,
-    "worlds/northgate-university/README.md": 31,
+    "worlds/northgate-university/README.md": 32,
     "worlds/bluewater-quay/README.md": 22,
     "worlds/lantern-market/README.md": 18,
     "worlds/northgate-library/README.md": 39,
@@ -9534,12 +9565,12 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 1,
+  "phase": 2,
   "active_region": "northgate-university",
-  "current_phase": "ATMOSPHERE",
-  "current_desire_state": "attention",
-  "current_question": "What does this place do while nobody intervenes?",
-  "current_narrative_rule": "approach extends geography",
+  "current_phase": "MEMORY",
+  "current_desire_state": "recognition",
+  "current_question": "Which detail remains from the prior state?",
+  "current_narrative_rule": "comparison can become differentiation",
   "next_relation": null,
   "long_play": {
     "cycle": 278,
@@ -10861,11 +10892,11 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 117,
-    "pulse": 466,
-    "phase": "INHALE",
-    "world_phase": "ATMOSPHERE",
+    "pulse": 467,
+    "phase": "HOLD",
+    "world_phase": "MEMORY",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "take in the current place and its conditions"
+    "meaning": "retain a detail without forcing change"
   }
 }

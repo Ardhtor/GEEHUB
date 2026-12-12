@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 764,
-  "updated_at": "2026-12-12T15:11:43.044786+00:00",
+  "event_count": 766,
+  "updated_at": "2026-12-12T15:11:53.195577+00:00",
   "current_location": {
     "id": "colossal-escalation",
     "name": "COLOSSAL ESCALATION",
@@ -24,9 +24,9 @@
       "at": "2026-12-12T15:11:42.886288+00:00"
     },
     "TYLER": {
-      "last_event_id": "world-pulse-000465",
+      "last_event_id": "world-pulse-000467",
       "type": "EVENT",
-      "at": "2026-12-12T02:54:49.829561+00:00"
+      "at": "2026-12-12T15:11:53.097777+00:00"
     },
     "KIRK": {
       "last_event_id": "world-pulse-000462",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00297",
+    "id": "northgate-campus-00298",
     "type": "EVENT",
-    "title": "A ROOM FULL OF PROJECTS",
-    "body": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
-    "at": "2026-12-12T15:11:43.044786+00:00",
+    "title": "THE NORTHGATE MATCH",
+    "body": "Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.",
+    "at": "2026-12-12T15:11:53.195577+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "northgate-campus-00211",
-      "type": "EVENT",
-      "title": "THE EVENING TRAINING GROUP",
-      "body": "The training group gathers beneath the high timber roof. They move through warm-ups, careful sets and recovery work, trading observations about technique. Afterward they linger by the pool windows, making plans to walk back to the dormitory together.",
-      "at": "2026-11-26T04:06:09.838012+00:00",
-      "source": "northgate-campus-engine"
-    },
-    {
-      "id": "world-pulse-000381",
-      "type": "EVENT",
-      "title": "world-pulse-000381",
-      "body": "SETH: The cedar porch holds the last warm light. A kettle sounds in the kitchen, a blanket rests over the deep armchair, and the front door remains open to the garden path.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
-      "at": "2026-11-26T13:57:01.689879+00:00",
-      "source": "tractus-world-engine"
-    },
     {
       "id": "northgate-campus-00212",
       "type": "EVENT",
@@ -857,15 +841,31 @@
       "body": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
       "at": "2026-12-12T15:11:43.044786+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000467",
+      "type": "EVENT",
+      "title": "world-pulse-000467",
+      "body": "NICK: A detail returns in NORTHGATE UNIVERSITY: Adult male students cross the grass in loose groups, carrying books, sketch rolls and coffee. Music drifts from a rehearsal room while a group gathers beneath the trees to argue over a design. The campus is busy without being hurried.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/northgate-university/README.md.",
+      "at": "2026-12-12T15:11:53.097777+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00298",
+      "type": "EVENT",
+      "title": "THE NORTHGATE MATCH",
+      "body": "Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.",
+      "at": "2026-12-12T15:11:53.195577+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
     "cycle": 117,
-    "pulse": 466,
-    "phase": "INHALE",
-    "world_phase": "ATMOSPHERE",
+    "pulse": 467,
+    "phase": "HOLD",
+    "world_phase": "MEMORY",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "take in the current place and its conditions"
+    "meaning": "retain a detail without forcing change"
   }
 }

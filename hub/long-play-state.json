@@ -4,12 +4,24 @@
   "status": "ACTIVE",
   "rule": "Each scheduled cycle advances the inherited world one step. Nothing is reset; each cycle appends memory and queues concrete renderer work.",
   "cadence": "15 minutes",
-  "cycle": 278,
-  "currentAgent": "andrew",
-  "currentRegion": "northgate-university",
-  "scale": 20.26,
-  "lastRun": "2026-12-12T04:33:15.535Z",
+  "cycle": 279,
+  "currentAgent": "joseph",
+  "currentRegion": "athletic-commons",
+  "scale": 20.38,
+  "lastRun": "2026-12-12T20:10:44.696Z",
   "history": [
+    {
+      "cycle": 279,
+      "agent": "joseph",
+      "previousRegion": "northgate-university",
+      "region": "athletic-commons",
+      "relation": "STRENGTH WITHOUT CONFLICT",
+      "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+      "priorScale": 20.26,
+      "scale": 20.38,
+      "recording": "scheduled-recording-00279",
+      "at": "2026-12-12T20:10:44.696Z"
+    },
     {
       "cycle": 278,
       "agent": "andrew",
@@ -1197,22 +1209,10 @@
       "scale": 14.02,
       "recording": "scheduled-recording-00180",
       "at": "2026-11-08T18:01:26.316Z"
-    },
-    {
-      "cycle": 179,
-      "agent": "joseph",
-      "previousRegion": "common-table",
-      "region": "lantern-market",
-      "relation": "THE LANTERNS COME ON",
-      "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-      "priorScale": 13.86,
-      "scale": 13.98,
-      "recording": "scheduled-recording-00179",
-      "at": "2026-11-08T18:01:09.500Z"
     }
   ],
-  "previousRegion": "northgate-library",
-  "relation": "THE LATE LAMPS OF NORTHGATE",
+  "previousRegion": "northgate-university",
+  "relation": "STRENGTH WITHOUT CONFLICT",
   "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
   "regionVisits": {
     "deep-lore": 15,
@@ -1237,7 +1237,7 @@
     "bluewater-quay": 14,
     "lantern-market": 15,
     "northgate-library": 13,
-    "athletic-commons": 10
+    "athletic-commons": 11
   },
   "lastRegionAt": {
     "deep-lore": "2026-12-01T01:25:07.217140+00:00",
@@ -1263,10 +1263,10 @@
     "cedar-house": "2026-12-04T08:25:38.671395+00:00",
     "cat-gardens": "2026-11-26T04:06:09.712770+00:00",
     "founders-dormitory": "2026-11-25T21:59:42.212161+00:00",
-    "northgate-university": "2026-12-12T04:33:15.535Z",
+    "northgate-university": "2026-12-12T17:56:40.844026+00:00",
     "bluewater-quay": "2026-12-08T03:00:07.478797+00:00",
     "lantern-market": "2026-12-07T13:00:12.606153+00:00",
     "northgate-library": "2026-12-12T02:54:49.829561+00:00",
-    "athletic-commons": "2026-12-09T23:04:45.689370+00:00"
+    "athletic-commons": "2026-12-12T20:10:44.696Z"
   }
 }

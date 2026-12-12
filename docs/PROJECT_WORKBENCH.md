@@ -101,6 +101,12 @@ The project has a distinct city, observation system, Digitorium, western quarter
 
 The expansion atlas and the people volume are separate but connected records. Continue developing inhabitants, institutions, and places within the established geography, then update the relevant volume and atlas entries together.
 
+### The Open Country and the Underworld
+
+**Entry:** [The Open Country](../worlds/OPEN_COUNTRY.md) · [The Underworld](../worlds/UNDERWORLD_OF_MEN.md).
+
+The Open Country is the shared world, not a single culture. Continue its distinct peoples through lived scenes rather than summary alone. The Underworld is a separate inhabited country, developed by the same reciprocal method used for the Mexiancas: its residents have their own work, friendships, local institutions, and private lives; some choose to bring a visitor further into their world. The Lowbridge sequence now reaches the river road, where Cal continues walking with the visitor and Eddie and Martin invite him to a Friday supper. **Next narrative thread:** follow the mill road far enough to meet the men who work and live there, then let the Friday invitation become a real local gathering. Keep the Underworld distinct from the Mexiancas; shared narrative principles do not make them one people.
+
 ### Other continuing worlds and character work
 
 | Project | Entry |

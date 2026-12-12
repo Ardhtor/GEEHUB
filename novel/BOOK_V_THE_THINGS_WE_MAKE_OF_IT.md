@@ -9732,3 +9732,180 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 
 &emsp;&emsp;The next morning, Joseph would find two accounts of the same afternoon on the table, neither one corrected. He would leave them side by side. There was room for both, at least until they learned what the place had actually done.
 
+## Chapter LXXIII — The Breakfast Argument
+
+&emsp;&emsp;Chase had drawn the wrong path on the back of a grocery receipt.
+
+&emsp;&emsp;He knew it was wrong because Michael had said so, and because the line ran straight through a place where there had been a redwood. He had drawn it anyway. The receipt was already greasy from the breakfast sandwich he had eaten in the car, and the pen kept catching on the damp patch beside the total.
+
+&emsp;&emsp;“That's not where the clearing was,” Dusty said.
+
+&emsp;&emsp;“It's where it was when I saw it.”
+
+&emsp;&emsp;“You saw it beyond the rise.”
+
+&emsp;&emsp;“Yes.”
+
+&emsp;&emsp;“Then why have you put it here?”
+
+&emsp;&emsp;Chase turned the receipt around. “Because the rise is here.”
+
+&emsp;&emsp;“That's the picnic table.”
+
+&emsp;&emsp;Luke laughed into his coffee. He had been trying not to laugh for several minutes, partly because Dusty was taking the drawing seriously and partly because Chase had used a little square to represent the entire grove. Kirk sat beside him in an old sweatshirt, one foot tucked under his chair. He had not yet said which path he remembered.
+
+&emsp;&emsp;The kitchen was crowded in the pleasant, inconvenient way it became crowded when nobody wanted to leave. Michael was making eggs. Gabe had taken over the toaster and was burning the second batch because he kept turning around to answer questions. Nico stood at the counter cutting an orange into wedges that were too large to be elegant and too small to be called halves. Joseph had arrived with a paper bag of pastries and had already given away the one he wanted.
+
+&emsp;&emsp;“You could draw the actual table,” Michael said.
+
+&emsp;&emsp;“I could,” Chase replied. “But then we'd have to agree where it was.”
+
+&emsp;&emsp;“It was in the same place for all of us.”
+
+&emsp;&emsp;“Not in the same afternoon.”
+
+&emsp;&emsp;Dusty reached for the receipt. Chase held it out of reach.
+
+&emsp;&emsp;“Don't improve it,” he said. “It's a working document.”
+
+&emsp;&emsp;“It's a breakfast receipt.”
+
+&emsp;&emsp;“That's how most important documents begin.”
+
+&emsp;&emsp;Kirk smiled, but his attention had drifted to the window. The morning was bright and ordinary. A delivery truck reversed somewhere beyond the house, giving three short beeps before its engine settled. He could still see the two paths in his mind. One followed the stream. The other went past the rise and into the dry clearing. He had seen both, and for the first time since the afternoon he wondered whether remembering them together had made him less certain of either.
+
+&emsp;&emsp;Joseph put a pastry on the plate in front of him. “You went quiet.”
+
+&emsp;&emsp;“I'm trying to remember the stream.”
+
+&emsp;&emsp;“You remember it.”
+
+&emsp;&emsp;“I remember the sound. I don't know if I remember seeing it.”
+
+&emsp;&emsp;“That's different.”
+
+&emsp;&emsp;“Yes.”
+
+&emsp;&emsp;Joseph did not hurry him. He sat down with his own coffee and let the kitchen carry on. Gabe rescued the toast. Michael asked Luke to move the butter. Nico passed the orange around. Someone had put music on in the next room, low enough that the bass came through the floor more clearly than the melody.
+
+&emsp;&emsp;“I remember the stream,” Luke said. “Not because I saw it best. I remember that Chase kept telling me the clearing was better.”
+
+&emsp;&emsp;“It was better,” Chase said.
+
+&emsp;&emsp;“You hadn't been there.”
+
+&emsp;&emsp;“I had a strong impression.”
+
+&emsp;&emsp;“You had a strong opinion.”
+
+&emsp;&emsp;“Those are close relatives.”
+
+&emsp;&emsp;Michael set the eggs down. “Before we turn breakfast into a committee, can somebody pass me a plate?”
+
+&emsp;&emsp;The argument broke apart. Plates moved. Gabe took the first serving and then gave half of it to Nico because he had taken too much. Dusty folded the receipt in half and tucked it beneath his notebook so it would not get wet. Chase objected to this as an act of archival violence. Dusty said the archive had to survive contact with the table.
+
+&emsp;&emsp;After they ate, Michael brought out the small field notebook from the observation day. He had copied the separate descriptions into it, one page per person, preserving the words as they had been spoken. There was no composite account. No corrected map. No final diagram.
+
+&emsp;&emsp;“I want to ask something,” he said. “Not about which path was real. We don't have enough to answer that. I want to know whether anybody changed what he saw after hearing the others.”
+
+&emsp;&emsp;“I did,” Gabe said.
+
+&emsp;&emsp;Dusty looked up.
+
+&emsp;&emsp;“I didn't change the first account. I still have it. But after Chase described the clearing, I could picture it. Then I couldn't tell whether I was remembering his description or seeing the place again.”
+
+&emsp;&emsp;“That's useful,” Dusty said.
+
+&emsp;&emsp;“It was also annoying.”
+
+&emsp;&emsp;“Both can be true.”
+
+&emsp;&emsp;Kirk leaned over the notebook. “I didn't borrow the clearing from Chase. I saw it before he said anything. But now I can't get rid of his version of it. He put a ridiculous little tree beside the path.”
+
+&emsp;&emsp;“A landmark,” Chase said.
+
+&emsp;&emsp;“It looks like a broccoli floret.”
+
+&emsp;&emsp;“A distinctive landmark.”
+
+&emsp;&emsp;Joseph turned a page. “I only saw one route at a time. I remember that more clearly than either route. I remember moving my head and having the other one replace it.”
+
+&emsp;&emsp;“And you didn't say that at the time,” Michael said.
+
+&emsp;&emsp;“I did. You wrote it down.”
+
+&emsp;&emsp;Michael found the line. Joseph was right. He had recorded it in the margin, in smaller writing, beside the account of the left-hand path. The detail had been there all along. They had simply spent more time discussing what the paths contained than what the act of looking had done.
+
+&emsp;&emsp;“That's the next question,” Dusty said. “Whether the view depended on position, attention, or something else. We need a test that separates those possibilities.”
+
+&emsp;&emsp;“And permission,” Michael said. “Robert has to approve another visit. We don't go back because breakfast got interesting.”
+
+&emsp;&emsp;“I wasn't proposing that,” Dusty said.
+
+&emsp;&emsp;“You were looking at the notebook like it had booked the car.”
+
+&emsp;&emsp;Dusty closed it. “I can wait.”
+
+&emsp;&emsp;“You can,” Michael said. “You just don't enjoy it.”
+
+&emsp;&emsp;That was true enough to make Dusty smile.
+
+&emsp;&emsp;Chase had gone quiet again, but this time he was looking at the receipt. He took it from beneath the notebook and unfolded it. The paper had softened along the crease. He added a second line, then a third, and drew the two paths without trying to make them meet.
+
+&emsp;&emsp;“There,” he said. “Two maps.”
+
+&emsp;&emsp;“Two drawings,” Dusty corrected.
+
+&emsp;&emsp;“Two maps, one breakfast.”
+
+&emsp;&emsp;“You can't establish a map by drawing what you wish had happened.”
+
+&emsp;&emsp;“I can establish a breakfast by eating it.”
+
+&emsp;&emsp;Luke reached across Kirk for the receipt. “Let me see.”
+
+&emsp;&emsp;Chase handed it over. Luke studied the two lines, then turned the paper sideways. “I think you've drawn the stream upside down.”
+
+&emsp;&emsp;“The stream was flowing downhill.”
+
+&emsp;&emsp;“All streams do that.”
+
+&emsp;&emsp;“Not in your map.”
+
+&emsp;&emsp;Kirk laughed then, suddenly and without trying to soften it. The others looked at him. He shook his head, still smiling, and took the receipt from Luke.
+
+&emsp;&emsp;“Keep it,” he said to Chase. “It's the first map that looks like the way we talked about it.”
+
+&emsp;&emsp;“That's what I was going for.”
+
+&emsp;&emsp;“No, it wasn't.”
+
+&emsp;&emsp;“It is now.”
+
+&emsp;&emsp;The notebook stayed open on the table. Michael wrote down the question about position and attention, then added that any further observation would require a revised protocol and Robert's permission. Dusty wrote the same question on a separate page, with three possible explanations and no preferred answer. Joseph kept the original accounts together. Gabe took a photograph of the receipt before Chase put it in his pocket.
+
+&emsp;&emsp;By noon the kitchen had emptied in pieces. Nico took the last orange. Luke went to find a clean shirt. Michael washed the pan while Kirk dried it, their movements easy from repetition. Chase stood in the doorway explaining to Gabe why the receipt was not, technically, a map. Gabe told him he would be happy to recognise it as a map if Chase would stop explaining.
+
+&emsp;&emsp;Kirk looked once more at the notebook. The two paths remained separate. He did not feel obliged to choose the one he preferred, or to make the others remember what he remembered. The uncertainty had not made the afternoon smaller. It had given them something to do together, and something they could leave unfinished without losing it.
+
+&emsp;&emsp;When he went outside, Luke was already on the steps, trying to get a stubborn thread out of the cuff of his sweatshirt with his teeth.
+
+&emsp;&emsp;“You know there's a pair of scissors inside,” Kirk said.
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;“You could use them.”
+
+&emsp;&emsp;“I could.”
+
+&emsp;&emsp;Kirk sat beside him. Luke gave the cuff one final tug, failed, and handed it over. Kirk found the thread with his fingers and pulled it free.
+
+&emsp;&emsp;“There,” he said.
+
+&emsp;&emsp;“You make everything look easy.”
+
+&emsp;&emsp;“Only the small things.”
+
+&emsp;&emsp;Luke leaned back against the rail. For a while they watched the delivery truck disappear at the end of the road. Nothing else happened. The house continued behind them, full of men who would disagree about the same afternoon and still turn up for lunch.
+
+&emsp;&emsp;That was enough for the moment. Not an answer. A place to begin again.

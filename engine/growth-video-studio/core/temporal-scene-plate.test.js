@@ -28,7 +28,8 @@ function makeRegistration(frames) {
     schema: "geehub.camera-registration-evidence", schemaVersion: 1,
     id: "camera-lock-001", status: "verified",
     mode: "fixed-camera", coordinateSpace: "source-pixel",
-    verificationMethod: "operator-fixed-camera", width: 2, height: 1,
+    verificationMethod: "operator-fixed-camera",
+    width: frames[0].source.width, height: frames[0].source.height,
     frames: frames.map(frame => ({
       frame: frame.frame, timeSeconds: frame.timeSeconds,
       transform: { translateX: 0, translateY: 0, scale: 1, rotationDegrees: 0 }

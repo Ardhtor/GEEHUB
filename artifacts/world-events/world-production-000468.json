@@ -1,0 +1,30 @@
+{
+  "id": "world-production-000468",
+  "created_at": "2026-12-12T17:56:40.844026+00:00",
+  "source": "GEEHUB autonomous world engine",
+  "kind": "world-production",
+  "title": "ROUTE_OPEN / NORTHGATE UNIVERSITY / worlds/northgate-university/README.md",
+  "content": "SETH: A line becomes visible between NORTHGATE UNIVERSITY and ATHLETIC COMMONS. The archive names the relation \"STRENGTH WITHOUT CONFLICT\".\n\nNICK: The athletic grounds welcome students for training, swimming, recovery and companionship; physical culture is part of a balanced campus life. The current place remains visible; the route is open, but nobody has crossed it yet.",
+  "production_note": "The world resolved its route_open rule and retained the earlier state. Breath exhale / cycle 117.",
+  "lineage": {
+    "pulse": 468,
+    "actor": "KIRK",
+    "world": "NORTHGATE UNIVERSITY",
+    "region_id": "northgate-university",
+    "source": "worlds/northgate-university/README.md",
+    "phase": "ROUTE_OPEN",
+    "breath": {
+      "cycle": 117,
+      "pulse": 468,
+      "phase": "EXHALE",
+      "world_phase": "ROUTE_OPEN",
+      "target_interval_minutes": 15,
+      "cycle_minutes": 60,
+      "meaning": "open a route supported by an existing relation"
+    },
+    "relation": "STRENGTH WITHOUT CONFLICT"
+  },
+  "canon": "unclassified",
+  "dreamable": true,
+  "next_action": "continue the retained world state"
+}

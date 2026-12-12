@@ -2899,6 +2899,33 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;Joey and Kirk walked the altered hall after the others left. Joey pointed out where the new arrangement made one route easier and another less visible. Kirk disagreed, then stood where Joey stood and saw the blind corner. “You make me look again,” Kirk said. “You do the same for me,” Joey replied. They marked the corner for review, not as a defect already solved but as a question for the next walk-through. Joseph arrived with the tape measure and joined their argument.
 
+
+&emsp;&emsp;They tested the side passage before the afternoon traffic thickened. Rowan brought two folding screens from the store room, not to make a permanent enclosure but to show where a sightline could be interrupted without narrowing the route. Tyler laid removable tape along the floor. Kirk carried a crate of folded cloth through the main hall, then returned and tried the side passage. The second route was quieter, but the screen near the turn caught the crate's corner. Tyler moved it six inches. The next attempt cleared it, though the screen now blocked the view from the worktable.
+
+&emsp;&emsp;“We have traded one problem for another,” Tyler said.
+
+&emsp;&emsp;Joey stood at the far end. “From here I can see the doorway, but not the person coming around the screen.”
+
+&emsp;&emsp;Kirk walked the route in the opposite direction. He could hear Tyler speaking, but the screen softened the words enough that he missed the instruction to stop. Nobody was hurt; the crate was empty. They set it down and looked at the arrangement again.
+
+&emsp;&emsp;“A quiet route still has to be legible,” Rowan said. “You shouldn't have to choose between being left alone and knowing who's coming toward you.”
+
+&emsp;&emsp;They removed the screen and tried a lower partition with an open section above it. The sightline improved. So did the sound, though it did not make the passage private in the absolute sense. Joey asked that the plan say exactly that. A route could offer less exposure without promising secrecy. Kirk wrote the distinction beside the sketch, then asked Joey whether he wanted his name attached to the observation. Joey declined. The design note stayed; the personal attribution did not.
+
+&emsp;&emsp;A man from the kitchen came through carrying a tray. He chose the side passage because the main hall was crowded, paused at the turn, and asked whether the partition was staying. Rowan told him it was only a test. The man said the open section would help: he could see whether anyone was approaching without having to announce himself. Then he added that the tray was too wide for the narrowest point. Tyler measured it. The passage would need another small adjustment, or the kitchen would have to use the main route for loaded trays. They marked both possibilities instead of deciding on the spot.
+
+&emsp;&emsp;Beast watched the second test from the doorway. “I like that nobody has called it the discreet route,” he said. “That would make a man feel observed for choosing it.”
+
+&emsp;&emsp;“Side passage is enough,” Joey replied.
+
+&emsp;&emsp;The temporary layout came down before the hall filled for supper. They left the floor clear and pinned the sketch beside the main plan, marked *trial only*. The next review would include the kitchen crew and anyone who used the passage during ordinary work. Kirk looked at the two routes on the page. Neither was the correct route. The point was that a man could choose between them without having to explain the choice, and that both would remain safe enough to use.
+
+&emsp;&emsp;Joseph added a review date, then stopped before writing an owner beside the remaining question. “Who takes this forward?”
+
+&emsp;&emsp;Rowan looked around the table. The kitchen representative had already gone back to work; Joey was collecting his coat; Tyler was rolling up the tape. “We'll ask at the next walk-through,” he said. “Nobody has volunteered yet.”
+
+&emsp;&emsp;The blank stayed on the plan. This time it was not a forgotten task. It was an honest account of a decision they had not made.
+
 ## Chapter XV — The Work That Followed
 
 &emsp;&emsp;The next morning, the hall was quiet enough for the men to hear the building settling. A chair scraped somewhere beyond the eastern doors. Someone laughed in the kitchen. The new resting room had been used through the night, and its door stood open now, with a folded blanket on the back of a chair and a pair of boots placed neatly beneath it. Nothing about the place looked finished. The route was clearer, the benches had been moved, and the first measurements were written down, but the men had already found three things they wanted changed.

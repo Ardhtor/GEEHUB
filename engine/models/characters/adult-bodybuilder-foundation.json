@@ -112,11 +112,12 @@
       "hand.L/R",
       "thigh.L/R",
       "shin.L/R",
-      "foot.L/R"
+      "foot.L/R",
+      "regional growth keys: chest; clavicle.L/R; spine; upper_arm.L/R; forearm.L/R; thigh.L/R; shin.L/R"
     ],
     "known_limitations": [
-      "Current growth pass scales selected torso and limb bones uniformly; it is not yet region-specific.",
-      "Distance-weighted nearest-segment skinning is a prototype and requires deformation testing.",
+      "Regional growth now drives bone groups through semantic region weights; shoulders use clavicle bones as a proxy rather than a dedicated deltoid control.",
+      "Bone scaling is a first integration pass, not muscle-volume-preserving corrective deformation. Inspect joint and silhouette deformation before production use.",
       "Facial rig, hands, feet, muscle sliding, and corrective shapes need dedicated development."
     ]
   },

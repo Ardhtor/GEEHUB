@@ -77,7 +77,7 @@ The first model records now exist as machine-readable artifacts:
 - `engine/video/schemas/transformation-model.schema.json` defines a timed sequence of semantic stages with per-region intensity, pose adaptation, environment response, and identity policy.
 - `engine/models/transformations/progressive-bodybuilder-escalation.json` is the first transformation specification, linked to the character model.
 
-These are prototype specifications, not validated 3D assets. The transformation record explicitly identifies the current integration gap: `rigged_character.py` still applies a coarse uniform growth pass and does not yet consume per-region intensity. The next implementation step is to connect these model fields to rig controls and test actual Blender deformations before marking either model validated.
+These are prototype specifications, not validated 3D assets. The transformation record explicitly identifies the current integration gap: `rigged_character.py` still applies a coarse uniform growth pass and does not yet consume per-region intensity. The first integration now exists in `engine/video/rigged_character.py`: semantic region intensities map to chest, clavicle, spine, arm, thigh, and shin bone groups and can be supplied as timed keyframes. A Blender-side smoke test has been added. This is a first-pass bone-scale driver, not yet a validated muscle-volume deformation system; joint and silhouette quality still require an actual Blender render review.
 
 ## Practical artifact structure
 

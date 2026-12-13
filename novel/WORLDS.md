@@ -1135,3 +1135,11 @@ SETH: A line becomes visible between NORTHGATE UNIVERSITY and ATHLETIC COMMONS. 
 NICK: The athletic grounds welcome students for training, swimming, recovery and companionship; physical culture is part of a balanced campus life. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Source retained: worlds/northgate-university/README.md. Pressure 1.00; memory 1.00.
+
+## ATHLETIC COMMONS / pulse 469 / ATMOSPHERE
+
+SETH: The Athletic Commons is a broad brick-and-glass complex with high timber trusses, bright training floors, a swimming pool, indoor track and recovery rooms. Adult male students train in small groups or alone, greeting familiar faces between sets.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Source retained: worlds/athletic-commons/README.md. Pressure 1.00; memory 1.00.

@@ -148,5 +148,69 @@
     "issues": [
       "This is a semantic prototype; the current rig builder does not yet consume regional_intensity directly."
     ]
-  }
+  },
+  "rig_binding": {
+    "entrypoint": "build_rigged_character",
+    "growth_ceiling": 1.72,
+    "region_mapping": "engine/video/rigged_character.py::_regional_bone_intensities",
+    "interpolation": "BEZIER",
+    "frame_conversion": "frame = round(seconds * fps) + 1; map each stage start/end to regional_intensity keyframes."
+  },
+  "rig_keyframes": [
+    {
+      "frame": 1,
+      "regions": {
+        "chest": 0,
+        "shoulders": 0,
+        "back": 0,
+        "arms": 0,
+        "quadriceps": 0,
+        "lower_body": 0
+      }
+    },
+    {
+      "frame": 169,
+      "regions": {
+        "chest": 0.08,
+        "shoulders": 0.05,
+        "back": 0.04,
+        "arms": 0.03,
+        "quadriceps": 0.02,
+        "lower_body": 0.02
+      }
+    },
+    {
+      "frame": 529,
+      "regions": {
+        "chest": 0.62,
+        "shoulders": 0.52,
+        "back": 0.48,
+        "arms": 0.45,
+        "quadriceps": 0.5,
+        "lower_body": 0.42
+      }
+    },
+    {
+      "frame": 673,
+      "regions": {
+        "chest": 1,
+        "shoulders": 0.9,
+        "back": 0.86,
+        "arms": 0.82,
+        "quadriceps": 0.92,
+        "lower_body": 0.78
+      }
+    },
+    {
+      "frame": 721,
+      "regions": {
+        "chest": 1,
+        "shoulders": 0.9,
+        "back": 0.86,
+        "arms": 0.82,
+        "quadriceps": 0.92,
+        "lower_body": 0.78
+      }
+    }
+  ]
 }

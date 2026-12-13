@@ -538,7 +538,7 @@ async function writeSyntheticBodyLayerBatch(fixture) {
         { x: 0, y: index.format.height - 1 }
       ]
     };
-    const planBytes = Buffer.from(JSON.stringify(plan, null, 2) + "\\n");
+    const planBytes = Buffer.from(JSON.stringify(plan, null, 2) + "\n");
     await writeFile(planPath, planBytes, { flag: "wx" });
     const rendered = await renderGrowthFrameFiles({
       sourcePath,
@@ -616,7 +616,7 @@ async function writeSyntheticBodyLayerBatch(fixture) {
     frames: batchFrames
   };
   const batchReceiptPath = path.join(batchDirectory, "sequence.receipt.json");
-  await writeFile(batchReceiptPath, JSON.stringify(batchReceipt, null, 2) + "\\n", { flag: "wx" });
+  await writeFile(batchReceiptPath, JSON.stringify(batchReceipt, null, 2) + "\n", { flag: "wx" });
   return { batchReceiptPath, batchDirectory };
 }
 

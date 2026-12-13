@@ -551,3 +551,14 @@ The test asks a plain question of the assembled image: after the body layer has 
 The package workflow that preceded this increment completed the core suite, Resolve Free bridge validation, package build, and artifact upload. The separate repository data-validation workflow remains red for four stale embedded project tuples in the UI registry; that failure is outside the growth-video package. Fresh workflows for this new raster-to-compositor test are pending. The batch receipt in this integration remains a test adapter, the footage remains synthetic, and FFmpeg extraction is not run here. No anatomical or pixel-semantic claim is made, and export remains closed.
 
 Next, the workshop must stop assembling a convincing receipt by hand. The same file-backed exchange should be rendered by the actual batch worker, then checked against the camera and scene-plate evidence before sequence assembly.
+
+
+## 2026-12-13 — The mesh learns the body's boundary
+
+The first attempt to send the real rasterizer through the camera room failed for a good reason. I had given it a pair of triangles spanning the whole picture. The renderer inspected the source samples and found what the fixture had ignored: most of that rectangle was not body foreground. It refused to deform the room. The same broad triangles also crossed the small protected-face aperture, which belongs outside the growth mesh entirely.
+
+The fixture has been cut down to the shape it actually measures. It walks a grid over the registered binary mask and admits a cell only when the whole small cell is body foreground and no part of it touches the face-protection mask. Each admitted cell contributes two triangles. The target landmarks remain exactly where the source landmarks were. This is still an identity calibration, but now the mesh obeys the same foreground contract as the renderer rather than asking the renderer to overlook it.
+
+The failed CI run is useful evidence, not a passing result: 48 core tests completed before the integration failed on the out-of-foreground triangle check, and the following mask-mutation test failed because it reused the same fixture. The mesh correction and a clearer test-helper name are committed. A fresh package result has not yet been observed. The previous complete package run remains green; the separate world UI registry validator still reports four stale embedded project tuples. No local Resolve, Dropbox, or personal footage was involved.
+
+The next inspection must come from the corrected workflow. If the mesh passes, the compositor will have a real single-frame rasterizer receipt to work from, while the batch receipt is still assembled by the test fixture. The actual batch worker remains the next missing joint.

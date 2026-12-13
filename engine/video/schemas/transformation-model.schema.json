@@ -183,6 +183,40 @@
         }
       },
       "additionalProperties": false
+    },
+    "rig_binding": {
+      "type": "object",
+      "required": [
+        "entrypoint",
+        "growth_ceiling",
+        "region_mapping",
+        "interpolation"
+      ],
+      "properties": {
+        "entrypoint": {
+          "const": "build_rigged_character"
+        },
+        "growth_ceiling": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 1.8
+        },
+        "region_mapping": {
+          "type": "string",
+          "const": "engine/video/rigged_character.py::_regional_bone_intensities"
+        },
+        "interpolation": {
+          "enum": [
+            "BEZIER",
+            "LINEAR",
+            "CONSTANT"
+          ]
+        },
+        "frame_conversion": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
     }
   },
   "additionalProperties": false

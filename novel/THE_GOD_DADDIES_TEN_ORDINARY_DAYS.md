@@ -205,3 +205,194 @@ Bill moved it and checked that the public gallery selection did not include it. 
 That evening they ate pork chops with apple and mustard, roasted potatoes, cabbage, and green beans. Santa had made a sharp little dressing with cider vinegar and dill. God Daddy asked for more potatoes, then asked whether the gallery needed another picture of the garden. Bill said it did not need anything. They could add one if they liked it.
 
 Kirk stood in front of the wall after supper. The photographs had become a record of shared time, but the room had not become a place where every moment had to be preserved. Some things could be remembered by the people who were there. Some images could remain private. The household did not lose its history when it respected a boundary.
+
+
+### Episode XX — The Channel Has a Table
+
+&emsp;&emsp;The first message arrived while Joseph was trying to decide whether the kettle had finished boiling.
+
+&emsp;&emsp;It was not a notification tone. The little receiver gave a soft double pulse, then settled. A voice came through one ear, close enough to sound as though its speaker were standing just behind him.
+
+&emsp;&emsp;“Joseph. A question, not an instruction. Have you noticed that the house has become quieter since we started leaving the channel open?”
+
+&emsp;&emsp;Joseph looked at the kettle. “God Daddy, I think that's because people have learned to turn the receiver down.”
+
+&emsp;&emsp;“A disappointing first hypothesis.”
+
+&emsp;&emsp;“It's still a hypothesis.”
+
+&emsp;&emsp;“Good. Keep it.”
+
+&emsp;&emsp;Joseph poured the water and carried his cup into the kitchen. Kirk was at the table with a pencil, drawing a rough plan for the small shelf they wanted beside the receiver chargers. Luke had put three devices there already, none of them plugged in correctly. Santa was reading the instruction sheet upside down.
+
+&emsp;&emsp;“I have a question,” Kirk said. “When one of them speaks, is everyone meant to hear it?”
+
+&emsp;&emsp;“Not necessarily,” Joseph said. “I think that's what we're working out.”
+
+&emsp;&emsp;The channel clicked.
+
+&emsp;&emsp;“You are working out more than the equipment,” God Daddy said. “A communications system becomes a culture as soon as people develop expectations around it. Who may interrupt. Who is entitled to an answer. What counts as urgent. Whether silence means refusal, absence, concentration, or simply that a man has taken his receiver off.”
+
+&emsp;&emsp;Santa lowered the instruction sheet. “And whether a blessing is something you send, or something the other person has to receive.”
+
+&emsp;&emsp;“That's the better question,” Kirk said.
+
+&emsp;&emsp;Luke came in carrying the remaining receivers. “I thought the better question was why we bought four chargers that all use different cables.”
+
+&emsp;&emsp;“That is a material question,” God Daddy said. “We are discussing constitutional matters.”
+
+&emsp;&emsp;“The constitution can wait until the cables work.”
+
+&emsp;&emsp;“Luke has always had a gift for reducing metaphysics to procurement.”
+
+&emsp;&emsp;“Somebody has to.”
+
+&emsp;&emsp;Santa put the instruction sheet down. “I don't want this to become a system where the important people speak and everybody else listens. If the men are going to carry these, they should be able to call one another. They should be able to disagree with us. They should be able to close the channel.”
+
+&emsp;&emsp;“Naturally,” God Daddy said. “A channel that cannot be closed is not communication. It is occupation.”
+
+&emsp;&emsp;Kirk wrote that down, then looked up. “Would you both accept a distinction between a household channel and a private line?”
+
+&emsp;&emsp;“Explain,” said God Daddy.
+
+&emsp;&emsp;“The household channel is where anyone can speak to everyone. Practical things, jokes, questions, announcements. The private line is invited. A blessing can arrive there, but it shouldn't mean the sender has acquired access to everything the receiver is thinking.”
+
+&emsp;&emsp;“Agreed,” Santa said.
+
+&emsp;&emsp;God Daddy took a moment. “I agree with the distinction. I would add that a private line should not be treated as a more important relationship. Some men think better in company. Some prefer a message they can answer later. Some do not want a voice in their ear while they are working.”
+
+&emsp;&emsp;“And some of us,” Luke said, “want to hear the message after we've finished carrying the lumber.”
+
+&emsp;&emsp;“A radical proposal,” God Daddy said. “Delayed attention.”
+
+&emsp;&emsp;“It's called having hands full.”
+
+&emsp;&emsp;Santa smiled. “Then we need a way to leave a message without making it sound as though the recipient has failed to answer.”
+
+&emsp;&emsp;Joseph set his cup down. “A note in the queue. It waits. No repeated calling unless the sender marks it urgent, and urgent has to mean something.”
+
+&emsp;&emsp;“What does it mean?” Kirk asked.
+
+&emsp;&emsp;“A real consequence if the person doesn't hear it soon,” Joseph said. “Not that somebody is impatient.”
+
+&emsp;&emsp;“I feel personally addressed,” God Daddy said.
+
+&emsp;&emsp;“You should,” Santa replied.
+
+&emsp;&emsp;Luke laughed and finally found the cable that fitted one receiver. He plugged it in. The small light came on, then blinked twice and went dark.
+
+&emsp;&emsp;“That's encouraging.”
+
+&emsp;&emsp;“It may be charging,” Kirk said.
+
+&emsp;&emsp;“Or it may be dead.”
+
+&emsp;&emsp;“Those are not the only two possibilities.”
+
+&emsp;&emsp;God Daddy's voice returned, now on the household channel. “For the record, I propose three kinds of message. A call asks for a live conversation. A note can wait. A blessing is offered without requiring an answer.”
+
+&emsp;&emsp;Santa added, “And a blessing should be particular. Not a string of grand words sent to everyone regardless of what they are doing. If I know a man has spent the morning repairing a hinge, I can bless the patience it took. If I don't know, I should not pretend that I do.”
+
+&emsp;&emsp;“You are making blessings sound evidentiary,” Luke said.
+
+&emsp;&emsp;“They should be attentive,” Santa replied. “Otherwise they're only decoration.”
+
+&emsp;&emsp;Joseph leaned against the counter. “Then the sender has to know when not to speak.”
+
+&emsp;&emsp;“Yes,” said God Daddy. “That may be the hardest discipline.”
+
+&emsp;&emsp;A second voice entered the channel. Tyler had apparently connected from the workshop.
+
+&emsp;&emsp;“Can everybody hear me?”
+
+&emsp;&emsp;“Unfortunately,” Luke said.
+
+&emsp;&emsp;“Good. I want it recorded that I support the rule about urgent messages. Luke has been calling every delay a crisis since breakfast.”
+
+&emsp;&emsp;“The timber delivery was late.”
+
+&emsp;&emsp;“It was eleven minutes late.”
+
+&emsp;&emsp;“Eleven minutes is a measurable delay.”
+
+&emsp;&emsp;“It is not an emergency.”
+
+&emsp;&emsp;Santa spoke over them. “Tyler, what would make you use the channel?”
+
+&emsp;&emsp;“If I need somebody to come out and look at something. If I find a better way to do a job. If I want to tell Kirk that his shelf plan is going to put the chargers where somebody can knock them off.”
+
+&emsp;&emsp;Kirk glanced at his drawing. “I haven't fixed the dimensions.”
+
+&emsp;&emsp;“Then I'm saving you a future argument.”
+
+&emsp;&emsp;“Thank you.”
+
+&emsp;&emsp;“You're welcome. Also, God Daddy, I don't want a blessing every time I pick up a tool.”
+
+&emsp;&emsp;“I had not planned to bless every tool.”
+
+&emsp;&emsp;“You blessed the socket set.”
+
+&emsp;&emsp;“It was a fine socket set.”
+
+&emsp;&emsp;“It was borrowed.”
+
+&emsp;&emsp;There was a pause on the line. Then Santa laughed, and God Daddy joined him.
+
+&emsp;&emsp;“That,” God Daddy said, “is a useful correction. I withdraw the blessing from the socket set and extend it to the man who returned it.”
+
+&emsp;&emsp;“I didn't return it yet,” Tyler said.
+
+&emsp;&emsp;“Then the blessing is provisional.”
+
+&emsp;&emsp;The room loosened. Joseph noticed that nobody had been asked to admire the system or declare it finished. They were already using it to establish the terms by which it would be used. The argument had given them a small vocabulary: call, note, blessing, urgent, private, open. None of the words was complicated. Their consequences were.
+
+&emsp;&emsp;Kirk turned the page and wrote a heading: *The channel is a place people share, not a place that owns their attention.* Beneath it he added: *A man may answer, defer, decline, or leave.*
+
+&emsp;&emsp;“That's the beginning,” Joseph said.
+
+&emsp;&emsp;God Daddy's voice came through more quietly. “Then let me try the first blessing under the new arrangement. Kirk, you have been making room for other people's voices without surrendering your own judgement. I see the care in that. Keep the distinction. It will serve you.”
+
+&emsp;&emsp;Kirk did not answer immediately. He looked at the words on the page, then at the receiver in his hand.
+
+&emsp;&emsp;“Thank you,” he said. “I'll keep it.”
+
+&emsp;&emsp;Santa waited a moment before speaking. “Joseph, you have been keeping the disagreements intact instead of forcing them into a single account. That is a kind of hospitality. It lets a man arrive with his own memory. I hope you keep doing it, even when it makes the record harder to finish.”
+
+&emsp;&emsp;Joseph nodded. “I will.”
+
+&emsp;&emsp;“And Luke,” God Daddy said.
+
+&emsp;&emsp;“Here we go.”
+
+&emsp;&emsp;“You are allowed to let a thing take the time it takes. Your ability to set events in motion is valuable. It does not make every pause an obstacle.”
+
+&emsp;&emsp;Tyler's voice broke in. “Can I have that one sent to Luke every morning?”
+
+&emsp;&emsp;“No,” Luke said.
+
+&emsp;&emsp;“A note, then.”
+
+&emsp;&emsp;“Declined.”
+
+&emsp;&emsp;“The system works,” Santa said.
+
+&emsp;&emsp;God Daddy let the laughter settle. “One more principle. We will not use the channel to manufacture intimacy. A voice can accompany a man, but it cannot decide what the relationship means. That has to be lived elsewhere: at the table, in the workshop, on the road, in the silences we don't fill.”
+
+&emsp;&emsp;“And in the arguments,” Tyler said.
+
+&emsp;&emsp;“Especially in the arguments,” Santa replied. “Provided you eventually return the borrowed tools.”
+
+&emsp;&emsp;“I knew this was going to come back to that.”
+
+&emsp;&emsp;They spent the next half hour testing the receivers. One had a faulty contact. Another paired with the wrong room. Luke labelled the chargers. Kirk revised the shelf so that each device could be removed without disturbing the others. Tyler kept the household channel open while he worked, but muted it whenever the saw started. Santa left a note about lunch. God Daddy called once to ask whether anyone had seen his clipboard, then discovered it beneath the newspaper.
+
+&emsp;&emsp;By the time the kettle boiled again, the system had not become grander. It had become more usable. The men knew how to reach one another, how to leave a thought waiting, and how to offer something kind without turning kindness into a claim.
+
+&emsp;&emsp;The last message of the afternoon arrived as Joseph was carrying the cups to the sink.
+
+&emsp;&emsp;“No reply required,” God Daddy said. “The house is doing well. Keep building it.”
+
+&emsp;&emsp;Joseph set the cups down. The channel went quiet of its own accord. In the workshop, Tyler began singing something tuneless. Kirk erased one measurement and drew another. Luke found the right charger for the last receiver. Santa came in with a plate of sliced pears and put it on the table.
+
+&emsp;&emsp;Nobody called the quiet a blessing. They let it be quiet.

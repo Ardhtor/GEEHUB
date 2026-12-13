@@ -27,6 +27,8 @@ The raw archive remains authoritative for what a conversation actually contained
 
 - [The Great Tribal Territories](TRIBAL_TERRITORIES.md) — the connected territorial framework for Redwood, Mexiancas, Dad Convent, Gold's on 5th, and the Foggy Dark Expanse, with distinct societies, continuity boundaries, and the Brawn Intelligence writing principle.
 
+- [God Daddies Communications Culture](GOD_DADDIES_COMMUNICATIONS_CULTURE.md) — developing post-book culture for household comms, blessings, dialogue, channel etiquette, and distinct speaker voices.
+
 ## GEEHUB shared-world branch
 
 - [The Room After the Change](GEEHUB_THE_ROOM_AFTER_THE_CHANGE.md) — draft scene in which the five members turn an assistant-authored change into a practical spatial alteration, preserve the previous arrangement, and test the new route. Not yet canon.

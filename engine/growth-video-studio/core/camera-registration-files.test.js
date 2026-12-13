@@ -681,6 +681,7 @@ test("carries one measured camera record through file-backed plate construction 
       const outputBytes = await readFile(path.join(outputDirectory, item.file));
       const output = decodeRgbaPng(outputBytes);
       assert.equal(digest(outputBytes), item.sha256);
+      assert.deepEqual(Buffer.from(output.data), Buffer.from(source.data));
       const bodyMaskPath = path.join(
         fixture.dropboxRoot,
         decodeURIComponent(fixture.sidecar.frames[offset].bodyMask.uri.slice("dropbox://".length))

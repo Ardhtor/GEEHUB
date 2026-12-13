@@ -241,3 +241,15 @@ Outstanding: 2009 comic pages and image assets remain unverified; original video
 
 ### Verification boundary
 The JSON artifacts were written through GitHub. They are prototype specifications only: no Blender execution, rendered mesh, animation, or deformation test is claimed. The current rig builder's growth animation is coarse and uniform; regional intensity from the transformation model is not yet wired into the rig. That integration and a real Blender deformation review are the next engineering tasks.
+
+
+## 2026-12-12 — Regional transformation controls connected to Blender rig
+
+- Updated `engine/video/rigged_character.py` with semantic region mapping and independent bone-group animation. Supported regions: chest, shoulders, back, arms, quadriceps, lower_body, torso, and whole_body.
+- Added `growth_keyframes` input to `build_rigged_character`, allowing timed region-intensity maps (0–1) to drive separate bone scale keys. Existing callers remain supported; the default animation now drives multiple regions rather than scaling only the torso and limbs with one shared amount.
+- Bound the progressive transformation record to the rig entry point and added explicit frame-level region keyframes. Corrected the 30-second endpoint to frame 720 at 24 fps.
+- Updated the character model's rig notes and transformation schema to describe the binding contract and its limitations.
+- Added `engine/video/tests/test_regional_growth_blender.py`, a Blender-background smoke test checking that distinct regions produce their expected animation curves.
+
+### Verification boundary
+The Python source and JSON records were committed, and the JSON was parsed during authoring. The Blender smoke test has not been executed in this environment. Bone scaling is only an initial driver: it does not yet provide region-specific mesh-volume preservation or corrective joint shapes. Do not mark the models validated until the test runs and the resulting full-body animation has been visually inspected.

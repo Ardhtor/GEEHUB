@@ -530,8 +530,8 @@ async function writeFrameRendererBatchFixture(fixture) {
     };
     // Keep every mesh cell wholly inside the registered foreground. The
     // protected-face aperture is deliberately left out of the deformation mesh.
-    for (let y = 20; y + 2 < index.format.height; y += 2) {
-      for (let x = 44; x + 2 < index.format.width; x += 2) {
+    for (let y = 0; y + 2 < index.format.height; y += 2) {
+      for (let x = 0; x + 2 < index.format.width; x += 2) {
         let foreground = true;
         for (let dy = 0; dy <= 2 && foreground; dy += 1) {
           for (let dx = 0; dx <= 2; dx += 1) {

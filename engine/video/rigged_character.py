@@ -169,12 +169,56 @@ def _make_armature(mesh, name):
     return rig
 
 
+def _regional_bone_intensities(regions):
+    """Translate semantic body-region values (0..1) into deform-bone weights."""
+    region_bones = {
+        "chest": ("chest",),
+        "shoulders": ("clavicle.L", "clavicle.R"),
+        "back": ("spine", "chest"),
+        "arms": ("upper_arm.L", "upper_arm.R", "forearm.L", "forearm.R"),
+        "quadriceps": ("thigh.L", "thigh.R"),
+        "lower_body": ("thigh.L", "thigh.R", "shin.L", "shin.R"),
+        "torso": ("pelvis", "spine", "chest"),
+        "whole_body": (
+            "pelvis", "spine", "chest", "clavicle.L", "clavicle.R",
+            "upper_arm.L", "upper_arm.R", "forearm.L", "forearm.R",
+            "thigh.L", "thigh.R", "shin.L", "shin.R",
+        ),
+    }
+    result = {}
+    for region, intensity in regions.items():
+        if region not in region_bones:
+            raise ValueError("Unknown growth region: " + str(region))
+        value = max(0.0, min(1.0, float(intensity)))
+        for bone_name in region_bones[region]:
+            result[bone_name] = max(result.get(bone_name, 0.0), value)
+    return result
+
+
+def _key_regional_growth(rig, scene, frame, regions, ceiling):
+    """Key independent region growth on the bones that drive those regions."""
+    intensities = _regional_bone_intensities(regions)
+    for bone_name, intensity in intensities.items():
+        bone = rig.pose.bones.get(bone_name)
+        if bone is None:
+            continue
+        factor = 1.0 + (ceiling - 1.0) * intensity
+        bone.scale = (factor, factor, factor)
+        bone.keyframe_insert(data_path="scale", frame=frame)
+
+
 def build_rigged_character(name="GEEHUB / rigged base", animate=False,
-                           start_frame=1, end_frame=120, growth_ceiling=1.22):
+                           start_frame=1, end_frame=120, growth_ceiling=1.22,
+                           growth_keyframes=None, regional_growth=None):
     """Create and return (unified_mesh, armature); safe to call in a clean scene.
 
-    Animation is keyed only across the requested growth passage and holds its
-    final form afterwards. growth_ceiling is clamped to a restrained 1.0–1.8.
+    growth_ceiling is the maximum regional scale factor, clamped to 1.0–1.8.
+    growth_keyframes accepts [{"frame": int, "regions": {name: 0..1}}].
+    Region names: chest, shoulders, back, arms, quadriceps, lower_body,
+    torso, whole_body. Unspecified regions stay at their neutral scale.
+    regional_growth supplies a single final intensity map when no keyframe
+    sequence is provided. The legacy no-profile animation expands all regions
+    together, but no longer scales the entire torso as one undifferentiated unit.
     """
     mesh = _anatomy_surface(name)
     rig = _make_armature(mesh, name)
@@ -185,22 +229,32 @@ def build_rigged_character(name="GEEHUB / rigged base", animate=False,
         ceiling = max(1.0, min(1.8, float(growth_ceiling)))
         scene.frame_start = min(scene.frame_start, start_frame)
         scene.frame_end = max(scene.frame_end, end_frame)
-        keyframes = ((start_frame, 1.0),
-                     (int(start_frame + (end_frame - start_frame) * .42), 1.0 + (ceiling - 1.0) * .48),
-                     (end_frame, ceiling))
-        for frame, amount in keyframes:
+
+        if growth_keyframes is not None:
+            sequence = sorted(growth_keyframes, key=lambda item: int(item["frame"]))
+            if len(sequence) < 2:
+                raise ValueError("growth_keyframes requires at least two entries")
+            keyed_frames = []
+            for item in sequence:
+                frame = max(start_frame, min(end_frame, int(item["frame"])))
+                keyed_frames.append((frame, item["regions"]))
+        else:
+            final_regions = regional_growth or {
+                "chest": 1.0, "shoulders": 1.0, "back": 1.0,
+                "arms": 1.0, "quadriceps": 1.0, "lower_body": 1.0,
+            }
+            midpoint = int(start_frame + (end_frame - start_frame) * .42)
+            early_regions = {key: float(value) * .48 for key, value in final_regions.items()}
+            keyed_frames = [
+                (start_frame, {key: 0.0 for key in final_regions}),
+                (midpoint, early_regions),
+                (end_frame, final_regions),
+            ]
+
+        for frame, regions in keyed_frames:
             scene.frame_set(frame)
-            for bone_name in ("chest", "spine", "pelvis"):
-                bone = rig.pose.bones.get(bone_name)
-                if bone:
-                    bone.scale = (amount, amount, amount)
-                    bone.keyframe_insert(data_path="scale", frame=frame)
-            for side in ("L", "R"):
-                for bone_name in ("upper_arm." + side, "forearm." + side, "thigh." + side, "shin." + side):
-                    bone = rig.pose.bones.get(bone_name)
-                    if bone:
-                        bone.scale = (1.0 + (amount - 1.0) * .72,) * 3
-                        bone.keyframe_insert(data_path="scale", frame=frame)
+            _key_regional_growth(rig, scene, frame, regions, ceiling)
+
         if rig.animation_data and rig.animation_data.action:
             for curve in rig.animation_data.action.fcurves:
                 for key in curve.keyframe_points:

@@ -491,7 +491,7 @@ test("refuses a measured moving camera before creating a scene plate", async () 
 });
 
 
-async function writeSyntheticBodyLayerBatch(fixture) {
+async function writeFrameRendererBatchFixture(fixture) {
   const batchDirectory = path.join(fixture.directory, "batch");
   await mkdir(batchDirectory);
   const indexBytes = await readFile(fixture.indexPath);
@@ -678,7 +678,7 @@ test("carries one measured camera record through file-backed plate construction 
     assert.equal(plate.sourceFrameDerivationVerified, false);
     assert.equal(plate.pixelSemanticsVerified, false);
 
-    const batch = await writeSyntheticBodyLayerBatch(fixture);
+    const batch = await writeFrameRendererBatchFixture(fixture);
     const outputDirectory = path.join(fixture.directory, "composited-sequence");
     const result = await composeGrowthFrameSequenceFiles({
       batchReceiptPath: batch.batchReceiptPath,
@@ -769,7 +769,7 @@ test("rejects a mask changed after camera measurement and scene-plate constructi
       dropboxRoot: fixture.dropboxRoot,
       outputDirectory: path.join(fixture.directory, "scene-plate")
     });
-    const batch = await writeSyntheticBodyLayerBatch(fixture);
+    const batch = await writeFrameRendererBatchFixture(fixture);
     const changedMask = path.join(
       fixture.dropboxRoot,
       decodeURIComponent(fixture.sidecar.frames[2].bodyMask.uri.slice("dropbox://".length))

@@ -538,3 +538,16 @@ The package run finally gave the workshop a precise failure instead of a vague r
 The test fixture now takes its registration dimensions from the source frame it is meant to describe. This is a correction to the instrument's test setup, not a new reconstruction feature. The moving-mask test can now ask its intended question—whether each hidden room pixel is recovered from the two other frames—without presenting contradictory camera evidence.
 
 The correction and its state entry are committed. The next package run has not yet supplied a result, so the bench is not yet declared clear. The failure prevented Resolve validation and packaging from running. No footage was altered, and no local Resolve or Dropbox session was used. The next work remains to carry one unchanged file-backed exchange through batch rendering and sequence composition.
+
+
+## 2026-12-13 — The rasterizer enters the room
+
+The camera bench had been measuring a real sequence and laying down a file-backed account of the empty room. The compositor could then accept a batch of body layers, but the integration test was handing it painted stand-ins: opaque rectangles and receipts written by the fixture itself. They looked like the right artifacts from a distance. They had not passed through the instrument that is meant to make them.
+
+That shortcut is gone from this path. Each of the three indexed source frames now travels with its registered body mask, protected-face mask, and a serialized deformation plan into the actual single-frame file renderer. The plan is intentionally an identity map, not a growth effect. The renderer writes its own transparent layer and digest receipt, and the compositor receives those artifacts beside the scene plate built from the same indexed frames.
+
+The test asks a plain question of the assembled image: after the body layer has been laid back over the reconstructed room, is every RGBA pixel still identical to the source frame? It also checks the receipt chain, protected-face region, complete frame accounting, and that the source frames and masks have not changed. This is a useful calibration pass. Before the workshop can claim a larger body, it must first demonstrate that it can put the same person back in the same image without losing a pixel.
+
+The package workflow that preceded this increment completed the core suite, Resolve Free bridge validation, package build, and artifact upload. The separate repository data-validation workflow remains red for four stale embedded project tuples in the UI registry; that failure is outside the growth-video package. Fresh workflows for this new raster-to-compositor test are pending. The batch receipt in this integration remains a test adapter, the footage remains synthetic, and FFmpeg extraction is not run here. No anatomical or pixel-semantic claim is made, and export remains closed.
+
+Next, the workshop must stop assembling a convincing receipt by hand. The same file-backed exchange should be rendered by the actual batch worker, then checked against the camera and scene-plate evidence before sequence assembly.

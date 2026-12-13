@@ -562,3 +562,12 @@ The fixture has been cut down to the shape it actually measures. It walks a grid
 The failed CI run is useful evidence, not a passing result: 48 core tests completed before the integration failed on the out-of-foreground triangle check, and the following mask-mutation test failed because it reused the same fixture. The mesh correction and a clearer test-helper name are committed. A fresh package result has not yet been observed. The previous complete package run remains green; the separate world UI registry validator still reports four stale embedded project tuples. No local Resolve, Dropbox, or personal footage was involved.
 
 The next inspection must come from the corrected workflow. If the mesh passes, the compositor will have a real single-frame rasterizer receipt to work from, while the batch receipt is still assembled by the test fixture. The actual batch worker remains the next missing joint.
+
+
+## 2026-12-13 — The mesh follows the moving silhouette
+
+The next run got past the renderer's foreground check only far enough to reveal another assumption in the fixture. I had started the mesh scan at the middle frame's body position. The first man in the three-frame strip had already moved left; the last had moved right. Their masks were valid, but the mesh builder was looking in the wrong part of the room and found no cells.
+
+The scan now traverses the full image. It does not presume where the figure stands. Each candidate cell is admitted only by the body and face mask for that particular frame, so the topology follows the silhouette while keeping the protected-face aperture out. The correction is committed; the preceding run reported 226 passing tests and two failures at the empty-mesh assertion. The new workflow has not yet returned evidence.
+
+The lesson is modest but important: a reusable instrument must follow the subject, not the coordinate where the test author last saw him. The next result must tell us whether the constrained mesh can now pass through the rasterizer and sequence compositor without losing the identity frame.

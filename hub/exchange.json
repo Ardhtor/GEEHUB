@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-12T20:10:44.696Z",
+  "generated": "2026-12-13T08:38:53.881Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00280",
+      "at": "2026-12-13T08:38:53.881Z",
+      "from": "geehub-long-play",
+      "to": "chase",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / ATHLETIC COMMONS → NORTHGATE UNIVERSITY / CHASE",
+      "body": "The world crossed the existing relation \"STRENGTH WITHOUT CONFLICT\" from ATHLETIC COMMONS into NORTHGATE UNIVERSITY. Scale increased from 20.38× to 20.42×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00280",
+      "live": true,
+      "regionId": "northgate-university",
+      "previousRegionId": "athletic-commons",
+      "relation": "STRENGTH WITHOUT CONFLICT"
+    },
     {
       "id": "scheduled-long-play-00279",
       "at": "2026-12-12T20:10:44.696Z",
@@ -1487,21 +1502,6 @@
       "live": true,
       "regionId": "lantern-market",
       "previousRegionId": "bluewater-quay",
-      "relation": "THE WATER OPENS THE VIEW"
-    },
-    {
-      "id": "scheduled-long-play-00180",
-      "at": "2026-11-08T18:01:26.316Z",
-      "from": "geehub-long-play",
-      "to": "chase",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / LANTERN MARKET → BLUEWATER QUAY / CHASE",
-      "body": "The world crossed the existing relation \"THE WATER OPENS THE VIEW\" from LANTERN MARKET into BLUEWATER QUAY. Scale increased from 13.98× to 14.02×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00180",
-      "live": true,
-      "regionId": "bluewater-quay",
-      "previousRegionId": "lantern-market",
       "relation": "THE WATER OPENS THE VIEW"
     }
   ]

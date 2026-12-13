@@ -512,6 +512,46 @@ async function writeSyntheticBodyLayerBatch(fixture) {
       decodeURIComponent(segmented.faceMask.uri.slice("dropbox://".length))
     );
     const sourcePath = path.join(fixture.frameDirectory, indexed.file);
+    const bodyMask = decodeBinaryMaskPng(await readFile(bodyMaskPath));
+    const faceMask = decodeBinaryMaskPng(await readFile(faceMaskPath));
+    const sourcePoints = [];
+    const vertexIds = [];
+    const triangles = [];
+    const triangleIds = [];
+    const vertexByPoint = new Map();
+    const addVertex = (x, y) => {
+      const key = x + "," + y;
+      if (vertexByPoint.has(key)) return vertexByPoint.get(key);
+      const index = sourcePoints.length;
+      vertexByPoint.set(key, index);
+      sourcePoints.push({ x, y });
+      vertexIds.push("v-" + x + "-" + y);
+      return index;
+    };
+    // Keep every mesh cell wholly inside the registered foreground. The
+    // protected-face aperture is deliberately left out of the deformation mesh.
+    for (let y = 20; y + 2 < index.format.height; y += 2) {
+      for (let x = 44; x + 2 < index.format.width; x += 2) {
+        let foreground = true;
+        for (let dy = 0; dy <= 2 && foreground; dy += 1) {
+          for (let dx = 0; dx <= 2; dx += 1) {
+            const pixel = (y + dy) * index.format.width + x + dx;
+            if (bodyMask.pixels[pixel] !== 255 || faceMask.pixels[pixel] === 255) {
+              foreground = false;
+              break;
+            }
+          }
+        }
+        if (!foreground) continue;
+        const topLeft = addVertex(x, y);
+        const topRight = addVertex(x + 2, y);
+        const bottomRight = addVertex(x + 2, y + 2);
+        const bottomLeft = addVertex(x, y + 2);
+        triangles.push([topLeft, topRight, bottomRight], [topLeft, bottomRight, bottomLeft]);
+        triangleIds.push("t-" + x + "-" + y + "-a", "t-" + x + "-" + y + "-b");
+      }
+    }
+    assert.ok(triangles.length > 0);
     const planName = "frame-" + indexed.frame + ".plan.json";
     const planPath = path.join(batchDirectory, planName);
     const plan = {
@@ -522,21 +562,11 @@ async function writeSyntheticBodyLayerBatch(fixture) {
       frame: indexed.frame,
       timeSeconds: indexed.timeSeconds,
       topologyId: "d".repeat(64),
-      vertexIds: ["top-left", "top-right", "bottom-right", "bottom-left"],
-      triangleIds: ["upper", "lower"],
-      triangles: [[0, 1, 2], [0, 2, 3]],
-      sourcePoints: [
-        { x: 0, y: 0 },
-        { x: index.format.width - 1, y: 0 },
-        { x: index.format.width - 1, y: index.format.height - 1 },
-        { x: 0, y: index.format.height - 1 }
-      ],
-      targetPoints: [
-        { x: 0, y: 0 },
-        { x: index.format.width - 1, y: 0 },
-        { x: index.format.width - 1, y: index.format.height - 1 },
-        { x: 0, y: index.format.height - 1 }
-      ]
+      vertexIds,
+      triangleIds,
+      triangles,
+      sourcePoints,
+      targetPoints: sourcePoints.map(point => ({ ...point }))
     };
     const planBytes = Buffer.from(JSON.stringify(plan, null, 2) + "\n");
     await writeFile(planPath, planBytes, { flag: "wx" });

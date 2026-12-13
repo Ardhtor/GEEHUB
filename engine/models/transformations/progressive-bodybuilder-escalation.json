@@ -154,7 +154,7 @@
     "growth_ceiling": 1.72,
     "region_mapping": "engine/video/rigged_character.py::_regional_bone_intensities",
     "interpolation": "BEZIER",
-    "frame_conversion": "frame = round(seconds * fps) + 1; map each stage start/end to regional_intensity keyframes."
+    "frame_conversion": "frame = round(seconds * fps) + 1; clamp to the scene's frame range. For this 30-second, 24-fps example the final key is frame 720."
   },
   "rig_keyframes": [
     {
@@ -202,7 +202,7 @@
       }
     },
     {
-      "frame": 721,
+      "frame": 720,
       "regions": {
         "chest": 1,
         "shoulders": 0.9,

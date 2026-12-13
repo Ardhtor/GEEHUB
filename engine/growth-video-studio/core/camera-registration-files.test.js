@@ -17,6 +17,7 @@ import {
 import { buildTemporalScenePlateFromFiles } from "./scene-plate-files.js";
 import { composeGrowthFrameSequenceFiles } from "./sequence-file-compositor.js";
 import { cameraRegistrationChecksum } from "./camera-registration.js";
+import { renderGrowthFrameFiles } from "./frame-file-renderer.js";
 
 const WIDTH = 128;
 const HEIGHT = 96;
@@ -510,80 +511,61 @@ async function writeSyntheticBodyLayerBatch(fixture) {
       fixture.dropboxRoot,
       decodeURIComponent(segmented.faceMask.uri.slice("dropbox://".length))
     );
-    const bodyMaskBytes = await readFile(bodyMaskPath);
-    const faceMaskBytes = await readFile(faceMaskPath);
-    const bodyMask = decodeBinaryMaskPng(bodyMaskBytes);
-    const faceMask = decodeBinaryMaskPng(faceMaskBytes);
-    const bodyData = new Uint8Array(index.format.width * index.format.height * 4);
-    let coveredPixels = 0;
-
-    for (let pixel = 0; pixel < bodyMask.pixels.length; pixel += 1) {
-      if (bodyMask.pixels[pixel] !== 255) continue;
-      assert.notEqual(faceMask.pixels[pixel], 255);
-      bodyData.set([126, 146, 176, 255], pixel * 4);
-      coveredPixels += 1;
-    }
-    assert.ok(coveredPixels > 0);
-
-    const bodyLayerName = "frame-" + indexed.frame + ".body.png";
-    const bodyReceiptName = bodyLayerName + ".receipt.json";
-    const bodyLayerPath = path.join(batchDirectory, bodyLayerName);
-    const bodyLayerBytes = encodeRgbaPng({
-      width: index.format.width,
-      height: index.format.height,
-      data: bodyData
-    });
-    await writeFile(bodyLayerPath, bodyLayerBytes, { flag: "wx" });
-    const bodyLayerSha256 = digest(bodyLayerBytes);
+    const sourcePath = path.join(fixture.frameDirectory, indexed.file);
     const planName = "frame-" + indexed.frame + ".plan.json";
-    const planSha256 = digest(Buffer.from("synthetic-deformation-plan:" + indexed.frame));
-    const bodyReceipt = {
-      schema: "geehub.growth-frame-file-receipt.v1",
-      status: "written",
+    const planPath = path.join(batchDirectory, planName);
+    const plan = {
+      schema: "geehub.growth-deformation-frame",
+      schemaVersion: 1,
+      status: "ready-for-render",
+      renderable: true,
       frame: indexed.frame,
       timeSeconds: indexed.timeSeconds,
-      topologyId: "synthetic-e2e-topology",
-      vertexCount: 3,
-      triangleCount: 1,
-      inputs: {
-        sourceFrame: { file: indexed.file, sha256: indexed.sha256 },
-        bodyMask: { file: path.basename(bodyMaskPath), sha256: digest(bodyMaskBytes) },
-        protectedFaceMask: { file: path.basename(faceMaskPath), sha256: digest(faceMaskBytes) },
-        deformationPlan: { file: planName, sha256: planSha256 }
-      },
-      output: {
-        file: bodyLayerName,
-        path: bodyLayerPath,
-        sha256: bodyLayerSha256,
-        byteLength: bodyLayerBytes.length,
-        encoding: "png/rgba8"
-      },
-      raster: {
-        coveredPixels,
-        renderedTriangles: 1,
-        interpolation: "synthetic-opaque-mask-fill",
-        pixelSemanticsVerified: false
-      },
-      sourceFrameUnmodified: true,
-      outputCreatedExclusively: true
+      topologyId: "d".repeat(64),
+      vertexIds: ["top-left", "top-right", "bottom-right", "bottom-left"],
+      triangleIds: ["upper", "lower"],
+      triangles: [[0, 1, 2], [0, 2, 3]],
+      sourcePoints: [
+        { x: 0, y: 0 },
+        { x: index.format.width - 1, y: 0 },
+        { x: index.format.width - 1, y: index.format.height - 1 },
+        { x: 0, y: index.format.height - 1 }
+      ],
+      targetPoints: [
+        { x: 0, y: 0 },
+        { x: index.format.width - 1, y: 0 },
+        { x: index.format.width - 1, y: index.format.height - 1 },
+        { x: 0, y: index.format.height - 1 }
+      ]
     };
-    const bodyReceiptBytes = Buffer.from(JSON.stringify(bodyReceipt, null, 2) + "\n");
-    await writeFile(path.join(batchDirectory, bodyReceiptName), bodyReceiptBytes, { flag: "wx" });
+    const planBytes = Buffer.from(JSON.stringify(plan, null, 2) + "\\n");
+    await writeFile(planPath, planBytes, { flag: "wx" });
+    const rendered = await renderGrowthFrameFiles({
+      sourcePath,
+      bodyMaskPath,
+      protectedFaceMaskPath: faceMaskPath,
+      planPath,
+      outputPath: path.join(batchDirectory, "frame-" + indexed.frame + ".body.png")
+    });
+    assert.ok(rendered.raster.coveredPixels > 0);
     batchFrames.push({
       frame: indexed.frame,
       timeSeconds: indexed.timeSeconds,
       sourceFrame: { file: indexed.file, sha256: indexed.sha256 },
-      bodyMaskSha256: digest(bodyMaskBytes),
-      protectedFaceMaskSha256: digest(faceMaskBytes),
-      deformationPlanSha256: planSha256,
+      bodyMaskSha256: rendered.inputs.bodyMask.sha256,
+      protectedFaceMaskSha256: rendered.inputs.protectedFaceMask.sha256,
+      deformationPlanSha256: rendered.inputs.deformationPlan.sha256,
       output: {
-        file: bodyLayerName,
-        sha256: bodyLayerSha256,
-        byteLength: bodyLayerBytes.length
+        file: rendered.output.file,
+        sha256: rendered.output.sha256,
+        byteLength: rendered.output.byteLength
       },
-      receipt: { file: bodyReceiptName, sha256: digest(bodyReceiptBytes) },
-      coveredPixels,
-      renderedTriangles: 1
+      receipt: {
+        file: path.basename(rendered.receiptPath),
+        sha256: rendered.receiptSha256
+      },
+      coveredPixels: rendered.raster.coveredPixels,
+      renderedTriangles: rendered.raster.renderedTriangles
     });
   }
 
@@ -634,7 +616,7 @@ async function writeSyntheticBodyLayerBatch(fixture) {
     frames: batchFrames
   };
   const batchReceiptPath = path.join(batchDirectory, "sequence.receipt.json");
-  await writeFile(batchReceiptPath, JSON.stringify(batchReceipt, null, 2) + "\n", { flag: "wx" });
+  await writeFile(batchReceiptPath, JSON.stringify(batchReceipt, null, 2) + "\\n", { flag: "wx" });
   return { batchReceiptPath, batchDirectory };
 }
 
@@ -717,7 +699,10 @@ test("carries one measured camera record through file-backed plate construction 
             Array.from(source.data.subarray(start, start + 4))
           );
         } else if (bodyMask.pixels[pixel] === 255) {
-          assert.deepEqual(Array.from(output.data.subarray(start, start + 4)), [126, 146, 176, 255]);
+          assert.deepEqual(
+            Array.from(output.data.subarray(start, start + 4)),
+            Array.from(source.data.subarray(start, start + 4))
+          );
         }
       }
       const frameReceipt = JSON.parse((await readFile(

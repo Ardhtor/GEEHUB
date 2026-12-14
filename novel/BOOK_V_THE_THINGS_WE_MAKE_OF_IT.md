@@ -3254,6 +3254,45 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;The reference wall was Kirk's idea, but Joey chose the first image: an ordinary workbench after a long day, tools returned to their places and one rag left where its owner had dropped it. “That's a mess,” Tyler said. “It's evidence somebody worked,” Joey replied. Joseph asked whether the photographer had agreed to its use. Kirk added a source line and space for context. The wall began with a disagreement about what counted as worth keeping.
 
+
+&emsp;&emsp;The next morning, Kirk brought the folder back before anyone had started work. He had slept badly, not from uncertainty about the wall but because the empty space had begun to look like a promise he might accidentally break. He set the folder beside the rail measurements and asked Andrew to look at the source index with him.
+
+&emsp;&emsp;“This first image,” Kirk said, touching the workbench photograph Joey had chosen. “We know who took it?”
+
+&emsp;&emsp;“No,” Joey answered from the doorway. “I found it in the packet, but I don't know whether it was made by the person who sent the packet or copied from somewhere else.”
+
+&emsp;&emsp;“Then it doesn't go on the wall yet.”
+
+&emsp;&emsp;Tyler looked up from the inventory. “It's a picture of a bench.”
+
+&emsp;&emsp;“And it belongs to somebody,” Kirk said. “Or at least somebody made it. We can admire it here without pretending that gives us permission to reproduce it.”
+
+&emsp;&emsp;Joey came closer. “I chose it because it looked used. Not because I thought we owned it.”
+
+&emsp;&emsp;“I know.” Kirk turned the sheet over. There was no credit, date, or contact information. “We'll keep a note that it was considered and why. If we can identify the source and get permission for this use, it can come back. If not, it stays out.”
+
+&emsp;&emsp;Andrew added a line to the index: *candidate image withheld; source and display permission unverified*. He did not put the image in the discard pile. Joey asked that it remain in the folder until they knew whether the packet's sender could answer the question. Kirk agreed, and wrote that the image was not approved for copying or display in the meantime.
+
+&emsp;&emsp;“So the first thing on the reference wall is a thing we aren't putting up,” Tyler said.
+
+&emsp;&emsp;“The first thing on the reference wall is a rule we can actually follow,” Andrew replied.
+
+&emsp;&emsp;That settled the matter more effectively than an argument would have. Ellis brought over a clean sheet of board and suggested they make an original photograph of their own workbench once the tools were put away. Nobody would need to borrow an image to show what the room looked like when it was being used. Joey objected to making it too tidy. Beast said a photograph of a workshop with no evidence of work would be a portrait of an empty room. They left the rag where it was, but moved the sharp offcut away from the edge.
+
+&emsp;&emsp;Before taking the photograph, Beast asked whether the men in the room wanted to appear in it. Tyler stepped aside; Ellis stayed, but asked not to be named; Joey offered to take the picture and remain outside it. Kirk made a second frame showing only the bench, the tools, and the unfinished joint. The two photographs had different purposes. The first recorded the room as people chose to be seen in it. The second recorded a piece of work. Neither would be used to make claims about the men who were absent.
+
+&emsp;&emsp;Joey studied the second image on the camera. “That's the one I meant.”
+
+&emsp;&emsp;“The one with nobody in it?” Kirk asked.
+
+&emsp;&emsp;“The one where you can tell somebody was here.”
+
+&emsp;&emsp;Kirk did not answer immediately. He wrote the date, the names of the people who had agreed to the photograph, and the limited purpose beside the first image. On the second he recorded the location and the workbench subject, with no personal attribution. He placed both in the source section, not the observation section. Any conclusions about design would have to be written separately and argued for on their own merits.
+
+&emsp;&emsp;They did not install the rail that morning. Ellis found that one fixing point would land too close to the edge of the wall lining, and the proposed sleeve depth had not yet been checked against the thickness of the board. The delay irritated Tyler, who had already brought the drill over. Kirk asked him to put it down. Tyler did, with a theatrical sigh, and helped Ellis mark a safer fixing position instead.
+
+&emsp;&emsp;The photographs went into a temporary sleeve in the folder, each with its own note. The wall remained empty for another day. It no longer felt unfinished to Kirk. The decision not to display an image had become part of the method, and the men had made an original record without turning one another into material. When they returned to the workbench, the rag was still where Joey had left it. This time nobody mistook it for carelessness.
+
 ## Chapter XVII — The Men Who Moved the World
 
 The rail went up before lunch. Ellis measured twice, Beast held the far end steady, and Kirk checked the level while Joseph marked the fixing points. Tyler objected to the first set of screws, not because they were wrong but because he had found a better specification in the equipment notes. Andrew went to fetch them. The photographs could wait another twenty minutes.

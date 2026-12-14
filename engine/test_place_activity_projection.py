@@ -100,6 +100,25 @@ class PlaceActivityProjectionTests(unittest.TestCase):
             apply_projection(self.source, self.output)
         self.assertFalse(self.output.exists())
 
+    def test_recent_event_windows_are_bounded_and_keep_latest_place_activity(self):
+        for index in range(510):
+            self.append({
+                "id": "event-%03d" % index,
+                "region_id": "northgate",
+                "title": "Event %03d" % index,
+                "occurred_at": "2026-12-13T10:00:00Z",
+            })
+        result = apply_projection(self.source, self.output)
+        data = self.read()
+        self.assertEqual(result["total_projected_events"], 500)
+        self.assertEqual(len(data["events"]), 500)
+        self.assertEqual(data["events"][-1]["event_id"], "event-509")
+        place = data["places"]["northgate"]
+        self.assertEqual(place["event_count"], 510)
+        self.assertEqual(len(place["recent_events"]), 8)
+        self.assertEqual(place["recent_events"][-1]["event_id"], "event-509")
+        self.assertEqual(place["latest_event_id"], "event-509")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -126,7 +126,7 @@ This is the local navigation page for `engine/`. The lists below link to immedia
 - [`innervation_cues.jsonl`](./innervation_cues.jsonl)
 - [`revision_history.jsonl`](./revision_history.jsonl)
 
-### MD (12)
+### MD (13)
 
 - [`BOOK_CREATION_ENGINE.md`](./BOOK_CREATION_ENGINE.md)
 - [`DROPBOX_BRIDGE.md`](./DROPBOX_BRIDGE.md)
@@ -137,6 +137,7 @@ This is the local navigation page for `engine/`. The lists below link to immedia
 - [`LUKE-GROWTH-PIPELINE.md`](./LUKE-GROWTH-PIPELINE.md)
 - [`MUSCLE_GROWTH_FICTION_ENGINE.md`](./MUSCLE_GROWTH_FICTION_ENGINE.md)
 - [`MUSIC_SAMPLING.md`](./MUSIC_SAMPLING.md)
+- [`PLACE_ACTIVITY_PROJECTION.md`](./PLACE_ACTIVITY_PROJECTION.md)
 - [`RECURSIVE_NARRATIVE_CONTROL.md`](./RECURSIVE_NARRATIVE_CONTROL.md)
 - [`UNFINISHED.md`](./UNFINISHED.md)
 - [`VOCAL_FREQUENCY_ATLAS.md`](./VOCAL_FREQUENCY_ATLAS.md)
@@ -145,7 +146,7 @@ This is the local navigation page for `engine/`. The lists below link to immedia
 
 - [`test_chat_asset_bridge.mjs`](./test_chat_asset_bridge.mjs)
 
-### PY (13)
+### PY (15)
 
 - [`blender_luke_growth.py`](./blender_luke_growth.py)
 - [`blender_morph_arm.py`](./blender_morph_arm.py)
@@ -154,9 +155,11 @@ This is the local navigation page for `engine/`. The lists below link to immedia
 - [`inscription.py`](./inscription.py)
 - [`inspect_field.py`](./inspect_field.py)
 - [`institute_events.py`](./institute_events.py)
+- [`place_activity_projection.py`](./place_activity_projection.py)
 - [`migrate_activity.py`](./migrate_activity.py)
 - [`run_world.py`](./run_world.py)
 - [`test_inscription_io.py`](./test_inscription_io.py)
 - [`test_inscription.py`](./test_inscription.py)
 - [`test_institute_events.py`](./test_institute_events.py)
+- [`test_place_activity_projection.py`](./test_place_activity_projection.py)
 - [`tractus_science.py`](./tractus_science.py)

@@ -205,7 +205,7 @@ def main() -> int:
         help="canonical append-only event stream",
     )
     parser.add_argument(
-        "--output", default="engine/projections/place-activity.json",
+        "--output", default="worldspace/place-activity.json",
         help="derived projection file",
     )
     parser.add_argument(

@@ -3677,3 +3677,11 @@ SETH: Founders Dormitory gathers around a sheltered quadrangle of brick, oak and
 NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
 
 Rule: approach extends geography
+
+### Pulse 472 — ATMOSPHERE / CAT GARDENS / 2026-12-14T16:06:42.246801+00:00
+
+SETH: A cat sleeps on the warm stone beside the rosemary bed. Water bowls catch the pale sky, and the sheltered passages remain open between the planted courtyards.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Rule: approach extends geography

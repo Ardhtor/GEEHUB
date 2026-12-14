@@ -28,8 +28,9 @@ function localPoint(r,extent){const pad=92;return{x:pad+((r.x+extent/2)/extent)*
 function baseMap(title){clear();node('rect',{x:0,y:0,width:W,height:H,fill:'var(--gh-map-canvas)'});const defs=node('defs',{});const pattern=node('pattern',{id:'atlasGrid',width:40,height:40,patternUnits:'userSpaceOnUse'},defs);node('path',{d:'M40 0H0V40',fill:'none',stroke:'var(--gh-map-grid)','stroke-opacity':'.09','stroke-width':'.8'},pattern);const noise=node('filter',{id:'atlasTexture'},defs);node('feTurbulence',{type:'fractalNoise',baseFrequency:'.72',numOctaves:3,seed:17},noise);node('feColorMatrix',{type:'saturate',values:'0'},noise);const glow=node('radialGradient',{id:'landGlow',cx:'48%',cy:'44%',r:'76%'},defs);node('stop',{offset:'0%','stop-color':'var(--gh-map-glow)','stop-opacity':'.48'},glow);node('stop',{offset:'100%','stop-color':'var(--gh-map-canvas)','stop-opacity':'0'},glow);node('rect',{x:0,y:0,width:W,height:H,fill:'url(#landGlow)'});node('rect',{x:0,y:0,width:W,height:H,fill:'url(#atlasGrid)'});node('rect',{x:0,y:0,width:W,height:H,filter:'url(#atlasTexture)',opacity:'.10'});for(let i=0;i<6;i++){const x=170+i*126,y=260+Math.sin(i*.8)*54;node('path',{d:'M '+(x-90)+' '+y+' C '+(x-70)+' '+(y-75)+' '+(x+65)+' '+(y-92)+' '+(x+102)+' '+(y-18)+' S '+(x+48)+' '+(y+92)+' '+(x-42)+' '+(y+76),fill:'none',stroke:'#b3c1a7','stroke-opacity':'.10','stroke-width':'1.2'});}text(34,665,title.toUpperCase(),{'font-size':11,fill:'#80938a','letter-spacing':2});}
 function detail(item,kind,scale,coords,path){$('detailName').textContent=item.name||item.id;$('detailText').textContent=item.description||item.lore||'No descriptive passage has been attached to this record yet.';$('detailId').textContent=item.id||'—';$('detailType').textContent=kind||item.kind||item.type||'PLACE';$('detailCoords').textContent=coords||'—';$('detailScale').textContent=scale||state.scale;$('detailState').textContent=item.id===data.current?.regionId?'CURRENT WORLD LOCATION':'Repository record';$('detailLink').replaceChildren();if(path&&path!=='#'){const a=document.createElement('a');a.href=path.startsWith('./')?'../'+path.slice(2):path.startsWith('../')?path:path.startsWith('/')?'..'+path:'../'+path;a.textContent='OPEN SOURCE RECORD ↗';$('detailLink').appendChild(a)}}
 function selectNode(item,kind,scale,coords,path){
- state.selected=item.id;detail(item,kind,scale,coords,path);renderSelection();renderPlaceActivity();
+ state.selected=item.id;detail(item,kind,scale,coords,path);renderSelection();
  if((data.world.regions||[]).some(region=>region.id===item.id)){state.projectTerritory=item.id;const filter=$('projectTerritory');if(filter)filter.value=item.id;renderProjectList();}
+ renderPlaceActivity();
  window.GEEHUB_CORE?.publish('atlas:selection',{id:item.id,name:item.name||item.id,scale});
  recordMapAction('OBSERVE',{title:'Observed '+(item.name||item.id),body:'Inspected '+kind+' '+(item.name||item.id)+' at '+(coords||'unrecorded coordinates')+' on the '+scale+' map.',to:item.id,region_id:item.id,map_kind:kind,map_scale:scale,coordinates:coords});
  window.GEEHUB_ENVIRONMENT?.transition('NOTICE','The Atlas settles around '+(item.name||item.id)+'. Its map record remains intact while the selected place enters view.');
@@ -165,7 +166,7 @@ async function load(){
     const region=data.world.regions.find(item=>item.id===message.detail.id);
     if(region&&state.selected!==region.id){
      state.selected=region.id;detail(region,region.kind,'WORLD',region.x+', '+region.y,region.path);renderSelection();
-     state.projectTerritory=region.id;$('projectTerritory').value=region.id;renderProjectList();
+     state.projectTerritory=region.id;$('projectTerritory').value=region.id;renderProjectList();renderPlaceActivity();
     }
    }
   });

@@ -64,6 +64,7 @@ jobs:
       - name: Check browser script syntax
         run: |
           node --check app.js
+          node --check worldspace/maps.js
           node --check server/geehub-server.mjs
           node --check engine/live-interlocutor.js
           node --check engine/shared-interaction.js

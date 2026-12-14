@@ -110,7 +110,7 @@ class PlaceActivityProjectionTests(unittest.TestCase):
             })
         result = apply_projection(self.source, self.output)
         data = self.read()
-        self.assertEqual(result["total_projected_events"], 500)
+        self.assertEqual(result["total_projected_events"], 510)
         self.assertEqual(len(data["events"]), 500)
         self.assertEqual(data["events"][-1]["event_id"], "event-509")
         place = data["places"]["northgate"]

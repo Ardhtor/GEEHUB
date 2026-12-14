@@ -1,0 +1,30 @@
+{
+  "id": "world-production-000475",
+  "created_at": "2026-12-14T16:07:35.021035+00:00",
+  "source": "GEEHUB autonomous world engine",
+  "kind": "world-production",
+  "title": "CROSSING / FOUNDERS DORMITORY / worlds/founders-dormitory/README.md",
+  "content": "NICK: The world crosses the route from CAT GARDENS into FOUNDERS DORMITORY. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: A welcoming men's dormitory with private rooms, shared kitchens, common rooms, a courtyard and a greenhouse. Relation carried forward: THE DORM GARDEN PATH.",
+  "production_note": "The world resolved its crossing rule and retained the earlier state. Breath settle / cycle 119.",
+  "lineage": {
+    "pulse": 475,
+    "actor": "JOSEPH",
+    "world": "FOUNDERS DORMITORY",
+    "region_id": "founders-dormitory",
+    "source": "worlds/founders-dormitory/README.md",
+    "phase": "CROSSING",
+    "breath": {
+      "cycle": 119,
+      "pulse": 475,
+      "phase": "SETTLE",
+      "world_phase": "CROSSING",
+      "target_interval_minutes": 15,
+      "cycle_minutes": 60,
+      "meaning": "cross the route and carry the prior state forward"
+    },
+    "relation": "THE DORM GARDEN PATH"
+  },
+  "canon": "unclassified",
+  "dreamable": true,
+  "next_action": "continue the retained world state"
+}

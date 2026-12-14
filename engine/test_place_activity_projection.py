@@ -82,6 +82,8 @@ class PlaceActivityProjectionTests(unittest.TestCase):
         self.append({"id": "focus-001", "type": "OBSERVE", "section": "atlas"})
         result = apply_projection(self.source, self.output)
         self.assertEqual(result["new_projected_events"], 0)
+        self.assertEqual(result["processed_source_events"], 1)
+        self.assertEqual(result["total_projected_events"], 0)
         data = self.read()
         self.assertEqual(data["cursor"]["line"], 1)
         self.assertEqual(data["places"], {})

@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00281.json",
+  "activeRecording": "./recordings/scheduled-recording-00282.json",
   "activeEncounter": {
-    "regionId": "founders-dormitory",
-    "regionName": "FOUNDERS DORMITORY",
+    "regionId": "cat-gardens",
+    "regionName": "CAT GARDENS",
     "subject": {
-      "agent": "luke",
-      "scale": 20.45,
+      "agent": "tyler",
+      "scale": 20.5,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / NORTHGATE UNIVERSITY → FOUNDERS DORMITORY / LUKE",
+    "intent": "LONG PLAY / FOUNDERS DORMITORY → CAT GARDENS / TYLER",
     "continuity": [
       "face",
       "identity",
@@ -21,13 +21,13 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 20.42× → 20.45×",
-      "NORTHGATE UNIVERSITY → FOUNDERS DORMITORY",
-      "relation: ROOMS ABOVE THE QUADRANGLE",
+      "scale 20.45× → 20.50×",
+      "FOUNDERS DORMITORY → CAT GARDENS",
+      "relation: THE DORM GARDEN PATH",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
-    "previousRegionId": "northgate-university"
+    "previousRegionId": "founders-dormitory"
   },
   "rendererContract": "./renderer-contract.json",
   "rendererQueues": {
@@ -37,18 +37,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-12-14T00:11:00.515Z",
+  "snapshot": "2026-12-14T14:17:08.162Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 281,
-    "agent": "luke",
-    "previousRegionId": "northgate-university",
-    "regionId": "founders-dormitory",
-    "relation": "ROOMS ABOVE THE QUADRANGLE",
+    "cycle": 282,
+    "agent": "tyler",
+    "previousRegionId": "founders-dormitory",
+    "regionId": "cat-gardens",
+    "relation": "THE DORM GARDEN PATH",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 20.42,
-    "scale": 20.45,
-    "recording": "scheduled-recording-00281",
-    "at": "2026-12-14T00:11:00.515Z"
+    "previousScale": 20.45,
+    "scale": 20.5,
+    "recording": "scheduled-recording-00282",
+    "at": "2026-12-14T14:17:08.162Z"
   }
 }

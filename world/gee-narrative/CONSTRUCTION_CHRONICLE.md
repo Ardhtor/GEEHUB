@@ -571,3 +571,13 @@ The next run got past the renderer's foreground check only far enough to reveal 
 The scan now traverses the full image. It does not presume where the figure stands. Each candidate cell is admitted only by the body and face mask for that particular frame, so the topology follows the silhouette while keeping the protected-face aperture out. The correction is committed; the preceding run reported 226 passing tests and two failures at the empty-mesh assertion. The new workflow has not yet returned evidence.
 
 The lesson is modest but important: a reusable instrument must follow the subject, not the coordinate where the test author last saw him. The next result must tell us whether the constrained mesh can now pass through the rasterizer and sequence compositor without losing the identity frame.
+
+## 2026-12-14 — The identity calibration holds under the package bench
+
+The previous entry left the mesh at the edge of the workshop table, waiting for the package bench to answer. It has answered. The package workflow for the moving-mask integration completed all of its stages: the growth-video core tests, the Resolve Free bridge consumer check, the one-sweep package build, and the artifact upload. The run is recorded as a successful GitHub Actions result, not inferred from the fact that the scripts exist.
+
+That result matters because the little figure now travels through more than a painted demonstration. Each indexed synthetic frame is passed to the file-backed single-frame rasterizer with its own body mask, protected-face mask, and identity deformation plan. The measured camera and temporal room plate are then used by the sequence compositor. The test decodes the finished PNGs and compares their RGBA pixels with the source frames. It also checks that the face remains protected, receipts match their files, every frame is accounted for, and neither source footage nor masks were rewritten.
+
+The calibration has passed. It is still only an identity pass over synthetic frames. The camera-path test writes its batch receipt through a test adapter rather than the production batch worker, and it does not run FFmpeg extraction. Nothing here proves that a segmentation mask follows real anatomy, that a body can grow convincingly, or that an export is ready. The state therefore keeps pixel semantics unverified and the export gate closed.
+
+The next instrument to bring to this table is the production batch renderer itself. Its receipt must carry the same registered source and frame-set lineage into the camera room and through sequence composition; no hand-assembled batch card should stand in for it.

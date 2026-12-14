@@ -2,7 +2,7 @@ const $=id=>document.getElementById(id);
 const NS='http://www.w3.org/2000/svg', W=1000,H=700;
 const svg=$('mapSvg');
 const state={scale:'WORLD',layers:new Set(['ROUTES','PLACES','MEMORY']),selected:null,projectTerritory:'all',projectQuery:''};
-let data={world:null,spatial:null,detailed:null,current:null,worldState:null,currentWorld:null,projects:[],territories:[],unmappedTerritories:[],actors:[],sources:{}};
+let data={world:null,spatial:null,detailed:null,current:null,worldState:null,currentWorld:null,placeActivity:null,projects:[],territories:[],unmappedTerritories:[],actors:[],sources:{}};
 function initTheme(){
  const body=document.body,button=$('themeToggle');
  let saved='dark';try{saved=localStorage.getItem('geehub-theme')||'dark';}catch{}
@@ -28,7 +28,7 @@ function localPoint(r,extent){const pad=92;return{x:pad+((r.x+extent/2)/extent)*
 function baseMap(title){clear();node('rect',{x:0,y:0,width:W,height:H,fill:'var(--gh-map-canvas)'});const defs=node('defs',{});const pattern=node('pattern',{id:'atlasGrid',width:40,height:40,patternUnits:'userSpaceOnUse'},defs);node('path',{d:'M40 0H0V40',fill:'none',stroke:'var(--gh-map-grid)','stroke-opacity':'.09','stroke-width':'.8'},pattern);const noise=node('filter',{id:'atlasTexture'},defs);node('feTurbulence',{type:'fractalNoise',baseFrequency:'.72',numOctaves:3,seed:17},noise);node('feColorMatrix',{type:'saturate',values:'0'},noise);const glow=node('radialGradient',{id:'landGlow',cx:'48%',cy:'44%',r:'76%'},defs);node('stop',{offset:'0%','stop-color':'var(--gh-map-glow)','stop-opacity':'.48'},glow);node('stop',{offset:'100%','stop-color':'var(--gh-map-canvas)','stop-opacity':'0'},glow);node('rect',{x:0,y:0,width:W,height:H,fill:'url(#landGlow)'});node('rect',{x:0,y:0,width:W,height:H,fill:'url(#atlasGrid)'});node('rect',{x:0,y:0,width:W,height:H,filter:'url(#atlasTexture)',opacity:'.10'});for(let i=0;i<6;i++){const x=170+i*126,y=260+Math.sin(i*.8)*54;node('path',{d:'M '+(x-90)+' '+y+' C '+(x-70)+' '+(y-75)+' '+(x+65)+' '+(y-92)+' '+(x+102)+' '+(y-18)+' S '+(x+48)+' '+(y+92)+' '+(x-42)+' '+(y+76),fill:'none',stroke:'#b3c1a7','stroke-opacity':'.10','stroke-width':'1.2'});}text(34,665,title.toUpperCase(),{'font-size':11,fill:'#80938a','letter-spacing':2});}
 function detail(item,kind,scale,coords,path){$('detailName').textContent=item.name||item.id;$('detailText').textContent=item.description||item.lore||'No descriptive passage has been attached to this record yet.';$('detailId').textContent=item.id||'—';$('detailType').textContent=kind||item.kind||item.type||'PLACE';$('detailCoords').textContent=coords||'—';$('detailScale').textContent=scale||state.scale;$('detailState').textContent=item.id===data.current?.regionId?'CURRENT WORLD LOCATION':'Repository record';$('detailLink').replaceChildren();if(path&&path!=='#'){const a=document.createElement('a');a.href=path.startsWith('./')?'../'+path.slice(2):path.startsWith('../')?path:path.startsWith('/')?'..'+path:'../'+path;a.textContent='OPEN SOURCE RECORD ↗';$('detailLink').appendChild(a)}}
 function selectNode(item,kind,scale,coords,path){
- state.selected=item.id;detail(item,kind,scale,coords,path);renderSelection();
+ state.selected=item.id;detail(item,kind,scale,coords,path);renderSelection();renderPlaceActivity();
  if((data.world.regions||[]).some(region=>region.id===item.id)){state.projectTerritory=item.id;const filter=$('projectTerritory');if(filter)filter.value=item.id;renderProjectList();}
  window.GEEHUB_CORE?.publish('atlas:selection',{id:item.id,name:item.name||item.id,scale});
  recordMapAction('OBSERVE',{title:'Observed '+(item.name||item.id),body:'Inspected '+kind+' '+(item.name||item.id)+' at '+(coords||'unrecorded coordinates')+' on the '+scale+' map.',to:item.id,region_id:item.id,map_kind:kind,map_scale:scale,coordinates:coords});
@@ -105,7 +105,7 @@ function renderConstellation(){
   const option=htmlNode('option',{value:region.id,text:region.name||region.id},select);
  }
  select.value=state.projectTerritory;
- select.addEventListener('change',()=>{state.projectTerritory=select.value;renderProjectList();});
+ select.addEventListener('change',()=>{state.projectTerritory=select.value;renderProjectList();renderPlaceActivity();});
  $('projectSearch').addEventListener('input',event=>{state.projectQuery=event.target.value;renderProjectList();});
  const presence=$('presenceNodes');presence.replaceChildren();
  for(const actor of data.actors){
@@ -116,20 +116,44 @@ function renderConstellation(){
  $('unmappedList').textContent=data.unmappedTerritories.length
   ? data.unmappedTerritories.length+' territories need authored coordinates: '+data.unmappedTerritories.map(x=>x.name||x.id).join(', ')
   : 'All '+data.territories.length+' world territories have authored map coordinates.';
- renderProjectList();
+ renderProjectList();renderPlaceActivity();
+}
+function renderPlaceActivity(){
+ const host=$('placeActivityNodes'),meta=$('placeActivityMeta');if(!host||!meta)return;
+ host.replaceChildren();
+ const projection=data.placeActivity;
+ if(!projection){meta.textContent='The deployment has no generated activity projection. Run the Atlas projection build to expose inscribed place history.';return;}
+ const placeId=state.projectTerritory!=='all'?state.projectTerritory:null;
+ const place=placeId?projection.places?.[placeId]:null;
+ const events=placeId?(place?.recent_events||[]):(projection.events||[]);
+ const rows=events.slice(-8).reverse();
+ meta.textContent=placeId
+  ?(place?place.event_count+' inscribed events · '+placeId:'No place activity recorded for '+placeId)
+  :(projection.processed_events||0)+' source events checked · '+Object.keys(projection.places||{}).length+' places · latest activity';
+ if(!rows.length){const empty=htmlNode('div',{class:'constellation-meta',text:'No place-linked events in the retained activity window.'},host);return;}
+ for(const event of rows){
+  const card=htmlNode('article',{class:'activity-node'},host);
+  htmlNode('strong',{text:event.title||event.event_id},card);
+  const who=event.actor?' · '+event.actor:'';
+  htmlNode('small',{text:(event.at||'time unrecorded')+who+' · '+event.kind+' · '+event.event_id},card);
+  if(event.body)htmlNode('p',{text:event.body},card);
+  if(event.source_line){const link=htmlNode('a',{href:'https://github.com/Ardhtor/GEEHUB/blob/main/engine/activity.jsonl#L'+event.source_line,text:'SOURCE LINE '+event.source_line},card);link.target='_blank';link.rel='noopener';}
+ }
 }
 function render(){renderScales();renderLayers();if(state.scale==='WORLD')drawMacro();else drawLocal(state.scale);renderSelection();if(!$('status').textContent.startsWith('WATER LAYER'))$('status').textContent='DATA LOADED / '+(data.world.regions||[]).length+' WORLD TERRITORIES / '+(data.spatial.routes||[]).length+' WORLD ROUTES';}
 async function load(){
  try{
   initTheme();
   await import('../engine/geehub-core.js');
-  const [snapshot,detailedResponse]=await Promise.all([
+  const [snapshot,detailedResponse,activityResponse]=await Promise.all([
    window.GEEHUB_CORE.loadConstellation(),
-   fetch('../geo-cyberspace/detailed-maps.json',{cache:'no-store'}).then(response=>{if(!response.ok)throw new Error('Detailed maps returned '+response.status);return response.json();})
+   fetch('../geo-cyberspace/detailed-maps.json',{cache:'no-store'}).then(response=>{if(!response.ok)throw new Error('Detailed maps returned '+response.status);return response.json();}),
+   fetch('./place-activity.json',{cache:'no-store'}).then(response=>response.ok?response.json():null).catch(()=>null)
   ]);
   data.world=snapshot.world;data.spatial=snapshot.spatial;data.detailed=detailedResponse;
   data.worldState=snapshot.worldState;data.current=data.worldState?.activeEncounter||null;
-  data.currentWorld=snapshot.currentWorld;data.projects=snapshot.projects;
+  data.currentWorld=snapshot.currentWorld;data.placeActivity=activityResponse;data.projects=snapshot.projects;
+  state.projectTerritory=data.current?.regionId||'all';
   data.territories=snapshot.territories;data.unmappedTerritories=snapshot.unmappedTerritories;data.actors=snapshot.actors;data.sources=snapshot.sources;data.unlinkedProjectsCount=snapshot.unlinkedProjects.length;
   renderStoryPin();renderConstellation();
   state.layers=new Set(['ROUTES','PLACES','MEMORY']);

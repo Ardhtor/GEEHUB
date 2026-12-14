@@ -103,6 +103,93 @@ def practise(athlete: Athlete, session: Practice) -> dict[str, float]:
     }
 
 
+
+def _inscribe(event: dict, source: str) -> dict:
+    try:
+        from .inscription import inscribe_event
+    except ImportError:
+        from inscription import inscribe_event
+    return inscribe_event(event, source=source)
+
+
+def inscribe_practice(
+    athlete: Athlete,
+    session: Practice,
+    *,
+    event_id: str,
+    occurred_at: str,
+    source: str = "pec-circuit",
+) -> dict[str, object]:
+    """Apply a practice and persist it through the canonical Tractus event path.
+
+    The in-memory athlete is rolled back if durable inscription fails.
+    Callers provide the stable event ID and occurrence timestamp.
+    """
+    prior_skill = dict(athlete.skill)
+    prior_profile = athlete.profile.as_dict()
+    prior_sessions = athlete.sessions
+    result = practise(athlete, session)
+    event = {
+        "id": event_id,
+        "at": occurred_at,
+        "type": "TRAINING",
+        "actor": athlete.name,
+        "world": "PECTORAL CIRCUIT",
+        "title": f"{athlete.name} practised {session.focus}",
+        "body": (
+            f"Focused practice: {session.focus}. Skill {result['skill_before']} → "
+            f"{result['skill_after']}; visible expression +{result['quality_expression']}."
+        ),
+        "skill_focus": session.focus,
+        "practice": {
+            "stimulus": session.stimulus,
+            "execution": session.execution,
+            "recovery": session.recovery,
+        },
+        "result": result,
+        "athlete_id": athlete.athlete_id,
+        "artifact_kind": "pectoral-training",
+    }
+    try:
+        record = _inscribe(event, source)
+    except Exception:
+        athlete.skill = prior_skill
+        for key, value in prior_profile.items():
+            setattr(athlete.profile, key, value)
+        athlete.sessions = prior_sessions
+        raise
+    return {"practice": result, "event": record}
+
+
+def inscribe_competition(
+    athletes: Iterable[Athlete],
+    *,
+    event_id: str,
+    occurred_at: str,
+    source: str = "pec-circuit",
+) -> dict[str, object]:
+    """Judge a circuit and persist the result as one durable Tractus event."""
+    competitors = list(athletes)
+    result = judge(competitors)
+    champion = result["overall_champion"]
+    event = {
+        "id": event_id,
+        "at": occurred_at,
+        "type": "COMPETITION",
+        "actor": champion["name"],
+        "world": "PECTORAL CIRCUIT",
+        "title": f"{champion['name']} won the Pectoral Circuit",
+        "body": (
+            f"Overall champion: {champion['name']} ({champion['total']}/100). "
+            f"{len(competitors)} competitors; specialist titles awarded across eight qualities."
+        ),
+        "competition": result,
+        "artifact_kind": "pectoral-competition",
+    }
+    record = _inscribe(event, source)
+    return {"result": result, "event": record}
+
+
 def score_athlete(athlete: Athlete) -> dict[str, object]:
     """Return weighted total and criterion breakdown for one competitor."""
     breakdown = {

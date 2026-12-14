@@ -15,6 +15,8 @@ from pathlib import Path
 from typing import Any
 
 SCHEMA = "geehub.place-activity.v1"
+MAX_RECENT_EVENTS = 500
+MAX_RECENT_PER_PLACE = 8
 
 
 def _atomic_write(path: Path, value: dict[str, Any]) -> None:
@@ -62,7 +64,7 @@ def _event_place(event: dict[str, Any]) -> str | None:
     return None
 
 
-def _projectable(event: dict[str, Any]) -> dict[str, Any] | None:
+def _projectable(event: dict[str, Any], source_line: int) -> dict[str, Any] | None:
     event_id = event.get("id") or event.get("event_id")
     place_id = _event_place(event)
     if not isinstance(event_id, str) or not event_id.strip():
@@ -79,10 +81,11 @@ def _projectable(event: dict[str, Any]) -> dict[str, Any] | None:
     actor = event.get("actor") or event.get("from")
     return {
         "event_id": event_id,
+        "source_line": source_line,
         "at": at,
         "place_id": place_id,
-        "title": str(title),
-        "body": str(body),
+        "title": str(title)[:200],
+        "body": str(body)[:800],
         "actor": actor if isinstance(actor, str) else None,
         "kind": event.get("kind") or event.get("type") or "event",
         "source": event.get("inscription_source") or event.get("source") or "unknown",
@@ -152,7 +155,7 @@ def apply_projection(
             continue
 
         fingerprints[event_id] = fingerprint
-        item = _projectable(event)
+        item = _projectable(event, line_number)
         if item is None:
             continue
         events.append(item)
@@ -162,16 +165,19 @@ def apply_projection(
             "last_at": None,
             "latest_event_id": None,
             "latest_title": None,
+            "recent_events": [],
         })
         place["event_count"] += 1
         place["last_at"] = item["at"]
         place["latest_event_id"] = item["event_id"]
         place["latest_title"] = item["title"]
+        place["recent_events"].append(item)
+        place["recent_events"] = place["recent_events"][-MAX_RECENT_PER_PLACE:]
         added += 1
 
     projection["source"] = str(source)
     projection["processed_events"] = len(fingerprints)
-    projection["events"] = events
+    projection["events"] = events[-MAX_RECENT_EVENTS:]
     projection["places"] = {key: places[key] for key in sorted(places)}
     projection["event_fingerprints"] = fingerprints
     projection["cursor"] = {

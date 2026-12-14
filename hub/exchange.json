@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-13T08:38:53.881Z",
+  "generated": "2026-12-14T00:11:00.515Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00281",
+      "at": "2026-12-14T00:11:00.515Z",
+      "from": "geehub-long-play",
+      "to": "luke",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / NORTHGATE UNIVERSITY → FOUNDERS DORMITORY / LUKE",
+      "body": "The world crossed the existing relation \"ROOMS ABOVE THE QUADRANGLE\" from NORTHGATE UNIVERSITY into FOUNDERS DORMITORY. Scale increased from 20.42× to 20.45×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00281",
+      "live": true,
+      "regionId": "founders-dormitory",
+      "previousRegionId": "northgate-university",
+      "relation": "ROOMS ABOVE THE QUADRANGLE"
+    },
     {
       "id": "scheduled-long-play-00280",
       "at": "2026-12-13T08:38:53.881Z",
@@ -1487,21 +1502,6 @@
       "live": true,
       "regionId": "bluewater-quay",
       "previousRegionId": "lantern-market",
-      "relation": "THE WATER OPENS THE VIEW"
-    },
-    {
-      "id": "scheduled-long-play-00181",
-      "at": "2026-11-08T20:42:32.614Z",
-      "from": "geehub-long-play",
-      "to": "luke",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / BLUEWATER QUAY → LANTERN MARKET / LUKE",
-      "body": "The world crossed the existing relation \"THE WATER OPENS THE VIEW\" from BLUEWATER QUAY into LANTERN MARKET. Scale increased from 14.02× to 14.05×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00181",
-      "live": true,
-      "regionId": "lantern-market",
-      "previousRegionId": "bluewater-quay",
       "relation": "THE WATER OPENS THE VIEW"
     }
   ]

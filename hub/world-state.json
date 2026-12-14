@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00280.json",
+  "activeRecording": "./recordings/scheduled-recording-00281.json",
   "activeEncounter": {
-    "regionId": "northgate-university",
-    "regionName": "NORTHGATE UNIVERSITY",
+    "regionId": "founders-dormitory",
+    "regionName": "FOUNDERS DORMITORY",
     "subject": {
-      "agent": "chase",
-      "scale": 20.42,
+      "agent": "luke",
+      "scale": 20.45,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / ATHLETIC COMMONS → NORTHGATE UNIVERSITY / CHASE",
+    "intent": "LONG PLAY / NORTHGATE UNIVERSITY → FOUNDERS DORMITORY / LUKE",
     "continuity": [
       "face",
       "identity",
@@ -21,13 +21,13 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 20.38× → 20.42×",
-      "ATHLETIC COMMONS → NORTHGATE UNIVERSITY",
-      "relation: STRENGTH WITHOUT CONFLICT",
+      "scale 20.42× → 20.45×",
+      "NORTHGATE UNIVERSITY → FOUNDERS DORMITORY",
+      "relation: ROOMS ABOVE THE QUADRANGLE",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
-    "previousRegionId": "athletic-commons"
+    "previousRegionId": "northgate-university"
   },
   "rendererContract": "./renderer-contract.json",
   "rendererQueues": {
@@ -37,18 +37,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-12-13T08:38:53.881Z",
+  "snapshot": "2026-12-14T00:11:00.515Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 280,
-    "agent": "chase",
-    "previousRegionId": "athletic-commons",
-    "regionId": "northgate-university",
-    "relation": "STRENGTH WITHOUT CONFLICT",
+    "cycle": 281,
+    "agent": "luke",
+    "previousRegionId": "northgate-university",
+    "regionId": "founders-dormitory",
+    "relation": "ROOMS ABOVE THE QUADRANGLE",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 20.38,
-    "scale": 20.42,
-    "recording": "scheduled-recording-00280",
-    "at": "2026-12-13T08:38:53.881Z"
+    "previousScale": 20.42,
+    "scale": 20.45,
+    "recording": "scheduled-recording-00281",
+    "at": "2026-12-14T00:11:00.515Z"
   }
 }

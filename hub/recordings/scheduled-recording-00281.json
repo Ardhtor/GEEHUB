@@ -1,0 +1,79 @@
+{
+  "id": "scheduled-recording-00281",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "founders-dormitory",
+  "position": {
+    "x": 34,
+    "y": 91,
+    "z": 0
+  },
+  "camera": {
+    "x": 34,
+    "y": 91,
+    "z": 1.7,
+    "heading": 343,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "luke",
+    "scale": 20.45,
+    "priorScale": 20.42,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 20.45,
+    "clearance": 0.0489,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 1,
+    "relation": "ROOMS ABOVE THE QUADRANGLE"
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "northgate-university",
+      "name": "NORTHGATE UNIVERSITY"
+    },
+    {
+      "type": "region",
+      "id": "founders-dormitory",
+      "name": "FOUNDERS DORMITORY"
+    },
+    {
+      "type": "relation",
+      "title": "ROOMS ABOVE THE QUADRANGLE"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 20.42,
+      "to": 20.45
+    },
+    {
+      "property": "location.regionId",
+      "from": "northgate-university",
+      "to": "founders-dormitory",
+      "relation": "ROOMS ABOVE THE QUADRANGLE"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.049,
+      "to": 0.0489
+    }
+  ],
+  "intent": "LONG PLAY / NORTHGATE UNIVERSITY → FOUNDERS DORMITORY / LUKE",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 281,
+    "previousRegionId": "northgate-university",
+    "regionId": "founders-dormitory",
+    "relation": "ROOMS ABOVE THE QUADRANGLE",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 20.42,
+    "scaleBaselineTo": 20.45
+  },
+  "timestamp": "2026-12-14T00:11:00.515Z"
+}

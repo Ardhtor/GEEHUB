@@ -130,7 +130,7 @@ function renderPlaceActivity(){
  const rows=events.slice(-8).reverse();
  meta.textContent=placeId
   ?(place?place.event_count+' inscribed events · '+placeId:'No place activity recorded for '+placeId)
-  :(projection.processed_events||0)+' source events checked · '+Object.keys(projection.places||{}).length+' places · latest activity';
+  :(projection.processed_source_events||0)+' source events checked · '+Object.keys(projection.places||{}).length+' places · latest activity';
  if(!rows.length){const empty=htmlNode('div',{class:'constellation-meta',text:'No place-linked events in the retained activity window.'},host);return;}
  for(const event of rows){
   const card=htmlNode('article',{class:'activity-node'},host);

@@ -266,14 +266,14 @@ jobs:
           projection = json.loads(path.read_text(encoding="utf-8"))
           assert projection["schema"] == "geehub.place-activity.v1"
           assert projection["cursor"]["line"] > 0
-          assert projection["processed_events"] > 0
+          assert projection["processed_source_events"] > 0
           assert len(projection["events"]) <= 500
           assert projection["places"]
           assert all(len(place["recent_events"]) <= 8 for place in projection["places"].values())
           assert all(isinstance(event["source_line"], int) for event in projection["events"])
           print(
               "Canonical activity projection read back:",
-              projection["processed_events"], "events;",
+              projection["processed_source_events"], "source events;",
               len(projection["places"]), "places;",
               len(projection["events"]), "retained recent events."
           )

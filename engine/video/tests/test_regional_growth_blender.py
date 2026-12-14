@@ -13,13 +13,46 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", "..")
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 
-from engine.video.rigged_character import build_rigged_character
+from engine.video.rigged_character import (\n    build_rigged_character,\n    _regional_bone_intensities,\n    _validated_growth_keyframes,\n)
 
 
 class RegionalGrowthRigTest(unittest.TestCase):
     def setUp(self):
         bpy.ops.object.select_all(action="SELECT")
         bpy.ops.object.delete(use_global=False)
+
+
+    def test_rejects_invalid_region_intensities(self):
+        for regions in (
+            {"chest": -0.1},
+            {"chest": 1.1},
+            {"chest": float("nan")},
+            {"unknown_region": 0.5},
+            {"chest": True},
+        ):
+            with self.subTest(regions=regions):
+                with self.assertRaises((TypeError, ValueError)):
+                    _regional_bone_intensities(regions)
+
+    def test_rejects_ambiguous_or_out_of_range_keyframes(self):
+        invalid_profiles = (
+            [
+                {"frame": 1, "regions": {"chest": 0.0}},
+                {"frame": 1, "regions": {"chest": 1.0}},
+            ],
+            [
+                {"frame": 1, "regions": {"chest": 0.0}},
+                {"frame": 97, "regions": {"chest": 1.0}},
+            ],
+            [
+                {"frame": 1, "regions": {"chest": 0.0}},
+                {"frame": 48, "regions": {"unknown_region": 1.0}},
+            ],
+        )
+        for profile in invalid_profiles:
+            with self.subTest(profile=profile):
+                with self.assertRaises((TypeError, ValueError)):
+                    _validated_growth_keyframes(profile, 1, 96)
 
     def test_region_profile_creates_independent_bone_curves(self):
         keyframes = [

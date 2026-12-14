@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 778,
-  "updated_at": "2026-12-14T16:06:55.165108+00:00",
+  "event_count": 780,
+  "updated_at": "2026-12-14T16:07:21.785528+00:00",
   "current_location": {
     "id": "colossal-escalation",
     "name": "COLOSSAL ESCALATION",
@@ -29,9 +29,9 @@
       "at": "2026-12-14T16:06:55.026885+00:00"
     },
     "KIRK": {
-      "last_event_id": "world-pulse-000468",
+      "last_event_id": "world-pulse-000474",
       "type": "EVENT",
-      "at": "2026-12-12T17:56:40.844026+00:00"
+      "at": "2026-12-14T16:07:21.702349+00:00"
     },
     "JOSEPH": {
       "last_event_id": "world-pulse-000463",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00304",
+    "id": "northgate-campus-00305",
     "type": "EVENT",
-    "title": "THE BODY CULTURE CONVERSATION",
-    "body": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
-    "at": "2026-12-14T16:06:55.165108+00:00",
+    "title": "THE MUSIC SOCIETY REHEARSAL",
+    "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
+    "at": "2026-12-14T16:07:21.785528+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "northgate-campus-00218",
-      "type": "EVENT",
-      "title": "THE CLUBS AND SOCIETIES FAIR",
-      "body": "Tables appear beneath the arcade: architecture, music, rowing, film, natural history, computing and the old debating society. New students drift between them while returning members explain what they actually do, rather than reciting polished pitches.",
-      "at": "2026-11-27T04:54:24.146542+00:00",
-      "source": "northgate-campus-engine"
-    },
-    {
-      "id": "world-pulse-000388",
-      "type": "EVENT",
-      "title": "world-pulse-000388",
-      "body": "SETH: The floor answers a shift of weight with a low sound. A chair stays where it was while the distance between chair, doorway, and the man standing there acquires a different scale.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
-      "at": "2026-11-27T14:52:17.092743+00:00",
-      "source": "tractus-world-engine"
-    },
     {
       "id": "northgate-campus-00219",
       "type": "EVENT",
@@ -857,15 +841,31 @@
       "body": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
       "at": "2026-12-14T16:06:55.165108+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000474",
+      "type": "EVENT",
+      "title": "world-pulse-000474",
+      "body": "SETH: A line becomes visible between CAT GARDENS and FOUNDERS DORMITORY. The archive names the relation \"THE DORM GARDEN PATH\".\n\nNICK: A quiet path from the residential courtyard joins the Cat Gardens, where the resident cats are considered a good sign for the day. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "at": "2026-12-14T16:07:21.702349+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00305",
+      "type": "EVENT",
+      "title": "THE MUSIC SOCIETY REHEARSAL",
+      "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
+      "at": "2026-12-14T16:07:21.785528+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
     "cycle": 119,
-    "pulse": 473,
-    "phase": "HOLD",
-    "world_phase": "MEMORY",
+    "pulse": 474,
+    "phase": "EXHALE",
+    "world_phase": "ROUTE_OPEN",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "retain a detail without forcing change"
+    "meaning": "open a route supported by an existing relation"
   }
 }

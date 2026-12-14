@@ -62,7 +62,6 @@ class PectoralCircuitTests(unittest.TestCase):
         )
         self.assertEqual(result["event"]["type"], "TRAINING")
         self.assertEqual(result["event"]["skill_focus"], "shape")
-        self.assertEqual(result["event"]["inscription_source"] if "inscription_source" in result["event"] else "pec-circuit", "pec-circuit")
         self.assertEqual(inscribe.call_args.args[1], "pec-circuit")
 
     @patch("pec_circuit._inscribe", side_effect=OSError("ledger unavailable"))

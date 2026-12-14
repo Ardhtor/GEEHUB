@@ -49,7 +49,7 @@ def _empty_projection(source: Path) -> dict[str, Any]:
         "schema": SCHEMA,
         "source": str(source),
         "cursor": {"line": 0, "prefix_sha256": hashlib.sha256(b"").hexdigest()},
-        "processed_events": 0,
+        "processed_source_events": 0,
         "events": [],
         "places": {},
         "event_fingerprints": {},
@@ -176,7 +176,7 @@ def apply_projection(
         added += 1
 
     projection["source"] = str(source)
-    projection["processed_events"] = len(fingerprints)
+    projection["processed_source_events"] = len(fingerprints)
     projection["events"] = events[-MAX_RECENT_EVENTS:]
     projection["places"] = {key: places[key] for key in sorted(places)}
     projection["event_fingerprints"] = fingerprints
@@ -190,7 +190,8 @@ def apply_projection(
         "output": str(output),
         "source_lines": len(lines),
         "new_projected_events": added,
-        "total_projected_events": len(fingerprints),
+        "processed_source_events": len(fingerprints),
+        "total_projected_events": sum(place["event_count"] for place in places.values()),
         "retained_events": len(projection["events"]),
         "place_count": len(places),
         "cursor_line": len(lines),

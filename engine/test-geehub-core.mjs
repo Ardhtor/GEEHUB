@@ -22,8 +22,8 @@ test('project links use explicit territory IDs, never similar names', () => {
     world: { regions: [{ id: 'cedar-house', name: 'Cedar House' }] },
     spatial: { regions: [{ id: 'cedar-house', x: 2, y: 4 }], routes: [] },
     projects: [
-      { id: 'linked', name: 'Cedar House', related: ['cedar-house'] },
-      { id: 'unlinked', name: 'Cedar House Project' }
+      { id: 'linked', name: 'Cedar House', territory_id: 'cedar-house' },
+      { id: 'related-only', name: 'Cedar House Project', related: ['cedar-house'] }
     ],
     currentWorld: { actors: {} },
     worldState: {}

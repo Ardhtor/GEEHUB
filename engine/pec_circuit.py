@@ -126,7 +126,7 @@ def inscribe_practice(
     Callers provide the stable event ID and occurrence timestamp.
     """
     prior_skill = dict(athlete.skill)
-    prior_profile = athlete.profile.as_dict()
+    prior_profile = {key: getattr(athlete.profile, key) for key in CRITERIA}
     prior_sessions = athlete.sessions
     result = practise(athlete, session)
     event = {

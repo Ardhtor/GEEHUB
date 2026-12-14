@@ -78,7 +78,7 @@ class Practice:
         if self.focus not in SKILLS:
             raise ValueError(f"focus must be one of {', '.join(SKILLS)}")
         for key in ("stimulus", "execution", "recovery"):
-            _rating(getattr(self, key), key)
+            object.__setattr__(self, key, _rating(getattr(self, key), key))
 
 
 def practise(athlete: Athlete, session: Practice) -> dict[str, float]:

@@ -94,6 +94,12 @@ class PlaceActivityProjectionTests(unittest.TestCase):
             apply_projection(self.source, self.output)
         self.assertEqual(self.read()["cursor"]["line"], 1)
 
+    def test_unterminated_final_line_is_rejected(self):
+        self.source.write_text('{"id":"partial","region_id":"northgate"}', encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "unterminated final line"):
+            apply_projection(self.source, self.output)
+        self.assertFalse(self.output.exists())
+
 
 if __name__ == "__main__":
     unittest.main()

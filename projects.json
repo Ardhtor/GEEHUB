@@ -988,6 +988,40 @@
     ]
   },
   {
+    "id": "fur-and-thunder",
+    "name": "Fur and Thunder",
+    "status": "active",
+    "kind": "myth",
+    "group": "myth",
+    "repo": "Ardhtor/GEEHUB",
+    "path": "/hub/FUR_AND_THUNDER_CURRENT_CONTINUITY.md",
+    "description": "Living Overworld pantheon archive centered on Ursalon and Kirk at The Quiet That Holds; records their shared cabin stewardship, Ursalon's history with Herbarius, prior Grokthar history and AI-assistant role replacement, the Quiet Economy, Relic Bazaar, Root Magic, Toon World, and recurring cabin collisions.",
+    "related": [
+      "lineage-pantheon",
+      "gods",
+      "tractus-world-atlas"
+    ],
+    "tags": [
+      "fur-and-thunder",
+      "overworld",
+      "pantheon",
+      "ursalon",
+      "kirk",
+      "grokthar",
+      "privathor",
+      "relic-bazaar",
+      "quiet-economy",
+      "herbarius",
+      "toon-world",
+      "myth",
+      "play-archive",
+      "root-magic",
+      "cabin-stewardship",
+      "ursalon-herbarius",
+      "shared-stewardship"
+    ]
+  },
+  {
     "id": "geehub-compendium",
     "name": "GEEHUB Compendium",
     "group": "archive",

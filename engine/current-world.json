@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 772,
-  "updated_at": "2026-12-13T23:04:07.879464+00:00",
+  "event_count": 774,
+  "updated_at": "2026-12-14T10:48:24.670914+00:00",
   "current_location": {
     "id": "colossal-escalation",
     "name": "COLOSSAL ESCALATION",
@@ -19,9 +19,9 @@
   "focus": null,
   "actors": {
     "LUKE": {
-      "last_event_id": "world-pulse-000470",
+      "last_event_id": "world-pulse-000471",
       "type": "EVENT",
-      "at": "2026-12-13T23:04:07.728099+00:00"
+      "at": "2026-12-14T10:48:24.560759+00:00"
     },
     "TYLER": {
       "last_event_id": "world-pulse-000467",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00301",
+    "id": "northgate-campus-00302",
     "type": "EVENT",
-    "title": "SUPPER IN THE COMMON KITCHEN",
-    "body": "The kitchen fills gradually. Someone has put rice on, another is chopping vegetables, and a third is trying to rescue a pan from yesterday. The conversation moves between coursework, a new record, and who has borrowed the good screwdriver. Nobody eats alone unless he wants to.",
-    "at": "2026-12-13T23:04:07.879464+00:00",
+    "title": "THE EVENING TRAINING GROUP",
+    "body": "The training group gathers beneath the high timber roof. They move through warm-ups, careful sets and recovery work, trading observations about technique. Afterward they linger by the pool windows, making plans to walk back to the dormitory together.",
+    "at": "2026-12-14T10:48:24.670914+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "northgate-campus-00215",
-      "type": "EVENT",
-      "title": "THE COURTYARD AFTER RAIN",
-      "body": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
-      "at": "2026-11-26T14:19:15.647878+00:00",
-      "source": "northgate-campus-engine"
-    },
-    {
-      "id": "world-pulse-000385",
-      "type": "EVENT",
-      "title": "world-pulse-000385",
-      "body": "SETH: The corridor smells faintly of cedar and warm electronics. A mug has left a pale ring on the sill, and sunlight reaches the wall where a doorway used to cast a narrower shadow.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
-      "at": "2026-11-26T14:20:30.285210+00:00",
-      "source": "tractus-world-engine"
-    },
     {
       "id": "northgate-campus-00216",
       "type": "EVENT",
@@ -857,11 +841,27 @@
       "body": "The kitchen fills gradually. Someone has put rice on, another is chopping vegetables, and a third is trying to rescue a pan from yesterday. The conversation moves between coursework, a new record, and who has borrowed the good screwdriver. Nobody eats alone unless he wants to.",
       "at": "2026-12-13T23:04:07.879464+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000471",
+      "type": "EVENT",
+      "title": "world-pulse-000471",
+      "body": "SETH: Founders Dormitory gathers around a sheltered quadrangle of brick, oak and climbing ivy. Warm light falls from the common rooms; shoes wait by the entrance, mugs dry beside the shared kitchen sink, and jackets hang over chair backs.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-12-14T10:48:24.560759+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00302",
+      "type": "EVENT",
+      "title": "THE EVENING TRAINING GROUP",
+      "body": "The training group gathers beneath the high timber roof. They move through warm-ups, careful sets and recovery work, trading observations about technique. Afterward they linger by the pool windows, making plans to walk back to the dormitory together.",
+      "at": "2026-12-14T10:48:24.670914+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
     "cycle": 118,
-    "pulse": 470,
+    "pulse": 471,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

@@ -21,7 +21,7 @@ No single quality decides the event. Alongside division rankings, each quality h
 
 ## Skill and expression
 
-Each athlete carries eight separate skill proficiencies from 0 to 100. A practice session names one focus and rates stimulus, execution, and recovery from 0 to 10. The deterministic game mechanic advances that skill with diminishing returns near mastery and produces a small bounded expression in the matching visible profile quality. Practice does not automatically improve unrelated qualities.
+Each athlete carries eight separate skill proficiencies from 0 to 100. Practice ratings are normalized to numeric values and validated at construction. A practice session names one focus and rates stimulus, execution, and recovery from 0 to 10. The deterministic game mechanic advances that skill with diminishing returns near mastery and produces a small bounded expression in the matching visible profile quality. Practice does not automatically improve unrelated qualities.
 
 These are simulation ratings and game-balance values. They are not anatomical measurements, biological predictions, medical advice, or a real-world training prescription. The system deliberately separates skill proficiency from the judged physique: learning to produce a quality and currently displaying that quality are related but not identical.
 

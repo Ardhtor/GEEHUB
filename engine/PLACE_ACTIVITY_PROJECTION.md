@@ -11,10 +11,10 @@ python -m engine.place_activity_projection
 python -m unittest engine.test_place_activity_projection -v
 ```
 
-The default output is `engine/projections/place-activity.json`. It is generated
-locally and should not be treated as canon or committed as a replacement for the
-event log. Use `--rebuild` to discard the derived view and replay the complete
-source:
+The default output is `worldspace/place-activity.json`, which the Atlas reads.
+It is generated locally, ignored by Git, and is not canon or a replacement for
+the event log. Use `--rebuild` to discard the derived view and replay the
+complete source:
 
 ```sh
 python -m engine.place_activity_projection --rebuild

@@ -264,3 +264,16 @@ The Python source and JSON records were committed, and the JSON was parsed durin
 ### Verification boundary
 The updated Python source and Blender test were committed. The test still requires Blender and has not been executed in this environment. No rendered deformation or production validation is claimed.
 
+## 2026-12-13 — Experiential research project: The Place
+
+- Added `research/hulums-cave/THE_PLACE.md` as an active research project aimed at recovering the imaginative experience Hulum's Cave has repeatedly made possible, rather than treating the lineage as a rigging or body-reference study alone.
+- Established the working proposition: the macrocosm is intonated by the microcosm. Small bodily, acoustic, social, and environmental changes should make the larger transformation perceptible.
+- Defined research tracks for viewer absorption, bodily continuity, environment as instrument, sound at a distance, social response, and the strange/playful grammar around an event.
+- Set source discipline across original Hulum media, remembered historical analogues, user-provided references, and new GEEHUB inventions.
+- Defined the first original study: one familiar room becoming too small through a sustained, continuous event, without repeated upward camera angles, explanatory labels, or a final-size reveal substituting for experience.
+- Added evaluation criteria for absorption, continuity, scale, microcosmic detail, sound, inhabitation, human presence, and afterimage.
+- Linked the project from the Hulum's Cave corpus README.
+
+### Research boundary
+This is the project charter and first study design, not a claim that the source works have now been inspected. Priority original media payloads still need retrieval and timestamped audiovisual analysis. The first scene study must be informed by those observations and remain an original GEEHUB work.
+

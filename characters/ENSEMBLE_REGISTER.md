@@ -93,3 +93,8 @@ These are not interchangeable roles. Preserve the differences between secret ten
 ## Physical scale continuity
 
 Kirk's wider circle is made up of tall, big, muscular men: Chad Earl, Dusty Baker, Ryan Hanssberger, Micah, and Robert Laskin. Michael Brock is the deliberate exception in height; he is shorter, but exceptionally muscular, compact, and densely built, with a muscular character comparable to Dusty's. Preserve the difference in stature without diminishing Michael's physical scale or presence.
+
+
+## New independent character — 14 December 2026
+
+- **Elliot Ward** — provisional adult character established from a user-approved portrait: short light-brown hair, trimmed beard, exceptionally muscular build, calm expression, and understated manner. No setting, relationship, or chronology is assigned yet. [Record](records/ELLIOT_WARD.md)

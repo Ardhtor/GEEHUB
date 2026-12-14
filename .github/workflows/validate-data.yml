@@ -254,6 +254,30 @@ jobs:
         run: python -m unittest engine.test_institute_events engine.test_inscription
       - name: Run replayable place activity projection tests
         run: python -m unittest engine.test_place_activity_projection
+      - name: Build and read back canonical place activity projection
+        run: |
+          python -m engine.place_activity_projection --source engine/activity.jsonl --output "$RUNNER_TEMP/place-activity.json" --rebuild
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          path = Path(os.environ["RUNNER_TEMP"]) / "place-activity.json"
+          projection = json.loads(path.read_text(encoding="utf-8"))
+          assert projection["schema"] == "geehub.place-activity.v1"
+          assert projection["cursor"]["line"] > 0
+          assert projection["processed_events"] > 0
+          assert len(projection["events"]) <= 500
+          assert projection["places"]
+          assert all(len(place["recent_events"]) <= 8 for place in projection["places"].values())
+          assert all(isinstance(event["source_line"], int) for event in projection["events"])
+          print(
+              "Canonical activity projection read back:",
+              projection["processed_events"], "events;",
+              len(projection["places"]), "places;",
+              len(projection["events"]), "retained recent events."
+          )
+          PY
       - name: Run portable jam regression test
         run: python hub/test-validate-jams.py
       - name: Run UI registry validator regression test

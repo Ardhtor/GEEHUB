@@ -33,10 +33,13 @@ Place identity is read only from explicit `place_id`, `region_id`,
 `regionId`, `location_id`, or `region` fields; the projection does not
 guess locations.
 
-The output contains an ordered event list and per-place counts/latest-event
-summaries. It is suitable for a later Hub surface to read directly, rather than
-maintaining a second hand-edited place history.
+The output retains the latest 500 place-linked events globally and the latest
+eight events for each place, while preserving lifetime event counts, latest-event
+identity, and fingerprints for every source event. Each projected item includes
+its source line. Titles and body excerpts are bounded for the Atlas display; the
+canonical source retains the complete event.
 
-This first increment does not yet connect a browser surface, run against the
-production event stream, or establish a scheduled projection service. Those
-remain separate acceptance gates.
+The geographic Atlas reads this projection and filters it by the selected
+territory. The GitHub Pages deployment builds the projection from the canonical
+activity stream before uploading the static site. A local Atlas can be prepared
+with the same command. The generated JSON is intentionally not committed.

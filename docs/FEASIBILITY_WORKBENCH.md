@@ -1,10 +1,22 @@
 # GEEHUB Feasibility Workbench
 
-**Snapshot:** 2026-11-14. Latest validated implementation commit: `480dcce99912330caf51e6432de6d06cba9509cb`.
+**Baseline snapshot:** 2026-11-14. **Latest verified implementation commit:** `a06bcfed2288dd9154a5884eb7edefaa160ad114` (2026-12-13).
 
 This document is an execution decision record, not a declaration that the whole system is complete. A project is feasible when its next increment can be built with tools and source material that are actually available, has a bounded acceptance test, and can return its result to the repository. A written design, registry status, queued request, or successful deployment is not proof that every runtime behind it works.
 
 ## Current repository evidence
+
+### Verification addendum — 2026-12-13
+
+The latest code-bearing change set passed the repository checks:
+
+- [Validate GEEHUB data run 3605](https://github.com/Ardhtor/GEEHUB/actions/runs/49218926041) — success. This includes the nine place-projection regression tests, browser syntax validation, and a clean rebuild/read-back of the canonical activity stream.
+- [GEEHUB protection gates run 2790](https://github.com/Ardhtor/GEEHUB/actions/runs/49218926114) — success.
+- [The Tractus self-starting engine run 638](https://github.com/Ardhtor/GEEHUB/actions/runs/49218926119) — success.
+- [Deploy GEEHUB run 4551](https://github.com/Ardhtor/GEEHUB/actions/runs/49218926082) — workflow completed, but Pages setup, upload, and deployment were skipped because the repository Pages settings returned 404. This is not a live hosted deployment.
+
+The production activity source contained 772 complete JSONL records. The projection read-back identified 28 places and retained the latest 500 global events, with eight recent events per place. The Atlas now reads the derived file and filters it by the selected territory. Browser-level interaction has not yet been exercised; run the projection locally and open the Atlas to verify that final surface.
+
 
 The latest push deployed the browser successfully, but data validation failed:
 

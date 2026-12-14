@@ -40,6 +40,7 @@ its source line. Titles and body excerpts are bounded for the Atlas display; the
 canonical source retains the complete event.
 
 The geographic Atlas reads this projection and filters it by the selected
-territory. The GitHub Pages deployment builds the projection from the canonical
-activity stream before uploading the static site. A local Atlas can be prepared
-with the same command. The generated JSON is intentionally not committed.
+territory. When GitHub Pages is enabled, its deployment workflow builds the
+projection from the canonical activity stream before uploading the static site.
+A local Atlas can be prepared with the same command. The generated JSON is
+intentionally not committed.

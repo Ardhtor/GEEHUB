@@ -253,3 +253,14 @@ The JSON artifacts were written through GitHub. They are prototype specification
 
 ### Verification boundary
 The Python source and JSON records were committed, and the JSON was parsed during authoring. The Blender smoke test has not been executed in this environment. Bone scaling is only an initial driver: it does not yet provide region-specific mesh-volume preservation or corrective joint shapes. Do not mark the models validated until the test runs and the resulting full-body animation has been visually inspected.
+
+## 2026-12-13 — Regional growth profile validation
+
+- Tightened the Blender rig input contract: regional intensities must be finite numeric values in the inclusive 0–1 range; unknown regions, booleans, NaN, and out-of-range values are rejected rather than silently clamped.
+- Added strict keyframe validation. Profiles must contain at least two entries, use integer frames within the configured range, and be strictly increasing. Duplicate, unordered, or out-of-range frames are rejected instead of being sorted or clamped into ambiguous animation.
+- Expanded the Blender smoke test with negative cases for invalid intensities, unknown regions, duplicate frames, and out-of-range frames.
+- This improves deterministic model ingestion; it does not change the current bone-scale deformation method or establish visual quality.
+
+### Verification boundary
+The updated Python source and Blender test were committed. The test still requires Blender and has not been executed in this environment. No rendered deformation or production validation is claimed.
+

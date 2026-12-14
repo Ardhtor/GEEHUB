@@ -36,11 +36,11 @@ python3 -m unittest discover -s engine -p 'test_pec_circuit.py'
 A minimal use:
 
 ```python
-from engine.pec_circuit import Athlete, Practice, practise, judge
+from engine.pec_circuit import Athlete, Practice, practise, judge, inscribe_practice, inscribe_competition
 
 marco = Athlete("marco", "Marco Vescari", "open")
 practise(marco, Practice("shape", stimulus=8, execution=9, recovery=9))
 event = judge([marco])
 ```
 
-The module is deterministic and dependency-free. It does not write canonical events by itself; callers should pass the returned practice result and event result through the existing Tractus inscription path when integrating it into a live world. That keeps the competition engine separate from the system responsible for durable world history.
+The module is deterministic and dependency-free. `inscribe_practice(...)` writes each practice through `engine/inscription.py` as a durable `TRAINING` event; `inscribe_competition(...)` writes the judged result as a `COMPETITION` event. Both require caller-supplied stable event IDs and occurrence timestamps. Practice state is rolled back in memory if inscription fails, so an unrecorded session cannot quietly advance the athlete. The shared Tractus event log, artifact ledger, and current-world projection remain the only durable history path.

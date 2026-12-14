@@ -56,6 +56,16 @@ jobs:
         if: steps.pages.outputs.enabled == 'true'
         uses: actions/configure-pages@v5
 
+      - name: Set up Python for Atlas projections
+        if: steps.pages.outputs.enabled == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Build Atlas place activity projection
+        if: steps.pages.outputs.enabled == 'true'
+        run: python -m engine.place_activity_projection --source engine/activity.jsonl --output worldspace/place-activity.json --rebuild
+
       - name: Upload site
         if: steps.pages.outputs.enabled == 'true'
         uses: actions/upload-pages-artifact@v3

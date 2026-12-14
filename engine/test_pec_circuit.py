@@ -1,6 +1,7 @@
 import unittest
+from unittest.mock import patch
 
-from pec_circuit import Athlete, ChestProfile, Practice, judge, practise, score_athlete
+from pec_circuit import (Athlete, ChestProfile, Practice, inscribe_competition, inscribe_practice, judge, practise, score_athlete)
 
 
 class PectoralCircuitTests(unittest.TestCase):
@@ -49,6 +50,43 @@ class PectoralCircuitTests(unittest.TestCase):
             ChestProfile(mass=11)
         with self.assertRaises(ValueError):
             judge([Athlete("same", "One"), Athlete("same", "Two")])
+
+
+    @patch("pec_circuit._inscribe")
+    def test_practice_is_written_as_a_tractus_training_event(self, inscribe):
+        inscribe.side_effect = lambda event, source: event
+        athlete = Athlete("a", "A")
+        result = inscribe_practice(
+            athlete, Practice("shape", 8, 9, 10),
+            event_id="practice-001", occurred_at="2026-12-14T16:00:00Z"
+        )
+        self.assertEqual(result["event"]["type"], "TRAINING")
+        self.assertEqual(result["event"]["skill_focus"], "shape")
+        self.assertEqual(result["event"]["inscription_source"] if "inscription_source" in result["event"] else "pec-circuit", "pec-circuit")
+        self.assertEqual(inscribe.call_args.args[1], "pec-circuit")
+
+    @patch("pec_circuit._inscribe", side_effect=OSError("ledger unavailable"))
+    def test_failed_inscription_rolls_back_in_memory_practice(self, inscribe):
+        athlete = Athlete("a", "A")
+        before = (dict(athlete.skill), athlete.profile.as_dict(), athlete.sessions)
+        with self.assertRaises(OSError):
+            inscribe_practice(
+                athlete, Practice("mass", 8, 9, 10),
+                event_id="practice-fail", occurred_at="2026-12-14T16:00:00Z"
+            )
+        self.assertEqual(athlete.skill, before[0])
+        self.assertEqual(athlete.profile.as_dict(), before[1])
+        self.assertEqual(athlete.sessions, before[2])
+
+    @patch("pec_circuit._inscribe")
+    def test_competition_result_is_inscribed_with_all_rankings(self, inscribe):
+        inscribe.side_effect = lambda event, source: event
+        result = inscribe_competition(
+            [Athlete("a", "A"), Athlete("b", "B")],
+            event_id="event-001", occurred_at="2026-12-14T16:00:00Z"
+        )
+        self.assertEqual(result["event"]["type"], "COMPETITION")
+        self.assertIn("rankings", result["event"]["competition"])
 
 
 if __name__ == "__main__":

@@ -103,4 +103,4 @@ The character directory now has a [Wider Character and Ensemble Register](ENSEMB
 
 ## Provisional character addition — 14 December 2026
 
-- [Elliot Ward](records/ELLIOT_WARD.md) — adult man with short light-brown hair, a trimmed beard, and an exceptionally muscular build. His first visual reference is user-approved; temperament and biography are provisional, and no existing branch or relationship is assumed.
+- [Wade Callahan](records/WADE_CALLAHAN.md) — adult man with short light-brown hair, a trimmed beard, and an exceptionally muscular build. His first visual reference is user-approved; temperament and biography are provisional, and no existing branch or relationship is assumed.

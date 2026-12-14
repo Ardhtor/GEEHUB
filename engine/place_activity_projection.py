@@ -102,7 +102,7 @@ def apply_projection(
         raise FileNotFoundError(f"Activity source does not exist: {source}")
 
     raw = source.read_bytes()
-    if raw and not raw.endswith(b"\\n"):
+    if raw and not raw.endswith(b"\n"):
         raise ValueError("Activity source has an unterminated final line; repair it before projection")
     lines = raw.splitlines(keepends=True)
 

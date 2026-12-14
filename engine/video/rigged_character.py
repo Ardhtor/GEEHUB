@@ -185,14 +185,43 @@ def _regional_bone_intensities(regions):
             "thigh.L", "thigh.R", "shin.L", "shin.R",
         ),
     }
+    if not isinstance(regions, dict):
+        raise TypeError("regions must be a mapping of region names to intensities")
     result = {}
     for region, intensity in regions.items():
         if region not in region_bones:
             raise ValueError("Unknown growth region: " + str(region))
-        value = max(0.0, min(1.0, float(intensity)))
+        if isinstance(intensity, bool):
+            raise TypeError("Growth intensity must be a finite number, not bool")
+        value = float(intensity)
+        if not math.isfinite(value) or value < 0.0 or value > 1.0:
+            raise ValueError("Growth intensity for %s must be finite and within 0..1" % region)
         for bone_name in region_bones[region]:
             result[bone_name] = max(result.get(bone_name, 0.0), value)
     return result
+
+
+def _validated_growth_keyframes(keyframes, start_frame, end_frame):
+    """Validate a complete, strictly ordered regional animation profile."""
+    if not isinstance(keyframes, (list, tuple)) or len(keyframes) < 2:
+        raise ValueError("growth_keyframes requires at least two entries")
+    validated = []
+    previous_frame = None
+    for index, item in enumerate(keyframes):
+        if not isinstance(item, dict) or "frame" not in item or "regions" not in item:
+            raise TypeError("Each growth keyframe needs frame and regions fields")
+        raw_frame = item["frame"]
+        if isinstance(raw_frame, bool) or not isinstance(raw_frame, int):
+            raise TypeError("Growth keyframe frame must be an integer")
+        frame = raw_frame
+        if frame < start_frame or frame > end_frame:
+            raise ValueError("Growth keyframe %d is outside the configured frame range" % index)
+        if previous_frame is not None and frame <= previous_frame:
+            raise ValueError("Growth keyframe frames must be strictly increasing")
+        _regional_bone_intensities(item["regions"])
+        validated.append((frame, item["regions"]))
+        previous_frame = frame
+    return validated
 
 
 def _key_regional_growth(rig, scene, frame, regions, ceiling):
@@ -231,13 +260,9 @@ def build_rigged_character(name="GEEHUB / rigged base", animate=False,
         scene.frame_end = max(scene.frame_end, end_frame)
 
         if growth_keyframes is not None:
-            sequence = sorted(growth_keyframes, key=lambda item: int(item["frame"]))
-            if len(sequence) < 2:
-                raise ValueError("growth_keyframes requires at least two entries")
-            keyed_frames = []
-            for item in sequence:
-                frame = max(start_frame, min(end_frame, int(item["frame"])))
-                keyed_frames.append((frame, item["regions"]))
+            keyed_frames = _validated_growth_keyframes(
+                growth_keyframes, start_frame, end_frame
+            )
         else:
             final_regions = regional_growth or {
                 "chest": 1.0, "shoulders": 1.0, "back": 1.0,

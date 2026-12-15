@@ -480,3 +480,10 @@ Each item changes status only when evidence exists.
 - The evidence is a CI pass for the synthetic identity calibration, not a real growth render. The integration still constructs its batch receipt in a test adapter; FFmpeg extraction is not exercised in this camera-path test. Anatomical mask semantics and pixel semantics remain unverified, and export remains closed.
 - `readyForExport=false` and `pixelSemanticsVerified=false` remain unchanged. No local Mac, Resolve session, Dropbox mirror, or personal footage was accessed.
 - Next: replace the camera-path test adapter with a genuine `renderGrowthFrameBatchFiles()` receipt using the same registered source, mask, landmark, and deformation evidence, then pass that receipt through the same scene-plate compositor.
+
+## Unverified camera motion is barred from scene-plate construction — 2026-12-15
+- Added a regression that creates a three-frame sequence with measured camera translation, persists the resulting camera artifact and receipt, then attempts file-backed temporal scene-plate construction.
+- The scene-plate reader rejects the artifact with `scene-plate-camera-evidence-mismatch`; the test also verifies that the requested output directory is never created. This pins the safety boundary between a readable measurement record and independently verified fixed-camera evidence.
+- This is a test-only increment; no reconstruction algorithm or output pixels changed. It does not verify camera motion compensation, real-video extraction, anatomical segmentation, growth deformation, or export.
+- The preceding package workflow [49383303105](https://github.com/Ardhtor/GEEHUB/actions/runs/49383303105) passed for commit `927986a59a9faeaac262b0281258af8fe334e85d`. The new regression has not yet run in CI.
+- `readyForExport=false` and `pixelSemanticsVerified=false` remain unchanged. Next: replace the camera-path test adapter with the production `renderGrowthFrameBatchFiles()` worker while carrying the same verified camera and scene-plate evidence through composition.

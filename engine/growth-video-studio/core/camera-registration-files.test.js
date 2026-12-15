@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { deflateSync } from "node:zlib";
 import {
-  mkdir, mkdtemp, readFile, rm, writeFile
+  mkdir, mkdtemp, readFile, readdir, rm, writeFile
 } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
@@ -335,6 +335,25 @@ test("records measured translation as unverified instead of claiming a fixed cam
     assert.deepEqual(result.registration.frames[1].measurement.estimatedTranslation, { x: 2, y: -1 });
     const readBack = await readCameraRegistrationArtifact(fixture.outputPath);
     assert.equal(readBack.registration.status, "unverified");
+  }, { movingCamera: true });
+});
+
+test("refuses to build a temporal scene plate from measured camera motion", async () => {
+  await withFixture(async fixture => {
+    const camera = await runRegistration(fixture);
+    assert.equal(camera.registration.status, "unverified");
+    const outputDirectory = path.join(fixture.directory, "must-not-be-created");
+    await assert.rejects(buildTemporalScenePlateFromFiles({
+      manifestPath: fixture.manifestPath,
+      segmentationFrameSetId: "segmentation-camera-file-test",
+      sourceFrameIndexPath: fixture.indexPath,
+      cameraRegistrationPath: fixture.outputPath,
+      dropboxRoot: fixture.dropboxRoot,
+      outputDirectory
+    }), {
+      code: "scene-plate-camera-evidence-mismatch"
+    });
+    await assert.rejects(readdir(outputDirectory), { code: "ENOENT" });
   }, { movingCamera: true });
 });
 

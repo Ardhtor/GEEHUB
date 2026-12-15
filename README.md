@@ -12,6 +12,10 @@ The Tractus is the continuity model underneath that work. It connects events, pl
 - [Project Workbench](docs/PROJECT_WORKBENCH.md) — resume active projects from their actual working files.
 - [Project Atlas](PROJECT_ATLAS.md) — browse the wider project constellation.
 
+## Play
+
+- [FORM — Character Playground](play.html) — shape an original adult character's proportions, discover growth tiers, and export the current build as an SVG artifact.
+
 ## Make and research
 
 - [Universal Growth Engine](docs/GROWTH.md) — the shared process for encounter, observation, research, interpretation, experiment, growth, review, and integration.

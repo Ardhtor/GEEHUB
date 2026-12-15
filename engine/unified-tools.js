@@ -13,6 +13,7 @@
     {id:'inspect',name:'Inspect world',layer:'world + Tractus',needs:[],description:'Read world, project, actor and recent event state without changing it.'},
     {id:'research',name:'Research corpus',layer:'corpus scry',needs:['GEEHUB_CORPUS_SCRY'],description:'Run the repository corpus reader and refresh its relationship signals.'},
     {id:'visual',name:'Create visual',layer:'image worker + production',needs:['GEEHUB_IMAGE_WORKER'],description:'Turn the brief into an original image job using the established growth and continuity standards.'},
+    {id:'video',name:'Preview motion',layer:'procedural video + sound',needs:['GEEHUB_VIDEO_FORGE'],description:'Open the existing procedural video preview and its original sound layer.'},
     {id:'conversation',name:'Continue scene',layer:'live interlocutor + inscription',needs:['GEEHUB_LIVE_INTERLOCUTOR'],description:'Continue the current in-world exchange and preserve the resulting turn.'},
     {id:'advance',name:'Advance world',layer:'world autonomy + sensation',needs:['GEEHUB_WORLD_AUTONOMY'],description:'Advance one rule-governed world step and let the sensory layer respond.'},
     {id:'selfbuild',name:'Build strongest lack',layer:'self-builder + interaction bus',needs:['GEEHUB_SELF'],description:'Select the strongest open system need and send it through the existing build path.'},
@@ -69,10 +70,10 @@
           'Do not default to a top-down view or a low-angle hero shot.',
           brief
         ].join('\n');
-        const job=window.GEEHUB_IMAGE_WORKER.queueJob(title,prompt,'TEXT_TO_IMAGE',null,null,window.GEEHUB_IMAGE_WORKER.config.endpoint);
         void window.GEEHUB_IMAGE_WORKER.build({title,prompt});
-        return {status:'submitted',data:{job,worker:'GEEHUB_IMAGE_WORKER',note:'The worker owns generation, media persistence and Tractus return handling.'}};
+        return {status:'submitted',data:{worker:'GEEHUB_IMAGE_WORKER',title,prompt,note:'The worker creates the job and owns generation, media persistence and Tractus return handling.'}};
       }
+      case 'video': { window.GEEHUB_VIDEO_FORGE.preview(); return {status:'preview-started',data:{engine:'GEEHUB_VIDEO_FORGE',mode:'procedural preview',note:'Preview only; no video file is claimed or exported.'}}; }
       case 'conversation': return {status:'executed',data:await window.GEEHUB_LIVE_INTERLOCUTOR.next()};
       case 'advance': {
         const before=window.GEEHUB_WORLD_AUTONOMY.state?.()||null;

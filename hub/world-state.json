@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00282.json",
+  "activeRecording": "./recordings/scheduled-recording-00283.json",
   "activeEncounter": {
     "regionId": "cat-gardens",
     "regionName": "CAT GARDENS",
     "subject": {
-      "agent": "tyler",
-      "scale": 20.5,
+      "agent": "andrew",
+      "scale": 20.58,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / FOUNDERS DORMITORY → CAT GARDENS / TYLER",
+    "intent": "LONG PLAY / FOUNDERS DORMITORY → CAT GARDENS / ANDREW",
     "continuity": [
       "face",
       "identity",
@@ -21,7 +21,7 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 20.45× → 20.50×",
+      "scale 20.50× → 20.58×",
       "FOUNDERS DORMITORY → CAT GARDENS",
       "relation: THE DORM GARDEN PATH",
       "room clearance recalibrated",
@@ -37,18 +37,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-12-14T14:17:08.162Z",
+  "snapshot": "2026-12-15T11:37:02.564Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 282,
-    "agent": "tyler",
+    "cycle": 283,
+    "agent": "andrew",
     "previousRegionId": "founders-dormitory",
     "regionId": "cat-gardens",
     "relation": "THE DORM GARDEN PATH",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 20.45,
-    "scale": 20.5,
-    "recording": "scheduled-recording-00282",
-    "at": "2026-12-14T14:17:08.162Z"
+    "previousScale": 20.5,
+    "scale": 20.58,
+    "recording": "scheduled-recording-00283",
+    "at": "2026-12-15T11:37:02.564Z"
   }
 }

@@ -82,6 +82,10 @@ Escalation is not synonymous with “more.” Choose the next dimension that bes
 
 Rotate dimensions when repetition would flatten the experience. Keep the user's favored elements and vary the way they are embodied.
 
+## Chest-dominant growth pass
+
+When the user asks for bigger pecs or the established chest-forward “daddy pecs” direction, treat pectoral development as the primary delta rather than applying uniform whole-body inflation. Make a substantial, clearly visible increase from the current baseline in pectoral thickness, rounded volume, forward projection, lateral breadth, and lower-pec fullness. Keep the chest anatomically continuous across the sternum, clavicular region, ribcage, shoulders, and upper abdomen. The pecs must remain visibly dominant in a neutral front view and legible in three-quarter and side views; camera angle alone cannot create the effect. Preserve the subject's identity, chest hair when established, natural skin, relaxed posture, and non-sexual presentation. Rebalance the shoulders, back, arms, torso, and legs around the enlarged chest without shrinking stature or shortening limbs. Do not repeat one upward-looking composition: vary viewpoint and let clothing, stance, reach, and nearby objects register the new mass. Acceptance requires an unmistakable chest-specific change against the inherited baseline, not just stronger definition or broader deltoids.
+
 ## Visual continuity profile
 
 For the established GEEHUB “big-body / desire-daddy” direction: preserve the subject's recognizable face and identity; grow height and limb length alongside muscular mass; emphasize long legs, arms, deep torso, broad rounded shoulders, and substantial chest; keep the pose relaxed and human; use warm, confident paternal presence; let clothing follow the body naturally without making nipples a focal point; make ordinary environments feel increasingly small through grounded camera and scale choices. This is a reusable profile, not a rule to impose on unrelated subjects.

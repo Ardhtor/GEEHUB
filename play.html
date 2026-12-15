@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101116"><title>FORM — Character Playground</title>
+<style>
+:root{color-scheme:dark;--bg:#101116;--panel:#191b23;--panel2:#20232d;--line:#343844;--ink:#f1eee8;--muted:#9a9ba8;--acid:#d4f36a;--pink:#f1a0bc;--blue:#8fc8e8}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#333642 0,transparent 45%),var(--bg);color:var(--ink);font:14px/1.45 Inter,ui-sans-serif,system-ui,sans-serif}button,input{font:inherit}button{cursor:pointer;color:inherit}
+.app{min-height:100vh;display:grid;grid-template-rows:58px 1fr}
+header{display:flex;align-items:center;justify-content:space-between;padding:0 22px;border-bottom:1px solid var(--line);background:#101116d9;position:sticky;top:0;z-index:5;backdrop-filter:blur(14px)}
+.wordmark{font-size:12px;letter-spacing:.22em;font-weight:800}.wordmark span{color:var(--acid)}.header-right{display:flex;align-items:center;gap:14px;color:var(--muted);font-size:10px;letter-spacing:.12em}
+a{color:inherit;text-decoration:none}.exit{border:1px solid var(--line);border-radius:999px;padding:7px 12px}
+main{width:min(1440px,100%);margin:auto;padding:18px;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(320px,.8fr);gap:14px}
+.stage,.controls{border:1px solid var(--line);border-radius:18px;background:linear-gradient(155deg,#20222b,#15161d);min-width:0;overflow:hidden}
+.stage{display:grid;grid-template-rows:auto minmax(520px,1fr) auto}
+.stage-head{padding:18px 20px 12px;display:flex;justify-content:space-between;gap:15px;align-items:start}.eyebrow{font-size:9px;letter-spacing:.2em;color:var(--muted);font-weight:750}.stage-head h1{font-size:clamp(23px,3vw,38px);line-height:1;margin:7px 0 5px;letter-spacing:-.04em}.stage-head p{margin:0;color:var(--muted);font-size:12px}
+.rank{border:1px solid #515c37;background:#2c3420;color:var(--acid);border-radius:999px;padding:7px 10px;font-size:9px;letter-spacing:.13em;white-space:nowrap}
+.viewport{position:relative;overflow:hidden;min-height:520px;background:radial-gradient(ellipse at 50% 48%,#55505a 0,#272832 34%,#171820 70%,#121319 100%)}
+.viewport:before{content:"";position:absolute;inset:0;background:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:38px 38px;mask-image:linear-gradient(transparent,#000 16%,#000 82%,transparent)}
+.floor{position:absolute;left:8%;right:8%;bottom:8%;height:19%;border-top:1px solid #ffffff35;background:repeating-linear-gradient(90deg,#ffffff0b 0 1px,transparent 1px 42px);transform:perspective(280px) rotateX(65deg);transform-origin:top;opacity:.8}
+.figure-wrap{position:absolute;inset:15px 0 22px;display:flex;align-items:center;justify-content:center;filter:drop-shadow(0 28px 24px #0008)}
+.figure{height:min(490px,90%);width:auto;max-width:74%;overflow:visible;transition:transform .25s ease}
+.figure .skin{fill:url(#skin);stroke:#543d3c;stroke-width:1.2}.figure .shade{fill:#7d4e4b;opacity:.7}.figure .highlight{fill:#f4c1a1;opacity:.42}.figure .shorts{fill:#292d38;stroke:#687080;stroke-width:1.2}.figure .seam{fill:none;stroke:#8e95a1;stroke-width:1;opacity:.65}
+.figure .pec{fill:url(#pec);stroke:#734e4b;stroke-width:1.2;transform-box:fill-box;transform-origin:center}
+.figure .muscle-line{fill:none;stroke:#744c4b;stroke-width:1.4;opacity:.65}
+.figure .eye{fill:#33262b}.figure .hair{fill:#3a3031}
+.view-label{position:absolute;left:18px;bottom:16px;color:#d4d0c9;font-size:9px;letter-spacing:.16em}.view-label span{color:var(--acid)}
+.stat-float{position:absolute;right:18px;top:18px;display:grid;gap:7px;text-align:right}.stat-float b{font-size:23px;letter-spacing:-.05em}.stat-float small{color:var(--muted);font-size:8px;letter-spacing:.16em}
+.stage-foot{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}.metric{padding:12px 17px;border-right:1px solid var(--line)}.metric:last-child{border:0}.metric small{display:block;color:var(--muted);font-size:8px;letter-spacing:.15em}.metric strong{font-size:16px;font-weight:650}
+.controls{padding:17px;display:flex;flex-direction:column;gap:16px}.control-head{display:flex;justify-content:space-between;align-items:center}.control-head h2{margin:4px 0 0;font-size:18px;letter-spacing:-.02em}.control-head small{color:var(--muted);font-size:9px}
+.presets{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.preset{background:#20232d;border:1px solid var(--line);border-radius:9px;padding:9px 6px;text-align:center;font-size:9px;color:#c7c7d0}.preset.active{border-color:var(--acid);color:var(--acid);background:#293020}
+.sliders{display:grid;gap:13px}.slider-row{display:grid;gap:5px}.slider-label{display:flex;justify-content:space-between;align-items:center;font-size:11px}.slider-label span{color:var(--muted)}.slider-label output{font-variant-numeric:tabular-nums;color:var(--acid)}input[type=range]{width:100%;accent-color:var(--acid);cursor:ew-resize}
+.divider{height:1px;background:var(--line)}.actions{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:auto}.action{border:1px solid var(--line);border-radius:10px;background:#242731;padding:12px 10px;font-size:10px;letter-spacing:.1em}.action.primary{background:var(--acid);border-color:var(--acid);color:#1b2111;font-weight:850}.action.wide{grid-column:1/-1}
+.progress{display:grid;gap:6px}.progress-top{display:flex;justify-content:space-between;color:var(--muted);font-size:9px;letter-spacing:.12em}.progress-track{height:6px;border-radius:99px;background:#353844;overflow:hidden}.progress-fill{height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--acid));transition:width .25s}
+.toast{min-height:16px;color:var(--muted);font-size:10px}
+@media(max-width:900px){main{grid-template-columns:1fr}.stage{grid-template-rows:auto minmax(460px,1fr) auto}.controls{min-height:0}.sliders{grid-template-columns:1fr 1fr;column-gap:18px}}
+@media(max-width:560px){header{padding:0 13px}.header-right span{display:none}main{padding:9px;gap:9px}.stage{grid-template-rows:auto minmax(390px,1fr) auto}.viewport{min-height:390px}.figure{max-width:90%;height:88%}.stage-head{padding:14px}.stage-head p{max-width:240px}.controls{padding:13px}.sliders{grid-template-columns:1fr}.metric{padding:10px}.metric strong{font-size:14px}}
+</style>
+</head>
+<body><div class="app">
+<header><a class="wordmark" href="./index.html"><span>◉</span> FORM</a><div class="header-right"><span>CHARACTER PLAYGROUND / 001</span><a class="exit" href="./index.html">BACK TO WORLD ↗</a></div></header>
+<main>
+<section class="stage">
+ <div class="stage-head"><div><div class="eyebrow">YOUR BODY / YOUR BUILD</div><h1>Make a bigger impression.</h1><p>Shape the silhouette. Push the scale. Find the version that feels unmistakably yours.</p></div><div class="rank" id="rank">BASELINE</div></div>
+ <div class="viewport" id="viewport">
+  <div class="stat-float"><div><b id="overall">100</b><small>FORM INDEX</small></div><div><b id="heightRead">100%</b><small>HEIGHT</small></div></div>
+  <div class="floor"></div>
+  <div class="figure-wrap"><svg class="figure" id="figure" viewBox="0 0 360 560" role="img" aria-label="Customizable stylized adult male physique model">
+   <defs><linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0c2a4"/><stop offset=".45" stop-color="#c98973"/><stop offset="1" stop-color="#8f5b55"/></linearGradient><radialGradient id="pec" cx=".35" cy=".25" r=".9"><stop stop-color="#f0b79b"/><stop offset=".6" stop-color="#c78370"/><stop offset="1" stop-color="#8e5a53"/></radialGradient><linearGradient id="limb" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8f5b55"/><stop offset=".4" stop-color="#d79b82"/><stop offset="1" stop-color="#a66b60"/></linearGradient></defs>
+   <g id="bodyGroup">
+    <path class="skin" d="M150 112 Q180 98 210 112 L218 150 Q251 152 273 179 L292 252 Q296 270 279 276 L262 271 245 216 236 200 239 280 226 335 218 365 142 365 134 335 121 280 124 200 115 216 98 271 81 276 Q64 270 68 252 L87 179 Q109 152 142 150Z"/>
+    <path class="skin" d="M151 94 Q180 82 209 94 L211 130 Q180 145 149 130Z"/>
+    <path class="skin" d="M145 28 Q180 8 215 28 L221 68 Q216 101 180 106 Q144 101 139 68Z"/>
+    <path class="hair" d="M139 58 Q132 13 179 13 Q228 11 221 61 L213 44 Q181 31 146 48Z"/>
+    <path class="muscle-line" d="M151 66Q160 62 169 67 M191 67Q201 62 209 66"/>
+    <ellipse class="eye" cx="160" cy="68" rx="3.2" ry="2"/><ellipse class="eye" cx="200" cy="68" rx="3.2" ry="2"/>
+    <path class="skin" d="M166 78Q180 84 194 78L190 91Q180 98 170 91Z"/>
+    <path class="pec" id="pecL" d="M180 165 C151 143 116 153 111 181 C106 211 137 229 178 224Z"/>
+    <path class="pec" id="pecR" d="M180 165 C209 143 244 153 249 181 C254 211 223 229 182 224Z"/>
+    <path class="muscle-line" d="M180 166L180 232 M124 204Q149 220 178 222 M236 204Q211 220 182 222"/>
+    <path class="skin" d="M136 224Q180 236 224 224L222 316Q180 339 138 316Z"/>
+    <path class="muscle-line" d="M180 235L180 314 M151 248Q164 255 175 249 M185 249Q197 255 209 248 M151 275Q164 282 175 276 M185 276Q197 282 209 275"/>
+    <path class="shorts" d="M136 310Q180 328 224 310L229 367 195 375 180 350 165 375 131 367Z"/>
+    <path class="seam" d="M180 332L180 354"/>
+    <g id="armL"><path class="skin" d="M99 176Q77 186 78 220L66 278Q63 299 80 304Q98 303 103 281L121 222Q130 193 112 181Z"/><path class="skin" d="M67 282Q53 310 64 347Q69 360 82 355Q95 350 91 335L91 300Z"/><path class="skin" d="M61 344Q48 360 58 374L81 379Q94 370 84 355Z"/></g>
+    <g id="armR"><path class="skin" d="M261 176Q283 186 282 220L294 278Q297 299 280 304Q262 303 257 281L239 222Q230 193 248 181Z"/><path class="skin" d="M293 282Q307 310 296 347Q291 360 278 355Q265 350 269 335L269 300Z"/><path class="skin" d="M299 344Q312 360 302 374L279 379Q266 370 276 355Z"/></g>
+    <g id="legL"><path class="skin" d="M135 356Q158 360 178 358L174 452Q169 474 145 474Q127 467 126 443Z"/><path class="skin" d="M145 465Q167 470 173 455L170 518Q166 543 148 542Q130 541 133 519Z"/><path class="shorts" d="M133 353L179 361 175 405 134 399Z"/><path class="skin" d="M134 535Q151 540 169 531L181 551 132 551Z"/></g>
+    <g id="legR"><path class="skin" d="M182 358Q202 360 225 356L234 443Q233 467 215 474Q191 474 186 452Z"/><path class="skin" d="M187 455Q193 470 215 465L227 519Q230 541 212 542Q194 543 190 518Z"/><path class="shorts" d="M181 361L227 353 226 399 185 405Z"/><path class="skin" d="M191 531Q209 540 226 535L228 551 179 551Z"/></g>
+   </g>
+  </svg></div>
+  <div class="view-label"><span>●</span> LIVE FORM / FRONT VIEW</div>
+ </div>
+ <div class="stage-foot"><div class="metric"><small>CHEST</small><strong id="chestMetric">100%</strong></div><div class="metric"><small>FRAME</small><strong id="frameMetric">100%</strong></div><div class="metric"><small>LOWER BODY</small><strong id="legsMetric">100%</strong></div></div>
+</section>
+<aside class="controls">
+ <div class="control-head"><div><div class="eyebrow">BUILD EDITOR</div><h2>Your proportions</h2></div><small id="buildName">CUSTOM / 01</small></div>
+ <div class="presets"><button class="preset active" data-preset="balanced">BALANCED</button><button class="preset" data-preset="chest">CHEST HEAVY</button><button class="preset" data-preset="tower">TOWERING</button></div>
+ <div class="sliders">
+  <label class="slider-row"><span class="slider-label">Pectoral mass <output id="pecsOut">100%</output></span><input id="pecs" type="range" min="70" max="240" value="100"></label>
+  <label class="slider-row"><span class="slider-label">Shoulder width <output id="shouldersOut">100%</output></span><input id="shoulders" type="range" min="75" max="220" value="100"></label>
+  <label class="slider-row"><span class="slider-label">Arm volume <output id="armsOut">100%</output></span><input id="arms" type="range" min="70" max="220" value="100"></label>
+  <label class="slider-row"><span class="slider-label">Torso depth <output id="torsoOut">100%</output></span><input id="torso" type="range" min="75" max="210" value="100"></label>
+  <label class="slider-row"><span class="slider-label">Leg development <output id="legsOut">100%</output></span><input id="legs" type="range" min="70" max="230" value="100"></label>
+  <label class="slider-row"><span class="slider-label">Height <output id="heightOut">100%</output></span><input id="height" type="range" min="90" max="145" value="100"></label>
+ </div>
+ <div class="divider"></div>
+ <div class="progress"><div class="progress-top"><span>NEXT FORM TIER</span><span id="tierText">0 / 4</span></div><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div></div>
+ <div class="actions"><button class="action" id="reset">RESET FORM</button><button class="action" id="random">SURPRISE ME</button><button class="action primary wide" id="export">SAVE THIS FORM ↗</button></div>
+ <div class="toast" id="toast" aria-live="polite">Move a control. The model responds immediately.</div>
+</aside>
+</main>
+</div>
+<script>
+(()=>{
+ const ids=['pecs','shoulders','arms','torso','legs','height'],$=id=>document.getElementById(id),base=Object.fromEntries(ids.map(id=>[id,100]));
+ const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),values=()=>Object.fromEntries(ids.map(id=>[id,Number($(id).value)]));
+ const set=(v)=>ids.forEach(id=>$(id).value=clamp(v[id]??100,Number($(id).min),Number($(id).max)));
+ const pct=v=>Math.round(v)+'%';
+ function draw(){
+  const v=values(),chest=v.pecs/100,shoulders=v.shoulders/100,arms=v.arms/100,torso=v.torso/100,legs=v.legs/100,height=v.height/100;
+  $('pecL').setAttribute('transform',`translate(${180*(1-chest)*.5} 0) scale(${chest} 1)`);
+  $('pecR').setAttribute('transform',`translate(${-180*(1-chest)*.5} 0) scale(${chest} 1)`);
+  $('bodyGroup').setAttribute('transform',`translate(180 280) scale(${height*(.92+torso*.08)} ${height}) translate(-180 -280)`);
+  $('bodyGroup').style.transformOrigin='180px 280px';
+  $('bodyGroup').style.transform=`scaleX(${shoulders*.5+torso*.5})`;
+  ['armL','armR'].forEach(id=>$(id).style.transformOrigin=id==='armL'?'112px 220px':'248px 220px');
+  $('armL').style.transform=`translateX(${(arms-1)*-24}px) scale(${arms} 1)`;
+  $('armR').style.transform=`translateX(${(arms-1)*24}px) scale(${arms} 1)`;
+  $('legL').style.transformOrigin='155px 365px';$('legR').style.transformOrigin='205px 365px';
+  $('legL').style.transform=`scale(${legs} 1)`;$('legR').style.transform=`scale(${legs} 1)`;
+  ids.forEach(id=>$(id+'Out').textContent=pct(v[id]));
+  $('chestMetric').textContent=pct(v.pecs);$('frameMetric').textContent=pct(Math.round((v.shoulders+v.arms)/2));$('legsMetric').textContent=pct(v.legs);$('heightRead').textContent=pct(v.height);
+  const index=Math.round((v.pecs+v.shoulders+v.arms+v.torso+v.legs+v.height)/6),tier=index<115?'BASELINE':index<140?'BUILT':index<165?'HEAVYWEIGHT':index<190?'COLOSSAL':'MYTHIC';
+  $('overall').textContent=index;$('rank').textContent=tier;$('progressFill').style.width=clamp((index-100)/120*100,0,100)+'%';$('tierText').textContent=index+' / 220';
+  $('toast').textContent=index>=180?'You have entered mythic scale. Keep the whole silhouette coherent.':'Every proportion changes the read of the whole body.';
+ }
+ ids.forEach(id=>$(id).addEventListener('input',()=>{document.querySelectorAll('.preset').forEach(b=>b.classList.remove('active'));draw();}));
+ const presets={balanced:{pecs:100,shoulders:100,arms:100,torso:100,legs:100,height:100},chest:{pecs:190,shoulders:165,arms:145,torso:150,legs:120,height:105},tower:{pecs:155,shoulders:190,arms:170,torso:160,legs:180,height:135}};
+ document.querySelectorAll('.preset').forEach(b=>b.addEventListener('click',()=>{set(presets[b.dataset.preset]);document.querySelectorAll('.preset').forEach(x=>x.classList.toggle('active',x===b));draw();}));
+ $('reset').addEventListener('click',()=>{set(base);draw();document.querySelectorAll('.preset').forEach(b=>b.classList.toggle('active',b.dataset.preset==='balanced'));});
+ $('random').addEventListener('click',()=>{set({pecs:115+Math.random()*95,shoulders:110+Math.random()*75,arms:105+Math.random()*75,torso:100+Math.random()*65,legs:105+Math.random()*80,height:98+Math.random()*35});document.querySelectorAll('.preset').forEach(b=>b.classList.remove('active'));draw();$('toast').textContent='A new build, generated from the full proportion range.';});
+ $('export').addEventListener('click',()=>{
+  const svg=$('figure').cloneNode(true);svg.setAttribute('xmlns','http://www.w3.org/2000/svg');svg.setAttribute('width','720');svg.setAttribute('height','1120');
+  const source=new XMLSerializer().serializeToString(svg),blob=new Blob([source],{type:'image/svg+xml'}),url=URL.createObjectURL(blob),a=document.createElement('a'),name='form-'+Date.now()+'.svg';
+  a.href=url;a.download=name;a.click();URL.revokeObjectURL(url);$('toast').textContent='FORM EXPORTED / '+name;
+ });
+ draw();
+})();
+</script>
+</body></html>

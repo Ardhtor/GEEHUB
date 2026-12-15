@@ -1,0 +1,360 @@
+{
+  "schema": "geehub.physique-model-lineup/1",
+  "project_id": "daddy-pecs-models-01",
+  "title": "Original Physique Models — First Lineup",
+  "status": "design-baseline",
+  "created": "2026-12-15",
+  "purpose": "An original fictional adult-male physique-model cohort for visual production, growth studies, and the GEEHUB Pectoral Circuit. These are new characters, not likenesses or composites of real athletes.",
+  "production_rules": {
+    "identity": "Every model has a distinct face, silhouette, bearing, movement signature, and social temperament. Preserve identity across poses, camera views, clothing, and growth states.",
+    "anatomy": "Build regional anatomy and connected forms. Do not use uniform whole-body scaling as a substitute for muscular development. Pectoral mass, shape, projection, upper fullness, and lower sweep are separate design dimensions.",
+    "chest_language": "Describe the chest in three dimensions: clavicular shelf, sternocostal body, medial thickness, lower contour, lateral tie-in, forward projection, and transition into deltoids and ribcage. Avoid treating chest size as one scalar.",
+    "views": [
+      "front relaxed",
+      "front double-biceps",
+      "side chest",
+      "three-quarter chest",
+      "profile",
+      "back relaxed",
+      "back double-biceps",
+      "walking full-body"
+    ],
+    "camera": "Use matched orthographic or long-lens reference views at consistent eye height. Avoid repeating a low upward angle; camera variation must reveal different structural facts rather than manufacture size.",
+    "wardrobe": "Use simple fitted training clothes with believable construction. Keep fabric identity and fit separate from body geometry.",
+    "provenance": "Every generated asset records model_id, revision, prompt_version, tool, seed when available, date, and parent_asset_ids.",
+    "status_boundary": "This file defines character models and production targets. It does not claim that images, meshes, rigs, animations, or renders have already been produced or reviewed."
+  },
+  "competition": {
+    "event": "GEEHUB Pectoral Circuit",
+    "rating_scale": "0–10 fictional design ratings; not anatomical measurements or real-world performance predictions.",
+    "weights": {
+      "mass": 18,
+      "shape": 18,
+      "projection": 14,
+      "upper_fullness": 12,
+      "lower_sweep": 10,
+      "symmetry": 10,
+      "conditioning": 10,
+      "presentation": 8
+    },
+    "divisions": [
+      "open",
+      "classic",
+      "newcomer"
+    ],
+    "judging": "Weighted total determines overall placement within each division; specialist titles are awarded independently for each criterion."
+  },
+  "members": [
+    {
+      "id": "dpm-001",
+      "name": "Matteo Vescari",
+      "age_years": 29,
+      "height_cm": 183,
+      "division": "open",
+      "identity": "Italian-American architectural lighting designer; composed, dryly funny, quietly competitive.",
+      "face": "Long, handsome oval face; strong straight nose; dark hazel eyes; thick dark-brown hair worn loosely back; close even stubble; one faint crease at the left cheek when he smiles.",
+      "silhouette": "A broad, dense upper body carried on a controlled waist and substantial legs. Chest leads the silhouette without swallowing the shoulders or arms.",
+      "chest_architecture": "Deep, rounded sternocostal mass with pronounced forward projection; full inner chest and a heavy lower contour. Upper chest rises into a thick clavicular shelf, while the outer pecs blend cleanly into broad deltoids. The defining impression is depth and weight, not simply width.",
+      "supporting_build": "Wide clavicles, thick triceps, rounded deltoids, dense lats, full quadriceps and grounded calves; moderate waist with a strong ribcage.",
+      "movement": "Unhurried turns; shoulders settle back naturally; when he presents his chest he does it with a small shift of the ribcage rather than an exaggerated arch.",
+      "personality": "Observant, self-possessed, generous with praise when it is earned; enjoys a close contest and dislikes theatrical boasting.",
+      "presentation": "Black fitted training tee, charcoal shorts, clean white trainers; understated silver watch.",
+      "signature_poses": [
+        "front relaxed with chest at rest",
+        "three-quarter chest with natural ribcage lift",
+        "side chest showing depth and lower contour",
+        "walking turn toward camera"
+      ],
+      "growth_path": [
+        "baseline: deep rounded chest and balanced heavyweight structure",
+        "pass 02: added sternocostal thickness and medial fullness",
+        "pass 03: upper shelf catches up while shoulder and arm transitions remain clean",
+        "pass 04: full-body density pass through back, legs, and trunk"
+      ],
+      "profile": {
+        "mass": 9.4,
+        "shape": 9,
+        "projection": 9.7,
+        "upper_fullness": 8.7,
+        "lower_sweep": 9.2,
+        "symmetry": 8.8,
+        "conditioning": 8.2,
+        "presentation": 9.1
+      },
+      "skills": {
+        "mass": 76,
+        "shape": 72,
+        "projection": 84,
+        "upper_fullness": 69,
+        "lower_sweep": 73,
+        "symmetry": 71,
+        "conditioning": 65,
+        "presentation": 78
+      },
+      "anchors": [
+        "deep forward chest projection",
+        "heavy rounded lower contour",
+        "dark hazel eyes and loose swept-back hair",
+        "composed, measured bearing"
+      ],
+      "open_fields": [
+        "voice sample",
+        "exact garment variants",
+        "later growth-state timing"
+      ]
+    },
+    {
+      "id": "dpm-002",
+      "name": "Luca Moretti",
+      "age_years": 27,
+      "height_cm": 178,
+      "division": "classic",
+      "identity": "Italian-born strength coach and former collegiate swimmer; sociable, precise, and mischievous.",
+      "face": "Compact square-oval face; warm brown eyes; dark wavy hair cropped at the sides; expressive eyebrows; clean-shaven.",
+      "silhouette": "A wide, athletic shoulder line tapering to a compact waist; chest reads broad and lifted, with a clean classic outline.",
+      "chest_architecture": "Wide clavicular shelf with conspicuous upper fullness and a high, rounded chest line. The sternocostal region is thick but not bottom-heavy; lateral fullness broadens the front view. His signature is width and upper-chest presence rather than Matteo's deep hanging mass.",
+      "supporting_build": "Round deltoids, full biceps, athletic lats, tight waist, sweeping quads and strong calves; slightly shorter torso proportions.",
+      "movement": "Quick, fluid posture changes; shoulders stay mobile; turns easily from front to profile and often grins before a pose is finished.",
+      "personality": "Warmly competitive, teasing, technically exact; remembers small details about other people.",
+      "presentation": "Deep navy sleeveless training top, fitted black shorts, simple running shoes.",
+      "signature_poses": [
+        "front relaxed emphasizing clavicle width",
+        "front double-biceps with lifted upper chest",
+        "three-quarter pose with broad shoulder line",
+        "easy walking pose with relaxed arms"
+      ],
+      "growth_path": [
+        "baseline: broad upper shelf and athletic classic proportions",
+        "pass 02: upper-pec fullness and deltoid roundness",
+        "pass 03: thicker arms and upper-back density without losing waist contrast",
+        "pass 04: leg sweep and calf detail"
+      ],
+      "profile": {
+        "mass": 8.2,
+        "shape": 9.5,
+        "projection": 8.2,
+        "upper_fullness": 9.8,
+        "lower_sweep": 7.7,
+        "symmetry": 9.5,
+        "conditioning": 9,
+        "presentation": 9.3
+      },
+      "skills": {
+        "mass": 66,
+        "shape": 86,
+        "projection": 67,
+        "upper_fullness": 91,
+        "lower_sweep": 61,
+        "symmetry": 88,
+        "conditioning": 82,
+        "presentation": 89
+      },
+      "anchors": [
+        "high full clavicular shelf",
+        "wide shoulder-to-waist contrast",
+        "wavy cropped hair and expressive eyebrows",
+        "quick relaxed movement"
+      ],
+      "open_fields": [
+        "voice sample",
+        "regional accent detail",
+        "later growth-state timing"
+      ]
+    },
+    {
+      "id": "dpm-003",
+      "name": "Andre Baptiste",
+      "age_years": 34,
+      "height_cm": 190,
+      "division": "open",
+      "identity": "Caribbean-American building contractor; calm, funny, dependable, and difficult to hurry.",
+      "face": "Broad rectangular face; deep-set dark eyes; close-cropped curls; neat beard; strong jaw and a small scar at the chin.",
+      "silhouette": "Tall, broad-framed heavyweight with a thick trunk, massive arms, and substantial legs. The body feels structurally heavy rather than sharply tapered.",
+      "chest_architecture": "Very broad sternocostal span with a powerful lower sweep and thick outer pecs. The chest spreads laterally across a deep ribcage, with a blunt, weighty profile and less emphasis on a high upper shelf. The lower contour is his defining feature.",
+      "supporting_build": "Thick traps, broad back, heavy triceps, large forearms, dense glutes and thighs; naturally broad waist proportionate to frame.",
+      "movement": "Grounded steps and deliberate weight shifts; hands remain relaxed; he turns his whole torso rather than flicking his shoulders.",
+      "personality": "Patient, protective without fuss, quietly amused; prefers useful work to being the centre of attention.",
+      "presentation": "Heather-grey fitted sleeveless shirt, dark work shorts, sturdy trainers; tape measure clipped at the waist.",
+      "signature_poses": [
+        "front relaxed showing chest span",
+        "side chest emphasizing lower sweep",
+        "three-quarter heavyweight stance",
+        "hands-on-hips full-body stance"
+      ],
+      "growth_path": [
+        "baseline: broad lower-heavy chest and tall structural frame",
+        "pass 02: greater outer-pec thickness and lower sweep",
+        "pass 03: back width and arm density to balance the chest",
+        "pass 04: leg mass and stance stability"
+      ],
+      "profile": {
+        "mass": 9.8,
+        "shape": 8.3,
+        "projection": 9,
+        "upper_fullness": 7.8,
+        "lower_sweep": 9.9,
+        "symmetry": 8.1,
+        "conditioning": 7.8,
+        "presentation": 8.2
+      },
+      "skills": {
+        "mass": 89,
+        "shape": 64,
+        "projection": 75,
+        "upper_fullness": 58,
+        "lower_sweep": 92,
+        "symmetry": 63,
+        "conditioning": 61,
+        "presentation": 67
+      },
+      "anchors": [
+        "very broad lower chest sweep",
+        "tall frame and deep ribcage",
+        "close-cropped curls and neat beard",
+        "grounded movement and relaxed hands"
+      ],
+      "open_fields": [
+        "voice sample",
+        "exact workwear details",
+        "later growth-state timing"
+      ]
+    },
+    {
+      "id": "dpm-004",
+      "name": "Gabriel Knox",
+      "age_years": 31,
+      "height_cm": 176,
+      "division": "open",
+      "identity": "American commercial photographer; confident, curious, image-conscious without being vain.",
+      "face": "Angular face; grey-green eyes; short sandy-brown hair; straight nose; light beard shadow; pronounced cheekbones.",
+      "silhouette": "Compact, extremely dense torso with thick arms and a short visual distance between shoulders and waist. He looks powerful without relying on height.",
+      "chest_architecture": "Compact, slab-thick pectorals with exceptional front-to-back projection and a tight medial line. The chest looks carved from a dense block, with a shorter vertical profile and a strong side-chest presentation. Upper and lower fullness are deliberately balanced.",
+      "supporting_build": "Dense deltoids and triceps, thick upper back, powerful forearms, compact waist, muscular thighs; shorter limb proportions than the taller models.",
+      "movement": "Direct, economical gestures; sharp quarter-turns; holds poses steadily and notices camera placement immediately.",
+      "personality": "Candid, witty, exacting about visual quality; enjoys being photographed but will call out a bad angle.",
+      "presentation": "Black compression-style training shirt, dark tapered joggers, minimal trainers.",
+      "signature_poses": [
+        "side chest with maximum depth",
+        "front relaxed compact density",
+        "three-quarter shoulder-and-chest turn",
+        "neutral full-body with feet visible"
+      ],
+      "growth_path": [
+        "baseline: compact dense torso and high chest projection",
+        "pass 02: medial thickness and balanced upper/lower fullness",
+        "pass 03: shoulder and arm density while preserving compact proportions",
+        "pass 04: leg thickness and improved full-body balance"
+      ],
+      "profile": {
+        "mass": 9.1,
+        "shape": 9.2,
+        "projection": 9.9,
+        "upper_fullness": 8.9,
+        "lower_sweep": 8.8,
+        "symmetry": 9,
+        "conditioning": 8.9,
+        "presentation": 9.6
+      },
+      "skills": {
+        "mass": 74,
+        "shape": 82,
+        "projection": 93,
+        "upper_fullness": 75,
+        "lower_sweep": 73,
+        "symmetry": 80,
+        "conditioning": 79,
+        "presentation": 91
+      },
+      "anchors": [
+        "compact slab-like chest thickness",
+        "strong side profile projection",
+        "grey-green eyes and angular face",
+        "camera-aware, direct movement"
+      ],
+      "open_fields": [
+        "voice sample",
+        "lighting preference",
+        "later growth-state timing"
+      ]
+    },
+    {
+      "id": "dpm-005",
+      "name": "Grant Holloway",
+      "age_years": 37,
+      "height_cm": 196,
+      "division": "open",
+      "identity": "American agricultural engineer and former rugby forward; reserved, dry-humoured, and deeply competitive once challenged.",
+      "face": "Long broad face; pale blue eyes; short reddish-brown hair; close beard; heavy brow and a slightly crooked nose.",
+      "silhouette": "Very tall long-frame bodybuilder with broad clavicles, long arms, a deep chest, and exceptionally developed legs. Scale comes from length and mass together.",
+      "chest_architecture": "Long, expansive pectoral structure with a broad upper shelf and a long sternocostal body. Projection is substantial but distributed over a taller chest; the outer chest merges into a wide back and shoulder girdle. His signature is enormous chest real estate on a tall frame rather than compact thickness.",
+      "supporting_build": "Long heavy arms, wide lats, thick traps, broad pelvis, enormous quadriceps and hamstrings, full calves; larger overall frame than the others.",
+      "movement": "Long stride, slow turns, shoulders and hips moving together; takes up space without performing for it.",
+      "personality": "Reserved, thoughtful, dryly funny; does not seek attention but appreciates honest recognition.",
+      "presentation": "Forest-green fitted training shirt, black shorts, dark trainers; old rugby club jacket for off-duty scenes.",
+      "signature_poses": [
+        "full-body front relaxed showing long frame",
+        "three-quarter chest with broad clavicle line",
+        "side pose showing chest length and depth",
+        "back relaxed showing frame width"
+      ],
+      "growth_path": [
+        "baseline: long-frame chest and substantial leg mass",
+        "pass 02: upper chest and shoulder girdle density",
+        "pass 03: back thickness and arm mass to match torso scale",
+        "pass 04: complete leg development and improved posing control"
+      ],
+      "profile": {
+        "mass": 9.6,
+        "shape": 8.8,
+        "projection": 8.9,
+        "upper_fullness": 9.2,
+        "lower_sweep": 8.7,
+        "symmetry": 8.6,
+        "conditioning": 7.9,
+        "presentation": 8.5
+      },
+      "skills": {
+        "mass": 87,
+        "shape": 70,
+        "projection": 72,
+        "upper_fullness": 78,
+        "lower_sweep": 69,
+        "symmetry": 68,
+        "conditioning": 59,
+        "presentation": 64
+      },
+      "anchors": [
+        "very tall long-frame proportions",
+        "broad upper shelf across a deep chest",
+        "red-brown hair and close beard",
+        "long grounded stride"
+      ],
+      "open_fields": [
+        "voice sample",
+        "rugby history details",
+        "later growth-state timing"
+      ]
+    }
+  ],
+  "next_production_pass": {
+    "priority": "Generate the first matched five-model reference sheet set, one model per sheet.",
+    "sequence": [
+      "lock face and neutral full-body baseline",
+      "produce front, side, and back turnarounds",
+      "produce chest-specific pose set with varied camera height and angle",
+      "review silhouette distinction across all five",
+      "create versioned growth-state pairs for each model"
+    ],
+    "acceptance": [
+      "all five faces remain distinct across views",
+      "each chest architecture is recognizable from front and profile",
+      "no repeated low-angle composition substitutes for anatomical difference",
+      "full-body frames include feet and preserve leg proportions",
+      "all renders retain model_id, revision, prompt version, and parent asset provenance"
+    ],
+    "render_status": "not-generated",
+    "mesh_status": "not-generated",
+    "rig_status": "not-generated",
+    "review_status": "not-started"
+  }
+}

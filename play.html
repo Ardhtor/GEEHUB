@@ -98,11 +98,9 @@ main{width:min(1440px,100%);margin:auto;padding:18px;display:grid;grid-template-
  const pct=v=>Math.round(v)+'%';
  function draw(){
   const v=values(),chest=v.pecs/100,shoulders=v.shoulders/100,arms=v.arms/100,torso=v.torso/100,legs=v.legs/100,height=v.height/100;
-  $('pecL').setAttribute('transform',`translate(${180*(1-chest)*.5} 0) scale(${chest} 1)`);
-  $('pecR').setAttribute('transform',`translate(${-180*(1-chest)*.5} 0) scale(${chest} 1)`);
-  $('bodyGroup').setAttribute('transform',`translate(180 280) scale(${height*(.92+torso*.08)} ${height}) translate(-180 -280)`);
-  $('bodyGroup').style.transformOrigin='180px 280px';
-  $('bodyGroup').style.transform=`scaleX(${shoulders*.5+torso*.5})`;
+  $('pecL').style.transform=`scaleX(${chest})`;
+  $('pecR').style.transform=`scaleX(${chest})`;
+  $('bodyGroup').setAttribute('transform',`translate(180 280) scale(${shoulders*.5+torso*.5} ${height*(.92+torso*.08)}) translate(-180 -280)`);
   ['armL','armR'].forEach(id=>$(id).style.transformOrigin=id==='armL'?'112px 220px':'248px 220px');
   $('armL').style.transform=`translateX(${(arms-1)*-24}px) scale(${arms} 1)`;
   $('armR').style.transform=`translateX(${(arms-1)*24}px) scale(${arms} 1)`;

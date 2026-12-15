@@ -26,10 +26,11 @@
   "growth": {
     "mode": "continuous_progressive_escalation",
     "priority_order": [
+      "exceptional pectoral volume, thickness, forward projection, and broad rounded muscle bellies",
       "height and total stature",
       "limb length and usable reach",
-      "rounded shoulder width and depth",
-      "deep, wide, full pectorals",
+      "rounded shoulder width and depth, balanced around the enlarged chest",
+      "upper-back depth and width",
       "upper-arm and forearm volume",
       "torso thickness and coherent abdominal mass",
       "thigh, hamstring, and calf volume",
@@ -39,7 +40,56 @@
     "avoid_compact_or_squat_result": true,
     "avoid_isolated_inflated_muscle_balloons": true,
     "silhouette_goal": "towering, monumental, broad and deep through the upper body, with long limbs and massive legs; physically coherent even at impossible fantasy scale",
-    "growth_delta": "Make a clearly visible increase from the latest accepted state. Do not choose a tiny or merely cosmetic change unless the user specifically requests subtlety."
+    "growth_delta": "Make a clearly visible increase from the latest accepted state. Do not choose a tiny or merely cosmetic change unless the user specifically requests subtlety.",
+    "pectoral_focus": {
+      "trigger_phrases": [
+        "bigger pecs",
+        "bigger chest",
+        "chest growth",
+        "daddy pecs"
+      ],
+      "priority": "primary_focal_delta",
+      "magnitude": "decisive_and_unmistakable_from_latest_accepted_baseline",
+      "dimensions": [
+        "overall_volume",
+        "front_to_back_depth",
+        "forward_projection",
+        "lateral_footprint",
+        "rounded_muscle_bellies",
+        "lower_pec_fullness",
+        "outer_pec_fullness"
+      ],
+      "view_validation": [
+        "neutral_front",
+        "three_quarter",
+        "side"
+      ],
+      "continuity": [
+        "natural_sternal_and_clavicular_transitions",
+        "connected_deltoid_and_ribcage_anatomy",
+        "preserve_established_chest_hair",
+        "natural_skin_and_tissue"
+      ],
+      "rebalance": [
+        "shoulders",
+        "upper_back",
+        "arms",
+        "torso",
+        "complete_legs"
+      ],
+      "presentation": [
+        "nonsexual",
+        "no_nipple_focalization",
+        "vary_camera_angle",
+        "show_scale_through_clothing_and_environment"
+      ],
+      "do_not": [
+        "uniformly_inflate_every_body_part_first",
+        "fake_chest_size_with_camera_angle_only",
+        "shrink_stature_or_limb_length",
+        "create_disconnected_muscle_balloons"
+      ]
+    }
   },
   "visual_style": {
     "default": "lifelike fantasy-strongman with clean, confident visual readability",
@@ -62,6 +112,8 @@
   ],
   "acceptance_test": [
     "Luke remains recognizable.",
+    "The pectorals show a decisive increase in volume, depth, projection, and rounded fullness against the inherited baseline.",
+    "The chest remains dominant in front, three-quarter, and side views without relying on a repeated low-angle composition.",
     "The growth is visibly greater than the latest accepted baseline.",
     "Height and limb length grow alongside muscular mass.",
     "Shoulders, chest, arms, torso, thighs, and calves read as one coherent body.",

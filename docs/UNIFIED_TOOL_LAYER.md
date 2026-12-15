@@ -11,6 +11,7 @@ The home page is a composition root, not a monolithic application. Its script st
 | Inspect world | repository JSON + Tractus activity API | Read-only world/project/actor/event snapshot |
 | Research corpus | `GEEHUB_CORPUS_SCRY.process` | Refresh repository corpus signals |
 | Create visual | `GEEHUB_IMAGE_WORKER` + production return path | Submit an original image job; worker owns generation and persistence |
+| Preview motion | `GEEHUB_VIDEO_FORGE.preview` | Start the existing procedural motion preview; does not claim a rendered export |
 | Continue scene | `GEEHUB_LIVE_INTERLOCUTOR.next` | Continue the active conversation |
 | Advance world | `GEEHUB_WORLD_AUTONOMY.tick` + `GEEHUB_SENSATION.run` | One explicit world step and sensory response |
 | Build strongest lack | `GEEHUB_SELF.run` | Execute the current highest-priority open need |

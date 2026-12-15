@@ -135,3 +135,12 @@ The active visual preference contract is [Preferred Form Registry](docs/PREFERRE
 The registry describes an adult male bodybuilding aesthetic, not a universal population filter. Named athletes are reference points for distinct qualities, not templates to copy or identities to impersonate. Preserve the distinction between source observation, user-authored preference, interpretation, fictional canon, and generated experiment.
 
 The growth loop should now evaluate two outcomes separately: **form** (the body's visible development and structural coherence) and **presence** (the man's bearing, expression, movement, confidence, and effect on the scene). A result that improves one while flattening the other is not automatically an improvement.
+
+
+## Mythic growth and architectural breach
+
+For designated mythic growth subjects, stature expands with muscular development instead of remaining fixed. Treat height, leg length, torso length, arm reach, hands, feet, and head height as linked dimensions of the same transformation. The subject retains the established extreme shoulder span, chest volume, and complete muscular development while becoming taller and more spatially consequential. Do not create height by thinning the body or stretching proportions unnaturally.
+
+Use architecture as a measurable witness to growth. A ceiling is a real spatial boundary: first the subject approaches it, then his head meets it, then continued growth carries his head and upper body through it. Depict a coherent breach with the ceiling plane, broken plaster or panels, exposed framing where visible, displaced debris, dust, and light from the level above. Keep enough of the room in frame to establish the relationship between floor, walls, doors/windows, ceiling, and the subject. The body must continue visibly through the opening; cropping, camera distortion, or an absent ceiling does not count.
+
+Escalate the environment in stages: room-scale, ceiling contact, ceiling breach, upper-floor intrusion, roofline emergence, then a larger exterior scale if the story calls for it. Every stage inherits the previous body state and increases both stature and muscular mass. Keep the man's face, identity, expression, and agency legible. The spectacle is the impossible scale and the architecture's response, not bodily harm. Apply this only to explicitly mythic or giant-growth subjects, not to every man in the visual field.

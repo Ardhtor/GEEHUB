@@ -1,0 +1,21 @@
+.unified-tools{margin:28px 0;padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
+.unified-tools-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;margin-bottom:18px}
+.unified-tools-head h2{margin:5px 0;font-size:22px;letter-spacing:-.025em}
+.unified-tools-head p{margin:0;color:var(--muted);max-width:680px}
+#unifiedToolStatus{font-size:10px;letter-spacing:.12em;color:var(--dim);white-space:nowrap}
+.unified-tool-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:9px}
+.unified-tool{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-height:116px;padding:13px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);text-align:left;cursor:pointer}
+.unified-tool.selected{border-color:var(--muted);background:rgba(150,165,180,.08)}
+.unified-tool:disabled{opacity:.42;cursor:not-allowed}
+.unified-tool span,.unified-tool small{color:var(--dim);font-size:10px}
+.unified-tool strong{font-size:13px}
+.unified-tool small{line-height:1.45}
+.unified-tool-input{display:grid;gap:8px;margin-top:16px}
+.unified-tool-input label{font-size:10px;letter-spacing:.13em;color:var(--dim)}
+.unified-tool-input textarea,.unified-tool-input input{width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);padding:11px;font:inherit}
+.unified-tool-actions{display:flex;gap:8px}
+.unified-tool-actions input{flex:1;min-width:0}
+.unified-tool-actions button{border:1px solid var(--line);border-radius:8px;background:var(--text);color:var(--bg);padding:10px 14px;cursor:pointer}
+.unified-tool-actions button:disabled{opacity:.45;cursor:not-allowed}
+#unifiedToolResult{max-height:300px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;margin:14px 0 0;padding:13px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--muted);font:11px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace}
+@media(max-width:640px){.unified-tools-head{display:block}.unified-tool-actions{flex-direction:column}}

@@ -26,10 +26,10 @@
   "growth": {
     "mode": "continuous_progressive_escalation",
     "priority_order": [
+      "exceptional shoulder span, oversized rounded lateral deltoids, and substantial rear-delt and upper-back width",
       "exceptional pectoral volume, thickness, forward projection, and broad rounded muscle bellies",
       "height and total stature",
       "limb length and usable reach",
-      "rounded shoulder width and depth, balanced around the enlarged chest",
       "upper-back depth and width",
       "upper-arm and forearm volume",
       "torso thickness and coherent abdominal mass",
@@ -89,6 +89,52 @@
         "shrink_stature_or_limb_length",
         "create_disconnected_muscle_balloons"
       ]
+    },
+    "shoulder_width": {
+      "trigger_phrases": [
+        "wider shoulders",
+        "exaggerate the shoulders",
+        "broader shoulder span"
+      ],
+      "priority": "standing_global_visual_default",
+      "magnitude": "extreme_and_unmistakable",
+      "dimensions": [
+        "clavicular_frame_width",
+        "lateral_deltoid_volume_and_roundness",
+        "rear_deltoid_depth",
+        "upper_back_width",
+        "shoulder_to_waist_silhouette"
+      ],
+      "view_validation": [
+        "neutral_level_front",
+        "three_quarter",
+        "side"
+      ],
+      "continuity": [
+        "integrated_neck_and_trapezius",
+        "connected_deltoid_pectoral_transitions",
+        "coherent_elbow_and_arm_alignment",
+        "preserve_limb_length_and_stature"
+      ],
+      "rebalance": [
+        "pectorals",
+        "upper_back",
+        "arms",
+        "torso",
+        "complete_legs"
+      ],
+      "presentation": [
+        "vary_camera_angle",
+        "no_top_down_default",
+        "no_camera_only_width_effect"
+      ],
+      "do_not": [
+        "hide_or_flatten_pectorals",
+        "use_detached_deltoid_spheres",
+        "compress_limb_length",
+        "create_artificially_narrow_waist",
+        "rely_on_lens_distortion_or_camera_angle"
+      ]
     }
   },
   "visual_style": {
@@ -96,7 +142,7 @@
     "body": "rounded continuous muscle forms, connected anatomy, natural tissue transitions, realistic skin or explicitly requested reference material",
     "expression": "warm, relaxed, self-assured, and recognizably Luke",
     "pose": "comfortable and grounded; communicate mass through balance, reach, contact, and spatial relationships",
-    "camera": "low-angle or near-field perspective when it strengthens the scale",
+    "camera": "Use varied, natural viewpoints; default to a level, full-body or three-quarter view that shows the actual shoulder span. Never require a top-down or downward-looking composition; use low angles only when they serve a specific scene.",
     "environment": "show believable scale cues and reactions to Luke's size",
     "clothing": "preserve established clothing when appropriate; make fabric drape, stretch, wrinkle, and compress around the enlarged body",
     "lighting": "coherent broad light and gradual shadow falloff"
@@ -112,6 +158,8 @@
   ],
   "acceptance_test": [
     "Luke remains recognizable.",
+    "The shoulder span is dramatically broad and anatomically integrated, with rounded lateral deltoids and upper-back width visible in a neutral level front view.",
+    "The shoulder exaggeration remains convincing in three-quarter and side views without camera distortion.",
     "The pectorals show a decisive increase in volume, depth, projection, and rounded fullness against the inherited baseline.",
     "The chest remains dominant in front, three-quarter, and side views without relying on a repeated low-angle composition.",
     "The growth is visibly greater than the latest accepted baseline.",

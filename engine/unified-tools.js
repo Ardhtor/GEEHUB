@@ -40,7 +40,16 @@
       actors:before.data.currentWorld?.actors||{},
       recentEvents:before.events.slice(0,8)
     };
-    const researchContext=research?JSON.stringify(research).slice(0,2600):'Corpus research unavailable; do not invent source material.';
+    const terms=[...new Set((brief.toLowerCase().match(/[a-z0-9]{3,}/g)||[]))];
+    const rankedFiles=(Array.isArray(research?.files)?research.files:[]).map(file=>{
+      const haystack=[file.path,file.title,...(file.headings||[]),...(file.top||[]),...(file.named||[])].join(' ').toLowerCase();
+      const score=terms.reduce((total,term)=>total+(haystack.includes(term)?1:0),0);
+      return{file,score};
+    }).filter(item=>item.score>0).sort((a,b)=>b.score-a.score).slice(0,12).map(({file,score})=>({
+      path:file.path,title:file.title,headings:(file.headings||[]).slice(0,8),terms:(file.top||[]).slice(0,10),matchScore:score
+    }));
+    const researchContext=research?JSON.stringify({relevantFiles:rankedFiles,frequentNames:(research.names||[]).slice(0,24),kinds:research.kinds||{}}):'Corpus research unavailable; do not invent source material.';
+    const researchSummary=research?{files:research.files?.length||0,namedSignals:research.names?.length||0,matchedFiles:rankedFiles.length,kinds:research.kinds||{}}:null;
     const prompt=[
       'Create an original GEEHUB visual artifact from this brief.',
       'Use Hulum’s Cave as a quality benchmark for distinct silhouette, readable stages of growth, strong spatial composition and memorable form; do not copy its models or artwork.',
@@ -58,9 +67,8 @@
     return {
       status:job?.status||'worker-returned-no-job-record',
       job:job?{id:job.id,title:job.title,status:job.status,error:job.error||null,output:job.output||null}:null,
-      research:research?{status:'completed',summary:typeof research==='object'?Object.keys(research):'returned'}:{status:'unavailable',error:researchError},
-      world:before.counts,
-      prompt
+      research:research?{status:'completed',summary:researchSummary,matchedFiles:rankedFiles.map(file=>file.path)}:{status:'unavailable',error:researchError},
+      world:before.counts
     };
   }
 

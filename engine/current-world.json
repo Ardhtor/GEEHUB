@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 784,
-  "updated_at": "2026-12-14T16:08:59.613514+00:00",
+  "event_count": 786,
+  "updated_at": "2026-12-15T08:28:05.430561+00:00",
   "current_location": {
     "id": "colossal-escalation",
     "name": "COLOSSAL ESCALATION",
@@ -24,9 +24,9 @@
       "at": "2026-12-14T16:08:59.461324+00:00"
     },
     "TYLER": {
-      "last_event_id": "world-pulse-000473",
+      "last_event_id": "world-pulse-000477",
       "type": "EVENT",
-      "at": "2026-12-14T16:06:55.026885+00:00"
+      "at": "2026-12-15T08:28:05.327446+00:00"
     },
     "KIRK": {
       "last_event_id": "world-pulse-000474",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00307",
+    "id": "northgate-campus-00308",
     "type": "EVENT",
-    "title": "OPEN GYM AND RECOVERY",
-    "body": "The Commons holds an open session for anyone who wants to train. Experienced students help newcomers set up safely, and the recovery wing stays busy with stretching and quiet conversation. The strongest presence in the room is not a contest; it is the ease of people who know one another.",
-    "at": "2026-12-14T16:08:59.613514+00:00",
+    "title": "THE FILM ARCHIVE CLUB",
+    "body": "The media room screens a short sequence from the university archive. The group pauses on a camera move, rewinds it, and talks about light, scale and continuity. One student makes a note to try the same movement in the campus workshop.",
+    "at": "2026-12-15T08:28:05.430561+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "northgate-campus-00221",
-      "type": "EVENT",
-      "title": "THE ARCHIVE IS OPEN",
-      "body": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
-      "at": "2026-11-28T04:54:39.728783+00:00",
-      "source": "northgate-campus-engine"
-    },
-    {
-      "id": "world-pulse-000391",
-      "type": "EVENT",
-      "title": "world-pulse-000391",
-      "body": "SETH: The view retreats from doorway to building while the man's face remains recognizable. The first threshold stays visible at the bottom of the scene as a scale memory.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
-      "at": "2026-11-28T13:59:58.174878+00:00",
-      "source": "tractus-world-engine"
-    },
     {
       "id": "northgate-campus-00222",
       "type": "EVENT",
@@ -857,15 +841,31 @@
       "body": "The Commons holds an open session for anyone who wants to train. Experienced students help newcomers set up safely, and the recovery wing stays busy with stretching and quiet conversation. The strongest presence in the room is not a contest; it is the ease of people who know one another.",
       "at": "2026-12-14T16:08:59.613514+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000477",
+      "type": "EVENT",
+      "title": "world-pulse-000477",
+      "body": "NICK: A detail returns in FOUNDERS DORMITORY: Someone has returned from the library with a stack of books; another is making supper; two friends are carrying a model upstairs. The residential houses have different habits, but each makes room for its people.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/founders-dormitory/README.md.",
+      "at": "2026-12-15T08:28:05.327446+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00308",
+      "type": "EVENT",
+      "title": "THE FILM ARCHIVE CLUB",
+      "body": "The media room screens a short sequence from the university archive. The group pauses on a camera move, rewinds it, and talks about light, scale and continuity. One student makes a note to try the same movement in the campus workshop.",
+      "at": "2026-12-15T08:28:05.430561+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
-    "cycle": 119,
-    "pulse": 476,
-    "phase": "INHALE",
-    "world_phase": "ATMOSPHERE",
+    "cycle": 120,
+    "pulse": 477,
+    "phase": "HOLD",
+    "world_phase": "MEMORY",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "take in the current place and its conditions"
+    "meaning": "retain a detail without forcing change"
   }
 }

@@ -3717,3 +3717,11 @@ SETH: Founders Dormitory gathers around a sheltered quadrangle of brick, oak and
 NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
 
 Rule: approach extends geography
+
+### Pulse 477 — MEMORY / FOUNDERS DORMITORY / 2026-12-15T08:28:05.327446+00:00
+
+NICK: A detail returns in FOUNDERS DORMITORY: Someone has returned from the library with a stack of books; another is making supper; two friends are carrying a model upstairs. The residential houses have different habits, but each makes room for its people.
+
+SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/founders-dormitory/README.md.
+
+Rule: comparison can become differentiation

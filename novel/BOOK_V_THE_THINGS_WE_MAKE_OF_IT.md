@@ -1267,6 +1267,27 @@ He did not have to become less Beast to belong. He only had to learn the shape o
 
 &emsp;&emsp;After the delivery, Kirk asked Beast what he had noticed about the crew. Beast named the driver unsure of the unloading point, the man who checked the order twice, and the one lifting badly despite being warned. He had watched the work, not just the weight. “People stop looking after they've decided what I am,” Beast said. Tyler wrote the driver's name beside the follow-up and asked Beast whether he wanted to help next time. Beast said yes, subject to knowing the hours and the pay.
 
+
+&emsp;&emsp;The driver returned two mornings later with the delivery sheet and a question he had not been able to settle at the depot. The unloading point had been chosen because it was nearest the workshop door, but the turn from the lane required the rear of the vehicle to swing across a strip used by pedestrians. He had managed it slowly on the first visit. He did not want the next driver to be told that this made the arrangement safe.
+
+&emsp;&emsp;Beast was in the eastern room, learning to identify the different grades of timber. He heard the driver explain the turn and asked whether anyone had measured the swept path with the vehicle they actually used. The driver shook his head. Tyler came over, and Kirk fetched the site plan. Nobody treated Beast's question as a finished solution. They walked the route with the driver, marked the wheel line with chalk, and found that the convenient unloading point narrowed the pedestrian strip more than the drawing suggested.
+
+&emsp;&emsp;“I can move the bundles by hand,” Beast said. “That doesn't make this a good delivery route.”
+
+&emsp;&emsp;The driver looked relieved. “That's what I was trying to say. Last time everyone saw you lift the timber and decided the problem had gone away.”
+
+&emsp;&emsp;Beast did not look pleased by the compliment. “The timber was the easy part.”
+
+&emsp;&emsp;They agreed on a temporary arrangement for the next delivery: a marshal at the lane entrance, a defined pedestrian exclusion while the vehicle reversed, and smaller drops placed beyond the narrow turn. Tyler would confirm the timing with the depot; the driver would send the vehicle dimensions rather than rely on a verbal description. Beast asked to be included in the paid unloading trial, but only as one worker among the crew, with the same start time, finish time, and rate stated in advance. The driver wrote the request on the sheet and promised to take it back to his supervisor. No contract was implied by the promise.
+
+&emsp;&emsp;Later, Beast showed Joseph the chalk marks still visible on the paving. “They wanted to know how much I could carry,” he said. “I wanted to know why they were making someone carry it that way.” Joseph glanced at the route, then at the timber stacked safely inside. The question had changed the work before Beast had been given any new work at all.
+
+&emsp;&emsp;“Will you take the trial if they offer it?” Joseph asked.
+
+&emsp;&emsp;“If the terms are right. And if I get to learn something besides being useful as a pair of arms.”
+
+&emsp;&emsp;Joseph did not write that down immediately. He asked whether Beast wanted it recorded. Beast considered, then nodded. “Put down the route question. You can leave the rest with me.” Joseph wrote the operational finding on the delivery sheet and left Beast's answer in the conversation where it belonged. For once, the record did not need to contain the whole man to protect the part of his work that mattered.
+
 ## Chapter VII — The Joke That Kept Its Shape
 
 The frame had begun to lean.

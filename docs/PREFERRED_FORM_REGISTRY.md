@@ -108,3 +108,12 @@ The latest direction intensifies the existing chest-forward preference. For a ch
 The enlargement must be unmistakable relative to the inherited baseline. Increase the pectorals decisively before adding secondary size elsewhere; then rebalance shoulders, upper back, arms, ribcage, and torso so the chest belongs to a coherent, powerful body. Preserve long-limbed stature and complete leg development rather than compressing the whole figure into a chest-only caricature. Show the new mass through silhouette and changing spatial relationships, not a repeated low-angle hero shot. Use front, three-quarter, and side evidence when the production format permits.
 
 This is a focal growth instruction, not a fixed anatomy imposed on every character. Apply it when the user asks for bigger pecs, chest growth, or the established “daddy pecs” direction; the latest explicit instruction governs the magnitude and presentation.
+
+
+### Exaggerated shoulder width — December 2026
+
+The latest accepted model establishes exceptionally exaggerated shoulder width as a standing visual preference across relevant GEEHUB physique design and growth work. Treat the shoulder span as a defining structural feature, not a camera effect: very broad clavicular frame, oversized rounded lateral deltoids, substantial rear-delt and upper-back width, and a clear outward sweep from neck to upper arm. The shoulders should create an unmistakably broad upper silhouette even in a neutral, level, full-body front view. Carry the width into three-quarter and side views through real deltoid depth and upper-back mass.
+
+Apply this alongside the established extreme pectoral and complete-leg priorities. Do not let broad shoulders flatten, hide, or replace the chest; preserve deep rounded pectorals and a coherent ribcage. Scale the arms, upper back, torso, and overall stature to support the expanded frame. Keep joints, neck, elbows, and limb lengths coherent. Avoid a narrow-waisted caricature, detached deltoid spheres, sharp triangular muscle wedges, or an upward-looking camera used to counterfeit width. Vary viewpoint and pose; a top-down or downward-looking composition is not a required or preferred default.
+
+This is the default for relevant muscular-model generation, physique studies, and growth passes throughout the project. It is not a compulsory body type for ordinary men, unrelated characters, or scenes where the user specifies a different build. The latest explicit direction always wins.

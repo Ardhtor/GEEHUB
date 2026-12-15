@@ -581,3 +581,11 @@ That result matters because the little figure now travels through more than a pa
 The calibration has passed. It is still only an identity pass over synthetic frames. The camera-path test writes its batch receipt through a test adapter rather than the production batch worker, and it does not run FFmpeg extraction. Nothing here proves that a segmentation mask follows real anatomy, that a body can grow convincingly, or that an export is ready. The state therefore keeps pixel semantics unverified and the export gate closed.
 
 The next instrument to bring to this table is the production batch renderer itself. Its receipt must carry the same registered source and frame-set lineage into the camera room and through sequence composition; no hand-assembled batch card should stand in for it.
+
+## 2026-12-15 — The camera that would not hold still
+
+The camera bench can now distinguish a readable measurement from permission to build a room around it. A three-frame strip was made with the background translated between observations. The registration instrument measured the movement and correctly marked the result unverified; it did not quietly call the camera fixed.
+
+A new regression carries that record to the next table. It asks the file-backed scene-plate builder to reconstruct the empty room from the moving-camera sequence. The builder refuses with `scene-plate-camera-evidence-mismatch`, and the test confirms that no output directory is left behind. The artifact remains useful as evidence of measured motion, but it cannot masquerade as a stable coordinate system for temporal background repair.
+
+This is a test of an existing boundary, not a new camera solver. No footage was transformed, no moving-camera compensation was attempted, and no pixels were produced by the new test. The last package workflow passed on the previous branch head; the regression added here still awaits its own CI result. The workshop's next join remains the production batch worker: its real frame receipts must enter this same camera and scene-plate lineage without the test adapter assembling a substitute batch card.

@@ -39,7 +39,7 @@
     "scale_all_dimensions_together": true,
     "avoid_compact_or_squat_result": true,
     "avoid_isolated_inflated_muscle_balloons": true,
-    "silhouette_goal": "towering, monumental, broad and deep through the upper body, with long limbs and massive legs; physically coherent even at impossible fantasy scale",
+    "silhouette_goal": "mythically towering, exceptionally broad and deep through the upper body, with long muscular limbs and complete massive legs; height and muscularity escalate together beyond ordinary architectural scale",
     "growth_delta": "Make a clearly visible increase from the latest accepted state. Do not choose a tiny or merely cosmetic change unless the user specifically requests subtlety.",
     "pectoral_focus": {
       "trigger_phrases": [
@@ -135,6 +135,52 @@
         "create_artificially_narrow_waist",
         "rely_on_lens_distortion_or_camera_angle"
       ]
+    },
+    "mythic_scale": {
+      "enabled_for_mythic_growth_requests": true,
+      "principle": "height increases as muscular mass grows; stature and musculature are one continuous escalation",
+      "dimensions": [
+        "overall_height",
+        "leg_length",
+        "torso_length",
+        "arm_reach",
+        "head_height",
+        "hand_and_foot_scale",
+        "extreme_shoulder_span",
+        "pectoral_volume",
+        "complete_limb_mass"
+      ],
+      "architecture_sequence": [
+        "approaching_ceiling",
+        "head_at_ceiling",
+        "head_breaching_ceiling",
+        "upper_body_continuing_through_opening",
+        "crossing_multiple_architectural_levels",
+        "emerging_above_roofline"
+      ],
+      "breach_evidence": [
+        "visible_ceiling_plane_and_contact_point",
+        "coherent_opening_around_head_and_upper_body",
+        "broken_plaster_or_ceiling_panels",
+        "exposed_structure_where_visible",
+        "displaced_debris_and_dust",
+        "room_context_remains_legible",
+        "body_continues_uninterrupted_above_ceiling"
+      ],
+      "continuity": [
+        "inherit_latest_accepted_body_baseline",
+        "preserve_face_and_identity",
+        "preserve_exaggerated_shoulder_width_and_chest",
+        "preserve_complete_muscular_legs",
+        "no_thinning_to_fake_height",
+        "no_camera_crop_or_perspective_only_scale"
+      ],
+      "presentation": [
+        "mythic_not_medical_or_realistic_physiology",
+        "non_injury_focused",
+        "expression_and_agency_remain_legible",
+        "show_environment_as_scale_reference"
+      ]
     }
   },
   "visual_style": {
@@ -143,7 +189,7 @@
     "expression": "warm, relaxed, self-assured, and recognizably Luke",
     "pose": "comfortable and grounded; communicate mass through balance, reach, contact, and spatial relationships",
     "camera": "Use varied, natural viewpoints; default to a level, full-body or three-quarter view that shows the actual shoulder span. Never require a top-down or downward-looking composition; use low angles only when they serve a specific scene.",
-    "environment": "show believable scale cues and reactions to Luke's size",
+    "environment": "Use architecture as a physical scale witness. For mythic growth, show the subject approach, contact, and breach ceilings in a coherent sequence; preserve the room context and show the body continuing through the opening.",
     "clothing": "preserve established clothing when appropriate; make fabric drape, stretch, wrinkle, and compress around the enlarged body",
     "lighting": "coherent broad light and gradual shadow falloff"
   },
@@ -166,7 +212,10 @@
     "Height and limb length grow alongside muscular mass.",
     "Shoulders, chest, arms, torso, thighs, and calves read as one coherent body.",
     "The chosen reference is fused into the design without replacing Luke.",
-    "The result visibly follows the user's most recent correction."
+    "The result visibly follows the user's most recent correction.",
+    "For mythic growth, stature and limb length increase alongside muscular mass rather than remaining fixed.",
+    "A ceiling breach is physically legible: the head and upper body continue through a visible opening while the room and broken ceiling establish scale.",
+    "The image does not rely on cropping, camera distortion, or a missing ceiling to imply growth."
   ],
   "portable_result": {
     "record_prior_state": true,

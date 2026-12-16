@@ -7,6 +7,12 @@
 
 ## Handling rules
 
+## Production selection scope
+
+- User-specified scope: select adult white men only for the male-character visual corpus and generated character work.
+- Apply this directly to fictional/generated characters as a creative brief. For real-person reference photography, include an image in this filtered set only when the person's identity or demographic description is explicitly supplied by the user or a reliable source; do not infer or tag race from appearance.
+- Until provenance is confirmed, keep a real-person image unclassified and outside the filtered production set. This is a selection rule, not a claim that the full 273-image Library has been visually reviewed.
+
 - The ChatGPT Library remains the source of the original files. This Git file records stable Library file IDs, paths, and creation timestamps; it does not duplicate the image binaries.
 - Do not infer a real person's identity from a filename, generated caption, or visual resemblance. Record identity only when independently established by source provenance or user confirmation.
 - Distinguish original/reference photography, generated images, edited derivatives, composites, UI concepts, and growth-sequence artifacts during visual review. Do not infer those classes from a filename alone.

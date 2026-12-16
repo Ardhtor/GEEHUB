@@ -1,0 +1,375 @@
+{
+  "schema": "geehub.character-trio/1",
+  "project_id": "bodybuilder-trio-gym-001",
+  "title": "Matt, Reed, and Cal — Gym Animation Trio",
+  "status": "provisional-character-data",
+  "continuity_rule": "The three performers are separate fictional adults. Do not merge them with the five members of daddy-pecs-models-01 or with other GEEHUB characters. Preserve each identity across image, video, dialogue, pose, wardrobe, and growth revisions. Distinguish observed facts from provisional authoring choices.",
+  "scene_context": {
+    "scene_id": "gym-conversation-001",
+    "setting": "Warmly lit, industrial-style weight room with racks, benches, plates, and a water bottle visible in the later frames.",
+    "relationship_status": "A relaxed, competitive training rapport is visible. The duration and depth of their prior friendship are not established.",
+    "dialogue": [
+      {
+        "speaker_id": "bodybuilder-matt-01",
+        "text": "That was your warm-up?",
+        "function": "teasing challenge"
+      },
+      {
+        "speaker_id": "bodybuilder-reed-01",
+        "text": "That was the first set.",
+        "function": "matter-of-fact reply"
+      },
+      {
+        "speaker_id": "bodybuilder-cal-01",
+        "text": "Add another plate.",
+        "function": "warm escalation / invitation"
+      }
+    ],
+    "synchronization": {
+      "dialogue_voice_tracks": "Three distinct synthetic male guide performances are present in one combined mono track.",
+      "lip_sync": "not-performed",
+      "speaker_stems": "not-separated",
+      "exact_phoneme_timing": "not-verified"
+    }
+  },
+  "members": [
+    {
+      "id": "bodybuilder-matt-01",
+      "display_name": "Matt",
+      "record_path": "characters/records/MATT_BODYBUILDER.md",
+      "status": "provisional-fictional-adult",
+      "role_in_scene": "left-side participant; initiates the teasing challenge",
+      "visual_identity": {
+        "source_status": "observed-in-generated-12-panel-scene; provisional",
+        "anchors": [
+          "short dark wavy-to-curly hair",
+          "warm medium/olive complexion",
+          "short dark facial hair or close stubble as visible in the scene",
+          "compact, powerful bodybuilder frame with broad shoulders, developed chest and arms, and defined abdomen",
+          "dark training shorts",
+          "left-side placement in the current three-man gym composition"
+        ],
+        "face_lock": "Preserve the same head shape, hairline, hair texture, facial-hair outline, eye spacing, nose, mouth, and expression range from the approved Matt reference frames. Do not substitute a generic dark-haired bodybuilder.",
+        "physique_lock": "Keep his compact, dense visual read distinct from Reed's central chest-dominant silhouette and Cal's broad bearded heavyweight read. Do not invent height or circumference measurements.",
+        "body_hair": "Keep only the pattern visible in the accepted reference. Do not copy Reed's chest-hair treatment onto Matt."
+      },
+      "movement": {
+        "baseline": "Alert, lightly forward-leaning stance; weight held ready to shift; head turns readily toward the man speaking.",
+        "signature": [
+          "small head tilt before a teasing question",
+          "quick, compact hand gestures close to the torso",
+          "brief side glance to check the other man's reaction",
+          "a smile that arrives quickly when the joke lands"
+        ],
+        "locomotion": "Not yet established; acquire a neutral walk and a full-body turn before treating gait as fixed.",
+        "animation_notes": "Use short anticipatory motion and readable facial reactions. Avoid making every gesture large or symmetrical."
+      },
+      "temperament": {
+        "core": "Playfully competitive, socially quick, observant, and comfortable initiating banter.",
+        "wants": [
+          "a training partner who can answer a challenge",
+          "honest effort rather than performance for the room",
+          "the pleasure of a good exchange between men who can take a joke"
+        ],
+        "strengths": [
+          "reads the room quickly",
+          "can make a demanding set feel fun",
+          "recognises effort and responds to it"
+        ],
+        "blind_spots": [
+          "may tease before checking whether the other man is in the mood",
+          "can mistake reserve for indifference"
+        ],
+        "conflict_style": "Tests tension with a joke first; when the subject is serious, he should be capable of dropping the joke and speaking plainly.",
+        "affection_style": "Friendly teasing, attention, and an immediate change of tone when another man needs a sincere response.",
+        "provisional_interests": [
+          "competitive training",
+          "banter between sets",
+          "watching how another lifter solves a difficult movement"
+        ]
+      },
+      "voice": {
+        "status": "synthetic-guide-profile; not a real-person voice imitation",
+        "timbre": "mid-low masculine register with a slightly brighter edge than Reed or Cal",
+        "cadence": "brisk, conversational, and responsive; questions lift lightly at the end",
+        "delivery": "dry amusement, clear consonants, relaxed contractions; never a constant announcer voice",
+        "typical_language": "short questions, teasing observations, casual direct phrasing",
+        "dialogue_anchor": "That was your warm-up?",
+        "variation": {
+          "amused": "faster onset and a clear smile in the voice",
+          "serious": "slower, less teasing, direct wording",
+          "impressed": "brief acknowledgement without trying to outdo the other man"
+        }
+      },
+      "relationships": {
+        "reed": "Current scene establishes playful challenge and enough familiarity for direct teasing; deeper history remains open.",
+        "cal": "Current scene establishes relaxed group rapport; how often they train together remains open."
+      },
+      "continuity": {
+        "never_change_without_revision": [
+          "left-side identity anchor",
+          "dark wavy/curly hair",
+          "warm medium complexion",
+          "dark shorts in scene 001",
+          "compact gestural manner"
+        ],
+        "open": [
+          "exact age",
+          "height",
+          "measurements",
+          "occupation",
+          "home",
+          "training history",
+          "regional accent",
+          "full-body reference views"
+        ]
+      }
+    },
+    {
+      "id": "bodybuilder-reed-01",
+      "display_name": "Reed",
+      "record_path": "characters/records/REED_BODYBUILDER.md",
+      "status": "provisional-fictional-adult; strongest visual continuity anchor",
+      "role_in_scene": "centre participant; carries the central bodybuilder identity and answers Matt",
+      "visual_identity": {
+        "source_status": "derived from the user's supplied portrait and the generated portrait revision, then carried into the central figure of the gym sequence",
+        "source_file_ids": [
+          "file_000000001adc81f593c2b93609344207",
+          "file_0000000094e881f58751177fdc6af3d1",
+          "file_000000007f4481f5b2117a99247d7247"
+        ],
+        "anchors": [
+          "short textured sandy/light-brown hair",
+          "fair-to-light complexion",
+          "short light-brown stubble",
+          "very large, rounded and deep pectorals",
+          "very broad, heavily developed deltoids and arms",
+          "deeply defined abdominal wall and compact waist in contrast with the upper-body mass",
+          "grey training shorts in scene 001",
+          "central placement in the current three-man gym composition"
+        ],
+        "face_lock": "The supplied portrait is the primary facial identity anchor. Preserve head size, face shape, eyes, nose, mouth, jaw, hairline, hairstyle, stubble, and natural expression. Physique growth must never redesign the face.",
+        "physique_lock": "Preserve the exceptional chest projection, rounded mass, shoulder breadth, arm volume, and the same underlying torso across front, side, three-quarter, and moving views. Do not flatten the chest or let growth distort the head and neck.",
+        "body_hair": "The portrait revision establishes natural-looking chest hair with individually varied strand length, density, direction, and colour. Preserve its organic distribution and skin integration; avoid a repeated embossed, netted, or uniformly stamped texture. Do not transfer this exact pattern to Matt or Cal."
+      },
+      "movement": {
+        "baseline": "Grounded, balanced stance; shoulders settle naturally; he moves with controlled economy rather than holding a flex continuously.",
+        "signature": [
+          "small ribcage and shoulder adjustment before presenting his chest",
+          "brief glance down toward the working muscle group, then back to the speaker",
+          "one hand opens near the midline when explaining something",
+          "measured reset of posture between efforts",
+          "expression shifts from concentrated to quietly amused"
+        ],
+        "locomotion": "Not yet established; create a full-body neutral walk and weight-shift study before fixing gait.",
+        "animation_notes": "Retain visible breathing and believable mass settling. Preserve muscle volume in relaxed poses; do not make every frame a maximal flex."
+      },
+      "temperament": {
+        "core": "Workmanlike, self-possessed, quietly proud, methodical, and competitive through effort rather than boasting.",
+        "wants": [
+          "to keep improving without turning every set into a performance",
+          "training partners who take the work seriously",
+          "a clean, satisfying effort and the chance to test what he can do next"
+        ],
+        "strengths": [
+          "consistent",
+          "focused",
+          "comfortable letting the work speak",
+          "can answer a challenge without escalating the social tension"
+        ],
+        "blind_spots": [
+          "may understate what he has achieved",
+          "can appear more distant than he intends when concentrating"
+        ],
+        "conflict_style": "Answers exaggeration with a plain fact; if a real disagreement develops, he prefers to identify the practical point.",
+        "affection_style": "Staying present, sharing the work, and giving understated but sincere acknowledgement.",
+        "provisional_interests": [
+          "structured training",
+          "tracking improvements",
+          "physique development as a craft",
+          "quiet recovery between demanding sets"
+        ]
+      },
+      "voice": {
+        "status": "synthetic-guide-profile; not a real-person voice imitation",
+        "timbre": "low-mid masculine register, fuller and more even than Matt's",
+        "cadence": "measured, steady, economical; short declarative sentences",
+        "delivery": "matter-of-fact with restrained dry humour; slight breath awareness after exertion",
+        "typical_language": "plain statements, precise corrections, very little verbal decoration",
+        "dialogue_anchor": "That was the first set.",
+        "variation": {
+          "focused": "quiet, even, minimal ornament",
+          "amused": "a small rise in warmth rather than a broad comic performance",
+          "competitive": "more decisive phrasing, not a louder voice"
+        }
+      },
+      "relationships": {
+        "matt": "Current scene establishes a familiar enough rapport for Matt to challenge him. Reed does not take the remark as an insult.",
+        "cal": "Current scene establishes shared training energy; Cal's encouragement is received as an invitation, not an order."
+      },
+      "continuity": {
+        "never_change_without_revision": [
+          "face identity from the supplied portrait",
+          "short sandy/light-brown hair",
+          "light stubble",
+          "exceptionally deep rounded pectorals",
+          "large shoulders and arms",
+          "natural chest-hair distribution",
+          "grey shorts in scene 001"
+        ],
+        "open": [
+          "exact age",
+          "height",
+          "measurements",
+          "occupation",
+          "home",
+          "training history",
+          "regional accent",
+          "full rear and side reference views"
+        ]
+      }
+    },
+    {
+      "id": "bodybuilder-cal-01",
+      "display_name": "Cal",
+      "record_path": "characters/records/CAL_BODYBUILDER.md",
+      "status": "provisional-fictional-adult",
+      "role_in_scene": "right-side participant; turns the exchange into a shared next challenge",
+      "visual_identity": {
+        "source_status": "observed-in-generated-12-panel-scene; provisional",
+        "anchors": [
+          "short dark hair",
+          "full, neatly kept dark beard",
+          "light-to-medium complexion",
+          "broad heavyweight bodybuilder frame with thick shoulders, arms, and upper torso",
+          "dark training shorts",
+          "right-side placement in the current three-man gym composition"
+        ],
+        "face_lock": "Preserve beard outline, hairline, facial proportions, and the open, smiling expression visible in the current reference. Do not reduce him to a generic bearded gym extra.",
+        "physique_lock": "Keep his broad, heavy frame and relaxed presentation distinct from Matt's compact quickness and Reed's central chest-dominant silhouette. No exact measurements are established.",
+        "body_hair": "Pattern not yet resolved in the current frames; retain what is visibly present and obtain a close reference before specifying density or distribution."
+      },
+      "movement": {
+        "baseline": "Relaxed, expansive stance; weight settles gradually; his gestures occupy a little more space than Matt's.",
+        "signature": [
+          "open-palmed gesture when inviting the next effort",
+          "visible grin that develops into a laugh",
+          "small shoulder or chin nod to punctuate an encouragement",
+          "leans a little closer when the group shares a joke"
+        ],
+        "locomotion": "Not yet established; acquire a full-body walk and a natural approach/stop cycle.",
+        "animation_notes": "Let facial warmth and shoulder movement precede the hand gesture. Avoid making him a permanently laughing or permanently encouraging caricature."
+      },
+      "temperament": {
+        "core": "Warm, direct, good-humoured, socially generous, and inclined to turn individual effort into a shared challenge.",
+        "wants": [
+          "a group atmosphere where hard training remains enjoyable",
+          "to see his training partners take the next step when they choose to",
+          "the satisfaction of a shared effort rather than a solitary display"
+        ],
+        "strengths": [
+          "encourages without overexplaining",
+          "relaxes a tense exchange",
+          "makes competition feel communal"
+        ],
+        "blind_spots": [
+          "may assume other men want the same level of escalation he does",
+          "can move to the next challenge before everyone has finished reacting"
+        ],
+        "conflict_style": "Uses humour and a direct invitation to keep things moving; must notice and respect a clear refusal or a need to stop.",
+        "affection_style": "Open praise, laughter, practical encouragement, and making room for another man's choice.",
+        "provisional_interests": [
+          "group training",
+          "friendly strength contests",
+          "spotting and encouraging partners",
+          "the social rhythm of a good gym session"
+        ]
+      },
+      "voice": {
+        "status": "synthetic-guide-profile; not a real-person voice imitation",
+        "timbre": "low masculine register with a warm, slightly rough edge",
+        "cadence": "more relaxed and spacious than Matt's; unhurried phrase endings",
+        "delivery": "friendly, grounded, lightly amused; concise encouragement rather than shouted hype",
+        "typical_language": "direct suggestions and short invitations",
+        "dialogue_anchor": "Add another plate.",
+        "variation": {
+          "amused": "audible warmth and a short laugh",
+          "encouraging": "firm but inviting, leaving the other man room to choose",
+          "serious": "plain and calm, with humour set aside"
+        }
+      },
+      "relationships": {
+        "matt": "Current scene establishes easy group humour; Cal supports the exchange without taking over Matt's teasing role.",
+        "reed": "Current scene establishes encouragement and shared training energy; the invitation is not evidence of a longer private history."
+      },
+      "continuity": {
+        "never_change_without_revision": [
+          "short dark hair",
+          "full dark beard",
+          "broad heavyweight frame",
+          "right-side identity anchor",
+          "dark shorts in scene 001",
+          "open-palmed expressive manner"
+        ],
+        "open": [
+          "exact age",
+          "height",
+          "measurements",
+          "occupation",
+          "home",
+          "training history",
+          "regional accent",
+          "precise chest-hair pattern",
+          "full-body reference views"
+        ]
+      }
+    }
+  ],
+  "production_contract": {
+    "identity_key": [
+      "character_id",
+      "face_reference",
+      "hair",
+      "facial_hair",
+      "skin_tone",
+      "silhouette",
+      "wardrobe_baseline"
+    ],
+    "animation_channels": [
+      "root_motion",
+      "spine_and_breath",
+      "shoulder_settle",
+      "arm_gesture",
+      "hand_shape",
+      "head_turn",
+      "gaze",
+      "facial_expression",
+      "cloth_motion"
+    ],
+    "growth_separation": "Growth values, pose values, and camera values remain independent. A pose or camera change cannot silently change physique.",
+    "continuity_checks": [
+      "same face between shots",
+      "same hair and beard",
+      "stable muscle insertions and proportions",
+      "stable body-hair pattern where established",
+      "correct clothing identity",
+      "weight and balance remain believable",
+      "voice assignment remains stable",
+      "dialogue speaker is not silently reassigned"
+    ],
+    "future_capture": [
+      "neutral front, side, rear, and three-quarter turnarounds for each man",
+      "individual expression sheets",
+      "isolated voice lines and per-speaker stems",
+      "neutral walk cycles",
+      "approach, stop, turn, reach, and spotting actions",
+      "lip-sync and phoneme timing",
+      "accepted growth-state references with revision history"
+    ]
+  },
+  "provenance": {
+    "visual_basis": "Current conversation's supplied bodybuilder portrait, its natural-chest-hair edit, and the generated 12-panel three-man gym storyboard.",
+    "character_origin": "Matt, Reed, and Cal were introduced as names in the dialogue of scene gym-conversation-001. Their richer traits in this record are provisional creative development, not recovered pre-existing canon.",
+    "media_archive": "The rendered files exist in the current working session. They have not yet been archived to Dropbox or committed as binary media in GitHub."
+  }
+}

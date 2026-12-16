@@ -213,6 +213,39 @@
         "no_injury_spectacle",
         "no_crop_only_scale_effect"
       ]
+    },
+    "open_house_aftermath": {
+      "sequence_position": "after_seated_house_breach",
+      "progression": "the_remaining_walls_become_low_boundaries_of_an_open_air_living_space",
+      "preserve_domestic_fragments": [
+        "intact_window",
+        "wallpaper_section",
+        "doorway",
+        "lamp",
+        "sofa_or_chair",
+        "family_photographs",
+        "familiar_table"
+      ],
+      "scale_relationships": [
+        "chair_beside_one_leg",
+        "doorway_below_chest_height",
+        "table_in_shadow_of_arm",
+        "hand_resting_carefully_on_surviving_wall"
+      ],
+      "mood": "quiet_adjustment_and_reinhabitation_not_escalating_destruction",
+      "composition": [
+        "full_seated_arrangement",
+        "feet_and_legs_beyond_lower_walls",
+        "visible_seated_support",
+        "torso_and_chest_above_wall_line",
+        "roofline_or_neighboring_architecture_for_scale"
+      ],
+      "continuity": [
+        "preserve_same_identity_and_expression",
+        "retain_massive_continuous_body",
+        "do_not_shrink_giant_to_fit_architecture",
+        "domestic_objects_remain_lived_in_not_decorative_miniatures"
+      ]
     }
   },
   "visual_style": {
@@ -221,7 +254,7 @@
     "expression": "warm, relaxed, self-assured, and recognizably Luke",
     "pose": "comfortable and grounded; communicate mass through balance, reach, contact, and spatial relationships",
     "camera": "Use varied, natural viewpoints; default to a level, full-body or three-quarter view that shows the actual shoulder span. Never require a top-down or downward-looking composition; use low angles only when they serve a specific scene.",
-    "environment": "For the seated house-breach stage, retain a lived-in home among the remains: worn furnishings, photographs, familiar objects, repair marks, warm window light, and domestic residue. Show legs through lower walls, seated weight at floor level, and chest and shoulders rising above and overhanging the original wall line.",
+    "environment": "For the seated house-breach stage, retain a lived-in home among the remains: worn furnishings, photographs, familiar objects, repair marks, warm window light, and domestic residue. Show legs through lower walls, seated weight at floor level, and chest and shoulders rising above and overhanging the original wall line. After the first breach, let the remaining walls become low boundaries of an open-air living space; preserve familiar room fragments and show quiet everyday interaction at the new scale.",
     "clothing": "preserve established clothing when appropriate; make fabric drape, stretch, wrinkle, and compress around the enlarged body",
     "lighting": "coherent broad light and gradual shadow falloff"
   },
@@ -251,7 +284,10 @@
     "For the seated house-breach stage, the legs visibly pass through lower walls while the seated weight remains grounded at floor level.",
     "The torso rises above the former wall line and the pectorals and shoulders overhang the surviving walls.",
     "Domestic details remain visible so the damaged house still feels inhabited and historically specific.",
-    "The seated pose reads as physically settled rather than a floating or cropped giant."
+    "The seated pose reads as physically settled rather than a floating or cropped giant.",
+    "The post-breach scene feels like the same home interrupted and re-inhabited, not a generic rubble field.",
+    "Ordinary furniture, doors, windows, and photographs provide clear scale relationships without making the giant smaller.",
+    "The next stage emphasizes quiet adaptation and lived-in continuity rather than destruction for its own sake."
   ],
   "portable_result": {
     "record_prior_state": true,

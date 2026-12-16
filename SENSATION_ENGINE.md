@@ -153,3 +153,10 @@ A later mythic stage may move the established giant from a standing ceiling brea
 The house should still feel like someone's home. Preserve worn furniture, photographs, familiar objects, old repair marks, warm window light, and small signs of daily use among the structural damage. The giant is not merely posing amid rubble: he has settled into the place, and the place retains its memory. Let the contrast between his monumental body and the intimate domestic residue create the dreamlike quality. Keep the expression relaxed and self-possessed, with no injury spectacle.
 
 For a specifically established character whose clothing and adornment have already been selected, preserve those identity details across the transformation. Ordinary anatomical details remain natural and subordinate to the overall portrait rather than becoming sexual focal points.
+
+
+## The house becomes an open room
+
+After the seated breach, continue the scene through its quiet aftermath rather than automatically increasing the destruction. The surviving walls become low boundaries around an open-air living space. Retain specific fragments of the former room—a window, wallpaper, doorway, lamp, sofa, family photographs, or a familiar table—placed as they were left, not as decorative miniature props. The room should appear interrupted mid-life and slowly re-inhabited at a new scale.
+
+Make the new scale visible through ordinary relationships: a chair beside one leg, a doorway below chest height, a table in the shadow of an arm, one hand resting carefully on a surviving wall. The giant's posture is settled and considerate; his face remains recognizable and relaxed. The next visual reward is adaptation, not more rubble. A wider composition should show feet and legs beyond the lower walls, seated support, torso and chest above the wall line, and a roofline or neighboring building for scale. Never reduce the body to make the architecture legible.

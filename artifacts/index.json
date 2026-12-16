@@ -31485,6 +31485,114 @@
       "canon": "unclassified",
       "dreamable": true,
       "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "activity-world-pulse-000484",
+      "created_at": "2026-12-16T19:48:48.883626+00:00",
+      "source": "tractus-world-engine",
+      "kind": "activity-event",
+      "title": "THE COMPLEX",
+      "content": "SETH: A line becomes visible between THE COMPLEX and DISCOVERY. The archive names the relation \"THE WORLD LEAVES A TRACE\".\n\nNICK: Every visit adds a small piece of history instead of resetting the scene. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "lineage": {
+        "event_id": "world-pulse-000484",
+        "event": {
+          "id": "world-pulse-000484",
+          "pulse": 484,
+          "time": "2026-12-16T19:48:48.883626+00:00",
+          "actor": "KIRK",
+          "world": "THE COMPLEX",
+          "region_id": "complex",
+          "previous_region_id": "complex",
+          "phase": "ROUTE_OPEN",
+          "breath": {
+            "cycle": 121,
+            "pulse": 484,
+            "phase": "EXHALE",
+            "world_phase": "ROUTE_OPEN",
+            "target_interval_minutes": 15,
+            "cycle_minutes": 60,
+            "meaning": "open a route supported by an existing relation"
+          },
+          "source": "novel/REWRITTEN_OPENING.md",
+          "desire_state": "tension",
+          "action": "SETH: A line becomes visible between THE COMPLEX and DISCOVERY. The archive names the relation \"THE WORLD LEAVES A TRACE\".\n\nNICK: Every visit adds a small piece of history instead of resetting the scene. The current place remains visible; the route is open, but nobody has crossed it yet.",
+          "narrative_rule": "arrival activates aftermath",
+          "relation": "THE WORLD LEAVES A TRACE",
+          "next_region": "discovery",
+          "pressure": 1.0,
+          "memory": 1.0,
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-16T19:48:48.883626+00:00",
+          "inscription": "same-event",
+          "inscription_source": "tractus-world-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "world-production-000484",
+      "created_at": "2026-12-16T19:48:48.883626+00:00",
+      "source": "GEEHUB autonomous world engine",
+      "kind": "world-production",
+      "title": "ROUTE_OPEN / THE COMPLEX / novel/REWRITTEN_OPENING.md",
+      "content": "SETH: A line becomes visible between THE COMPLEX and DISCOVERY. The archive names the relation \"THE WORLD LEAVES A TRACE\".\n\nNICK: Every visit adds a small piece of history instead of resetting the scene. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "production_note": "The world resolved its route_open rule and retained the earlier state. Breath exhale / cycle 121.",
+      "lineage": {
+        "pulse": 484,
+        "actor": "KIRK",
+        "world": "THE COMPLEX",
+        "region_id": "complex",
+        "source": "novel/REWRITTEN_OPENING.md",
+        "phase": "ROUTE_OPEN",
+        "breath": {
+          "cycle": 121,
+          "pulse": 484,
+          "phase": "EXHALE",
+          "world_phase": "ROUTE_OPEN",
+          "target_interval_minutes": 15,
+          "cycle_minutes": 60,
+          "meaning": "open a route supported by an existing relation"
+        },
+        "relation": "THE WORLD LEAVES A TRACE"
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue the retained world state"
+    },
+    {
+      "id": "activity-northgate-campus-00315",
+      "created_at": "2026-12-16T19:48:49.022509+00:00",
+      "source": "northgate-campus-engine",
+      "kind": "activity-event",
+      "title": "THE EVENING TRAINING GROUP",
+      "content": "The training group gathers beneath the high timber roof. They move through warm-ups, careful sets and recovery work, trading observations about technique. Afterward they linger by the pool windows, making plans to walk back to the dormitory together.",
+      "lineage": {
+        "event_id": "northgate-campus-00315",
+        "event": {
+          "id": "northgate-campus-00315",
+          "cycle": 315,
+          "world_pulse": 484,
+          "at": "2026-12-16T19:48:49.022509+00:00",
+          "region": "athletic-commons",
+          "title": "THE EVENING TRAINING GROUP",
+          "kind": "training",
+          "participants": [
+            "Dan Roman",
+            "Noah Bell",
+            "Adrian Varga"
+          ],
+          "description": "The training group gathers beneath the high timber roof. They move through warm-ups, careful sets and recovery work, trading observations about technique. Afterward they linger by the pool windows, making plans to walk back to the dormitory together.",
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-16T19:48:49.022509+00:00",
+          "inscription": "same-event",
+          "inscription_source": "northgate-campus-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
     }
   ]
 }

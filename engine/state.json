@@ -1,5 +1,5 @@
 {
-  "pulse": 483,
+  "pulse": 484,
   "events": [
     {
       "pulse": 1,
@@ -9985,6 +9985,37 @@
       "occurred_at": "2026-12-16T19:45:40.751082+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000484",
+      "pulse": 484,
+      "time": "2026-12-16T19:48:48.883626+00:00",
+      "actor": "KIRK",
+      "world": "THE COMPLEX",
+      "region_id": "complex",
+      "previous_region_id": "complex",
+      "phase": "ROUTE_OPEN",
+      "breath": {
+        "cycle": 121,
+        "pulse": 484,
+        "phase": "EXHALE",
+        "world_phase": "ROUTE_OPEN",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "open a route supported by an existing relation"
+      },
+      "source": "novel/REWRITTEN_OPENING.md",
+      "desire_state": "tension",
+      "action": "SETH: A line becomes visible between THE COMPLEX and DISCOVERY. The archive names the relation \"THE WORLD LEAVES A TRACE\".\n\nNICK: Every visit adds a small piece of history instead of resetting the scene. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "narrative_rule": "arrival activates aftermath",
+      "relation": "THE WORLD LEAVES A TRACE",
+      "next_region": "discovery",
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-16T19:48:48.883626+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -10038,7 +10069,7 @@
   "pressure": 1.0,
   "memory": 1.0,
   "source_counts": {
-    "novel/REWRITTEN_OPENING.md": 11,
+    "novel/REWRITTEN_OPENING.md": 12,
     "creative/luke-bwomph.json": 24,
     "lore/DEEP_LORE.md": 21,
     "world.json": 22,
@@ -10060,14 +10091,19 @@
     "worlds/athletic-commons/README.md": 20,
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
-  "next_region": null,
-  "phase": 2,
+  "next_region": "discovery",
+  "phase": 3,
   "active_region": "complex",
-  "current_phase": "MEMORY",
-  "current_desire_state": "recognition",
-  "current_question": "Which detail remains from the prior state?",
-  "current_narrative_rule": "comparison can become differentiation",
-  "next_relation": null,
+  "current_phase": "ROUTE_OPEN",
+  "current_desire_state": "tension",
+  "current_question": "Which existing relation now becomes traversable?",
+  "current_narrative_rule": "arrival activates aftermath",
+  "next_relation": {
+    "title": "THE WORLD LEAVES A TRACE",
+    "text": "Every visit adds a small piece of history instead of resetting the scene.",
+    "from": "complex",
+    "to": "discovery"
+  },
   "long_play": {
     "cycle": 285,
     "agent": "chase",
@@ -11388,11 +11424,11 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 121,
-    "pulse": 483,
-    "phase": "HOLD",
-    "world_phase": "MEMORY",
+    "pulse": 484,
+    "phase": "EXHALE",
+    "world_phase": "ROUTE_OPEN",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "retain a detail without forcing change"
+    "meaning": "open a route supported by an existing relation"
   }
 }

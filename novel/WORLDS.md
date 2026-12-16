@@ -1255,3 +1255,11 @@ NICK: A detail returns in THE COMPLEX: A passage has appeared beyond the turning
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was projects.json.
 
 Source retained: README.md. Pressure 1.00; memory 1.00.
+
+## THE COMPLEX / pulse 484 / ROUTE_OPEN
+
+SETH: A line becomes visible between THE COMPLEX and DISCOVERY. The archive names the relation "THE WORLD LEAVES A TRACE".
+
+NICK: Every visit adds a small piece of history instead of resetting the scene. The current place remains visible; the route is open, but nobody has crossed it yet.
+
+Source retained: novel/REWRITTEN_OPENING.md. Pressure 1.00; memory 1.00.

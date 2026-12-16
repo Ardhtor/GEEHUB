@@ -1,5 +1,5 @@
 {
-  "pulse": 482,
+  "pulse": 483,
   "events": [
     {
       "pulse": 1,
@@ -9954,6 +9954,37 @@
       "occurred_at": "2026-12-16T19:45:28.490846+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000483",
+      "pulse": 483,
+      "time": "2026-12-16T19:45:40.751082+00:00",
+      "actor": "TYLER",
+      "world": "THE COMPLEX",
+      "region_id": "complex",
+      "previous_region_id": "complex",
+      "phase": "MEMORY",
+      "breath": {
+        "cycle": 121,
+        "pulse": 483,
+        "phase": "HOLD",
+        "world_phase": "MEMORY",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "retain a detail without forcing change"
+      },
+      "source": "README.md",
+      "desire_state": "recognition",
+      "action": "NICK: A detail returns in THE COMPLEX: A passage has appeared beyond the turning. Its ordinary lamp lights the older hall too; the Complex extends the route without removing the first room.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was projects.json.",
+      "narrative_rule": "comparison can become differentiation",
+      "relation": null,
+      "next_region": null,
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-16T19:45:40.751082+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -10005,7 +10036,7 @@
     "athletic-commons": 468.5
   },
   "pressure": 1.0,
-  "memory": 1,
+  "memory": 1.0,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 11,
     "creative/luke-bwomph.json": 24,
@@ -10015,7 +10046,7 @@
     "archive/male-harem/README.md": 18,
     "research/embodied-scale/colossal-escalation.json": 31,
     "projects.json": 11,
-    "README.md": 10,
+    "README.md": 11,
     "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md": 11,
     "index.html": 11,
     "worlds/common-table/README.md": 41,
@@ -10030,12 +10061,12 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 1,
+  "phase": 2,
   "active_region": "complex",
-  "current_phase": "ATMOSPHERE",
-  "current_desire_state": "attention",
-  "current_question": "What does this place do while nobody intervenes?",
-  "current_narrative_rule": "approach extends geography",
+  "current_phase": "MEMORY",
+  "current_desire_state": "recognition",
+  "current_question": "Which detail remains from the prior state?",
+  "current_narrative_rule": "comparison can become differentiation",
   "next_relation": null,
   "long_play": {
     "cycle": 285,
@@ -11357,11 +11388,11 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 121,
-    "pulse": 482,
-    "phase": "INHALE",
-    "world_phase": "ATMOSPHERE",
+    "pulse": 483,
+    "phase": "HOLD",
+    "world_phase": "MEMORY",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "take in the current place and its conditions"
+    "meaning": "retain a detail without forcing change"
   }
 }

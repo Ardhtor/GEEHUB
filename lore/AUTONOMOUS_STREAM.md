@@ -3765,3 +3765,11 @@ SETH: The corridor smells faintly of cedar and warm electronics. A mug has left 
 NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
 
 Rule: approach extends geography
+
+### Pulse 483 — MEMORY / THE COMPLEX / 2026-12-16T19:45:40.751082+00:00
+
+NICK: A detail returns in THE COMPLEX: A passage has appeared beyond the turning. Its ordinary lamp lights the older hall too; the Complex extends the route without removing the first room.
+
+SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was projects.json.
+
+Rule: comparison can become differentiation

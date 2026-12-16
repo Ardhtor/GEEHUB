@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 796,
-  "updated_at": "2026-12-16T19:45:28.591407+00:00",
+  "event_count": 798,
+  "updated_at": "2026-12-16T19:45:40.878014+00:00",
   "current_location": {
     "id": "colossal-escalation",
     "name": "COLOSSAL ESCALATION",
@@ -24,9 +24,9 @@
       "at": "2026-12-16T19:45:28.490846+00:00"
     },
     "TYLER": {
-      "last_event_id": "world-pulse-000480",
+      "last_event_id": "world-pulse-000483",
       "type": "EVENT",
-      "at": "2026-12-16T15:10:27.396329+00:00"
+      "at": "2026-12-16T19:45:40.751082+00:00"
     },
     "KIRK": {
       "last_event_id": "world-pulse-000481",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00313",
+    "id": "northgate-campus-00314",
     "type": "EVENT",
-    "title": "THE QUAD BETWEEN LECTURES",
-    "body": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
-    "at": "2026-12-16T19:45:28.591407+00:00",
+    "title": "SUPPER IN THE COMMON KITCHEN",
+    "body": "The kitchen fills gradually. Someone has put rice on, another is chopping vegetables, and a third is trying to rescue a pan from yesterday. The conversation moves between coursework, a new record, and who has borrowed the good screwdriver. Nobody eats alone unless he wants to.",
+    "at": "2026-12-16T19:45:40.878014+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "world-pulse-000396",
-      "type": "EVENT",
-      "title": "world-pulse-000396",
-      "body": "SETH: The view retreats from doorway to building while the man's face remains recognizable. The first threshold stays visible at the bottom of the scene as a scale memory.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
-      "at": "2026-11-29T16:52:58.053766+00:00",
-      "source": "tractus-world-engine"
-    },
-    {
-      "id": "northgate-campus-00227",
-      "type": "EVENT",
-      "title": "THE MUSIC SOCIETY REHEARSAL",
-      "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
-      "at": "2026-11-29T16:52:58.175320+00:00",
-      "source": "northgate-campus-engine"
-    },
     {
       "id": "world-pulse-000397",
       "type": "EVENT",
@@ -857,15 +841,31 @@
       "body": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
       "at": "2026-12-16T19:45:28.591407+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000483",
+      "type": "EVENT",
+      "title": "world-pulse-000483",
+      "body": "NICK: A detail returns in THE COMPLEX: A passage has appeared beyond the turning. Its ordinary lamp lights the older hall too; the Complex extends the route without removing the first room.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was projects.json.",
+      "at": "2026-12-16T19:45:40.751082+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00314",
+      "type": "EVENT",
+      "title": "SUPPER IN THE COMMON KITCHEN",
+      "body": "The kitchen fills gradually. Someone has put rice on, another is chopping vegetables, and a third is trying to rescue a pan from yesterday. The conversation moves between coursework, a new record, and who has borrowed the good screwdriver. Nobody eats alone unless he wants to.",
+      "at": "2026-12-16T19:45:40.878014+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
     "cycle": 121,
-    "pulse": 482,
-    "phase": "INHALE",
-    "world_phase": "ATMOSPHERE",
+    "pulse": 483,
+    "phase": "HOLD",
+    "world_phase": "MEMORY",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "take in the current place and its conditions"
+    "meaning": "retain a detail without forcing change"
   }
 }

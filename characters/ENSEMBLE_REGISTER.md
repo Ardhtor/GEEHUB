@@ -98,3 +98,14 @@ Kirk's wider circle is made up of tall, big, muscular men: Chad Earl, Dusty Bake
 ## New independent character — 14 December 2026
 
 - **Wade Callahan** — provisional adult character established from a user-approved portrait: short light-brown hair, trimmed beard, exceptionally muscular build, calm expression, and understated manner. No setting, relationship, or chronology is assigned yet. [Record](records/WADE_CALLAHAN.md)
+
+
+## Bodybuilder animation trio — independent gym ensemble
+
+These three provisional fictional adult men were introduced together in the short gym-conversation production. They have their own visual identities, voices, movement signatures, and a limited shared scene history. They are not members of the original Convergence six, are not assumed to belong to another narrative branch, and must not be merged with the five original models in `daddy-pecs-models-01`.
+
+- **Matt** — left-side man; dark wavy hair; quick, playful challenge. [Record](records/MATT_BODYBUILDER.md)
+- **Reed** — centre man; sandy/light-brown hair; primary face and physique continuity from the supplied portrait, including its natural chest-hair revision. [Record](records/REED_BODYBUILDER.md)
+- **Cal** — right-side man; short dark hair and full beard; warm, unhurried encouragement. [Record](records/CAL_BODYBUILDER.md)
+
+Their first exchange is the only established relationship evidence: Matt teases Reed, Reed answers evenly, and Cal invites the next effort. Training rapport is visible; duration of friendship, occupations, homes, accents, measurements, and histories remain open. See the [production project](../production/projects/bodybuilder-trio-gym-001/README.md) and its machine-readable [cast data](../production/projects/bodybuilder-trio-gym-001/cast.json).

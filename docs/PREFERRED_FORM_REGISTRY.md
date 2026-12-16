@@ -135,3 +135,12 @@ A further mythic stage places the same established giant seated within the remai
 Preserve the man's identity, face, beard, established body proportions, and chosen blue-and-white ceremonial clothing and gold adornment for this particular character. Keep the setting recognizably lived-in: surviving interior details, worn furnishings, family photographs, old repairs, dust, and ordinary objects should remain as evidence of the life that preceded the transformation. The scene is a fantastical architectural consequence, not a disaster or injury tableau. Keep the pose calm and inhabitable; the man has settled into an impossible new scale.
 
 For this character, retain natural, slightly enlarged nipples as ordinary anatomical detail, not as a focal point. Keep the presentation nonsexual and consistent with the established bodybuilding portrait direction.
+
+
+### The house becomes an open room — December 2026
+
+Continue beyond the first seated breach. The remaining walls no longer enclose the giant; they become low, broken boundaries around the place where he has settled. Preserve recognizable fragments of the original room—one intact window, a section of wallpaper, a doorway, a lamp, a sofa or chair, photographs still hanging on a surviving wall. These details should not be arranged like props. They should look as though the room was interrupted mid-life and has gradually become the giant's open-air living space.
+
+Let scale register through ordinary use. A familiar chair may rest beside one enormous leg; a doorway may end below his chest; a table may sit within the shadow of his arm. He can lean carefully to retrieve a small object or rest one hand on the surviving wall. His expression remains calm and familiar. The visual interest is not destruction escalating endlessly, but the quiet adjustment of a home to an impossible resident.
+
+Use a wider environmental composition that keeps the entire seated arrangement legible: feet and legs beyond the lower walls, seated support, torso and chest above the wall line, and enough roofline or neighboring architecture to retain a true scale reference. Keep the body massive and continuous; do not shrink the giant to make the house readable.

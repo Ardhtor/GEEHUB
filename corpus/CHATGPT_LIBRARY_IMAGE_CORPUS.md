@@ -317,6 +317,8 @@ These five samples were opened as image files. Their descriptions are direct vis
 
 - [2026-12-16 — Visual batch 001](reviews/2026-12-16-library-visual-batch-001.md): five newest images reviewed; two eligible fictional/generated depictions, two real-person photographs held unclassified, and one generated growth-sequence reference excluded from the filtered appearance set but retained for technique.
 
+- [2026-12-16 — Visual batch 002](reviews/2026-12-16-library-visual-batch-002.md): five next-oldest images reviewed; one generated garage portrait and the user-described Self reference plus one fictional miner illustration eligible; one near-duplicate held for ambiguous provenance; one dashboard retained as UI research.
+
 ## Next analysis pass
 
 Review the full collection in visual batches. Identify duplicates and near-duplicates; group coherent image sequences; separate real-world source photographs from generated and edited work; identify recurring fictional subjects only where continuity is evidenced; and create per-image observations and model links. Do not promote a visual interpretation to canon without an explicit source and review.

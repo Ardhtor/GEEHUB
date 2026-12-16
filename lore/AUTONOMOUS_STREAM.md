@@ -3821,3 +3821,11 @@ NICK: The world crosses the route from DISCOVERY into VEYRTHALIS. The earlier pl
 SETH: Fog, amber woods, Digitorium, Procession, Binding, Temple of Moon. Relation carried forward: THE DOOR REMEMBERS.
 
 Rule: meaningful change becomes an outward-facing signal
+
+### Pulse 490 — ATMOSPHERE / VEYRTHALIS / 2026-12-16T22:41:11.845285+00:00
+
+SETH: Fog threads between amber trunks and softens the stone base of the Digitorium. Blue windows brighten one after another above wet steps, and the Procession remains quiet on its bridge.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Rule: approach extends geography

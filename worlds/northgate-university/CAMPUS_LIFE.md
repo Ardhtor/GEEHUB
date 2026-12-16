@@ -1858,3 +1858,9 @@ Participants: Dan Roman, Elliot Ward, Noah Bell. Location: northgate-university.
 The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.
 
 Participants: Dan Roman, Marek Ionescu, Adrian Varga, Elliot Ward. Location: founders-dormitory. Recorded: 2026-12-16T15:09:46.774871+00:00.
+
+## THE NORTHGATE MATCH — cycle 00311
+
+Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.
+
+Participants: Noah Bell, Adrian Varga, Dan Roman. Location: northgate-university. Recorded: 2026-12-16T15:10:27.549067+00:00.

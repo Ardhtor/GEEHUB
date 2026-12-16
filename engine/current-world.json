@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 806,
-  "updated_at": "2026-12-16T22:39:28.022732+00:00",
+  "event_count": 808,
+  "updated_at": "2026-12-16T22:40:18.447502+00:00",
   "current_location": {
     "id": "colossal-escalation",
     "name": "COLOSSAL ESCALATION",
@@ -29,9 +29,9 @@
       "at": "2026-12-16T22:39:27.928913+00:00"
     },
     "KIRK": {
-      "last_event_id": "world-pulse-000484",
+      "last_event_id": "world-pulse-000488",
       "type": "EVENT",
-      "at": "2026-12-16T19:48:48.883626+00:00"
+      "at": "2026-12-16T22:40:18.317390+00:00"
     },
     "JOSEPH": {
       "last_event_id": "world-pulse-000485",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00318",
+    "id": "northgate-campus-00319",
     "type": "EVENT",
-    "title": "THE MUSIC SOCIETY REHEARSAL",
-    "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
-    "at": "2026-12-16T22:39:28.022732+00:00",
+    "title": "THE COURTYARD AFTER RAIN",
+    "body": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
+    "at": "2026-12-16T22:40:18.447502+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "world-pulse-000401",
-      "type": "EVENT",
-      "title": "world-pulse-000401",
-      "body": "NICK: A detail returns in MUSCLE MYTH: Footsteps cross the stone. A man near the arch shifts his chair to make room beside him, without bowing or announcing that anything has happened.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was lore/MUSCLE_MYTH_GENTLE_KING_LION.md.",
-      "at": "2026-11-29T16:56:24.414502+00:00",
-      "source": "tractus-world-engine"
-    },
-    {
-      "id": "northgate-campus-00232",
-      "type": "EVENT",
-      "title": "A ROOM FULL OF PROJECTS",
-      "body": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
-      "at": "2026-11-29T16:56:24.526708+00:00",
-      "source": "northgate-campus-engine"
-    },
     {
       "id": "world-pulse-000402",
       "type": "EVENT",
@@ -857,15 +841,31 @@
       "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
       "at": "2026-12-16T22:39:28.022732+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000488",
+      "type": "EVENT",
+      "title": "world-pulse-000488",
+      "body": "SETH: A line becomes visible between DISCOVERY and VEYRTHALIS. The archive names the relation \"THE DOOR REMEMBERS\".\n\nNICK: A new encounter illuminates an older node that had been waiting for it. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "at": "2026-12-16T22:40:18.317390+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00319",
+      "type": "EVENT",
+      "title": "THE COURTYARD AFTER RAIN",
+      "body": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
+      "at": "2026-12-16T22:40:18.447502+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
     "cycle": 122,
-    "pulse": 487,
-    "phase": "HOLD",
-    "world_phase": "MEMORY",
+    "pulse": 488,
+    "phase": "EXHALE",
+    "world_phase": "ROUTE_OPEN",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "retain a detail without forcing change"
+    "meaning": "open a route supported by an existing relation"
   }
 }

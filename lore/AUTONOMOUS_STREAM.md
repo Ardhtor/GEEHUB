@@ -3805,3 +3805,11 @@ NICK: A detail returns in DISCOVERY: The fog comes closer to the road and reveal
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was README.md.
 
 Rule: comparison can become differentiation
+
+### Pulse 488 — ROUTE_OPEN / DISCOVERY / 2026-12-16T22:40:18.317390+00:00
+
+SETH: A line becomes visible between DISCOVERY and VEYRTHALIS. The archive names the relation "THE DOOR REMEMBERS".
+
+NICK: A new encounter illuminates an older node that had been waiting for it. The current place remains visible; the route is open, but nobody has crossed it yet.
+
+Rule: arrival activates aftermath

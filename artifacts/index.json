@@ -31917,6 +31917,114 @@
       "canon": "unclassified",
       "dreamable": true,
       "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "activity-world-pulse-000488",
+      "created_at": "2026-12-16T22:40:18.317390+00:00",
+      "source": "tractus-world-engine",
+      "kind": "activity-event",
+      "title": "DISCOVERY",
+      "content": "SETH: A line becomes visible between DISCOVERY and VEYRTHALIS. The archive names the relation \"THE DOOR REMEMBERS\".\n\nNICK: A new encounter illuminates an older node that had been waiting for it. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "lineage": {
+        "event_id": "world-pulse-000488",
+        "event": {
+          "id": "world-pulse-000488",
+          "pulse": 488,
+          "time": "2026-12-16T22:40:18.317390+00:00",
+          "actor": "KIRK",
+          "world": "DISCOVERY",
+          "region_id": "discovery",
+          "previous_region_id": "discovery",
+          "phase": "ROUTE_OPEN",
+          "breath": {
+            "cycle": 122,
+            "pulse": 488,
+            "phase": "EXHALE",
+            "world_phase": "ROUTE_OPEN",
+            "target_interval_minutes": 15,
+            "cycle_minutes": 60,
+            "meaning": "open a route supported by an existing relation"
+          },
+          "source": "README.md",
+          "desire_state": "tension",
+          "action": "SETH: A line becomes visible between DISCOVERY and VEYRTHALIS. The archive names the relation \"THE DOOR REMEMBERS\".\n\nNICK: A new encounter illuminates an older node that had been waiting for it. The current place remains visible; the route is open, but nobody has crossed it yet.",
+          "narrative_rule": "arrival activates aftermath",
+          "relation": "THE DOOR REMEMBERS",
+          "next_region": "veyrthalis",
+          "pressure": 1.0,
+          "memory": 1.0,
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-16T22:40:18.317390+00:00",
+          "inscription": "same-event",
+          "inscription_source": "tractus-world-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "world-production-000488",
+      "created_at": "2026-12-16T22:40:18.317390+00:00",
+      "source": "GEEHUB autonomous world engine",
+      "kind": "world-production",
+      "title": "ROUTE_OPEN / DISCOVERY / README.md",
+      "content": "SETH: A line becomes visible between DISCOVERY and VEYRTHALIS. The archive names the relation \"THE DOOR REMEMBERS\".\n\nNICK: A new encounter illuminates an older node that had been waiting for it. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "production_note": "The world resolved its route_open rule and retained the earlier state. Breath exhale / cycle 122.",
+      "lineage": {
+        "pulse": 488,
+        "actor": "KIRK",
+        "world": "DISCOVERY",
+        "region_id": "discovery",
+        "source": "README.md",
+        "phase": "ROUTE_OPEN",
+        "breath": {
+          "cycle": 122,
+          "pulse": 488,
+          "phase": "EXHALE",
+          "world_phase": "ROUTE_OPEN",
+          "target_interval_minutes": 15,
+          "cycle_minutes": 60,
+          "meaning": "open a route supported by an existing relation"
+        },
+        "relation": "THE DOOR REMEMBERS"
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue the retained world state"
+    },
+    {
+      "id": "activity-northgate-campus-00319",
+      "created_at": "2026-12-16T22:40:18.447502+00:00",
+      "source": "northgate-campus-engine",
+      "kind": "activity-event",
+      "title": "THE COURTYARD AFTER RAIN",
+      "content": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
+      "lineage": {
+        "event_id": "northgate-campus-00319",
+        "event": {
+          "id": "northgate-campus-00319",
+          "cycle": 319,
+          "world_pulse": 488,
+          "at": "2026-12-16T22:40:18.447502+00:00",
+          "region": "founders-dormitory",
+          "title": "THE COURTYARD AFTER RAIN",
+          "kind": "social",
+          "participants": [
+            "Marek Ionescu",
+            "Noah Bell",
+            "Adrian Varga"
+          ],
+          "description": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-16T22:40:18.447502+00:00",
+          "inscription": "same-event",
+          "inscription_source": "northgate-campus-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
     }
   ]
 }

@@ -179,6 +179,55 @@
         "Do surviving Flash game posts or SWFs correspond to this requested interaction?",
         "Can the proposal be linked to a later creator-authored game, or should it remain an unrealized audience request?"
       ]
+    },
+    {
+      "id": "tech-bedroom-growth-pinning-locking",
+      "date": "2023-06-09",
+      "subject": "Bedroom Growth Technical Study",
+      "evidence_type": "creator-statement",
+      "source": "https://www.patreon.com/hulumscave/posts/bedroom-growth-84293264",
+      "claim": "Creator states that body movements were being explored using pinning/locking body parts, and that the technique was used frequently afterwards.",
+      "confidence": "high-for-creator-statement",
+      "media_inspected": false,
+      "limitations": "Only public text was inspected. The linked video and MEGA payload were not retrieved. No specific rig, constraint graph, body regions, blend method or deformation result can be asserted.",
+      "engineering_questions": [
+        "Which body landmarks remain fixed during growth?",
+        "Are pinned regions world-space, local-space, surface-attached or camera-relative?",
+        "How are constraints released or blended as scale changes?",
+        "Does pinning preserve contact with furniture/floor, or only preserve pose?"
+      ]
+    },
+    {
+      "id": "tech-remote-cloud-gpu-workflow-2026",
+      "date": "2026-09-01",
+      "subject": "Growing with Coach / Blackridge production interruption",
+      "evidence_type": "creator-statement",
+      "source": "https://www.patreon.com/hulumscave/posts/91-growing-with-168249936",
+      "claim": "Creator reports remote desktop failure while away from home, two weeks of Blackridge work inaccessible at that time, and a pivot to one month of paid cloud-GPU capacity to start the Coach/Jock video.",
+      "confidence": "high-for-creator-statement",
+      "media_inspected": false,
+      "limitations": "No cloud provider, GPU model, render backend, storage topology, or synchronization mechanism is named. The post describes a workflow incident, not a technical benchmark.",
+      "engineering_questions": [
+        "Separate source project, render cache, and delivery artifacts?",
+        "How was work recovered after the remote access outage?",
+        "Did cloud GPU support the same generation workflow or a different one?"
+      ]
+    },
+    {
+      "id": "tech-reference-input-model-2026",
+      "date": "2026-08-05",
+      "subject": "Edging Growth - Final",
+      "evidence_type": "creator-statement",
+      "source": "https://www.patreon.com/hulumscave/posts/edging-growth-165862868",
+      "claim": "Creator reports testing a newly open-source model announced on 2026-07-31, said to accept up to nine image, video and audio references per prompt.",
+      "confidence": "high-for-creator-statement; model-identity-unresolved",
+      "media_inspected": false,
+      "limitations": "The model is not named in visible text. No actual prompt, reference bundle, outputs or comparative test was inspected.",
+      "engineering_questions": [
+        "Were references used for identity, motion, scene, sound, or style?",
+        "How were multiple modalities weighted and ordered?",
+        "Was the model used in the finished Edging Growth or only planned for the Maddox/Warren scene?"
+      ]
     }
   ],
   "material_inspection_fields": [

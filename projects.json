@@ -2383,5 +2383,36 @@
       "production",
       "Library"
     ]
+  },
+  {
+    "id": "bodybuilder-trio-gym-001",
+    "name": "Bodybuilder Trio — Gym Conversation",
+    "group": "production",
+    "status": "active",
+    "kind": "video-production",
+    "repo": "Ardhtor/GEEHUB",
+    "path": "/production/projects/bodybuilder-trio-gym-001/README.md",
+    "description": "Three provisional fictional adult bodybuilders—Matt, Reed, and Cal—with persistent individual appearance, voice, movement, temperament, and relationship records; first rendered gym-conversation montage and media provenance.",
+    "related": [
+      "character-records",
+      "daddy-pecs-models-01",
+      "visual-evidence-ledger"
+    ],
+    "character_records": [
+      "characters/records/MATT_BODYBUILDER.md",
+      "characters/records/REED_BODYBUILDER.md",
+      "characters/records/CAL_BODYBUILDER.md"
+    ],
+    "production_manifest": "/production/projects/bodybuilder-trio-gym-001/production.json",
+    "cast_data": "/production/projects/bodybuilder-trio-gym-001/cast.json",
+    "tags": [
+      "bodybuilder",
+      "trio",
+      "animation",
+      "voice",
+      "movement",
+      "character-continuity",
+      "gym"
+    ]
   }
 ]

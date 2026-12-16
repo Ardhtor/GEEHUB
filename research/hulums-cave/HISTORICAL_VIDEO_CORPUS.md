@@ -395,3 +395,54 @@ On 2026-12-09, public Patreon search results returned a creator profile describi
 Sources: https://archive.musclegrowth.net/threads/11751-p7.html ; https://www.patreon.com/hulumscave/about ; https://www.patreon.com/hulumscave
 
 Retrieval boundary: direct page opens of the reconstructed Blogspot URLs failed in the research browser on 2026-12-09. No comic images, videos, SWFs, or project files were recovered.
+
+
+## 2026-12-16 — Creator sitemap, recovered-work lineage, and production-process evidence
+
+The creator-controlled Patreon sitemap provides a substantially better index than search snippets alone. It lists numbered 2026 works and links each entry to a creator post. The current visible sequence includes #91 *Growing with Coach - WIP 1* (1 September 2026), #90 *Blackridge 2 - WIP 1* (6 September), #89 *Blackridge 2 - Final Video* (11 September), #88 *Growing with Coach - WIP 2* (21 September), #87 *Growing with Coach - Final Video* (8 October), a 26 October multi-video update describing works #84–86, #83 *Camping Growth Final* (19 November), and #82 *Retro Locker Room Growth* (7 December). The sequence numbers decrease as the publication dates become more recent in this visible run; do not sort the catalogue numerically as if higher numbers were newer. Publication date and work number are separate fields.
+
+### Growing with Coach and Blackridge: parallel production threads
+
+The creator's 1 September WIP note describes a production interruption: while away from home, a remote-desktop connection failed during work on the Maddox/Warren Blackridge sequence. The creator says approximately two weeks of work were inaccessible at that point. They pivoted to a month of paid cloud-GPU capacity and began a Coach/Jock growth video; the Blackridge WIP was subsequently ready. The creator explicitly says the incident caused a rethink of workflow. This is valuable production-history evidence, but it does not identify the cloud provider, GPU, generation model, project storage, or recovery mechanism.
+
+The 11 September Blackridge 2 final note says the last portion added Officer Maddox's climax and foreshadowing for Bane, the character from the first video. The 8 October Growing with Coach final note says the desired scene took more attempts than expected; the creator confirms a Part 2 exists in the original concept and is intended, but deferred while another project is made. These notes establish two parallel narrative projects and a creator-described continuity link, without permitting any claims about exact shot content or visual execution.
+
+### Explicit distinction: same concept, not remake
+
+The 5 August *Edging Growth - Final* post is unusually useful terminology evidence. The creator says it is not a remake, but uses the same concept as the old work. This must remain a same-concept relationship, not be normalized into a remake record. The same post describes testing a newly open-source model announced on 31 July, said by the creator to accept up to nine image, video and audio references per prompt. The visible text does not name the model or establish that it was used in the finished Edging Growth; the creator says they planned to test it on a separate Maddox/Warren scene.
+
+The 19 November *Camping Growth Final* note says the next cleanup target would be Edging Growth. The creator names three concrete intended improvements: the climax, bad transitions, and the pacing/excitement of the early beginning and growth. This is unusually specific self-critique and should guide later timestamped comparison if both versions are accessible. It is not evidence that the cleanup has been published or completed.
+
+### Technical anchor: pinning/locking body parts
+
+The 9 June 2023 *Bedroom Growth Technical Study (Archive)* post is the strongest direct technical statement recovered in this pass. The creator says the video was rendered at lower resolution and that they were testing body movements using “pinning/locking” body parts; they add that they use the technique frequently now. This establishes a creator-identified technique lineage, but not its implementation. No assumption should be made about bones, constraints, mesh pinning, local/world-space anchoring, or blend curves until the actual media or project is inspected. The linked MEGA resource was visible as a link, but its payload was not retrieved.
+
+### Archive identity and reuse
+
+The creator's 27 June 2023 *Ultra Size 1 & 2 (Archive)* post says the installments are back and that, on rereading them, a full-animation reboot seemed worthwhile. The 29 June post identifies installments 3, 4 and 5 as the remaining installments “for now”. Together, these posts establish a five-installment archived work identity and a stated reboot aspiration, not a completed animated reboot.
+
+The 24 June 2023 *The Forest (Archive)* post explicitly calls it the original forest growth and says the same set was used again for the Tarzan growth video. This is direct creator evidence of set reuse across separate works. It is distinct from the 2026 *Camping Growth* relationship: the creator explicitly says Camping has a slight nod to the old forest video but is not a reboot. These two relationships should not be collapsed.
+
+The 9 June 2023 *Silver Linings! Old footage found!* preview says that while looking for source files for material lost on NewTumbl, the creator found footage thought lost with a corrupt hard drive in early career. The public preview is truncated. Which works were recovered, whether the files are source projects or rendered footage, and their dates remain unknown.
+
+The 6 July 2023 *Flash Games (Archive)* preview contains a creator recollection that the first animated growth the creator watched was Flash videos by an animator using the name Sephiroth, which motivated learning the craft. The actual post body and SWF links are locked. This is an early-influence statement, not evidence that Sephiroth authored Hulum's later games or that any particular SWF is currently recoverable.
+
+### Research implications
+
+Three high-value threads now have direct creator support: (1) pinning/locking as a reusable body-motion technique; (2) set reuse as a deliberate production practice; and (3) iteration quality criteria expressed in terms of climax, transitions, and pacing. The workflow interruption also shows that production continuity depends on remote access, project availability and GPU capacity—not only on the generative model.
+
+Source links:
+- Creator sitemap: https://www.patreon.com/hulumscave/sitemap
+- Growing with Coach WIP 1: https://www.patreon.com/hulumscave/posts/91-growing-with-168249936
+- Blackridge 2 Final: https://www.patreon.com/hulumscave/posts/89-blackridge-2-169196706
+- Growing with Coach Final: https://www.patreon.com/hulumscave/posts/87-growing-with-171823559
+- Camping Growth Final: https://www.patreon.com/hulumscave/posts/83-camping-final-175835193
+- Edging Growth Final: https://www.patreon.com/hulumscave/posts/edging-growth-165862868
+- Bedroom Growth Technical Study: https://www.patreon.com/hulumscave/posts/bedroom-growth-84293264
+- Flash Games archive: https://www.patreon.com/hulumscave/posts/flash-games-85678874
+- Ultra Size archive 1–2: https://www.patreon.com/hulumscave/posts/ultra-size-1-2-85223367
+- Ultra Size archive 3–5: https://www.patreon.com/hulumscave/posts/ultra-size-3-4-5-85306577
+- The Forest archive: https://www.patreon.com/hulumscave/posts/forest-archive-85070066
+- Old footage found: https://www.patreon.com/hulumscave/posts/silver-linings-84337220
+
+**Access boundary:** these are creator-controlled page texts and sitemap metadata. Most linked videos and archive payloads remain member-gated or otherwise uninspected. No frame-level, audio, rig, material, lighting, SWF, or source-project inspection is claimed.

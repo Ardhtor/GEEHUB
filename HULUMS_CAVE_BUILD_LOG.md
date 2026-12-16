@@ -277,3 +277,18 @@ The updated Python source and Blender test were committed. The test still requir
 ### Research boundary
 This is the project charter and first study design, not a claim that the source works have now been inspected. Priority original media payloads still need retrieval and timestamped audiovisual analysis. The first scene study must be informed by those observations and remain an original GEEHUB work.
 
+
+
+## 2026-12-16 — Creator sitemap and technical lineage research
+
+- Inspected the creator-controlled Patreon sitemap and enumerated the visible 2026 numbered sequence: #91 Growing with Coach WIP 1 (Sep 1), #90 Blackridge 2 WIP 1 (Sep 6), #89 Blackridge 2 Final (Sep 11), #88 Growing with Coach WIP 2 (Sep 21), #87 Growing with Coach Final (Oct 8), #84–86 described in the Oct 26 multi-video update, #83 Camping Growth Final (Nov 19), and #82 Retro Locker Room Growth (Dec 7).
+- Preserved publication dates independently of work sequence numbers; the visible sequence numbers decrease as publication dates become more recent.
+- Added creator text for Growing with Coach and Blackridge, including the remote-desktop failure, two weeks of inaccessible work at the time, paid cloud-GPU pivot, explicit Blackridge sequel foreshadowing, and deferred Coach Part 2.
+- Recorded the creator's explicit distinction that Edging Growth is the same concept as an older work but is not a remake. Added the creator's specific intended cleanup criteria: climax, transitions and early pacing.
+- Added a technical evidence record for the 2023 Bedroom Growth Technical Study: creator states pinning/locking body parts was tested and later used frequently. No rig implementation is inferred.
+- Strengthened archive lineage: Ultra Size 1–5 archive posts and creator's full-animation reboot aspiration; Forest set reused for Tarzan growth; Camping is a nod but explicitly not a reboot; Old Footage Found indicates recovery after NewTumbl loss and a corrupt hard drive; Flash Games preview identifies Sephiroth as an early influence.
+- Updated structured work, post, technical-evidence and video/game/comic recovery records. All source references are creator-controlled Patreon pages.
+- Validated JSON before writing and will fetch all modified files back for post-commit validation.
+
+### Verification boundary
+The sitemap and public creator text were inspected. No member-gated media, SWF, source project, image sequence, video frames, audio, rig, materials or lighting were inspected. The MEGA link in the Bedroom Growth technical post was not retrieved. The Old Footage Found post body remains truncated; specific recovered work identities remain unresolved.

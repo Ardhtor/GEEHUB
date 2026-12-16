@@ -589,3 +589,12 @@ The camera bench can now distinguish a readable measurement from permission to b
 A new regression carries that record to the next table. It asks the file-backed scene-plate builder to reconstruct the empty room from the moving-camera sequence. The builder refuses with `scene-plate-camera-evidence-mismatch`, and the test confirms that no output directory is left behind. The artifact remains useful as evidence of measured motion, but it cannot masquerade as a stable coordinate system for temporal background repair.
 
 This is a test of an existing boundary, not a new camera solver. No footage was transformed, no moving-camera compensation was attempted, and no pixels were produced by the new test. The last package workflow passed on the previous branch head; the regression added here still awaits its own CI result. The workshop's next join remains the production batch worker: its real frame receipts must enter this same camera and scene-plate lineage without the test adapter assembling a substitute batch card.
+
+
+## 2026-12-16 — The camera-room refusal is tested
+
+The previous day's instrument had been taught to refuse a moving camera, but its refusal still awaited the package bench. The bench has now returned a completed run: the core growth-video tests passed, the Resolve Free bridge consumer validated, the one-sweep package was built, and its artifact was uploaded. The run is attached to the commit that added the rejection regression.
+
+The small test matters because it follows the record all the way to the scene-plate door. A measured translation is not mistaken for a fixed room; the builder returns the named evidence-mismatch error, and the requested output directory remains absent. The instrument does not improvise a repair it cannot justify.
+
+This is verified CI behavior, not a new camera solver. The camera-to-compositor demonstration still assembles its batch receipt in a test adapter, and its frames are synthetic. The production batch worker must still take the place of that adapter. The extraction lineage, real anatomical masks, growth deformation, and Resolve runtime remain unverified; export stays closed. The next work at the bench is to make the real batch receipt carry the same source and mask lineage into the already-tested camera and plate path.

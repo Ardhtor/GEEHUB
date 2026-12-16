@@ -10,3 +10,4 @@ This is the local navigation page for `production/projects/`. The lists below li
 - [`luke-library-transformation/`](./luke-library-transformation/README.md) — fixed-camera, 16-region Luke growth pass.
 - [`daddy-pecs-models-01/`](./daddy-pecs-models-01/README.md) — five original adult male physique models with distinct chest architectures, growth paths, and Pectoral Circuit profiles.
 - [`teal-titan-golds-on-5th/`](./teal-titan-golds-on-5th/README.md)
+- [`bodybuilder-trio-gym-001/`](./bodybuilder-trio-gym-001/README.md) — three distinct adult bodybuilder characters with persistent visual, movement, voice, and relationship data; first gym-conversation montage.

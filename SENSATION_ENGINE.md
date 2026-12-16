@@ -160,3 +160,12 @@ For a specifically established character whose clothing and adornment have alrea
 After the seated breach, continue the scene through its quiet aftermath rather than automatically increasing the destruction. The surviving walls become low boundaries around an open-air living space. Retain specific fragments of the former room—a window, wallpaper, doorway, lamp, sofa, family photographs, or a familiar table—placed as they were left, not as decorative miniature props. The room should appear interrupted mid-life and slowly re-inhabited at a new scale.
 
 Make the new scale visible through ordinary relationships: a chair beside one leg, a doorway below chest height, a table in the shadow of an arm, one hand resting carefully on a surviving wall. The giant's posture is settled and considerate; his face remains recognizable and relaxed. The next visual reward is adaptation, not more rubble. A wider composition should show feet and legs beyond the lower walls, seated support, torso and chest above the wall line, and a roofline or neighboring building for scale. Never reduce the body to make the architecture legible.
+
+
+## Relational visual coverage: place → pair → group → detail → return
+
+Do not rely on isolated hero portraits to communicate physique or scale. Establish the environment first, then show the subject in a full-body view, add a second person or familiar object as a scale comparator, widen to a group composition, cut to an expression or material detail, and return to the environment. This sequence makes anatomy, personality, social geography, and place legible together.
+
+Preserve individual identity through face, hair, beard, expression, stance, and manner. A group is not a row of interchangeable physiques: give each man a distinct silhouette and a real spatial relationship to the others. Use doors, equipment, windows, walls, furniture, and neighboring buildings as scale witnesses. Camera distance and perspective must not be mistaken for anatomical growth.
+
+Treat stylized 3D as a deliberate rendering mode with consistent surface response, facial detail, muscle transitions, and proportions. Do not accidentally combine simplified geometry with random photorealistic skin noise. The source study is visual reference only; it does not establish canon characters or story events. New project outputs remain non-explicit.

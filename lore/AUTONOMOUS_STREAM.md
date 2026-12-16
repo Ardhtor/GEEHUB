@@ -3813,3 +3813,11 @@ SETH: A line becomes visible between DISCOVERY and VEYRTHALIS. The archive names
 NICK: A new encounter illuminates an older node that had been waiting for it. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Rule: arrival activates aftermath
+
+### Pulse 489 — CROSSING / VEYRTHALIS / 2026-12-16T22:40:32.402994+00:00
+
+NICK: The world crosses the route from DISCOVERY into VEYRTHALIS. The earlier place remains in the history; this is a crossing, not a replacement.
+
+SETH: Fog, amber woods, Digitorium, Procession, Binding, Temple of Moon. Relation carried forward: THE DOOR REMEMBERS.
+
+Rule: meaningful change becomes an outward-facing signal

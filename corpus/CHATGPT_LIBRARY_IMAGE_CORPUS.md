@@ -313,6 +313,10 @@ These five samples were opened as image files. Their descriptions are direct vis
 | 272 | `/Muscle clash in dramatic gym showdown.png` | `libfile_e0609b7c36a08191adb0870ed8cf9da5` | 2026-01-09T17:24:26.996461+00:00 |
 | 273 | `/Physical transformation through three stages.png` | `libfile_c37d11f336608191a364d9e02b4a02d0` | 2026-01-09T13:15:38.592094+00:00 |
 
+## Completed visual reviews
+
+- [2026-12-16 — Visual batch 001](reviews/2026-12-16-library-visual-batch-001.md): five newest images reviewed; two eligible fictional/generated depictions, two real-person photographs held unclassified, and one generated growth-sequence reference excluded from the filtered appearance set but retained for technique.
+
 ## Next analysis pass
 
 Review the full collection in visual batches. Identify duplicates and near-duplicates; group coherent image sequences; separate real-world source photographs from generated and edited work; identify recurring fictional subjects only where continuity is evidenced; and create per-image observations and model links. Do not promote a visual interpretation to canon without an explicit source and review.

@@ -2279,5 +2279,34 @@
       "growth-study-001",
       "geehub-studio"
     ]
+  },
+  {
+    "id": "bodybuilder-trio-gym-001",
+    "name": "Bodybuilder Trio — Gym Conversation",
+    "group": "production",
+    "status": "active",
+    "kind": "production-project",
+    "path": "../production/projects/bodybuilder-trio-gym-001/README.md",
+    "summary": "Three distinct adult bodybuilder characters with persistent visual, voice, movement, temperament, and relationship data. The first gym exchange has a rendered montage, dialogue track, and explicit next gates for rigged motion and lip-sync.",
+    "description": "Matt, Reed, and Cal are kept separate from the five-man Daddy Pecs lineup. Their individual character records and machine-readable cast manifest preserve identity across images, animation, dialogue, and later growth stages.",
+    "character_records": [
+      "characters/records/MATT_BODYBUILDER.md",
+      "characters/records/REED_BODYBUILDER.md",
+      "characters/records/CAL_BODYBUILDER.md"
+    ],
+    "related": [
+      "character-records",
+      "daddy-pecs-models-01",
+      "visual-evidence-ledger"
+    ],
+    "tags": [
+      "bodybuilder",
+      "trio",
+      "animation",
+      "voice",
+      "movement",
+      "character-continuity",
+      "gym"
+    ]
   }
 ]

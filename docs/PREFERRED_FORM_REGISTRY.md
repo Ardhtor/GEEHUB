@@ -144,3 +144,8 @@ Continue beyond the first seated breach. The remaining walls no longer enclose t
 Let scale register through ordinary use. A familiar chair may rest beside one enormous leg; a doorway may end below his chest; a table may sit within the shadow of his arm. He can lean carefully to retrieve a small object or rest one hand on the surviving wall. His expression remains calm and familiar. The visual interest is not destruction escalating endlessly, but the quiet adjustment of a home to an impossible resident.
 
 Use a wider environmental composition that keeps the entire seated arrangement legible: feet and legs beyond the lower walls, seated support, torso and chest above the wall line, and enough roofline or neighboring architecture to retain a true scale reference. Keep the body massive and continuous; do not shrink the giant to make the house readable.
+
+
+### Ensemble and environmental visual grammar — December 2026
+
+A user-supplied stylized 3D video study establishes a useful production lesson: physique reads most clearly when framed relationally. Use place, pair, group, detail, and return as a repeatable shot progression. Establish a recognizable environment; show a full-body silhouette; introduce another character for proportion and social presence; widen to a group; move close for expression; then return to the location to show what has changed. Preserve each man's face, hair, beard, bearing, and silhouette as identity anchors. Keep stylized 3D rendering internally consistent rather than mixing arbitrary levels of facial and skin realism. This is a visual-production reference, not canon for the clip's characters or events.

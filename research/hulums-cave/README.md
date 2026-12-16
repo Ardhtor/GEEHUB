@@ -47,3 +47,10 @@ Every iteration should, where applicable, update HISTORICAL_VIDEO_CORPUS.md and 
 The 2009 Evolution Forum page 7 now has a structured reception record through posts #264–280: the attributed Quickie derivative collaboration, audience requests for interactive and simultaneous growth formats, the Bully sequel disagreement, and repeated face/teeth critique. Exact creator-posted Blogspot slugs have been corrected in the recovery catalogue. The current research browser could not open the old Blogspot pages.
 
 A current public Patreon profile snapshot is recorded, but crawl counters conflict and are not used as a trend. Continue prioritizing authorized retrieval of Ultra Size comic images, old videos, and Flash SWFs before making visual or technical claims.
+
+
+## 2026-12-16 creator sitemap and process-evidence pass
+
+The creator-controlled Patreon sitemap is now a first-class index source for publication dates, numbered works, WIP/final relationships, and historical archive posts. The visible 2026 sequence includes #91–#82; preserve sequence numbers separately from publication dates and do not infer ordering from the number alone. See HISTORICAL_VIDEO_CORPUS.md and post-index.json.
+
+New creator statements establish pinning/locking body parts as a reusable motion technique (Bedroom Growth Technical Study, 2023), Forest set reuse for Tarzan growth, an Ultra Size 1–5 archive and stated full-animation reboot aspiration, and a same-concept-but-not-remake distinction for Edging Growth. Production notes now capture the remote-desktop interruption and cloud-GPU pivot during Blackridge/Growing with Coach production. No actual video or source media was inspected in this pass.

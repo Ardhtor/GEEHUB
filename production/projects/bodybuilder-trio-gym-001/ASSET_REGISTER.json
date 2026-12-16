@@ -1,0 +1,98 @@
+{
+  "schema": "geehub.asset-register/1",
+  "project": "bodybuilder-trio-gym-001",
+  "status": "rendered",
+  "assets": [
+    {
+      "id": "gym-conversation-001-mp4",
+      "kind": "video",
+      "filename": "bodybuilders_scene.mp4",
+      "local_path": "/mnt/data/bodybuilder_scene/bodybuilders_scene.mp4",
+      "conversation_file_id": "file_00000000104c81f5940ca37fa4cf7b45",
+      "status": "rendered-local-verified",
+      "bytes": 718926,
+      "duration_seconds": 4.09102,
+      "video": {
+        "codec": "h264",
+        "width": 760,
+        "height": 674,
+        "fps": "15/1"
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate_hz": 22050,
+        "channels": 1
+      },
+      "sha256": "2fc636df8f254fc5f7d15be8ff7c5b3d287da5abd0f44f51997f245203886469",
+      "archive_status": "not-yet-archived-to-dropbox"
+    },
+    {
+      "id": "gym-conversation-001-gif",
+      "kind": "animated-image",
+      "filename": "bodybuilders_scene.gif",
+      "local_path": "/mnt/data/bodybuilder_scene/bodybuilders_scene.gif",
+      "conversation_file_id": "file_00000000fc3c81f5ba7991396aee5ed0",
+      "status": "rendered-local-verified",
+      "bytes": 1058813,
+      "dimensions": "380x337",
+      "frames": 12,
+      "sha256": "5ef32f8702a1d8b309117e2889b199069f864c672d5045bd246e770809a0a59c",
+      "archive_status": "not-yet-archived-to-dropbox"
+    },
+    {
+      "id": "gym-conversation-001-dialogue",
+      "kind": "audio",
+      "filename": "bodybuilders_dialogue.mp3",
+      "local_path": "/mnt/data/bodybuilder_scene/bodybuilders_dialogue.mp3",
+      "conversation_file_id": "file_0000000066b481f59235f4b8f5ec1679",
+      "status": "rendered-local-verified",
+      "bytes": 83635,
+      "duration_seconds": 4.153469,
+      "codec": "mp3",
+      "sample_rate_hz": 22050,
+      "channels": 1,
+      "sha256": "30de35580a5935dec8353a9b1d2fe4adfba313344e0637ed4f82667601acc585",
+      "archive_status": "not-yet-archived-to-dropbox"
+    },
+    {
+      "id": "gym-conversation-001-contact-sheet",
+      "kind": "storyboard-image",
+      "filename": "contact.png",
+      "local_path": "/mnt/data/bodybuilder_scene/contact.png",
+      "conversation_file_id": "file_00000000bb4081f59ec98477cdf44e74",
+      "status": "generated-local",
+      "bytes": 1951366,
+      "dimensions": "1520x1011",
+      "frames": 12,
+      "sha256": "f3b01a7845b1883115ed1e675e85cb4707ec33c7f6bbaea8a5e90ebb1d5e1624",
+      "archive_status": "not-yet-archived-to-dropbox"
+    },
+    {
+      "id": "reed-source-portrait",
+      "kind": "user-supplied-image-reference",
+      "filename": "Hyper-Muscular Bodybuilder Portrait(1).png",
+      "conversation_file_id": "file_000000001adc81f593c2b93609344207",
+      "status": "source-reference",
+      "character_id": "bodybuilder-reed-01",
+      "usage": "primary facial and physique reference"
+    },
+    {
+      "id": "reed-natural-chest-hair-revision",
+      "kind": "generated-image-reference",
+      "filename": "a_realistic_high_detail_close_up_high_resolutio.png",
+      "conversation_file_id": "file_0000000094e881f58751177fdc6af3d1",
+      "status": "generated-reference",
+      "character_id": "bodybuilder-reed-01",
+      "usage": "natural chest-hair appearance and surface-detail reference"
+    },
+    {
+      "id": "gym-conversation-001-storyboard-source",
+      "kind": "generated-storyboard",
+      "filename": "a_4x3_collage_filmstrip_style_image_12_panels_sh.png",
+      "conversation_file_id": "file_000000007f4481f5b2117a99247d7247",
+      "status": "generated-reference",
+      "usage": "three-man scene positions and gesture sequence"
+    }
+  ],
+  "provenanceRule": "Do not mark a source as inspected or an output as rendered until the actual media has been opened and verified. The three-man storyboard and output files are current-session artifacts; Dropbox archival is still pending."
+}

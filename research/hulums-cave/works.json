@@ -30,7 +30,7 @@
       "related": [
         "hc-camping-growth"
       ],
-      "notes": "Archive contains WIP sequence, audio work, final video, and 1080p version. Creator later described Camping Growth as a nod to an old forest growth video, not a reboot."
+      "notes": "Archive contains WIP sequence, audio work, final video, and 1080p version. Creator later described Camping Growth as a nod to an old forest growth video, not a reboot. Creator confirms the original Forest set was reused for the Tarzan growth video (2023-06-24 archive note). This is set reuse, not evidence that the later Camping Growth is a remake; creator explicitly says Camping is not a reboot."
     },
     {
       "id": "hc-ultra-size",
@@ -38,7 +38,8 @@
       "period": "early archive",
       "kind": "growth-video-series",
       "status": "retrieval-needed",
-      "evidence": "archive-metadata"
+      "evidence": "archive-metadata",
+      "notes": " Creator archive posts dated 2023-06-27 and 2023-06-29 confirm Ultra Size installments 1–5 were restored as an archive set; creator says rereading 1–2 made a full-animation reboot seem worthwhile. No completed reboot is evidenced by these posts."
     },
     {
       "id": "hc-marine-growth",
@@ -141,7 +142,7 @@
       "kind": "growth-video",
       "status": "metadata-indexed-video-inspection-needed",
       "evidence": "creator-post-metadata",
-      "notes": "WIP sequence and final release; later GrowthMaxxx final post credits a patron who contributed audio to this work."
+      "notes": "WIP sequence and final release; later GrowthMaxxx final post credits a patron who contributed audio to this work. Creator explicitly distinguishes the 2026 Edging Growth from a remake: same concept as the old work, but not called a remake. Creator planned a further cleanup pass focused on climax, transitions and early pacing. A new open-source model with up to nine reference inputs was being tested on a separate Maddox/Warren scene; exact model unnamed in public text."
     },
     {
       "id": "hc-growthmaxxx",
@@ -211,27 +212,28 @@
       "kind": "serialized-narrative-series",
       "status": "metadata-indexed-video-inspection-needed",
       "evidence": "creator-statement",
-      "notes": "Blackridge 2 final post describes an officer's climax and foreshadowing Bane from the first video."
+      "notes": "Blackridge 2 final post describes an officer's climax and foreshadowing Bane from the first video. Creator sitemap confirms #90 WIP 1 (2026-09-06) and #89 final (2026-09-11). Creator says the final adds Officer Maddox's climax and foreshadowing for Bane from the first video. This is explicit sequel continuity in creator commentary; media not inspected."
     },
     {
       "id": "hc-growing-with-coach",
       "title": "Growing with Coach",
       "period": "2026 archive sequence",
       "kind": "serialized-project",
-      "status": "work-in-progress",
-      "evidence": "archive-metadata"
+      "status": "creator-final-release-and-wip-chain-indexed-video-inspection-needed",
+      "evidence": "archive-metadata",
+      "notes": " Creator sitemap confirms #91 WIP 1 (2026-09-01), #88 WIP 2 (2026-09-21), and #87 final (2026-10-08). Creator reports a remote-work interruption, two weeks of inaccessible Blackridge work at the time, a one-month cloud-GPU pivot, and that the final scene required more attempts than expected. Part 2 is intended but deferred. Media remains uninspected."
     },
     {
       "id": "hc-camping-growth",
       "title": "Camping Growth",
       "period": "2026 archive sequence",
       "kind": "generative-video-project",
-      "status": "work-in-progress",
+      "status": "creator-final-release-indexed-video-inspection-needed",
       "evidence": "creator-statement",
       "related": [
         "hc-forest"
       ],
-      "notes": "Creator describes an alien-zap trigger and explicitly says it nods to an old forest growth video without being a reboot."
+      "notes": "Creator describes an alien-zap trigger and explicitly says it nods to an old forest growth video without being a reboot. Creator sitemap lists #83 Camping Growth Final on 2026-11-19. Creator later said the next cleanup target would be Edging Growth, with transition, climax and early pacing revisions. The original Forest set reuse is confirmed separately for Tarzan growth; Camping is explicitly not a reboot of Forest."
     },
     {
       "id": "hc-cock-growth-training",
@@ -244,6 +246,14 @@
         "hc-after-glow"
       ],
       "notes": "Creator says an LTX LoRA was trained for this growth effect and used in several videos; MiniMax experiments were explored then paused. The full media and training material remain access-limited and uninspected."
+    },
+    {
+      "id": "hc-retro-locker-room-growth",
+      "title": "82 Retro Locker Room Growth",
+      "kind": "growth-video",
+      "status": "creator-sitemap-indexed-video-inspection-needed",
+      "notes": "Sitemap entry dated 2026-12-07. Numbered work #82. No public creator commentary or media payload inspected in this pass.",
+      "source": "https://www.patreon.com/hulumscave/sitemap"
     }
   ],
   "inspected_clips": [],

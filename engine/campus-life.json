@@ -1,6 +1,25 @@
 {
-  "cycle": 311,
+  "cycle": 312,
   "events": [
+    {
+      "id": "northgate-campus-00312",
+      "cycle": 312,
+      "world_pulse": 481,
+      "at": "2026-12-16T15:14:42.677530+00:00",
+      "region": "northgate-library",
+      "title": "THE ARCHIVE IS OPEN",
+      "kind": "archive",
+      "participants": [
+        "Marek Ionescu",
+        "Elliot Ward",
+        "Dan Roman"
+      ],
+      "description": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-16T15:14:42.677530+00:00",
+      "inscription": "same-event",
+      "inscription_source": "northgate-campus-engine"
+    },
     {
       "id": "northgate-campus-00311",
       "cycle": 311,
@@ -4578,50 +4597,31 @@
       "occurred_at": "2026-11-09T20:10:28.336644+00:00",
       "inscription": "same-event",
       "inscription_source": "northgate-campus-engine"
-    },
-    {
-      "id": "northgate-campus-00072",
-      "cycle": 72,
-      "world_pulse": 241,
-      "at": "2026-11-09T18:59:50.092171+00:00",
-      "region": "founders-dormitory",
-      "title": "THE COURTYARD AFTER RAIN",
-      "kind": "social",
-      "participants": [
-        "Marek Ionescu",
-        "Noah Bell",
-        "Adrian Varga"
-      ],
-      "description": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
-      "status": "OCCURRED_AND_INSCRIBED",
-      "occurred_at": "2026-11-09T18:59:50.092171+00:00",
-      "inscription": "same-event",
-      "inscription_source": "northgate-campus-engine"
     }
   ],
   "attendance": {
-    "Dan Roman": 239,
-    "Marek Ionescu": 167,
-    "Elliot Ward": 191,
+    "Dan Roman": 240,
+    "Marek Ionescu": 168,
+    "Elliot Ward": 192,
     "Noah Bell": 192,
     "Adrian Varga": 192
   },
   "last_event": {
-    "id": "northgate-campus-00311",
-    "cycle": 311,
-    "world_pulse": 480,
-    "at": "2026-12-16T15:10:27.549067+00:00",
-    "region": "northgate-university",
-    "title": "THE NORTHGATE MATCH",
-    "kind": "sport",
+    "id": "northgate-campus-00312",
+    "cycle": 312,
+    "world_pulse": 481,
+    "at": "2026-12-16T15:14:42.677530+00:00",
+    "region": "northgate-library",
+    "title": "THE ARCHIVE IS OPEN",
+    "kind": "archive",
     "participants": [
-      "Noah Bell",
-      "Adrian Varga",
+      "Marek Ionescu",
+      "Elliot Ward",
       "Dan Roman"
     ],
-    "description": "Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.",
+    "description": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
     "status": "OCCURRED_AND_INSCRIBED",
-    "occurred_at": "2026-12-16T15:10:27.549067+00:00",
+    "occurred_at": "2026-12-16T15:14:42.677530+00:00",
     "inscription": "same-event",
     "inscription_source": "northgate-campus-engine"
   },

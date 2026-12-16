@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 792,
-  "updated_at": "2026-12-16T15:10:27.549067+00:00",
+  "event_count": 794,
+  "updated_at": "2026-12-16T15:14:42.677530+00:00",
   "current_location": {
     "id": "colossal-escalation",
     "name": "COLOSSAL ESCALATION",
@@ -29,9 +29,9 @@
       "at": "2026-12-16T15:10:27.396329+00:00"
     },
     "KIRK": {
-      "last_event_id": "world-pulse-000474",
+      "last_event_id": "world-pulse-000481",
       "type": "EVENT",
-      "at": "2026-12-14T16:07:21.702349+00:00"
+      "at": "2026-12-16T15:14:42.519639+00:00"
     },
     "JOSEPH": {
       "last_event_id": "world-pulse-000475",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00311",
+    "id": "northgate-campus-00312",
     "type": "EVENT",
-    "title": "THE NORTHGATE MATCH",
-    "body": "Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.",
-    "at": "2026-12-16T15:10:27.549067+00:00",
+    "title": "THE ARCHIVE IS OPEN",
+    "body": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
+    "at": "2026-12-16T15:14:42.677530+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "northgate-campus-00225",
-      "type": "EVENT",
-      "title": "THE LATE READING ROOM",
-      "body": "The oak reading hall settles into its evening rhythm. A student edits a short film in the lower media suite while two others compare notes at a green-shaded lamp. Someone finds a reference that had eluded the group all week and quietly sends the page number around.",
-      "at": "2026-11-29T02:40:07.110170+00:00",
-      "source": "northgate-campus-engine"
-    },
-    {
-      "id": "assistant-response-00001",
-      "type": "EVENT",
-      "title": "assistant-response-00001",
-      "body": "The five members survey the gym, preserve the previous furniture arrangement with chalk marks and photographs, move the bench and table, open a clear route through the room, and begin testing the changed layout in ordinary use. The room's architecture is unchanged; its usable arrangement and available route have changed.",
-      "at": "2026-11-29T06:55:35Z",
-      "source": "assistant-repository-edit"
-    },
     {
       "id": "world-pulse-000395",
       "type": "EVENT",
@@ -857,15 +841,31 @@
       "body": "Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.",
       "at": "2026-12-16T15:10:27.549067+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000481",
+      "type": "EVENT",
+      "title": "world-pulse-000481",
+      "body": "SETH: A line becomes visible between CEDAR HOUSE and THE COMPLEX. The archive names the relation \"THE HOUSE KEEPS A LIGHT ON\".\n\nNICK: The cedar porch offers a warm place to return to after the noise of the district. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "at": "2026-12-16T15:14:42.519639+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00312",
+      "type": "EVENT",
+      "title": "THE ARCHIVE IS OPEN",
+      "body": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
+      "at": "2026-12-16T15:14:42.677530+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
-    "cycle": 120,
-    "pulse": 480,
-    "phase": "HOLD",
-    "world_phase": "MEMORY",
+    "cycle": 121,
+    "pulse": 481,
+    "phase": "EXHALE",
+    "world_phase": "ROUTE_OPEN",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "retain a detail without forcing change"
+    "meaning": "open a route supported by an existing relation"
   }
 }

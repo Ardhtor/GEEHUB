@@ -3749,3 +3749,11 @@ NICK: A detail returns in CEDAR HOUSE: Someone has set an extra place at the kit
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/cedar-house/README.md.
 
 Rule: comparison can become differentiation
+
+### Pulse 481 — ROUTE_OPEN / CEDAR HOUSE / 2026-12-16T15:14:42.519639+00:00
+
+SETH: A line becomes visible between CEDAR HOUSE and THE COMPLEX. The archive names the relation "THE HOUSE KEEPS A LIGHT ON".
+
+NICK: The cedar porch offers a warm place to return to after the noise of the district. The current place remains visible; the route is open, but nobody has crossed it yet.
+
+Rule: arrival activates aftermath

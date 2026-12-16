@@ -1914,6 +1914,22 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;Santa nodded. “That sounds like a good place to begin.”
 
+&emsp;&emsp;The first test of the new office arrived before the afternoon was over. A reader had sent in a short scene built around one of the morning's conversations. It was affectionate, sharply observed, and wrong in a way that made the room go quiet: the writer had supplied a private motive for Joey's silence and presented it as something the men had already confirmed. Mark liked the scene. Jules liked its dialogue. Rowan put the pages face down.
+
+&emsp;&emsp;“We can keep the scene,” Ellis said. “We need to change the claim.”
+
+&emsp;&emsp;Joey had not asked to read it, and Rowan did not pass it to him. He asked instead whether the office could contact the writer and explain the distinction without making Joey responsible for correcting a stranger's imagination. Mark drafted the note. It thanked the writer for the care in the dialogue, identified the unsupported assertion, and offered two routes: revise it as an openly invented interpretation, or remove the passage. The writer could decline either suggestion and withdraw the piece. Nothing would be circulated while the question was open.
+
+&emsp;&emsp;“That takes longer,” Peter said, looking at the schedule.
+
+&emsp;&emsp;“Then the schedule was wrong,” Rowan replied. “A quick answer that puts the burden on the person being written about isn't efficient. It's just convenient for us.”
+
+&emsp;&emsp;Joey, who had heard enough to understand the issue, came over but did not take the pages. “I don't need to approve every story about me,” he said. “I need the office not to turn a guess into evidence.”
+
+&emsp;&emsp;“That's the rule,” Rowan said. “We can make room for invention. We label it as invention, and we don't use your privacy as the price of admission.”
+
+&emsp;&emsp;Joey nodded and went back to the window. Mark added a line to the intake sheet: *No private motive attributed as fact; no response required from the person depicted.* Jules made a separate column for permission to quote or adapt a submitted work. The small dispute had changed the office's procedure before its first public opening. The filing cabinet, for once, had earned its label.
+
 &emsp;&emsp;Kirk looked around the room. The shipping community had arrived as readers, writers, and admirers. By the end of the day they had become editors, archivists, moderators, producers, and organisers. Their enthusiasm had not been diluted by responsibility; it had become more precise. They had a place to do the work, and the work had a place to go. Some stories would remain private exercises. Others would be shared with the community. A few might reveal something worth carrying into the main narrative, but none would become canon merely because it had been popular.
 
 &emsp;&emsp;“What are you going to call the department?” Tyler asked.

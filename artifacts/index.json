@@ -31593,6 +31593,114 @@
       "canon": "unclassified",
       "dreamable": true,
       "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "activity-world-pulse-000485",
+      "created_at": "2026-12-16T19:49:03.099049+00:00",
+      "source": "tractus-world-engine",
+      "kind": "activity-event",
+      "title": "DISCOVERY",
+      "content": "NICK: The world crosses the route from THE COMPLEX into DISCOVERY. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: The quiet observer: encounters become connections instead of a narrowing feed. Relation carried forward: THE WORLD LEAVES A TRACE.",
+      "lineage": {
+        "event_id": "world-pulse-000485",
+        "event": {
+          "id": "world-pulse-000485",
+          "pulse": 485,
+          "time": "2026-12-16T19:49:03.099049+00:00",
+          "actor": "JOSEPH",
+          "world": "DISCOVERY",
+          "region_id": "discovery",
+          "previous_region_id": "complex",
+          "phase": "CROSSING",
+          "breath": {
+            "cycle": 122,
+            "pulse": 485,
+            "phase": "SETTLE",
+            "world_phase": "CROSSING",
+            "target_interval_minutes": 15,
+            "cycle_minutes": 60,
+            "meaning": "cross the route and carry the prior state forward"
+          },
+          "source": "README.md",
+          "desire_state": "continuity",
+          "action": "NICK: The world crosses the route from THE COMPLEX into DISCOVERY. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: The quiet observer: encounters become connections instead of a narrowing feed. Relation carried forward: THE WORLD LEAVES A TRACE.",
+          "narrative_rule": "meaningful change becomes an outward-facing signal",
+          "relation": "THE WORLD LEAVES A TRACE",
+          "next_region": null,
+          "pressure": 0.88,
+          "memory": 1.0,
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-16T19:49:03.099049+00:00",
+          "inscription": "same-event",
+          "inscription_source": "tractus-world-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "world-production-000485",
+      "created_at": "2026-12-16T19:49:03.099049+00:00",
+      "source": "GEEHUB autonomous world engine",
+      "kind": "world-production",
+      "title": "CROSSING / DISCOVERY / README.md",
+      "content": "NICK: The world crosses the route from THE COMPLEX into DISCOVERY. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: The quiet observer: encounters become connections instead of a narrowing feed. Relation carried forward: THE WORLD LEAVES A TRACE.",
+      "production_note": "The world resolved its crossing rule and retained the earlier state. Breath settle / cycle 122.",
+      "lineage": {
+        "pulse": 485,
+        "actor": "JOSEPH",
+        "world": "DISCOVERY",
+        "region_id": "discovery",
+        "source": "README.md",
+        "phase": "CROSSING",
+        "breath": {
+          "cycle": 122,
+          "pulse": 485,
+          "phase": "SETTLE",
+          "world_phase": "CROSSING",
+          "target_interval_minutes": 15,
+          "cycle_minutes": 60,
+          "meaning": "cross the route and carry the prior state forward"
+        },
+        "relation": "THE WORLD LEAVES A TRACE"
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue the retained world state"
+    },
+    {
+      "id": "activity-northgate-campus-00316",
+      "created_at": "2026-12-16T19:49:03.180518+00:00",
+      "source": "northgate-campus-engine",
+      "kind": "activity-event",
+      "title": "THE LATE READING ROOM",
+      "content": "The oak reading hall settles into its evening rhythm. A student edits a short film in the lower media suite while two others compare notes at a green-shaded lamp. Someone finds a reference that had eluded the group all week and quietly sends the page number around.",
+      "lineage": {
+        "event_id": "northgate-campus-00316",
+        "event": {
+          "id": "northgate-campus-00316",
+          "cycle": 316,
+          "world_pulse": 485,
+          "at": "2026-12-16T19:49:03.180518+00:00",
+          "region": "northgate-library",
+          "title": "THE LATE READING ROOM",
+          "kind": "research",
+          "participants": [
+            "Marek Ionescu",
+            "Elliot Ward",
+            "Noah Bell"
+          ],
+          "description": "The oak reading hall settles into its evening rhythm. A student edits a short film in the lower media suite while two others compare notes at a green-shaded lamp. Someone finds a reference that had eluded the group all week and quietly sends the page number around.",
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-16T19:49:03.180518+00:00",
+          "inscription": "same-event",
+          "inscription_source": "northgate-campus-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
     }
   ]
 }

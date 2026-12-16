@@ -1263,3 +1263,11 @@ SETH: A line becomes visible between THE COMPLEX and DISCOVERY. The archive name
 NICK: Every visit adds a small piece of history instead of resetting the scene. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Source retained: novel/REWRITTEN_OPENING.md. Pressure 1.00; memory 1.00.
+
+## DISCOVERY / pulse 485 / CROSSING
+
+NICK: The world crosses the route from THE COMPLEX into DISCOVERY. The earlier place remains in the history; this is a crossing, not a replacement.
+
+SETH: The quiet observer: encounters become connections instead of a narrowing feed. Relation carried forward: THE WORLD LEAVES A TRACE.
+
+Source retained: README.md. Pressure 0.88; memory 1.00.

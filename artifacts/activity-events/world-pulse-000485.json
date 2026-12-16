@@ -1,0 +1,45 @@
+{
+  "id": "activity-world-pulse-000485",
+  "created_at": "2026-12-16T19:49:03.099049+00:00",
+  "source": "tractus-world-engine",
+  "kind": "activity-event",
+  "title": "DISCOVERY",
+  "content": "NICK: The world crosses the route from THE COMPLEX into DISCOVERY. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: The quiet observer: encounters become connections instead of a narrowing feed. Relation carried forward: THE WORLD LEAVES A TRACE.",
+  "lineage": {
+    "event_id": "world-pulse-000485",
+    "event": {
+      "id": "world-pulse-000485",
+      "pulse": 485,
+      "time": "2026-12-16T19:49:03.099049+00:00",
+      "actor": "JOSEPH",
+      "world": "DISCOVERY",
+      "region_id": "discovery",
+      "previous_region_id": "complex",
+      "phase": "CROSSING",
+      "breath": {
+        "cycle": 122,
+        "pulse": 485,
+        "phase": "SETTLE",
+        "world_phase": "CROSSING",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "cross the route and carry the prior state forward"
+      },
+      "source": "README.md",
+      "desire_state": "continuity",
+      "action": "NICK: The world crosses the route from THE COMPLEX into DISCOVERY. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: The quiet observer: encounters become connections instead of a narrowing feed. Relation carried forward: THE WORLD LEAVES A TRACE.",
+      "narrative_rule": "meaningful change becomes an outward-facing signal",
+      "relation": "THE WORLD LEAVES A TRACE",
+      "next_region": null,
+      "pressure": 0.88,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-16T19:49:03.099049+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
+    }
+  },
+  "canon": "unclassified",
+  "dreamable": true,
+  "next_action": "continue from this event's changed world state"
+}

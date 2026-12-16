@@ -1279,3 +1279,11 @@ SETH: Rain shifts across the northern road. A loose sign turns twice against its
 NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
 
 Source retained: README.md. Pressure 0.90; memory 1.00.
+
+## DISCOVERY / pulse 487 / MEMORY
+
+NICK: A detail returns in DISCOVERY: The fog comes closer to the road and reveals a second track just inside the trees. No traveler is visible, but a set of prints appears where the mud was smooth before.
+
+SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was README.md.
+
+Source retained: novel/REWRITTEN_OPENING.md. Pressure 0.94; memory 1.00.

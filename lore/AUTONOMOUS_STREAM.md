@@ -3797,3 +3797,11 @@ SETH: Rain shifts across the northern road. A loose sign turns twice against its
 NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
 
 Rule: approach extends geography
+
+### Pulse 487 — MEMORY / DISCOVERY / 2026-12-16T22:39:27.928913+00:00
+
+NICK: A detail returns in DISCOVERY: The fog comes closer to the road and reveals a second track just inside the trees. No traveler is visible, but a set of prints appears where the mud was smooth before.
+
+SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was README.md.
+
+Rule: comparison can become differentiation

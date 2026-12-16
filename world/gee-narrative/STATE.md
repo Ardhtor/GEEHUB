@@ -487,3 +487,11 @@ Each item changes status only when evidence exists.
 - This is a test-only increment; no reconstruction algorithm or output pixels changed. It does not verify camera motion compensation, real-video extraction, anatomical segmentation, growth deformation, or export.
 - The preceding package workflow [49383303105](https://github.com/Ardhtor/GEEHUB/actions/runs/49383303105) passed for commit `927986a59a9faeaac262b0281258af8fe334e85d`. The new regression has not yet run in CI.
 - `readyForExport=false` and `pixelSemanticsVerified=false` remain unchanged. Next: replace the camera-path test adapter with the production `renderGrowthFrameBatchFiles()` worker while carrying the same verified camera and scene-plate evidence through composition.
+
+
+## Camera-motion rejection regression verified — 2026-12-16
+- Inspected the push workflow attached to commit `e5786e0d7e2568b3c4c9d21978988eb24be028bd`. GitHub Actions run [49637805109](https://github.com/Ardhtor/GEEHUB/actions/runs/49637805109) completed successfully on 2026-12-16.
+- The package job passed all recorded steps: growth-video core tests, Resolve Free bridge consumer validation, one-sweep package build, and package artifact upload. This verifies the new regression that measured camera translation cannot be used to build a temporal scene plate and that rejection occurs before the output directory is created.
+- This closes the CI-pending status recorded on 2026-12-15. It does not add camera-motion compensation or validate moving-camera scene reconstruction; the correct behavior remains rejection until independent evidence supports it.
+- The existing camera-path integration still assembles its batch receipt in a test adapter. The production `renderGrowthFrameBatchFiles()` worker has not yet replaced that adapter in this path. FFmpeg extraction, anatomical segmentation semantics, actual physique-growth pixels, and local Resolve execution remain unverified. `readyForExport=false` and `pixelSemanticsVerified=false` remain unchanged.
+- Next: inspect the production batch worker contract and adapt the camera-to-scene-plate integration to consume its actual persisted receipt, retaining source, mask, camera, and frame lineage. Do not infer derivation verification from synthetic fixture metadata.

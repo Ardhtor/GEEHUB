@@ -181,6 +181,38 @@
         "expression_and_agency_remain_legible",
         "show_environment_as_scale_reference"
       ]
+    },
+    "seated_house_breach": {
+      "enabled_for_continuation_of_established_mythic_subject": true,
+      "pose": "seated_and_settled_with_weight_grounded_at_floor_level",
+      "spatial_relationships": [
+        "legs_extend_through_and_beyond_lower_house_walls",
+        "pelvis_and_seated_weight_remain_grounded_at_floor_level",
+        "torso_rises_above_original_wall_line",
+        "massive_pectorals_and_shoulders_overhang_surviving_walls",
+        "roofline_and_remaining_architecture_remain_visible_as_scale_references"
+      ],
+      "evidence": [
+        "broken_lower_wall_openings_around_legs",
+        "displaced_masonry_and_exposed_framing",
+        "dust_and_small_debris",
+        "visible_floor_contact_and_seated_support",
+        "surviving_furnishings_photographs_and_domestic_objects",
+        "old_repairs_and_wear_showing_the_house_has_a_history"
+      ],
+      "continuity": [
+        "preserve_same_face_beard_and_identity",
+        "inherit_latest_accepted_muscular_baseline",
+        "keep_body_continuous_and_anatomically_connected",
+        "preserve_established_character_clothing_and_adornment",
+        "retain_complete_legs_and_legibility_of_seated_pose"
+      ],
+      "mood": "calm_inhabitation_of_an_impossible_scale; warm_lived_in_domestic_surrealism",
+      "presentation": [
+        "nonsexual",
+        "no_injury_spectacle",
+        "no_crop_only_scale_effect"
+      ]
     }
   },
   "visual_style": {
@@ -189,7 +221,7 @@
     "expression": "warm, relaxed, self-assured, and recognizably Luke",
     "pose": "comfortable and grounded; communicate mass through balance, reach, contact, and spatial relationships",
     "camera": "Use varied, natural viewpoints; default to a level, full-body or three-quarter view that shows the actual shoulder span. Never require a top-down or downward-looking composition; use low angles only when they serve a specific scene.",
-    "environment": "Use architecture as a physical scale witness. For mythic growth, show the subject approach, contact, and breach ceilings in a coherent sequence; preserve the room context and show the body continuing through the opening.",
+    "environment": "For the seated house-breach stage, retain a lived-in home among the remains: worn furnishings, photographs, familiar objects, repair marks, warm window light, and domestic residue. Show legs through lower walls, seated weight at floor level, and chest and shoulders rising above and overhanging the original wall line.",
     "clothing": "preserve established clothing when appropriate; make fabric drape, stretch, wrinkle, and compress around the enlarged body",
     "lighting": "coherent broad light and gradual shadow falloff"
   },
@@ -215,7 +247,11 @@
     "The result visibly follows the user's most recent correction.",
     "For mythic growth, stature and limb length increase alongside muscular mass rather than remaining fixed.",
     "A ceiling breach is physically legible: the head and upper body continue through a visible opening while the room and broken ceiling establish scale.",
-    "The image does not rely on cropping, camera distortion, or a missing ceiling to imply growth."
+    "The image does not rely on cropping, camera distortion, or a missing ceiling to imply growth.",
+    "For the seated house-breach stage, the legs visibly pass through lower walls while the seated weight remains grounded at floor level.",
+    "The torso rises above the former wall line and the pectorals and shoulders overhang the surviving walls.",
+    "Domestic details remain visible so the damaged house still feels inhabited and historically specific.",
+    "The seated pose reads as physically settled rather than a floating or cropped giant."
   ],
   "portable_result": {
     "record_prior_state": true,

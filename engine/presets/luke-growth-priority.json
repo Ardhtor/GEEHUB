@@ -256,7 +256,34 @@
     "camera": "Use varied, natural viewpoints; default to a level, full-body or three-quarter view that shows the actual shoulder span. Never require a top-down or downward-looking composition; use low angles only when they serve a specific scene.",
     "environment": "For the seated house-breach stage, retain a lived-in home among the remains: worn furnishings, photographs, familiar objects, repair marks, warm window light, and domestic residue. Show legs through lower walls, seated weight at floor level, and chest and shoulders rising above and overhanging the original wall line. After the first breach, let the remaining walls become low boundaries of an open-air living space; preserve familiar room fragments and show quiet everyday interaction at the new scale.",
     "clothing": "preserve established clothing when appropriate; make fabric drape, stretch, wrinkle, and compress around the enlarged body",
-    "lighting": "coherent broad light and gradual shadow falloff"
+    "lighting": "coherent broad light and gradual shadow falloff",
+    "coverage_sequence": [
+      "establish_place",
+      "full_body_character_silhouette",
+      "pair_for_relative_scale_and_presence",
+      "group_for_social_geography",
+      "close_expression_or_material_detail",
+      "return_to_environment_to_show_change"
+    ],
+    "identity_anchors": [
+      "face",
+      "hair",
+      "beard",
+      "expression",
+      "stance",
+      "individual_bearing"
+    ],
+    "scale_witnesses": [
+      "other_people",
+      "gym_equipment",
+      "doors",
+      "windows",
+      "walls",
+      "furniture",
+      "neighboring_buildings"
+    ],
+    "group_composition": "Distinct silhouettes and actual spatial relationships; never a lineup of interchangeable physiques.",
+    "render_mode_rule": "Stylized 3D is a deliberate, internally consistent mode; do not mix simplified faces with arbitrary photorealistic skin noise."
   },
   "negative_checks": [
     "Do not change Luke's face into the reference subject's face.",
@@ -287,7 +314,10 @@
     "The seated pose reads as physically settled rather than a floating or cropped giant.",
     "The post-breach scene feels like the same home interrupted and re-inhabited, not a generic rubble field.",
     "Ordinary furniture, doors, windows, and photographs provide clear scale relationships without making the giant smaller.",
-    "The next stage emphasizes quiet adaptation and lived-in continuity rather than destruction for its own sake."
+    "The next stage emphasizes quiet adaptation and lived-in continuity rather than destruction for its own sake.",
+    "A major scene has place, character, relational scale, and expression coverage rather than relying on a single hero angle.",
+    "Group members retain distinct identities and silhouettes.",
+    "Environmental objects provide independent scale references; camera distance does not masquerade as growth."
   ],
   "portable_result": {
     "record_prior_state": true,

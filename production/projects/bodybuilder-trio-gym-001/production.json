@@ -1,0 +1,70 @@
+{
+  "schema": "geehub.short-form-production/1",
+  "project_id": "bodybuilder-trio-gym-001",
+  "title": "Bodybuilder Trio — Gym Conversation",
+  "status": "rendered",
+  "created": "2026-12-16",
+  "scene_id": "gym-conversation-001",
+  "cast_path": "./cast.json",
+  "character_records": [
+    "../../../characters/records/MATT_BODYBUILDER.md",
+    "../../../characters/records/REED_BODYBUILDER.md",
+    "../../../characters/records/CAL_BODYBUILDER.md"
+  ],
+  "format": {
+    "duration_seconds": 4.09102,
+    "frame_rate": 15,
+    "width": 760,
+    "height": 674,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "dialogue_track": "mono; 22050 Hz; mixed"
+  },
+  "scene": {
+    "setting": "Warmly lit industrial-style weight room with racks, benches, plates, and a water bottle in later frames.",
+    "action": "Matt teases Reed; Reed answers evenly; Cal warmly invites the next challenge.",
+    "dialogue": [
+      {
+        "character_id": "bodybuilder-matt-01",
+        "line": "That was your warm-up?"
+      },
+      {
+        "character_id": "bodybuilder-reed-01",
+        "line": "That was the first set."
+      },
+      {
+        "character_id": "bodybuilder-cal-01",
+        "line": "Add another plate."
+      }
+    ]
+  },
+  "animation": {
+    "current_method": "12-pose generated storyboard assembled into a short animated sequence",
+    "true_rig_animation": false,
+    "continuous_skeletal_motion": false,
+    "lip_sync": "not-performed",
+    "separate_speaker_stems": "not-separated",
+    "next_target": "identity-stable full-body animation with body mechanics, facial performance, interaction, and speaker-aware lip-sync"
+  },
+  "continuity": {
+    "channels": [
+      "identity",
+      "proportions",
+      "pose",
+      "growth",
+      "expression",
+      "voice",
+      "wardrobe",
+      "camera",
+      "lighting"
+    ],
+    "face_rule": "Reed's supplied portrait is the primary face anchor. Matt and Cal retain their own generated scene identities until individual turnarounds are approved.",
+    "growth_rule": "A pose or camera change cannot silently change physique.",
+    "body_hair_rule": "Preserve distribution only where established by that character's own reference."
+  },
+  "storage": {
+    "definitions": "committed-to-github",
+    "rendered_media": "generated-in-current-working-session; not-yet-archived-to-dropbox",
+    "current_working_directory": "/mnt/data/bodybuilder_scene/"
+  }
+}

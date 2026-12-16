@@ -1239,3 +1239,11 @@ SETH: A line becomes visible between CEDAR HOUSE and THE COMPLEX. The archive na
 NICK: The cedar porch offers a warm place to return to after the noise of the district. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Source retained: worlds/cedar-house/README.md. Pressure 1.00; memory 1.00.
+
+## THE COMPLEX / pulse 482 / ATMOSPHERE
+
+SETH: The corridor smells faintly of cedar and warm electronics. A mug has left a pale ring on the sill, and sunlight reaches the wall where a doorway used to cast a narrower shadow.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Source retained: projects.json. Pressure 1.00; memory 1.00.

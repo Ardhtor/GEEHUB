@@ -3757,3 +3757,11 @@ SETH: A line becomes visible between CEDAR HOUSE and THE COMPLEX. The archive na
 NICK: The cedar porch offers a warm place to return to after the noise of the district. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Rule: arrival activates aftermath
+
+### Pulse 482 — ATMOSPHERE / THE COMPLEX / 2026-12-16T19:45:28.490846+00:00
+
+SETH: The corridor smells faintly of cedar and warm electronics. A mug has left a pale ring on the sill, and sunlight reaches the wall where a doorway used to cast a narrower shadow.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Rule: approach extends geography

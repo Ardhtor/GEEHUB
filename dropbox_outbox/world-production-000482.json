@@ -1,0 +1,30 @@
+{
+  "id": "world-production-000482",
+  "created_at": "2026-12-16T19:45:28.490846+00:00",
+  "source": "GEEHUB autonomous world engine",
+  "kind": "world-production",
+  "title": "ATMOSPHERE / THE COMPLEX / projects.json",
+  "content": "SETH: The corridor smells faintly of cedar and warm electronics. A mug has left a pale ring on the sill, and sunlight reaches the wall where a doorway used to cast a narrower shadow.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+  "production_note": "The world resolved its atmosphere rule and retained the earlier state. Breath inhale / cycle 121.",
+  "lineage": {
+    "pulse": 482,
+    "actor": "LUKE",
+    "world": "THE COMPLEX",
+    "region_id": "complex",
+    "source": "projects.json",
+    "phase": "ATMOSPHERE",
+    "breath": {
+      "cycle": 121,
+      "pulse": 482,
+      "phase": "INHALE",
+      "world_phase": "ATMOSPHERE",
+      "target_interval_minutes": 15,
+      "cycle_minutes": 60,
+      "meaning": "take in the current place and its conditions"
+    },
+    "relation": null
+  },
+  "canon": "unclassified",
+  "dreamable": true,
+  "next_action": "continue the retained world state"
+}

@@ -104,3 +104,8 @@ The character directory now has a [Wider Character and Ensemble Register](ENSEMB
 ## Provisional character addition — 14 December 2026
 
 - [Wade Callahan](records/WADE_CALLAHAN.md) — adult man with short light-brown hair, a trimmed beard, and an exceptionally muscular build. His first visual reference is user-approved; temperament and biography are provisional, and no existing branch or relationship is assumed.
+
+
+## Bodybuilder animation trio
+
+The three-man gym-animation cohort has individual provisional records for [Matt](records/MATT_BODYBUILDER.md), [Reed](records/REED_BODYBUILDER.md), and [Cal](records/CAL_BODYBUILDER.md). Their first scene, persistent machine-readable cast data, and production lineage live in [Bodybuilder Trio — Gym Conversation](../production/projects/bodybuilder-trio-gym-001/README.md). This trio remains separate from the five-man Daddy Pecs model lineup.

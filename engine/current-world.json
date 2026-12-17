@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 812,
-  "updated_at": "2026-12-16T22:41:11.951127+00:00",
+  "event_count": 814,
+  "updated_at": "2026-12-17T02:52:32.779682+00:00",
   "current_location": {
     "id": "colossal-escalation",
     "name": "COLOSSAL ESCALATION",
@@ -19,9 +19,9 @@
   "focus": null,
   "actors": {
     "LUKE": {
-      "last_event_id": "world-pulse-000490",
+      "last_event_id": "world-pulse-000491",
       "type": "EVENT",
-      "at": "2026-12-16T22:41:11.845285+00:00"
+      "at": "2026-12-17T02:52:32.670037+00:00"
     },
     "TYLER": {
       "last_event_id": "world-pulse-000487",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00321",
+    "id": "northgate-campus-00322",
     "type": "EVENT",
-    "title": "THE FILM ARCHIVE CLUB",
-    "body": "The media room screens a short sequence from the university archive. The group pauses on a camera move, rewinds it, and talks about light, scale and continuity. One student makes a note to try the same movement in the campus workshop.",
-    "at": "2026-12-16T22:41:11.951127+00:00",
+    "title": "THE CLUBS AND SOCIETIES FAIR",
+    "body": "Tables appear beneath the arcade: architecture, music, rowing, film, natural history, computing and the old debating society. New students drift between them while returning members explain what they actually do, rather than reciting polished pitches.",
+    "at": "2026-12-17T02:52:32.779682+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "world-pulse-000404",
-      "type": "EVENT",
-      "title": "world-pulse-000404",
-      "body": "SETH: Amber light collects along the carved shoulder of a figure in the recessed arch. Resin-dark beams reflect a dull shine where generations of hands have passed.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
-      "at": "2026-11-30T10:39:44.948790+00:00",
-      "source": "tractus-world-engine"
-    },
-    {
-      "id": "northgate-campus-00235",
-      "type": "EVENT",
-      "title": "THE QUAD BETWEEN LECTURES",
-      "body": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
-      "at": "2026-11-30T10:39:45.095594+00:00",
-      "source": "northgate-campus-engine"
-    },
     {
       "id": "world-pulse-000405",
       "type": "EVENT",
@@ -857,11 +841,27 @@
       "body": "The media room screens a short sequence from the university archive. The group pauses on a camera move, rewinds it, and talks about light, scale and continuity. One student makes a note to try the same movement in the campus workshop.",
       "at": "2026-12-16T22:41:11.951127+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000491",
+      "type": "EVENT",
+      "title": "world-pulse-000491",
+      "body": "SETH: Rain shifts across the northern road. A loose sign turns twice against its post, and water gathers in the wagon ruts while the amber tree line stays distant.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-12-17T02:52:32.670037+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00322",
+      "type": "EVENT",
+      "title": "THE CLUBS AND SOCIETIES FAIR",
+      "body": "Tables appear beneath the arcade: architecture, music, rowing, film, natural history, computing and the old debating society. New students drift between them while returning members explain what they actually do, rather than reciting polished pitches.",
+      "at": "2026-12-17T02:52:32.779682+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
     "cycle": 123,
-    "pulse": 490,
+    "pulse": 491,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

@@ -3829,3 +3829,11 @@ SETH: Fog threads between amber trunks and softens the stone base of the Digitor
 NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
 
 Rule: approach extends geography
+
+### Pulse 491 — ATMOSPHERE / DISCOVERY / 2026-12-17T02:52:32.670037+00:00
+
+SETH: Rain shifts across the northern road. A loose sign turns twice against its post, and water gathers in the wagon ruts while the amber tree line stays distant.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Rule: approach extends geography

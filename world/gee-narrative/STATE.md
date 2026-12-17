@@ -495,3 +495,11 @@ Each item changes status only when evidence exists.
 - This closes the CI-pending status recorded on 2026-12-15. It does not add camera-motion compensation or validate moving-camera scene reconstruction; the correct behavior remains rejection until independent evidence supports it.
 - The existing camera-path integration still assembles its batch receipt in a test adapter. The production `renderGrowthFrameBatchFiles()` worker has not yet replaced that adapter in this path. FFmpeg extraction, anatomical segmentation semantics, actual physique-growth pixels, and local Resolve execution remain unverified. `readyForExport=false` and `pixelSemanticsVerified=false` remain unchanged.
 - Next: inspect the production batch worker contract and adapt the camera-to-scene-plate integration to consume its actual persisted receipt, retaining source, mask, camera, and frame lineage. Do not infer derivation verification from synthetic fixture metadata.
+
+## Folded destination mesh rejection covered — 2026-12-17
+- Added a file-backed renderer regression with a destination triangle whose winding is reversed relative to its source triangle.
+- The renderer must reject it with `pixel-frame-mesh-foldover` before either the transparent body PNG or its adjacent receipt is created.
+- The test also compares the source PNG, both masks, and serialized deformation plan byte-for-byte after rejection, proving this failure path does not mutate its evidence inputs.
+- This is regression coverage for the existing foldover guard in `pixel-frame-renderer.js`; no deformation algorithm changed and no successful growth pixels are newly demonstrated.
+- The test was committed, but no CI run or local Node execution has yet verified it. `readyForExport=false` and `pixelSemanticsVerified=false` remain unchanged.
+- Next: replace the camera-to-compositor test adapter with the production batch worker receipt, without promoting synthetic derivation claims to verified source lineage.

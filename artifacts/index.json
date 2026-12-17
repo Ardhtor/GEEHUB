@@ -32349,6 +32349,115 @@
       "canon": "unclassified",
       "dreamable": true,
       "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "activity-world-pulse-000492",
+      "created_at": "2026-12-17T09:32:08.511399+00:00",
+      "source": "tractus-world-engine",
+      "kind": "activity-event",
+      "title": "VEYRTHALIS",
+      "content": "SETH: Fog threads between amber trunks and softens the stone base of the Digitorium. Blue windows brighten one after another above wet steps, and the Procession remains quiet on its bridge.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "lineage": {
+        "event_id": "world-pulse-000492",
+        "event": {
+          "id": "world-pulse-000492",
+          "pulse": 492,
+          "time": "2026-12-17T09:32:08.511399+00:00",
+          "actor": "LUKE",
+          "world": "VEYRTHALIS",
+          "region_id": "veyrthalis",
+          "previous_region_id": "veyrthalis",
+          "phase": "ATMOSPHERE",
+          "breath": {
+            "cycle": 123,
+            "pulse": 492,
+            "phase": "INHALE",
+            "world_phase": "ATMOSPHERE",
+            "target_interval_minutes": 15,
+            "cycle_minutes": 60,
+            "meaning": "take in the current place and its conditions"
+          },
+          "source": "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md",
+          "desire_state": "attention",
+          "action": "SETH: Fog threads between amber trunks and softens the stone base of the Digitorium. Blue windows brighten one after another above wet steps, and the Procession remains quiet on its bridge.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+          "narrative_rule": "approach extends geography",
+          "relation": null,
+          "next_region": null,
+          "pressure": 0.98,
+          "memory": 1.0,
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-17T09:32:08.511399+00:00",
+          "inscription": "same-event",
+          "inscription_source": "tractus-world-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "world-production-000492",
+      "created_at": "2026-12-17T09:32:08.511399+00:00",
+      "source": "GEEHUB autonomous world engine",
+      "kind": "world-production",
+      "title": "ATMOSPHERE / VEYRTHALIS / lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md",
+      "content": "SETH: Fog threads between amber trunks and softens the stone base of the Digitorium. Blue windows brighten one after another above wet steps, and the Procession remains quiet on its bridge.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "production_note": "The world resolved its atmosphere rule and retained the earlier state. Breath inhale / cycle 123.",
+      "lineage": {
+        "pulse": 492,
+        "actor": "LUKE",
+        "world": "VEYRTHALIS",
+        "region_id": "veyrthalis",
+        "source": "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md",
+        "phase": "ATMOSPHERE",
+        "breath": {
+          "cycle": 123,
+          "pulse": 492,
+          "phase": "INHALE",
+          "world_phase": "ATMOSPHERE",
+          "target_interval_minutes": 15,
+          "cycle_minutes": 60,
+          "meaning": "take in the current place and its conditions"
+        },
+        "relation": null
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue the retained world state"
+    },
+    {
+      "id": "activity-northgate-campus-00323",
+      "created_at": "2026-12-17T09:32:08.616501+00:00",
+      "source": "northgate-campus-engine",
+      "kind": "activity-event",
+      "title": "A ROOM FULL OF PROJECTS",
+      "content": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
+      "lineage": {
+        "event_id": "northgate-campus-00323",
+        "event": {
+          "id": "northgate-campus-00323",
+          "cycle": 323,
+          "world_pulse": 492,
+          "at": "2026-12-17T09:32:08.616501+00:00",
+          "region": "founders-dormitory",
+          "title": "A ROOM FULL OF PROJECTS",
+          "kind": "making",
+          "participants": [
+            "Dan Roman",
+            "Marek Ionescu",
+            "Adrian Varga",
+            "Elliot Ward"
+          ],
+          "description": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-17T09:32:08.616501+00:00",
+          "inscription": "same-event",
+          "inscription_source": "northgate-campus-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
     }
   ]
 }

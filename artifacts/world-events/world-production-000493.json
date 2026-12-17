@@ -1,0 +1,30 @@
+{
+  "id": "world-production-000493",
+  "created_at": "2026-12-17T16:05:49.815172+00:00",
+  "source": "GEEHUB autonomous world engine",
+  "kind": "world-production",
+  "title": "ATMOSPHERE / DEEP LORE / lore/DEEP_LORE.md",
+  "content": "SETH: Several scratches on the wall resolve into marks made at different times. Dust sits in the baseboard groove beside a small object someone left and did not retrieve.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+  "production_note": "The world resolved its atmosphere rule and retained the earlier state. Breath inhale / cycle 124.",
+  "lineage": {
+    "pulse": 493,
+    "actor": "LUKE",
+    "world": "DEEP LORE",
+    "region_id": "deep-lore",
+    "source": "lore/DEEP_LORE.md",
+    "phase": "ATMOSPHERE",
+    "breath": {
+      "cycle": 124,
+      "pulse": 493,
+      "phase": "INHALE",
+      "world_phase": "ATMOSPHERE",
+      "target_interval_minutes": 15,
+      "cycle_minutes": 60,
+      "meaning": "take in the current place and its conditions"
+    },
+    "relation": null
+  },
+  "canon": "unclassified",
+  "dreamable": true,
+  "next_action": "continue the retained world state"
+}

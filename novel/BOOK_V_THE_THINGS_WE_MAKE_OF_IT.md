@@ -2179,6 +2179,18 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;That was the point at which the discussion stopped being theoretical. Rowan asked the artists to consider what they would draw if they were not trying to prove anything. Ellis asked whether the next event could include a movement display, with each man choosing whether to demonstrate strength, grace, humour, or simply the way he liked to carry himself. Beast suggested a large open floor with room to move and places to sit, because not everyone wanted to be in the centre. Joey asked for a quieter room nearby. Santa insisted on food. God Daddy demanded music and then objected to the first playlist on the grounds that it had no sense of occasion.
 
+&emsp;&emsp;Before the drawings took over the table again, Rowan asked them to test the event plan against the room itself. He moved two chairs into the centre and asked Tyler to mark the proposed movement area with removable tape. The first arrangement looked generous until Santa tried to pass behind it carrying a tray. One chair had narrowed the route more than anyone had noticed from the drawing. God Daddy moved it, then objected when Tyler's tape left Him standing in what was supposed to be the quiet approach.
+
+&emsp;&emsp;“The quiet room can't be reached through the demonstration,” Joey said. “Otherwise it isn't quiet. It's just somewhere people are sent after they've had enough.”
+
+&emsp;&emsp;Rowan checked the plan. The side door could remain open, but the route crossed the place where the musicians wanted to set their cases. Nobody had meant to make a barrier; the separate plans had simply occupied the same strip of floor. Tyler shifted the music position. Santa walked the route again, this time with the tray. Beast stood at the edge of the taped area and watched the clear width rather than the empty space in the middle.
+
+&emsp;&emsp;“If I move here, people will have to step back,” Beast said. “That's fine if they choose to watch. It isn't fine if the only way out is behind me.”
+
+&emsp;&emsp;They widened the exit and removed one row of chairs. Ellis suggested that the drawings be displayed along the wall rather than around the floor, so a person could look without entering the movement area. Joey tested the quieter route and found that the open door carried the music directly into the small room. Tyler lowered the speaker level, then agreed to put the controls where someone in the quiet room could ask for a change without having to cross the hall.
+
+&emsp;&emsp;The arrangement was less impressive on paper. It was also usable. Rowan marked the chair count as provisional, the music position as subject to another sound check, and the quiet room as a separate space rather than an overflow area. No one was assigned to demonstrate. The plan would offer a floor, a place to sit, food, drawings, and music; each man could decide what to do with them when the day came.
+
 &emsp;&emsp;They were still arguing about the music when Ellis approached Beast with one of the drawings in his hand. It was a portrait, not an idealised one. Beast stood in the high room, his weight settled comfortably through his legs, his arms loose at his sides. His shoulders and chest were immense, his mane swept back from his face, and his expression held an amused awareness of the person looking at him.
 
 &emsp;&emsp;“You drew this?” Beast asked.

@@ -209,3 +209,24 @@ test("rejects mismatched mask dimensions and incomplete or blocked deformation p
   const incomplete = await fixture(t, { plan: makePlan({ triangleIds: [] }) });
   await assert.rejects(render(incomplete), error => error.code === "frame-file-plan-invalid");
 });
+
+test("rejects a folded destination triangle before creating a body layer or receipt", async t => {
+  const input = await fixture(t, {
+    plan: makePlan({
+      targetPoints: [
+        { x: 6, y: 1 },
+        { x: 1, y: 1 },
+        { x: 1, y: 6 }
+      ]
+    })
+  });
+  await assert.rejects(render(input), error =>
+    error.code === "pixel-frame-mesh-foldover"
+  );
+  await assert.rejects(readFile(input.outputPath), error => error.code === "ENOENT");
+  await assert.rejects(readFile(input.outputPath + ".receipt.json"), error => error.code === "ENOENT");
+  assert.deepEqual(await readFile(input.sourcePath), input.sourceBytes);
+  assert.deepEqual(await readFile(input.bodyMaskPath), input.bodyBytes);
+  assert.deepEqual(await readFile(input.faceMaskPath), input.faceBytes);
+  assert.deepEqual(await readFile(input.planPath), input.planBytes);
+});

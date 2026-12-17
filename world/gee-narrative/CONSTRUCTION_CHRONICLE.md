@@ -598,3 +598,11 @@ The previous day's instrument had been taught to refuse a moving camera, but its
 The small test matters because it follows the record all the way to the scene-plate door. A measured translation is not mistaken for a fixed room; the builder returns the named evidence-mismatch error, and the requested output directory remains absent. The instrument does not improvise a repair it cannot justify.
 
 This is verified CI behavior, not a new camera solver. The camera-to-compositor demonstration still assembles its batch receipt in a test adapter, and its frames are synthetic. The production batch worker must still take the place of that adapter. The extraction lineage, real anatomical masks, growth deformation, and Resolve runtime remain unverified; export stays closed. The next work at the bench is to make the real batch receipt carry the same source and mask lineage into the already-tested camera and plate path.
+
+## 2026-12-17 — The mesh that tried to turn inside out
+
+At the raster bench, the little triangular loom now has a deliberately bad instruction to contend with. Its source triangle is laid in one orientation; the destination points are exchanged so the proposed surface would turn inside out. The frame renderer already knows this is a foldover. The new file-backed regression asks it to prove the refusal happens before an artifact is left on the table.
+
+The test expects the named `pixel-frame-mesh-foldover` rejection and checks that neither the transparent body layer nor its receipt appears. It then compares the source image, body mask, protected-face mask, and deformation plan against the bytes placed into the fixture. The failed deformation must leave all four untouched.
+
+This is a test of an existing geometric guard, not a new deformation method. The code and regression have been committed, but the package bench has not yet returned a run for this change; no local execution is claimed. The workshop has not yet shown a believable expanding physique. Its next difficult joint remains the production batch worker: real per-frame receipts must replace the hand-assembled test batch card before this camera-to-compositor demonstration can claim production lineage.

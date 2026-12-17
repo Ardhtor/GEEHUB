@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-17T03:16:39.127Z",
+  "generated": "2026-12-17T10:22:55.707Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00288",
+      "at": "2026-12-17T10:22:55.707Z",
+      "from": "geehub-long-play",
+      "to": "andrew",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / VEYRTHALIS → DEEP LORE / ANDREW",
+      "body": "The world crossed the existing relation \"DEPARTURE LEAVES A SHAPE\" from VEYRTHALIS into DEEP LORE. Scale increased from 20.82× to 20.90×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00288",
+      "live": true,
+      "regionId": "deep-lore",
+      "previousRegionId": "veyrthalis",
+      "relation": "DEPARTURE LEAVES A SHAPE"
+    },
     {
       "id": "scheduled-long-play-00287",
       "at": "2026-12-17T03:16:39.127Z",
@@ -1488,21 +1503,6 @@
       "regionId": "northgate-library",
       "previousRegionId": "northgate-university",
       "relation": "THE LATE LAMPS OF NORTHGATE"
-    },
-    {
-      "id": "scheduled-long-play-00188",
-      "at": "2026-11-10T07:47:09.343Z",
-      "from": "geehub-long-play",
-      "to": "andrew",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / ATHLETIC COMMONS → NORTHGATE UNIVERSITY / ANDREW",
-      "body": "The world crossed the existing relation \"STRENGTH WITHOUT CONFLICT\" from ATHLETIC COMMONS into NORTHGATE UNIVERSITY. Scale increased from 14.42× to 14.50×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00188",
-      "live": true,
-      "regionId": "northgate-university",
-      "previousRegionId": "athletic-commons",
-      "relation": "STRENGTH WITHOUT CONFLICT"
     }
   ]
 }

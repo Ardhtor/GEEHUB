@@ -2,6 +2,48 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-sound-00288",
+      "type": "SOUND",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00288.json",
+      "route": {
+        "from": "veyrthalis",
+        "to": "deep-lore",
+        "relation": "DEPARTURE LEAVES A SHAPE"
+      },
+      "target": "sound",
+      "output": "inherited world sound state",
+      "created": "2026-12-17T10:22:55.707Z"
+    },
+    {
+      "id": "scheduled-video-00288",
+      "type": "VIDEO",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00288.json",
+      "route": {
+        "from": "veyrthalis",
+        "to": "deep-lore",
+        "relation": "DEPARTURE LEAVES A SHAPE"
+      },
+      "target": "video",
+      "output": "inherited world video state",
+      "created": "2026-12-17T10:22:55.707Z"
+    },
+    {
+      "id": "scheduled-space-00288",
+      "type": "SPACE",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00288.json",
+      "route": {
+        "from": "veyrthalis",
+        "to": "deep-lore",
+        "relation": "DEPARTURE LEAVES A SHAPE"
+      },
+      "target": "spatial-perception",
+      "output": "inherited world space state",
+      "created": "2026-12-17T10:22:55.707Z"
+    },
+    {
       "id": "scheduled-sound-00287",
       "type": "SOUND",
       "status": "QUEUED",
@@ -4158,48 +4200,6 @@
       "target": "spatial-perception",
       "output": "inherited world space state",
       "created": "2026-11-10T16:17:39.831Z"
-    },
-    {
-      "id": "scheduled-sound-00188",
-      "type": "SOUND",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00188.json",
-      "route": {
-        "from": "athletic-commons",
-        "to": "northgate-university",
-        "relation": "STRENGTH WITHOUT CONFLICT"
-      },
-      "target": "sound",
-      "output": "inherited world sound state",
-      "created": "2026-11-10T07:47:09.343Z"
-    },
-    {
-      "id": "scheduled-video-00188",
-      "type": "VIDEO",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00188.json",
-      "route": {
-        "from": "athletic-commons",
-        "to": "northgate-university",
-        "relation": "STRENGTH WITHOUT CONFLICT"
-      },
-      "target": "video",
-      "output": "inherited world video state",
-      "created": "2026-11-10T07:47:09.343Z"
-    },
-    {
-      "id": "scheduled-space-00188",
-      "type": "SPACE",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00188.json",
-      "route": {
-        "from": "athletic-commons",
-        "to": "northgate-university",
-        "relation": "STRENGTH WITHOUT CONFLICT"
-      },
-      "target": "spatial-perception",
-      "output": "inherited world space state",
-      "created": "2026-11-10T07:47:09.343Z"
     }
   ]
 }

@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-17T10:22:55.707Z",
+  "generated": "2026-12-17T16:49:47.927Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00289",
+      "at": "2026-12-17T16:49:47.927Z",
+      "from": "geehub-long-play",
+      "to": "joseph",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / DEEP LORE → EMBODIED SCALE / JOSEPH",
+      "body": "The world crossed the existing relation \"THE OLD WORLD BECOMES EVIDENCE\" from DEEP LORE into EMBODIED SCALE. Scale increased from 20.90× to 21.02×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00289",
+      "live": true,
+      "regionId": "embodied-scale",
+      "previousRegionId": "deep-lore",
+      "relation": "THE OLD WORLD BECOMES EVIDENCE"
+    },
     {
       "id": "scheduled-long-play-00288",
       "at": "2026-12-17T10:22:55.707Z",
@@ -1488,21 +1503,6 @@
       "regionId": "lantern-market",
       "previousRegionId": "common-table",
       "relation": "THE LANTERNS COME ON"
-    },
-    {
-      "id": "scheduled-long-play-00189",
-      "at": "2026-11-10T16:17:39.831Z",
-      "from": "geehub-long-play",
-      "to": "joseph",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / NORTHGATE UNIVERSITY → NORTHGATE LIBRARY / JOSEPH",
-      "body": "The world crossed the existing relation \"THE LATE LAMPS OF NORTHGATE\" from NORTHGATE UNIVERSITY into NORTHGATE LIBRARY. Scale increased from 14.50× to 14.62×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00189",
-      "live": true,
-      "regionId": "northgate-library",
-      "previousRegionId": "northgate-university",
-      "relation": "THE LATE LAMPS OF NORTHGATE"
     }
   ]
 }

@@ -1,0 +1,79 @@
+{
+  "id": "scheduled-recording-00289",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "embodied-scale",
+  "position": {
+    "x": 64,
+    "y": 38,
+    "z": 0
+  },
+  "camera": {
+    "x": 64,
+    "y": 38,
+    "z": 1.7,
+    "heading": 167,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "joseph",
+    "scale": 21.02,
+    "priorScale": 20.9,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 21.02,
+    "clearance": 0.0476,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 1,
+    "relation": "THE OLD WORLD BECOMES EVIDENCE"
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "deep-lore",
+      "name": "DEEP LORE"
+    },
+    {
+      "type": "region",
+      "id": "embodied-scale",
+      "name": "EMBODIED SCALE"
+    },
+    {
+      "type": "relation",
+      "title": "THE OLD WORLD BECOMES EVIDENCE"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 20.9,
+      "to": 21.02
+    },
+    {
+      "property": "location.regionId",
+      "from": "deep-lore",
+      "to": "embodied-scale",
+      "relation": "THE OLD WORLD BECOMES EVIDENCE"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0478,
+      "to": 0.0476
+    }
+  ],
+  "intent": "LONG PLAY / DEEP LORE → EMBODIED SCALE / JOSEPH",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 289,
+    "previousRegionId": "deep-lore",
+    "regionId": "embodied-scale",
+    "relation": "THE OLD WORLD BECOMES EVIDENCE",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 20.9,
+    "scaleBaselineTo": 21.02
+  },
+  "timestamp": "2026-12-17T16:49:47.927Z"
+}

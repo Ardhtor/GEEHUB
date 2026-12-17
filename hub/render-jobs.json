@@ -2,6 +2,48 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-sound-00289",
+      "type": "SOUND",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00289.json",
+      "route": {
+        "from": "deep-lore",
+        "to": "embodied-scale",
+        "relation": "THE OLD WORLD BECOMES EVIDENCE"
+      },
+      "target": "sound",
+      "output": "inherited world sound state",
+      "created": "2026-12-17T16:49:47.927Z"
+    },
+    {
+      "id": "scheduled-video-00289",
+      "type": "VIDEO",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00289.json",
+      "route": {
+        "from": "deep-lore",
+        "to": "embodied-scale",
+        "relation": "THE OLD WORLD BECOMES EVIDENCE"
+      },
+      "target": "video",
+      "output": "inherited world video state",
+      "created": "2026-12-17T16:49:47.927Z"
+    },
+    {
+      "id": "scheduled-space-00289",
+      "type": "SPACE",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00289.json",
+      "route": {
+        "from": "deep-lore",
+        "to": "embodied-scale",
+        "relation": "THE OLD WORLD BECOMES EVIDENCE"
+      },
+      "target": "spatial-perception",
+      "output": "inherited world space state",
+      "created": "2026-12-17T16:49:47.927Z"
+    },
+    {
       "id": "scheduled-sound-00288",
       "type": "SOUND",
       "status": "QUEUED",
@@ -4158,48 +4200,6 @@
       "target": "spatial-perception",
       "output": "inherited world space state",
       "created": "2026-11-10T21:53:37.945Z"
-    },
-    {
-      "id": "scheduled-sound-00189",
-      "type": "SOUND",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00189.json",
-      "route": {
-        "from": "northgate-university",
-        "to": "northgate-library",
-        "relation": "THE LATE LAMPS OF NORTHGATE"
-      },
-      "target": "sound",
-      "output": "inherited world sound state",
-      "created": "2026-11-10T16:17:39.831Z"
-    },
-    {
-      "id": "scheduled-video-00189",
-      "type": "VIDEO",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00189.json",
-      "route": {
-        "from": "northgate-university",
-        "to": "northgate-library",
-        "relation": "THE LATE LAMPS OF NORTHGATE"
-      },
-      "target": "video",
-      "output": "inherited world video state",
-      "created": "2026-11-10T16:17:39.831Z"
-    },
-    {
-      "id": "scheduled-space-00189",
-      "type": "SPACE",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00189.json",
-      "route": {
-        "from": "northgate-university",
-        "to": "northgate-library",
-        "relation": "THE LATE LAMPS OF NORTHGATE"
-      },
-      "target": "spatial-perception",
-      "output": "inherited world space state",
-      "created": "2026-11-10T16:17:39.831Z"
     }
   ]
 }

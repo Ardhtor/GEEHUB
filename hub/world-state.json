@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00289.json",
+  "activeRecording": "./recordings/scheduled-recording-00290.json",
   "activeEncounter": {
-    "regionId": "embodied-scale",
-    "regionName": "EMBODIED SCALE",
+    "regionId": "facility",
+    "regionName": "THE FACILITY",
     "subject": {
-      "agent": "joseph",
-      "scale": 21.02,
+      "agent": "chase",
+      "scale": 21.06,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / DEEP LORE → EMBODIED SCALE / JOSEPH",
+    "intent": "LONG PLAY / EMBODIED SCALE → THE FACILITY / CHASE",
     "continuity": [
       "face",
       "identity",
@@ -21,13 +21,13 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 20.90× → 21.02×",
-      "DEEP LORE → EMBODIED SCALE",
-      "relation: THE OLD WORLD BECOMES EVIDENCE",
+      "scale 21.02× → 21.06×",
+      "EMBODIED SCALE → THE FACILITY",
+      "relation: THE FLOOR REPLIES",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
-    "previousRegionId": "deep-lore"
+    "previousRegionId": "embodied-scale"
   },
   "rendererContract": "./renderer-contract.json",
   "rendererQueues": {
@@ -37,18 +37,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-12-17T16:49:47.927Z",
+  "snapshot": "2026-12-17T21:00:08.684Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 289,
-    "agent": "joseph",
-    "previousRegionId": "deep-lore",
-    "regionId": "embodied-scale",
-    "relation": "THE OLD WORLD BECOMES EVIDENCE",
+    "cycle": 290,
+    "agent": "chase",
+    "previousRegionId": "embodied-scale",
+    "regionId": "facility",
+    "relation": "THE FLOOR REPLIES",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 20.9,
-    "scale": 21.02,
-    "recording": "scheduled-recording-00289",
-    "at": "2026-12-17T16:49:47.927Z"
+    "previousScale": 21.02,
+    "scale": 21.06,
+    "recording": "scheduled-recording-00290",
+    "at": "2026-12-17T21:00:08.684Z"
   }
 }

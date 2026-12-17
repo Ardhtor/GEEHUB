@@ -1,0 +1,79 @@
+{
+  "id": "scheduled-recording-00290",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "facility",
+  "position": {
+    "x": 80,
+    "y": 57,
+    "z": 0
+  },
+  "camera": {
+    "x": 80,
+    "y": 57,
+    "z": 1.7,
+    "heading": 190,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "chase",
+    "scale": 21.06,
+    "priorScale": 21.02,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 21.06,
+    "clearance": 0.0475,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 1,
+    "relation": "THE FLOOR REPLIES"
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "embodied-scale",
+      "name": "EMBODIED SCALE"
+    },
+    {
+      "type": "region",
+      "id": "facility",
+      "name": "THE FACILITY"
+    },
+    {
+      "type": "relation",
+      "title": "THE FLOOR REPLIES"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 21.02,
+      "to": 21.06
+    },
+    {
+      "property": "location.regionId",
+      "from": "embodied-scale",
+      "to": "facility",
+      "relation": "THE FLOOR REPLIES"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0476,
+      "to": 0.0475
+    }
+  ],
+  "intent": "LONG PLAY / EMBODIED SCALE → THE FACILITY / CHASE",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 290,
+    "previousRegionId": "embodied-scale",
+    "regionId": "facility",
+    "relation": "THE FLOOR REPLIES",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 21.02,
+    "scaleBaselineTo": 21.06
+  },
+  "timestamp": "2026-12-17T21:00:08.684Z"
+}

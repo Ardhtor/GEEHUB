@@ -2,6 +2,48 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-sound-00290",
+      "type": "SOUND",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00290.json",
+      "route": {
+        "from": "embodied-scale",
+        "to": "facility",
+        "relation": "THE FLOOR REPLIES"
+      },
+      "target": "sound",
+      "output": "inherited world sound state",
+      "created": "2026-12-17T21:00:08.684Z"
+    },
+    {
+      "id": "scheduled-video-00290",
+      "type": "VIDEO",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00290.json",
+      "route": {
+        "from": "embodied-scale",
+        "to": "facility",
+        "relation": "THE FLOOR REPLIES"
+      },
+      "target": "video",
+      "output": "inherited world video state",
+      "created": "2026-12-17T21:00:08.684Z"
+    },
+    {
+      "id": "scheduled-space-00290",
+      "type": "SPACE",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00290.json",
+      "route": {
+        "from": "embodied-scale",
+        "to": "facility",
+        "relation": "THE FLOOR REPLIES"
+      },
+      "target": "spatial-perception",
+      "output": "inherited world space state",
+      "created": "2026-12-17T21:00:08.684Z"
+    },
+    {
       "id": "scheduled-sound-00289",
       "type": "SOUND",
       "status": "QUEUED",
@@ -4158,48 +4200,6 @@
       "target": "spatial-perception",
       "output": "inherited world space state",
       "created": "2026-11-11T01:45:59.413Z"
-    },
-    {
-      "id": "scheduled-sound-00190",
-      "type": "SOUND",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00190.json",
-      "route": {
-        "from": "common-table",
-        "to": "lantern-market",
-        "relation": "THE LANTERNS COME ON"
-      },
-      "target": "sound",
-      "output": "inherited world sound state",
-      "created": "2026-11-10T21:53:37.945Z"
-    },
-    {
-      "id": "scheduled-video-00190",
-      "type": "VIDEO",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00190.json",
-      "route": {
-        "from": "common-table",
-        "to": "lantern-market",
-        "relation": "THE LANTERNS COME ON"
-      },
-      "target": "video",
-      "output": "inherited world video state",
-      "created": "2026-11-10T21:53:37.945Z"
-    },
-    {
-      "id": "scheduled-space-00190",
-      "type": "SPACE",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00190.json",
-      "route": {
-        "from": "common-table",
-        "to": "lantern-market",
-        "relation": "THE LANTERNS COME ON"
-      },
-      "target": "spatial-perception",
-      "output": "inherited world space state",
-      "created": "2026-11-10T21:53:37.945Z"
     }
   ]
 }

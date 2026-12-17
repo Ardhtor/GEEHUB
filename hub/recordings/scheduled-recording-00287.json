@@ -1,0 +1,79 @@
+{
+  "id": "scheduled-recording-00287",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "veyrthalis",
+  "position": {
+    "x": 22,
+    "y": 82,
+    "z": 0
+  },
+  "camera": {
+    "x": 22,
+    "y": 82,
+    "z": 1.7,
+    "heading": 121,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "tyler",
+    "scale": 20.82,
+    "priorScale": 20.77,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 20.82,
+    "clearance": 0.048,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 0.96,
+    "relation": "THE DOOR REMEMBERS"
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "discovery",
+      "name": "DISCOVERY"
+    },
+    {
+      "type": "region",
+      "id": "veyrthalis",
+      "name": "VEYRTHALIS"
+    },
+    {
+      "type": "relation",
+      "title": "THE DOOR REMEMBERS"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 20.77,
+      "to": 20.82
+    },
+    {
+      "property": "location.regionId",
+      "from": "discovery",
+      "to": "veyrthalis",
+      "relation": "THE DOOR REMEMBERS"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0481,
+      "to": 0.048
+    }
+  ],
+  "intent": "LONG PLAY / DISCOVERY → VEYRTHALIS / TYLER",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 287,
+    "previousRegionId": "discovery",
+    "regionId": "veyrthalis",
+    "relation": "THE DOOR REMEMBERS",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 20.77,
+    "scaleBaselineTo": 20.82
+  },
+  "timestamp": "2026-12-17T03:16:39.127Z"
+}

@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-16T23:04:52.634Z",
+  "generated": "2026-12-17T03:16:39.127Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00287",
+      "at": "2026-12-17T03:16:39.127Z",
+      "from": "geehub-long-play",
+      "to": "tyler",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / DISCOVERY → VEYRTHALIS / TYLER",
+      "body": "The world crossed the existing relation \"THE DOOR REMEMBERS\" from DISCOVERY into VEYRTHALIS. Scale increased from 20.77× to 20.82×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00287",
+      "live": true,
+      "regionId": "veyrthalis",
+      "previousRegionId": "discovery",
+      "relation": "THE DOOR REMEMBERS"
+    },
     {
       "id": "scheduled-long-play-00286",
       "at": "2026-12-16T23:04:52.634Z",
@@ -1487,21 +1502,6 @@
       "live": true,
       "regionId": "northgate-university",
       "previousRegionId": "athletic-commons",
-      "relation": "STRENGTH WITHOUT CONFLICT"
-    },
-    {
-      "id": "scheduled-long-play-00187",
-      "at": "2026-11-10T00:36:43.846Z",
-      "from": "geehub-long-play",
-      "to": "tyler",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / NORTHGATE UNIVERSITY → ATHLETIC COMMONS / TYLER",
-      "body": "The world crossed the existing relation \"STRENGTH WITHOUT CONFLICT\" from NORTHGATE UNIVERSITY into ATHLETIC COMMONS. Scale increased from 14.37× to 14.42×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00187",
-      "live": true,
-      "regionId": "athletic-commons",
-      "previousRegionId": "northgate-university",
       "relation": "STRENGTH WITHOUT CONFLICT"
     }
   ]

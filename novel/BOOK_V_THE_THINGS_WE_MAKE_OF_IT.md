@@ -209,6 +209,22 @@ A groundsman passing the doorway stopped to look. “You putting up a picture?�
 
 Kirk lowered the frame. Joseph looked at the stain, then at the wall on the other side of the room. The first position had seemed obvious because it was empty and well lit. It was not necessarily suitable. They carried the frame to the opposite wall and checked the light there. It was less direct, but the plaster was dry and the passage remained clear.
 
+&emsp;&emsp;Kirk stepped back toward the doorway while Joseph held the frame against the wall. A man came through with a crate balanced against his chest. He slowed when he saw them, turned one shoulder, and passed between the table and the open door without touching either. The frame itself was not in his way, but the men saw how little room remained once someone was carrying something that blocked his view. Kirk asked him to come through again, this time at his ordinary pace. The man did, then stopped beside the table.
+
+“It's all right if the table stays there,” he said. “It's the loose things that catch you. You can't see the corner when you're carrying a load.”
+
+Joseph looked down. A narrow offcut lay just beyond the table leg, almost the same colour as the floor. He picked it up and put it with the other scraps. Kirk shifted the frame a few inches away from the door swing, and Joseph checked the distance from the opposite side. They tried the route once more with the crate. Nothing caught; the carrier did not have to twist his body to clear the corner.
+
+“That's better,” Kirk said.
+
+“Better isn't the same as finished,” Joseph replied.
+
+“No. We still need the right fixings, and someone should check the wall before we drill.”
+
+The man nodded toward the frame. “At least you'll know where it belongs.”
+
+He continued down the corridor. Joseph wrote the door clearance and the loose offcut on the measurement sheet, not as a general rule for the whole building but as two things they had actually found in this room. Kirk asked him to leave the fixing points unmarked until the wall could be checked properly. The frame had a place now, but its installation remained a decision for another day.
+
 “That's better,” the groundsman said, and continued on his way.
 
 Joseph had already begun composing a note about the man's useful observation. He stopped himself. The man had not offered to become part of the project, and the information did not need to be turned into a portrait of him. Joseph wrote only the practical point on the back of the measurement sheet: *Check wall condition before fixing; avoid damp patch.*

@@ -503,3 +503,10 @@ Each item changes status only when evidence exists.
 - This is regression coverage for the existing foldover guard in `pixel-frame-renderer.js`; no deformation algorithm changed and no successful growth pixels are newly demonstrated.
 - The test was committed, but no CI run or local Node execution has yet verified it. `readyForExport=false` and `pixelSemanticsVerified=false` remain unchanged.
 - Next: replace the camera-to-compositor test adapter with the production batch worker receipt, without promoting synthetic derivation claims to verified source lineage.
+
+## Folded-mesh rejection verified in package CI — 2026-12-18
+- Inspected the push workflow for the folded destination-triangle regression commit. GitHub Actions run [50147289275](https://github.com/Ardhtor/GEEHUB/actions/runs/50147289275) (package workflow run 409) completed successfully.
+- The package workflow passed after the test was added. The regression requires the file-backed renderer to reject a reversed destination triangle with `pixel-frame-mesh-foldover` before creating either the body-layer PNG or its receipt, and checks that source, body mask, protected-face mask, and serialized plan remain byte-identical.
+- This verifies rejection behavior for one invalid mesh fixture; it does not validate a successful growth deformation, anatomical correctness, temporal stability, or final video export. The existing batch receipt adapter remains the next production-lineage gap. `readyForExport=false` and `pixelSemanticsVerified=false` remain unchanged.
+- No local Resolve session, Mac runtime, Dropbox mirror, or personal footage was accessed.
+- Next: replace the camera-path test adapter with the production batch worker and carry its persisted per-frame receipts into scene-plate composition.

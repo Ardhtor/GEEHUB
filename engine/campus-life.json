@@ -1,6 +1,26 @@
 {
-  "cycle": 326,
+  "cycle": 327,
   "events": [
+    {
+      "id": "northgate-campus-00327",
+      "cycle": 327,
+      "world_pulse": 496,
+      "at": "2026-12-18T05:00:02.649238+00:00",
+      "region": "founders-dormitory",
+      "title": "SUPPER IN THE COMMON KITCHEN",
+      "kind": "dormitory",
+      "participants": [
+        "Dan Roman",
+        "Marek Ionescu",
+        "Elliot Ward",
+        "Noah Bell"
+      ],
+      "description": "The kitchen fills gradually. Someone has put rice on, another is chopping vegetables, and a third is trying to rescue a pan from yesterday. The conversation moves between coursework, a new record, and who has borrowed the good screwdriver. Nobody eats alone unless he wants to.",
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-18T05:00:02.649238+00:00",
+      "inscription": "same-event",
+      "inscription_source": "northgate-campus-engine"
+    },
     {
       "id": "northgate-campus-00326",
       "cycle": 326,
@@ -4578,50 +4598,32 @@
       "occurred_at": "2026-11-11T15:06:06.371606+00:00",
       "inscription": "same-event",
       "inscription_source": "northgate-campus-engine"
-    },
-    {
-      "id": "northgate-campus-00087",
-      "cycle": 87,
-      "world_pulse": 256,
-      "at": "2026-11-11T15:05:56.407938+00:00",
-      "region": "northgate-library",
-      "title": "THE FILM ARCHIVE CLUB",
-      "kind": "film",
-      "participants": [
-        "Elliot Ward",
-        "Marek Ionescu",
-        "Adrian Varga"
-      ],
-      "description": "The media room screens a short sequence from the university archive. The group pauses on a camera move, rewinds it, and talks about light, scale and continuity. One student makes a note to try the same movement in the campus workshop.",
-      "status": "OCCURRED_AND_INSCRIBED",
-      "occurred_at": "2026-11-11T15:05:56.407938+00:00",
-      "inscription": "same-event",
-      "inscription_source": "northgate-campus-engine"
     }
   ],
   "attendance": {
-    "Dan Roman": 251,
-    "Marek Ionescu": 176,
-    "Elliot Ward": 201,
-    "Noah Bell": 200,
+    "Dan Roman": 252,
+    "Marek Ionescu": 177,
+    "Elliot Ward": 202,
+    "Noah Bell": 201,
     "Adrian Varga": 200
   },
   "last_event": {
-    "id": "northgate-campus-00326",
-    "cycle": 326,
-    "world_pulse": 495,
-    "at": "2026-12-17T23:55:36.886667+00:00",
-    "region": "northgate-university",
-    "title": "THE QUAD BETWEEN LECTURES",
-    "kind": "study",
+    "id": "northgate-campus-00327",
+    "cycle": 327,
+    "world_pulse": 496,
+    "at": "2026-12-18T05:00:02.649238+00:00",
+    "region": "founders-dormitory",
+    "title": "SUPPER IN THE COMMON KITCHEN",
+    "kind": "dormitory",
     "participants": [
       "Dan Roman",
       "Marek Ionescu",
-      "Elliot Ward"
+      "Elliot Ward",
+      "Noah Bell"
     ],
-    "description": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
+    "description": "The kitchen fills gradually. Someone has put rice on, another is chopping vegetables, and a third is trying to rescue a pan from yesterday. The conversation moves between coursework, a new record, and who has borrowed the good screwdriver. Nobody eats alone unless he wants to.",
     "status": "OCCURRED_AND_INSCRIBED",
-    "occurred_at": "2026-12-17T23:55:36.886667+00:00",
+    "occurred_at": "2026-12-18T05:00:02.649238+00:00",
     "inscription": "same-event",
     "inscription_source": "northgate-campus-engine"
   },

@@ -1,5 +1,5 @@
 {
-  "pulse": 495,
+  "pulse": 496,
   "events": [
     {
       "pulse": 1,
@@ -10357,6 +10357,37 @@
       "occurred_at": "2026-12-17T23:55:36.727517+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000496",
+      "pulse": 496,
+      "time": "2026-12-18T05:00:02.537906+00:00",
+      "actor": "LUKE",
+      "world": "BEEFYTHIQ",
+      "region_id": "beefythiq",
+      "previous_region_id": "beefythiq",
+      "phase": "ATMOSPHERE",
+      "breath": {
+        "cycle": 124,
+        "pulse": 496,
+        "phase": "INHALE",
+        "world_phase": "ATMOSPHERE",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "take in the current place and its conditions"
+      },
+      "source": "lore/DEEP_LORE.md",
+      "desire_state": "attention",
+      "action": "SETH: The floor answers a shift of weight with a low sound. A chair stays where it was while the distance between chair, doorway, and the man standing there acquires a different scale.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "narrative_rule": "approach extends geography",
+      "relation": null,
+      "next_region": null,
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-18T05:00:02.537906+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -10407,12 +10438,12 @@
     "northgate-library": 463,
     "athletic-commons": 468.5
   },
-  "pressure": 1,
+  "pressure": 1.0,
   "memory": 1,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 14,
     "creative/luke-bwomph.json": 24,
-    "lore/DEEP_LORE.md": 22,
+    "lore/DEEP_LORE.md": 23,
     "world.json": 23,
     "research/embodied-scale/README.md": 24,
     "archive/male-harem/README.md": 18,
@@ -10433,9 +10464,9 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 0,
+  "phase": 1,
   "active_region": "beefythiq",
-  "current_phase": "LONG_PLAY_CROSSING",
+  "current_phase": "ATMOSPHERE",
   "current_desire_state": "attention",
   "current_question": "What does this place do while nobody intervenes?",
   "current_narrative_rule": "approach extends geography",
@@ -11760,7 +11791,7 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 124,
-    "pulse": 495,
+    "pulse": 496,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

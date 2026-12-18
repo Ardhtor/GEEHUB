@@ -606,3 +606,11 @@ At the raster bench, the little triangular loom now has a deliberately bad instr
 The test expects the named `pixel-frame-mesh-foldover` rejection and checks that neither the transparent body layer nor its receipt appears. It then compares the source image, body mask, protected-face mask, and deformation plan against the bytes placed into the fixture. The failed deformation must leave all four untouched.
 
 This is a test of an existing geometric guard, not a new deformation method. The code and regression have been committed, but the package bench has not yet returned a run for this change; no local execution is claimed. The workshop has not yet shown a believable expanding physique. Its next difficult joint remains the production batch worker: real per-frame receipts must replace the hand-assembled test batch card before this camera-to-compositor demonstration can claim production lineage.
+
+## 2026-12-18 — The folded mesh is refused at the package bench
+
+The triangular loom's refusal has now passed the package bench. The push workflow attached to the folded-destination regression completed successfully as GitHub Actions run [50147289275](https://github.com/Ardhtor/GEEHUB/actions/runs/50147289275). The test sends a destination triangle whose winding is reversed relative to its source and requires the file renderer to stop before leaving either a transparent body layer or a receipt behind. It also checks that the source image, both masks, and the serialized deformation plan retain their original bytes.
+
+The result verifies the refusal path for this invalid mesh. It does not show that a valid mesh can enlarge a body, preserve anatomy through motion, or produce a finished video. The camera-to-compositor integration still uses a test adapter for its batch receipt; the production batch worker has not yet taken that place. The package result is real CI evidence, while local Resolve, footage extraction, anatomical mask semantics, and export remain unverified. The export gate stays closed.
+
+Next, the workshop must bring the production batch worker into the camera-room exchange and let its persisted frame receipts—not a hand-built test card—carry the source lineage into sequence composition.

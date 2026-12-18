@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-18T12:18:56.093Z",
+  "generated": "2026-12-18T17:48:53.009Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00294",
+      "at": "2026-12-18T17:48:53.009Z",
+      "from": "geehub-long-play",
+      "to": "joseph",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / BEEFYTHIQ → THE COMPLEX / JOSEPH",
+      "body": "The world crossed the existing relation \"MASS BECOMES WEATHER\" from BEEFYTHIQ into THE COMPLEX. Scale increased from 21.22× to 21.34×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00294",
+      "live": true,
+      "regionId": "complex",
+      "previousRegionId": "beefythiq",
+      "relation": "MASS BECOMES WEATHER"
+    },
     {
       "id": "scheduled-long-play-00293",
       "at": "2026-12-18T12:18:56.093Z",
@@ -1488,21 +1503,6 @@
       "regionId": "northgate-library",
       "previousRegionId": "common-table",
       "relation": "CAMPUS AFTER HOURS"
-    },
-    {
-      "id": "scheduled-long-play-00194",
-      "at": "2026-11-11T23:29:23.363Z",
-      "from": "geehub-long-play",
-      "to": "joseph",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / LANTERN MARKET → THE COMMON TABLE / JOSEPH",
-      "body": "The world crossed the existing relation \"THE LANTERNS COME ON\" from LANTERN MARKET into THE COMMON TABLE. Scale increased from 14.82× to 14.94×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00194",
-      "live": true,
-      "regionId": "common-table",
-      "previousRegionId": "lantern-market",
-      "relation": "THE LANTERNS COME ON"
     }
   ]
 }

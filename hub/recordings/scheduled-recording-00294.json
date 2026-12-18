@@ -1,0 +1,79 @@
+{
+  "id": "scheduled-recording-00294",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "complex",
+  "position": {
+    "x": 55,
+    "y": 51,
+    "z": 0
+  },
+  "camera": {
+    "x": 55,
+    "y": 51,
+    "z": 1.7,
+    "heading": 282,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "joseph",
+    "scale": 21.34,
+    "priorScale": 21.22,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 21.34,
+    "clearance": 0.0469,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 1,
+    "relation": "MASS BECOMES WEATHER"
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "beefythiq",
+      "name": "BEEFYTHIQ"
+    },
+    {
+      "type": "region",
+      "id": "complex",
+      "name": "THE COMPLEX"
+    },
+    {
+      "type": "relation",
+      "title": "MASS BECOMES WEATHER"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 21.22,
+      "to": 21.34
+    },
+    {
+      "property": "location.regionId",
+      "from": "beefythiq",
+      "to": "complex",
+      "relation": "MASS BECOMES WEATHER"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0471,
+      "to": 0.0469
+    }
+  ],
+  "intent": "LONG PLAY / BEEFYTHIQ → THE COMPLEX / JOSEPH",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 294,
+    "previousRegionId": "beefythiq",
+    "regionId": "complex",
+    "relation": "MASS BECOMES WEATHER",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 21.22,
+    "scaleBaselineTo": 21.34
+  },
+  "timestamp": "2026-12-18T17:48:53.009Z"
+}

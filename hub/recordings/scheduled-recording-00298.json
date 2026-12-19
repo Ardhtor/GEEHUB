@@ -1,0 +1,79 @@
+{
+  "id": "scheduled-recording-00298",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "cat-gardens",
+  "position": {
+    "x": 10,
+    "y": 68,
+    "z": 0
+  },
+  "camera": {
+    "x": 10,
+    "y": 68,
+    "z": 1.7,
+    "heading": 14,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "andrew",
+    "scale": 21.54,
+    "priorScale": 21.46,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 21.54,
+    "clearance": 0.0464,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 1,
+    "relation": "THE DORM GARDEN PATH"
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "founders-dormitory",
+      "name": "FOUNDERS DORMITORY"
+    },
+    {
+      "type": "region",
+      "id": "cat-gardens",
+      "name": "CAT GARDENS"
+    },
+    {
+      "type": "relation",
+      "title": "THE DORM GARDEN PATH"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 21.46,
+      "to": 21.54
+    },
+    {
+      "property": "location.regionId",
+      "from": "founders-dormitory",
+      "to": "cat-gardens",
+      "relation": "THE DORM GARDEN PATH"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0466,
+      "to": 0.0464
+    }
+  ],
+  "intent": "LONG PLAY / FOUNDERS DORMITORY → CAT GARDENS / ANDREW",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 298,
+    "previousRegionId": "founders-dormitory",
+    "regionId": "cat-gardens",
+    "relation": "THE DORM GARDEN PATH",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 21.46,
+    "scaleBaselineTo": 21.54
+  },
+  "timestamp": "2026-12-19T11:53:24.047Z"
+}

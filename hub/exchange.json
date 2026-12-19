@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-19T06:00:25.491Z",
+  "generated": "2026-12-19T11:53:24.047Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00298",
+      "at": "2026-12-19T11:53:24.047Z",
+      "from": "geehub-long-play",
+      "to": "andrew",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / FOUNDERS DORMITORY → CAT GARDENS / ANDREW",
+      "body": "The world crossed the existing relation \"THE DORM GARDEN PATH\" from FOUNDERS DORMITORY into CAT GARDENS. Scale increased from 21.46× to 21.54×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00298",
+      "live": true,
+      "regionId": "cat-gardens",
+      "previousRegionId": "founders-dormitory",
+      "relation": "THE DORM GARDEN PATH"
+    },
     {
       "id": "scheduled-long-play-00297",
       "at": "2026-12-19T06:00:25.491Z",
@@ -1487,21 +1502,6 @@
       "live": true,
       "regionId": "athletic-commons",
       "previousRegionId": "northgate-university",
-      "relation": "STRENGTH WITHOUT CONFLICT"
-    },
-    {
-      "id": "scheduled-long-play-00198",
-      "at": "2026-11-13T01:30:18.249Z",
-      "from": "geehub-long-play",
-      "to": "andrew",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / ATHLETIC COMMONS → NORTHGATE UNIVERSITY / ANDREW",
-      "body": "The world crossed the existing relation \"STRENGTH WITHOUT CONFLICT\" from ATHLETIC COMMONS into NORTHGATE UNIVERSITY. Scale increased from 15.06× to 15.14×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00198",
-      "live": true,
-      "regionId": "northgate-university",
-      "previousRegionId": "athletic-commons",
       "relation": "STRENGTH WITHOUT CONFLICT"
     }
   ]

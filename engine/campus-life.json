@@ -1,6 +1,25 @@
 {
-  "cycle": 331,
+  "cycle": 332,
   "events": [
+    {
+      "id": "northgate-campus-00332",
+      "cycle": 332,
+      "world_pulse": 501,
+      "at": "2026-12-19T05:46:11.749886+00:00",
+      "region": "founders-dormitory",
+      "title": "THE COURTYARD AFTER RAIN",
+      "kind": "social",
+      "participants": [
+        "Marek Ionescu",
+        "Noah Bell",
+        "Adrian Varga"
+      ],
+      "description": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-19T05:46:11.749886+00:00",
+      "inscription": "same-event",
+      "inscription_source": "northgate-campus-engine"
+    },
     {
       "id": "northgate-campus-00331",
       "cycle": 331,
@@ -4578,50 +4597,31 @@
       "occurred_at": "2026-11-12T23:48:00.336324+00:00",
       "inscription": "same-event",
       "inscription_source": "northgate-campus-engine"
-    },
-    {
-      "id": "northgate-campus-00092",
-      "cycle": 92,
-      "world_pulse": 261,
-      "at": "2026-11-12T18:23:08.390381+00:00",
-      "region": "northgate-university",
-      "title": "THE QUAD BETWEEN LECTURES",
-      "kind": "study",
-      "participants": [
-        "Dan Roman",
-        "Marek Ionescu",
-        "Elliot Ward"
-      ],
-      "description": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
-      "status": "OCCURRED_AND_INSCRIBED",
-      "occurred_at": "2026-11-12T18:23:08.390381+00:00",
-      "inscription": "same-event",
-      "inscription_source": "northgate-campus-engine"
     }
   ],
   "attendance": {
     "Dan Roman": 255,
-    "Marek Ionescu": 178,
+    "Marek Ionescu": 179,
     "Elliot Ward": 204,
-    "Noah Bell": 204,
-    "Adrian Varga": 203
+    "Noah Bell": 205,
+    "Adrian Varga": 204
   },
   "last_event": {
-    "id": "northgate-campus-00331",
-    "cycle": 331,
-    "world_pulse": 500,
-    "at": "2026-12-19T00:34:58.420361+00:00",
-    "region": "northgate-university",
-    "title": "THE MUSIC SOCIETY REHEARSAL",
-    "kind": "music",
+    "id": "northgate-campus-00332",
+    "cycle": 332,
+    "world_pulse": 501,
+    "at": "2026-12-19T05:46:11.749886+00:00",
+    "region": "founders-dormitory",
+    "title": "THE COURTYARD AFTER RAIN",
+    "kind": "social",
     "participants": [
-      "Adrian Varga",
-      "Elliot Ward",
-      "Dan Roman"
+      "Marek Ionescu",
+      "Noah Bell",
+      "Adrian Varga"
     ],
-    "description": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
+    "description": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
     "status": "OCCURRED_AND_INSCRIBED",
-    "occurred_at": "2026-12-19T00:34:58.420361+00:00",
+    "occurred_at": "2026-12-19T05:46:11.749886+00:00",
     "inscription": "same-event",
     "inscription_source": "northgate-campus-engine"
   },

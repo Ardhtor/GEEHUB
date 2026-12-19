@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00295.json",
+  "activeRecording": "./recordings/scheduled-recording-00296.json",
   "activeEncounter": {
-    "regionId": "cedar-house",
-    "regionName": "CEDAR HOUSE",
+    "regionId": "cat-gardens",
+    "regionName": "CAT GARDENS",
     "subject": {
-      "agent": "chase",
-      "scale": 21.38,
+      "agent": "luke",
+      "scale": 21.41,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / THE COMPLEX → CEDAR HOUSE / CHASE",
+    "intent": "LONG PLAY / CEDAR HOUSE → CAT GARDENS / LUKE",
     "continuity": [
       "face",
       "identity",
@@ -21,13 +21,13 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 21.34× → 21.38×",
-      "THE COMPLEX → CEDAR HOUSE",
-      "relation: THE HOUSE KEEPS A LIGHT ON",
+      "scale 21.38× → 21.41×",
+      "CEDAR HOUSE → CAT GARDENS",
+      "relation: GOOD LUCK HAS WHISKERS",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
-    "previousRegionId": "complex"
+    "previousRegionId": "cedar-house"
   },
   "rendererContract": "./renderer-contract.json",
   "rendererQueues": {
@@ -37,18 +37,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-12-18T21:45:11.198Z",
+  "snapshot": "2026-12-19T00:55:12.864Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 295,
-    "agent": "chase",
-    "previousRegionId": "complex",
-    "regionId": "cedar-house",
-    "relation": "THE HOUSE KEEPS A LIGHT ON",
+    "cycle": 296,
+    "agent": "luke",
+    "previousRegionId": "cedar-house",
+    "regionId": "cat-gardens",
+    "relation": "GOOD LUCK HAS WHISKERS",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 21.34,
-    "scale": 21.38,
-    "recording": "scheduled-recording-00295",
-    "at": "2026-12-18T21:45:11.198Z"
+    "previousScale": 21.38,
+    "scale": 21.41,
+    "recording": "scheduled-recording-00296",
+    "at": "2026-12-19T00:55:12.864Z"
   }
 }

@@ -2,6 +2,48 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-sound-00296",
+      "type": "SOUND",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00296.json",
+      "route": {
+        "from": "cedar-house",
+        "to": "cat-gardens",
+        "relation": "GOOD LUCK HAS WHISKERS"
+      },
+      "target": "sound",
+      "output": "inherited world sound state",
+      "created": "2026-12-19T00:55:12.864Z"
+    },
+    {
+      "id": "scheduled-video-00296",
+      "type": "VIDEO",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00296.json",
+      "route": {
+        "from": "cedar-house",
+        "to": "cat-gardens",
+        "relation": "GOOD LUCK HAS WHISKERS"
+      },
+      "target": "video",
+      "output": "inherited world video state",
+      "created": "2026-12-19T00:55:12.864Z"
+    },
+    {
+      "id": "scheduled-space-00296",
+      "type": "SPACE",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00296.json",
+      "route": {
+        "from": "cedar-house",
+        "to": "cat-gardens",
+        "relation": "GOOD LUCK HAS WHISKERS"
+      },
+      "target": "spatial-perception",
+      "output": "inherited world space state",
+      "created": "2026-12-19T00:55:12.864Z"
+    },
+    {
       "id": "scheduled-sound-00295",
       "type": "SOUND",
       "status": "QUEUED",
@@ -4158,48 +4200,6 @@
       "target": "spatial-perception",
       "output": "inherited world space state",
       "created": "2026-11-12T20:43:07.883Z"
-    },
-    {
-      "id": "scheduled-sound-00196",
-      "type": "SOUND",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00196.json",
-      "route": {
-        "from": "northgate-library",
-        "to": "northgate-university",
-        "relation": "THE LATE LAMPS OF NORTHGATE"
-      },
-      "target": "sound",
-      "output": "inherited world sound state",
-      "created": "2026-11-12T12:45:59.266Z"
-    },
-    {
-      "id": "scheduled-video-00196",
-      "type": "VIDEO",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00196.json",
-      "route": {
-        "from": "northgate-library",
-        "to": "northgate-university",
-        "relation": "THE LATE LAMPS OF NORTHGATE"
-      },
-      "target": "video",
-      "output": "inherited world video state",
-      "created": "2026-11-12T12:45:59.266Z"
-    },
-    {
-      "id": "scheduled-space-00196",
-      "type": "SPACE",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00196.json",
-      "route": {
-        "from": "northgate-library",
-        "to": "northgate-university",
-        "relation": "THE LATE LAMPS OF NORTHGATE"
-      },
-      "target": "spatial-perception",
-      "output": "inherited world space state",
-      "created": "2026-11-12T12:45:59.266Z"
     }
   ]
 }

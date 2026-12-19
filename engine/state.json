@@ -1,5 +1,5 @@
 {
-  "pulse": 504,
+  "pulse": 505,
   "events": [
     {
       "pulse": 1,
@@ -10636,6 +10636,37 @@
       "occurred_at": "2026-12-19T20:10:27.513789+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000505",
+      "pulse": 505,
+      "time": "2026-12-19T23:05:59.425603+00:00",
+      "actor": "LUKE",
+      "world": "CEDAR HOUSE",
+      "region_id": "cedar-house",
+      "previous_region_id": "cedar-house",
+      "phase": "ATMOSPHERE",
+      "breath": {
+        "cycle": 127,
+        "pulse": 505,
+        "phase": "INHALE",
+        "world_phase": "ATMOSPHERE",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "take in the current place and its conditions"
+      },
+      "source": "worlds/cedar-house/README.md",
+      "desire_state": "attention",
+      "action": "SETH: The cedar porch holds the last warm light. A kettle sounds in the kitchen, a blanket rests over the deep armchair, and the front door remains open to the garden path.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "narrative_rule": "approach extends geography",
+      "relation": null,
+      "next_region": null,
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-19T23:05:59.425603+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -10686,7 +10717,7 @@
     "northgate-library": 463,
     "athletic-commons": 468.5
   },
-  "pressure": 1,
+  "pressure": 1.0,
   "memory": 1,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 14,
@@ -10701,7 +10732,7 @@
     "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md": 14,
     "index.html": 11,
     "worlds/common-table/README.md": 41,
-    "worlds/cedar-house/README.md": 30,
+    "worlds/cedar-house/README.md": 31,
     "worlds/cat-gardens/README.md": 36,
     "worlds/founders-dormitory/README.md": 30,
     "worlds/northgate-university/README.md": 34,
@@ -10712,9 +10743,9 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 0,
+  "phase": 1,
   "active_region": "cedar-house",
-  "current_phase": "LONG_PLAY_CROSSING",
+  "current_phase": "ATMOSPHERE",
   "current_desire_state": "attention",
   "current_question": "What does this place do while nobody intervenes?",
   "current_narrative_rule": "approach extends geography",
@@ -12038,8 +12069,8 @@
   ],
   "last_action": "write-the-unentered-place",
   "breath": {
-    "cycle": 126,
-    "pulse": 504,
+    "cycle": 127,
+    "pulse": 505,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

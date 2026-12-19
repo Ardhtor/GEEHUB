@@ -2008,3 +2008,9 @@ Participants: Elliot Ward, Marek Ionescu, Adrian Varga. Location: northgate-libr
 Tables appear beneath the arcade: architecture, music, rowing, film, natural history, computing and the old debating society. New students drift between them while returning members explain what they actually do, rather than reciting polished pitches.
 
 Participants: Dan Roman, Elliot Ward, Noah Bell. Location: northgate-university. Recorded: 2026-12-19T20:10:27.627290+00:00.
+
+## A ROOM FULL OF PROJECTS — cycle 00336
+
+The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.
+
+Participants: Dan Roman, Marek Ionescu, Adrian Varga, Elliot Ward. Location: founders-dormitory. Recorded: 2026-12-19T23:05:59.585821+00:00.

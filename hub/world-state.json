@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00298.json",
+  "activeRecording": "./recordings/scheduled-recording-00299.json",
   "activeEncounter": {
-    "regionId": "cat-gardens",
-    "regionName": "CAT GARDENS",
+    "regionId": "founders-dormitory",
+    "regionName": "FOUNDERS DORMITORY",
     "subject": {
-      "agent": "andrew",
-      "scale": 21.54,
+      "agent": "joseph",
+      "scale": 21.66,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / FOUNDERS DORMITORY → CAT GARDENS / ANDREW",
+    "intent": "LONG PLAY / CAT GARDENS → FOUNDERS DORMITORY / JOSEPH",
     "continuity": [
       "face",
       "identity",
@@ -21,13 +21,13 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 21.46× → 21.54×",
-      "FOUNDERS DORMITORY → CAT GARDENS",
+      "scale 21.54× → 21.66×",
+      "CAT GARDENS → FOUNDERS DORMITORY",
       "relation: THE DORM GARDEN PATH",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
-    "previousRegionId": "founders-dormitory"
+    "previousRegionId": "cat-gardens"
   },
   "rendererContract": "./renderer-contract.json",
   "rendererQueues": {
@@ -37,18 +37,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-12-19T11:53:24.047Z",
+  "snapshot": "2026-12-19T16:48:17.598Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 298,
-    "agent": "andrew",
-    "previousRegionId": "founders-dormitory",
-    "regionId": "cat-gardens",
+    "cycle": 299,
+    "agent": "joseph",
+    "previousRegionId": "cat-gardens",
+    "regionId": "founders-dormitory",
     "relation": "THE DORM GARDEN PATH",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 21.46,
-    "scale": 21.54,
-    "recording": "scheduled-recording-00298",
-    "at": "2026-12-19T11:53:24.047Z"
+    "previousScale": 21.54,
+    "scale": 21.66,
+    "recording": "scheduled-recording-00299",
+    "at": "2026-12-19T16:48:17.598Z"
   }
 }

@@ -510,3 +510,11 @@ Each item changes status only when evidence exists.
 - This verifies rejection behavior for one invalid mesh fixture; it does not validate a successful growth deformation, anatomical correctness, temporal stability, or final video export. The existing batch receipt adapter remains the next production-lineage gap. `readyForExport=false` and `pixelSemanticsVerified=false` remain unchanged.
 - No local Resolve session, Mac runtime, Dropbox mirror, or personal footage was accessed.
 - Next: replace the camera-path test adapter with the production batch worker and carry its persisted per-frame receipts into scene-plate composition.
+
+
+## Folded-mesh rejection package rerun verified — 2026-12-19
+- Inspected the push workflow associated with commit `7a4344e0a8bde7e8190edd2b15d92b210217b806`. GitHub Actions run [50380011639](https://github.com/Ardhtor/GEEHUB/actions/runs/50380011639), package workflow run 411, completed with conclusion `success`.
+- This independently confirms the package pipeline after the folded-destination regression was recorded: the existing renderer refusal test remains covered by the successful package workflow. The regression rejects a reversed destination triangle before writing its body-layer PNG or receipt and checks that source, body mask, protected-face mask, and serialized deformation plan remain byte-identical.
+- This is CI evidence for invalid-mesh rejection only. It does not demonstrate a valid growth deformation, anatomical segmentation, temporal stability, or final video export. The camera-to-compositor integration still uses a test adapter for its batch receipt; the production batch worker has not replaced it. `readyForExport=false` and `pixelSemanticsVerified=false` remain unchanged.
+- No local Resolve runtime, footage extraction, Dropbox mirror, or personal footage was accessed.
+- Next: inspect and integrate the production `renderGrowthFrameBatchFiles()` contract so persisted per-frame receipts, rather than the test adapter, carry source and mask lineage into scene-plate composition.

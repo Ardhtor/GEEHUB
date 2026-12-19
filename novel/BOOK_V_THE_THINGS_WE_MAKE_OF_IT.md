@@ -3611,6 +3611,27 @@ Joseph closed the notebook. “And after that?”
 
 &emsp;&emsp;Kirk watched the visitor finish the movement and saw that the important change was not size. It was the visitor's growing ability to notice a sensation without immediately asking the room what it meant. Joseph kept his notes brief. Beast offered no comparison. Santa brought water; God Daddy made a dry remark about the hall finally having a reason to widen its doors. The visitor laughed, and Kirk wanted the record to show that the next step had been chosen freely.
 
+&emsp;&emsp;The next step did not happen in the hall. You asked whether you could walk to the dining room and back, not as a demonstration but because you wanted to know how the new reach changed an ordinary errand. Tyler moved the spare chair away from the doorway. Joseph offered to carry the water jug, then waited when you shook your head. “I can carry it. I want to find out what feels different.” Kirk asked whether you wanted company. You did, but only one person beside you; the others stayed where they were, returning to their conversation without making your choice into a departure.
+
+&emsp;&emsp;The jug was cool and heavier than it looked. Your fingers closed around its handle, and the added breadth of your forearm made the grip feel unfamiliar for a moment. You adjusted your hand rather than tightening harder. At the doorway, your shoulder cleared, but the jug came close to the frame. You paused, turned your body slightly, and passed without striking it. Kirk did not reach to guide you. He watched your feet and let you set the pace.
+
+&emsp;&emsp;Halfway down the corridor, a man came toward you with a folded laundry basket. Both of you stopped. The passage was wide enough for one person carrying something bulky, not two. You backed into the alcove beside the linen cupboard and let him pass. He thanked you, then looked at the jug. “New route?” he asked.
+
+&emsp;&emsp;“Just learning the old one again,” you said.
+
+&emsp;&emsp;He smiled and continued. Kirk glanced at the alcove. “That was easier than trying to squeeze past.” You agreed. The room had not become hostile or suddenly too small; it simply asked you to notice the space between your body and whatever else was moving through it. The distinction mattered. You did not want every doorway widened on your account, and you did not want people pretending nothing had changed.
+
+&emsp;&emsp;At the dining room, you set the jug down on the sideboard. Your shoulder felt warm from the walk, but there was no pain. You rolled it once and waited, checking whether the sensation settled. It did. Kirk asked whether you wanted the route written into the record. You considered it, then said yes, with one qualification: note the alcove and the two-way traffic, not a claim that the corridor was unsafe. Joseph was not there to write it, so Kirk made a brief note on the back of the hall plan and marked it as your observation.
+
+&emsp;&emsp;On the return, you chose to carry the empty jug. It was lighter, but the handle sat differently in your larger hand. You changed your grip once and found a comfortable position. At the hall door, Tyler had left the chair where it could be reached without narrowing the passage. You saw the adjustment and thanked him. He shrugged. “It was in the way before you got bigger. We just finally moved it.”
+
+&emsp;&emsp;That made you laugh. The room had not been waiting for your transformation to reveal every problem. Some things had always needed attention; your new proportions had simply made one of them harder to ignore. You put the jug back on the table and returned to the mirror only after you had finished the errand. This time you did not turn from side to side. You looked at your face, then at the men, and asked what they were doing next.
+
+&emsp;&emsp;“Lunch,” Santa said.
+
+&emsp;&emsp;“A very ambitious programme,” God Daddy added.
+
+&emsp;&emsp;You took a seat. The chair held, though your knees sat farther apart beneath the table. Nobody made a note of it until you mentioned that the next furniture test should be done before the room filled. Tyler agreed to check the chair spacing with you later, and the matter was left there: not an emergency, not a joke at your expense, simply another small piece of shared work.
 ## Chapter XIX — Taking Up the Room
 
 &emsp;&emsp;You had expected the next change to arrive as another wave of warmth. Instead, the room gave you something to do.

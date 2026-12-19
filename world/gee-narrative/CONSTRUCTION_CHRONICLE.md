@@ -614,3 +614,12 @@ The triangular loom's refusal has now passed the package bench. The push workflo
 The result verifies the refusal path for this invalid mesh. It does not show that a valid mesh can enlarge a body, preserve anatomy through motion, or produce a finished video. The camera-to-compositor integration still uses a test adapter for its batch receipt; the production batch worker has not yet taken that place. The package result is real CI evidence, while local Resolve, footage extraction, anatomical mask semantics, and export remain unverified. The export gate stays closed.
 
 Next, the workshop must bring the production batch worker into the camera-room exchange and let its persisted frame receipts—not a hand-built test card—carry the source lineage into sequence composition.
+
+
+## 2026-12-19 — The folded-mesh guard answers a second package call
+
+The package bench has answered again for the folded-mesh refusal. GitHub Actions run [50380011639](https://github.com/Ardhtor/GEEHUB/actions/runs/50380011639), package workflow run 411, completed successfully for the commit that recorded the regression. The triangular loom's deliberately reversed destination winding is still refused before a body-layer image or receipt can be left behind; the test also guards the original bytes of the source frame, the two masks, and the deformation plan.
+
+This second green package result strengthens the evidence that the invalid-geometry guard is part of the working test path. It does not turn the guard into a growth algorithm. The camera-to-compositor demonstration still uses a test adapter to assemble its batch receipt, so the production batch worker has not yet carried its own persisted per-frame evidence through that join. Real anatomical masks, temporal physique deformation, footage extraction, Resolve execution, and export remain unverified. The export gate stays closed.
+
+The next work is still at the batch exchange: bring the production worker's actual receipts into the camera-room and scene-plate path, retaining source and mask lineage without allowing synthetic fixture claims to stand in for provenance.

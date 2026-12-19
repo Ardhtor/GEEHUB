@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-19T00:55:12.864Z",
+  "generated": "2026-12-19T06:00:25.491Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00297",
+      "at": "2026-12-19T06:00:25.491Z",
+      "from": "geehub-long-play",
+      "to": "tyler",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / CAT GARDENS → FOUNDERS DORMITORY / TYLER",
+      "body": "The world crossed the existing relation \"THE DORM GARDEN PATH\" from CAT GARDENS into FOUNDERS DORMITORY. Scale increased from 21.41× to 21.46×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00297",
+      "live": true,
+      "regionId": "founders-dormitory",
+      "previousRegionId": "cat-gardens",
+      "relation": "THE DORM GARDEN PATH"
+    },
     {
       "id": "scheduled-long-play-00296",
       "at": "2026-12-19T00:55:12.864Z",
@@ -1487,21 +1502,6 @@
       "live": true,
       "regionId": "northgate-university",
       "previousRegionId": "athletic-commons",
-      "relation": "STRENGTH WITHOUT CONFLICT"
-    },
-    {
-      "id": "scheduled-long-play-00197",
-      "at": "2026-11-12T20:43:07.883Z",
-      "from": "geehub-long-play",
-      "to": "tyler",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / NORTHGATE UNIVERSITY → ATHLETIC COMMONS / TYLER",
-      "body": "The world crossed the existing relation \"STRENGTH WITHOUT CONFLICT\" from NORTHGATE UNIVERSITY into ATHLETIC COMMONS. Scale increased from 15.01× to 15.06×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00197",
-      "live": true,
-      "regionId": "athletic-commons",
-      "previousRegionId": "northgate-university",
       "relation": "STRENGTH WITHOUT CONFLICT"
     }
   ]

@@ -1,0 +1,30 @@
+{
+  "id": "world-production-000500",
+  "created_at": "2026-12-19T00:34:58.309481+00:00",
+  "source": "GEEHUB autonomous world engine",
+  "kind": "world-production",
+  "title": "ATMOSPHERE / CEDAR HOUSE / worlds/cedar-house/README.md",
+  "content": "SETH: The cedar porch holds the last warm light. A kettle sounds in the kitchen, a blanket rests over the deep armchair, and the front door remains open to the garden path.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+  "production_note": "The world resolved its atmosphere rule and retained the earlier state. Breath inhale / cycle 125.",
+  "lineage": {
+    "pulse": 500,
+    "actor": "LUKE",
+    "world": "CEDAR HOUSE",
+    "region_id": "cedar-house",
+    "source": "worlds/cedar-house/README.md",
+    "phase": "ATMOSPHERE",
+    "breath": {
+      "cycle": 125,
+      "pulse": 500,
+      "phase": "INHALE",
+      "world_phase": "ATMOSPHERE",
+      "target_interval_minutes": 15,
+      "cycle_minutes": 60,
+      "meaning": "take in the current place and its conditions"
+    },
+    "relation": null
+  },
+  "canon": "unclassified",
+  "dreamable": true,
+  "next_action": "continue the retained world state"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "scheduled-recording-00301",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "cedar-house",
+  "position": {
+    "x": 11,
+    "y": 47,
+    "z": 0
+  },
+  "camera": {
+    "x": 11,
+    "y": 47,
+    "z": 1.7,
+    "heading": 83,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "luke",
+    "scale": 21.73,
+    "priorScale": 21.7,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 21.73,
+    "clearance": 0.046,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 1,
+    "relation": "GOOD LUCK HAS WHISKERS"
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "cat-gardens",
+      "name": "CAT GARDENS"
+    },
+    {
+      "type": "region",
+      "id": "cedar-house",
+      "name": "CEDAR HOUSE"
+    },
+    {
+      "type": "relation",
+      "title": "GOOD LUCK HAS WHISKERS"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 21.7,
+      "to": 21.73
+    },
+    {
+      "property": "location.regionId",
+      "from": "cat-gardens",
+      "to": "cedar-house",
+      "relation": "GOOD LUCK HAS WHISKERS"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0461,
+      "to": 0.046
+    }
+  ],
+  "intent": "LONG PLAY / CAT GARDENS → CEDAR HOUSE / LUKE",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 301,
+    "previousRegionId": "cat-gardens",
+    "regionId": "cedar-house",
+    "relation": "GOOD LUCK HAS WHISKERS",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 21.7,
+    "scaleBaselineTo": 21.73
+  },
+  "timestamp": "2026-12-19T23:04:21.859Z"
+}

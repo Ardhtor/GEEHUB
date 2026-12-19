@@ -1,5 +1,5 @@
 {
-  "pulse": 503,
+  "pulse": 504,
   "events": [
     {
       "pulse": 1,
@@ -10605,6 +10605,37 @@
       "occurred_at": "2026-12-19T16:52:19.867479+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000504",
+      "pulse": 504,
+      "time": "2026-12-19T20:10:27.513789+00:00",
+      "actor": "LUKE",
+      "world": "CAT GARDENS",
+      "region_id": "cat-gardens",
+      "previous_region_id": "cat-gardens",
+      "phase": "ATMOSPHERE",
+      "breath": {
+        "cycle": 126,
+        "pulse": 504,
+        "phase": "INHALE",
+        "world_phase": "ATMOSPHERE",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "take in the current place and its conditions"
+      },
+      "source": "worlds/cat-gardens/README.md",
+      "desire_state": "attention",
+      "action": "SETH: A cat sleeps on the warm stone beside the rosemary bed. Water bowls catch the pale sky, and the sheltered passages remain open between the planted courtyards.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "narrative_rule": "approach extends geography",
+      "relation": null,
+      "next_region": null,
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-19T20:10:27.513789+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -10655,7 +10686,7 @@
     "northgate-library": 463,
     "athletic-commons": 468.5
   },
-  "pressure": 1,
+  "pressure": 1.0,
   "memory": 1,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 14,
@@ -10671,7 +10702,7 @@
     "index.html": 11,
     "worlds/common-table/README.md": 41,
     "worlds/cedar-house/README.md": 30,
-    "worlds/cat-gardens/README.md": 35,
+    "worlds/cat-gardens/README.md": 36,
     "worlds/founders-dormitory/README.md": 30,
     "worlds/northgate-university/README.md": 34,
     "worlds/bluewater-quay/README.md": 22,
@@ -10681,9 +10712,9 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 0,
+  "phase": 1,
   "active_region": "cat-gardens",
-  "current_phase": "LONG_PLAY_CROSSING",
+  "current_phase": "ATMOSPHERE",
   "current_desire_state": "attention",
   "current_question": "What does this place do while nobody intervenes?",
   "current_narrative_rule": "approach extends geography",
@@ -12008,7 +12039,7 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 126,
-    "pulse": 503,
+    "pulse": 504,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

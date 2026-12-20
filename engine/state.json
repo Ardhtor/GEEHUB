@@ -1,5 +1,5 @@
 {
-  "pulse": 506,
+  "pulse": 507,
   "events": [
     {
       "pulse": 1,
@@ -10698,6 +10698,37 @@
       "occurred_at": "2026-12-20T01:57:45.203506+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000507",
+      "pulse": 507,
+      "time": "2026-12-20T07:54:52.220102+00:00",
+      "actor": "LUKE",
+      "world": "GROWTH CANVAS",
+      "region_id": "growth",
+      "previous_region_id": "growth",
+      "phase": "ATMOSPHERE",
+      "breath": {
+        "cycle": 127,
+        "pulse": 507,
+        "phase": "INHALE",
+        "world_phase": "ATMOSPHERE",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "take in the current place and its conditions"
+      },
+      "source": "creative/luke-bwomph.json",
+      "desire_state": "attention",
+      "action": "SETH: Cool blue light moves along the wall and catches the shoulder line of a familiar silhouette. The bench and floor markings remain still while the body occupies more of the frame.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "narrative_rule": "approach extends geography",
+      "relation": null,
+      "next_region": null,
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-20T07:54:52.220102+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -10748,11 +10779,11 @@
     "northgate-library": 463,
     "athletic-commons": 468.5
   },
-  "pressure": 1,
+  "pressure": 1.0,
   "memory": 1,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 14,
-    "creative/luke-bwomph.json": 24,
+    "creative/luke-bwomph.json": 25,
     "lore/DEEP_LORE.md": 24,
     "world.json": 24,
     "research/embodied-scale/README.md": 24,
@@ -10774,9 +10805,9 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 0,
+  "phase": 1,
   "active_region": "growth",
-  "current_phase": "LONG_PLAY_CROSSING",
+  "current_phase": "ATMOSPHERE",
   "current_desire_state": "attention",
   "current_question": "What does this place do while nobody intervenes?",
   "current_narrative_rule": "approach extends geography",
@@ -12101,7 +12132,7 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 127,
-    "pulse": 506,
+    "pulse": 507,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

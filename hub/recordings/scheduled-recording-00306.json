@@ -1,0 +1,79 @@
+{
+  "id": "scheduled-recording-00306",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "discovery",
+  "position": {
+    "x": 78,
+    "y": 83,
+    "z": 0
+  },
+  "camera": {
+    "x": 78,
+    "y": 83,
+    "z": 1.7,
+    "heading": 198,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "luke",
+    "scale": 22.05,
+    "priorScale": 22.02,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 22.05,
+    "clearance": 0.0454,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 1,
+    "relation": "SCALE HAS HISTORY"
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "embodied-scale",
+      "name": "EMBODIED SCALE"
+    },
+    {
+      "type": "region",
+      "id": "discovery",
+      "name": "DISCOVERY"
+    },
+    {
+      "type": "relation",
+      "title": "SCALE HAS HISTORY"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 22.02,
+      "to": 22.05
+    },
+    {
+      "property": "location.regionId",
+      "from": "embodied-scale",
+      "to": "discovery",
+      "relation": "SCALE HAS HISTORY"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0454,
+      "to": 0.0454
+    }
+  ],
+  "intent": "LONG PLAY / EMBODIED SCALE → DISCOVERY / LUKE",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 306,
+    "previousRegionId": "embodied-scale",
+    "regionId": "discovery",
+    "relation": "SCALE HAS HISTORY",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 22.02,
+    "scaleBaselineTo": 22.05
+  },
+  "timestamp": "2026-12-20T21:56:55.733Z"
+}

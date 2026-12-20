@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00305.json",
+  "activeRecording": "./recordings/scheduled-recording-00306.json",
   "activeEncounter": {
-    "regionId": "embodied-scale",
-    "regionName": "EMBODIED SCALE",
+    "regionId": "discovery",
+    "regionName": "DISCOVERY",
     "subject": {
-      "agent": "chase",
-      "scale": 22.02,
+      "agent": "luke",
+      "scale": 22.05,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / LUKE // BWOMPH → EMBODIED SCALE / CHASE",
+    "intent": "LONG PLAY / EMBODIED SCALE → DISCOVERY / LUKE",
     "continuity": [
       "face",
       "identity",
@@ -21,13 +21,13 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 21.98× → 22.02×",
-      "LUKE // BWOMPH → EMBODIED SCALE",
-      "relation: THE BAR GYM REMEMBERS",
+      "scale 22.02× → 22.05×",
+      "EMBODIED SCALE → DISCOVERY",
+      "relation: SCALE HAS HISTORY",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
-    "previousRegionId": "luke-bwomph"
+    "previousRegionId": "embodied-scale"
   },
   "rendererContract": "./renderer-contract.json",
   "rendererQueues": {
@@ -37,18 +37,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-12-20T18:31:42.039Z",
+  "snapshot": "2026-12-20T21:56:55.733Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 305,
-    "agent": "chase",
-    "previousRegionId": "luke-bwomph",
-    "regionId": "embodied-scale",
-    "relation": "THE BAR GYM REMEMBERS",
+    "cycle": 306,
+    "agent": "luke",
+    "previousRegionId": "embodied-scale",
+    "regionId": "discovery",
+    "relation": "SCALE HAS HISTORY",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 21.98,
-    "scale": 22.02,
-    "recording": "scheduled-recording-00305",
-    "at": "2026-12-20T18:31:42.039Z"
+    "previousScale": 22.02,
+    "scale": 22.05,
+    "recording": "scheduled-recording-00306",
+    "at": "2026-12-20T21:56:55.733Z"
   }
 }

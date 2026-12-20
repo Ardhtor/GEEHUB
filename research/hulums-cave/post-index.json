@@ -68,7 +68,7 @@
     {
       "id": "post-multiple-video-update",
       "title": "Multiple Video Update",
-      "date": null,
+      "date": "2026-10-26",
       "role": "creator-technical-update",
       "url": "https://www.patreon.com/hulumscave/posts/multiple-video-173400472",
       "evidence": "public-post-text",
@@ -77,8 +77,11 @@
         "Creator compares MiniMax with an earlier LTX version of After Glow Growth.",
         "Creator says reference images were used to improve fluidity.",
         "Camping Growth is described as a new WIP with a nod to an old forest growth video, not a reboot.",
-        "Post refers to works numbered 84, 85, and 86."
-      ]
+        "Post refers to works numbered 84, 85, and 86.",
+        "Sitemap dates the post to 2026-10-26; the post page displays October 26 without a year, so the year is supplied by the sitemap year grouping."
+      ],
+      "retrieved": "2026-12-20",
+      "date_basis": "Patreon creator-controlled sitemap; post page itself displays month/day without year"
     },
     {
       "id": "post-blackridge-2-final",
@@ -291,6 +294,21 @@
       "extracts": [
         "Creator says that while looking for source files for material lost on NewTumbl, footage thought lost to a corrupt hard drive from early in the creator's career was found.",
         "The preview is truncated; the specific recovered works, file formats, dates and media contents remain unresolved."
+      ]
+    },
+    {
+      "id": "post-sitemap-snapshot-2026-12-20",
+      "title": "Hulum's Cave Patreon sitemap — verified numbered sequence and chronology",
+      "date": "2026-12-20",
+      "role": "creator-archive-index",
+      "url": "https://www.patreon.com/hulumscave/sitemap",
+      "evidence": "creator-controlled-sitemap",
+      "retrieved": "2026-12-20",
+      "extracts": [
+        "2026 sitemap lists #82 Retro Locker Room Growth (Dec 7), #83 Camping Growth Final (Nov 19), Multiple Video Update (Oct 26), #87 Growing with Coach Final (Oct 8), #88 Growing with Coach WIP 2 (Sep 21), #89 Blackridge 2 Final (Sep 11), #90 Blackridge 2 WIP 1 (Sep 6), and #91 Growing with Coach WIP 1 (Sep 1).",
+        "The same year section lists #93 Daddy Growth Final (Jul 30) and #94 Daddy Growth WIP 1 (Jul 14). The visible sitemap does not show a #92 entry; its identity remains unresolved.",
+        "Multiple Video Update's page text explicitly identifies works #84, #85 and #86. The sitemap places the update on 2026-10-26.",
+        "The sitemap also links #82 and #83 to dedicated creator posts; #82's title is Retro Locker Room Growth and #83 is Camping Growth Final."
       ]
     }
   ],

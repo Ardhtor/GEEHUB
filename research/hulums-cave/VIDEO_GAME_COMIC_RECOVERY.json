@@ -183,5 +183,82 @@
       "status": "user-supplied title lead; X permalink and media type unresolved",
       "note": "Do not merge with GrowthMaxxx or Max-Gazm without a creator post linking the names."
     }
-  ]
+  ],
+  "dropbox_provenance_audit": {
+    "retrieved": "2026-12-20",
+    "source": "User's connected Dropbox, searched through Dropbox filename/content search",
+    "queries": [
+      "Hulum's Cave",
+      "HulumsCave",
+      "Hulum",
+      "Hulumscave",
+      "Hulum growth",
+      "GrowthMaxxx",
+      "Edging Growth",
+      "Camping Growth",
+      "Blackridge 2",
+      "Growing with Coach",
+      "After Glow Growth",
+      "Growth Serum X",
+      "Daddy Growth",
+      "Retro Locker Room",
+      "Neighborhood Growth",
+      "Maddox Warren",
+      "Bane Blackridge",
+      "The Forest Hulum",
+      "Ultra Size Hulum",
+      "Quickie animation",
+      "The Bully growth",
+      "Bedroom Growth",
+      "Tarzan growth",
+      "Hulumulu",
+      "hulumscave.blogspot.com"
+    ],
+    "result": "No direct matches for Hulum identity or known Hulum work titles.",
+    "candidates": [
+      {
+        "path": "/growth_comission.mov",
+        "mime_type": "video/quicktime",
+        "size": 14372784,
+        "assessment": "Unattributed generic filename; no Hulum provenance established."
+      },
+      {
+        "path": "/GEEHUB/growth_comission.mov",
+        "mime_type": "video/quicktime",
+        "size": 14372784,
+        "assessment": "Same-sized duplicate at another path; no Hulum provenance established."
+      },
+      {
+        "path": "/GEEHUB_COPY/growth_comission.mov",
+        "mime_type": "video/quicktime",
+        "size": 14372784,
+        "assessment": "Same-sized duplicate at another path; no Hulum provenance established."
+      },
+      {
+        "path": "/GEEHUB_RECOVERY_2026-11-15/growth_comission.mov",
+        "mime_type": "video/quicktime",
+        "size": 14372784,
+        "assessment": "Same-sized duplicate at recovery path; no Hulum provenance established."
+      },
+      {
+        "path": "/grouba/Dave Massive Pecs Growth SOUND ON. by GrowthMaxximus on DeviantA.mp4",
+        "mime_type": "video/mp4",
+        "assessment": "Filename attributes the work to GrowthMaxximus on DeviantArt, not Hulum's Cave; excluded from Hulum corpus absent contrary creator evidence."
+      },
+      {
+        "path": "/grouba/bound_growth.swf",
+        "mime_type": "application/x-shockwave-flash",
+        "size": 8140928,
+        "assessment": "Flash file with generic title; no Hulum provenance established and not classified as a video."
+      },
+      {
+        "path": "/StoreRoom Muscle Growth Cartoon - Pornhubcom (1).mp4",
+        "mime_type": "video/mp4",
+        "assessment": "Filename identifies a third-party hosting source but not the original creator; no Hulum provenance established."
+      }
+    ],
+    "duplicates_note": "The same growth_comission.mov appears at four paths with identical byte size; Dropbox search metadata suggests duplicate copies but content hashes were not returned in this search.",
+    "evidence_boundary": "This was a Dropbox search-result metadata audit only. No candidate media was downloaded or inspected, and no authorship was inferred from visual subject matter.",
+    "conclusion": "No Dropbox video can currently be confirmed as a Hulum's Cave production from the available search evidence. All listed candidates remain unverified or excluded."
+  }
 }

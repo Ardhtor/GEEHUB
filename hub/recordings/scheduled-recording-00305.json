@@ -1,0 +1,79 @@
+{
+  "id": "scheduled-recording-00305",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "embodied-scale",
+  "position": {
+    "x": 64,
+    "y": 38,
+    "z": 0
+  },
+  "camera": {
+    "x": 64,
+    "y": 38,
+    "z": 1.7,
+    "heading": 175,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "chase",
+    "scale": 22.02,
+    "priorScale": 21.98,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 22.02,
+    "clearance": 0.0454,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 1,
+    "relation": "THE BAR GYM REMEMBERS"
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "luke-bwomph",
+      "name": "LUKE // BWOMPH"
+    },
+    {
+      "type": "region",
+      "id": "embodied-scale",
+      "name": "EMBODIED SCALE"
+    },
+    {
+      "type": "relation",
+      "title": "THE BAR GYM REMEMBERS"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 21.98,
+      "to": 22.02
+    },
+    {
+      "property": "location.regionId",
+      "from": "luke-bwomph",
+      "to": "embodied-scale",
+      "relation": "THE BAR GYM REMEMBERS"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0455,
+      "to": 0.0454
+    }
+  ],
+  "intent": "LONG PLAY / LUKE // BWOMPH → EMBODIED SCALE / CHASE",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 305,
+    "previousRegionId": "luke-bwomph",
+    "regionId": "embodied-scale",
+    "relation": "THE BAR GYM REMEMBERS",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 21.98,
+    "scaleBaselineTo": 22.02
+  },
+  "timestamp": "2026-12-20T18:31:42.039Z"
+}

@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-20T14:11:48.687Z",
+  "generated": "2026-12-20T18:31:42.039Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00305",
+      "at": "2026-12-20T18:31:42.039Z",
+      "from": "geehub-long-play",
+      "to": "chase",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / LUKE // BWOMPH → EMBODIED SCALE / CHASE",
+      "body": "The world crossed the existing relation \"THE BAR GYM REMEMBERS\" from LUKE // BWOMPH into EMBODIED SCALE. Scale increased from 21.98× to 22.02×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00305",
+      "live": true,
+      "regionId": "embodied-scale",
+      "previousRegionId": "luke-bwomph",
+      "relation": "THE BAR GYM REMEMBERS"
+    },
     {
       "id": "scheduled-long-play-00304",
       "at": "2026-12-20T14:11:48.687Z",
@@ -1488,21 +1503,6 @@
       "regionId": "cedar-house",
       "previousRegionId": "common-table",
       "relation": "A TABLE IS SET"
-    },
-    {
-      "id": "scheduled-long-play-00205",
-      "at": "2026-11-14T20:44:12.328Z",
-      "from": "geehub-long-play",
-      "to": "chase",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / NORTHGATE LIBRARY → THE COMMON TABLE / CHASE",
-      "body": "The world crossed the existing relation \"CAMPUS AFTER HOURS\" from NORTHGATE LIBRARY into THE COMMON TABLE. Scale increased from 15.58× to 15.62×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00205",
-      "live": true,
-      "regionId": "common-table",
-      "previousRegionId": "northgate-library",
-      "relation": "CAMPUS AFTER HOURS"
     }
   ]
 }

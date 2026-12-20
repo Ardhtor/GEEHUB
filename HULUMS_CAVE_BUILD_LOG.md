@@ -304,3 +304,16 @@ The sitemap and public creator text were inspected. No member-gated media, SWF, 
 
 ### Verification boundary
 Only the public sitemap and public post text were inspected. No video payload, frame, audio, SWF, comic page, rig, or project file was retrieved or inspected.
+
+
+## 2026-12-20 — Dropbox authorship cross-check
+
+Searched the user's connected Dropbox for the creator identity and known Hulum's Cave work titles, including Hulum/HulumsCave/Hulumulu, GrowthMaxxx, Edging Growth, Camping Growth, Blackridge 2, Growing with Coach, After Glow Growth, Growth Serum X, Daddy Growth, Retro Locker Room, Ultra Size, Bedroom Growth, Quickie, The Bully, Forest, and Tarzan. No direct identity or title matches were returned.
+
+A broad “growth video” search surfaced several candidates, none of which can be attributed to Hulum from the returned metadata:
+- `growth_comission.mov` at four paths (`/growth_comission.mov`, `/GEEHUB/growth_comission.mov`, `/GEEHUB_COPY/growth_comission.mov`, and `/GEEHUB_RECOVERY_2026-11-15/growth_comission.mov`), all reported as 14,372,784 bytes. The generic filename and matching sizes suggest duplicate copies, but content hashes and media inspection were not performed.
+- `Dave Massive Pecs Growth SOUND ON. by GrowthMaxximus on DeviantA.mp4` in `/grouba`, whose filename attributes it to GrowthMaxximus on DeviantArt, not Hulum's Cave. Excluded from the Hulum corpus absent contrary creator evidence.
+- `bound_growth.swf` in `/grouba`, a generic Flash file, not attributable by filename.
+- `StoreRoom Muscle Growth Cartoon - Pornhubcom (1).mp4`, whose filename does not establish original authorship.
+
+Evidence status: Dropbox search metadata only; no media payload downloaded or inspected. No positive Hulum authorship confirmation. Confidence: high that the searched names/titles produced no direct Dropbox search matches; low/none for attribution of generic candidate files. Do not add these candidates to the Hulum works catalogue as creator works without corroborating creator-controlled source evidence.

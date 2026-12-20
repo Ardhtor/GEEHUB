@@ -1,0 +1,79 @@
+{
+  "id": "scheduled-recording-00303",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "growth",
+  "position": {
+    "x": 28,
+    "y": 56,
+    "z": 0
+  },
+  "camera": {
+    "x": 28,
+    "y": 56,
+    "z": 1.7,
+    "heading": 129,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "andrew",
+    "scale": 21.86,
+    "priorScale": 21.78,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 21.86,
+    "clearance": 0.0457,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 1,
+    "relation": "KISS = CONTINUITY"
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "complex",
+      "name": "THE COMPLEX"
+    },
+    {
+      "type": "region",
+      "id": "growth",
+      "name": "GROWTH CANVAS"
+    },
+    {
+      "type": "relation",
+      "title": "KISS = CONTINUITY"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 21.78,
+      "to": 21.86
+    },
+    {
+      "property": "location.regionId",
+      "from": "complex",
+      "to": "growth",
+      "relation": "KISS = CONTINUITY"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0459,
+      "to": 0.0457
+    }
+  ],
+  "intent": "LONG PLAY / THE COMPLEX → GROWTH CANVAS / ANDREW",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 303,
+    "previousRegionId": "complex",
+    "regionId": "growth",
+    "relation": "KISS = CONTINUITY",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 21.78,
+    "scaleBaselineTo": 21.86
+  },
+  "timestamp": "2026-12-20T07:53:51.278Z"
+}

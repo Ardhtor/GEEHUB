@@ -292,3 +292,15 @@ This is the project charter and first study design, not a claim that the source 
 
 ### Verification boundary
 The sitemap and public creator text were inspected. No member-gated media, SWF, source project, image sequence, video frames, audio, rig, materials or lighting were inspected. The MEGA link in the Bedroom Growth technical post was not retrieved. The Old Footage Found post body remains truncated; specific recovered work identities remain unresolved.
+
+
+## 2026-12-20 — Sitemap sequence reconciliation
+
+- Reopened the current repository before editing; the existing corpus already contained the #82 Retro Locker Room lead, #83 Camping final, and earlier #84–86 creator text. Preserved those records rather than duplicating them.
+- Re-read the creator-controlled Patreon sitemap and the public Multiple Video Update page. The sitemap places Multiple Video Update on 2026-10-26; its page body displays October 26 without a year. Updated the post index with the sitemap-supported date and retained the basis.
+- Added a dated sitemap snapshot enumerating #82, #83, #87–91, #93 and #94. The visible sitemap has no #92 entry; left that identity unresolved.
+- Added publication-date fields and clearer evidence notes to the Retro Locker Room Growth and Camping Growth work records. The #83 final post is dated 2026-11-19, after the earlier #84–86 update was published; publication order is not treated as production order.
+- Updated the historical corpus with source URL, retrieval date, source type, evidence boundary, confidence, and the unresolved sequence gap.
+
+### Verification boundary
+Only the public sitemap and public post text were inspected. No video payload, frame, audio, SWF, comic page, rig, or project file was retrieved or inspected.

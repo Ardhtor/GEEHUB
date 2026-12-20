@@ -446,3 +446,16 @@ Source links:
 - Old footage found: https://www.patreon.com/hulumscave/posts/silver-linings-84337220
 
 **Access boundary:** these are creator-controlled page texts and sitemap metadata. Most linked videos and archive payloads remain member-gated or otherwise uninspected. No frame-level, audio, rig, material, lighting, SWF, or source-project inspection is claimed.
+
+
+## 2026-12-20 — Sitemap chronology reconciliation
+
+A fresh direct read of the creator-controlled Patreon sitemap resolves the year and publication date for the previously undated *Multiple Video Update*: the post page itself displays “October 26” without a year, while the sitemap places it in the 2026 section. Record the publication date as 2026-10-26 with that basis explicitly retained.
+
+The 2026 sitemap sequence is: #82 *Retro Locker Room Growth* (Dec 7); #83 *Camping Growth Final* (Nov 19); *Multiple Video Update* (Oct 26; its body identifies works #84–86); #87 *Growing with Coach - Final Video* (Oct 8); #88 *Growing with Coach - WIP 2* (Sep 21); #89 *Blackridge 2 - Final Video* (Sep 11); #90 *Blackridge 2 - WIP 1* (Sep 6); #91 *Growing with Coach - WIP 1* (Sep 1); #93 *Daddy Growth - Final* (Jul 30); and #94 *Daddy Growth - WIP 1* (Jul 14). The visible sitemap does not expose a #92 entry. Its identity is unresolved; do not infer it from neighboring posts.
+
+This is a publication-index reconciliation, not a production chronology. The numbered works #84–86 are named inside the October 26 update, while the dedicated sitemap entries #82 and #83 are later publications. The order in which posts were published does not establish when each video was produced or completed.
+
+Source: https://www.patreon.com/hulumscave/sitemap (creator-controlled public sitemap, retrieved 2026-12-20); https://www.patreon.com/hulumscave/posts/multiple-video-173400472 (creator post text, retrieved 2026-12-20). The latter page labels the post “October 26” but omits the year in its visible body; the sitemap supplies the 2026 year grouping.
+
+Evidence status: sitemap metadata directly observed; creator post text directly observed; video payloads remain uninspected. Confidence: high for sitemap titles and publication dates, medium-high for the year assignment of the October 26 post based on its placement in the 2026 sitemap section, none for the unresolved #92 identity.

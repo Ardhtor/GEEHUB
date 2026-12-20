@@ -2627,6 +2627,55 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 &emsp;&emsp;Nobody suggested going back.
 
 
+&emsp;&emsp;The first difficulty after the gathering was not finding somewhere to sit. It was deciding what counted as a useful first attempt. Peter wanted to walk the length of the hall. Dev wanted to know whether his hands would still manage the small latch on the equipment cupboard. Jules proposed carrying a bench, then withdrew the suggestion when Dev gave him a look.
+
+&emsp;&emsp;“I want to find out what I can do,” Dev said, “not have you invent a test for me.”
+
+&emsp;&emsp;Jules raised both hands. “Fair. What do you want to try?”
+
+&emsp;&emsp;Dev chose the cupboard. The latch was familiar, slightly stiff, and set at a height he had used for years. He approached it without an audience gathering around him. His fingers closed around the small metal handle, but the first attempt was clumsy: the new breadth of his hand made it harder to feel the catch. He stopped, looked at the mechanism, and tried again with two fingers. It opened.
+
+&emsp;&emsp;“Still works,” he said.
+
+&emsp;&emsp;“You sound disappointed,” Jules replied.
+
+&emsp;&emsp;“I'm relieved. I thought I'd have to ask someone to open every cupboard in the building.”
+
+&emsp;&emsp;Jules leaned against the wall, leaving the door clear. “You can ask me. You can also tell me to get out of the way.”
+
+&emsp;&emsp;“That second part may become important.”
+
+&emsp;&emsp;Across the hall, Peter took his walk. He did not stride to prove anything. He crossed to the windows, paused, turned, and came back, noticing how his balance settled after each change of direction. At the far end he stopped beside Rowan, who had been gathering the abandoned schedule and the loose sheets from the floor.
+
+&emsp;&emsp;“I want to try that again tomorrow,” Peter said. “Not as part of an event. Just the same walk, after I've slept.”
+
+&emsp;&emsp;Rowan put the papers into a folder. “I'll leave the lane clear. You don't need to book it.”
+
+&emsp;&emsp;“And don't put my name on a timetable.”
+
+&emsp;&emsp;“I won't.” Rowan considered the folder, then added, “Would you like me to note the route, without your name, so we remember what you tried?”
+
+&emsp;&emsp;Peter thought about it. “Yes. Just the route and the fact that I chose it. Ask me before you attach anything else.”
+
+&emsp;&emsp;Rowan wrote that down exactly. He did not add a measurement or turn the request into a programme. Peter watched him close the folder, then returned to the others at his own pace.
+
+&emsp;&emsp;Kirk had been moving between small conversations, but he stopped when he saw Joseph looking at the abandoned schedule. “You're thinking about what to call this.”
+
+&emsp;&emsp;“I was thinking about what not to call it. The gathering was planned. The changes weren't. If we write that the schedule failed, it sounds as though the men failed to follow it.”
+
+&emsp;&emsp;“Then write that the schedule stopped being useful.”
+
+&emsp;&emsp;“And that the men made their own next choices.”
+
+&emsp;&emsp;Kirk nodded. “That is what happened.”
+
+&emsp;&emsp;Joseph set the old sheet aside rather than crossing out its times. It had helped bring the men into the same room; it simply could not tell them what to do once they were there. On a clean page he recorded the separate decisions: Dev's cupboard latch, Peter's voluntary walk, Rowan's limited route note, and the requests that had not yet been made. He left space for the men to add their own accounts later.
+
+&emsp;&emsp;Before leaving, Peter came back to the centre lane and looked at the floor markings. “Keep those for tomorrow,” he said. “I want to see whether the turn feels different when I'm not thinking about everyone watching.”
+
+&emsp;&emsp;Tyler checked that the tape would come up cleanly and agreed to leave the marks overnight. No one called it training. No one promised another transformation. The hall was returned to ordinary use one small decision at a time, while the men carried away their own questions and the right to answer them later.
+
+
 # Chapter XIV — The World Must Make Room
 
 &emsp;&emsp;By the time lunch arrived, the hall had become a place of negotiation. The first problem was the doors. They had been designed for men who knew their own measurements, and now several of those measurements had changed by enough to make an ordinary turn awkward. The second problem was the benches. The third was that everyone had an opinion about the first two, and most of those opinions were delivered while standing in exactly the place someone else needed to pass.

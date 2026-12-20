@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 848,
-  "updated_at": "2026-12-20T14:15:48.462965+00:00",
+  "event_count": 850,
+  "updated_at": "2026-12-20T18:44:50.409910+00:00",
   "current_location": {
     "id": "colossal-escalation",
     "name": "COLOSSAL ESCALATION",
@@ -19,9 +19,9 @@
   "focus": null,
   "actors": {
     "LUKE": {
-      "last_event_id": "world-pulse-000508",
+      "last_event_id": "world-pulse-000509",
       "type": "EVENT",
-      "at": "2026-12-20T14:15:48.302246+00:00"
+      "at": "2026-12-20T18:44:50.296714+00:00"
     },
     "TYLER": {
       "last_event_id": "world-pulse-000487",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00339",
+    "id": "northgate-campus-00340",
     "type": "EVENT",
-    "title": "THE QUAD BETWEEN LECTURES",
-    "body": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
-    "at": "2026-12-20T14:15:48.462965+00:00",
+    "title": "SUPPER IN THE COMMON KITCHEN",
+    "body": "The kitchen fills gradually. Someone has put rice on, another is chopping vegetables, and a third is trying to rescue a pan from yesterday. The conversation moves between coursework, a new record, and who has borrowed the good screwdriver. Nobody eats alone unless he wants to.",
+    "at": "2026-12-20T18:44:50.409910+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "world-pulse-000459",
-      "type": "EVENT",
-      "title": "world-pulse-000459",
-      "body": "NICK: The world crosses the route from NORTHGATE LIBRARY into THE COMMON TABLE. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: A generous oak dining hall with seasonal food, fresh bread, a courtyard, and room for newcomers to settle in at their own pace. Relation carried forward: CAMPUS AFTER HOURS.",
-      "at": "2026-12-11T16:48:52.497942+00:00",
-      "source": "tractus-world-engine"
-    },
-    {
-      "id": "northgate-campus-00290",
-      "type": "EVENT",
-      "title": "THE LATE READING ROOM",
-      "body": "The oak reading hall settles into its evening rhythm. A student edits a short film in the lower media suite while two others compare notes at a green-shaded lamp. Someone finds a reference that had eluded the group all week and quietly sends the page number around.",
-      "at": "2026-12-11T16:48:52.644829+00:00",
-      "source": "northgate-campus-engine"
-    },
     {
       "id": "world-pulse-000460",
       "type": "EVENT",
@@ -857,11 +841,27 @@
       "body": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
       "at": "2026-12-20T14:15:48.462965+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000509",
+      "type": "EVENT",
+      "title": "world-pulse-000509",
+      "body": "SETH: A hand slides along the doorframe as the man turns sideways to pass. His face is familiar, but the shoulder now comes close enough to the jamb to catch a line of reflected light.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-12-20T18:44:50.296714+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00340",
+      "type": "EVENT",
+      "title": "SUPPER IN THE COMMON KITCHEN",
+      "body": "The kitchen fills gradually. Someone has put rice on, another is chopping vegetables, and a third is trying to rescue a pan from yesterday. The conversation moves between coursework, a new record, and who has borrowed the good screwdriver. Nobody eats alone unless he wants to.",
+      "at": "2026-12-20T18:44:50.409910+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
-    "cycle": 127,
-    "pulse": 508,
+    "cycle": 128,
+    "pulse": 509,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

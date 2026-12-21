@@ -142,7 +142,7 @@
       '<div class="image-worker-console">' +
         '<label>JOB NAME<input id="imageEncounter" value="' + esc(state.last?.title || CONFIG.defaultEncounter.title) + '"></label>' +
         '<label>LOCAL IMAGE ENGINE<input id="imageEndpoint" value="' + esc(getEndpoint()) + '"></label>' +
-        '<label class="image-worker-wide">SOURCE IMAGE<input id="imageSourceFile" type="file" accept="image/png,image/jpeg,image/webp,image/bmp"></label>' +
+        '<label class="image-worker-wide">SOURCE IMAGE<input id="imageSourceFile" type="file" accept="image/png,image/jpeg,image/webp"></label>' +
         '<label class="image-worker-wide">EDIT INSTRUCTION<textarea id="imagePrompt" rows="4">' + esc(state.prompt) + '</textarea></label>' +
         '<label class="image-worker-strength">EDIT STRENGTH <span id="imageStrengthValue">0.62</span><input id="imageStrength" type="range" min="0.20" max="0.75" step="0.05" value="0.62"></label>' +
         '<button id="buildImage" class="run-button" type="button" ' + (state.running ? 'disabled' : '') + '>' + (state.sourceDataUrl ? 'EDIT SOURCE IMAGE' : 'BUILD NEW IMAGE') + '</button>' +
@@ -156,7 +156,7 @@
     fileInput.addEventListener('change', async event => {
       const file = event.target.files?.[0];
       if (!file) return;
-      if (!['image/png','image/jpeg','image/webp','image/bmp'].includes(file.type)) {
+      if (!['image/png','image/jpeg','image/webp'].includes(file.type)) {
         state.last = {title:'SOURCE IMAGE', html:'<span>CHOOSE A PNG, JPEG, WEBP OR BMP IMAGE.</span>'};
         render();
         return;
@@ -320,6 +320,7 @@
           at: new Date(job.at).toISOString(),
           title: (mode === 'IMAGE_TO_IMAGE' ? 'IMAGE EDIT / ' : 'IMAGE / ') + title,
           dataUrl: generatedDataUrl,
+          sourceDataUrl: mode === 'IMAGE_TO_IMAGE' ? sourceDataUrl : null,
           width: sourceFile?.width || (mode === 'TEXT_TO_IMAGE' ? 1024 : null),
           height: sourceFile?.height || (mode === 'TEXT_TO_IMAGE' ? 1024 : null),
           imageJob: {
@@ -345,7 +346,8 @@
         path: mediaReceipt.media_path,
         mime: mediaReceipt.mime,
         bytes: mediaReceipt.bytes,
-        sha256: mediaReceipt.sha256
+        sha256: mediaReceipt.sha256,
+        sourceReference: mediaReceipt.source_reference || null
       };
       upsertJob(job);
       state.last = {
@@ -367,7 +369,8 @@
           sourceFile,
           denoisingStrength: mode === 'IMAGE_TO_IMAGE' ? denoisingStrength : null,
           mediaPath: mediaReceipt.media_path,
-          mediaSha256: mediaReceipt.sha256
+          mediaSha256: mediaReceipt.sha256,
+          sourceReference: mediaReceipt.source_reference || null
         },
         prompt,
         canon: 'unclassified',

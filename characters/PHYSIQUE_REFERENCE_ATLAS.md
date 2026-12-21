@@ -81,3 +81,34 @@ Use the existing character record and production project as the source of truth.
 ## Current state
 
 The Derek Lunsford benchmark has an initial visual reference sheet. The ensemble-wide transfer standard is established here; individual character mappings remain to be populated and reviewed from their own records and source material.
+
+## Image-generation quality standard
+
+This atlas is intended to change the actual images Tractus produces, not merely the descriptions or metadata behind them. Every character's anatomical mapping must feed into image prompts, reference selection, composition, continuity checks, and revision. A profile that does not visibly improve the resulting image is not a completed production feature.
+
+**DALL·E remains an explicit quality and output reference for Tractus's eventual image production.** The project should preserve the qualities expected of a finished DALL·E image—coherent composition, convincing anatomy, material and skin detail, readable lighting, intentional art direction, and a resolved final image—rather than treating a technical model sheet or rough anatomy render as the finished result. This is a project standard and compatibility target; it does not assume that a particular DALL·E model or API endpoint is currently available.
+
+The image pipeline must keep two layers distinct:
+
+1. **Character truth:** stable identity, face, hair, body frame, established proportions, clothing, adornment, and movement signature, sourced from the character record and approved references.
+2. **Image realization:** scene, camera, pose, lighting, environment, rendering treatment, and the selected growth state. These can change without silently changing the character.
+
+For each character, prompts and references should specify the anatomy in relational terms, not as a loose pile of adjectives: shoulder breadth relative to waist; chest projection relative to ribcage; arm thickness relative to torso; lat flare and back depth; thigh volume relative to pelvis and lower leg; and the way mass changes stance, balance, clothing fit, and contact with the environment. The Derek Lunsford benchmark informs these relationships where appropriate, while other source physiques and established character lineages remain active.
+
+Quality requirements for finished images:
+
+- Preserve recognizable face and identity across views, scenes, and growth stages.
+- Make the transferred proportions legible in the silhouette, not just in surface definition.
+- Render anatomy as connected, weight-bearing structure: believable insertions, joints, transitions, muscle volume, skin, and body hair. Avoid inflated disconnected muscle lumps, plastic skin, triangular or lattice-like surface artifacts, and generic over-sharpened definition.
+- Show scale through interaction with the scene—furniture, doorways, clothing, equipment, other men, and posture—rather than relying only on exaggerated camera perspective.
+- Keep chest hair, skin texture, facial hair, and other identifying details natural and consistent where the source material establishes them.
+- Maintain visual continuity across front, side, rear, action, and environmental images. A new pose must not produce a new person.
+- Use animation-ready poses and movement studies when motion is required; do not infer movement quality from a single static hero image.
+- Treat growth as a sequence of controlled state changes. Record what changes (height, breadth, projection, density, mass distribution, bearing) and what remains invariant (identity, expression, distinctive proportions, and character manner).
+- Reject outputs that are technically attractive but anatomically generic, character-inconsistent, disconnected from the scene, or unfaithful to the requested growth state.
+
+The default deliverable is a finished, intentional image, not a collage of unrelated bodybuilding references. Multi-view sheets and anatomical studies are supporting assets; they should inform and improve the final scene image. Keep the original visual benchmark and source provenance attached to the production record so later tools and models can reproduce the same character.
+
+## Acceptance test
+
+A character's image mapping is ready for production only when a reviewer can identify the man, recognize the intended reference-derived proportions, distinguish him from the other men, and see that those proportions remain coherent in the requested scene or growth stage. If the image merely looks like “a very muscular man,” the mapping has failed.

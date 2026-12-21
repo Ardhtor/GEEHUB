@@ -2,6 +2,23 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-image-00307",
+      "status": "QUEUED",
+      "type": "IMAGE",
+      "sourceRecording": "./recordings/scheduled-recording-00307.json",
+      "map": "./spatial-world.json",
+      "target": "visual-synthesis",
+      "title": "DISCOVERY → VEYRTHALIS / TYLER",
+      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00307. Travel from DISCOVERY into VEYRTHALIS through the relation \"THE DOOR REMEMBERS\". Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 22.05× to 22.10× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
+      "created": "2026-12-21T01:04:59.929Z",
+      "lineage": {
+        "from": "discovery",
+        "to": "veyrthalis",
+        "relation": "THE DOOR REMEMBERS",
+        "cycle": 307
+      }
+    },
+    {
       "id": "scheduled-image-00306",
       "status": "QUEUED",
       "type": "IMAGE",
@@ -3382,23 +3399,6 @@
         "to": "luke-bwomph",
         "relation": "THE FACE REMAINS",
         "cycle": 108
-      }
-    },
-    {
-      "id": "scheduled-image-00107",
-      "status": "QUEUED",
-      "type": "IMAGE",
-      "sourceRecording": "./recordings/scheduled-recording-00107.json",
-      "map": "./spatial-world.json",
-      "target": "visual-synthesis",
-      "title": "VEYRTHALIS → DEEP LORE / TYLER",
-      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00107. Travel from VEYRTHALIS into DEEP LORE through the relation \"DEPARTURE LEAVES A SHAPE\". Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 9.25× to 9.30× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
-      "created": "2026-10-24T21:56:00.367Z",
-      "lineage": {
-        "from": "veyrthalis",
-        "to": "deep-lore",
-        "relation": "DEPARTURE LEAVES A SHAPE",
-        "cycle": 107
       }
     }
   ]

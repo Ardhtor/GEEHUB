@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-20T21:56:55.733Z",
+  "generated": "2026-12-21T01:04:59.929Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00307",
+      "at": "2026-12-21T01:04:59.929Z",
+      "from": "geehub-long-play",
+      "to": "tyler",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / DISCOVERY → VEYRTHALIS / TYLER",
+      "body": "The world crossed the existing relation \"THE DOOR REMEMBERS\" from DISCOVERY into VEYRTHALIS. Scale increased from 22.05× to 22.10×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00307",
+      "live": true,
+      "regionId": "veyrthalis",
+      "previousRegionId": "discovery",
+      "relation": "THE DOOR REMEMBERS"
+    },
     {
       "id": "scheduled-long-play-00306",
       "at": "2026-12-20T21:56:55.733Z",
@@ -1488,21 +1503,6 @@
       "regionId": "founders-dormitory",
       "previousRegionId": "cat-gardens",
       "relation": "THE DORM GARDEN PATH"
-    },
-    {
-      "id": "scheduled-long-play-00207",
-      "at": "2026-11-15T07:01:22.554Z",
-      "from": "geehub-long-play",
-      "to": "tyler",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / CEDAR HOUSE → CAT GARDENS / TYLER",
-      "body": "The world crossed the existing relation \"GOOD LUCK HAS WHISKERS\" from CEDAR HOUSE into CAT GARDENS. Scale increased from 15.65× to 15.70×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00207",
-      "live": true,
-      "regionId": "cat-gardens",
-      "previousRegionId": "cedar-house",
-      "relation": "GOOD LUCK HAS WHISKERS"
     }
   ]
 }

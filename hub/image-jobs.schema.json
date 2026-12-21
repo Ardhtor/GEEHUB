@@ -24,9 +24,11 @@
     "outputSha256",
     "outputWidth",
     "outputHeight",
-    "returnedAt"
+    "returnedAt",
+    "reviewStatus",
+    "sourceReference"
   ],
-  "sourceHandling": "For IMAGE_TO_IMAGE jobs, sourceFile records metadata only. The selected image bytes are submitted directly from the browser to the configured engine and are not stored in the canonical job JSON.",
+  "sourceHandling": "For IMAGE_TO_IMAGE jobs, sourceFile records metadata and the selected source bytes are retained under production/references/ with MIME type, byte count and SHA-256. The visual engine receives the same selected source bytes; the durable reference is linked to the returned image artifact.",
   "outputHandling": {
     "endpoint": "POST /api/geehub/media",
     "acceptedTypes": [
@@ -37,7 +39,9 @@
     "maxBytes": 16777216,
     "fileRoot": "production/generated/",
     "canonicalEvent": "RETURN",
-    "artifactProjection": "media path, MIME type, SHA-256, byte count and dimensions",
-    "rule": "Do not treat a base64 data URL in browser state as a durable artifact. The file and its canonical inscription receipt must both exist."
+    "artifactProjection": "Generated media path, retained source reference path, MIME type, SHA-256, byte count and dimensions.",
+    "rule": "Do not treat a base64 data URL in browser state as a durable artifact. The file and its canonical inscription receipt must both exist.",
+    "sourceRoot": "production/references/",
+    "reviewStatus": "A successful render and inscription set reviewStatus to REVIEW_REQUIRED. Persistence is not visual acceptance; human comparison against the retained source is required before ACCEPTED."
   }
 }

@@ -3800,6 +3800,39 @@ Joseph closed the notebook. “And after that?”
 
 &emsp;&emsp;When you and Beast walked toward the fountain, Rowan stayed behind to check the planter. He was pleased you had helped, but more interested in the way you had stopped when the angle felt wrong. Dev said the same had happened at the fountain: you noticed a vibration and called someone with the right tools. “That's how we want this to work,” Rowan said. Later Beast told Santa that you had made the courtyard feel less like somewhere he was being accommodated and more like somewhere he could spend an afternoon. Santa called that the difference between preparing a place for a guest and sharing it.
 
+&emsp;&emsp;Rowan came across the courtyard after the others had returned to their work. He carried a folded route sheet, not a clipboard, and stopped far enough away that you could finish looking at the fountain before he spoke.
+
+&emsp;&emsp;“You noticed something by the drain?”
+
+&emsp;&emsp;“A dip in the paving. I shortened my step. It didn't stop me.”
+
+&emsp;&emsp;Rowan opened the sheet against the low wall. “Would you show me the place? Only if you feel like walking it again.”
+
+&emsp;&emsp;You considered the route. You were still enjoying the new ease of moving through the grounds, and you did not want the afternoon converted into a test of how much space your body required. “I'll show you the dip. Don't measure me.”
+
+&emsp;&emsp;“The paving, then.” Rowan folded the sheet once and put it away. “And you can stop whenever you want.”
+
+&emsp;&emsp;You walked back with him. The change in level was modest, but the edge of the drain had settled enough to make a shallow trough across the path. Rowan crouched and pressed his palm against the stone. He asked you to point to where your stride had changed; he did not ask you to repeat it for a demonstration. You showed him the spot, then stood aside while he checked the joint with a short straightedge from his pocket.
+
+&emsp;&emsp;“This was already on the maintenance list,” he said. “Your note tells me it is noticeable on foot, not just visible on the plan.”
+
+&emsp;&emsp;“It might be more noticeable to me now.”
+
+&emsp;&emsp;“That's useful context. It doesn't make the observation less real, and it doesn't tell us what every other person experiences.” Rowan marked the location on the folded sheet. “I'll have the paving crew inspect the bedding. We won't call it a hazard until they've checked the cause and the extent.”
+
+&emsp;&emsp;You liked that he had not turned your new size into the explanation for everything. The path had a defect worth examining; your altered stride had helped you notice it. Those facts could sit beside each other without one swallowing the other.
+
+&emsp;&emsp;On the return, you stopped beside the low wall. The seat there faced the fountain, but its near end was crowded by a planter that had been moved to make room for a delivery trolley. You tried the seat and found that you could sit comfortably, though standing again required you to place one hand on the wall. Rowan watched without writing.
+
+&emsp;&emsp;“That one's worth changing,” you said. “Not because I couldn't get up. Because the planter makes the approach awkward, and there's room to move it.”
+
+&emsp;&emsp;Rowan asked whether you wanted the suggestion attributed to you. You said the maintenance note could say that a courtyard user had identified the approach problem. Your name was not needed. He wrote the request in those terms and left the decision open until the planter's weight and the drainage beneath it could be checked.
+
+&emsp;&emsp;You remained on the seat for a few minutes. The fountain made a low, uneven sound where the water struck the basin. A pair of men crossed the far side of the courtyard carrying a folded trestle; they altered their route around you without being asked, and you shifted your feet to give them room. Nobody made the exchange into a lesson. It was simply how people passed one another in a place they shared.
+
+&emsp;&emsp;When you stood, Rowan offered a hand only after you looked toward him. You took it, rose easily, and let go. The route sheet went back into his pocket. Your afternoon had produced two maintenance questions and no verdict about what your body could or could not do. You preferred that balance. There would be time to learn the grounds, and time for the grounds to answer in their own way.
+
+
 ## Chapter XX — The Weight of a Helping Hand
 
 &emsp;&emsp;The courtyard was not empty. You had been so occupied with the sensation of being outside that you had missed the activity at the far end: Rowan and two of the shipping men were examining a broad stone planter that had shifted out of line beside the western path. A handcart stood nearby, its wheels braced. Someone had laid out timber blocks and a pair of lifting straps.

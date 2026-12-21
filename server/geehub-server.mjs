@@ -19,7 +19,7 @@ const MODEL = process.env.GEEHUB_MODEL || "";
 const API_URL = process.env.GEEHUB_RESPONSES_URL || "https://api.openai.com/v1/responses";
 const MAX_BODY = 48_000;
 const MAX_MEDIA_BYTES = 16 * 1024 * 1024;
-const MAX_MEDIA_BODY = 23 * 1024 * 1024;
+const MAX_MEDIA_BODY = 45 * 1024 * 1024;
 const PARTICIPANTS = new Set(["luke","tyler","andrew","joseph","chase","teal-titan","marcus","arthur"]);
 const MIME = {".html":"text/html; charset=utf-8",".js":"text/javascript; charset=utf-8",".mjs":"text/javascript; charset=utf-8",".css":"text/css; charset=utf-8",".json":"application/json; charset=utf-8",".md":"text/markdown; charset=utf-8",".svg":"image/svg+xml",".png":"image/png",".jpg":"image/jpeg",".jpeg":"image/jpeg",".webp":"image/webp"};
 
@@ -191,6 +191,23 @@ const server=http.createServer(async(req,res)=>{
       }
       const relativePath="production/generated/"+filename;
       const rawImageJob=input.imageJob&&typeof input.imageJob==="object"?input.imageJob:{};
+      let sourceReference=null;
+      if(typeof input.sourceDataUrl==="string" && input.sourceDataUrl){
+        const sourceMatch=input.sourceDataUrl.match(/^data:(image\/(?:png|jpeg|webp));base64,([A-Za-z0-9+/=\r\n]+)$/);
+        if(!sourceMatch)return send(res,415,{ok:false,error:"The retained source must be a PNG, JPEG, or WebP data URL."});
+        const sourceMime=sourceMatch[1],sourceBytes=Buffer.from(sourceMatch[2].replace(/\s/g,""),"base64");
+        if(!sourceBytes.length||sourceBytes.length>MAX_MEDIA_BYTES)return send(res,413,{ok:false,error:"The source reference is empty or exceeds the 16 MB limit."});
+        const sourceValid=sourceMime==="image/png"?sourceBytes.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10])):sourceMime==="image/jpeg"?(sourceBytes[0]===255&&sourceBytes[1]===216&&sourceBytes[2]===255):(sourceBytes.toString("ascii",0,4)==="RIFF"&&sourceBytes.toString("ascii",8,12)==="WEBP");
+        if(!sourceValid)return send(res,415,{ok:false,error:"Source bytes do not match their declared media type."});
+        const sourceExtension=sourceMime==="image/jpeg"?"jpg":sourceMime==="image/webp"?"webp":"png";
+        const sourceDirectory=path.join(ROOT,"production","references");
+        await mkdir(sourceDirectory,{recursive:true});
+        const sourceFilename=input.id+"-source."+sourceExtension;
+        const sourceTarget=path.join(sourceDirectory,sourceFilename);
+        const sourceSha256=createHash("sha256").update(sourceBytes).digest("hex");
+        try{await writeFile(sourceTarget,sourceBytes,{flag:"wx"});}catch(error){if(error.code!=="EEXIST")throw error;const existing=await readFile(sourceTarget);if(createHash("sha256").update(existing).digest("hex")!==sourceSha256)return send(res,409,{ok:false,error:"This image job id already names a different source reference."});}
+        sourceReference={path:"production/references/"+sourceFilename,mime:sourceMime,bytes:sourceBytes.length,sha256:sourceSha256};
+      }
       const rawSource=rawImageJob.sourceFile&&typeof rawImageJob.sourceFile==="object"?rawImageJob.sourceFile:null;
       const sourceFile=rawSource?{
         name:String(rawSource.name||"").slice(0,300),
@@ -205,6 +222,7 @@ const server=http.createServer(async(req,res)=>{
         prompt:String(rawImageJob.prompt||"").slice(0,12000),
         denoising_strength:Number.isFinite(Number(rawImageJob.denoisingStrength))?Number(rawImageJob.denoisingStrength):null,
         source_file:sourceFile,
+        source_reference:sourceReference,
         engine:String(rawImageJob.engine||"").slice(0,300)
       };
       const event={

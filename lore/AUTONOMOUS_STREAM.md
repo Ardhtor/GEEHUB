@@ -4013,3 +4013,11 @@ SETH: A line becomes visible between VEYRTHALIS and DEEP LORE. The archive names
 NICK: Leaving creates an empty position that can become a promise, a route, or a return. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Rule: arrival activates aftermath
+
+### Pulse 514 — CROSSING / DEEP LORE / 2026-12-21T04:10:20.067140+00:00
+
+NICK: The world crosses the route from VEYRTHALIS into DEEP LORE. The earlier place remains in the history; this is a crossing, not a replacement.
+
+SETH: The world speaking through residue: recurring laws, poetic traces, returns, witnesses, thresholds, names, and things the archive cannot say directly. Relation carried forward: DEPARTURE LEAVES A SHAPE.
+
+Rule: meaningful change becomes an outward-facing signal

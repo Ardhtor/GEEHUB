@@ -1495,3 +1495,11 @@ SETH: A line becomes visible between VEYRTHALIS and DEEP LORE. The archive names
 NICK: Leaving creates an empty position that can become a promise, a route, or a return. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Source retained: lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md. Pressure 1.00; memory 1.00.
+
+## DEEP LORE / pulse 514 / CROSSING
+
+NICK: The world crosses the route from VEYRTHALIS into DEEP LORE. The earlier place remains in the history; this is a crossing, not a replacement.
+
+SETH: The world speaking through residue: recurring laws, poetic traces, returns, witnesses, thresholds, names, and things the archive cannot say directly. Relation carried forward: DEPARTURE LEAVES A SHAPE.
+
+Source retained: lore/DEEP_LORE.md. Pressure 0.88; memory 1.00.

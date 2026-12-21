@@ -2062,3 +2062,9 @@ Participants: Dan Roman, Noah Bell, Adrian Varga. Location: athletic-commons. Re
 A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.
 
 Participants: Adrian Varga, Elliot Ward, Dan Roman. Location: northgate-university. Recorded: 2026-12-21T04:09:25.458059+00:00.
+
+## THE COURTYARD AFTER RAIN — cycle 00345
+
+Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.
+
+Participants: Marek Ionescu, Noah Bell, Adrian Varga. Location: founders-dormitory. Recorded: 2026-12-21T04:10:20.186376+00:00.

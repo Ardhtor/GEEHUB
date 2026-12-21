@@ -10125,3 +10125,132 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 &emsp;&emsp;Luke leaned back against the rail. For a while they watched the delivery truck disappear at the end of the road. Nothing else happened. The house continued behind them, full of men who would disagree about the same afternoon and still turn up for lunch.
 
 &emsp;&emsp;That was enough for the moment. Not an answer. A place to begin again.
+
+
+## Chapter LXXIV — The Company of the Two Roads
+
+&emsp;&emsp;They set out on a Thursday because Thursday was the day Michael could get away from the site, the day Dusty had no appointments after noon, and the day Chase had already told everyone he was unavailable for reasons he declined to explain. By ten in the morning the reasons had become less mysterious. He had forgotten to put petrol in the car, left his overnight bag beside the washing machine, and arrived at the house wearing two different shoes. Luke noticed first. He said nothing until Chase had carried the cooler to the drive.
+
+&emsp;&emsp;“You know,” Luke said, “one of those is mine.”
+
+&emsp;&emsp;Chase looked down. “I wondered why the left one was comfortable.”
+
+&emsp;&emsp;“They're both left shoes.”
+
+&emsp;&emsp;“That explains the handling.”
+
+&emsp;&emsp;Michael came out with a paper sack of sandwiches and stopped on the step. He was shorter than most of the men, compact through the shoulders and arms, with the dense build of someone who had spent years lifting things that did not come with handles. He looked at Chase's feet, then at the cooler. “Are we taking him?”
+
+&emsp;&emsp;“We need someone to tell us when the road is wrong,” Dusty said.
+
+&emsp;&emsp;“I can do that,” Chase replied. “I have a strong record.”
+
+&emsp;&emsp;They were going west, first to the old inn beyond the county line, then on to the survey station where Robert had agreed they could make a second set of observations. Robert would meet them the following morning. Until then, the men had a room booked, a road to travel, and no obligation to make the day useful. Joseph had suggested that they take the long way. Kirk had agreed before anyone could turn the suggestion into a vote.
+
+&emsp;&emsp;There were nine of them: Kirk, Joseph, Luke, Chase, Michael, Dusty, Gabe, Nico, and Robert, who would join them later. They had packed badly and generously. There was too much food, not enough bottled water, three chargers for the same kind of phone, and a paper map Dusty had brought because he distrusted the route on Chase's screen. Nobody had thought to bring a spare pair of shoes.
+
+&emsp;&emsp;At the first fuel stop, the argument began over whether a journey needed a purpose. Dusty said it did, if only to prevent a group of grown men from spending two days in a car and calling the result an expedition. Chase said the purpose was to get somewhere without being told what to do every twenty minutes. Gabe said the purpose was lunch. Nico, who had been listening with the patient expression he used when the others were building a problem out of nothing, said they could have all three.
+
+&emsp;&emsp;“And the stories?” Joseph asked.
+
+&emsp;&emsp;Kirk looked over from the passenger seat. “What stories?”
+
+&emsp;&emsp;“The ones we keep telling about the clearing. Every time we talk about it, someone adds something. We have enough versions now to fill the drive.”
+
+&emsp;&emsp;“Most of them are complaints,” Michael said.
+
+&emsp;&emsp;“Complaints are stories with the ending removed,” Chase said.
+
+&emsp;&emsp;Dusty folded the map. “Then let's hear them properly. One at a time. No correcting the speaker until he's finished.”
+
+&emsp;&emsp;“That rule is aimed at you,” Luke said.
+
+&emsp;&emsp;“It's aimed at everybody.”
+
+&emsp;&emsp;They made the arrangement over sandwiches in the car park. Each man would tell a story before they reached the survey station. It could be true, embellished, borrowed from family history, or invented outright, provided the teller did not pretend that invention was evidence. The others could question him afterward. No one could be forced to tell something private. A story could be answered with another story, but not with a lecture. Chase proposed a prize for the best one. Michael asked what the prize was. Chase said he had not got that far.
+
+&emsp;&emsp;“Then it's not a prize,” Dusty said. “It's a proposal for a prize.”
+
+&emsp;&emsp;“You're welcome to improve it.”
+
+&emsp;&emsp;“I'll improve it by not having one.”
+
+&emsp;&emsp;Kirk was quiet for a moment. He watched a man in a work shirt carry two coffees from the shop to a pickup, taking care not to spill either. The morning had the plain, open look of a day that might become anything if they did not hurry to define it. “The first story should be Michael's,” he said.
+
+&emsp;&emsp;Michael turned. “Why mine?”
+
+&emsp;&emsp;“Because you said most of them are complaints. You can show us one that isn't.”
+
+&emsp;&emsp;“I didn't say I had one.”
+
+&emsp;&emsp;“You don't have to.”
+
+&emsp;&emsp;Michael considered this, then leaned back against the seat. “All right. But it's not a story about the job.”
+
+&emsp;&emsp;“It can be about whatever you like,” Joseph said.
+
+&emsp;&emsp;Michael looked out through the windscreen. “When I was twenty, I worked for a man who could build a straight wall but couldn't make a decision. He'd stand there with a level in his hand, looking at a line that was already true, and ask three other men whether it was true. One morning we were putting up a block wall behind a shop. He'd checked the first course twice. The second course was good. The corner was square. But he kept asking.”
+
+&emsp;&emsp;“What was his name?” Gabe asked.
+
+&emsp;&emsp;“Frank. Maybe. I knew him as Frank. He might have been called something else by everyone who liked him.”
+
+&emsp;&emsp;“That's a promising start,” Chase said.
+
+&emsp;&emsp;Michael ignored him. “There was a young labourer on the crew. Skinny kid, new boots, always trying to look busy. He'd been told to carry blocks, but he kept stopping to watch Frank check the wall. Finally he asked him why he didn't just build the next course. Frank said he was waiting for the wall to tell him what it wanted.”
+
+&emsp;&emsp;Luke smiled. “And what did the wall want?”
+
+&emsp;&emsp;“To be finished. It was a wall.”
+
+&emsp;&emsp;“You don't know that,” Dusty said. “You haven't heard its side.”
+
+&emsp;&emsp;“The kid picked up a block and set it down on the line. Didn't ask. Didn't make a speech. He buttered it, tapped it level, and went on. Frank watched him for a while. Then he took the next block and did the same.”
+
+&emsp;&emsp;“So the kid taught him how to work,” Gabe said.
+
+&emsp;&emsp;“No. Frank knew how to work. He'd forgotten that checking wasn't the same as doing. That's all.”
+
+&emsp;&emsp;There was a pause. Michael rubbed a thumb along the seam of the paper sack. “The wall stood for years. The shop changed hands, then got knocked down. I passed the site last month. Nothing was left. I remembered the wall anyway. Not because it was special. Because for one morning, two men stopped waiting for permission from a thing that couldn't give it.”
+
+&emsp;&emsp;Dusty looked at him. “That's not quite the same as our situation.”
+
+&emsp;&emsp;“I didn't say it was.”
+
+&emsp;&emsp;“You brought it up on a trip to make observations.”
+
+&emsp;&emsp;“I brought it up because Kirk asked me for a story.”
+
+&emsp;&emsp;Joseph nodded. “And it's a good one.”
+
+&emsp;&emsp;Chase leaned forward between the seats. “I have a question. Did Frank ever find out the kid had done it?”
+
+&emsp;&emsp;“He was standing right there.”
+
+&emsp;&emsp;“Did he thank him?”
+
+&emsp;&emsp;“No.”
+
+&emsp;&emsp;“Did he fire him?”
+
+&emsp;&emsp;“No.”
+
+&emsp;&emsp;“Did he become a better man?”
+
+&emsp;&emsp;Michael shrugged. “He built the wall.”
+
+&emsp;&emsp;Kirk watched Chase sit back. He had expected a joke, and perhaps Chase had expected one too, but the answer had left them with something quieter. Michael's story was not a lesson about courage or initiative. It was a small account of two men doing the work in front of them, and of a third thing—the wall—remaining indifferent to the names they gave the act.
+
+&emsp;&emsp;“I think that's the rule,” Kirk said. “We tell what happened. We don't make it prove more than it can.”
+
+&emsp;&emsp;“That's a very good rule,” Dusty said, “and I expect you to break it first.”
+
+&emsp;&emsp;“Probably.”
+
+&emsp;&emsp;They got back on the road. Michael's tale had not settled the question of the clearing, nor had it been intended to. But it changed the manner in which they travelled. For the next hour, nobody corrected the others' memories. When Gabe told them about a summer job in which he had accidentally become the manager of a swimming pool, they let him reach the end before asking how a man could become manager by mistake. When Nico began a story about his grandfather's disastrous attempt to keep bees, Luke did not interrupt to say that the insects in the photograph were wasps. He waited. The distinction could be made afterward, if it still mattered.
+
+&emsp;&emsp;By late afternoon the old inn appeared between two low hills. Its sign had lost a letter, its gravel lot was full of pickups, and a man was sweeping leaves from the covered porch though the wind kept bringing them back. The company went inside together. They were not pilgrims in the old religious sense, and nobody had promised that the destination would cure them. Still, they had agreed to travel in one another's company, to offer their accounts without demanding that every account agree, and to see what could be learned on the way.
+
+&emsp;&emsp;At supper, Dusty asked who would tell the next tale. Chase raised his hand. Michael told him to choose one of his own shoes first. The table broke into laughter, and the innkeeper, who had been listening from the bar, asked whether the men were travelling performers.
+
+&emsp;&emsp;“No,” Joseph said. “We're just trying to get there together.”

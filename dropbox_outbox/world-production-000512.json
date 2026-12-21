@@ -1,0 +1,30 @@
+{
+  "id": "world-production-000512",
+  "created_at": "2026-12-21T04:09:08.139734+00:00",
+  "source": "GEEHUB autonomous world engine",
+  "kind": "world-production",
+  "title": "MEMORY / VEYRTHALIS / lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md",
+  "content": "NICK: A detail returns in VEYRTHALIS: A bell sounds once through the mist. Nobody appears at the tower door, but a higher window stays lit, outlining a route from the woods to the city.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md.",
+  "production_note": "The world resolved its memory rule and retained the earlier state. Breath hold / cycle 128.",
+  "lineage": {
+    "pulse": 512,
+    "actor": "TYLER",
+    "world": "VEYRTHALIS",
+    "region_id": "veyrthalis",
+    "source": "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md",
+    "phase": "MEMORY",
+    "breath": {
+      "cycle": 128,
+      "pulse": 512,
+      "phase": "HOLD",
+      "world_phase": "MEMORY",
+      "target_interval_minutes": 15,
+      "cycle_minutes": 60,
+      "meaning": "retain a detail without forcing change"
+    },
+    "relation": null
+  },
+  "canon": "unclassified",
+  "dreamable": true,
+  "next_action": "continue the retained world state"
+}

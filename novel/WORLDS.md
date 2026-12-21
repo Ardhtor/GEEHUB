@@ -1479,3 +1479,11 @@ SETH: Fog threads between amber trunks and softens the stone base of the Digitor
 NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
 
 Source retained: lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md. Pressure 1.00; memory 1.00.
+
+## VEYRTHALIS / pulse 512 / MEMORY
+
+NICK: A detail returns in VEYRTHALIS: A bell sounds once through the mist. Nobody appears at the tower door, but a higher window stays lit, outlining a route from the woods to the city.
+
+SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md.
+
+Source retained: lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md. Pressure 1.00; memory 1.00.

@@ -34513,6 +34513,114 @@
       "canon": "unclassified",
       "dreamable": true,
       "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "activity-world-pulse-000512",
+      "created_at": "2026-12-21T04:09:08.139734+00:00",
+      "source": "tractus-world-engine",
+      "kind": "activity-event",
+      "title": "VEYRTHALIS",
+      "content": "NICK: A detail returns in VEYRTHALIS: A bell sounds once through the mist. Nobody appears at the tower door, but a higher window stays lit, outlining a route from the woods to the city.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md.",
+      "lineage": {
+        "event_id": "world-pulse-000512",
+        "event": {
+          "id": "world-pulse-000512",
+          "pulse": 512,
+          "time": "2026-12-21T04:09:08.139734+00:00",
+          "actor": "TYLER",
+          "world": "VEYRTHALIS",
+          "region_id": "veyrthalis",
+          "previous_region_id": "veyrthalis",
+          "phase": "MEMORY",
+          "breath": {
+            "cycle": 128,
+            "pulse": 512,
+            "phase": "HOLD",
+            "world_phase": "MEMORY",
+            "target_interval_minutes": 15,
+            "cycle_minutes": 60,
+            "meaning": "retain a detail without forcing change"
+          },
+          "source": "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md",
+          "desire_state": "recognition",
+          "action": "NICK: A detail returns in VEYRTHALIS: A bell sounds once through the mist. Nobody appears at the tower door, but a higher window stays lit, outlining a route from the woods to the city.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md.",
+          "narrative_rule": "comparison can become differentiation",
+          "relation": null,
+          "next_region": null,
+          "pressure": 1.0,
+          "memory": 1.0,
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-21T04:09:08.139734+00:00",
+          "inscription": "same-event",
+          "inscription_source": "tractus-world-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "world-production-000512",
+      "created_at": "2026-12-21T04:09:08.139734+00:00",
+      "source": "GEEHUB autonomous world engine",
+      "kind": "world-production",
+      "title": "MEMORY / VEYRTHALIS / lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md",
+      "content": "NICK: A detail returns in VEYRTHALIS: A bell sounds once through the mist. Nobody appears at the tower door, but a higher window stays lit, outlining a route from the woods to the city.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md.",
+      "production_note": "The world resolved its memory rule and retained the earlier state. Breath hold / cycle 128.",
+      "lineage": {
+        "pulse": 512,
+        "actor": "TYLER",
+        "world": "VEYRTHALIS",
+        "region_id": "veyrthalis",
+        "source": "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md",
+        "phase": "MEMORY",
+        "breath": {
+          "cycle": 128,
+          "pulse": 512,
+          "phase": "HOLD",
+          "world_phase": "MEMORY",
+          "target_interval_minutes": 15,
+          "cycle_minutes": 60,
+          "meaning": "retain a detail without forcing change"
+        },
+        "relation": null
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue the retained world state"
+    },
+    {
+      "id": "activity-northgate-campus-00343",
+      "created_at": "2026-12-21T04:09:08.286804+00:00",
+      "source": "northgate-campus-engine",
+      "kind": "activity-event",
+      "title": "THE BODY CULTURE CONVERSATION",
+      "content": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
+      "lineage": {
+        "event_id": "northgate-campus-00343",
+        "event": {
+          "id": "northgate-campus-00343",
+          "cycle": 343,
+          "world_pulse": 512,
+          "at": "2026-12-21T04:09:08.286804+00:00",
+          "region": "athletic-commons",
+          "title": "THE BODY CULTURE CONVERSATION",
+          "kind": "body-culture",
+          "participants": [
+            "Dan Roman",
+            "Noah Bell",
+            "Adrian Varga"
+          ],
+          "description": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-21T04:09:08.286804+00:00",
+          "inscription": "same-event",
+          "inscription_source": "northgate-campus-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
     }
   ]
 }

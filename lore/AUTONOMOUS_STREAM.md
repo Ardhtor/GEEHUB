@@ -3997,3 +3997,11 @@ SETH: Fog threads between amber trunks and softens the stone base of the Digitor
 NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
 
 Rule: approach extends geography
+
+### Pulse 512 — MEMORY / VEYRTHALIS / 2026-12-21T04:09:08.139734+00:00
+
+NICK: A detail returns in VEYRTHALIS: A bell sounds once through the mist. Nobody appears at the tower door, but a higher window stays lit, outlining a route from the woods to the city.
+
+SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md.
+
+Rule: comparison can become differentiation

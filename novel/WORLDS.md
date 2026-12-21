@@ -1487,3 +1487,11 @@ NICK: A detail returns in VEYRTHALIS: A bell sounds once through the mist. Nobod
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md.
 
 Source retained: lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md. Pressure 1.00; memory 1.00.
+
+## VEYRTHALIS / pulse 513 / ROUTE_OPEN
+
+SETH: A line becomes visible between VEYRTHALIS and DEEP LORE. The archive names the relation "DEPARTURE LEAVES A SHAPE".
+
+NICK: Leaving creates an empty position that can become a promise, a route, or a return. The current place remains visible; the route is open, but nobody has crossed it yet.
+
+Source retained: lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md. Pressure 1.00; memory 1.00.

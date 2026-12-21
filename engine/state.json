@@ -1,5 +1,5 @@
 {
-  "pulse": 512,
+  "pulse": 513,
   "events": [
     {
       "pulse": 1,
@@ -10884,6 +10884,37 @@
       "occurred_at": "2026-12-21T04:09:08.139734+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000513",
+      "pulse": 513,
+      "time": "2026-12-21T04:09:25.311760+00:00",
+      "actor": "KIRK",
+      "world": "VEYRTHALIS",
+      "region_id": "veyrthalis",
+      "previous_region_id": "veyrthalis",
+      "phase": "ROUTE_OPEN",
+      "breath": {
+        "cycle": 129,
+        "pulse": 513,
+        "phase": "EXHALE",
+        "world_phase": "ROUTE_OPEN",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "open a route supported by an existing relation"
+      },
+      "source": "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md",
+      "desire_state": "tension",
+      "action": "SETH: A line becomes visible between VEYRTHALIS and DEEP LORE. The archive names the relation \"DEPARTURE LEAVES A SHAPE\".\n\nNICK: Leaving creates an empty position that can become a promise, a route, or a return. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "narrative_rule": "arrival activates aftermath",
+      "relation": "DEPARTURE LEAVES A SHAPE",
+      "next_region": "deep-lore",
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-21T04:09:25.311760+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -10946,7 +10977,7 @@
     "research/embodied-scale/colossal-escalation.json": 31,
     "projects.json": 13,
     "README.md": 15,
-    "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md": 16,
+    "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md": 17,
     "index.html": 11,
     "worlds/common-table/README.md": 41,
     "worlds/cedar-house/README.md": 31,
@@ -10959,14 +10990,19 @@
     "worlds/athletic-commons/README.md": 20,
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
-  "next_region": null,
-  "phase": 2,
+  "next_region": "deep-lore",
+  "phase": 3,
   "active_region": "veyrthalis",
-  "current_phase": "MEMORY",
-  "current_desire_state": "recognition",
-  "current_question": "Which detail remains from the prior state?",
-  "current_narrative_rule": "comparison can become differentiation",
-  "next_relation": null,
+  "current_phase": "ROUTE_OPEN",
+  "current_desire_state": "tension",
+  "current_question": "Which existing relation now becomes traversable?",
+  "current_narrative_rule": "arrival activates aftermath",
+  "next_relation": {
+    "title": "DEPARTURE LEAVES A SHAPE",
+    "text": "Leaving creates an empty position that can become a promise, a route, or a return.",
+    "from": "deep-lore",
+    "to": "veyrthalis"
+  },
   "long_play": {
     "cycle": 307,
     "agent": "tyler",
@@ -12286,12 +12322,12 @@
   ],
   "last_action": "write-the-unentered-place",
   "breath": {
-    "cycle": 128,
-    "pulse": 512,
-    "phase": "HOLD",
-    "world_phase": "MEMORY",
+    "cycle": 129,
+    "pulse": 513,
+    "phase": "EXHALE",
+    "world_phase": "ROUTE_OPEN",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "retain a detail without forcing change"
+    "meaning": "open a route supported by an existing relation"
   }
 }

@@ -102,3 +102,38 @@ The five model families are GEEHUB's production framework, not a claim that Hulu
 ## Completion standard
 
 A model-generation iteration is complete when it leaves a durable, inspectable result: a created or revised model, a generated artifact, a validated manifest, or a clearly recorded experiment and its outcome. Conversation-only descriptions do not count as production completion.
+
+## Visual iteration contract
+
+Image work is an iterative production task, not a sequence of loosely related prompt attempts. Before each generation or edit, establish a compact shot brief from the active reference and accumulated feedback. The brief must identify the reference artifact, intended operation (edit versus fresh generation), camera height and angle, framing, pose, environment, and the anatomical properties that must remain invariant.
+
+### Reference and continuity
+
+- Prefer editing the strongest approved image when the requested change is local. Use a fresh generation only when the user requests a new scene, the reference cannot support the change, or the edit path is unavailable.
+- Treat approved visual properties as locked unless the user asks to change them: identity, face, hair, apparent age (adult), height, limb lengths, torso length, overall silhouette, skin and hair character, and established scene details.
+- Carry forward every explicit correction as a constraint on subsequent attempts. Do not reduce a correction to a one-off adjective in the next prompt.
+- Do not silently replace the reference with a weaker approximation. Compare each result against the reference and the immediately preceding result.
+
+### Composition and camera
+
+- Camera position is an explicit shot decision, never an inherited default. Record camera height, pitch, yaw, distance, lens character, and crop in the shot brief.
+- Unless a different view is requested, use a natural human-height camera with a level horizon. Do not use a top-down view. Avoid a low-angle or elevated view merely because it makes the subject appear larger.
+- Vary composition only when the scene calls for it; do not repeat the same pose, framing, and environment after the user has identified repetition.
+- Ensure the full-body frame communicates height and physical presence without foreshortening or cropping that disguises proportions.
+
+### Anatomical coherence
+
+- Evaluate the physique as a connected whole: shoulder-girdle width, chest depth and volume, torso length, waist and pelvis, arm length and mass, thigh and calf mass, and total stature.
+- Local enlargement must not damage global proportions. Wider shoulders must not shorten the neck or compress the torso; larger quads must be supported by commensurate torso, chest, back, and upper-body mass.
+- Preserve vertical stature and limb lengths during changes to width or muscular volume. Avoid squat compression, disconnected muscle masses, distorted joints, and facial deformation.
+- Treat bodybuilder references as proportion and structure evidence, not as permission to copy a face or collapse distinct characters into one template.
+
+### Iteration and stopping rules
+
+- Before generation, state the concrete visual change being attempted and the invariants being protected when the user is actively steering an image.
+- Change one primary variable per iteration unless the user requests a broader redesign.
+- After generation, assess the actual result against the brief. Record pass/fail for camera, identity, stature, torso-to-leg balance, shoulder width, anatomical continuity, and image quality.
+- If a result repeats a rejected composition or violates a protected invariant, do not describe it as an improvement and do not make another near-identical attempt. Stop and change the method: return to the master reference, revise the shot design, or use a different supported editing path.
+- Never claim that an edit, comparison, render, or validation occurred unless it actually did. If the image tool cannot preserve a required property, disclose that limitation rather than disguising a fresh generation as an edit.
+
+A visual iteration is complete only when the resulting artifact passes the stated constraints or the failed experiment and its specific failure are recorded. Agreement in conversation is not a production result.

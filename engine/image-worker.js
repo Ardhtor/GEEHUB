@@ -341,6 +341,7 @@
       }
 
       job.status = 'RETURNED_AND_INSCRIBED';
+      job.reviewStatus = 'REVIEW_REQUIRED';
       job.returnedAt = Date.now();
       job.output = {
         path: mediaReceipt.media_path,

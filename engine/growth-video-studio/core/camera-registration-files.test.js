@@ -640,20 +640,20 @@ async function writeFrameRendererBatchFixture(fixture) {
     frameCount: index.frames.length,
     allFramesAccountedFor: true,
     sourceFramesUnmodified: true,
-    sourceFrameDerivationVerified: true,
-    sourceFramePixelsRevalidated: true,
+    sourceFrameDerivationVerified: false,
+    sourceFramePixelsRevalidated: false,
     sourceFrameDerivationVerification: {
       schema: "geehub.source-frame-derivation-verification.v1",
-      status: "verified",
+      status: "synthetic-fixture-unverified",
       sourceChecksum: index.sourceChecksum,
-      streamIndex: 0,
+      streamIndex: null,
       timestampBasis: index.derivation.timestampBasis,
       timestampOriginSeconds: index.derivation.timestampOriginSeconds,
-      probedFrameCount: index.derivation.probedFrameCount,
+      probedFrameCount: null,
       extractedFrameCount: index.frames.length,
-      pixelMatchedFrameCount: index.frames.length,
+      pixelMatchedFrameCount: null,
       extractionTools: tools,
-      verificationTools: tools
+      verificationTools: null
     },
     registeredSidecars: {
       segmentation: {
@@ -714,8 +714,8 @@ test("carries one measured camera record through file-backed plate construction 
     assert.equal(result.allFramesAccountedFor, true);
     assert.equal(result.readyForAssembly, true);
     assert.equal(result.readyForExport, false);
-    assert.equal(result.sourceFrameDerivationVerified, true);
-    assert.equal(result.sourceFramePixelsRevalidated, true);
+    assert.equal(result.sourceFrameDerivationVerified, false);
+    assert.equal(result.sourceFramePixelsRevalidated, false);
     assert.equal(result.cameraRegistrationIndependentlyVerified, true);
     assert.equal(result.cameraRegistrationVerificationInheritedFromScenePlateReceipt, true);
     assert.equal(result.pixelSemanticsVerified, false);

@@ -249,6 +249,7 @@ const server=http.createServer(async(req,res)=>{
         mime,
         bytes:bytes.length,
         sha256,
+        source_reference:sourceReference,
         event:receipt.event||receipt
       });
     }catch(error){

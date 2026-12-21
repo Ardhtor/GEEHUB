@@ -2,6 +2,23 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-image-00309",
+      "status": "QUEUED",
+      "type": "IMAGE",
+      "sourceRecording": "./recordings/scheduled-recording-00309.json",
+      "map": "./spatial-world.json",
+      "target": "visual-synthesis",
+      "title": "MALE HAREM → BODYLOUNGER / JOSEPH",
+      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00309. Travel from MALE HAREM into BODYLOUNGER through the relation \"THE ARCHIVE OPENS A ROOM\". Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 22.18× to 22.30× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
+      "created": "2026-12-21T17:05:38.735Z",
+      "lineage": {
+        "from": "male-harem",
+        "to": "bodylounger",
+        "relation": "THE ARCHIVE OPENS A ROOM",
+        "cycle": 309
+      }
+    },
+    {
       "id": "scheduled-image-00308",
       "status": "QUEUED",
       "type": "IMAGE",
@@ -3382,23 +3399,6 @@
         "to": "complex",
         "relation": "KISS = CONTINUITY",
         "cycle": 110
-      }
-    },
-    {
-      "id": "scheduled-image-00109",
-      "status": "QUEUED",
-      "type": "IMAGE",
-      "sourceRecording": "./recordings/scheduled-recording-00109.json",
-      "map": "./spatial-world.json",
-      "target": "visual-synthesis",
-      "title": "LUKE // BWOMPH → GROWTH CANVAS / JOSEPH",
-      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00109. Travel from LUKE // BWOMPH into GROWTH CANVAS through the relation \"HYPEER BASELINE\". Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 9.38× to 9.50× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
-      "created": "2026-10-25T04:46:44.400Z",
-      "lineage": {
-        "from": "luke-bwomph",
-        "to": "growth",
-        "relation": "HYPEER BASELINE",
-        "cycle": 109
       }
     }
   ]

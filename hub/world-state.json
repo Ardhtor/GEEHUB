@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00308.json",
+  "activeRecording": "./recordings/scheduled-recording-00309.json",
   "activeEncounter": {
-    "regionId": "male-harem",
-    "regionName": "MALE HAREM",
+    "regionId": "bodylounger",
+    "regionName": "BODYLOUNGER",
     "subject": {
-      "agent": "andrew",
-      "scale": 22.18,
+      "agent": "joseph",
+      "scale": 22.3,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / DEEP LORE → MALE HAREM / ANDREW",
+    "intent": "LONG PLAY / MALE HAREM → BODYLOUNGER / JOSEPH",
     "continuity": [
       "face",
       "identity",
@@ -21,13 +21,13 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 22.10× → 22.18×",
-      "DEEP LORE → MALE HAREM",
-      "relation: A RELATIONSHIP HAS GEOMETRY",
+      "scale 22.18× → 22.30×",
+      "MALE HAREM → BODYLOUNGER",
+      "relation: THE ARCHIVE OPENS A ROOM",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
-    "previousRegionId": "deep-lore"
+    "previousRegionId": "male-harem"
   },
   "rendererContract": "./renderer-contract.json",
   "rendererQueues": {
@@ -37,18 +37,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-12-21T07:18:08.424Z",
+  "snapshot": "2026-12-21T17:05:38.735Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 308,
-    "agent": "andrew",
-    "previousRegionId": "deep-lore",
-    "regionId": "male-harem",
-    "relation": "A RELATIONSHIP HAS GEOMETRY",
+    "cycle": 309,
+    "agent": "joseph",
+    "previousRegionId": "male-harem",
+    "regionId": "bodylounger",
+    "relation": "THE ARCHIVE OPENS A ROOM",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 22.1,
-    "scale": 22.18,
-    "recording": "scheduled-recording-00308",
-    "at": "2026-12-21T07:18:08.424Z"
+    "previousScale": 22.18,
+    "scale": 22.3,
+    "recording": "scheduled-recording-00309",
+    "at": "2026-12-21T17:05:38.735Z"
   }
 }

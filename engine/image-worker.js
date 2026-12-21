@@ -353,7 +353,7 @@
       upsertJob(job);
       state.last = {
         title,
-        html: '<img class="image-worker-image" src="' + esc(mediaReceipt.media_url) + '" alt="' + esc(title) + '"><div class="image-worker-return">INSCRIBED / ' + esc(title) + '</div><a class="image-worker-download" href="' + esc(mediaReceipt.media_url) + '" download="' + esc(job.id) + '.png">SAVE RESULT</a>'
+        html: '<img class="image-worker-image" src="' + esc(mediaReceipt.media_url) + '" alt="' + esc(title) + '"><div class="image-worker-return">INSCRIBED / REVIEW REQUIRED / ' + esc(title) + '</div><a class="image-worker-download" href="' + esc(mediaReceipt.media_url) + '" download="' + esc(job.id) + '.png">SAVE RESULT</a>'
       };
       ART?.emit?.({
         id: 'activity-image-artifact-' + job.id,

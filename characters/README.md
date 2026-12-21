@@ -109,3 +109,8 @@ The character directory now has a [Wider Character and Ensemble Register](ENSEMB
 ## Bodybuilder animation trio
 
 The three-man gym-animation cohort has individual provisional records for [Matt](records/MATT_BODYBUILDER.md), [Reed](records/REED_BODYBUILDER.md), and [Cal](records/CAL_BODYBUILDER.md). Their first scene, persistent machine-readable cast data, and production lineage live in [Bodybuilder Trio — Gym Conversation](../production/projects/bodybuilder-trio-gym-001/README.md). This trio remains separate from the five-man Daddy Pecs model lineup.
+
+
+## Physique reference and visual continuity
+
+The [Tractus Physique Reference Atlas](PHYSIQUE_REFERENCE_ATLAS.md) establishes the ensemble-wide method for mapping real bodybuilding proportions onto individual characters while preserving their identity, frame, movement, and source provenance. Derek Lunsford is the initial shared benchmark; individual mappings remain character-specific and must be grounded in each record and its visual references.

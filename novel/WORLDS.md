@@ -1503,3 +1503,11 @@ NICK: The world crosses the route from VEYRTHALIS into DEEP LORE. The earlier pl
 SETH: The world speaking through residue: recurring laws, poetic traces, returns, witnesses, thresholds, names, and things the archive cannot say directly. Relation carried forward: DEPARTURE LEAVES A SHAPE.
 
 Source retained: lore/DEEP_LORE.md. Pressure 0.88; memory 1.00.
+
+## MALE HAREM / pulse 515 / ATMOSPHERE
+
+SETH: Late light crosses high windows and the worn edges of gym benches. A shirt rests over a chair, and familiar footsteps turn a man's attention toward the doorway.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Source retained: archive/male-harem/README.md. Pressure 0.96; memory 1.00.

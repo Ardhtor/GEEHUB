@@ -4021,3 +4021,11 @@ NICK: The world crosses the route from VEYRTHALIS into DEEP LORE. The earlier pl
 SETH: The world speaking through residue: recurring laws, poetic traces, returns, witnesses, thresholds, names, and things the archive cannot say directly. Relation carried forward: DEPARTURE LEAVES A SHAPE.
 
 Rule: meaningful change becomes an outward-facing signal
+
+### Pulse 515 — ATMOSPHERE / MALE HAREM / 2026-12-21T07:19:07.320574+00:00
+
+SETH: Late light crosses high windows and the worn edges of gym benches. A shirt rests over a chair, and familiar footsteps turn a man's attention toward the doorway.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Rule: approach extends geography

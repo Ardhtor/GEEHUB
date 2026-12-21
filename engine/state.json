@@ -1,5 +1,5 @@
 {
-  "pulse": 514,
+  "pulse": 515,
   "events": [
     {
       "pulse": 1,
@@ -10946,6 +10946,37 @@
       "occurred_at": "2026-12-21T04:10:20.067140+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000515",
+      "pulse": 515,
+      "time": "2026-12-21T07:19:07.320574+00:00",
+      "actor": "LUKE",
+      "world": "MALE HAREM",
+      "region_id": "male-harem",
+      "previous_region_id": "male-harem",
+      "phase": "ATMOSPHERE",
+      "breath": {
+        "cycle": 129,
+        "pulse": 515,
+        "phase": "INHALE",
+        "world_phase": "ATMOSPHERE",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "take in the current place and its conditions"
+      },
+      "source": "archive/male-harem/README.md",
+      "desire_state": "attention",
+      "action": "SETH: Late light crosses high windows and the worn edges of gym benches. A shirt rests over a chair, and familiar footsteps turn a man's attention toward the doorway.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "narrative_rule": "approach extends geography",
+      "relation": null,
+      "next_region": null,
+      "pressure": 0.96,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-21T07:19:07.320574+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -10996,7 +11027,7 @@
     "northgate-library": 463,
     "athletic-commons": 468.5
   },
-  "pressure": 0.94,
+  "pressure": 0.96,
   "memory": 1,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 14,
@@ -11004,7 +11035,7 @@
     "lore/DEEP_LORE.md": 25,
     "world.json": 24,
     "research/embodied-scale/README.md": 25,
-    "archive/male-harem/README.md": 18,
+    "archive/male-harem/README.md": 19,
     "research/embodied-scale/colossal-escalation.json": 31,
     "projects.json": 13,
     "README.md": 15,
@@ -11022,12 +11053,12 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 0,
+  "phase": 1,
   "active_region": "male-harem",
-  "current_phase": "LONG_PLAY_CROSSING",
-  "current_desire_state": "continuity",
-  "current_question": "What can change without erasing where it came from?",
-  "current_narrative_rule": "meaningful change becomes an outward-facing signal",
+  "current_phase": "ATMOSPHERE",
+  "current_desire_state": "attention",
+  "current_question": "What does this place do while nobody intervenes?",
+  "current_narrative_rule": "approach extends geography",
   "next_relation": null,
   "long_play": {
     "cycle": 308,
@@ -12349,11 +12380,11 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 129,
-    "pulse": 514,
-    "phase": "SETTLE",
-    "world_phase": "CROSSING",
+    "pulse": 515,
+    "phase": "INHALE",
+    "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "cross the route and carry the prior state forward"
+    "meaning": "take in the current place and its conditions"
   }
 }

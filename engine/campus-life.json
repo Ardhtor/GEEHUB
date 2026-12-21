@@ -1,6 +1,25 @@
 {
-  "cycle": 345,
+  "cycle": 346,
   "events": [
+    {
+      "id": "northgate-campus-00346",
+      "cycle": 346,
+      "world_pulse": 515,
+      "at": "2026-12-21T07:19:07.470432+00:00",
+      "region": "athletic-commons",
+      "title": "OPEN GYM AND RECOVERY",
+      "kind": "training",
+      "participants": [
+        "Dan Roman",
+        "Adrian Varga",
+        "Noah Bell"
+      ],
+      "description": "The Commons holds an open session for anyone who wants to train. Experienced students help newcomers set up safely, and the recovery wing stays busy with stretching and quiet conversation. The strongest presence in the room is not a contest; it is the ease of people who know one another.",
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-21T07:19:07.470432+00:00",
+      "inscription": "same-event",
+      "inscription_source": "northgate-campus-engine"
+    },
     {
       "id": "northgate-campus-00345",
       "cycle": 345,
@@ -4577,51 +4596,31 @@
       "occurred_at": "2026-11-15T05:58:41.257204+00:00",
       "inscription": "same-event",
       "inscription_source": "northgate-campus-engine"
-    },
-    {
-      "id": "northgate-campus-00106",
-      "cycle": 106,
-      "world_pulse": 275,
-      "at": "2026-11-14T23:48:12.153618+00:00",
-      "region": "founders-dormitory",
-      "title": "SUPPER IN THE COMMON KITCHEN",
-      "kind": "dormitory",
-      "participants": [
-        "Dan Roman",
-        "Marek Ionescu",
-        "Elliot Ward",
-        "Noah Bell"
-      ],
-      "description": "The kitchen fills gradually. Someone has put rice on, another is chopping vegetables, and a third is trying to rescue a pan from yesterday. The conversation moves between coursework, a new record, and who has borrowed the good screwdriver. Nobody eats alone unless he wants to.",
-      "status": "OCCURRED_AND_INSCRIBED",
-      "occurred_at": "2026-11-14T23:48:12.153618+00:00",
-      "inscription": "same-event",
-      "inscription_source": "northgate-campus-engine"
     }
   ],
   "attendance": {
-    "Dan Roman": 265,
+    "Dan Roman": 266,
     "Marek Ionescu": 186,
     "Elliot Ward": 212,
-    "Noah Bell": 213,
-    "Adrian Varga": 212
+    "Noah Bell": 214,
+    "Adrian Varga": 213
   },
   "last_event": {
-    "id": "northgate-campus-00345",
-    "cycle": 345,
-    "world_pulse": 514,
-    "at": "2026-12-21T04:10:20.186376+00:00",
-    "region": "founders-dormitory",
-    "title": "THE COURTYARD AFTER RAIN",
-    "kind": "social",
+    "id": "northgate-campus-00346",
+    "cycle": 346,
+    "world_pulse": 515,
+    "at": "2026-12-21T07:19:07.470432+00:00",
+    "region": "athletic-commons",
+    "title": "OPEN GYM AND RECOVERY",
+    "kind": "training",
     "participants": [
-      "Marek Ionescu",
-      "Noah Bell",
-      "Adrian Varga"
+      "Dan Roman",
+      "Adrian Varga",
+      "Noah Bell"
     ],
-    "description": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
+    "description": "The Commons holds an open session for anyone who wants to train. Experienced students help newcomers set up safely, and the recovery wing stays busy with stretching and quiet conversation. The strongest presence in the room is not a contest; it is the ease of people who know one another.",
     "status": "OCCURRED_AND_INSCRIBED",
-    "occurred_at": "2026-12-21T04:10:20.186376+00:00",
+    "occurred_at": "2026-12-21T07:19:07.470432+00:00",
     "inscription": "same-event",
     "inscription_source": "northgate-campus-engine"
   },

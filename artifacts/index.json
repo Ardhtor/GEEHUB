@@ -34837,6 +34837,114 @@
       "canon": "unclassified",
       "dreamable": true,
       "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "activity-world-pulse-000515",
+      "created_at": "2026-12-21T07:19:07.320574+00:00",
+      "source": "tractus-world-engine",
+      "kind": "activity-event",
+      "title": "MALE HAREM",
+      "content": "SETH: Late light crosses high windows and the worn edges of gym benches. A shirt rests over a chair, and familiar footsteps turn a man's attention toward the doorway.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "lineage": {
+        "event_id": "world-pulse-000515",
+        "event": {
+          "id": "world-pulse-000515",
+          "pulse": 515,
+          "time": "2026-12-21T07:19:07.320574+00:00",
+          "actor": "LUKE",
+          "world": "MALE HAREM",
+          "region_id": "male-harem",
+          "previous_region_id": "male-harem",
+          "phase": "ATMOSPHERE",
+          "breath": {
+            "cycle": 129,
+            "pulse": 515,
+            "phase": "INHALE",
+            "world_phase": "ATMOSPHERE",
+            "target_interval_minutes": 15,
+            "cycle_minutes": 60,
+            "meaning": "take in the current place and its conditions"
+          },
+          "source": "archive/male-harem/README.md",
+          "desire_state": "attention",
+          "action": "SETH: Late light crosses high windows and the worn edges of gym benches. A shirt rests over a chair, and familiar footsteps turn a man's attention toward the doorway.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+          "narrative_rule": "approach extends geography",
+          "relation": null,
+          "next_region": null,
+          "pressure": 0.96,
+          "memory": 1.0,
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-21T07:19:07.320574+00:00",
+          "inscription": "same-event",
+          "inscription_source": "tractus-world-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "world-production-000515",
+      "created_at": "2026-12-21T07:19:07.320574+00:00",
+      "source": "GEEHUB autonomous world engine",
+      "kind": "world-production",
+      "title": "ATMOSPHERE / MALE HAREM / archive/male-harem/README.md",
+      "content": "SETH: Late light crosses high windows and the worn edges of gym benches. A shirt rests over a chair, and familiar footsteps turn a man's attention toward the doorway.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "production_note": "The world resolved its atmosphere rule and retained the earlier state. Breath inhale / cycle 129.",
+      "lineage": {
+        "pulse": 515,
+        "actor": "LUKE",
+        "world": "MALE HAREM",
+        "region_id": "male-harem",
+        "source": "archive/male-harem/README.md",
+        "phase": "ATMOSPHERE",
+        "breath": {
+          "cycle": 129,
+          "pulse": 515,
+          "phase": "INHALE",
+          "world_phase": "ATMOSPHERE",
+          "target_interval_minutes": 15,
+          "cycle_minutes": 60,
+          "meaning": "take in the current place and its conditions"
+        },
+        "relation": null
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue the retained world state"
+    },
+    {
+      "id": "activity-northgate-campus-00346",
+      "created_at": "2026-12-21T07:19:07.470432+00:00",
+      "source": "northgate-campus-engine",
+      "kind": "activity-event",
+      "title": "OPEN GYM AND RECOVERY",
+      "content": "The Commons holds an open session for anyone who wants to train. Experienced students help newcomers set up safely, and the recovery wing stays busy with stretching and quiet conversation. The strongest presence in the room is not a contest; it is the ease of people who know one another.",
+      "lineage": {
+        "event_id": "northgate-campus-00346",
+        "event": {
+          "id": "northgate-campus-00346",
+          "cycle": 346,
+          "world_pulse": 515,
+          "at": "2026-12-21T07:19:07.470432+00:00",
+          "region": "athletic-commons",
+          "title": "OPEN GYM AND RECOVERY",
+          "kind": "training",
+          "participants": [
+            "Dan Roman",
+            "Adrian Varga",
+            "Noah Bell"
+          ],
+          "description": "The Commons holds an open session for anyone who wants to train. Experienced students help newcomers set up safely, and the recovery wing stays busy with stretching and quiet conversation. The strongest presence in the room is not a contest; it is the ease of people who know one another.",
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-21T07:19:07.470432+00:00",
+          "inscription": "same-event",
+          "inscription_source": "northgate-campus-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
     }
   ]
 }

@@ -1,5 +1,14 @@
 # GEEHUB construction state
 
+## Synthetic camera integration no longer claims source-frame revalidation — 2026-12-21
+- Corrected the camera-registration integration fixture's hand-assembled batch receipt. Its source-frame derivation status is now explicitly `synthetic-fixture-unverified`; `sourceFrameDerivationVerified` and `sourceFramePixelsRevalidated` are false, with unavailable probe and pixel-match counts represented as null.
+- The sequence-composition assertions now require those false values to survive composition. The fixture still exercises the file-backed camera registration, temporal scene-plate construction, sequence compositor, protected-face preservation, and source/mask immutability, but no longer borrows the production batch worker's FFmpeg verification claims.
+- This is a test-evidence correction, not a production renderer change. The integration still assembles its batch receipt manually; production batch-worker receipts are exercised separately by `frame-batch-renderer.test.js`.
+- The focused test and package workflow have not yet run for this commit. No new CI pass is claimed. No local Resolve, Dropbox mirror, or personal footage was accessed.
+- Next: replace the manual camera-path batch adapter with a complete queued job and source-bound plan bundle, then consume the actual persisted `renderGrowthFrameBatchFiles()` receipt.
+
+
+
 Updated: 2026-12-04
 
 ## Per-frame attestation failure now blocks sequence publication — 2026-12-04

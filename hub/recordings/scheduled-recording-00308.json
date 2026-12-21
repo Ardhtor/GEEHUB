@@ -1,0 +1,79 @@
+{
+  "id": "scheduled-recording-00308",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "male-harem",
+  "position": {
+    "x": 76,
+    "y": 25,
+    "z": 0
+  },
+  "camera": {
+    "x": 76,
+    "y": 25,
+    "z": 1.7,
+    "heading": 244,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "andrew",
+    "scale": 22.18,
+    "priorScale": 22.1,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 22.18,
+    "clearance": 0.0451,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 0.88,
+    "relation": "A RELATIONSHIP HAS GEOMETRY"
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "deep-lore",
+      "name": "DEEP LORE"
+    },
+    {
+      "type": "region",
+      "id": "male-harem",
+      "name": "MALE HAREM"
+    },
+    {
+      "type": "relation",
+      "title": "A RELATIONSHIP HAS GEOMETRY"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 22.1,
+      "to": 22.18
+    },
+    {
+      "property": "location.regionId",
+      "from": "deep-lore",
+      "to": "male-harem",
+      "relation": "A RELATIONSHIP HAS GEOMETRY"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0452,
+      "to": 0.0451
+    }
+  ],
+  "intent": "LONG PLAY / DEEP LORE → MALE HAREM / ANDREW",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 308,
+    "previousRegionId": "deep-lore",
+    "regionId": "male-harem",
+    "relation": "A RELATIONSHIP HAS GEOMETRY",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 22.1,
+    "scaleBaselineTo": 22.18
+  },
+  "timestamp": "2026-12-21T07:18:08.424Z"
+}

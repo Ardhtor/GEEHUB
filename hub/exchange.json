@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-21T01:04:59.929Z",
+  "generated": "2026-12-21T07:18:08.424Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00308",
+      "at": "2026-12-21T07:18:08.424Z",
+      "from": "geehub-long-play",
+      "to": "andrew",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / DEEP LORE → MALE HAREM / ANDREW",
+      "body": "The world crossed the existing relation \"A RELATIONSHIP HAS GEOMETRY\" from DEEP LORE into MALE HAREM. Scale increased from 22.10× to 22.18×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00308",
+      "live": true,
+      "regionId": "male-harem",
+      "previousRegionId": "deep-lore",
+      "relation": "A RELATIONSHIP HAS GEOMETRY"
+    },
     {
       "id": "scheduled-long-play-00307",
       "at": "2026-12-21T01:04:59.929Z",
@@ -1487,21 +1502,6 @@
       "live": true,
       "regionId": "cat-gardens",
       "previousRegionId": "founders-dormitory",
-      "relation": "THE DORM GARDEN PATH"
-    },
-    {
-      "id": "scheduled-long-play-00208",
-      "at": "2026-11-15T14:47:22.673Z",
-      "from": "geehub-long-play",
-      "to": "andrew",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / CAT GARDENS → FOUNDERS DORMITORY / ANDREW",
-      "body": "The world crossed the existing relation \"THE DORM GARDEN PATH\" from CAT GARDENS into FOUNDERS DORMITORY. Scale increased from 15.70× to 15.78×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00208",
-      "live": true,
-      "regionId": "founders-dormitory",
-      "previousRegionId": "cat-gardens",
       "relation": "THE DORM GARDEN PATH"
     }
   ]

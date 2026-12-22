@@ -3,6 +3,7 @@
    Supports both text-to-image and source-conditioned image editing.
 */
 (() => {
+  const SCRIPT_URL = document.currentScript?.src || location.href;
   const CONFIG = {
     version: 2,
     id: 'geehub-image-worker',
@@ -62,8 +63,8 @@
   async function loadPhysiqueProfiles() {
     if (state.buildPhysiquePrompt) return;
     const [response, adapter] = await Promise.all([
-      fetch('./characters/PHYSIQUE_IMAGE_PROFILES.json', {cache:'no-store'}),
-      import('./physique-prompt-adapter.js')
+      fetch(new URL('../characters/PHYSIQUE_IMAGE_PROFILES.json', SCRIPT_URL), {cache:'no-store'}),
+      import(new URL('./physique-prompt-adapter.js', SCRIPT_URL).href)
     ]);
     if (!response.ok) throw new Error('PHYSIQUE_PROFILES_HTTP_' + response.status);
     const data = await response.json();

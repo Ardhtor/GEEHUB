@@ -2,6 +2,23 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-image-00314",
+      "status": "QUEUED",
+      "type": "IMAGE",
+      "sourceRecording": "./recordings/scheduled-recording-00314.json",
+      "map": "./spatial-world.json",
+      "target": "visual-synthesis",
+      "title": "BODYLOUNGER → MALE HAREM / JOSEPH",
+      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00314. Travel from BODYLOUNGER into MALE HAREM through the relation \"THE ARCHIVE OPENS A ROOM\". Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 22.50× to 22.62× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
+      "created": "2026-12-22T23:51:21.767Z",
+      "lineage": {
+        "from": "bodylounger",
+        "to": "male-harem",
+        "relation": "THE ARCHIVE OPENS A ROOM",
+        "cycle": 314
+      }
+    },
+    {
       "id": "scheduled-image-00313",
       "status": "QUEUED",
       "type": "IMAGE",
@@ -3382,23 +3399,6 @@
         "to": "veyrthalis",
         "relation": "THE DOOR REMEMBERS",
         "cycle": 115
-      }
-    },
-    {
-      "id": "scheduled-image-00114",
-      "status": "QUEUED",
-      "type": "IMAGE",
-      "sourceRecording": "./recordings/scheduled-recording-00114.json",
-      "map": "./spatial-world.json",
-      "target": "visual-synthesis",
-      "title": "EMBODIED SCALE → DISCOVERY / JOSEPH",
-      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00114. Travel from EMBODIED SCALE into DISCOVERY through the relation \"SCALE HAS HISTORY\". Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 9.70× to 9.82× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
-      "created": "2026-10-25T22:28:29.844Z",
-      "lineage": {
-        "from": "embodied-scale",
-        "to": "discovery",
-        "relation": "SCALE HAS HISTORY",
-        "cycle": 114
       }
     }
   ]

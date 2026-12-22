@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-22T19:09:23.976Z",
+  "generated": "2026-12-22T23:51:21.767Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00314",
+      "at": "2026-12-22T23:51:21.767Z",
+      "from": "geehub-long-play",
+      "to": "joseph",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / BODYLOUNGER → MALE HAREM / JOSEPH",
+      "body": "The world crossed the existing relation \"THE ARCHIVE OPENS A ROOM\" from BODYLOUNGER into MALE HAREM. Scale increased from 22.50× to 22.62×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00314",
+      "live": true,
+      "regionId": "male-harem",
+      "previousRegionId": "bodylounger",
+      "relation": "THE ARCHIVE OPENS A ROOM"
+    },
     {
       "id": "scheduled-long-play-00313",
       "at": "2026-12-22T19:09:23.976Z",
@@ -1488,21 +1503,6 @@
       "regionId": "lantern-market",
       "previousRegionId": "bluewater-quay",
       "relation": "THE WATER OPENS THE VIEW"
-    },
-    {
-      "id": "scheduled-long-play-00214",
-      "at": "2026-11-17T08:22:38.481Z",
-      "from": "geehub-long-play",
-      "to": "joseph",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / NORTHGATE UNIVERSITY → BLUEWATER QUAY / JOSEPH",
-      "body": "The world crossed the existing relation \"NORTHGATE OPENS ITS QUAD\" from NORTHGATE UNIVERSITY into BLUEWATER QUAY. Scale increased from 16.10× to 16.22×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00214",
-      "live": true,
-      "regionId": "bluewater-quay",
-      "previousRegionId": "northgate-university",
-      "relation": "NORTHGATE OPENS ITS QUAD"
     }
   ]
 }

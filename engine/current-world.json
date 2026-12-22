@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 870,
-  "updated_at": "2026-12-22T11:59:11.200501+00:00",
+  "event_count": 872,
+  "updated_at": "2026-12-22T15:33:13.580618+00:00",
   "current_location": {
     "id": "colossal-escalation",
     "name": "COLOSSAL ESCALATION",
@@ -24,9 +24,9 @@
       "at": "2026-12-22T11:59:10.780597+00:00"
     },
     "TYLER": {
-      "last_event_id": "world-pulse-000512",
+      "last_event_id": "world-pulse-000520",
       "type": "EVENT",
-      "at": "2026-12-21T04:09:08.139734+00:00"
+      "at": "2026-12-22T15:33:13.138710+00:00"
     },
     "KIRK": {
       "last_event_id": "world-pulse-000513",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00350",
+    "id": "northgate-campus-00351",
     "type": "EVENT",
-    "title": "THE NORTHGATE MATCH",
-    "body": "Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.",
-    "at": "2026-12-22T11:59:11.200501+00:00",
+    "title": "THE ARCHIVE IS OPEN",
+    "body": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
+    "at": "2026-12-22T15:33:13.580618+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "world-pulse-000470",
-      "type": "EVENT",
-      "title": "world-pulse-000470",
-      "body": "SETH: Northgate University rises above the reservoir beneath old trees and open sky. The central quad is green and broad, enclosed by pale stone lecture halls, brick laboratories, timber galleries and workshops whose windows reveal models, instruments and small machines.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
-      "at": "2026-12-13T23:04:07.728099+00:00",
-      "source": "tractus-world-engine"
-    },
-    {
-      "id": "northgate-campus-00301",
-      "type": "EVENT",
-      "title": "SUPPER IN THE COMMON KITCHEN",
-      "body": "The kitchen fills gradually. Someone has put rice on, another is chopping vegetables, and a third is trying to rescue a pan from yesterday. The conversation moves between coursework, a new record, and who has borrowed the good screwdriver. Nobody eats alone unless he wants to.",
-      "at": "2026-12-13T23:04:07.879464+00:00",
-      "source": "northgate-campus-engine"
-    },
     {
       "id": "world-pulse-000471",
       "type": "EVENT",
@@ -857,15 +841,31 @@
       "body": "Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.",
       "at": "2026-12-22T11:59:11.200501+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000520",
+      "type": "EVENT",
+      "title": "world-pulse-000520",
+      "body": "NICK: A detail returns in MALE HAREM: Two men stand close while disagreeing about dinner; one reaches around the other for a mug. The shared room has learned their distances through repetition.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was archive/male-harem/README.md.",
+      "at": "2026-12-22T15:33:13.138710+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00351",
+      "type": "EVENT",
+      "title": "THE ARCHIVE IS OPEN",
+      "body": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
+      "at": "2026-12-22T15:33:13.580618+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
     "cycle": 130,
-    "pulse": 519,
-    "phase": "INHALE",
-    "world_phase": "ATMOSPHERE",
+    "pulse": 520,
+    "phase": "HOLD",
+    "world_phase": "MEMORY",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "take in the current place and its conditions"
+    "meaning": "retain a detail without forcing change"
   }
 }

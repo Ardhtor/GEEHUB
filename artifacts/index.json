@@ -35161,6 +35161,115 @@
       "canon": "unclassified",
       "dreamable": true,
       "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "activity-world-pulse-000518",
+      "created_at": "2026-12-22T04:19:00.719315+00:00",
+      "source": "tractus-world-engine",
+      "kind": "activity-event",
+      "title": "BODYLOUNGER",
+      "content": "SETH: Old monitor glass reflects saved images and dates. A browser page remains open beside another record, and the fan draws a dry line of dust past the keyboard.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "lineage": {
+        "event_id": "world-pulse-000518",
+        "event": {
+          "id": "world-pulse-000518",
+          "pulse": 518,
+          "time": "2026-12-22T04:19:00.719315+00:00",
+          "actor": "LUKE",
+          "world": "BODYLOUNGER",
+          "region_id": "bodylounger",
+          "previous_region_id": "bodylounger",
+          "phase": "ATMOSPHERE",
+          "breath": {
+            "cycle": 130,
+            "pulse": 518,
+            "phase": "INHALE",
+            "world_phase": "ATMOSPHERE",
+            "target_interval_minutes": 15,
+            "cycle_minutes": 60,
+            "meaning": "take in the current place and its conditions"
+          },
+          "source": "index.html",
+          "desire_state": "attention",
+          "action": "SETH: Old monitor glass reflects saved images and dates. A browser page remains open beside another record, and the fan draws a dry line of dust past the keyboard.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+          "narrative_rule": "approach extends geography",
+          "relation": null,
+          "next_region": null,
+          "pressure": 1.0,
+          "memory": 1.0,
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-22T04:19:00.719315+00:00",
+          "inscription": "same-event",
+          "inscription_source": "tractus-world-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "world-production-000518",
+      "created_at": "2026-12-22T04:19:00.719315+00:00",
+      "source": "GEEHUB autonomous world engine",
+      "kind": "world-production",
+      "title": "ATMOSPHERE / BODYLOUNGER / index.html",
+      "content": "SETH: Old monitor glass reflects saved images and dates. A browser page remains open beside another record, and the fan draws a dry line of dust past the keyboard.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "production_note": "The world resolved its atmosphere rule and retained the earlier state. Breath inhale / cycle 130.",
+      "lineage": {
+        "pulse": 518,
+        "actor": "LUKE",
+        "world": "BODYLOUNGER",
+        "region_id": "bodylounger",
+        "source": "index.html",
+        "phase": "ATMOSPHERE",
+        "breath": {
+          "cycle": 130,
+          "pulse": 518,
+          "phase": "INHALE",
+          "world_phase": "ATMOSPHERE",
+          "target_interval_minutes": 15,
+          "cycle_minutes": 60,
+          "meaning": "take in the current place and its conditions"
+        },
+        "relation": null
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue the retained world state"
+    },
+    {
+      "id": "activity-northgate-campus-00349",
+      "created_at": "2026-12-22T04:19:00.883990+00:00",
+      "source": "northgate-campus-engine",
+      "kind": "activity-event",
+      "title": "A ROOM FULL OF PROJECTS",
+      "content": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
+      "lineage": {
+        "event_id": "northgate-campus-00349",
+        "event": {
+          "id": "northgate-campus-00349",
+          "cycle": 349,
+          "world_pulse": 518,
+          "at": "2026-12-22T04:19:00.883990+00:00",
+          "region": "founders-dormitory",
+          "title": "A ROOM FULL OF PROJECTS",
+          "kind": "making",
+          "participants": [
+            "Dan Roman",
+            "Marek Ionescu",
+            "Adrian Varga",
+            "Elliot Ward"
+          ],
+          "description": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-22T04:19:00.883990+00:00",
+          "inscription": "same-event",
+          "inscription_source": "northgate-campus-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
     }
   ]
 }

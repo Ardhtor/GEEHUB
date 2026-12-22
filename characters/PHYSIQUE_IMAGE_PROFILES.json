@@ -1,0 +1,203 @@
+{
+  "schemaVersion": "1.0.0",
+  "purpose": "Machine-readable, source-bounded character physique profiles for Tractus image prompt assembly.",
+  "referenceBenchmark": {
+    "name": "Derek Lunsford",
+    "role": "comparative benchmark, not a default character template",
+    "use": [
+      "mass and density relationships",
+      "chest and shoulder development",
+      "back thickness",
+      "quadriceps development"
+    ],
+    "restriction": "Transfer only explicitly selected relationships. Never overwrite an established character lineage or invent anatomy absent from that character's sources."
+  },
+  "profiles": [
+    {
+      "characterId": "character-andrew",
+      "name": "Andrew",
+      "record": "characters/records/ANDREW.md",
+      "status": "partial",
+      "sourceBasis": "Character record; no approved anatomical turnaround or exact measurements recorded.",
+      "identityAnchors": [
+        "adult Italian man",
+        "blue eyes",
+        "large muscular baseball-player build",
+        "athletic coordination"
+      ],
+      "anatomy": [
+        "big, muscular overall build",
+        "preserve an athlete's usable movement and baseball physicality"
+      ],
+      "transferPolicy": "Use Derek Lunsford only as a comparative mass benchmark where a specific relationship is selected. Do not invent exact chest, arm, back, waist, or leg proportions.",
+      "unresolved": [
+        "height",
+        "skeletal frame",
+        "limb lengths",
+        "chest contour",
+        "shoulder and arm ratios",
+        "back silhouette",
+        "waist and abdominal structure",
+        "lower-body distribution",
+        "exact measurements"
+      ]
+    },
+    {
+      "characterId": "character-michael-brock",
+      "name": "Michael Brock",
+      "record": "characters/records/MICHAEL_BROCK.md",
+      "status": "partial",
+      "sourceBasis": "User-supplied visual reference described in the character record; no measured turnaround.",
+      "identityAnchors": [
+        "adult man",
+        "shorter stature than the other men in Kirk's circle",
+        "exceptionally muscular compact and dense build"
+      ],
+      "anatomy": [
+        "conspicuous shoulder, chest, arm, and leg thickness",
+        "compact overall proportions",
+        "substantial muscularity must remain legible despite shorter stature"
+      ],
+      "transferPolicy": "Do not stretch Michael into a tall template. Preserve compact height and dense mass. Compare selected muscle relationships against the Derek benchmark without copying Derek's frame.",
+      "unresolved": [
+        "exact height and measurements",
+        "precise chest and back contours",
+        "limb lengths",
+        "specific muscle insertions",
+        "front-side-rear proportional relationships"
+      ]
+    },
+    {
+      "characterId": "character-robert-laskin",
+      "name": "Robert Laskin",
+      "record": "characters/records/ROBERT_LASKIN.md",
+      "status": "partial",
+      "sourceBasis": "Established design direction in the character record.",
+      "identityAnchors": [
+        "adult tall big man",
+        "exceptionally muscular physique"
+      ],
+      "anatomy": [
+        "dense polished bodybuilding presence",
+        "imposing mature mass"
+      ],
+      "transferPolicy": "Preserve the existing Chris Bumstead and Mike O'Hearn design lineage. Derek Lunsford may inform a separately selected feature only; never replace the established lineage.",
+      "unresolved": [
+        "specific facial and hair anchors",
+        "exact muscle distribution",
+        "measurements",
+        "verified front-side-rear reference"
+      ]
+    },
+    {
+      "characterId": "character-wade-callahan",
+      "name": "Wade Callahan",
+      "record": "characters/records/WADE_CALLAHAN.md",
+      "status": "portrait-grounded",
+      "sourceBasis": "User-approved generated portrait; primary visual anchor.",
+      "identityAnchors": [
+        "short light-brown hair",
+        "trimmed full beard",
+        "fair skin",
+        "broad open face",
+        "relaxed slightly knowing smile",
+        "visible natural body hair"
+      ],
+      "anatomy": [
+        "exceptionally muscular whole-body mass",
+        "broad thick full chest",
+        "very broad developed shoulders",
+        "very large arms",
+        "comparatively compact waist",
+        "powerful thighs and calves"
+      ],
+      "transferPolicy": "The approved portrait outranks generic reference transfer. Preserve its whole-body mass distribution and facial identity. Do not use a generic larger-bodybuilder prompt as a substitute.",
+      "unresolved": [
+        "precise rear and side contours",
+        "exact insertions",
+        "measurements",
+        "features obscured by the source pose"
+      ]
+    },
+    {
+      "characterId": "bodybuilder-reed-01",
+      "name": "Reed",
+      "record": "characters/records/REED_BODYBUILDER.md",
+      "status": "portrait-grounded",
+      "sourceBasis": "Supplied primary portrait and accepted portrait revision.",
+      "identityAnchors": [
+        "short textured sandy or light-brown hair",
+        "light-brown stubble",
+        "preserve original face and head proportions",
+        "grey training shorts in established gym scene"
+      ],
+      "anatomy": [
+        "very large rounded deeply projecting chest",
+        "exceptionally developed shoulders and arms",
+        "sharply defined abdomen",
+        "comparatively compact waist"
+      ],
+      "surfaceAnchors": [
+        "lifelike chest hair with individually varied strands, density, direction, and colour"
+      ],
+      "transferPolicy": "Preserve Reed's own portrait lineage and chest-hair pattern. Do not copy his chest-hair distribution to Matt or Cal. Do not alter the face when changing body mass.",
+      "unresolved": [
+        "rear silhouette",
+        "exact insertions",
+        "measured ratios",
+        "established walking gait"
+      ]
+    },
+    {
+      "characterId": "character-dusty-baker",
+      "name": "Dusty Baker",
+      "record": "characters/records/DUSTY_BAKER.md",
+      "status": "broad-description-only",
+      "sourceBasis": "Character record; no approved anatomical reference identified in the record.",
+      "identityAnchors": [
+        "adult man",
+        "tall",
+        "big",
+        "muscular"
+      ],
+      "anatomy": [
+        "thick substantial build"
+      ],
+      "transferPolicy": "Keep the broad substantial silhouette. Do not fabricate specific muscle shapes, ratios, or measurements. Use the Derek benchmark only as a comparison during a future source-grounded mapping.",
+      "unresolved": [
+        "face and hair anchors",
+        "height",
+        "frame",
+        "chest and shoulder contours",
+        "arm and back development",
+        "waist",
+        "lower-body distribution",
+        "measurements"
+      ]
+    },
+    {
+      "characterId": "character-chad-earl",
+      "name": "Chad Earl",
+      "record": "characters/records/CHAD_EARL.md",
+      "status": "broad-description-only",
+      "sourceBasis": "Character record; no approved anatomical reference identified in the record.",
+      "identityAnchors": [
+        "adult tall big-framed muscular bearded man"
+      ],
+      "anatomy": [
+        "large frame",
+        "muscular build"
+      ],
+      "transferPolicy": "Preserve the tall, big-framed silhouette and beard. Do not fabricate detailed anatomy or measurements. Keep his physical design separate from other large men.",
+      "unresolved": [
+        "face and hair specifics",
+        "chest and shoulder contours",
+        "arm and back development",
+        "waist",
+        "lower-body distribution",
+        "measurements"
+      ]
+    }
+  ],
+  "productionRule": "A profile is usable only at its stated confidence. Missing detail is a prompt constraint against invention, not an invitation to fill the gap with generic bodybuilding anatomy."
+}

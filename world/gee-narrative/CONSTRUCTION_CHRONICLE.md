@@ -641,3 +641,12 @@ The card has been corrected. Its derivation status now reads `synthetic-fixture-
 
 This is a correction to the workshop's evidence, not a new rendering capability. The test and package workflow have not yet run for this commit. The production batch worker remains separately covered, while the camera integration still uses its hand-built receipt. The next construction is to give that fixture a complete queued job and source-bound deformation bundle, invoke `renderGrowthFrameBatchFiles()`, and pass its actual persisted receipt into composition. No anatomical interpretation or export readiness is implied.
 
+
+
+## 2026-12-22 — The batch worker's separate passage is distinguished from the camera archive
+
+The workshop's batch bench already has a tested route from a real extraction receipt to sequence composition. Its integration fixture creates a small source video, extracts its frames through FFmpeg, asks the production batch worker to revalidate those pixels, and hands the worker's persisted receipt to the sequence compositor. The test then checks the composed frame receipts and refuses publication when a deliberately damaged face-preservation attestation comes back from the compositor. That is a real production-worker handoff inside a synthetic test fixture; it is not a local Resolve render.
+
+A different door remains unopened. The file-backed camera-registration test still assembles a synthetic batch receipt from the individual frame renderer. It measures and persists camera evidence, builds a temporal scene plate, and composes frames, but it does not yet carry the production batch worker's persisted receipt through that same camera/plate path. The distinction matters: the batch-to-compositor connection exists, while the combined batch-to-file-backed-camera-to-scene-plate connection remains incomplete.
+
+This pass changed only the evidence records. No test was executed and no new CI pass is claimed. No anatomical segmentation semantics, real physique-growth pixels, local Dropbox exchange, or Resolve runtime is established. The export gate remains closed. The next construction is to adapt the camera fixture to the batch worker's complete queued-job and extraction contract, then join its persisted receipt to the existing camera and scene-plate evidence without promoting synthetic masks to verified anatomy.

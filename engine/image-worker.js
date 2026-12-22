@@ -339,7 +339,7 @@
           }
         : {
             prompt,
-            negative_prompt: DEFAULT_NEGATIVE_PROMPT,
+            negative_prompt: negativePrompt,
             steps: 28,
             cfg_scale: 7,
             width: 1024,

@@ -4,6 +4,28 @@ The main GEEHUB page supports text-to-image generation and source-conditioned im
 
 With a selected source photograph, RUN submits the image to the configured Automatic1111-compatible `/sdapi/v1/img2img` endpoint. With no source selected, it uses `/sdapi/v1/txt2img`. The car portrait edit preserves the photographed adult man's own face, beard, expression, pose, hands, car interior, window view, light and framing. Its current target uses classic Lou Ferrigno-era heavyweight bodybuilding scale as a physique reference only, exaggerated several times beyond that archetype. The default edit strength is 0.62; the available range is 0.20–0.75.
 
+## Character-aware physique prompting
+
+Character physique data must affect the actual renderer prompt. It is not enough to store a reference atlas beside an unchanged generic prompt.
+
+The source of truth is the character record plus its approved visual references. The ensemble-wide transfer rules live in [the Physique Reference Atlas](../characters/PHYSIQUE_REFERENCE_ATLAS.md). Machine-readable, source-bounded profiles live in [PHYSIQUE_IMAGE_PROFILES.json](../characters/PHYSIQUE_IMAGE_PROFILES.json), and the pure prompt assembler is [physique-prompt-adapter.js](../engine/physique-prompt-adapter.js).
+
+The adapter assembles a prompt from five independent inputs:
+
+1. **Character identity:** the stable face, hair, frame, and identifying details from the record and approved references.
+2. **Character-specific physique:** only the proportions and anatomy supported by that character's profile.
+3. **Surface details:** natural skin, body hair, and other identity-bearing texture where established.
+4. **Scene realization:** camera, pose, lighting, environment, clothing, and activity supplied by the current image brief.
+5. **Growth state:** explicit changes and invariants, kept separate from identity and scene.
+
+The profile's confidence status is a hard boundary. A portrait-grounded profile can preserve details visible in its source. A broad-description-only profile must not acquire invented insertions, ratios, or measurements. Unresolved fields become instructions not to invent, rather than prompts for generic bodybuilding anatomy.
+
+Derek Lunsford is the initial shared comparison benchmark, not a universal template. Robert Laskin retains his Chris Bumstead / Mike O'Hearn lineage. Wade Callahan and Reed retain their approved portrait anchors. Michael Brock's compact height and dense build must not be stretched into a tall frame. A profile may use a reference only through its recorded transfer policy.
+
+The adapter returns a positive prompt, a negative prompt, and provenance metadata. The image worker must pass both prompt fields to the configured engine and retain the metadata with the image job. A generated image remains `REVIEW_REQUIRED` until a human checks identity, silhouette, anatomy, scene coherence, and growth-state fidelity against the record and source reference.
+
+**Integration boundary:** the adapter and profile data define the reusable prompt contract. The live image-worker call site still needs to load a selected character profile and invoke the adapter; until that call site is wired, the existing renderer does not automatically consume these profiles.
+
 ## Local run
 
 Run the GEEHUB server from the repository root:

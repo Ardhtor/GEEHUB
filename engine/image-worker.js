@@ -53,8 +53,23 @@
     sourceBytes: 0,
     sourceWidth: 0,
     sourceHeight: 0,
-    prompt: DEFAULT_EDIT_PROMPT
+    prompt: DEFAULT_EDIT_PROMPT,
+    profiles: [],
+    selectedProfileId: '',
+    buildPhysiquePrompt: null
   };
+
+  async function loadPhysiqueProfiles() {
+    if (state.buildPhysiquePrompt) return;
+    const [response, adapter] = await Promise.all([
+      fetch('./characters/PHYSIQUE_IMAGE_PROFILES.json', {cache:'no-store'}),
+      import('./physique-prompt-adapter.js')
+    ]);
+    if (!response.ok) throw new Error('PHYSIQUE_PROFILES_HTTP_' + response.status);
+    const data = await response.json();
+    state.profiles = Array.isArray(data.profiles) ? data.profiles : [];
+    state.buildPhysiquePrompt = adapter.buildPhysiquePrompt;
+  }
 
   function readJobs() {
     try {
@@ -142,6 +157,7 @@
       '<div class="image-worker-console">' +
         '<label>JOB NAME<input id="imageEncounter" value="' + esc(state.last?.title || CONFIG.defaultEncounter.title) + '"></label>' +
         '<label>LOCAL IMAGE ENGINE<input id="imageEndpoint" value="' + esc(getEndpoint()) + '"></label>' +
+        '<label>CHARACTER PHYSIQUE PROFILE<select id="imagePhysiqueProfile"><option value="">GENERAL IMAGE / NO CHARACTER PROFILE</option>' + state.profiles.map(profile => '<option value="' + esc(profile.characterId) + '"' + (state.selectedProfileId === profile.characterId ? ' selected' : '') + '>' + esc(profile.name + ' / ' + profile.status) + '</option>').join('') + '</select></label>' +
         '<label class="image-worker-wide">SOURCE IMAGE<input id="imageSourceFile" type="file" accept="image/png,image/jpeg,image/webp"></label>' +
         '<label class="image-worker-wide">EDIT INSTRUCTION<textarea id="imagePrompt" rows="4">' + esc(state.prompt) + '</textarea></label>' +
         '<label class="image-worker-strength">EDIT STRENGTH <span id="imageStrengthValue">0.62</span><input id="imageStrength" type="range" min="0.20" max="0.75" step="0.05" value="0.62"></label>' +
@@ -192,6 +208,10 @@
 
     host.querySelector('#imagePrompt').addEventListener('input', event => {
       state.prompt = event.target.value;
+    });
+
+    host.querySelector('#imagePhysiqueProfile').addEventListener('change', event => {
+      state.selectedProfileId = event.target.value;
     });
 
     const strength = host.querySelector('#imageStrength');
@@ -254,7 +274,29 @@
 
     const title = detail?.title || host.querySelector('#imageEncounter')?.value || CONFIG.defaultEncounter.title;
     const endpoint = (host.querySelector('#imageEndpoint')?.value || CONFIG.endpoint).replace(/\/$/, '');
-    const prompt = detail?.prompt || host.querySelector('#imagePrompt')?.value || promptFor(title, CONFIG.defaultEncounter.tags);
+    let prompt = detail?.prompt || host.querySelector('#imagePrompt')?.value || promptFor(title, CONFIG.defaultEncounter.tags);
+    let negativePrompt = DEFAULT_NEGATIVE_PROMPT;
+    let physiqueMetadata = null;
+    if (state.selectedProfileId) {
+      try {
+        await loadPhysiqueProfiles();
+        const profile = state.profiles.find(item => item.characterId === state.selectedProfileId);
+        if (!profile) throw new Error('SELECTED_PHYSIQUE_PROFILE_NOT_FOUND');
+        const assembled = state.buildPhysiquePrompt({
+          character: {id: profile.characterId, name: profile.name},
+          profile,
+          scene: prompt,
+          growthState: detail?.growthState
+        });
+        prompt = assembled.prompt;
+        negativePrompt = assembled.negativePrompt;
+        physiqueMetadata = assembled.metadata;
+      } catch (error) {
+        state.last = {title:'PHYSIQUE PROFILE', html:'<span>' + esc(error.message || error) + '</span>'};
+        render();
+        return;
+      }
+    }
     const sourceDataUrl = detail?.sourceDataUrl || state.sourceDataUrl;
     const sourceFile = sourceDataUrl ? {
       name: state.sourceName,
@@ -272,6 +314,9 @@
     render();
 
     const job = queueJob(title, prompt, mode, sourceFile, denoisingStrength, endpoint);
+    job.negativePrompt = negativePrompt;
+    job.physiqueProfile = physiqueMetadata;
+    upsertJob(job);
     const result = host.querySelector('#imageResult');
     if (result) result.innerHTML = '<div class="image-worker-panel-label">RESULT</div><span>JOB CREATED / CONTACTING VISUAL ENGINE…</span>';
 
@@ -279,7 +324,7 @@
       const payload = sourceDataUrl
         ? {
             prompt,
-            negative_prompt: DEFAULT_NEGATIVE_PROMPT,
+            negative_prompt: negativePrompt,
             init_images: [rawBase64(sourceDataUrl)],
             denoising_strength: Math.max(0.20, Math.min(0.75, denoisingStrength)),
             width: Math.max(64, Math.round(state.sourceWidth / 8) * 8),
@@ -329,7 +374,9 @@
             prompt,
             denoisingStrength: mode === 'IMAGE_TO_IMAGE' ? denoisingStrength : null,
             sourceFile,
-            engine: endpoint
+            engine: endpoint,
+            negativePrompt,
+            physiqueProfile: physiqueMetadata
           }
         })
       });
@@ -369,6 +416,7 @@
           mode,
           sourceFile,
           denoisingStrength: mode === 'IMAGE_TO_IMAGE' ? denoisingStrength : null,
+          physiqueProfile: physiqueMetadata,
           mediaPath: mediaReceipt.media_path,
           mediaSha256: mediaReceipt.sha256,
           sourceReference: mediaReceipt.source_reference || null

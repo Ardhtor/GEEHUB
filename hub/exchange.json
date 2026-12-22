@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-21T23:36:14.952Z",
+  "generated": "2026-12-22T04:18:08.611Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00311",
+      "at": "2026-12-22T04:18:08.611Z",
+      "from": "geehub-long-play",
+      "to": "luke",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / MALE HAREM → BODYLOUNGER / LUKE",
+      "body": "The world crossed the existing relation \"THE ARCHIVE OPENS A ROOM\" from MALE HAREM into BODYLOUNGER. Scale increased from 22.34× to 22.37×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00311",
+      "live": true,
+      "regionId": "bodylounger",
+      "previousRegionId": "male-harem",
+      "relation": "THE ARCHIVE OPENS A ROOM"
+    },
     {
       "id": "scheduled-long-play-00310",
       "at": "2026-12-21T23:36:14.952Z",
@@ -1488,21 +1503,6 @@
       "regionId": "athletic-commons",
       "previousRegionId": "northgate-university",
       "relation": "STRENGTH WITHOUT CONFLICT"
-    },
-    {
-      "id": "scheduled-long-play-00211",
-      "at": "2026-11-16T06:35:02.721Z",
-      "from": "geehub-long-play",
-      "to": "luke",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / CEDAR HOUSE → THE COMMON TABLE / LUKE",
-      "body": "The world crossed the existing relation \"A TABLE IS SET\" from CEDAR HOUSE into THE COMMON TABLE. Scale increased from 15.94× to 15.97×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00211",
-      "live": true,
-      "regionId": "common-table",
-      "previousRegionId": "cedar-house",
-      "relation": "A TABLE IS SET"
     }
   ]
 }

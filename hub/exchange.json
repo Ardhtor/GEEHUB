@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-22T11:58:31.541Z",
+  "generated": "2026-12-22T19:09:23.976Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00313",
+      "at": "2026-12-22T19:09:23.976Z",
+      "from": "geehub-long-play",
+      "to": "andrew",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / MALE HAREM → BODYLOUNGER / ANDREW",
+      "body": "The world crossed the existing relation \"THE ARCHIVE OPENS A ROOM\" from MALE HAREM into BODYLOUNGER. Scale increased from 22.42× to 22.50×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00313",
+      "live": true,
+      "regionId": "bodylounger",
+      "previousRegionId": "male-harem",
+      "relation": "THE ARCHIVE OPENS A ROOM"
+    },
     {
       "id": "scheduled-long-play-00312",
       "at": "2026-12-22T11:58:31.541Z",
@@ -1488,21 +1503,6 @@
       "regionId": "bluewater-quay",
       "previousRegionId": "northgate-university",
       "relation": "NORTHGATE OPENS ITS QUAD"
-    },
-    {
-      "id": "scheduled-long-play-00213",
-      "at": "2026-11-17T00:25:59.555Z",
-      "from": "geehub-long-play",
-      "to": "andrew",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / ATHLETIC COMMONS → NORTHGATE UNIVERSITY / ANDREW",
-      "body": "The world crossed the existing relation \"STRENGTH WITHOUT CONFLICT\" from ATHLETIC COMMONS into NORTHGATE UNIVERSITY. Scale increased from 16.02× to 16.10×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00213",
-      "live": true,
-      "regionId": "northgate-university",
-      "previousRegionId": "athletic-commons",
-      "relation": "STRENGTH WITHOUT CONFLICT"
     }
   ]
 }

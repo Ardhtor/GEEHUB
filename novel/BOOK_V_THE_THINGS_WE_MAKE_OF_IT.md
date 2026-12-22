@@ -2114,6 +2114,47 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;After the first wave of growth, Tyler asked whether the equipment could still be used safely. He checked the floor, rack, door clearance, and distance between benches. Beast caught him looking at his shoulders. “You can say it.” Tyler shook his head. “I was wondering whether the rack needs moving.” Beast laughed and helped him measure. Their bodies had changed; the work still required a tape, a level surface, and somebody willing to admit a plan was wrong.
 
+
+&emsp;&emsp;The next morning, Beast returned to the hall before the others. He had slept well, though the bed had become a negotiation: one shoulder had rested against the headboard, and his feet had reached the end before he had properly stretched out. He had not minded. The inconvenience was information, not a grievance. He stood in the doorway and looked at the chalk marks still scattered across the floor. In daylight the cracked line seemed less dramatic. It was simply a line that no longer described where he stood.
+
+&emsp;&emsp;Tyler arrived with a roll of paper and two folding stands. “I brought a plan for the room,” he said. “Not a plan for you. I thought we'd map the clearances first, then see what you want to do in it.”
+
+&emsp;&emsp;“Good distinction.” Beast walked to the centre of the hall, carefully avoiding the damaged chalk. “I want to turn without having to think about every inch. I also want somewhere to sit that doesn't look like a piece of equipment.”
+
+&emsp;&emsp;“Those are two requirements,” Tyler said, writing them down.
+
+&emsp;&emsp;“And a third. Don't make the whole room about me. Other people use it.”
+
+&emsp;&emsp;They measured the turning space with Beast standing in his ordinary relaxed posture, then repeated it with his arms raised and his weight shifted onto one leg. The difference was considerable. Tyler marked both envelopes on the plan rather than choosing the larger one and pretending it covered every movement. Kirk tested the route from the door with a crate, while Luke moved the tripod to a position where it could record without becoming an obstacle. Beast watched the arrangement and asked them to leave one side open. He wanted to be able to cross the room without passing through a corridor of observers.
+
+&emsp;&emsp;“That changes the camera position,” Luke said.
+
+&emsp;&emsp;“Then change it.”
+
+&emsp;&emsp;Luke moved it. Nobody treated the request as a complication. The new angle showed the floor, the doorway, and the full arc of the movement, though it made Beast look less monumental on the small screen. He preferred it. The recording was meant to help him understand what his body could do in the room, not persuade an audience of anything.
+
+&emsp;&emsp;When the measurements were finished, Tyler laid the paper on a stand. A broad turning area occupied the centre, with a clear route to the loading entrance and a separate space for a chair. The chair was the difficult part. The first one they tried was sturdy but too low; Beast could sit in it, though getting up required him to brace a hand against the wall. He tried once, then shook his head.
+
+&emsp;&emsp;“Not that one.”
+
+&emsp;&emsp;“We can reinforce the frame,” Tyler said.
+
+&emsp;&emsp;“It's not the frame. I don't want to have to climb out of my chair.”
+
+&emsp;&emsp;Kirk found a higher seat in the adjoining room. Beast tried it without an audience gathering around him. It was better, but the arms pressed against his thighs. They measured the seat and wrote down what needed to change: height, width, and enough room for his legs to move without catching. No one ordered a custom chair that morning. They had a useful specification and a test still to make.
+
+&emsp;&emsp;Joseph arrived with the notebook open to the previous day's account. He read the new measurements and asked whether Beast wanted the old figures kept beside them. “Yes,” Beast said. “Keep the dates. Don't replace the first record with the second as if the first one was wrong.” Joseph added a separate page and linked the two entries. The earlier body had not been an error. It had been the body Beast had brought into the hall, and the new measurements described what had happened since.
+
+&emsp;&emsp;At the end of the morning, Beast asked to try the movement once, slowly, with no camera running. Tyler cleared the floor. Kirk stood near the door, not in the path. Beast turned through the arc, stopped, adjusted his rear foot, and completed the movement without touching the wall. He repeated it in the other direction. The second turn was less smooth, and he laughed at himself.
+
+&emsp;&emsp;“That side needs work,” he said.
+
+&emsp;&emsp;“Do you want another attempt?” Kirk asked.
+
+&emsp;&emsp;“No. I know what I need to practise.”
+
+&emsp;&emsp;He left the hall with the others, unhurried and pleased. The room was not ready for him, but it was no longer an abstract promise to build something larger. It had a measured turning area, a route that remained open, and a chair requirement written in terms Beast had chosen. The next work belonged to the people who would make it, and the next decision about using it belonged to him.
+
 ## Chapter XII — The Practice of Ecstasy
 
 &emsp;&emsp;The new office had been open for six days before anyone admitted that its best work was not being done at the filing cabinet.

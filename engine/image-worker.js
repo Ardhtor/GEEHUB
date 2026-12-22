@@ -465,5 +465,8 @@
 
   window.GEEHUB_IMAGE_WORKER = {build, queueJob, promptFor, syncCanonicalQueue, config:CONFIG};
   render();
+  loadPhysiqueProfiles().then(render).catch(error => {
+    console.warn('GEEHUB physique profiles could not be loaded:', error);
+  });
   syncCanonicalQueue().then(render);
 })();

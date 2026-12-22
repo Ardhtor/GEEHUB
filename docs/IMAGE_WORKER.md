@@ -22,9 +22,9 @@ The profile's confidence status is a hard boundary. A portrait-grounded profile 
 
 Derek Lunsford is the initial shared comparison benchmark, not a universal template. Robert Laskin retains his Chris Bumstead / Mike O'Hearn lineage. Wade Callahan and Reed retain their approved portrait anchors. Michael Brock's compact height and dense build must not be stretched into a tall frame. A profile may use a reference only through its recorded transfer policy.
 
-The adapter returns a positive prompt, a negative prompt, and provenance metadata. The image worker must pass both prompt fields to the configured engine and retain the metadata with the image job. A generated image remains `REVIEW_REQUIRED` until a human checks identity, silhouette, anatomy, scene coherence, and growth-state fidelity against the record and source reference.
+The adapter returns a positive prompt, a negative prompt, and provenance metadata. The image worker now loads the profile list, exposes a character-profile selector, assembles the selected profile with the current scene instruction, passes both prompt fields to the configured engine, and retains the profile metadata with the image job and inscribed artifact. Leaving the selector at “general image” preserves the existing generic workflow. A generated image remains `REVIEW_REQUIRED` until a human checks identity, silhouette, anatomy, scene coherence, and growth-state fidelity against the record and source reference.
 
-**Integration boundary:** the adapter and profile data define the reusable prompt contract. The live image-worker call site still needs to load a selected character profile and invoke the adapter; until that call site is wired, the existing renderer does not automatically consume these profiles.
+**Verification boundary:** the worker-to-adapter path is wired in code and read back from GitHub. A live browser, local-server, and image-engine run is still required to verify module loading and end-to-end rendering.
 
 ## Local run
 

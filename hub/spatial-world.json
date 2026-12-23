@@ -806,48 +806,16 @@
     }
   ],
   "hexGrid": {
-    "layout": "pointy-top",
-    "coordinateSystem": "axial",
-    "axes": {
-      "q": "east-northeast",
-      "r": "south"
-    },
+    "id": "tractus-world-01",
+    "coordinateSystem": "pointy-top-axial",
     "cellSize": 6,
-    "units": "normalized planning-coordinate units",
-    "origin": "the existing normalized planning-plane origin",
-    "projection": {
-      "x": "sqrt(3) * cellSize * (q + r/2)",
-      "y": "1.5 * cellSize * r",
-      "assignment": "Each authored region anchor is assigned to its nearest axial cell using cube-coordinate rounding. Existing x/y anchors remain authoritative for legacy renderers."
+    "renderUnitScale": 6.3333333333,
+    "renderOrigin": {
+      "x": 260,
+      "y": 65
     },
-    "directions": [
-      {
-        "q": 1,
-        "r": 0
-      },
-      {
-        "q": 1,
-        "r": -1
-      },
-      {
-        "q": 0,
-        "r": -1
-      },
-      {
-        "q": -1,
-        "r": 0
-      },
-      {
-        "q": -1,
-        "r": 1
-      },
-      {
-        "q": 0,
-        "r": 1
-      }
-    ],
-    "occupancy": "one region per cell; all current region assignments are unique",
-    "adjacencyRule": "Hex-cell adjacency is geometric. Authored routes remain semantic connections and may cross more than one cell; do not silently replace route meaning with geometric adjacency.",
-    "compatibility": "The existing normalized x/y plane and route graph remain unchanged. Hex coordinates add a stable discrete spatial layer."
+    "sourceCoordinates": "spatial-world region x/y",
+    "elevationAxis": "world y remains separate from the 2D axial planning plane",
+    "rule": "Authored axial coordinates are canonical for world-cell adjacency. Continuous x/y coordinates remain available for geographic placement; KINGDOM LAND elevation is carried independently."
   }
 }

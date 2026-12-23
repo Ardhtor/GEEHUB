@@ -1,0 +1,30 @@
+{
+  "id": "world-production-000528",
+  "created_at": "2026-12-23T20:04:28.805037+00:00",
+  "source": "GEEHUB autonomous world engine",
+  "kind": "world-production",
+  "title": "ROUTE_OPEN / BODYLOUNGER / index.html",
+  "content": "SETH: A line becomes visible between BODYLOUNGER and MALE HAREM. The archive names the relation \"THE ARCHIVE OPENS A ROOM\".\n\nNICK: A visual record stops being a record and becomes a place you can enter. The current place remains visible; the route is open, but nobody has crossed it yet.",
+  "production_note": "The world resolved its route_open rule and retained the earlier state. Breath exhale / cycle 132.",
+  "lineage": {
+    "pulse": 528,
+    "actor": "KIRK",
+    "world": "BODYLOUNGER",
+    "region_id": "bodylounger",
+    "source": "index.html",
+    "phase": "ROUTE_OPEN",
+    "breath": {
+      "cycle": 132,
+      "pulse": 528,
+      "phase": "EXHALE",
+      "world_phase": "ROUTE_OPEN",
+      "target_interval_minutes": 15,
+      "cycle_minutes": 60,
+      "meaning": "open a route supported by an existing relation"
+    },
+    "relation": "THE ARCHIVE OPENS A ROOM"
+  },
+  "canon": "unclassified",
+  "dreamable": true,
+  "next_action": "continue the retained world state"
+}

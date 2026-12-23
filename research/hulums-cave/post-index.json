@@ -15,75 +15,6 @@
       ]
     },
     {
-      "id": "post-fantasy-final",
-      "title": "Fantasy/Transformation Growth - Final Video",
-      "date": "2024-09-04",
-      "role": "final-video",
-      "url": "https://www.patreon.com/hulumscave/posts/fantasy-growth-111378864",
-      "evidence": "public-post-text",
-      "extracts": [
-        "Creator says the video is finished.",
-        "Creator wanted to take it further but was returning to a larger project."
-      ]
-    },
-    {
-      "id": "post-deal-devil-p2-wip4",
-      "title": "Deal with the Devil P2 - Video WIP 4",
-      "date": "2024-04-01",
-      "role": "work-in-progress",
-      "url": "https://www.patreon.com/hulumscave/posts/deal-with-devil-101449167",
-      "evidence": "public-post-text",
-      "extracts": [
-        "Creator thanks supporters and discusses wanting to spend more time making videos and fewer gigs."
-      ]
-    },
-    {
-      "id": "post-growthmaxxx-final",
-      "title": "GrowthMaxxx Final Video!",
-      "date": "2025-05-06",
-      "role": "final-video",
-      "url": "https://www.patreon.com/posts/growthmaxxx-128246237",
-      "evidence": "public-post-text",
-      "extracts": [
-        "Max narrates the final part.",
-        "A patron who contributed audio for Edging Growth offered to help with audio."
-      ]
-    },
-    {
-      "id": "post-growth-serum-x-wip1",
-      "title": "Growth Serum X Video WIP 1",
-      "date": "2025-07-17",
-      "role": "work-in-progress",
-      "url": "https://www.patreon.com/hulumscave/posts/growth-serum-x-1-134297752",
-      "evidence": "public-archive-metadata"
-    },
-    {
-      "id": "post-growth-serum-x-wip2",
-      "title": "Growth Serum X Video WIP 2",
-      "date": "2025-08-02",
-      "role": "work-in-progress",
-      "url": "https://www.patreon.com/posts/growth-serum-x-2-135582371",
-      "evidence": "public-archive-metadata"
-    },
-    {
-      "id": "post-multiple-video-update",
-      "title": "Multiple Video Update",
-      "date": "2026-10-26",
-      "role": "creator-technical-update",
-      "url": "https://www.patreon.com/hulumscave/posts/multiple-video-173400472",
-      "evidence": "public-post-text",
-      "extracts": [
-        "Creator describes an LTX LoRA used across several videos.",
-        "Creator compares MiniMax with an earlier LTX version of After Glow Growth.",
-        "Creator says reference images were used to improve fluidity.",
-        "Camping Growth is described as a new WIP with a nod to an old forest growth video, not a reboot.",
-        "Post refers to works numbered 84, 85, and 86.",
-        "Sitemap dates the post to 2026-10-26; the post page displays October 26 without a year, so the year is supplied by the sitemap year grouping."
-      ],
-      "retrieved": "2026-12-20",
-      "date_basis": "Patreon creator-controlled sitemap; post page itself displays month/day without year"
-    },
-    {
       "id": "post-blackridge-2-final",
       "title": "89 Blackridge 2 - Final Video",
       "date": null,
@@ -147,43 +78,135 @@
       ]
     },
     {
-      "id": "post-sitemap-snapshot-2026-12-16",
-      "title": "Hulum's Cave Patreon sitemap — numbered work and archive index",
-      "date": "2026-12-16",
-      "role": "creator-archive-index",
-      "url": "https://www.patreon.com/hulumscave/sitemap",
-      "evidence": "creator-controlled-sitemap",
-      "retrieved": "2026-12-16",
-      "extracts": [
-        "Sitemap indexes recent 2026 entries #82–91 and exposes the linked WIP/final/archive post structure.",
-        "The sitemap lists Growing with Coach WIP 1, WIP 2 and final; Blackridge 2 WIP and final; Camping Growth final; Retro Locker Room Growth; Edging Growth final; Daddy Growth WIP and final; Neighborhood Growth final; Growth Serum X final; After Glow Growth final.",
-        "Historical archive entries include Flash Games, Ultra Size 1–5, The Forest, Loft Growth, Laboratory Growth, Old Shorts, and other early works."
-      ]
-    },
-    {
-      "id": "post-growing-with-coach-final-2026",
-      "title": "87 Growing with Coach - Final Video",
-      "date": "2026-10-08",
-      "role": "creator-final-release-note",
-      "url": "https://www.patreon.com/hulumscave/posts/87-growing-with-171823559",
+      "id": "post-bedroom-growth-technical-study-2023",
+      "title": "Bedroom Growth Technical Study (Archive)",
+      "date": "2023-06-09",
+      "role": "creator-technical-note",
+      "url": "https://www.patreon.com/hulumscave/posts/bedroom-growth-84293264",
       "evidence": "public-creator-post-text",
       "retrieved": "2026-12-16",
       "extracts": [
-        "Creator says the scene took more attempts than hoped to achieve the desired result.",
-        "Creator confirms the original video has a Part 2 and intends to make it, but will work on something different first."
+        "Creator says this video used a lower-resolution render.",
+        "Creator was testing body movements using pinning/locking body parts and says the technique was used frequently afterwards.",
+        "Creator links a MEGA file, but this research pass did not retrieve or inspect the media payload."
       ]
     },
     {
-      "id": "post-blackridge-2-final-2026",
-      "title": "89 Blackridge 2 - Final Video",
-      "date": "2026-09-11",
-      "role": "creator-final-release-note",
-      "url": "https://www.patreon.com/hulumscave/posts/89-blackridge-2-169196706",
+      "id": "post-old-footage-found-2023",
+      "title": "Silver Linings! Old footage found!",
+      "date": "2023-06-09",
+      "role": "creator-archive-recovery-note",
+      "url": "https://www.patreon.com/hulumscave/posts/silver-linings-84337220",
+      "evidence": "public-post-preview",
+      "retrieved": "2026-12-16",
+      "extracts": [
+        "Creator says that while looking for source files for material lost on NewTumbl, footage thought lost to a corrupt hard drive from early in the creator's career was found.",
+        "The preview is truncated; the specific recovered works, file formats, dates and media contents remain unresolved."
+      ]
+    },
+    {
+      "id": "post-forest-archive-2023",
+      "title": "The Forest (Archive)",
+      "date": "2023-06-24",
+      "role": "creator-archive-release",
+      "url": "https://www.patreon.com/hulumscave/posts/forest-archive-85070066",
       "evidence": "public-creator-post-text",
       "retrieved": "2026-12-16",
       "extracts": [
-        "Creator says the final section adds Officer Maddox's climax and foreshadowing with Bane, the character from the cell in the first video.",
-        "Creator then returns to Growing with Coach."
+        "Creator identifies this as the original forest growth.",
+        "Creator says the same set was reused for the Tarzan growth video; this is direct evidence of environment/set reuse across distinct works."
+      ]
+    },
+    {
+      "id": "post-ultrasize-archive-2023",
+      "title": "Ultra Size 1 & 2 (Archive); Ultra Size 3, 4 & 5",
+      "date": "2023-06-27/29",
+      "role": "creator-archive-release",
+      "url": "https://www.patreon.com/hulumscave/posts/ultra-size-1-2-85223367",
+      "evidence": "public-creator-post-text",
+      "retrieved": "2026-12-16",
+      "extracts": [
+        "Creator says Ultra Size 1 and 2 are back and worth rebooting into a full animation; links are hidden in locked content.",
+        "A second archive post two days later identifies installments 3, 4 and 5 as the remaining installments for now.",
+        "These archive posts confirm a five-installment work identity and a creator-stated interest in an animated reboot, not that the reboot was completed."
+      ]
+    },
+    {
+      "id": "post-flash-games-archive-2023",
+      "title": "Flash Games (Archive)",
+      "date": "2023-07-06",
+      "role": "creator-historical-note",
+      "url": "https://www.patreon.com/hulumscave/posts/flash-games-85678874",
+      "evidence": "public-post-preview",
+      "retrieved": "2026-12-16",
+      "extracts": [
+        "Visible creator text recalls the first animated growth the creator watched as Flash videos by an animator using the name Sephiroth, and says this motivated learning the craft.",
+        "The post body and any game links are locked; no SWF files or game mechanics were inspected."
+      ]
+    },
+    {
+      "id": "post-deal-devil-p2-wip4",
+      "title": "Deal with the Devil P2 - Video WIP 4",
+      "date": "2024-04-01",
+      "role": "work-in-progress",
+      "url": "https://www.patreon.com/hulumscave/posts/deal-with-devil-101449167",
+      "evidence": "public-post-text",
+      "extracts": [
+        "Creator thanks supporters and discusses wanting to spend more time making videos and fewer gigs."
+      ]
+    },
+    {
+      "id": "post-fantasy-final",
+      "title": "Fantasy/Transformation Growth - Final Video",
+      "date": "2024-09-04",
+      "role": "final-video",
+      "url": "https://www.patreon.com/hulumscave/posts/fantasy-growth-111378864",
+      "evidence": "public-post-text",
+      "extracts": [
+        "Creator says the video is finished.",
+        "Creator wanted to take it further but was returning to a larger project."
+      ]
+    },
+    {
+      "id": "post-growthmaxxx-final",
+      "title": "GrowthMaxxx Final Video!",
+      "date": "2025-05-06",
+      "role": "final-video",
+      "url": "https://www.patreon.com/posts/growthmaxxx-128246237",
+      "evidence": "public-post-text",
+      "extracts": [
+        "Max narrates the final part.",
+        "A patron who contributed audio for Edging Growth offered to help with audio."
+      ]
+    },
+    {
+      "id": "post-growth-serum-x-wip1",
+      "title": "Growth Serum X Video WIP 1",
+      "date": "2025-07-17",
+      "role": "work-in-progress",
+      "url": "https://www.patreon.com/hulumscave/posts/growth-serum-x-1-134297752",
+      "evidence": "public-archive-metadata"
+    },
+    {
+      "id": "post-growth-serum-x-wip2",
+      "title": "Growth Serum X Video WIP 2",
+      "date": "2025-08-02",
+      "role": "work-in-progress",
+      "url": "https://www.patreon.com/posts/growth-serum-x-2-135582371",
+      "evidence": "public-archive-metadata"
+    },
+    {
+      "id": "post-edging-growth-final-2026",
+      "title": "Edging Growth - Final",
+      "date": "2026-08-05",
+      "role": "creator-process-note",
+      "url": "https://www.patreon.com/hulumscave/posts/edging-growth-165862868",
+      "evidence": "public-creator-post-text",
+      "retrieved": "2026-12-16",
+      "extracts": [
+        "Creator explicitly says the new Edging Growth is not a remake, but uses the same concept as the old one.",
+        "Creator describes testing a newly open-source model announced 31 July, capable according to the creator of accepting up to nine image, video and audio references per prompt.",
+        "Creator planned to test the model on the Maddox/Warren guard-and-inmate scene. The exact model name is not stated in the visible text."
       ]
     },
     {
@@ -202,6 +225,50 @@
       ]
     },
     {
+      "id": "post-blackridge-2-final-2026",
+      "title": "89 Blackridge 2 - Final Video",
+      "date": "2026-09-11",
+      "role": "creator-final-release-note",
+      "url": "https://www.patreon.com/hulumscave/posts/89-blackridge-2-169196706",
+      "evidence": "public-creator-post-text",
+      "retrieved": "2026-12-16",
+      "extracts": [
+        "Creator says the final section adds Officer Maddox's climax and foreshadowing with Bane, the character from the cell in the first video.",
+        "Creator then returns to Growing with Coach."
+      ]
+    },
+    {
+      "id": "post-growing-with-coach-final-2026",
+      "title": "87 Growing with Coach - Final Video",
+      "date": "2026-10-08",
+      "role": "creator-final-release-note",
+      "url": "https://www.patreon.com/hulumscave/posts/87-growing-with-171823559",
+      "evidence": "public-creator-post-text",
+      "retrieved": "2026-12-16",
+      "extracts": [
+        "Creator says the scene took more attempts than hoped to achieve the desired result.",
+        "Creator confirms the original video has a Part 2 and intends to make it, but will work on something different first."
+      ]
+    },
+    {
+      "id": "post-multiple-video-update",
+      "title": "Multiple Video Update",
+      "date": "2026-10-26",
+      "role": "creator-technical-update",
+      "url": "https://www.patreon.com/hulumscave/posts/multiple-video-173400472",
+      "evidence": "public-post-text",
+      "extracts": [
+        "Creator describes an LTX LoRA used across several videos.",
+        "Creator compares MiniMax with an earlier LTX version of After Glow Growth.",
+        "Creator says reference images were used to improve fluidity.",
+        "Camping Growth is described as a new WIP with a nod to an old forest growth video, not a reboot.",
+        "Post refers to works numbered 84, 85, and 86.",
+        "Sitemap dates the post to 2026-10-26; the post page displays October 26 without a year, so the year is supplied by the sitemap year grouping."
+      ],
+      "retrieved": "2026-12-20",
+      "date_basis": "Patreon creator-controlled sitemap; post page itself displays month/day without year"
+    },
+    {
       "id": "post-camping-final-2026",
       "title": "83 Camping Growth Final",
       "date": "2026-11-19",
@@ -216,84 +283,34 @@
       ]
     },
     {
-      "id": "post-edging-growth-final-2026",
-      "title": "Edging Growth - Final",
-      "date": "2026-08-05",
-      "role": "creator-process-note",
-      "url": "https://www.patreon.com/hulumscave/posts/edging-growth-165862868",
+      "id": "post-retro-locker-room-growth-2026",
+      "title": "82 Retro Locker Room Growth",
+      "date": "2026-12-07",
+      "role": "creator-process-and-release-note",
+      "url": "https://www.patreon.com/hulumscave/posts/82-retro-locker-177571968",
       "evidence": "public-creator-post-text",
-      "retrieved": "2026-12-16",
+      "retrieved": "2026-12-23",
       "extracts": [
-        "Creator explicitly says the new Edging Growth is not a remake, but uses the same concept as the old one.",
-        "Creator describes testing a newly open-source model announced 31 July, capable according to the creator of accepting up to nine image, video and audio references per prompt.",
-        "Creator planned to test the model on the Maddox/Warren guard-and-inmate scene. The exact model name is not stated in the visible text."
-      ]
+        "Creator says the intended short, under-one-minute no-plot growth video expanded because they kept adding clips before deciding to stop.",
+        "Creator reports gaining access to Seedream V5.5 and describes it as an improvement over V5 Pro for image editing.",
+        "Creator says a linked test, identified as 81 Glory Hole Growth Test, remasters the older Glory Hole Growth animation through retexturizing and smoothing the animations.",
+        "Creator says the technique may be applied to older favourites, specifically the original Hairy Grower, and that the next focus is improving Edging Growth."
+      ],
+      "access_limitations": "Post's attached video and linked test remain locked; neither payload was retrieved or inspected. Claims here are creator statements, not direct media observations.",
+      "confidence": "high for visible creator statements; none for visual result or technical implementation"
     },
     {
-      "id": "post-bedroom-growth-technical-study-2023",
-      "title": "Bedroom Growth Technical Study (Archive)",
-      "date": "2023-06-09",
-      "role": "creator-technical-note",
-      "url": "https://www.patreon.com/hulumscave/posts/bedroom-growth-84293264",
-      "evidence": "public-creator-post-text",
+      "id": "post-sitemap-snapshot-2026-12-16",
+      "title": "Hulum's Cave Patreon sitemap — numbered work and archive index",
+      "date": "2026-12-16",
+      "role": "creator-archive-index",
+      "url": "https://www.patreon.com/hulumscave/sitemap",
+      "evidence": "creator-controlled-sitemap",
       "retrieved": "2026-12-16",
       "extracts": [
-        "Creator says this video used a lower-resolution render.",
-        "Creator was testing body movements using pinning/locking body parts and says the technique was used frequently afterwards.",
-        "Creator links a MEGA file, but this research pass did not retrieve or inspect the media payload."
-      ]
-    },
-    {
-      "id": "post-flash-games-archive-2023",
-      "title": "Flash Games (Archive)",
-      "date": "2023-07-06",
-      "role": "creator-historical-note",
-      "url": "https://www.patreon.com/hulumscave/posts/flash-games-85678874",
-      "evidence": "public-post-preview",
-      "retrieved": "2026-12-16",
-      "extracts": [
-        "Visible creator text recalls the first animated growth the creator watched as Flash videos by an animator using the name Sephiroth, and says this motivated learning the craft.",
-        "The post body and any game links are locked; no SWF files or game mechanics were inspected."
-      ]
-    },
-    {
-      "id": "post-ultrasize-archive-2023",
-      "title": "Ultra Size 1 & 2 (Archive); Ultra Size 3, 4 & 5",
-      "date": "2023-06-27/29",
-      "role": "creator-archive-release",
-      "url": "https://www.patreon.com/hulumscave/posts/ultra-size-1-2-85223367",
-      "evidence": "public-creator-post-text",
-      "retrieved": "2026-12-16",
-      "extracts": [
-        "Creator says Ultra Size 1 and 2 are back and worth rebooting into a full animation; links are hidden in locked content.",
-        "A second archive post two days later identifies installments 3, 4 and 5 as the remaining installments for now.",
-        "These archive posts confirm a five-installment work identity and a creator-stated interest in an animated reboot, not that the reboot was completed."
-      ]
-    },
-    {
-      "id": "post-forest-archive-2023",
-      "title": "The Forest (Archive)",
-      "date": "2023-06-24",
-      "role": "creator-archive-release",
-      "url": "https://www.patreon.com/hulumscave/posts/forest-archive-85070066",
-      "evidence": "public-creator-post-text",
-      "retrieved": "2026-12-16",
-      "extracts": [
-        "Creator identifies this as the original forest growth.",
-        "Creator says the same set was reused for the Tarzan growth video; this is direct evidence of environment/set reuse across distinct works."
-      ]
-    },
-    {
-      "id": "post-old-footage-found-2023",
-      "title": "Silver Linings! Old footage found!",
-      "date": "2023-06-09",
-      "role": "creator-archive-recovery-note",
-      "url": "https://www.patreon.com/hulumscave/posts/silver-linings-84337220",
-      "evidence": "public-post-preview",
-      "retrieved": "2026-12-16",
-      "extracts": [
-        "Creator says that while looking for source files for material lost on NewTumbl, footage thought lost to a corrupt hard drive from early in the creator's career was found.",
-        "The preview is truncated; the specific recovered works, file formats, dates and media contents remain unresolved."
+        "Sitemap indexes recent 2026 entries #82–91 and exposes the linked WIP/final/archive post structure.",
+        "The sitemap lists Growing with Coach WIP 1, WIP 2 and final; Blackridge 2 WIP and final; Camping Growth final; Retro Locker Room Growth; Edging Growth final; Daddy Growth WIP and final; Neighborhood Growth final; Growth Serum X final; After Glow Growth final.",
+        "Historical archive entries include Flash Games, Ultra Size 1–5, The Forest, Loft Growth, Laboratory Growth, Old Shorts, and other early works."
       ]
     },
     {

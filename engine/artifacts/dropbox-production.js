@@ -9,11 +9,13 @@
   const EXPORT = document.getElementById("dropboxProductionExport");
   let rootHandle = null;
   let busy = false;
+  let pendingCount = 0;
 
   const say = (message) => { if (STATUS) STATUS.textContent = message; };
   const setCount = async () => {
     const pending = await all("pending");
-    if (COUNT) COUNT.textContent = pending.length + " WAITING";
+    pendingCount = pending.length;
+    if (COUNT) COUNT.textContent = pendingCount + " WAITING";
   };
   const openDB = () => new Promise((resolve, reject) => {
     const request = indexedDB.open(DB_NAME, DB_VERSION);
@@ -140,13 +142,17 @@
         say("CONNECT THE DROPBOX FOLDER TO RESUME");
         return;
       }
-      const queue = await all("pending");
       let completed = 0;
-      for (const record of queue) {
-        const manifest = await writeRecord(record);
-        await put("done", {id:record.id, stored_at:manifest.stored_at, payload_path:manifest.payload_path});
-        await remove("pending", record.id);
-        completed++;
+      // Drain until empty so products enqueued during an active flush are not stranded.
+      while (true) {
+        const queue = await all("pending");
+        if (!queue.length) break;
+        for (const record of queue) {
+          const manifest = await writeRecord(record);
+          await put("done", {id:record.id, stored_at:manifest.stored_at, payload_path:manifest.payload_path});
+          await remove("pending", record.id);
+          completed++;
+        }
       }
       await setCount();
       say(completed ? "STORED " + completed + " PRODUCT(S) IN DROPBOX" : "DROPBOX / UP TO DATE");
@@ -155,6 +161,7 @@
       say("OUTBOX RETAINED / " + (error?.message || "SYNC FAILED"));
     } finally {
       busy = false;
+      await setCount().catch(() => {});
     }
   }
 
@@ -218,7 +225,7 @@
     publish,
     connect,
     sync:flush,
-    get status(){return {connected:!!rootHandle, pending:0};}
+    get status(){return {connected:!!rootHandle, pending:pendingCount};}
   };
 
   if (window.GEEHUB_ARTIFACTS?.emit && !window.GEEHUB_ARTIFACTS.__dropboxWrapped) {

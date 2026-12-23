@@ -228,6 +228,25 @@
         "How were multiple modalities weighted and ordered?",
         "Was the model used in the finished Edging Growth or only planned for the Maddox/Warren scene?"
       ]
+    },
+    {
+      "id": "seedream-v55-remaster-test-2026",
+      "date": "2026-12-07",
+      "subject": "Retro Locker Room Growth (#82) and referenced #81 Glory Hole Growth Test",
+      "evidence_type": "creator-statement",
+      "source": "https://www.patreon.com/hulumscave/posts/82-retro-locker-177571968",
+      "retrieved": "2026-12-23",
+      "claim": "Creator reports using Seedream V5.5 for image editing, describing it as an improvement over V5 Pro. The post also describes #81 Glory Hole Growth Test as a remastering experiment on the older Glory Hole Growth animation, specifically retexturizing and smoothing the animations. The creator expresses an intention to apply the technique to older favourites such as the original Hairy Grower.",
+      "confidence": "high for the statement; no confidence assigned to uninspected visual outcome",
+      "media_inspected": false,
+      "limitations": "The post's attached media and linked #81 test are locked in the public view used for this pass. No frames, audio, files, model settings, source images, interpolation method, or rendering pipeline were inspected. 'Smoothing' is the creator's description and must not be equated with a particular temporal interpolation or rig-deformation algorithm.",
+      "engineering_questions": [
+        "Does retexturing operate on source frames, edited keyframes, or generated reference images?",
+        "Is animation smoothing temporal, spatial, or both, and does it preserve silhouette and identity?",
+        "How are frame-to-frame texture consistency and body-part continuity evaluated?",
+        "Does Seedream V5.5 edit individual frames before a separate video model, or participate in another pipeline?",
+        "Can a matched original/remaster pair be obtained through authorized access to test detail, flicker, deformation, and shot continuity?"
+      ]
     }
   ],
   "material_inspection_fields": [

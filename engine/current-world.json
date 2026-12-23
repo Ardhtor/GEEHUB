@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 884,
-  "updated_at": "2026-12-23T19:21:44.346732+00:00",
+  "event_count": 886,
+  "updated_at": "2026-12-23T20:04:12.852042+00:00",
   "current_location": {
     "id": "male-harem",
     "name": "MALE HAREM",
@@ -24,9 +24,9 @@
       "at": "2026-12-23T19:21:43.824111+00:00"
     },
     "TYLER": {
-      "last_event_id": "world-pulse-000520",
+      "last_event_id": "world-pulse-000527",
       "type": "EVENT",
-      "at": "2026-12-22T15:33:13.138710+00:00"
+      "at": "2026-12-23T20:04:12.699446+00:00"
     },
     "KIRK": {
       "last_event_id": "world-pulse-000521",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00357",
+    "id": "northgate-campus-00358",
     "type": "EVENT",
-    "title": "THE MUSIC SOCIETY REHEARSAL",
-    "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
-    "at": "2026-12-23T19:21:44.346732+00:00",
+    "title": "THE COURTYARD AFTER RAIN",
+    "body": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
+    "at": "2026-12-23T20:04:12.852042+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "world-pulse-000477",
-      "type": "EVENT",
-      "title": "world-pulse-000477",
-      "body": "NICK: A detail returns in FOUNDERS DORMITORY: Someone has returned from the library with a stack of books; another is making supper; two friends are carrying a model upstairs. The residential houses have different habits, but each makes room for its people.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/founders-dormitory/README.md.",
-      "at": "2026-12-15T08:28:05.327446+00:00",
-      "source": "tractus-world-engine"
-    },
-    {
-      "id": "northgate-campus-00308",
-      "type": "EVENT",
-      "title": "THE FILM ARCHIVE CLUB",
-      "body": "The media room screens a short sequence from the university archive. The group pauses on a camera move, rewinds it, and talks about light, scale and continuity. One student makes a note to try the same movement in the campus workshop.",
-      "at": "2026-12-15T08:28:05.430561+00:00",
-      "source": "northgate-campus-engine"
-    },
     {
       "id": "world-pulse-000478",
       "type": "EVENT",
@@ -857,15 +841,31 @@
       "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
       "at": "2026-12-23T19:21:44.346732+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000527",
+      "type": "EVENT",
+      "title": "world-pulse-000527",
+      "body": "NICK: A detail returns in BODYLOUNGER: The date on an older record comes into focus. A related page opens in the archive without replacing the first; both views remain available as evidence.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was index.html.",
+      "at": "2026-12-23T20:04:12.699446+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00358",
+      "type": "EVENT",
+      "title": "THE COURTYARD AFTER RAIN",
+      "body": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
+      "at": "2026-12-23T20:04:12.852042+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
     "cycle": 132,
-    "pulse": 526,
-    "phase": "INHALE",
-    "world_phase": "ATMOSPHERE",
+    "pulse": 527,
+    "phase": "HOLD",
+    "world_phase": "MEMORY",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "take in the current place and its conditions"
+    "meaning": "retain a detail without forcing change"
   }
 }

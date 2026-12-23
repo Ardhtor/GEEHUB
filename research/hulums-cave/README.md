@@ -54,3 +54,8 @@ A current public Patreon profile snapshot is recorded, but crawl counters confli
 The creator-controlled Patreon sitemap is now a first-class index source for publication dates, numbered works, WIP/final relationships, and historical archive posts. The visible 2026 sequence includes #91–#82; preserve sequence numbers separately from publication dates and do not infer ordering from the number alone. See HISTORICAL_VIDEO_CORPUS.md and post-index.json.
 
 New creator statements establish pinning/locking body parts as a reusable motion technique (Bedroom Growth Technical Study, 2023), Forest set reuse for Tarzan growth, an Ultra Size 1–5 archive and stated full-animation reboot aspiration, and a same-concept-but-not-remake distinction for Edging Growth. Production notes now capture the remote-desktop interruption and cloud-GPU pivot during Blackridge/Growing with Coach production. No actual video or source media was inspected in this pass.
+
+
+## 2026-12-23 research update
+
+The creator-controlled Patreon sitemap and individual #82 Retro Locker Room Growth post were rechecked. Added the 2026-12-07 publication record and creator-stated Seedream V5.5 image-editing / #81 Glory Hole Growth Test remaster lead to post-index.json, works.json, and TECHNICAL_EVIDENCE.json. The creator describes retexturizing and smoothing an older animation and expresses interest in applying the technique to original Hairy Grower; this remains statement-level evidence only. The #82 media and #81 test were locked, so no video/frame/audio inspection or media recovery is claimed. See the 2026-12-23 section in HISTORICAL_VIDEO_CORPUS.md.

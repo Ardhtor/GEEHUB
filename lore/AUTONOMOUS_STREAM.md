@@ -4133,3 +4133,11 @@ SETH: A line becomes visible between BODYLOUNGER and MALE HAREM. The archive nam
 NICK: A visual record stops being a record and becomes a place you can enter. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Rule: arrival activates aftermath
+
+### Pulse 529 — ATMOSPHERE / MALE HAREM / 2026-12-23T23:49:31.242654+00:00
+
+SETH: Late light crosses high windows and the worn edges of gym benches. A shirt rests over a chair, and familiar footsteps turn a man's attention toward the doorway.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Rule: approach extends geography

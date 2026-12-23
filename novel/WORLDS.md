@@ -1615,3 +1615,11 @@ SETH: A line becomes visible between BODYLOUNGER and MALE HAREM. The archive nam
 NICK: A visual record stops being a record and becomes a place you can enter. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Source retained: index.html. Pressure 1.00; memory 1.00.
+
+## MALE HAREM / pulse 529 / ATMOSPHERE
+
+SETH: Late light crosses high windows and the worn edges of gym benches. A shirt rests over a chair, and familiar footsteps turn a man's attention toward the doorway.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Source retained: archive/male-harem/README.md. Pressure 1.00; memory 1.00.

@@ -5,14 +5,14 @@
   "event_count": 882,
   "updated_at": "2026-12-23T12:43:58.276164+00:00",
   "current_location": {
-    "id": "colossal-escalation",
-    "name": "COLOSSAL ESCALATION",
-    "event_id": null,
-    "at": "2026-11-30T13:13:49.900Z",
-    "source": "hub/world-state.json",
+    "id": "male-harem",
+    "name": "MALE HAREM",
+    "event_id": "world-pulse-000525",
+    "at": "2026-12-23T12:43:58.048439+00:00",
+    "source": "tractus-world-engine",
     "subject": {
-      "agent": "chase",
-      "scale": 18.82,
+      "agent": "luke",
+      "scale": 22.69,
       "physiqueState": "hyper baseline / identity continuous"
     }
   },

@@ -1,6 +1,25 @@
 {
-  "cycle": 355,
+  "cycle": 356,
   "events": [
+    {
+      "id": "northgate-campus-00356",
+      "cycle": 356,
+      "world_pulse": 525,
+      "at": "2026-12-23T12:43:58.276164+00:00",
+      "region": "athletic-commons",
+      "title": "THE BODY CULTURE CONVERSATION",
+      "kind": "body-culture",
+      "participants": [
+        "Dan Roman",
+        "Noah Bell",
+        "Adrian Varga"
+      ],
+      "description": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-23T12:43:58.276164+00:00",
+      "inscription": "same-event",
+      "inscription_source": "northgate-campus-engine"
+    },
     {
       "id": "northgate-campus-00355",
       "cycle": 355,
@@ -4578,50 +4597,31 @@
       "occurred_at": "2026-11-16T16:09:07.086452+00:00",
       "inscription": "same-event",
       "inscription_source": "northgate-campus-engine"
-    },
-    {
-      "id": "northgate-campus-00116",
-      "cycle": 116,
-      "world_pulse": 285,
-      "at": "2026-11-16T16:08:27.208076+00:00",
-      "region": "northgate-university",
-      "title": "THE NORTHGATE MATCH",
-      "kind": "sport",
-      "participants": [
-        "Noah Bell",
-        "Adrian Varga",
-        "Dan Roman"
-      ],
-      "description": "Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.",
-      "status": "OCCURRED_AND_INSCRIBED",
-      "occurred_at": "2026-11-16T16:08:27.208076+00:00",
-      "inscription": "same-event",
-      "inscription_source": "northgate-campus-engine"
     }
   ],
   "attendance": {
-    "Dan Roman": 273,
+    "Dan Roman": 274,
     "Marek Ionescu": 192,
     "Elliot Ward": 219,
-    "Noah Bell": 219,
-    "Adrian Varga": 217
+    "Noah Bell": 220,
+    "Adrian Varga": 218
   },
   "last_event": {
-    "id": "northgate-campus-00355",
-    "cycle": 355,
-    "world_pulse": 524,
-    "at": "2026-12-23T05:41:42.426780+00:00",
-    "region": "northgate-library",
-    "title": "THE LATE READING ROOM",
-    "kind": "research",
+    "id": "northgate-campus-00356",
+    "cycle": 356,
+    "world_pulse": 525,
+    "at": "2026-12-23T12:43:58.276164+00:00",
+    "region": "athletic-commons",
+    "title": "THE BODY CULTURE CONVERSATION",
+    "kind": "body-culture",
     "participants": [
-      "Marek Ionescu",
-      "Elliot Ward",
-      "Noah Bell"
+      "Dan Roman",
+      "Noah Bell",
+      "Adrian Varga"
     ],
-    "description": "The oak reading hall settles into its evening rhythm. A student edits a short film in the lower media suite while two others compare notes at a green-shaded lamp. Someone finds a reference that had eluded the group all week and quietly sends the page number around.",
+    "description": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
     "status": "OCCURRED_AND_INSCRIBED",
-    "occurred_at": "2026-12-23T05:41:42.426780+00:00",
+    "occurred_at": "2026-12-23T12:43:58.276164+00:00",
     "inscription": "same-event",
     "inscription_source": "northgate-campus-engine"
   },

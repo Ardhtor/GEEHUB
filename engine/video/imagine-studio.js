@@ -97,11 +97,20 @@ async function showResult(data){
  $("resultActions").hidden=false;$("jobTime").textContent=((Date.now()-startAt)/1000).toFixed(0)+" SEC";status("READY · 420P MP4 / 6 SECONDS");
  const item={id:data.jobId,title:activePreset?.title||rawPrompt.slice(0,68)||"Image animation",filename:outputName,videoUrl:finalUrl,createdAt:new Date().toISOString(),blob:finalBlob};
  history.unshift(item);renderHistory();
- if(window.GEEHUB_PRODUCTION?.publish){window.GEEHUB_PRODUCTION.publish({id:data.jobId,title:item.title,kind:"video",blob:finalBlob,filename:item.filename,source:"GEEHUB Imagine Engine",lineage:{mode,aspectRatio:$("aspect").value,model:"grok-imagine-video-1.5-lite",...(activePreset?.lineage||{})},simulation_state:{duration:6,output:"420p",providerRender:"480p",generateAudio:$("audio").checked,prompt:rawPrompt,interpretedPrompt,naiveMode,project:activePreset?.id||null},canon:"experiment"}).catch(()=>{});}
+ if(window.GEEHUB_PRODUCTION?.publish){
+  try{
+   await window.GEEHUB_PRODUCTION.publish({id:data.jobId,title:item.title,kind:"video",blob:finalBlob,filename:item.filename,source:"GEEHUB Imagine Engine",lineage:{mode,aspectRatio:$("aspect").value,model:"grok-imagine-video-1.5-lite",...(activePreset?.lineage||{})},simulation_state:{duration:6,output:"420p",providerRender:"480p",generateAudio:$("audio").checked,prompt:rawPrompt,interpretedPrompt,naiveMode,project:activePreset?.id||null},canon:"experiment"});
+   status("RENDERED · PRODUCT QUEUED IN GEEHUB OUTBOX");
+  }catch(error){
+   status("RENDERED · OUTBOX SAVE FAILED / "+(error?.message||"UNKNOWN ERROR"));
+  }
+ }else{
+  status("RENDERED · PRODUCTION OUTBOX UNAVAILABLE");
+ }
 }
 function renderHistory(){$("historyCount").textContent=history.length+" CLIP"+(history.length===1?"":"S");$("historyList").innerHTML="";history.forEach(item=>{const card=document.createElement("button");card.className="history-card";card.type="button";const v=document.createElement("video");v.src=item.videoUrl;v.muted=true;v.preload="metadata";const b=document.createElement("b");b.textContent=item.title||"Untitled";const sm=document.createElement("small");sm.textContent="420P · 00:06";card.append(v,b,sm);card.addEventListener("click",()=>{ $("resultVideo").src=item.videoUrl;$("resultVideo").hidden=false;$("stagePlaceholder").hidden=true;finalBlob=item.blob;finalUrl=item.videoUrl;$("resultActions").hidden=false;$("downloadVideo").href=URL.createObjectURL(item.blob);$("downloadVideo").download=item.filename;});$("historyList").append(card);});}
 $("generate").addEventListener("click",generate);
 $("newShot").addEventListener("click",()=>{activePreset=null;$("projectPanel").hidden=true;$("prompt").focus();$("resultActions").hidden=true;status("READY FOR ANOTHER SHOT");});
-$("saveProduct").addEventListener("click",async()=>{if(!finalBlob)return;try{await window.GEEHUB_PRODUCTION?.publish({id:activeJob||("imagine-save-"+Date.now()),title:activePreset?.title||rawPrompt.slice(0,68)||"Imagine video",kind:"video",blob:finalBlob,filename:activePreset?.id==="teal-titan-golds-on-5th"?"teal-titan-golds-on-5th-420p.mp4":"geehub-imagine-420p.mp4",source:"GEEHUB Imagine Engine",canon:"experiment",simulation_state:{duration:6,output:"420p",prompt:rawPrompt,naiveMode,project:activePreset?.id||null},lineage:activePreset?.lineage||null});status("PRODUCT ADDED TO GEEHUB OUTBOX");}catch(e){status("SAVE QUEUED LOCALLY · "+e.message);}});
+$("saveProduct").addEventListener("click",async()=>{if(!finalBlob)return;if(!window.GEEHUB_PRODUCTION?.publish){status("SAVE FAILED · PRODUCTION OUTBOX UNAVAILABLE");return;}try{await window.GEEHUB_PRODUCTION.publish({id:activeJob||("imagine-save-"+Date.now()),title:activePreset?.title||rawPrompt.slice(0,68)||"Imagine video",kind:"video",blob:finalBlob,filename:activePreset?.id==="teal-titan-golds-on-5th"?"teal-titan-golds-on-5th-420p.mp4":"geehub-imagine-420p.mp4",source:"GEEHUB Imagine Engine",canon:"experiment",simulation_state:{duration:6,output:"420p",prompt:rawPrompt,naiveMode,project:activePreset?.id||null},lineage:activePreset?.lineage||null});status("PRODUCT QUEUED IN GEEHUB OUTBOX");}catch(e){status("SAVE FAILED · "+(e?.message||"UNKNOWN ERROR"));}});
 checkWorker();
 })();

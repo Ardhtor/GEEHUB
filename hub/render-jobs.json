@@ -2,6 +2,48 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-sound-00315",
+      "type": "SOUND",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00315.json",
+      "route": {
+        "from": "male-harem",
+        "to": "bodylounger",
+        "relation": "THE ARCHIVE OPENS A ROOM"
+      },
+      "target": "sound",
+      "output": "inherited world sound state",
+      "created": "2026-12-23T05:31:02.878Z"
+    },
+    {
+      "id": "scheduled-video-00315",
+      "type": "VIDEO",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00315.json",
+      "route": {
+        "from": "male-harem",
+        "to": "bodylounger",
+        "relation": "THE ARCHIVE OPENS A ROOM"
+      },
+      "target": "video",
+      "output": "inherited world video state",
+      "created": "2026-12-23T05:31:02.878Z"
+    },
+    {
+      "id": "scheduled-space-00315",
+      "type": "SPACE",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00315.json",
+      "route": {
+        "from": "male-harem",
+        "to": "bodylounger",
+        "relation": "THE ARCHIVE OPENS A ROOM"
+      },
+      "target": "spatial-perception",
+      "output": "inherited world space state",
+      "created": "2026-12-23T05:31:02.878Z"
+    },
+    {
       "id": "scheduled-sound-00314",
       "type": "SOUND",
       "status": "QUEUED",
@@ -4158,48 +4200,6 @@
       "target": "spatial-perception",
       "output": "inherited world space state",
       "created": "2026-11-18T00:47:59.882Z"
-    },
-    {
-      "id": "scheduled-sound-00215",
-      "type": "SOUND",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00215.json",
-      "route": {
-        "from": "bluewater-quay",
-        "to": "lantern-market",
-        "relation": "THE WATER OPENS THE VIEW"
-      },
-      "target": "sound",
-      "output": "inherited world sound state",
-      "created": "2026-11-17T17:48:11.489Z"
-    },
-    {
-      "id": "scheduled-video-00215",
-      "type": "VIDEO",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00215.json",
-      "route": {
-        "from": "bluewater-quay",
-        "to": "lantern-market",
-        "relation": "THE WATER OPENS THE VIEW"
-      },
-      "target": "video",
-      "output": "inherited world video state",
-      "created": "2026-11-17T17:48:11.489Z"
-    },
-    {
-      "id": "scheduled-space-00215",
-      "type": "SPACE",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00215.json",
-      "route": {
-        "from": "bluewater-quay",
-        "to": "lantern-market",
-        "relation": "THE WATER OPENS THE VIEW"
-      },
-      "target": "spatial-perception",
-      "output": "inherited world space state",
-      "created": "2026-11-17T17:48:11.489Z"
     }
   ]
 }

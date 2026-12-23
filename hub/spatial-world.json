@@ -17,145 +17,241 @@
       "id": "bodylounger",
       "x": 18,
       "y": 24,
-      "radius": 4
+      "radius": 4,
+      "hex": {
+        "q": 0,
+        "r": 3
+      }
     },
     {
       "id": "beefythiq",
       "x": 47,
       "y": 17,
-      "radius": 5
+      "radius": 5,
+      "hex": {
+        "q": 4,
+        "r": 2
+      }
     },
     {
       "id": "male-harem",
       "x": 76,
       "y": 25,
-      "radius": 5
+      "radius": 5,
+      "hex": {
+        "q": 6,
+        "r": 3
+      }
     },
     {
       "id": "growth",
       "x": 28,
       "y": 56,
-      "radius": 4
+      "radius": 4,
+      "hex": {
+        "q": 0,
+        "r": 6
+      }
     },
     {
       "id": "complex",
       "x": 55,
       "y": 51,
-      "radius": 6
+      "radius": 6,
+      "hex": {
+        "q": 2,
+        "r": 6
+      }
     },
     {
       "id": "facility",
       "x": 80,
       "y": 57,
-      "radius": 4
+      "radius": 4,
+      "hex": {
+        "q": 5,
+        "r": 6
+      }
     },
     {
       "id": "veyrthalis",
       "x": 22,
       "y": 82,
-      "radius": 5
+      "radius": 5,
+      "hex": {
+        "q": -2,
+        "r": 9
+      }
     },
     {
       "id": "muscle-myth",
       "x": 52,
       "y": 84,
-      "radius": 5
+      "radius": 5,
+      "hex": {
+        "q": 1,
+        "r": 9
+      }
     },
     {
       "id": "discovery",
       "x": 78,
       "y": 83,
-      "radius": 4
+      "radius": 4,
+      "hex": {
+        "q": 3,
+        "r": 9
+      }
     },
     {
       "id": "embodied-scale",
       "x": 64,
       "y": 38,
-      "radius": 5
+      "radius": 5,
+      "hex": {
+        "q": 4,
+        "r": 4
+      }
     },
     {
       "id": "colossal-escalation",
       "x": 48,
       "y": 37,
-      "radius": 6
+      "radius": 6,
+      "hex": {
+        "q": 3,
+        "r": 4
+      }
     },
     {
       "id": "kingdom-land",
       "x": 88,
       "y": 43,
-      "radius": 7
+      "radius": 7,
+      "hex": {
+        "q": 6,
+        "r": 5
+      }
     },
     {
       "id": "deep-lore",
       "x": 35,
       "y": 69,
-      "radius": 6
+      "radius": 6,
+      "hex": {
+        "q": -1,
+        "r": 8
+      }
     },
     {
       "id": "luke-bwomph",
       "x": 36,
       "y": 38,
-      "radius": 5
+      "radius": 5,
+      "hex": {
+        "q": 1,
+        "r": 4
+      }
     },
     {
       "id": "tribal-territories",
       "x": 14,
       "y": 34,
-      "radius": 6
+      "radius": 6,
+      "hex": {
+        "q": -1,
+        "r": 4
+      }
     },
     {
       "id": "cedar-house",
       "x": 11,
       "y": 47,
-      "radius": 4
+      "radius": 4,
+      "hex": {
+        "q": -1,
+        "r": 5
+      }
     },
     {
       "id": "lantern-market",
       "x": 88,
       "y": 18,
-      "radius": 4
+      "radius": 4,
+      "hex": {
+        "q": 7,
+        "r": 2
+      }
     },
     {
       "id": "cat-gardens",
       "x": 10,
       "y": 68,
-      "radius": 4
+      "radius": 4,
+      "hex": {
+        "q": -3,
+        "r": 8
+      }
     },
     {
       "id": "bluewater-quay",
       "x": 91,
       "y": 72,
-      "radius": 5
+      "radius": 5,
+      "hex": {
+        "q": 5,
+        "r": 8
+      }
     },
     {
       "id": "common-table",
       "x": 50,
       "y": 8,
-      "radius": 4
+      "radius": 4,
+      "hex": {
+        "q": 4,
+        "r": 1
+      }
     },
     {
       "id": "northgate-university",
       "x": 49,
       "y": 92,
-      "radius": 5
+      "radius": 5,
+      "hex": {
+        "q": 0,
+        "r": 10
+      }
     },
     {
       "id": "founders-dormitory",
       "x": 34,
       "y": 91,
-      "radius": 4
+      "radius": 4,
+      "hex": {
+        "q": -2,
+        "r": 10
+      }
     },
     {
       "id": "athletic-commons",
       "x": 65,
       "y": 94,
-      "radius": 4
+      "radius": 4,
+      "hex": {
+        "q": 1,
+        "r": 10
+      }
     },
     {
       "id": "northgate-library",
       "x": 48,
       "y": 76,
-      "radius": 4
+      "radius": 4,
+      "hex": {
+        "q": 0,
+        "r": 9
+      }
     }
   ],
   "routes": [
@@ -708,5 +804,50 @@
       "text": "Students drift from the library to the Common Table for supper, carrying conversations from the reading rooms into the evening.",
       "source": "../world.json#pleasureBits"
     }
-  ]
+  ],
+  "hexGrid": {
+    "layout": "pointy-top",
+    "coordinateSystem": "axial",
+    "axes": {
+      "q": "east-northeast",
+      "r": "south"
+    },
+    "cellSize": 6,
+    "units": "normalized planning-coordinate units",
+    "origin": "the existing normalized planning-plane origin",
+    "projection": {
+      "x": "sqrt(3) * cellSize * (q + r/2)",
+      "y": "1.5 * cellSize * r",
+      "assignment": "Each authored region anchor is assigned to its nearest axial cell using cube-coordinate rounding. Existing x/y anchors remain authoritative for legacy renderers."
+    },
+    "directions": [
+      {
+        "q": 1,
+        "r": 0
+      },
+      {
+        "q": 1,
+        "r": -1
+      },
+      {
+        "q": 0,
+        "r": -1
+      },
+      {
+        "q": -1,
+        "r": 0
+      },
+      {
+        "q": -1,
+        "r": 1
+      },
+      {
+        "q": 0,
+        "r": 1
+      }
+    ],
+    "occupancy": "one region per cell; all current region assignments are unique",
+    "adjacencyRule": "Hex-cell adjacency is geometric. Authored routes remain semantic connections and may cross more than one cell; do not silently replace route meaning with geometric adjacency.",
+    "compatibility": "The existing normalized x/y plane and route graph remain unchanged. Hex coordinates add a stable discrete spatial layer."
+  }
 }

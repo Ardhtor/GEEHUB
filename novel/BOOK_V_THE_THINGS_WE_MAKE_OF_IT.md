@@ -2364,6 +2364,79 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;Ellis left dinner thinking less about Beast's admiration than about the question Beast had asked in return: what did Ellis do when he was not flirting, what was he proud of, and what invitations would he refuse? Ellis answered. The attraction became more interesting because neither man had been assigned a role. Later Beast asked whether dinner had been a date. Ellis replied that it had been an excellent dinner and could become another one. Beast sent back a satisfied laugh.
 
+
+
+&emsp;&emsp;The first demonstration afternoon was smaller than the notice had promised. Luke had expected more men to come, but a delivery arrived late and several people chose to finish their own work rather than leave it. Rowan suggested postponing. Beast, already dressed for the occasion, looked at the empty chairs and shook his head.
+
+&emsp;&emsp;“We said there would be a floor and some music,” he said. “We didn't promise a crowd.”
+
+&emsp;&emsp;Tyler checked the speaker connection. “I can play to six.”
+
+&emsp;&emsp;“You can play to one,” God Daddy said. “Whether the one enjoys it is the more important question.”
+
+&emsp;&emsp;Santa arrived with a tray of sandwiches and set it on the side table. “Then let us begin with lunch. People may join when they are ready.”
+
+&emsp;&emsp;The first man through the door was not one of the expected demonstrators. He had come to return a borrowed tool and stopped when he heard the music. Luke asked whether he wanted to stay. The man said he had ten minutes, no interest in demonstrating anything, and a preference for sitting near the open window. Rowan moved a chair there. No one asked him to explain the preference.
+
+&emsp;&emsp;Luke began with a simple sequence of movements he had been practising: a turn, a controlled step, a pause, then a short display of balance. He did not announce a personal record or invite comparison. Tyler watched the floor rather than the camera, and when Luke's heel came close to the edge of the marked area, he asked whether the tape should move. Luke tried the movement again and agreed that another foot of space would make the turn more comfortable. They shifted the line. It was a small correction, but the second attempt looked easier.
+
+&emsp;&emsp;Beast chose to demonstrate after him. He walked the length of the floor, turned, and let his shoulders settle as he faced the room. He could feel the attention, and liked it. He also noticed that the man by the window had stopped looking at him and was watching the light move over the garden. Beast did not take it as an insult. The man had come for ten minutes and was spending them as he pleased.
+
+&emsp;&emsp;“Would you like the music louder?” Tyler asked.
+
+&emsp;&emsp;“No,” the man said. “I like being able to hear the birds.”
+
+&emsp;&emsp;Tyler lowered it another notch. God Daddy opened His mouth, apparently prepared to object, but Santa touched His arm. He looked at the window, listened, and let the music remain where it was.
+
+&emsp;&emsp;The next arrival was a young man from the workshop who wanted to show a small carved piece he had finished. He was nervous about displaying it beside the drawings. Ellis asked whether he wanted it on the table or preferred to hold it while he spoke. He chose the table, then changed his mind when he saw how close the edge was to the passing route. Kirk found a shallow wooden tray and placed it farther back. The carver set the piece down himself. People came to look, but no one handled it until he invited them.
+
+&emsp;&emsp;“I thought this was a body demonstration,” the carver said to Luke.
+
+&emsp;&emsp;“It can be,” Luke replied. “It doesn't have to be.”
+
+&emsp;&emsp;“Good. I don't have anything to demonstrate.”
+
+&emsp;&emsp;“You brought something you made.”
+
+&emsp;&emsp;The man looked at the carving again, as though he had not considered that sufficient. Then he smiled. “I suppose I did.”
+
+&emsp;&emsp;By the time the sandwiches were gone, the room had found a rhythm. One man moved; another played a few bars on the keyboard; Ellis showed two drawings and described the decisions behind them; Beast answered a question about his balance without turning the answer into a lesson for everyone. A third man sat quietly and left when he was ready. There was no applause after every contribution. Sometimes the room listened. Sometimes it talked. The absence of ceremony made it easier for people to choose their own level of involvement.
+
+&emsp;&emsp;Rowan made notes from the doorway. The music did not need a dedicated operator once the controls were reachable from the quiet side. The display table needed a lower edge barrier so small objects could not be nudged onto the floor. The marked movement area worked for Luke but would need to remain adjustable. Most importantly, the event notice had described demonstrations as the centre of the afternoon, and the afternoon had become something broader without anyone formally changing the programme.
+
+&emsp;&emsp;“We'll revise the notice before the next one,” he told Ellis. “Make the options clear. Demonstration, artwork, music, or simply coming in.”
+
+&emsp;&emsp;“And leaving,” Ellis said.
+
+&emsp;&emsp;Rowan added it. “And leaving.”
+
+&emsp;&emsp;Beast heard them and came over, still warm from moving. “Don't make leaving sound like a special facility. A man can just go.”
+
+&emsp;&emsp;“You're right,” Rowan said. He crossed out the phrase and wrote: *Come for as long as you like.*
+
+&emsp;&emsp;The man who had sat by the window returned his borrowed-tool receipt to the workshop clerk and paused beside Beast. “I stayed longer than ten minutes,” he said.
+
+&emsp;&emsp;“You did.”
+
+&emsp;&emsp;“The music was better quieter.”
+
+&emsp;&emsp;“I'll tell Tyler.”
+
+&emsp;&emsp;“Don't tell him I said it. He'll think I've become an expert.”
+
+&emsp;&emsp;Beast laughed. The man left, and the room did not need to interpret his departure. Rowan kept the practical feedback and left the man's name off the event notes. The next session would have a wider invitation, a revised layout, and fewer assumptions about what counted as participation.
+
+&emsp;&emsp;When they put the chairs away, Luke asked Beast whether the afternoon had felt like the event they had planned.
+
+&emsp;&emsp;“Not exactly.”
+
+&emsp;&emsp;“Was that disappointing?”
+
+&emsp;&emsp;“No. We planned a place where people could enjoy themselves. They did. We were too specific about what that would look like.”
+
+&emsp;&emsp;Luke folded the last chair. “So the principle survived contact with the afternoon.”
+
+&emsp;&emsp;“It got a little more room,” Beast said.
 ## Chapter XIII — The Corps
 
 &emsp;&emsp;The first thing Rowan noticed was that the floor plan had become useless.

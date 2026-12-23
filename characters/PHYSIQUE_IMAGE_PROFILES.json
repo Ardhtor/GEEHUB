@@ -550,6 +550,216 @@
       "unresolved": [
         "all facial, hair, frame, physique, clothing and movement details"
       ]
+    },
+    {
+      "characterId": "character-dorian-vale",
+      "name": "Dorian Vale",
+      "record": "characters/records/DORIAN_VALE.md",
+      "status": "growth-and-environment-grounded",
+      "sourceBasis": "Chapter LXXIX and character record establish giant scale, active growth, clothing and fixed environmental datums.",
+      "identityAnchors": [
+        "adult man",
+        "dark-blue travelling shirt",
+        "reinforced trousers",
+        "large boots",
+        "calm, direct bearing"
+      ],
+      "anatomy": [
+        "already taller than the western bell tower at first appearance",
+        "height, shoulder breadth, chest depth, arm mass and overall scale increase through the chapter",
+        "preserve proportional continuity in limb length, hands, clothing, stride and balance"
+      ],
+      "transferPolicy": "Use bell tower, road markings, bridge parapet and fixed survey points to establish scale. Do not invent exact height or measurements; never confuse camera distance with growth.",
+      "unresolved": [
+        "exact height and age",
+        "measured body ratios",
+        "face and hair detail beyond established references",
+        "stage-by-stage measurements"
+      ]
+    },
+    {
+      "characterId": "character-daniel-goebel",
+      "name": "Daniel Goebel",
+      "record": "characters/records/DANIEL_GOEBEL.md",
+      "status": "functional-growth-grounded",
+      "sourceBasis": "Chapter LXXVIII and record establish a footwear growth event, previous size-50 shoes, and fit as a continuity marker.",
+      "identityAnchors": [
+        "adult man",
+        "practical, attentive to fit and durable equipment"
+      ],
+      "anatomy": [
+        "physical development is registered through changes in fit, movement and equipment",
+        "previous size-50 trainers are a retained reference artifact"
+      ],
+      "transferPolicy": "Do not invent height, weight, foot length or current shoe size. Show growth through properly grounded footwear and movement changes, not arbitrary bodybuilder proportions.",
+      "unresolved": [
+        "face and hair",
+        "height and frame",
+        "muscle distribution",
+        "current foot measurements",
+        "full-body visual reference"
+      ]
+    },
+    {
+      "characterId": "character-tyler-boeskin",
+      "name": "Tyler Boeskin",
+      "record": "characters/records/TYLER_BOESKIN.md",
+      "status": "record-grounded-visual",
+      "sourceBasis": "Character record establishes broad athletic build, dark chest hair, clothing and social presentation.",
+      "identityAnchors": [
+        "adult man",
+        "broad athletic substantial build",
+        "dark chest hair visible at open collar and across upper pectorals",
+        "relaxed confident manner",
+        "open overshirts and fitted casual shirts"
+      ],
+      "anatomy": [
+        "broad athletic chest",
+        "substantial muscular build",
+        "preserve natural chest-hair density and pattern as established"
+      ],
+      "surfaceAnchors": [
+        "natural dark chest hair, not a uniform painted patch",
+        "lifelike skin and body-hair texture"
+      ],
+      "transferPolicy": "Keep his relaxed everyday presentation. Do not turn him into a caricature or infer exact measurements. His chest hair and clothing cues distinguish him; do not copy Reed's chest-hair pattern.",
+      "unresolved": [
+        "face and hair geometry",
+        "height",
+        "specific shoulder, arm, back and leg ratios",
+        "measurements",
+        "front-side-rear turnaround"
+      ]
+    },
+    {
+      "characterId": "character-ryan-hanssberger",
+      "name": "Ryan Hanssberger",
+      "record": "characters/records/RYAN_HANSSBERGER.md",
+      "status": "broad-description-only",
+      "sourceBasis": "Character record establishes tall, big, muscular adult man and Kirk's friend; no visual anchor or measurements.",
+      "identityAnchors": [
+        "adult man",
+        "tall",
+        "big",
+        "muscular",
+        "friend-like, straightforward presence"
+      ],
+      "anatomy": [
+        "tall, big muscular build"
+      ],
+      "transferPolicy": "Keep Ryan visually distinct from Chad, Dusty, Micah and Robert. Do not invent detailed anatomy or use one man's silhouette for all of Kirk's circle.",
+      "unresolved": [
+        "face and hair",
+        "height and skeletal frame",
+        "chest, shoulder and arm ratios",
+        "back and waist",
+        "lower-body distribution",
+        "measurements"
+      ]
+    },
+    {
+      "characterId": "character-micah",
+      "name": "Micah",
+      "record": "characters/records/MICAH.md",
+      "status": "record-grounded-physique",
+      "sourceBasis": "Book V character record explicitly describes stature and muscular distribution.",
+      "identityAnchors": [
+        "adult man",
+        "tall",
+        "quiet, attentive, composed manner",
+        "practical competence"
+      ],
+      "anatomy": [
+        "tall, big, heavily built",
+        "broad through shoulders and chest",
+        "substantial through the legs"
+      ],
+      "transferPolicy": "Preserve Micah's composed bearing and broad upper and lower body. Do not invent exact measurements or make his physique a spectacle; his visual presence should remain consistent with his chosen-service autonomy and ordinary life.",
+      "unresolved": [
+        "face and hair",
+        "exact frame and limb proportions",
+        "back and abdominal detail",
+        "measurements",
+        "approved front-side-rear references"
+      ]
+    },
+    {
+      "characterId": "character-god-daddy-book-iii",
+      "name": "God Daddy",
+      "record": "characters/records/GOD_DADDY_BOOK_III.md",
+      "status": "source-grounded-physique",
+      "sourceBasis": "Sections L and LI of The Many Open Ends and character record provide face, physique and clothing.",
+      "identityAnchors": [
+        "adult man",
+        "youthful sharply angled face",
+        "high cheekbones and defined jaw",
+        "short light-brown hair",
+        "alert direct expression",
+        "plain white shirt, dark jeans and work boots"
+      ],
+      "anatomy": [
+        "massively muscular heavyweight bodybuilder proportions",
+        "exceptionally broad shoulders",
+        "heavy deltoids and traps",
+        "deep sharply developed chest",
+        "large arms",
+        "comparatively tight waist",
+        "immense thighs"
+      ],
+      "transferPolicy": "Use the Book III description as primary source. Do not invent exact height, measurements or ceremonial costume. Preserve his ordinary practical clothing and tangible human presence.",
+      "unresolved": [
+        "exact height and measurements",
+        "rear and side contours",
+        "specific muscle insertions",
+        "verified full-body turnaround"
+      ]
+    },
+    {
+      "characterId": "character-travis",
+      "name": "Travis",
+      "record": "characters/records/TRAVIS.md",
+      "status": "physique-open",
+      "sourceBasis": "Character record establishes adult athlete and training relationship but no body details or sport specialization.",
+      "identityAnchors": [
+        "adult male athlete",
+        "son of Mr. Kaufman",
+        "preserve an individual athletic identity"
+      ],
+      "anatomy": [
+        "no detailed physique established"
+      ],
+      "transferPolicy": "Do not assign a sport-specific body or bodybuilding proportions until scenes or references establish them. Preserve agency and distinction from his father's physique.",
+      "unresolved": [
+        "face and hair",
+        "sport specialization",
+        "height and frame",
+        "muscle distribution",
+        "measurements",
+        "movement reference"
+      ]
+    },
+    {
+      "characterId": "character-mr-kaufman",
+      "name": "Mr. Kaufman",
+      "record": "characters/records/MR_KAUFMAN.md",
+      "status": "physique-open",
+      "sourceBasis": "Character record establishes attentive coach and father; no visual or anatomical description.",
+      "identityAnchors": [
+        "adult man",
+        "experienced attentive coach",
+        "father of Travis"
+      ],
+      "anatomy": [
+        "no physique established"
+      ],
+      "transferPolicy": "Do not invent age, height, body type or coaching costume. Build a distinct visual identity only when supported by a later source or an explicitly approved design.",
+      "unresolved": [
+        "face and hair",
+        "age appearance",
+        "height and frame",
+        "physique",
+        "clothing and movement reference"
+      ]
     }
   ],
   "productionRule": "A profile is usable only at its stated confidence. Missing detail is a prompt constraint against invention, not an invitation to fill the gap with generic bodybuilding anatomy."

@@ -317,3 +317,12 @@ A broad “growth video” search surfaced several candidates, none of which can
 - `StoreRoom Muscle Growth Cartoon - Pornhubcom (1).mp4`, whose filename does not establish original authorship.
 
 Evidence status: Dropbox search metadata only; no media payload downloaded or inspected. No positive Hulum authorship confirmation. Confidence: high that the searched names/titles produced no direct Dropbox search matches; low/none for attribution of generic candidate files. Do not add these candidates to the Hulum works catalogue as creator works without corroborating creator-controlled source evidence.
+
+
+## 2026-12-23 — Patreon #82 remaster and editing evidence
+
+Reopened the creator-controlled Patreon sitemap and followed the December 7 entry to #82 Retro Locker Room Growth. Indexed its public creator statements in post-index.json, works.json and TECHNICAL_EVIDENCE.json. New evidence: intended short/no-plot scope expanded through additional clips; creator reports Seedream V5.5 image-editing access; creator describes the separately numbered #81 Glory Hole Growth Test as retexturizing and smoothing the older Glory Hole Growth animation; the creator names original Hairy Grower as a possible future application and says Edging Growth is next for improvement. Publication date is 2026-12-07 from sitemap; retrieval date 2026-12-23. Locked media was not accessed, so no frames, sound, duration, or actual remaster output were inspected. No media recovery or visual/technical validation is claimed.
+
+## 2026-12-23 — Public-source retrieval boundary
+
+Patreon sitemap opened successfully and the #82 post text was readable. The post's media and referenced #81 test remained locked. The X profile/media timeline and old Blogspot/MEGA payloads were not recovered or inspected during this pass. Evolution Forum page 7 was not newly expanded in this pass. Next recoverable step is authorized access to the #81/#82 media pair and an original-versus-remaster comparison; separately continue creator-post permalink enumeration and historical Blogspot/Flash payload recovery. Do not infer any media content from locked previews.

@@ -197,6 +197,359 @@
         "lower-body distribution",
         "measurements"
       ]
+    },
+    {
+      "characterId": "character-tyler",
+      "name": "Tyler",
+      "record": "characters/records/TYLER.md",
+      "status": "identity-grounded-physique-open",
+      "sourceBasis": "Character record establishes athletic male character and measurement/evidence role; no anatomical portrait or body measurements.",
+      "identityAnchors": [
+        "adult man",
+        "preserve established face and hair from approved references when supplied",
+        "athletic character presence"
+      ],
+      "anatomy": [
+        "retain athletic physicality without inventing professional-bodybuilder proportions"
+      ],
+      "transferPolicy": "Do not apply Derek Lunsford mass by default. Tyler's silhouette must remain evidence-grounded; wait for approved visual references before specifying muscle distribution.",
+      "unresolved": [
+        "face and hair source anchors",
+        "height and frame",
+        "chest, shoulders, arms, back, waist and legs",
+        "measurements",
+        "front-side-rear continuity"
+      ]
+    },
+    {
+      "characterId": "character-chase",
+      "name": "Chase",
+      "record": "characters/records/CHASE.md",
+      "status": "identity-grounded-physique-open",
+      "sourceBasis": "Character record establishes an adult male observer; no detailed anatomical reference identified.",
+      "identityAnchors": [
+        "adult man",
+        "restrained, watchful presence",
+        "preserve approved face and hair references when available"
+      ],
+      "anatomy": [
+        "do not impose a bodybuilding silhouette without source evidence"
+      ],
+      "transferPolicy": "Build visual identity from Chase's own record and approved references. The Derek benchmark is not a default body template.",
+      "unresolved": [
+        "face and hair",
+        "height and skeletal frame",
+        "muscle distribution",
+        "measurements",
+        "movement and posture reference"
+      ]
+    },
+    {
+      "characterId": "character-gabe",
+      "name": "Gabe",
+      "record": "characters/records/GABE.md",
+      "status": "growth-state-character-physique-open",
+      "sourceBasis": "Character record establishes a staged transformation system but no complete anatomical measurements.",
+      "identityAnchors": [
+        "adult man",
+        "identity must persist through Seed, Desire, Growth, Stress, Mutation, Corruption and New Baseline states"
+      ],
+      "anatomy": [
+        "growth is a controlled sequence of explicit body-state changes",
+        "retain a traceable baseline between stages",
+        "do not equate social attention or camera scale with physical growth"
+      ],
+      "transferPolicy": "Do not fill Gabe's stages with arbitrary bodybuilding adjectives. Define each state against a source image and its parent state; Derek may inform selected proportions only after a baseline is verified.",
+      "unresolved": [
+        "baseline frame and height",
+        "stage-by-stage chest, shoulder, arm, back, waist and leg proportions",
+        "face continuity references",
+        "quantified or comparative growth deltas"
+      ]
+    },
+    {
+      "characterId": "character-luke",
+      "name": "Luke",
+      "record": "characters/records/LUKE.md",
+      "status": "identity-grounded-physique-open",
+      "sourceBasis": "Character record emphasizes embodied presence, spatial perception and practical physicality; no full anatomical specification.",
+      "identityAnchors": [
+        "adult man",
+        "direct, protective, socially attentive presence",
+        "preserve established face and hair from approved references"
+      ],
+      "anatomy": [
+        "body must read as inhabited and physically capable",
+        "show spatial presence through posture, movement and interaction with the room"
+      ],
+      "transferPolicy": "Do not substitute a generic hero-bodybuilder. Wait for a verified visual anchor before transferring Derek Lunsford proportions.",
+      "unresolved": [
+        "face and hair",
+        "height and frame",
+        "muscle distribution",
+        "movement signature",
+        "front-side-rear references"
+      ]
+    },
+    {
+      "characterId": "character-joseph",
+      "name": "Joseph",
+      "record": "characters/records/JOSEPH.md",
+      "status": "identity-grounded-physique-open",
+      "sourceBasis": "Character record establishes adult male identity and temperament; no anatomical measurements or approved turnaround.",
+      "identityAnchors": [
+        "adult man",
+        "reflective, warm, attentive presence",
+        "Joseph is not Joey"
+      ],
+      "anatomy": [
+        "no specific bodybuilding proportions established"
+      ],
+      "transferPolicy": "Keep Joseph distinct from Joey and the Teal Titan lineage. Do not infer physique from the name or from another character.",
+      "unresolved": [
+        "face and hair",
+        "height and frame",
+        "muscle distribution",
+        "movement and posture",
+        "approved visual reference"
+      ]
+    },
+    {
+      "characterId": "character-marcus",
+      "name": "Marcus",
+      "record": "characters/records/MARCUS.md",
+      "status": "broad-visual-description",
+      "sourceBasis": "Character record establishes powerful athletic presence; exact appearance and measurements remain open.",
+      "identityAnchors": [
+        "adult man",
+        "powerful athletic presence",
+        "recognizable subject continuity across views"
+      ],
+      "anatomy": [
+        "powerful athletic build",
+        "do not assign exact height, measurements or growth state",
+        "distinguish Marcus from Joey and other Teal Titan references"
+      ],
+      "transferPolicy": "Keep the production incarnation distinct from the Teal Titan lineage and other characters. Only transfer a selected Derek relationship after an approved Marcus source image establishes a baseline.",
+      "unresolved": [
+        "face and hair",
+        "height and frame",
+        "chest and shoulder contours",
+        "arm and back development",
+        "waist and lower-body distribution",
+        "measurements"
+      ]
+    },
+    {
+      "characterId": "character-luke-mercer",
+      "name": "Luke Mercer",
+      "record": "characters/records/LUKE_MERCER.md",
+      "status": "record-grounded-physique",
+      "sourceBasis": "Character record describes first baseman's substantial athletic build, broad torso, strong legs and forearms; no measurements.",
+      "identityAnchors": [
+        "adult male baseball player",
+        "first baseman",
+        "broad receiving stance",
+        "reliable hands and active footwork",
+        "distinct from central Luke"
+      ],
+      "anatomy": [
+        "substantial athletic build",
+        "broad through the torso",
+        "strong legs",
+        "forearms developed through catching and controlling throws",
+        "coordinated and mobile rather than simply massive"
+      ],
+      "transferPolicy": "Prioritize baseball function and first-base movement. Do not turn Mercer into a stage bodybuilder or central Luke duplicate; no invented measurements.",
+      "unresolved": [
+        "face and hair",
+        "height",
+        "precise chest and shoulder shape",
+        "back and waist",
+        "exact lower-body ratios",
+        "front-side-rear visual reference"
+      ]
+    },
+    {
+      "characterId": "character-dan-roman",
+      "name": "Dan Roman",
+      "record": "characters/records/DAN_ROMAN.md",
+      "status": "physique-open",
+      "sourceBasis": "Character record establishes practical material-design focus but no physical description sufficient for anatomical prompting.",
+      "identityAnchors": [
+        "adult man",
+        "Romanian background is fictional character context, not a visual stereotype",
+        "practical, attentive manner"
+      ],
+      "anatomy": [
+        "no specific physique established"
+      ],
+      "transferPolicy": "Do not infer appearance, accent or anatomy from nationality. Keep physical details neutral until a character-specific visual source exists.",
+      "unresolved": [
+        "face and hair",
+        "height and frame",
+        "physique",
+        "clothing",
+        "movement signature"
+      ]
+    },
+    {
+      "characterId": "character-atlas",
+      "name": "Atlas",
+      "record": "characters/records/ATLAS.md",
+      "status": "broad-description-only",
+      "sourceBasis": "Character record establishes a large man with strong physical presence; all specific appearance details remain open.",
+      "identityAnchors": [
+        "adult man",
+        "large physical presence",
+        "warm, confident, generous manner"
+      ],
+      "anatomy": [
+        "large overall build",
+        "physical presence should coexist naturally with other substantial men"
+      ],
+      "transferPolicy": "Do not invent face, hair, complexion, exact proportions or measurements. Use Derek only as a comparison after an approved Atlas image establishes his frame.",
+      "unresolved": [
+        "face and hair",
+        "height and skeletal frame",
+        "muscle distribution",
+        "clothing",
+        "gait and posture",
+        "measurements"
+      ]
+    },
+    {
+      "characterId": "character-teal-titan",
+      "name": "Teal Titan",
+      "record": "characters/records/TEAL_TITAN.md",
+      "status": "video-lineage-grounded",
+      "sourceBasis": "User-designated source-video sequence and existing frame observations; originals still require checksum-level identity matching.",
+      "identityAnchors": [
+        "stable teal coloration and presence",
+        "recognizable human head, neck and shoulders",
+        "preserve source-specific face and body continuity",
+        "source videos 22, 3333 and 4444 are distinct and not interchangeable"
+      ],
+      "anatomy": [
+        "exceptionally broad shoulder span",
+        "huge rounded pectorals",
+        "massive deltoids and upper arms",
+        "thick compact waist",
+        "deeply segmented abdomen",
+        "large coherent whole-body musculature"
+      ],
+      "transferPolicy": "The designated source video is primary. Preserve relative proportions and source identity; do not invent height, weight or circumference. Derek Lunsford is a secondary comparative benchmark only.",
+      "unresolved": [
+        "verified original-file checksums",
+        "full front-side-rear measurements",
+        "lower-body ratios across source sequence",
+        "precise physical dimensions"
+      ]
+    },
+    {
+      "characterId": "character-joey",
+      "name": "Joey",
+      "record": "characters/records/JOEY.md",
+      "status": "stage-four-scale-grounded",
+      "sourceBasis": "User-established Grand Meridian canon and Stage Four visual lineage.",
+      "identityAnchors": [
+        "adult fictional man",
+        "teal-blue body coloration",
+        "recognizably human head, neck and shoulders",
+        "gray shorts as Stage Four clothing anchor",
+        "distinct from Joseph and Marcus"
+      ],
+      "anatomy": [
+        "thirty-foot height at Stage Four",
+        "monumental but coherent human bodybuilding proportions",
+        "massive shoulders, chest, torso, arms and legs",
+        "limbs, joints, insertions and balance remain structurally believable"
+      ],
+      "transferPolicy": "Thirty feet at Stage Four is canon. Do not add a Stage Five or alter his height to fit a scene. Establish scale through fixed architectural and object references, not camera trickery.",
+      "unresolved": [
+        "precise anatomical ratios",
+        "verified front-side-rear reference set",
+        "stage-specific movement study"
+      ]
+    },
+    {
+      "characterId": "bodybuilder-matt-01",
+      "name": "Matt",
+      "record": "characters/records/MATT_BODYBUILDER.md",
+      "status": "storyboard-grounded-provisional",
+      "sourceBasis": "Generated gym storyboard observations; no neutral turnaround or measurements.",
+      "identityAnchors": [
+        "adult man",
+        "short dark wavy-to-curly hair",
+        "warm medium or olive complexion",
+        "short dark facial hair or close stubble",
+        "left-side identity anchor",
+        "dark training shorts in first scene"
+      ],
+      "anatomy": [
+        "compact overall read",
+        "heavily developed adult bodybuilder",
+        "broad shoulders",
+        "substantial chest and arms",
+        "defined abdomen"
+      ],
+      "transferPolicy": "Keep Matt's compact muscular silhouette distinct from Reed's chest-dominant build and Cal's broad heavyweight frame. Storyboard observations remain provisional.",
+      "unresolved": [
+        "neutral face geometry",
+        "rear silhouette",
+        "leg proportions",
+        "exact muscle insertions",
+        "measurements",
+        "gait"
+      ]
+    },
+    {
+      "characterId": "bodybuilder-cal-01",
+      "name": "Cal",
+      "record": "characters/records/CAL_BODYBUILDER.md",
+      "status": "storyboard-grounded-provisional",
+      "sourceBasis": "Generated gym storyboard observations; no neutral turnaround or measurements.",
+      "identityAnchors": [
+        "adult man",
+        "short dark hair",
+        "full neatly kept dark beard",
+        "light-to-medium complexion",
+        "right-side identity anchor",
+        "open smiling expression",
+        "dark training shorts in first scene"
+      ],
+      "anatomy": [
+        "broad heavyweight bodybuilder frame",
+        "thick shoulders, arms and upper torso"
+      ],
+      "transferPolicy": "Keep Cal distinct from Matt and Reed. Do not borrow their facial structures or assume identical chest, waist or leg proportions.",
+      "unresolved": [
+        "neutral face geometry",
+        "rear silhouette",
+        "leg proportions",
+        "body-hair pattern",
+        "exact muscle insertions",
+        "measurements",
+        "gait"
+      ]
+    },
+    {
+      "characterId": "character-ian-kistner",
+      "name": "Ian Kistner",
+      "record": "characters/records/IAN_KISTNER.md",
+      "status": "appearance-unestablished",
+      "sourceBasis": "Character record explicitly leaves appearance and visual reference open.",
+      "identityAnchors": [
+        "adult fictional man",
+        "independent identity; do not borrow Gabe's or Kirk's appearance"
+      ],
+      "anatomy": [
+        "no physique or visual appearance established"
+      ],
+      "transferPolicy": "No visual body specification can be grounded yet. Do not generate Ian as a generic bodybuilder; obtain an approved source or develop his appearance explicitly as new fiction first.",
+      "unresolved": [
+        "all facial, hair, frame, physique, clothing and movement details"
+      ]
     }
   ],
   "productionRule": "A profile is usable only at its stated confidence. Missing detail is a prompt constraint against invention, not an invitation to fill the gap with generic bodybuilding anatomy."

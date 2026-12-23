@@ -4208,6 +4208,58 @@ Joseph closed the notebook. “And after that?”
 
 
 
+&emsp;&emsp;The next morning, you found the maintenance list pinned beside the workshop door. Rowan had added the fountain's fitting service and the bench slat, then left the gate and the western path beneath them. Beside each item was a space for an observation, a proposed action, and the person who would decide whether the work went ahead. The blank spaces made the list look less like a set of orders and more like an invitation to look carefully.
+
+&emsp;&emsp;You were reading it when Dev came out carrying a small tool bag. “You wanted to meet the gate?”
+
+&emsp;&emsp;“I said I would.”
+
+&emsp;&emsp;“It catches near the bottom. We can look, but we won't force it. The post has shifted a little and the latch may only be showing us the symptom.”
+
+&emsp;&emsp;The gate stood between the courtyard and the western path. Its ironwork was old, painted dark green, and cool beneath your fingers. Dev opened it slowly. The lower edge scraped against the stone, then stopped. He did not put his shoulder into it. Instead he crouched and showed you the bright mark where the paint had worn away.
+
+&emsp;&emsp;“There,” he said. “That's where it meets.”
+
+&emsp;&emsp;You looked from the mark to the hinge. “The post isn't straight.”
+
+&emsp;&emsp;“Not quite. Could be the post, could be the paving, could be both. I want the carpenter to check it before we take the gate off.”
+
+&emsp;&emsp;You tried the gate once from the other side, keeping your hand light on the rail. It caught at the same point. You could have leaned harder; the size and strength you were still getting used to made that possibility feel almost automatic. But the resistance was not an invitation. It was the useful part of the observation.
+
+&emsp;&emsp;“I'll leave it to the carpenter,” you said.
+
+&emsp;&emsp;Dev smiled. “That's the right call.”
+
+&emsp;&emsp;“I can still help by showing him exactly where it catches.”
+
+&emsp;&emsp;“Yes. If you're here when he comes, you can demonstrate the ordinary opening. No need to force it.”
+
+&emsp;&emsp;Rowan joined them with the plan rolled beneath his arm. He asked whether you wanted the observation attributed to you. You said the location and the worn paint could go on the list, but you did not need your name beside them. The note was entered without it: *Lower edge contacts paving at final part of swing; inspect hinge post and paving before adjustment.*
+
+&emsp;&emsp;“That's enough to get the right person here,” Rowan said.
+
+&emsp;&emsp;You walked a short way down the western path with Dev. The paving dipped where rainwater crossed toward the drain. The dip was shallow, but a narrow line of grit had collected along its lower edge. Dev showed you the drain cover and explained that the grounds crew would clear it before deciding whether the path needed any repair. You did not need to test it with your weight. You could see where the water had travelled, and that was all the report required.
+
+&emsp;&emsp;“I thought helping meant doing the physical part,” you said.
+
+&emsp;&emsp;“Sometimes it does,” Dev replied. “Sometimes it means not doing the physical part until somebody knows what they're dealing with.”
+
+&emsp;&emsp;You looked back toward the gate. It remained exactly as it had been, still catching, still waiting for the carpenter. The fountain ran in the courtyard. The planter stood in its new position. None of those things needed you to claim them as your work. You had helped with one, noticed something useful about another, and left the rest to the people whose job it was.
+
+&emsp;&emsp;When you returned to the workshop, Rowan had added a time for the carpenter's visit and left the responsibility field blank until the grounds manager confirmed who would attend. You liked that the list did not pretend to know more than it did. It could hold a question without turning the question into a promise.
+
+&emsp;&emsp;“Will you come back when the gate is checked?” Dev asked.
+
+&emsp;&emsp;“If I'm around.”
+
+&emsp;&emsp;“Good. We'll ask before we put you to work.”
+
+&emsp;&emsp;You smiled. “And I'll ask before I start moving things.”
+
+&emsp;&emsp;“That arrangement should keep us all employed.”
+
+&emsp;&emsp;The day had begun with a list and ended with no dramatic repair. Yet the grounds were a little more legible to you. You were learning where your strength might be useful, where another man's knowledge mattered more, and how to take part without making every task a test of what your changed body could do. The helping hand was not always the hand on the load. Sometimes it was the one that stopped, pointed, and let the right work begin.
+
 ## Chapter XXI — The Western Loop
 
 &emsp;&emsp;Rowan had walked the western loop often enough to know where it became inconvenient. He had never thought of the route as difficult. The path was familiar, the turns ordinary, and the low branch beside the rose hedge had been trimmed twice that year. Familiarity concealed how many small adjustments a person made without noticing: a shoulder turned, a step shortened, a hand lifted to avoid a branch. Rowan wanted to know which adjustments the visitor had been making, and which the grounds themselves could remove.

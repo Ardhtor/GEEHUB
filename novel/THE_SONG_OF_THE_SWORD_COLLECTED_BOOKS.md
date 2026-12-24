@@ -3,6 +3,8 @@
 
 This collection gathers the long-form books currently identified in GEEHUB. It is a reading edition and source register, not a declaration that every work is complete. Original manuscripts remain authoritative in their existing locations; this document records their boundaries and status rather than silently rewriting or merging them.
 
+**Working assembled edition:** [The Song of the Sword — Collected Books](THE_SONG_OF_THE_SWORD_COLLECTED_BOOKS_WORKING_EDITION.md) contains Books I–V in series order, followed by *The Song of the Sword* as a separate work. Book I's final movement (LXXIII–LXXVIII) is included provisionally; its alternate LXIII–LXXII branches remain unresolved. The opening section of the separate work has received a first prose edit. The assembled edition is not yet fully copy-edited.
+
 ## Numbered books
 
 ### Book I — The Road of Seven Wells

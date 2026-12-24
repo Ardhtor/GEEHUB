@@ -10453,3 +10453,94 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 &emsp;&emsp;At supper, Dusty asked who would tell the next tale. Chase raised his hand. Michael told him to choose one of his own shoes first. The table broke into laughter, and the innkeeper, who had been listening from the bar, asked whether the men were travelling performers.
 
 &emsp;&emsp;“No,” Joseph said. “We're just trying to get there together.”
+
+
+## Chapter LXXV — The Key That Wasn't His
+
+&emsp;&emsp;Chase waited until the innkeeper had taken the plates away. He had spent most of supper pretending not to prepare his story, which was how Kirk knew he had been preparing it. Every time someone asked him a question, Chase answered with another question, and every time the conversation moved on he looked briefly disappointed, as though the others had missed a cue.
+
+&emsp;&emsp;“All right,” Chase said. “I have one. It's not about a job, and it's not about a wall.”
+
+&emsp;&emsp;“A strong opening,” Dusty said.
+
+&emsp;&emsp;“It's about a key. A very ordinary key. The kind that sticks in a lock when it's cold.”
+
+&emsp;&emsp;He said that, years earlier, he had known a man named Peter who rented the upstairs rooms of an old house above a closed tailor's shop. Peter was not a landlord, though he behaved like one when he was nervous. He kept spare light bulbs in a biscuit tin, labelled every fuse, and had a habit of apologising to furniture when he moved it. He was a large man, broad through the chest and arms, with the careful movements of someone who had learned that his size could make other people step aside before he had even spoken. Chase had liked him immediately, though he had not known what to do with that feeling.
+
+&emsp;&emsp;Peter shared the house with another man, Daniel. They were together, though the neighbourhood had several theories about what that meant and neither man seemed particularly interested in correcting them. They did not hide their affection, but neither did they turn it into a public announcement. Sometimes they arrived at the shop holding hands. Sometimes one waited on the pavement while the other finished a conversation. Their life was made up mostly of such small arrangements, and Chase, who was younger and more impatient then, mistook the quietness for a lack of drama.
+
+&emsp;&emsp;One winter evening, Peter gave Chase a key and asked him to feed the cat while the two of them were away. “If the lock sticks, lift the handle,” he said. “Don't force it.” Chase promised he understood. He did not. The next morning he went back, found the key resisting, and turned it harder. The lock gave a sharp crack. The door opened, but the key remained bent.
+
+&emsp;&emsp;“You broke the key,” Luke said.
+
+&emsp;&emsp;“I am telling the story,” Chase replied. “You can break something in yours.”
+
+&emsp;&emsp;Peter came home that afternoon. He looked at the key, then at Chase. He did not shout. That was worse, Chase thought. He simply asked whether the door had been difficult.
+
+&emsp;&emsp;“I thought I could make it work,” Chase told him.
+
+&emsp;&emsp;“It was already working,” Peter said. “You just had to lift the handle.”
+
+&emsp;&emsp;Chase said he offered to pay for the lock. Peter said he would replace it himself. Daniel, who had been listening from the kitchen, asked whether the cat had been fed. Chase said yes. Daniel thanked him, took the bent key from the table, and set it beside the biscuit tin.
+
+&emsp;&emsp;For several weeks Chase avoided the house. He had not only broken something; he had made a small kindness feel like a debt. Then Peter called him. The new lock had arrived, and he wanted help carrying a wardrobe down the stairs. Chase went over, expecting the awkwardness to return. Instead, Daniel opened the door and handed him a cup of tea. The wardrobe was heavier than it looked. They carried it down one step at a time, turning at the landing where the plaster had been rubbed pale by years of furniture.
+
+&emsp;&emsp;At the bottom, Peter rested his hands on his hips and looked at the empty room. “There,” he said. “Now we can put the desk where it belongs.”
+
+&emsp;&emsp;“I thought the desk was staying upstairs,” Chase said.
+
+&emsp;&emsp;“It was. Then we changed our minds.”
+
+&emsp;&emsp;Daniel smiled. “We do that.”
+
+&emsp;&emsp;Chase said the thing that had embarrassed him most was not the broken key. It was how quickly he had decided that Peter's correction meant he was no longer welcome. He had taken one mistake and made it into a verdict. Peter had not. The key was replaced; the door still opened; the cat continued to expect dinner at the same hour. Nothing had been forgiven in a grand ceremonial sense because nothing had been made into a permanent offence.
+
+&emsp;&emsp;“So what happened to the bent key?” Gabe asked.
+
+&emsp;&emsp;“Peter kept it.”
+
+&emsp;&emsp;“Why?”
+
+&emsp;&emsp;“I asked him that. He said it was useful.”
+
+&emsp;&emsp;“For what?”
+
+&emsp;&emsp;“To remember not to force a lock.”
+
+&emsp;&emsp;Dusty leaned back. “That's a little too neat.”
+
+&emsp;&emsp;“It is,” Chase said. “I may have improved it over time.”
+
+&emsp;&emsp;“You definitely have,” Luke said.
+
+&emsp;&emsp;Chase accepted this. He looked down at his hands, turning one palm over as if checking for a mark. “The part I remember clearly is the wardrobe. Peter and Daniel were moving it together. They disagreed about the angle, stopped, put it down, and tried again. No one took charge just because he was stronger. They knew the house. They knew each other. They could be annoyed and still be on the same side.”
+
+&emsp;&emsp;Michael nodded once. “That's usually how you get something through a doorway.”
+
+&emsp;&emsp;“You'd know,” Gabe said.
+
+&emsp;&emsp;“I do.”
+
+&emsp;&emsp;Kirk watched Chase's expression change. The joke had gone out of it, but not the humour. He seemed relieved to have reached the part of the story that mattered to him, though he would probably deny it if asked.
+
+&emsp;&emsp;Joseph asked whether Peter and Daniel were still together.
+
+&emsp;&emsp;“I don't know,” Chase said. “I lost touch. I hope so. But that's not the point, and I don't get to finish their lives for them.”
+
+&emsp;&emsp;Nobody hurried to fill the pause. Outside, a car passed over the road's shallow seam. The innkeeper was stacking glasses behind the bar. Michael asked whether the survey station had a proper kettle. Dusty said he had checked. Chase said he had not, and that this was why they needed him.
+
+&emsp;&emsp;Later, when the others went upstairs, Kirk found Joseph at the end of the corridor looking at the old brass key hooks beside the office door. Most were empty. One held a small iron key with a paper tag, its writing faded to a grey thread.
+
+&emsp;&emsp;“You thinking about Chase's story?” Kirk asked.
+
+&emsp;&emsp;“A little. He made the key sound like the important thing.”
+
+&emsp;&emsp;“Wasn't it?”
+
+&emsp;&emsp;Joseph considered the hook. “Maybe it was the handle.”
+
+&emsp;&emsp;Kirk smiled. “You would say that.”
+
+&emsp;&emsp;They left the key where it was. In the room at the end of the hall, Chase was laughing at something Luke had said. Michael was telling them to keep their voices down. The house did not become a lesson because a story had been told in it. It remained an inn, with its old stairs and warm pipes and a kettle that took too long to boil.
+
+&emsp;&emsp;In the morning they would continue west. Robert would meet them at the station, and the two paths would still be waiting. For now, they had heard one more account, and had let it remain the size of the life it described.

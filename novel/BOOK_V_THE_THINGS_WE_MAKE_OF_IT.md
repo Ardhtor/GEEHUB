@@ -1630,6 +1630,26 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;They left by different doors again. The repair notice stayed on the machine, where the next man would see it before reaching for the handle. It was a modest result, but it belonged to both of them: Joey's attention had caught what the room had learned to overlook, and Kirk's willingness to act had not turned that attention into another duty. Neither had to become the other's opposite to work beside him.
 
+&emsp;&emsp;The repair was not completed that night. The following afternoon a maintenance electrician arrived with a meter and a replacement fitting, and Joey met him by the notice rather than at the centre of the room. The electrician read the report, asked which lamp had failed, and then asked whether anyone had touched the switch or the cable. Joey told him what he had seen and, just as carefully, what he had not. The mirror had flickered; the corner had briefly lost definition; nobody had opened the fitting. He did not claim to know whether the fault was in the lamp, the connection, or the supply.
+
+&emsp;&emsp;Kirk came in carrying two coffees while the electrician checked the circuit. He put one beside Joey without interrupting the questions. The electrician found a loose connection in the fitting and a worn switch that sometimes failed to hold contact. He isolated the circuit, replaced the switch, tightened the connection, and tested it several times. The light steadied, but he left the station closed until he had checked the fitting under load. Joey watched the meter rather than the mirror. It was less dramatic than the brief bands of light, and more useful.
+
+&emsp;&emsp;“You were right that it wasn't just an annoying flicker,” Kirk said when the electrician stepped away to collect a part.
+
+&emsp;&emsp;“I was right that somebody hesitated. The electrician found the cause.”
+
+&emsp;&emsp;“You don't have to surrender the first observation just because someone else knows how to repair it.”
+
+&emsp;&emsp;Joey looked at him over the rim of the cup. “And you don't have to turn every useful thing I notice into a lesson about me.”
+
+&emsp;&emsp;Kirk accepted that without defensiveness. “Fair.”
+
+&emsp;&emsp;The station reopened after the electrician completed the test and removed the notice. The man who had moved away from it earlier returned, adjusted the cable height, and tried a light set before resuming his routine. He gave Joey a brief nod. It was not gratitude for a rescue; the repair had been someone else's work. It was recognition that the inconvenience had been taken seriously.
+
+&emsp;&emsp;Joey and Kirk walked toward the changing rooms. Their earlier conversation about light and darkness had not become a system for assigning them permanent roles. Joey could notice a problem and still be wrong about its cause. Kirk could act decisively and still need another person to tell him when he was making too much of a moment. Neither quality cancelled the other. At the junction, Kirk asked whether Joey wanted to eat together. Joey said yes, but asked for half an hour alone first. Kirk agreed and went ahead to the kitchen.
+
+&emsp;&emsp;Joey remained by the window until the corridor quieted. He could see the gym through the glass: the repaired lamp, the ordinary mirror, the man at the cable station moving through a set without looking toward the doorway. The light did not reveal everything. It made enough visible for the next person to use the room safely. Joey left when he was ready, carrying his coffee cup back to the kitchen rather than leaving it for someone else.
+
 ## Chapter IX — The Road the Spirit Took
 
 &emsp;&emsp;Kirk had not expected Santa to ask him to come along. The invitation came at the end of an ordinary evening, after the others had drifted away from the eastern room and Joseph had gone to put the kettle on. Santa stood by the open door with his coat over one arm. God Daddy was beside him, quiet for once, watching Kirk with the patient expression he wore when he already knew a question was forming.

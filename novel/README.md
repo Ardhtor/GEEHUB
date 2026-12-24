@@ -7,6 +7,7 @@ This is the local navigation page for `novel/`. The lists below link to immediat
 ## Novel manifest
 
 - [Novel Manifest](./MANIFEST.md) — manuscript-first source map, narrative authority, book boundaries, the distinct God/Big Daddy strands, and current reconciliation work. Read the novels as the primary record; supporting indexes follow them.
+- [Collected Books Editorial Register](./COLLECTED_BOOKS_EDITORIAL_REGISTER.md) — consolidated reading edition, source provenance, and open editorial issues.
 
 ## Subdirectories
 

@@ -14602,42 +14602,42 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 # The Song of the Sword
 > “It is Malady... It is Malady...”
 ## 1
-The four headlights move through the darkness in a loose procession, yours cutting a narrow path through the trees while the giants' truck follows behind like a second, larger moon. The road gradually deteriorates until it becomes little more than two muddy grooves between enormous roots. You slow down, lean forward over the wheel, and watch the ground carefully. The giant couple doesn't seem particularly concerned. Their truck simply rolls over obstacles that would stop the Tacoma cold. Eventually, the brown-bearded giant radios you.
-“Want me to go ahead?” You glance at the enormous vehicle behind you.
-“Absolutely not. If you go ahead, we'll never find you again.” There is a pause.
+The four headlights moved through the darkness in a loose procession. Yours cut a narrow path through the trees; the giants' truck followed behind like a second, larger moon. The road deteriorated until it was little more than two muddy grooves between enormous roots. You leaned forward over the wheel, watching the ground. The giants seemed unconcerned. Their truck rolled over obstacles that would have stopped the Tacoma.
+“Want me to go ahead?” the brown-bearded giant asked over the radio.
+“Absolutely not. If you go ahead, we'll never find you again.”
 “Fair.”
-The radio clicks off. A few seconds later, his partner comes over the radio.
-“He's laughing.” You grin.
+The radio clicked off. A few seconds later, his partner came through.
+“He's laughing.” You smiled.
 “Good. Keep him entertained.”
-The forest opens unexpectedly into a broad meadow. Moonlight pours across it, illuminating enormous stones scattered through the grass. At first, they look natural, but as you drive closer, you realize they're arranged in a deliberate circle. The giants park beside the Tacoma, and all four of you climb out. The stones are covered in markings: some resemble writing, some resemble mathematical diagrams, and some look almost like crude drawings of people standing beneath enormous stars. The brown-bearded giant walks slowly around the circle, studying them.
-“I've never seen these before.” You look at him.
-“That makes two of us.” His partner crouches beside one of the stones.
+The forest opened into a broad meadow. Moonlight fell across enormous stones arranged in a deliberate circle. At first they looked natural; closer in, the markings gave them away. Some resembled writing, some mathematical diagrams, and others rough drawings of people beneath enormous stars. The brown-bearded giant parked beside the Tacoma, climbed out, and walked slowly around the circle.
+“I've never seen these before,” he said.
+“That makes two of us.” His partner crouched beside one of the stones.
 “They're old.”
-“How old?” He runs his fingers across the markings.
+“How old?” The brown-bearded giant ran his fingers over the markings.
 “Older than the road. Older than the diner. Maybe older than our civilization.”
-Nobody jokes for a while. You realize the wilderness has given you exactly what you wanted: something nobody has already explained to you. The four of you spread out around the stones, examining them by flashlight. Eventually, you notice that one symbol appears repeatedly, always beside a depiction of four figures. You call the others over. The brown-bearded giant studies it for a long time, then looks at the four of you.
-“There are four people in every drawing.” You smile.
-“Of course, there are.” His partner gives you a skeptical look.
+For a while, nobody joked. The wilderness had given you something none of you could explain. You spread out around the circle with your flashlights, following the marks until you noticed the same symbol beside a drawing of four figures. You called the others over. The brown-bearded giant studied it, then looked at the four of you.
+“There are four people in every drawing,” you said.
+“Of course there are.” His partner gave you a skeptical look.
 “You're going to make this into a thing, aren't you?”
 “Absolutely.”
-The brown-bearded giant laughs, and the tension breaks. You sit together inside the stone circle,  passing around a flashlight and speculating wildly about what the builders intended. Maybe it was a shrine. Maybe an astronomical instrument. Maybe a meeting place. Maybe the four figures aren't people at all. Nobody knows, and that uncertainty becomes part of the pleasure.
-Then one of the stones makes a sound.
-A low metallic hum travels through the ground.
-Everyone stops talking.
-The markings begin to glow faintly. The giants look at each other. You look at them.
-“Did you know it could do that?” The brown-bearded giant shakes his head.
-“No.”
-The hum grows louder. Above the circle, the stars seem to rearrange themselves. And somewhere beyond the meadow, something answers.
-The road eventually quiets us.
-We pull off somewhere overlooking the valley, shut off the engines, and sit together in the fading light. With nobody else around, the joking gives way to honesty. We talk about what brought each of us here. What we're afraid of. What we want from the journey. What we hadn't expected to find. Sometimes the conversations become so sincere that nobody knows what to say afterward. Someone reaches across the space between us. A hand rests on a shoulder. We hug. And sometimes that closeness naturally becomes a kiss. Nothing needs to be announced.
-It's simply another way the four of us communicate when words aren't quite enough. Then, eventually, somebody breaks the silence with something stupid. Everyone laughs. The engines start again. And we keep going.
-The climax of the journey arrives—not as something physical, but as recognition. You look up at him, your fingers still tangled in his hair. He looks down at you. And suddenly you understand why you came back.
-Not for the giants. Not for the wilderness. Not even for adventure.
-For this moment of being completely known by someone who remembers you from when you were smaller, welcomes you now, and has no desire to make you become anything other than yourself.
-He rests his forehead against yours.
-“You made it back.” You smile.
-"I did.”
-And somewhere behind you, the Tacoma sits abandoned on the trail, while the two of you remain beside the river as the enormous world continues around you.
+The brown-bearded giant laughed, and the tension lifted. You sat together inside the circle, passing a flashlight around and guessing at what the builders had intended. A shrine, perhaps. An astronomical instrument. A meeting place. Nobody knew. The uncertainty was part of the pleasure.
+Then one of the stones made a sound.
+A low metallic hum travelled through the ground.
+Everyone stopped talking.
+The markings began to glow. The giants looked at each other; you looked from one to the other.
+“Did you know it could do that?” you asked.
+The brown-bearded giant shook his head. “No.”
+The hum grew louder. Above the circle, the stars seemed to shift. Somewhere beyond the meadow, something answered.
+By the time you reached the valley overlook, the radio had gone quiet. You pulled off the road, shut down the engines, and sat together in the fading light. With nobody else around, the joking gave way to talk about what had brought each of you there, what you feared, and what you hoped the journey might become. The conversation wandered. Nobody tried to make it into a confession.
+Sometimes the words ran out. Someone reached across the space between you and rested a hand on a shoulder. You leaned together, then hugged. When the closeness became a kiss, nobody announced it or asked the others to interpret it.
+It was simply another way the four of you could speak when words were not enough. Eventually somebody said something stupid, and everyone laughed. You started the engines and continued along the road.
+Later, beside the river, the journey seemed to gather itself into one quiet moment. You sat close to him, your fingers resting at the back of his neck, caught lightly in his hair. He looked down at you, and you understood why you had come back.
+Not for the giants. Not for the wilderness. Not even for the adventure.
+For the feeling of being known by someone who remembered you when you were smaller, welcomed you as you were now, and had no wish to make you into somebody else.
+He rested his forehead against yours.
+“You made it back,” he said. You smiled.
+“I did.”
+Behind you, the Tacoma remained on the trail. The others were nearby, the river moved through the dark, and the enormous world continued around you.
 ## 2
 The river keeps moving, but nobody seems ready to leave. You sit on a flat stone with your shoes inches from the water while the brown-bearded giant stands with his arms folded, staring into the darkness on the other side. His partner has found a fallen branch and is using it to draw shapes in the mud. For several minutes, nobody says anything. Then you hear it again. A faint metallic note from somewhere upstream. It isn't loud enough to call a sound, exactly. It feels more like the memory of a sound, something your body recognizes before your ears do. The brown-bearded giant looks at you.
 “Tell me you heard that.”
@@ -15491,4 +15491,4 @@ And somewhere beyond the walls, something began taking another photograph.
 
 **Book V — duplicate chapter heading.** The source contains two distinct sections both titled “Chapter XIV — The World Must Make Room,” one formatted as a top-level heading and one as a second-level heading. Both are retained in this working snapshot pending a side-by-side editorial decision; neither has been deleted or merged.
 
-**Editorial scope.** This collection is consolidated, not yet line-edited or copy-edited. The next editorial pass should address chapter sequence, duplicate/alternate passages, continuity, and then sentence-level polish. All source manuscripts remain authoritative until changes are accepted back into their canonical files.
+**Editorial scope.** This is a consolidated working edition, not a completed copyedit. The opening section of the separate *Song of the Sword* has received a first prose pass; the numbered books and remaining sections still require structural reconciliation, continuity review, and sentence-level editing. Book I's final movement is included provisionally. All canonical source manuscripts remain authoritative until changes are reviewed and accepted back into their source files.

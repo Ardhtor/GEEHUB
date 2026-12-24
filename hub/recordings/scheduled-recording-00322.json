@@ -1,0 +1,79 @@
+{
+  "id": "scheduled-recording-00322",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "growth",
+  "position": {
+    "x": 28,
+    "y": 56,
+    "z": 0
+  },
+  "camera": {
+    "x": 28,
+    "y": 56,
+    "z": 1.7,
+    "heading": 206,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "tyler",
+    "scale": 23.06,
+    "priorScale": 23.01,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 23.06,
+    "clearance": 0.0434,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 1,
+    "relation": "THE WORLD IS BODY-RELATIVE"
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "embodied-scale",
+      "name": "EMBODIED SCALE"
+    },
+    {
+      "type": "region",
+      "id": "growth",
+      "name": "GROWTH CANVAS"
+    },
+    {
+      "type": "relation",
+      "title": "THE WORLD IS BODY-RELATIVE"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 23.01,
+      "to": 23.06
+    },
+    {
+      "property": "location.regionId",
+      "from": "embodied-scale",
+      "to": "growth",
+      "relation": "THE WORLD IS BODY-RELATIVE"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0435,
+      "to": 0.0434
+    }
+  ],
+  "intent": "LONG PLAY / EMBODIED SCALE → GROWTH CANVAS / TYLER",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 322,
+    "previousRegionId": "embodied-scale",
+    "regionId": "growth",
+    "relation": "THE WORLD IS BODY-RELATIVE",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 23.01,
+    "scaleBaselineTo": 23.06
+  },
+  "timestamp": "2026-12-24T23:43:16.675Z"
+}

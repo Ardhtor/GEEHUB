@@ -1,5 +1,5 @@
 {
-  "pulse": 529,
+  "pulse": 530,
   "events": [
     {
       "pulse": 1,
@@ -11411,6 +11411,37 @@
       "occurred_at": "2026-12-23T23:49:31.242654+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000530",
+      "pulse": 530,
+      "time": "2026-12-24T05:44:58.709598+00:00",
+      "actor": "LUKE",
+      "world": "BODYLOUNGER",
+      "region_id": "bodylounger",
+      "previous_region_id": "bodylounger",
+      "phase": "ATMOSPHERE",
+      "breath": {
+        "cycle": 133,
+        "pulse": 530,
+        "phase": "INHALE",
+        "world_phase": "ATMOSPHERE",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "take in the current place and its conditions"
+      },
+      "source": "index.html",
+      "desire_state": "attention",
+      "action": "SETH: Old monitor glass reflects saved images and dates. A browser page remains open beside another record, and the fan draws a dry line of dust past the keyboard.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "narrative_rule": "approach extends geography",
+      "relation": null,
+      "next_region": null,
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-24T05:44:58.709598+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -11461,7 +11492,7 @@
     "northgate-library": 463,
     "athletic-commons": 468.5
   },
-  "pressure": 1,
+  "pressure": 1.0,
   "memory": 1,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 14,
@@ -11474,7 +11505,7 @@
     "projects.json": 13,
     "README.md": 15,
     "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md": 17,
-    "index.html": 18,
+    "index.html": 19,
     "worlds/common-table/README.md": 41,
     "worlds/cedar-house/README.md": 31,
     "worlds/cat-gardens/README.md": 36,
@@ -11487,9 +11518,9 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 0,
+  "phase": 1,
   "active_region": "bodylounger",
-  "current_phase": "LONG_PLAY_CROSSING",
+  "current_phase": "ATMOSPHERE",
   "current_desire_state": "attention",
   "current_question": "What does this place do while nobody intervenes?",
   "current_narrative_rule": "approach extends geography",
@@ -12814,7 +12845,7 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 133,
-    "pulse": 529,
+    "pulse": 530,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

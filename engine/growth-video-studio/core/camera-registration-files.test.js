@@ -669,6 +669,38 @@ async function writeFrameRendererBatchFixture(fixture) {
   return { batchReceiptPath, batchDirectory };
 }
 
+test("rejects promoted source-verification flags when the derivation receipt remains synthetic", async () => {
+  await withFixture(async fixture => {
+    const camera = await runRegistration(fixture);
+    const plate = await buildTemporalScenePlateFromFiles({
+      manifestPath: fixture.manifestPath,
+      segmentationFrameSetId: "segmentation-camera-file-test",
+      sourceFrameIndexPath: fixture.indexPath,
+      cameraRegistrationPath: fixture.outputPath,
+      dropboxRoot: fixture.dropboxRoot,
+      outputDirectory: path.join(fixture.directory, "forged-scene-plate")
+    });
+    const batch = await writeFrameRendererBatchFixture(fixture);
+    const receipt = JSON.parse((await readFile(batch.batchReceiptPath)).toString("utf8"));
+    // Deliberately forge the summary booleans while retaining the synthetic
+    // derivation record. The compositor must inspect the evidence object too.
+    receipt.sourceFrameDerivationVerified = true;
+    receipt.sourceFramePixelsRevalidated = true;
+    await writeFile(batch.batchReceiptPath, JSON.stringify(receipt, null, 2) + "\\n");
+    const outputDirectory = path.join(fixture.directory, "forged-composite");
+    await assert.rejects(composeGrowthFrameSequenceFiles({
+      batchReceiptPath: batch.batchReceiptPath,
+      sourceFrameIndexPath: fixture.indexPath,
+      segmentationSidecarPath: fixture.sidecarPath,
+      scenePlateDirectory: plate.outputDirectory,
+      outputDirectory,
+      dropboxRoot: fixture.dropboxRoot
+    }), { code: "sequence-composite-source-derivation-invalid" });
+    await assert.rejects(readdir(outputDirectory), { code: "ENOENT" });
+    assert.equal(camera.registration.status, "verified");
+  });
+});
+
 test("carries one measured camera record through file-backed plate construction and sequence composition", async () => {
   await withFixture(async fixture => {
     const sourceBefore = await Promise.all(fixture.index.frames.map(item =>

@@ -4157,3 +4157,11 @@ SETH: Late light crosses high windows and the worn edges of gym benches. A shirt
 NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
 
 Rule: approach extends geography
+
+### Pulse 532 — ATMOSPHERE / EMBODIED SCALE / 2026-12-24T19:28:05.002086+00:00
+
+SETH: A hand slides along the doorframe as the man turns sideways to pass. His face is familiar, but the shoulder now comes close enough to the jamb to catch a line of reflected light.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Rule: approach extends geography

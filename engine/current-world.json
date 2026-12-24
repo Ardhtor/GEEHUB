@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 896,
-  "updated_at": "2026-12-24T19:28:05.604396+00:00",
+  "event_count": 898,
+  "updated_at": "2026-12-24T23:44:03.139560+00:00",
   "current_location": {
     "id": "male-harem",
     "name": "MALE HAREM",
@@ -19,9 +19,9 @@
   "focus": null,
   "actors": {
     "LUKE": {
-      "last_event_id": "world-pulse-000532",
+      "last_event_id": "world-pulse-000533",
       "type": "EVENT",
-      "at": "2026-12-24T19:28:05.002086+00:00"
+      "at": "2026-12-24T23:44:02.976573+00:00"
     },
     "TYLER": {
       "last_event_id": "world-pulse-000527",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00363",
+    "id": "northgate-campus-00364",
     "type": "EVENT",
-    "title": "THE NORTHGATE MATCH",
-    "body": "Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.",
-    "at": "2026-12-24T19:28:05.604396+00:00",
+    "title": "THE ARCHIVE IS OPEN",
+    "body": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
+    "at": "2026-12-24T23:44:03.139560+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "world-pulse-000483",
-      "type": "EVENT",
-      "title": "world-pulse-000483",
-      "body": "NICK: A detail returns in THE COMPLEX: A passage has appeared beyond the turning. Its ordinary lamp lights the older hall too; the Complex extends the route without removing the first room.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was projects.json.",
-      "at": "2026-12-16T19:45:40.751082+00:00",
-      "source": "tractus-world-engine"
-    },
-    {
-      "id": "northgate-campus-00314",
-      "type": "EVENT",
-      "title": "SUPPER IN THE COMMON KITCHEN",
-      "body": "The kitchen fills gradually. Someone has put rice on, another is chopping vegetables, and a third is trying to rescue a pan from yesterday. The conversation moves between coursework, a new record, and who has borrowed the good screwdriver. Nobody eats alone unless he wants to.",
-      "at": "2026-12-16T19:45:40.878014+00:00",
-      "source": "northgate-campus-engine"
-    },
     {
       "id": "world-pulse-000484",
       "type": "EVENT",
@@ -857,11 +841,27 @@
       "body": "Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.",
       "at": "2026-12-24T19:28:05.604396+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000533",
+      "type": "EVENT",
+      "title": "world-pulse-000533",
+      "body": "SETH: Cool blue light moves along the wall and catches the shoulder line of a familiar silhouette. The bench and floor markings remain still while the body occupies more of the frame.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-12-24T23:44:02.976573+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00364",
+      "type": "EVENT",
+      "title": "THE ARCHIVE IS OPEN",
+      "body": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
+      "at": "2026-12-24T23:44:03.139560+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
-    "cycle": 133,
-    "pulse": 532,
+    "cycle": 134,
+    "pulse": 533,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

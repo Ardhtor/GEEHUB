@@ -36784,6 +36784,114 @@
       "canon": "unclassified",
       "dreamable": true,
       "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "activity-world-pulse-000533",
+      "created_at": "2026-12-24T23:44:02.976573+00:00",
+      "source": "tractus-world-engine",
+      "kind": "activity-event",
+      "title": "GROWTH CANVAS",
+      "content": "SETH: Cool blue light moves along the wall and catches the shoulder line of a familiar silhouette. The bench and floor markings remain still while the body occupies more of the frame.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "lineage": {
+        "event_id": "world-pulse-000533",
+        "event": {
+          "id": "world-pulse-000533",
+          "pulse": 533,
+          "time": "2026-12-24T23:44:02.976573+00:00",
+          "actor": "LUKE",
+          "world": "GROWTH CANVAS",
+          "region_id": "growth",
+          "previous_region_id": "growth",
+          "phase": "ATMOSPHERE",
+          "breath": {
+            "cycle": 134,
+            "pulse": 533,
+            "phase": "INHALE",
+            "world_phase": "ATMOSPHERE",
+            "target_interval_minutes": 15,
+            "cycle_minutes": 60,
+            "meaning": "take in the current place and its conditions"
+          },
+          "source": "world.json",
+          "desire_state": "attention",
+          "action": "SETH: Cool blue light moves along the wall and catches the shoulder line of a familiar silhouette. The bench and floor markings remain still while the body occupies more of the frame.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+          "narrative_rule": "approach extends geography",
+          "relation": null,
+          "next_region": null,
+          "pressure": 1.0,
+          "memory": 1.0,
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-24T23:44:02.976573+00:00",
+          "inscription": "same-event",
+          "inscription_source": "tractus-world-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "world-production-000533",
+      "created_at": "2026-12-24T23:44:02.976573+00:00",
+      "source": "GEEHUB autonomous world engine",
+      "kind": "world-production",
+      "title": "ATMOSPHERE / GROWTH CANVAS / world.json",
+      "content": "SETH: Cool blue light moves along the wall and catches the shoulder line of a familiar silhouette. The bench and floor markings remain still while the body occupies more of the frame.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "production_note": "The world resolved its atmosphere rule and retained the earlier state. Breath inhale / cycle 134.",
+      "lineage": {
+        "pulse": 533,
+        "actor": "LUKE",
+        "world": "GROWTH CANVAS",
+        "region_id": "growth",
+        "source": "world.json",
+        "phase": "ATMOSPHERE",
+        "breath": {
+          "cycle": 134,
+          "pulse": 533,
+          "phase": "INHALE",
+          "world_phase": "ATMOSPHERE",
+          "target_interval_minutes": 15,
+          "cycle_minutes": 60,
+          "meaning": "take in the current place and its conditions"
+        },
+        "relation": null
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue the retained world state"
+    },
+    {
+      "id": "activity-northgate-campus-00364",
+      "created_at": "2026-12-24T23:44:03.139560+00:00",
+      "source": "northgate-campus-engine",
+      "kind": "activity-event",
+      "title": "THE ARCHIVE IS OPEN",
+      "content": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
+      "lineage": {
+        "event_id": "northgate-campus-00364",
+        "event": {
+          "id": "northgate-campus-00364",
+          "cycle": 364,
+          "world_pulse": 533,
+          "at": "2026-12-24T23:44:03.139560+00:00",
+          "region": "northgate-library",
+          "title": "THE ARCHIVE IS OPEN",
+          "kind": "archive",
+          "participants": [
+            "Marek Ionescu",
+            "Elliot Ward",
+            "Dan Roman"
+          ],
+          "description": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-24T23:44:03.139560+00:00",
+          "inscription": "same-event",
+          "inscription_source": "northgate-campus-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
     }
   ]
 }

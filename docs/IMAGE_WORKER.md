@@ -24,7 +24,15 @@ Derek Lunsford is the initial shared comparison benchmark, not a universal templ
 
 The adapter returns a positive prompt, a negative prompt, and provenance metadata. The image worker now loads the profile list, exposes a character-profile selector, assembles the selected profile with the current scene instruction, passes both prompt fields to the configured engine, and retains the profile metadata with the image job and inscribed artifact. Leaving the selector at “general image” preserves the existing generic workflow. A generated image remains `REVIEW_REQUIRED` until a human checks identity, silhouette, anatomy, scene coherence, and growth-state fidelity against the record and source reference.
 
-**Verification boundary:** the worker-to-adapter path is wired in code and read back from GitHub. A live browser, local-server, and image-engine run is still required to verify module loading and end-to-end rendering.
+## Scene-specific art direction
+
+Physique profiles do not define every image's visual language. Scene-specific art direction must also reach the renderer prompt. The [Woodland Colossus illustrated scene direction](visual-continuity/woodland-colossus-scene.md) records a user-supplied target for hand-drawn, ink-outlined muscle-fantasy scenes: exaggerated but connected anatomy, directional body-hair linework, warm skin, deep evergreen surroundings, turquoise water, ordinary environmental objects, and scale established through the relationship between adult figures and their setting.
+
+That document is a scene-specific option, not a global style override. Its high downward-looking camera belongs to the supplied composition; it does not replace the repository's usual human-height horizontal camera preference. The image itself has not been committed by this documentation change, and the direction remains provisional until a source asset and generated result are retained and reviewed. Do not automatically apply this style to unrelated portraits, production projects, or characters.
+
+## Verification boundary
+
+The worker-to-adapter path is wired in code and read back from GitHub. A live browser, local-server, and image-engine run is still required to verify module loading and end-to-end rendering.
 
 ## Local run
 

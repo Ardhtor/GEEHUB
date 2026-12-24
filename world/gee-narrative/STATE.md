@@ -552,3 +552,10 @@ Each item changes status only when evidence exists.
 - This is a fixture/integration mismatch, not evidence that the production compositor should relax its source-lineage gate. Do not change the gate or promote synthetic derivation flags. The camera fixture must be upgraded to create a real synthetic source video, run the registered extraction and production batch worker, then pass the persisted batch receipt into the camera/scene-plate composition path.
 - No code was changed in this diagnostic pass. The latest branch construction files and relevant worker/test sources were inspected; the package failure and job log were retrieved from GitHub Actions. No local Node execution, Mac, Resolve, Dropbox mirror, or user footage was accessed.
 - `readyForExport=false` and `pixelSemanticsVerified=false` remain unchanged. Next: replace the two camera integration tests' manual batch-receipt adapter with production extraction and `renderGrowthFrameBatchFiles()`, preserving the existing camera and scene-plate evidence and keeping the negative mask-mutation assertion downstream of successful composition preflight.
+
+
+## Synthetic derivation cannot be promoted by summary flags — 2026-12-24
+- Added a focused camera/scene-plate integration regression that deliberately changes the synthetic batch receipt's top-level `sourceFrameDerivationVerified` and `sourceFramePixelsRevalidated` booleans to true while leaving its derivation record marked `synthetic-fixture-unverified`.
+- The test requires `composeGrowthFrameSequenceFiles()` to reject the receipt specifically at `sequence-composite-source-derivation-invalid` and verifies that no composite output directory is created. This exercises the compositor's independent evidence-object check after the summary-flag preflight.
+- The test is committed but has not yet run in CI or locally. No runtime pass is claimed. This is a regression guard, not a production renderer change.
+- `readyForExport=false` and `pixelSemanticsVerified=false` remain unchanged. Next: replace the camera fixture's manually assembled receipt with the production worker's persisted receipt and a real synthetic FFmpeg extraction path.

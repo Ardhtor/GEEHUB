@@ -2,6 +2,23 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-image-00321",
+      "status": "QUEUED",
+      "type": "IMAGE",
+      "sourceRecording": "./recordings/scheduled-recording-00321.json",
+      "map": "./spatial-world.json",
+      "target": "visual-synthesis",
+      "title": "MALE HAREM → EMBODIED SCALE / LUKE",
+      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00321. Travel from MALE HAREM into EMBODIED SCALE through the relation \"THE WITNESS STAYS\". Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 22.98× to 23.01× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
+      "created": "2026-12-24T19:27:14.169Z",
+      "lineage": {
+        "from": "male-harem",
+        "to": "embodied-scale",
+        "relation": "THE WITNESS STAYS",
+        "cycle": 321
+      }
+    },
+    {
       "id": "scheduled-image-00320",
       "status": "QUEUED",
       "type": "IMAGE",
@@ -3382,23 +3399,6 @@
         "to": "bodylounger",
         "relation": "THE ARCHIVE OPENS A ROOM",
         "cycle": 122
-      }
-    },
-    {
-      "id": "scheduled-image-00121",
-      "status": "QUEUED",
-      "type": "IMAGE",
-      "sourceRecording": "./recordings/scheduled-recording-00121.json",
-      "map": "./spatial-world.json",
-      "target": "visual-synthesis",
-      "title": "BODYLOUNGER → MALE HAREM / LUKE",
-      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00121. Travel from BODYLOUNGER into MALE HAREM through the relation \"THE ARCHIVE OPENS A ROOM\". Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 10.18× to 10.21× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
-      "created": "2026-10-27T06:42:15.872Z",
-      "lineage": {
-        "from": "bodylounger",
-        "to": "male-harem",
-        "relation": "THE ARCHIVE OPENS A ROOM",
-        "cycle": 121
       }
     }
   ]

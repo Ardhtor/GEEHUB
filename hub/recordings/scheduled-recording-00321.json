@@ -1,0 +1,79 @@
+{
+  "id": "scheduled-recording-00321",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "embodied-scale",
+  "position": {
+    "x": 64,
+    "y": 38,
+    "z": 0
+  },
+  "camera": {
+    "x": 64,
+    "y": 38,
+    "z": 1.7,
+    "heading": 183,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "luke",
+    "scale": 23.01,
+    "priorScale": 22.98,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 23.01,
+    "clearance": 0.0435,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 1,
+    "relation": "THE WITNESS STAYS"
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "male-harem",
+      "name": "MALE HAREM"
+    },
+    {
+      "type": "region",
+      "id": "embodied-scale",
+      "name": "EMBODIED SCALE"
+    },
+    {
+      "type": "relation",
+      "title": "THE WITNESS STAYS"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 22.98,
+      "to": 23.01
+    },
+    {
+      "property": "location.regionId",
+      "from": "male-harem",
+      "to": "embodied-scale",
+      "relation": "THE WITNESS STAYS"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0435,
+      "to": 0.0435
+    }
+  ],
+  "intent": "LONG PLAY / MALE HAREM → EMBODIED SCALE / LUKE",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 321,
+    "previousRegionId": "male-harem",
+    "regionId": "embodied-scale",
+    "relation": "THE WITNESS STAYS",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 22.98,
+    "scaleBaselineTo": 23.01
+  },
+  "timestamp": "2026-12-24T19:27:14.169Z"
+}

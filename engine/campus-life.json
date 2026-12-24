@@ -1,6 +1,26 @@
 {
-  "cycle": 361,
+  "cycle": 362,
   "events": [
+    {
+      "id": "northgate-campus-00362",
+      "cycle": 362,
+      "world_pulse": 531,
+      "at": "2026-12-24T12:50:25.681714+00:00",
+      "region": "founders-dormitory",
+      "title": "A ROOM FULL OF PROJECTS",
+      "kind": "making",
+      "participants": [
+        "Dan Roman",
+        "Marek Ionescu",
+        "Adrian Varga",
+        "Elliot Ward"
+      ],
+      "description": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-24T12:50:25.681714+00:00",
+      "inscription": "same-event",
+      "inscription_source": "northgate-campus-engine"
+    },
     {
       "id": "northgate-campus-00361",
       "cycle": 361,
@@ -4577,50 +4597,32 @@
       "occurred_at": "2026-11-17T21:55:10.252725+00:00",
       "inscription": "same-event",
       "inscription_source": "northgate-campus-engine"
-    },
-    {
-      "id": "northgate-campus-00122",
-      "cycle": 122,
-      "world_pulse": 291,
-      "at": "2026-11-17T13:31:08.650513+00:00",
-      "region": "athletic-commons",
-      "title": "THE BODY CULTURE CONVERSATION",
-      "kind": "body-culture",
-      "participants": [
-        "Dan Roman",
-        "Noah Bell",
-        "Adrian Varga"
-      ],
-      "description": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
-      "status": "OCCURRED_AND_INSCRIBED",
-      "occurred_at": "2026-11-17T13:31:08.650513+00:00",
-      "inscription": "same-event",
-      "inscription_source": "northgate-campus-engine"
     }
   ],
   "attendance": {
-    "Dan Roman": 277,
-    "Marek Ionescu": 194,
-    "Elliot Ward": 222,
+    "Dan Roman": 278,
+    "Marek Ionescu": 195,
+    "Elliot Ward": 223,
     "Noah Bell": 223,
-    "Adrian Varga": 222
+    "Adrian Varga": 223
   },
   "last_event": {
-    "id": "northgate-campus-00361",
-    "cycle": 361,
-    "world_pulse": 530,
-    "at": "2026-12-24T05:44:58.890865+00:00",
-    "region": "northgate-university",
-    "title": "THE CLUBS AND SOCIETIES FAIR",
-    "kind": "community",
+    "id": "northgate-campus-00362",
+    "cycle": 362,
+    "world_pulse": 531,
+    "at": "2026-12-24T12:50:25.681714+00:00",
+    "region": "founders-dormitory",
+    "title": "A ROOM FULL OF PROJECTS",
+    "kind": "making",
     "participants": [
       "Dan Roman",
-      "Elliot Ward",
-      "Noah Bell"
+      "Marek Ionescu",
+      "Adrian Varga",
+      "Elliot Ward"
     ],
-    "description": "Tables appear beneath the arcade: architecture, music, rowing, film, natural history, computing and the old debating society. New students drift between them while returning members explain what they actually do, rather than reciting polished pitches.",
+    "description": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
     "status": "OCCURRED_AND_INSCRIBED",
-    "occurred_at": "2026-12-24T05:44:58.890865+00:00",
+    "occurred_at": "2026-12-24T12:50:25.681714+00:00",
     "inscription": "same-event",
     "inscription_source": "northgate-campus-engine"
   },

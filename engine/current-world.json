@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 892,
-  "updated_at": "2026-12-24T05:44:58.890865+00:00",
+  "event_count": 894,
+  "updated_at": "2026-12-24T12:50:25.681714+00:00",
   "current_location": {
     "id": "male-harem",
     "name": "MALE HAREM",
@@ -19,9 +19,9 @@
   "focus": null,
   "actors": {
     "LUKE": {
-      "last_event_id": "world-pulse-000530",
+      "last_event_id": "world-pulse-000531",
       "type": "EVENT",
-      "at": "2026-12-24T05:44:58.709598+00:00"
+      "at": "2026-12-24T12:50:25.547293+00:00"
     },
     "TYLER": {
       "last_event_id": "world-pulse-000527",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00361",
+    "id": "northgate-campus-00362",
     "type": "EVENT",
-    "title": "THE CLUBS AND SOCIETIES FAIR",
-    "body": "Tables appear beneath the arcade: architecture, music, rowing, film, natural history, computing and the old debating society. New students drift between them while returning members explain what they actually do, rather than reciting polished pitches.",
-    "at": "2026-12-24T05:44:58.890865+00:00",
+    "title": "A ROOM FULL OF PROJECTS",
+    "body": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
+    "at": "2026-12-24T12:50:25.681714+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "world-pulse-000481",
-      "type": "EVENT",
-      "title": "world-pulse-000481",
-      "body": "SETH: A line becomes visible between CEDAR HOUSE and THE COMPLEX. The archive names the relation \"THE HOUSE KEEPS A LIGHT ON\".\n\nNICK: The cedar porch offers a warm place to return to after the noise of the district. The current place remains visible; the route is open, but nobody has crossed it yet.",
-      "at": "2026-12-16T15:14:42.519639+00:00",
-      "source": "tractus-world-engine"
-    },
-    {
-      "id": "northgate-campus-00312",
-      "type": "EVENT",
-      "title": "THE ARCHIVE IS OPEN",
-      "body": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
-      "at": "2026-12-16T15:14:42.677530+00:00",
-      "source": "northgate-campus-engine"
-    },
     {
       "id": "world-pulse-000482",
       "type": "EVENT",
@@ -857,11 +841,27 @@
       "body": "Tables appear beneath the arcade: architecture, music, rowing, film, natural history, computing and the old debating society. New students drift between them while returning members explain what they actually do, rather than reciting polished pitches.",
       "at": "2026-12-24T05:44:58.890865+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000531",
+      "type": "EVENT",
+      "title": "world-pulse-000531",
+      "body": "SETH: Late light crosses high windows and the worn edges of gym benches. A shirt rests over a chair, and familiar footsteps turn a man's attention toward the doorway.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-12-24T12:50:25.547293+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00362",
+      "type": "EVENT",
+      "title": "A ROOM FULL OF PROJECTS",
+      "body": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
+      "at": "2026-12-24T12:50:25.681714+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
     "cycle": 133,
-    "pulse": 530,
+    "pulse": 531,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

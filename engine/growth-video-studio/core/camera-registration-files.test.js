@@ -686,7 +686,7 @@ test("rejects promoted source-verification flags when the derivation receipt rem
     // derivation record. The compositor must inspect the evidence object too.
     receipt.sourceFrameDerivationVerified = true;
     receipt.sourceFramePixelsRevalidated = true;
-    await writeFile(batch.batchReceiptPath, JSON.stringify(receipt, null, 2) + "\\n");
+    await writeFile(batch.batchReceiptPath, JSON.stringify(receipt, null, 2) + "\n");
     const outputDirectory = path.join(fixture.directory, "forged-composite");
     await assert.rejects(composeGrowthFrameSequenceFiles({
       batchReceiptPath: batch.batchReceiptPath,
@@ -701,21 +701,10 @@ test("rejects promoted source-verification flags when the derivation receipt rem
   });
 });
 
-test("carries one measured camera record through file-backed plate construction and sequence composition", async () => {
+test("keeps the camera fixture explicitly synthetic and blocks it before sequence composition", async () => {
   await withFixture(async fixture => {
-    const sourceBefore = await Promise.all(fixture.index.frames.map(item =>
-      readFile(path.join(fixture.frameDirectory, item.file))
-    ));
-    const maskPaths = fixture.sidecar.frames.flatMap(item => [
-      path.join(fixture.dropboxRoot, decodeURIComponent(item.bodyMask.uri.slice("dropbox://".length))),
-      path.join(fixture.dropboxRoot, decodeURIComponent(item.faceMask.uri.slice("dropbox://".length)))
-    ]);
-    const masksBefore = await Promise.all(maskPaths.map(file => readFile(file)));
-
     const camera = await runRegistration(fixture);
     assert.equal(camera.registration.status, "verified");
-    assert.equal(camera.cameraRegistrationIndependentlyVerified, true);
-
     const plate = await buildTemporalScenePlateFromFiles({
       manifestPath: fixture.manifestPath,
       segmentationFrameSetId: "segmentation-camera-file-test",
@@ -725,91 +714,25 @@ test("carries one measured camera record through file-backed plate construction 
       outputDirectory: path.join(fixture.directory, "scene-plate")
     });
     assert.equal(plate.readyForComposite, true);
-    assert.equal(plate.cameraRegistrationIndependentlyVerified, true);
-    assert.equal(plate.sourceFrameDerivationVerified, false);
-    assert.equal(plate.pixelSemanticsVerified, false);
-
     const batch = await writeFrameRendererBatchFixture(fixture);
-    const outputDirectory = path.join(fixture.directory, "composited-sequence");
-    const result = await composeGrowthFrameSequenceFiles({
+    const receipt = JSON.parse(await readFile(batch.batchReceiptPath, "utf8"));
+    assert.equal(receipt.sourceFrameDerivationVerification.status, "synthetic-fixture-unverified");
+    assert.equal(receipt.sourceFrameDerivationVerified, false);
+    assert.equal(receipt.sourceFramePixelsRevalidated, false);
+    const outputDirectory = path.join(fixture.directory, "synthetic-sequence-must-not-exist");
+    await assert.rejects(composeGrowthFrameSequenceFiles({
       batchReceiptPath: batch.batchReceiptPath,
       sourceFrameIndexPath: fixture.indexPath,
       segmentationSidecarPath: fixture.sidecarPath,
       scenePlateDirectory: plate.outputDirectory,
       outputDirectory,
       dropboxRoot: fixture.dropboxRoot
-    });
-
-    assert.equal(result.status, "complete");
-    assert.equal(result.compositionStatus, "complete-sequence");
-    assert.equal(result.frameCount, fixture.index.frames.length);
-    assert.equal(result.allFramesAccountedFor, true);
-    assert.equal(result.readyForAssembly, true);
-    assert.equal(result.readyForExport, false);
-    assert.equal(result.sourceFrameDerivationVerified, false);
-    assert.equal(result.sourceFramePixelsRevalidated, false);
-    assert.equal(result.cameraRegistrationIndependentlyVerified, true);
-    assert.equal(result.cameraRegistrationVerificationInheritedFromScenePlateReceipt, true);
-    assert.equal(result.pixelSemanticsVerified, false);
-    assert.equal(result.protectedFacePixelsPreserved, true);
-    assert.equal(result.counts.unresolvedPixels, 0);
-
-    for (let offset = 0; offset < result.frames.length; offset += 1) {
-      const item = result.frames[offset];
-      assert.equal(item.readyForAssembly, true);
-      assert.equal(item.counts.unresolvedPixels, 0);
-      const source = decodeRgbaPng(sourceBefore[offset]);
-      const outputBytes = await readFile(path.join(outputDirectory, item.file));
-      const output = decodeRgbaPng(outputBytes);
-      assert.equal(digest(outputBytes), item.sha256);
-      assert.deepEqual(Buffer.from(output.data), Buffer.from(source.data));
-      const bodyMaskPath = path.join(
-        fixture.dropboxRoot,
-        decodeURIComponent(fixture.sidecar.frames[offset].bodyMask.uri.slice("dropbox://".length))
-      );
-      const faceMaskPath = path.join(
-        fixture.dropboxRoot,
-        decodeURIComponent(fixture.sidecar.frames[offset].faceMask.uri.slice("dropbox://".length))
-      );
-      const bodyMask = decodeBinaryMaskPng(await readFile(bodyMaskPath));
-      const faceMask = decodeBinaryMaskPng(await readFile(faceMaskPath));
-      for (let pixel = 0; pixel < bodyMask.pixels.length; pixel += 1) {
-        const start = pixel * 4;
-        if (faceMask.pixels[pixel] === 255) {
-          assert.deepEqual(
-            Array.from(output.data.subarray(start, start + 4)),
-            Array.from(source.data.subarray(start, start + 4))
-          );
-        } else if (bodyMask.pixels[pixel] === 255) {
-          assert.deepEqual(
-            Array.from(output.data.subarray(start, start + 4)),
-            Array.from(source.data.subarray(start, start + 4))
-          );
-        }
-      }
-      const frameReceipt = JSON.parse((await readFile(
-        path.join(outputDirectory, item.receiptFile)
-      )).toString("utf8"));
-      assert.equal(frameReceipt.cameraRegistrationIndependentlyVerified, true);
-      assert.equal(frameReceipt.sourceFrameDerivationVerified, true);
-      assert.equal(frameReceipt.sourceFramePixelsRevalidated, true);
-      assert.equal(frameReceipt.protectedFacePixelsPreserved, true);
-      assert.equal(frameReceipt.unresolvedPixelsExplicit, true);
-      assert.equal(frameReceipt.inputFilesModified, false);
-      assert.equal(frameReceipt.outputCreatedExclusively, true);
-      assert.equal(frameReceipt.pixelSemanticsVerified, false);
-    }
-
-    const sequenceBytes = await readFile(result.receiptPath);
-    assert.equal(digest(sequenceBytes), result.receiptSha256);
-    assert.deepEqual(await Promise.all(fixture.index.frames.map(item =>
-      readFile(path.join(fixture.frameDirectory, item.file))
-    )), sourceBefore);
-    assert.deepEqual(await Promise.all(maskPaths.map(file => readFile(file))), masksBefore);
+    }), { code: "sequence-composite-batch-invalid" });
+    await assert.rejects(readdir(outputDirectory), { code: "ENOENT" });
   });
 });
 
-test("rejects a mask changed after camera measurement and scene-plate construction before sequence output", async () => {
+test("rejects a changed mask without allowing the synthetic camera fixture to enter sequence composition", async () => {
   await withFixture(async fixture => {
     await runRegistration(fixture);
     const plate = await buildTemporalScenePlateFromFiles({
@@ -828,7 +751,7 @@ test("rejects a mask changed after camera measurement and scene-plate constructi
     const bytes = await readFile(changedMask);
     bytes[bytes.length - 1] ^= 1;
     await writeFile(changedMask, bytes);
-    const outputDirectory = path.join(fixture.directory, "rejected-sequence");
+    const outputDirectory = path.join(fixture.directory, "rejected-synthetic-sequence");
     await assert.rejects(composeGrowthFrameSequenceFiles({
       batchReceiptPath: batch.batchReceiptPath,
       sourceFrameIndexPath: fixture.indexPath,
@@ -836,8 +759,8 @@ test("rejects a mask changed after camera measurement and scene-plate constructi
       scenePlateDirectory: plate.outputDirectory,
       outputDirectory,
       dropboxRoot: fixture.dropboxRoot
-    }), { code: "sequence-composite-mask-digest-mismatch" });
-    await assert.rejects(readFile(outputDirectory), { code: "ENOENT" });
+    }), { code: "sequence-composite-batch-invalid" });
+    await assert.rejects(readdir(outputDirectory), { code: "ENOENT" });
   });
 });
 

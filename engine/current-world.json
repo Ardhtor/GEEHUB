@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 904,
-  "updated_at": "2026-12-25T17:39:57.894271+00:00",
+  "event_count": 906,
+  "updated_at": "2026-12-25T22:13:19.585815+00:00",
   "current_location": {
     "id": "male-harem",
     "name": "MALE HAREM",
@@ -19,9 +19,9 @@
   "focus": null,
   "actors": {
     "LUKE": {
-      "last_event_id": "world-pulse-000536",
+      "last_event_id": "world-pulse-000537",
       "type": "EVENT",
-      "at": "2026-12-25T17:39:57.745335+00:00"
+      "at": "2026-12-25T22:13:19.480336+00:00"
     },
     "TYLER": {
       "last_event_id": "world-pulse-000527",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00367",
+    "id": "northgate-campus-00368",
     "type": "EVENT",
-    "title": "THE EVENING TRAINING GROUP",
-    "body": "The training group gathers beneath the high timber roof. They move through warm-ups, careful sets and recovery work, trading observations about technique. Afterward they linger by the pool windows, making plans to walk back to the dormitory together.",
-    "at": "2026-12-25T17:39:57.894271+00:00",
+    "title": "THE LATE READING ROOM",
+    "body": "The oak reading hall settles into its evening rhythm. A student edits a short film in the lower media suite while two others compare notes at a green-shaded lamp. Someone finds a reference that had eluded the group all week and quietly sends the page number around.",
+    "at": "2026-12-25T22:13:19.585815+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "world-pulse-000487",
-      "type": "EVENT",
-      "title": "world-pulse-000487",
-      "body": "NICK: A detail returns in DISCOVERY: The fog comes closer to the road and reveals a second track just inside the trees. No traveler is visible, but a set of prints appears where the mud was smooth before.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was README.md.",
-      "at": "2026-12-16T22:39:27.928913+00:00",
-      "source": "tractus-world-engine"
-    },
-    {
-      "id": "northgate-campus-00318",
-      "type": "EVENT",
-      "title": "THE MUSIC SOCIETY REHEARSAL",
-      "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
-      "at": "2026-12-16T22:39:28.022732+00:00",
-      "source": "northgate-campus-engine"
-    },
     {
       "id": "world-pulse-000488",
       "type": "EVENT",
@@ -857,11 +841,27 @@
       "body": "The training group gathers beneath the high timber roof. They move through warm-ups, careful sets and recovery work, trading observations about technique. Afterward they linger by the pool windows, making plans to walk back to the dormitory together.",
       "at": "2026-12-25T17:39:57.894271+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000537",
+      "type": "EVENT",
+      "title": "world-pulse-000537",
+      "body": "SETH: Several scratches on the wall resolve into marks made at different times. Dust sits in the baseboard groove beside a small object someone left and did not retrieve.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-12-25T22:13:19.480336+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00368",
+      "type": "EVENT",
+      "title": "THE LATE READING ROOM",
+      "body": "The oak reading hall settles into its evening rhythm. A student edits a short film in the lower media suite while two others compare notes at a green-shaded lamp. Someone finds a reference that had eluded the group all week and quietly sends the page number around.",
+      "at": "2026-12-25T22:13:19.585815+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
-    "cycle": 134,
-    "pulse": 536,
+    "cycle": 135,
+    "pulse": 537,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

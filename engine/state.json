@@ -1,5 +1,5 @@
 {
-  "pulse": 536,
+  "pulse": 537,
   "events": [
     {
       "pulse": 1,
@@ -11628,6 +11628,37 @@
       "occurred_at": "2026-12-25T17:39:57.745335+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000537",
+      "pulse": 537,
+      "time": "2026-12-25T22:13:19.480336+00:00",
+      "actor": "LUKE",
+      "world": "DEEP LORE",
+      "region_id": "deep-lore",
+      "previous_region_id": "deep-lore",
+      "phase": "ATMOSPHERE",
+      "breath": {
+        "cycle": 135,
+        "pulse": 537,
+        "phase": "INHALE",
+        "world_phase": "ATMOSPHERE",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "take in the current place and its conditions"
+      },
+      "source": "lore/DEEP_LORE.md",
+      "desire_state": "attention",
+      "action": "SETH: Several scratches on the wall resolve into marks made at different times. Dust sits in the baseboard groove beside a small object someone left and did not retrieve.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "narrative_rule": "approach extends geography",
+      "relation": null,
+      "next_region": null,
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-25T22:13:19.480336+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -11678,12 +11709,12 @@
     "northgate-library": 463,
     "athletic-commons": 468.5
   },
-  "pressure": 1,
+  "pressure": 1.0,
   "memory": 1,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 14,
     "creative/luke-bwomph.json": 28,
-    "lore/DEEP_LORE.md": 25,
+    "lore/DEEP_LORE.md": 26,
     "world.json": 26,
     "research/embodied-scale/README.md": 26,
     "archive/male-harem/README.md": 27,
@@ -11704,9 +11735,9 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 0,
+  "phase": 1,
   "active_region": "deep-lore",
-  "current_phase": "LONG_PLAY_CROSSING",
+  "current_phase": "ATMOSPHERE",
   "current_desire_state": "attention",
   "current_question": "What does this place do while nobody intervenes?",
   "current_narrative_rule": "approach extends geography",
@@ -13030,8 +13061,8 @@
   ],
   "last_action": "write-the-unentered-place",
   "breath": {
-    "cycle": 134,
-    "pulse": 536,
+    "cycle": 135,
+    "pulse": 537,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

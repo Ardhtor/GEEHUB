@@ -3174,6 +3174,32 @@ Joey followed him out. The room behind them remained dim, not abandoned, simply 
 
 &emsp;&emsp;The blank stayed on the plan. This time it was not a forgotten task. It was an honest account of a decision they had not made.
 
+
+&emsp;&emsp;The following morning, Tyler brought one of the proposed chairs into the hall. It was a sturdy workshop chair with arms, a broad seat, and a height-adjustable base. He had not ordered a set. He wanted the men to try one before anyone spent money on furniture that looked suitable on a drawing and failed in use. Santa placed it beside the resting-room door, where there was enough space to approach from either side, and left the other chairs where they were.
+
+&emsp;&emsp;The first man to test it was Ellis. He sat, shifted his weight, and stood again without using the arms. “Comfortable,” he said, “but the seat is deeper than I expected.” He moved it back and tried again. His feet no longer rested flat. Tyler wrote down the observation, then asked whether Ellis wanted his name on the note. Ellis said yes, provided the note described his experience rather than claiming the chair would suit everyone.
+
+&emsp;&emsp;Beast approached next. He looked at the chair, then at the space between its arms. “I can sit in it,” he said, “but I don't want the arms deciding where my shoulders go.” He lowered himself carefully and found that the seat supported him, though the arms made turning awkward. He stood, pulled the chair a little farther from the wall, and tried again. The second attempt was easier. “That's a placement issue,” Tyler said. “Partly,” Beast replied. “The arms are still too close.” He did not ask for them to be removed. He asked that the next model have a wider setting and that the present chair remain available for anyone who preferred it.
+
+&emsp;&emsp;A kitchen worker came through carrying a folded cloth. He paused when he saw the trial and asked whether the chair was meant to replace the wooden one by the window. Santa said no; it was an additional option. The worker explained that the wooden chair was useful because it could be moved with one hand while carrying a tray. The new chair was heavier and its feet caught slightly on the uneven floor. Tyler tried moving it himself. The worker was right. They marked the floor for a small repair and agreed not to put the chair in the kitchen route until the surface was checked.
+
+&emsp;&emsp;“We keep finding that one improvement has a second job attached to it,” Joseph said.
+
+&emsp;&emsp;“That's why we're testing,” Rowan answered. “A purchase isn't a solution until it works where people need it.”
+
+&emsp;&emsp;They moved the chair to the resting room and tried it beside the firmer mattress requested the day before. The arms helped one man rise, but the chair blocked the cupboard when turned toward the bed. Santa asked the man whether he wanted it left there. He considered the arrangement, then said he would rather have the chair near the window, where he could sit without facing the bed. Santa moved it. The cupboard opened. The man sat down and looked out toward the courtyard.
+
+&emsp;&emsp;Nobody announced that the problem had been solved. Tyler recorded the chair's dimensions, the floor issue, the preferred position, and the fact that another user had found the arms too narrow. The supplier would be asked for a wider model and a lighter alternative. Until then, the hall would keep its existing chairs, and the trial chair would remain in the resting room by request. The decision was modest, but it had changed the procurement list: they were no longer ordering by appearance or by a single measurement.
+
+&emsp;&emsp;Before leaving, Beast returned to the eastern room for his old jacket. He had decided to take it to his own room rather than leave it among the materials. He folded it over his arm and stopped beside the plan. The chair notes had been added beneath the doorway measurements, each with a different name and a different condition. “You didn't make one answer out of them,” he said.
+
+&emsp;&emsp;“There wasn't one answer,” Joseph replied.
+
+&emsp;&emsp;Beast nodded. “Good. I don't want my body used as the reason somebody else's chair is wrong.”
+
+&emsp;&emsp;“It won't be,” Tyler said. “We'll keep the observations separate and buy what the actual use supports.”
+
+&emsp;&emsp;Beast took the jacket with him. The chair remained by the window, available but not compulsory. On the plan, the next action was not a grand redesign. It was a floor repair, two supplier questions, and another trial with the men who had asked for different things. The hall was beginning to change through decisions small enough to be checked and revised.
 ## Chapter XV — The Work That Followed
 
 &emsp;&emsp;The next morning, the hall was quiet enough for the men to hear the building settling. A chair scraped somewhere beyond the eastern doors. Someone laughed in the kitchen. The new resting room had been used through the night, and its door stood open now, with a folded blanket on the back of a chair and a pair of boots placed neatly beneath it. Nothing about the place looked finished. The route was clearer, the benches had been moved, and the first measurements were written down, but the men had already found three things they wanted changed.

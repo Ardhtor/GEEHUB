@@ -1,5 +1,5 @@
 {
-  "pulse": 533,
+  "pulse": 534,
   "events": [
     {
       "pulse": 1,
@@ -11535,6 +11535,37 @@
       "occurred_at": "2026-12-24T23:44:02.976573+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000534",
+      "pulse": 534,
+      "time": "2026-12-25T03:27:21.915202+00:00",
+      "actor": "LUKE",
+      "world": "LUKE // BWOMPH",
+      "region_id": "luke-bwomph",
+      "previous_region_id": "luke-bwomph",
+      "phase": "ATMOSPHERE",
+      "breath": {
+        "cycle": 134,
+        "pulse": 534,
+        "phase": "INHALE",
+        "world_phase": "ATMOSPHERE",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "take in the current place and its conditions"
+      },
+      "source": "creative/luke-bwomph.json",
+      "desire_state": "attention",
+      "action": "SETH: Luke stands in familiar bar-gym light, mirrors clouded at their edges and chalk pressed into the rubber floor. His shoulders fill more of the tank top, while his face remains his own.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "narrative_rule": "approach extends geography",
+      "relation": null,
+      "next_region": null,
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-25T03:27:21.915202+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -11585,11 +11616,11 @@
     "northgate-library": 463,
     "athletic-commons": 468.5
   },
-  "pressure": 1,
+  "pressure": 1.0,
   "memory": 1,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 14,
-    "creative/luke-bwomph.json": 26,
+    "creative/luke-bwomph.json": 27,
     "lore/DEEP_LORE.md": 25,
     "world.json": 25,
     "research/embodied-scale/README.md": 26,
@@ -11611,9 +11642,9 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 0,
+  "phase": 1,
   "active_region": "luke-bwomph",
-  "current_phase": "LONG_PLAY_CROSSING",
+  "current_phase": "ATMOSPHERE",
   "current_desire_state": "attention",
   "current_question": "What does this place do while nobody intervenes?",
   "current_narrative_rule": "approach extends geography",
@@ -12938,7 +12969,7 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 134,
-    "pulse": 533,
+    "pulse": 534,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

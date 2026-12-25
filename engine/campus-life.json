@@ -1,6 +1,25 @@
 {
-  "cycle": 364,
+  "cycle": 365,
   "events": [
+    {
+      "id": "northgate-campus-00365",
+      "cycle": 365,
+      "world_pulse": 534,
+      "at": "2026-12-25T03:27:22.030755+00:00",
+      "region": "northgate-university",
+      "title": "THE QUAD BETWEEN LECTURES",
+      "kind": "study",
+      "participants": [
+        "Dan Roman",
+        "Marek Ionescu",
+        "Elliot Ward"
+      ],
+      "description": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-25T03:27:22.030755+00:00",
+      "inscription": "same-event",
+      "inscription_source": "northgate-campus-engine"
+    },
     {
       "id": "northgate-campus-00364",
       "cycle": 364,
@@ -4578,50 +4597,31 @@
       "occurred_at": "2026-11-18T20:50:50.601980+00:00",
       "inscription": "same-event",
       "inscription_source": "northgate-campus-engine"
-    },
-    {
-      "id": "northgate-campus-00125",
-      "cycle": 125,
-      "world_pulse": 294,
-      "at": "2026-11-18T12:18:42.944166+00:00",
-      "region": "athletic-commons",
-      "title": "OPEN GYM AND RECOVERY",
-      "kind": "training",
-      "participants": [
-        "Dan Roman",
-        "Adrian Varga",
-        "Noah Bell"
-      ],
-      "description": "The Commons holds an open session for anyone who wants to train. Experienced students help newcomers set up safely, and the recovery wing stays busy with stretching and quiet conversation. The strongest presence in the room is not a contest; it is the ease of people who know one another.",
-      "status": "OCCURRED_AND_INSCRIBED",
-      "occurred_at": "2026-11-18T12:18:42.944166+00:00",
-      "inscription": "same-event",
-      "inscription_source": "northgate-campus-engine"
     }
   ],
   "attendance": {
-    "Dan Roman": 280,
-    "Marek Ionescu": 196,
-    "Elliot Ward": 224,
+    "Dan Roman": 281,
+    "Marek Ionescu": 197,
+    "Elliot Ward": 225,
     "Noah Bell": 224,
     "Adrian Varga": 224
   },
   "last_event": {
-    "id": "northgate-campus-00364",
-    "cycle": 364,
-    "world_pulse": 533,
-    "at": "2026-12-24T23:44:03.139560+00:00",
-    "region": "northgate-library",
-    "title": "THE ARCHIVE IS OPEN",
-    "kind": "archive",
+    "id": "northgate-campus-00365",
+    "cycle": 365,
+    "world_pulse": 534,
+    "at": "2026-12-25T03:27:22.030755+00:00",
+    "region": "northgate-university",
+    "title": "THE QUAD BETWEEN LECTURES",
+    "kind": "study",
     "participants": [
+      "Dan Roman",
       "Marek Ionescu",
-      "Elliot Ward",
-      "Dan Roman"
+      "Elliot Ward"
     ],
-    "description": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
+    "description": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
     "status": "OCCURRED_AND_INSCRIBED",
-    "occurred_at": "2026-12-24T23:44:03.139560+00:00",
+    "occurred_at": "2026-12-25T03:27:22.030755+00:00",
     "inscription": "same-event",
     "inscription_source": "northgate-campus-engine"
   },

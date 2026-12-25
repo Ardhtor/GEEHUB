@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 898,
-  "updated_at": "2026-12-24T23:44:03.139560+00:00",
+  "event_count": 900,
+  "updated_at": "2026-12-25T03:27:22.030755+00:00",
   "current_location": {
     "id": "male-harem",
     "name": "MALE HAREM",
@@ -19,9 +19,9 @@
   "focus": null,
   "actors": {
     "LUKE": {
-      "last_event_id": "world-pulse-000533",
+      "last_event_id": "world-pulse-000534",
       "type": "EVENT",
-      "at": "2026-12-24T23:44:02.976573+00:00"
+      "at": "2026-12-25T03:27:21.915202+00:00"
     },
     "TYLER": {
       "last_event_id": "world-pulse-000527",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00364",
+    "id": "northgate-campus-00365",
     "type": "EVENT",
-    "title": "THE ARCHIVE IS OPEN",
-    "body": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
-    "at": "2026-12-24T23:44:03.139560+00:00",
+    "title": "THE QUAD BETWEEN LECTURES",
+    "body": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
+    "at": "2026-12-25T03:27:22.030755+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "world-pulse-000484",
-      "type": "EVENT",
-      "title": "world-pulse-000484",
-      "body": "SETH: A line becomes visible between THE COMPLEX and DISCOVERY. The archive names the relation \"THE WORLD LEAVES A TRACE\".\n\nNICK: Every visit adds a small piece of history instead of resetting the scene. The current place remains visible; the route is open, but nobody has crossed it yet.",
-      "at": "2026-12-16T19:48:48.883626+00:00",
-      "source": "tractus-world-engine"
-    },
-    {
-      "id": "northgate-campus-00315",
-      "type": "EVENT",
-      "title": "THE EVENING TRAINING GROUP",
-      "body": "The training group gathers beneath the high timber roof. They move through warm-ups, careful sets and recovery work, trading observations about technique. Afterward they linger by the pool windows, making plans to walk back to the dormitory together.",
-      "at": "2026-12-16T19:48:49.022509+00:00",
-      "source": "northgate-campus-engine"
-    },
     {
       "id": "world-pulse-000485",
       "type": "EVENT",
@@ -857,11 +841,27 @@
       "body": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
       "at": "2026-12-24T23:44:03.139560+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000534",
+      "type": "EVENT",
+      "title": "world-pulse-000534",
+      "body": "SETH: Luke stands in familiar bar-gym light, mirrors clouded at their edges and chalk pressed into the rubber floor. His shoulders fill more of the tank top, while his face remains his own.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-12-25T03:27:21.915202+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00365",
+      "type": "EVENT",
+      "title": "THE QUAD BETWEEN LECTURES",
+      "body": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
+      "at": "2026-12-25T03:27:22.030755+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
     "cycle": 134,
-    "pulse": 533,
+    "pulse": 534,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

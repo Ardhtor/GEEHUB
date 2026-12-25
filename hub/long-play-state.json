@@ -4,12 +4,24 @@
   "status": "ACTIVE",
   "rule": "Each scheduled cycle advances the inherited world one step. Nothing is reset; each cycle appends memory and queues concrete renderer work.",
   "cadence": "15 minutes",
-  "cycle": 325,
-  "currentAgent": "chase",
-  "currentRegion": "luke-bwomph",
-  "scale": 23.3,
-  "lastRun": "2026-12-25T17:38:08.759Z",
+  "cycle": 326,
+  "currentAgent": "luke",
+  "currentRegion": "deep-lore",
+  "scale": 23.33,
+  "lastRun": "2026-12-25T22:12:08.687Z",
   "history": [
+    {
+      "cycle": 326,
+      "agent": "luke",
+      "previousRegion": "luke-bwomph",
+      "region": "deep-lore",
+      "relation": "THE FACE REMAINS",
+      "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+      "priorScale": 23.3,
+      "scale": 23.33,
+      "recording": "scheduled-recording-00326",
+      "at": "2026-12-25T22:12:08.687Z"
+    },
     {
       "cycle": 325,
       "agent": "chase",
@@ -1197,25 +1209,13 @@
       "scale": 16.98,
       "recording": "scheduled-recording-00227",
       "at": "2026-11-21T08:48:40.111Z"
-    },
-    {
-      "cycle": 226,
-      "agent": "luke",
-      "previousRegion": "cat-gardens",
-      "region": "cedar-house",
-      "relation": "GOOD LUCK HAS WHISKERS",
-      "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-      "priorScale": 16.9,
-      "scale": 16.93,
-      "recording": "scheduled-recording-00226",
-      "at": "2026-11-21T01:40:24.470Z"
     }
   ],
-  "previousRegion": "growth",
-  "relation": "HYPEER BASELINE",
+  "previousRegion": "luke-bwomph",
+  "relation": "THE FACE REMAINS",
   "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
   "regionVisits": {
-    "deep-lore": 17,
+    "deep-lore": 18,
     "kingdom-land": 2,
     "colossal-escalation": 19,
     "embodied-scale": 18,
@@ -1240,7 +1240,7 @@
     "athletic-commons": 11
   },
   "lastRegionAt": {
-    "deep-lore": "2026-12-21T04:10:20.067140+00:00",
+    "deep-lore": "2026-12-25T22:12:08.687Z",
     "kingdom-land": "2026-10-10T23:39:46.635Z",
     "colossal-escalation": "2026-12-01T01:23:46.860700+00:00",
     "embodied-scale": "2026-12-24T19:28:05.002086+00:00",
@@ -1253,7 +1253,7 @@
     "male-harem": "2026-12-24T12:50:25.547293+00:00",
     "beefythiq": "2026-12-18T16:48:41.049765+00:00",
     "bodylounger": "2026-12-24T05:44:58.709598+00:00",
-    "luke-bwomph": "2026-12-25T17:38:08.759Z",
+    "luke-bwomph": "2026-12-25T17:39:57.745335+00:00",
     "joseph-signal": "2026-11-03T23:44:57+01:00",
     "joseph-kirk-continuity": "2026-11-03T23:55:00+01:00",
     "asset-intake-2026-11-03": "2026-11-03T23:58:00+01:00",

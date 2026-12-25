@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00324.json",
+  "activeRecording": "./recordings/scheduled-recording-00325.json",
   "activeEncounter": {
-    "regionId": "growth",
-    "regionName": "GROWTH CANVAS",
+    "regionId": "luke-bwomph",
+    "regionName": "LUKE // BWOMPH",
     "subject": {
-      "agent": "joseph",
-      "scale": 23.26,
+      "agent": "chase",
+      "scale": 23.3,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / LUKE // BWOMPH → GROWTH CANVAS / JOSEPH",
+    "intent": "LONG PLAY / GROWTH CANVAS → LUKE // BWOMPH / CHASE",
     "continuity": [
       "face",
       "identity",
@@ -21,13 +21,13 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 23.14× → 23.26×",
-      "LUKE // BWOMPH → GROWTH CANVAS",
+      "scale 23.26× → 23.30×",
+      "GROWTH CANVAS → LUKE // BWOMPH",
       "relation: HYPEER BASELINE",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
-    "previousRegionId": "luke-bwomph"
+    "previousRegionId": "growth"
   },
   "rendererContract": "./renderer-contract.json",
   "rendererQueues": {
@@ -37,18 +37,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-12-25T10:59:24.949Z",
+  "snapshot": "2026-12-25T17:38:08.759Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 324,
-    "agent": "joseph",
-    "previousRegionId": "luke-bwomph",
-    "regionId": "growth",
+    "cycle": 325,
+    "agent": "chase",
+    "previousRegionId": "growth",
+    "regionId": "luke-bwomph",
     "relation": "HYPEER BASELINE",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 23.14,
-    "scale": 23.26,
-    "recording": "scheduled-recording-00324",
-    "at": "2026-12-25T10:59:24.949Z"
+    "previousScale": 23.26,
+    "scale": 23.3,
+    "recording": "scheduled-recording-00325",
+    "at": "2026-12-25T17:38:08.759Z"
   }
 }

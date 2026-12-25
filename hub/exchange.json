@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-24T23:43:16.675Z",
+  "generated": "2026-12-25T03:26:26.071Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00323",
+      "at": "2026-12-25T03:26:26.071Z",
+      "from": "geehub-long-play",
+      "to": "andrew",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / GROWTH CANVAS → LUKE // BWOMPH / ANDREW",
+      "body": "The world crossed the existing relation \"HYPEER BASELINE\" from GROWTH CANVAS into LUKE // BWOMPH. Scale increased from 23.06× to 23.14×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00323",
+      "live": true,
+      "regionId": "luke-bwomph",
+      "previousRegionId": "growth",
+      "relation": "HYPEER BASELINE"
+    },
     {
       "id": "scheduled-long-play-00322",
       "at": "2026-12-24T23:43:16.675Z",
@@ -1488,21 +1503,6 @@
       "regionId": "founders-dormitory",
       "previousRegionId": "cat-gardens",
       "relation": "THE DORM GARDEN PATH"
-    },
-    {
-      "id": "scheduled-long-play-00223",
-      "at": "2026-11-20T03:20:42.165Z",
-      "from": "geehub-long-play",
-      "to": "andrew",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / THE COMMON TABLE → NORTHGATE LIBRARY / ANDREW",
-      "body": "The world crossed the existing relation \"CAMPUS AFTER HOURS\" from THE COMMON TABLE into NORTHGATE LIBRARY. Scale increased from 16.66× to 16.74×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00223",
-      "live": true,
-      "regionId": "northgate-library",
-      "previousRegionId": "common-table",
-      "relation": "CAMPUS AFTER HOURS"
     }
   ]
 }

@@ -10564,3 +10564,106 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 &emsp;&emsp;They left the key where it was. In the room at the end of the hall, Chase was laughing at something Luke had said. Michael was telling them to keep their voices down. The house did not become a lesson because a story had been told in it. It remained an inn, with its old stairs and warm pipes and a kettle that took too long to boil.
 
 &emsp;&emsp;In the morning they would continue west. Robert would meet them at the station, and the two paths would still be waiting. For now, they had heard one more account, and had let it remain the size of the life it described.
+
+
+## Chapter LXXVI — The Station at the End of the Road
+
+&emsp;&emsp;The survey station was smaller than Chase had imagined. He had pictured a tower, or at least a building with a brass instrument mounted on its roof. Instead there was a low stone structure beyond a cattle grid, a weatherboard office with a green door, and a strip of hard ground where the grass had been worn away by people carrying equipment. The western hills rose behind it without offering any explanation.
+
+&emsp;&emsp;Robert was waiting beside a utility vehicle. He had brought two cases, a folded tripod, and a paper bag that smelled of coffee. He greeted the men individually, not as if he were taking attendance but as if he had been expecting each of them to arrive in his own time.
+
+&emsp;&emsp;“You made it,” he said to Kirk.
+
+&emsp;&emsp;“Eventually.”
+
+&emsp;&emsp;“That's the usual way.”
+
+&emsp;&emsp;Robert looked at Chase. “And you must be the one with the map.”
+
+&emsp;&emsp;“I'm the one with several maps. Their agreement is limited.”
+
+&emsp;&emsp;“Good. We can work with that.”
+
+&emsp;&emsp;Dusty handed over the folded receipt-map. Robert studied it without immediately correcting the proportions. The two paths had been drawn in grease pencil, one passing behind a stand of trees and the other crossing the open ground. Chase had marked the place where the paths seemed to occupy the same view. A coffee stain covered the lower corner.
+
+&emsp;&emsp;“This is an account of what you saw,” Robert said. “It isn't a survey.”
+
+&emsp;&emsp;“We know,” Dusty replied.
+
+&emsp;&emsp;“I expect you do. I'm saying it because the distinction will matter once we start comparing records.”
+
+&emsp;&emsp;They unloaded the cases. Michael and Luke carried the heavier one between them, adjusting their grip at the gate without discussion. Nico brought the tripod. Gabe held the door while Joseph moved a box of paper inside. Kirk stayed near the map, watching the marks on it become less certain in the ordinary daylight.
+
+&emsp;&emsp;Inside, the station smelled of dust, warm wiring, and old timber. A long table stood beneath the window. Robert cleared a space and laid out a new site plan, then placed Chase's map beside it. The official plan showed one western path and a service track. It did not show the second route.
+
+&emsp;&emsp;“That doesn't mean it wasn't there,” Chase said.
+
+&emsp;&emsp;“No,” Robert said. “It means this document doesn't record it.”
+
+&emsp;&emsp;“You make that sound very simple.”
+
+&emsp;&emsp;“It is simple. The consequences aren't.”
+
+&emsp;&emsp;Robert explained the revised procedure. They would establish a fixed observation point, record the positions of the instruments, and make independent descriptions before anyone compared notes. No one would enter either apparent route. If the view changed, they would record the change rather than follow it. If nothing happened, that too would be recorded. The station had permission to observe the clearing from the marked boundary; it had no authority to turn an uncertain appearance into a passage.
+
+&emsp;&emsp;“And if we disagree about what we're seeing?” Gabe asked.
+
+&emsp;&emsp;“Then we keep the disagreement. We don't vote on the landscape.”
+
+&emsp;&emsp;Chase laughed. “I like him.”
+
+&emsp;&emsp;“You like anyone who doesn't confiscate your map,” Dusty said.
+
+&emsp;&emsp;They walked out to the boundary in a loose line. The ground sloped gently toward the trees. Beyond the marker, the familiar clearing was visible through a break in the branches. Kirk recognised the pale trunk at its edge, the dark patch of exposed earth, and the place where the two routes had seemed to separate. Today there was one path. It ran west and disappeared behind the trees.
+
+&emsp;&emsp;“That's what I see,” Michael said.
+
+&emsp;&emsp;“Same,” said Luke.
+
+&emsp;&emsp;Joseph did not answer. He shifted one step to the left, then back. “I see the path, but I can't tell whether the ground beyond it is the same ground I remember.”
+
+&emsp;&emsp;Robert asked him to describe only what was visible. Joseph did so, slowly. Kirk wrote the words down without improving them. On the next sheet, Gabe recorded a different description. Dusty noted the position of a branch that had not appeared in Chase's earlier drawing. Nico measured the distance between two markers. Nobody tried to make the accounts agree.
+
+&emsp;&emsp;The view altered when a cloud passed over the sun. It was not dramatic. The pale trunk became grey; the open ground lost its contrast; the path seemed to narrow. Then the light returned. Chase looked down at his map, and when he looked up again he said that the second route was present.
+
+&emsp;&emsp;No one moved.
+
+&emsp;&emsp;Kirk could see why Chase said it. A line of ground seemed to continue behind the trees at an angle that did not belong to the visible path. But it might have been a shadow, a gap between trunks, or the remembered arrangement laid over the present one. He wrote that down too. The sentence looked unsatisfactory on the page. It was also the most honest one he had.
+
+&emsp;&emsp;Robert checked the instrument readings and asked each man to confirm his position. The readings remained within the range they had established for the equipment. No alarm sounded. Nothing in the station changed. The apparent second route persisted for less than a minute, then could no longer be distinguished from the trees.
+
+&emsp;&emsp;“Did anyone see a person?” Robert asked.
+
+&emsp;&emsp;“No,” said Michael.
+
+&emsp;&emsp;“A vehicle?”
+
+&emsp;&emsp;“No.”
+
+&emsp;&emsp;“Movement along either path?”
+
+&emsp;&emsp;“No,” Kirk said. “Only the view changing.”
+
+&emsp;&emsp;Robert wrote that down. He did not call it a breakthrough. He did not call it nothing.
+
+&emsp;&emsp;Back at the station, the men compared their independent accounts. Joseph's description included a patch of ground that Gabe had not seen. Gabe had noticed the branch Dusty had marked, but placed it farther from the boundary. Luke's account was brief and certain about the light, uncertain about the path. Chase had drawn the second route more clearly than anyone else, though he could not say whether he had seen its edge or remembered it.
+
+&emsp;&emsp;“I want to go back tomorrow,” Chase said.
+
+&emsp;&emsp;“We can request another session,” Robert replied. “We won't promise an outcome, and we won't go beyond the boundary.”
+
+&emsp;&emsp;“I didn't ask to cross it.”
+
+&emsp;&emsp;“I know. I'm telling everyone the same thing.”
+
+&emsp;&emsp;Michael put the kettle on. The ordinary click of its switch seemed unusually definite after the quiet outside. Dusty began sorting the pages into separate folders. Kirk kept his first description apart from the comparison notes. He had written that the second path was not visible, then that it was, then that it might have been a memory. He left all three statements where they were.
+
+&emsp;&emsp;At the table, Robert asked who had the next tale. The question changed the room. Chase looked at Kirk, as if expecting him to nominate someone, but Kirk only shook his head.
+
+&emsp;&emsp;“Not me,” he said. “I've spent the morning writing down what I don't know.”
+
+&emsp;&emsp;Joseph poured the coffee. “That sounds like a tale already.”
+
+&emsp;&emsp;“It isn't one yet.”
+
+&emsp;&emsp;Outside, the western path remained a single path. The station kept its records, the kettle cooled, and the men began to decide where they would sleep. Robert would submit the request for another observation. Until permission came, the boundary would hold. No one mistook the restraint for an answer.

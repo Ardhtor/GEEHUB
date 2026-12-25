@@ -665,3 +665,14 @@ At the camera bench, the batch receipt has two layers of testimony. The outer ma
 This is a test added to `camera-registration-files.test.js`, committed as `da82f68`. It is designed to protect against a future adapter that might accidentally promote a synthetic fixture by changing only summary booleans. The test has not yet run in CI or locally, so the workshop records a new guard in its plans, not a newly proven runtime behavior. The production batch worker and its separate FFmpeg-backed tests remain distinct from this camera/scene-plate fixture.
 
 The next work remains the real join: construct the camera fixture's queued job and source-bound plan bundle, use an actual synthetic source video and extraction, call `renderGrowthFrameBatchFiles()`, and carry its persisted receipt through camera and plate composition. The source footage remains untouched; anatomical mask meaning, convincing physique growth, Resolve execution, and export are still unverified.
+
+## 2026-12-25 — The camera bench stops borrowing the courier's seal
+
+The camera-registration room had a convincing scene-plate fixture, but its last door was marked with a seal it had not earned. Its batch helper assembled PNG layers directly and wrote a synthetic source-derivation receipt. The receipt correctly said that FFmpeg had not run and that the source pixels had not been revalidated. The sequence compositor refused it, as it should.
+
+The package run on the preceding test commit made the mismatch visible: 231 Node tests ran; 228 passed, while three camera-integration tests failed. One mutation test wrote the two characters backslash and n where a JSON newline was intended, so its receipt could no longer be parsed. Two other assertions expected a synthetic receipt to pass a production preflight. The production batch worker's separate FFmpeg-backed composition test passed in that same run.
+
+The camera fixture has been corrected at the boundary. The JSON mutation now writes a real newline. The synthetic camera path asserts that its derivation flags remain false and that sequence composition refuses it before creating an output directory. The mask-mutation case likewise cannot cross the synthetic batch gate. The workshop now distinguishes a measured camera and a reconstructed plate from a source-video extraction that never occurred.
+
+Evidence: test changes are committed as [b614deff0799e46b06deb82fd9c7a6acbf3903ad](https://github.com/Ardhtor/GEEHUB/commit/b614deff0799e46b06deb82fd9c7a6acbf3903ad). The next package run has not yet reported. No local Node suite, personal footage, Dropbox mirror, or Resolve session was run in this pass. The next step is to read the new CI result and, if green, build a genuine source-video fixture for the camera-to-plate route rather than weakening the provenance gate.
+

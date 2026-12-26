@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090c0f">
+<title>GEEHUB / BLENDER IMAGE STUDIO</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+:root{color-scheme:dark}body{margin:0;background:#080c10;color:#e5ebef;font:15px/1.5 system-ui,sans-serif}
+.shell{max-width:1180px;margin:auto;padding:28px 24px 60px}.top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #26313a;padding-bottom:18px}.top a,.links a{color:#9bb9c6;text-decoration:none}.eyebrow{font-size:11px;letter-spacing:.16em;color:#91a6b2}.intro{padding:28px 0 22px}.intro h1{font-size:clamp(28px,5vw,48px);font-weight:500;letter-spacing:-.04em;margin:8px 0}.intro p{max-width:680px;color:#aab7c0}
+.layout{display:grid;grid-template-columns:minmax(280px,390px) 1fr;gap:20px}.panel,.preview{background:#10171d;border:1px solid #26313a;border-radius:12px;padding:18px}.panel h2{font-size:14px;letter-spacing:.12em;font-weight:600;margin:0 0 16px}.field{display:grid;gap:5px;margin:13px 0}.field label{font-size:12px;color:#b6c3ca;display:flex;justify-content:space-between}.field input[type=text],.field select,.field textarea{width:100%;box-sizing:border-box;background:#080e13;color:#e5ebef;border:1px solid #33414b;border-radius:7px;padding:10px;font:inherit}.field input[type=range]{width:100%;accent-color:#8baeb9}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.run{width:100%;padding:13px;border:0;border-radius:7px;background:#b6d0d8;color:#10191d;font-weight:700;letter-spacing:.08em;cursor:pointer;margin-top:12px}.run:disabled{opacity:.5;cursor:wait}.status{font-size:12px;color:#a8b7bf;margin:12px 0;min-height:20px}.preview{min-height:620px;display:flex;flex-direction:column}.preview img{width:100%;height:auto;max-height:780px;object-fit:contain;border-radius:8px;background:#070a0d}.empty{flex:1;display:grid;place-items:center;color:#6f808b;text-align:center;min-height:400px}.links{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px;font-size:13px}.foot{color:#71818a;font-size:12px;margin-top:24px;border-top:1px solid #26313a;padding-top:16px}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.preview{min-height:400px}}
+</style>
+</head>
+<body>
+<main class="shell">
+<header class="top"><a href="../index.html">← GEEHUB</a><span class="eyebrow">PROCEDURAL 3D / BLENDER</span><a href="./image-studio.html">DIFFUSION STUDIO ↗</a></header>
+<section class="intro"><div class="eyebrow">BLENDER IS THE RENDERER</div><h1>Build the image in 3D.</h1><p>Shape an adult character, set the camera and environment, then render a real Blender scene. Each job retains both the PNG and its editable .blend project in the GEEHUB production library.</p></section>
+<div class="layout">
+<section class="panel">
+<h2>SUBJECT / PROPORTIONS</h2>
+<div class="field"><label for="prompt">SCENE DIRECTION</label><textarea id="prompt" rows="3" placeholder="A monumental bodybuilder in a quiet, sunlit training hall."></textarea></div>
+<div class="field"><label for="body">OVERALL PHYSIQUE <output id="bodyV">1.35×</output></label><input id="body" type="range" min=".8" max="2.6" step=".05" value="1.35"></div>
+<div class="field"><label for="shoulders">SHOULDER SPAN <output id="shouldersV">1.35×</output></label><input id="shoulders" type="range" min=".75" max="1.9" step=".05" value="1.35"></div>
+<div class="field"><label for="chest">CHEST DEPTH <output id="chestV">1.35×</output></label><input id="chest" type="range" min=".75" max="2" step=".05" value="1.35"></div>
+<div class="field"><label for="arms">ARM MASS <output id="armsV">1.4×</output></label><input id="arms" type="range" min=".75" max="2.1" step=".05" value="1.4"></div>
+<div class="field"><label for="legs">LEG MASS <output id="legsV">1.2×</output></label><input id="legs" type="range" min=".75" max="1.8" step=".05" value="1.2"></div>
+<div class="pair">
+<div class="field"><label for="pose">POSE</label><select id="pose"><option value="relaxed">Relaxed standing</option><option value="front_double_biceps">Front double biceps</option></select></div>
+<div class="field"><label for="camera">CAMERA</label><select id="camera"><option value="three_quarter">Human-height 3/4</option><option value="front">Straight-on</option><option value="side">Side profile</option></select></div>
+</div>
+<div class="pair">
+<div class="field"><label for="environment">ENVIRONMENT</label><select id="environment"><option value="studio">Dark studio</option><option value="gym">Training hall</option></select></div>
+<div class="field"><label for="resolution">OUTPUT</label><select id="resolution"><option value="1024">1024 × 1536</option><option value="768">768 × 1152</option><option value="1536">1536 × 2048</option></select></div>
+</div>
+<button class="run" id="render">RENDER WITH BLENDER</button>
+<div class="status" id="status" role="status">READY / LOCAL BLENDER REQUIRED</div>
+</section>
+<section class="preview">
+<div class="eyebrow">RENDERED ARTIFACT</div>
+<div id="result" class="empty">The render will appear here.<br>Both the image and editable scene are retained.</div>
+<div id="links" class="links"></div>
+</section>
+</div>
+<footer class="foot">REQUIRES BLENDER 4.x ON THE MACHINE RUNNING THE GEEHUB SERVER. Set GEEHUB_BLENDER to the executable path when Blender is not on PATH. RENDERS ARE MARKED REVIEW REQUIRED.</footer>
+</main>
+<script src="./blender-image-studio.js"></script>
+</body></html>

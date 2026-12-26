@@ -23,7 +23,8 @@ class PublisherEditionTests(unittest.TestCase):
             "sectionLines": [
                 {"sectionId": "chapter-a", "sectionLine": 0, "markdown": "## Chapter A"},
                 {"sectionId": "chapter-a", "sectionLine": 1, "markdown": "First developed paragraph."},
-                {"sectionId": "chapter-a", "sectionLine": 2, "markdown": "Second developed paragraph."},
+                {"sectionId": "chapter-a", "sectionLine": 2, "markdown": ""},
+                {"sectionId": "chapter-a", "sectionLine": 3, "markdown": "Second developed paragraph."},
             ],
         }
         markdown, provenance = paper_snapshot_to_markdown(snapshot)

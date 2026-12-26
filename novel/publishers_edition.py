@@ -206,6 +206,13 @@ def main() -> int:
         markdown = raw
 
     chapters = parse_chapters(markdown)
+    if provenance:
+        by_line = {item["start_line"]: item for item in provenance}
+        for chapter in chapters:
+            source = by_line.get(chapter["heading_line"])
+            if source:
+                chapter["section_id"] = source["section_id"]
+                chapter["display_path"] = source["display_path"]
     decisions = json.loads(args.decisions.read_text(encoding="utf-8")) if args.decisions else {}
     included, excluded = apply_decisions(chapters, decisions)
     chapter_audits = [audit_chapter(chapter, i) for i, chapter in enumerate(chapters, 1)]

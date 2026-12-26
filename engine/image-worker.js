@@ -49,6 +49,7 @@
   const state = {
     running: false,
     last: null,
+    lastDataUrl: '',
     sourceDataUrl: '',
     sourceName: '',
     sourceBytes: 0,
@@ -164,7 +165,7 @@
         '<label class="image-worker-wide">EDIT INSTRUCTION<textarea id="imagePrompt" rows="4">' + esc(state.prompt) + '</textarea></label>' +
         '<label class="image-worker-wide">SCENE LOCATIONS / ONE PER LINE<textarea id="imageSceneLocations" rows="4" placeholder="sunlit gym floor\nquiet lakeside path\nlarge stone courtyard">' + esc(state.sceneLocations) + '</textarea></label>' +
         '<label class="image-worker-strength">EDIT STRENGTH <span id="imageStrengthValue">0.62</span><input id="imageStrength" type="range" min="0.20" max="0.75" step="0.05" value="0.62"></label>' +
-        '<div class="image-worker-actions"><button id="buildImage" class="run-button" type="button" ' + (state.running ? 'disabled' : '') + '>' + (state.sourceDataUrl ? 'EDIT SOURCE IMAGE' : 'BUILD NEW IMAGE') + '</button><button id="buildSceneSeries" class="run-button" type="button" ' + (state.running ? 'disabled' : '') + '>BUILD SCENE SERIES</button></div>' +
+        '<div class="image-worker-actions"><button id="buildImage" class="run-button" type="button" ' + (state.running ? 'disabled' : '') + '>' + (state.sourceDataUrl ? 'EDIT SOURCE IMAGE' : 'BUILD NEW IMAGE') + '</button><button id="buildGrowthSeries" class="run-button" type="button" ' + (state.running ? 'disabled' : '') + '>PROGRESSIVE GROWTH SERIES</button><button id="buildSceneSeries" class="run-button" type="button" ' + (state.running ? 'disabled' : '') + '>BUILD SCENE SERIES</button></div>' +
       '</div>' +
       '<div class="image-worker-media-grid">' +
         '<div class="image-worker-source"><div class="image-worker-panel-label">SOURCE</div>' + sourcePanel + '</div>' +
@@ -218,6 +219,7 @@
     });
 
     host.querySelector('#buildSceneSeries').addEventListener('click', () => buildSceneSeries());
+    host.querySelector('#buildGrowthSeries').addEventListener('click', () => buildProgressiveGrowthSeries());
 
     host.querySelector('#imagePhysiqueProfile').addEventListener('change', event => {
       state.selectedProfileId = event.target.value;
@@ -307,12 +309,13 @@
       }
     }
     const sourceDataUrl = detail?.sourceDataUrl || state.sourceDataUrl;
+    const sourceDimensions = sourceDataUrl ? await imageDimensions(sourceDataUrl) : null;
     const sourceFile = sourceDataUrl ? {
-      name: state.sourceName,
-      bytes: state.sourceBytes,
+      name: detail?.parentArtifactId ? 'previous-generated-stage' : state.sourceName,
+      bytes: detail?.parentArtifactId ? null : state.sourceBytes,
       type: sourceDataUrl.slice(5, sourceDataUrl.indexOf(';')),
-      width: state.sourceWidth,
-      height: state.sourceHeight
+      width: sourceDimensions.width,
+      height: sourceDimensions.height
     } : null;
     const denoisingStrength = Number(host.querySelector('#imageStrength')?.value || 0.62);
     const mode = sourceDataUrl ? 'IMAGE_TO_IMAGE' : 'TEXT_TO_IMAGE';
@@ -330,6 +333,8 @@
     job.seriesIndex = detail?.seriesIndex || null;
     job.seriesCount = detail?.seriesCount || null;
     job.growthState = detail?.growthState || null;
+    job.parentArtifactId = detail?.parentArtifactId || null;
+    job.seriesMode = detail?.seriesMode || null;
     upsertJob(job);
     const result = host.querySelector('#imageResult');
     if (result) result.innerHTML = '<div class="image-worker-panel-label">RESULT</div><span>JOB CREATED / CONTACTING VISUAL ENGINE…</span>';
@@ -395,7 +400,9 @@
             seriesId: detail?.seriesId || null,
             seriesIndex: detail?.seriesIndex || null,
             seriesCount: detail?.seriesCount || null,
-            growthState: detail?.growthState || null
+            growthState: detail?.growthState || null,
+            parentArtifactId: detail?.parentArtifactId || null,
+            seriesMode: detail?.seriesMode || null
           }
         })
       });
@@ -406,6 +413,7 @@
         throw new Error('MEDIA_PERSISTENCE_FAILED: ' + (mediaReceipt.error || mediaResponse.status));
       }
 
+      state.lastDataUrl = generatedDataUrl;
       job.status = 'RETURNED_AND_INSCRIBED';
       job.reviewStatus = 'REVIEW_REQUIRED';
       job.returnedAt = Date.now();
@@ -441,6 +449,8 @@
           seriesIndex: detail?.seriesIndex || null,
           seriesCount: detail?.seriesCount || null,
           growthState: detail?.growthState || null,
+          parentArtifactId: detail?.parentArtifactId || null,
+          seriesMode: detail?.seriesMode || null,
           mediaPath: mediaReceipt.media_path,
           mediaSha256: mediaReceipt.sha256,
           sourceReference: mediaReceipt.source_reference || null
@@ -486,6 +496,61 @@
     state.running = false;
     render();
     return job;
+  }
+
+  async function buildProgressiveGrowthSeries() {
+    if (state.running) return;
+    if (!state.sourceDataUrl) {
+      state.last = {title:'PROGRESSIVE GROWTH', html:'<span>SELECT A MASTER IMAGE FIRST. Each stage will inherit the preceding returned image.</span>'};
+      render();
+      return;
+    }
+    const basePrompt = host.querySelector('#imagePrompt')?.value || state.prompt;
+    const strength = Number(host.querySelector('#imageStrength')?.value || 0.62);
+    const stages = [
+      {label:'SETTLING / +12%', growthState:{stage:1,relativeGrowth:12,focus:['shoulder breadth','chest depth','arm fullness']}},
+      {label:'EXPANSION / +28%', growthState:{stage:2,relativeGrowth:28,focus:['rounded pectoral volume','deltoid width','upper-arm mass','thigh support']}},
+      {label:'NEW BASELINE / +48%', growthState:{stage:3,relativeGrowth:48,focus:['integrated torso thickness','chest projection','shoulder span','arms and legs in balance']}},
+      {label:'HYPER BASELINE / +70%', growthState:{stage:4,relativeGrowth:70,focus:['overall muscular scale','full-body proportion','coherent support and reach']}}
+    ];
+    const seriesId = 'growth-series-' + Date.now();
+    let parentDataUrl = state.sourceDataUrl;
+    let parentArtifactId = null;
+    const completed = [];
+    for (let index = 0; index < stages.length; index += 1) {
+      const stage = stages[index];
+      const prompt = [
+        basePrompt,
+        'PROGRESSIVE GROWTH STAGE ' + (index + 1) + ' OF ' + stages.length + ' / ' + stage.label + '.',
+        'Continue the same adult man from the immediately preceding image. This is a cumulative next stage, not a fresh interpretation of the original.',
+        'Preserve face, hair, expression, age, identity, pose, camera height, lens perspective, framing, lighting and setting unless a tiny anatomical adjustment is required for believable growth.',
+        'Develop the physique by ' + stage.growthState.relativeGrowth + ' percent relative to the master baseline as an artistic stage target, not a measured real-world claim. Focus: ' + stage.growthState.focus.join(', ') + '.',
+        'Growth is distributed and anatomically connected: shoulders, pectorals, deltoids, arms, torso, hips, thighs and calves remain coherent. Do not shrink the head, compress the torso, shorten the legs, enlarge the feet disproportionately, or inflate every region uniformly.',
+        'Keep natural skin pores and fine body hair, realistic soft tissue and believable contact with clothing and surroundings. No reptilian, tiled, mesh or triangular-lattice skin artifacts.',
+        'The camera remains at natural human eye height with a level horizon. Full-body framing and feet remain visible when the source composition permits.'
+      ].join(' ');
+      const result = await build({
+        title: stage.label,
+        prompt,
+        sourceDataUrl: parentDataUrl,
+        seriesId,
+        seriesMode:'PROGRESSIVE_GROWTH_CHAIN',
+        seriesIndex:index + 1,
+        seriesCount:stages.length,
+        growthState:stage.growthState,
+        parentArtifactId,
+        denoisingStrength:strength
+      });
+      if (result?.status !== 'RETURNED_AND_INSCRIBED' || !state.lastDataUrl) break;
+      completed.push(stage.label);
+      parentDataUrl = state.lastDataUrl;
+      parentArtifactId = result.id;
+    }
+    state.last = {
+      title:'PROGRESSIVE GROWTH / ' + completed.length + ' OF ' + stages.length,
+      html:'<div class="image-worker-return">' + (completed.length === stages.length ? 'FOUR CUMULATIVE STAGES RETURNED AND INSCRIBED.' : 'SERIES PAUSED / ' + completed.length + ' OF ' + stages.length + ' STAGES RETURNED.') + ' Each stage used the preceding generated image as its source. The original master remains unchanged.</div>'
+    };
+    render();
   }
 
   async function buildSceneSeries() {

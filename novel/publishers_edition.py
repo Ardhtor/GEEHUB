@@ -80,7 +80,7 @@ def paper_snapshot_to_markdown(data: dict[str, Any]) -> tuple[str, list[dict[str
 
 def parse_chapters(markdown: str) -> list[dict[str, Any]]:
     lines = markdown.splitlines()
-    starts = [i for i, line in enumerate(lines) if HEADING.match(line)]
+    starts = [i for i, line in enumerate(lines) if (match := HEADING.match(line)) and len(match.group("level")) <= 2]
     if not starts:
         return [{
             "heading": "Manuscript",
@@ -92,16 +92,20 @@ def parse_chapters(markdown: str) -> list[dict[str, Any]]:
     if starts[0] > 0 and any(line.strip() for line in lines[:starts[0]]):
         chapters.append({
             "heading": "Preamble",
+            "heading_level": 1,
             "heading_line": 1,
             "body": "\n".join(lines[:starts[0]]).strip(),
             "body_lines": lines[:starts[0]],
         })
     for index, start in enumerate(starts):
         end = starts[index + 1] if index + 1 < len(starts) else len(lines)
-        heading = HEADING.match(lines[start]).group(1)
+        match = HEADING.match(lines[start])
+        heading = match.group("title")
+        heading_level = len(match.group("level"))
         body_lines = lines[start + 1:end]
         chapters.append({
             "heading": heading,
+            "heading_level": heading_level,
             "heading_line": start + 1,
             "body": "\n".join(body_lines).strip(),
             "body_lines": body_lines,
@@ -227,11 +231,10 @@ def main() -> int:
 
     if args.output:
         output = "\n\n".join(
-            (("# " + title) if i == 0 and chapter["heading"] == "Preamble" else
-             chapter["heading"] if chapter["heading"].startswith("#") else
-             "## " + chapter["heading"])
+            (("# " + title) if chapter["heading"] == "Preamble" else
+             "#" * chapter.get("heading_level", 2) + " " + chapter["heading"])
             + ("\n\n" + chapter["body"] if chapter["body"] else "")
-            for i, chapter in enumerate(included)
+            for chapter in included
         ).strip() + "\n"
         args.output.write_text(output, encoding="utf-8")
     if args.report:

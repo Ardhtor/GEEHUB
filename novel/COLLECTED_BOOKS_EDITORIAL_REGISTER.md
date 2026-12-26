@@ -22,6 +22,22 @@ This Dropbox Paper document contains the current full source snapshots of the fi
 
 Dropbox Paper remains the active editorial surface. The GitHub [Publisher's Edition Pipeline](./PUBLISHERS_EDITION_PIPELINE.md) and [audit tool](./publishers_edition.py) process revision-stamped Paper snapshots, flag mechanical issues, preserve section provenance, and assemble a separate curated manuscript from explicit editorial decisions. They do not automatically decide narrative coherence or delete source text. Each accepted change is applied to Paper, read back, and then reconciled to the canonical GitHub manuscript.
 
+## Dropbox Paper manuscript review — revision 52
+
+The active Paper document, **The Song of the Sword — Publishers Edition (Full Manuscript)**, was read at revision 52. This is an editorial review of the actual Paper text, not a claim that the full collection is publication-ready.
+
+- **Chapters 1–3:** establish a legible sequence from the forest and marked stones to the river, the impossible doorway, the driverless truck, and the sword. Their scene-level continuity is the current narrative spine.
+- **Chapter 4:** introduces the shared mind, but currently explains the transformation retrospectively rather than letting the reader experience its first consequences in a continuous scene.
+- **Chapters 5–10:** contain a potentially progressive sequence—coordination, curiosity, exploration, longing, deliberate restraint, and appetite—but repeat abstract explanations of the same shared-consciousness mechanism. They need distinct dramatic events and a consistent transition from second-person experience into the collective first-person voice.
+- **Chapter 11:** the signal and descent are relevant, but the short isolated lines and fragments break the established paragraph rhythm. Rebuild as a sustained scene.
+- **Chapter 12:** the arrival of the larger consciousness is a consequential escalation, but blank achievement blocks and the extended biochemical “shedding” passage interrupt the causal line. Retain only material that advances the encounter, integration, or its consequences.
+- **Chapter 13:** the wider network can extend the scale of the story, but the count of new entities and astronomical escalation currently arrive as summary rather than earned encounters. Stage fewer, more distinct contacts and make their agency legible.
+- **Chapter 14:** the fire scene restores the four original personalities and gives the transformation an emotional home. Preserve and deepen this grounded counterweight.
+- **Chapter 15:** the organism becoming communal nourishment is not adequately prepared by the preceding chapters. Exclude it from the reading edition unless a later scene earns the biological and social transition.
+- **Sections 18–20:** the labyrinth, inhabited valley, and descending sky-city introduce a different four-man narrative without a bridge from the sword and shared-mind sequence. Keep them in the source archive, outside this edition until a coherent connection is established.
+
+The next prose pass should therefore dramatize Chapters 4–14 in sequence, remove explanatory repetition and empty achievement placeholders, and leave Chapters 15 and 18–20 out of the curated edition for now. This is a provisional editorial decision for the reading edition; it does not delete the source material from Dropbox Paper.
+
 ## Editorial issues carried into the working collection
 
 - **Book I:** the rewritten opening is the principal text candidate, but Chapters LXIII–LXVI overlap Continuation 02 and Chapters LXVII–LXXII overlap Continuation 03. The final movement supplies Chapters LXXIII–LXXVIII. The alternate branches remain preserved; they have not been silently appended or discarded.

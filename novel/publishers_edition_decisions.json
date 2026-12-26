@@ -1,0 +1,8 @@
+{
+  "chapters": {
+    "806135646116139485692724": {
+      "action": "omit",
+      "reason": "The future-facing synopsis is placed between Chapters XII and XIII, previews later events before they occur, and interrupts the actual sequence. Preserve it in the source archive; exclude it from the reader-facing edition."
+    }
+  }
+}

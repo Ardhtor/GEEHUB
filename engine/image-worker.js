@@ -326,6 +326,9 @@
     job.negativePrompt = negativePrompt;
     job.physiqueProfile = physiqueMetadata;
     job.sceneName = detail?.sceneName || null;
+    job.seriesId = detail?.seriesId || null;
+    job.seriesIndex = detail?.seriesIndex || null;
+    job.seriesCount = detail?.seriesCount || null;
     job.growthState = detail?.growthState || null;
     upsertJob(job);
     const result = host.querySelector('#imageResult');
@@ -389,6 +392,9 @@
             negativePrompt,
             physiqueProfile: physiqueMetadata,
             sceneName: detail?.sceneName || null,
+            seriesId: detail?.seriesId || null,
+            seriesIndex: detail?.seriesIndex || null,
+            seriesCount: detail?.seriesCount || null,
             growthState: detail?.growthState || null
           }
         })
@@ -431,6 +437,9 @@
           denoisingStrength: mode === 'IMAGE_TO_IMAGE' ? denoisingStrength : null,
           physiqueProfile: physiqueMetadata,
           sceneName: detail?.sceneName || null,
+          seriesId: detail?.seriesId || null,
+          seriesIndex: detail?.seriesIndex || null,
+          seriesCount: detail?.seriesCount || null,
           growthState: detail?.growthState || null,
           mediaPath: mediaReceipt.media_path,
           mediaSha256: mediaReceipt.sha256,
@@ -517,12 +526,12 @@
         prompt,
         sourceDataUrl,
         sceneName,
-        seriesId,
+          seriesId,
         seriesIndex: index + 1,
         seriesCount: locations.length,
         denoisingStrength: strength
       });
-      if (state.last?.title === sceneName) completed.push(sceneName);
+      if (result?.status === 'RETURNED_AND_INSCRIBED') completed.push(sceneName);
     }
     state.last = {
       title: 'SCENE SERIES / ' + completed.length + ' OF ' + locations.length,

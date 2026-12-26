@@ -317,7 +317,7 @@
       width: sourceDimensions.width,
       height: sourceDimensions.height
     } : null;
-    const denoisingStrength = Number(host.querySelector('#imageStrength')?.value || 0.62);
+    const denoisingStrength = Number(detail?.denoisingStrength ?? host.querySelector('#imageStrength')?.value ?? 0.62);
     const mode = sourceDataUrl ? 'IMAGE_TO_IMAGE' : 'TEXT_TO_IMAGE';
     let generatedDataUrl = null;
 

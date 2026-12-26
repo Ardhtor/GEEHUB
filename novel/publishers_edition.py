@@ -170,9 +170,9 @@ def audit_chapter(chapter: dict[str, Any], index: int) -> dict[str, Any]:
     }
 
 
-def apply_decisions(chapters: list[dict[str, Any]], decisions: dict[str, Any]) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+def apply_decisions(chapters: list[dict[str, Any]], decisions: dict[str, Any]) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]]]:
     rules = decisions.get("chapters", {})
-    included, excluded = [], []
+    included, excluded, review = [], [], []
     omitted_paths: list[tuple[str, str]] = []
     for index, chapter in enumerate(chapters, 1):
         key = chapter.get("section_id") or str(index)
@@ -192,13 +192,15 @@ def apply_decisions(chapters: list[dict[str, Any]], decisions: dict[str, Any]) -
         else:
             reason = rule.get("reason", "")
         record = {**chapter, "editorial_action": action, "editorial_reason": reason}
-        if action == "omit":
+        if action == "include":
+            included.append(record)
+        elif action == "omit":
             excluded.append(record)
             if path:
                 omitted_paths.append((path, reason))
         else:
-            included.append(record)
-    return included, excluded
+            review.append(record)
+    return included, excluded, review
 
 
 
@@ -232,7 +234,7 @@ def main() -> int:
                 chapter["section_id"] = source["section_id"]
                 chapter["display_path"] = source["display_path"]
     decisions = json.loads(args.decisions.read_text(encoding="utf-8")) if args.decisions else {}
-    included, excluded = apply_decisions(chapters, decisions)
+    included, excluded, review = apply_decisions(chapters, decisions)
     chapter_audits = [audit_chapter(chapter, i) for i, chapter in enumerate(chapters, 1)]
 
     headings = [chapter["heading"].strip().casefold() for chapter in chapters]
@@ -257,6 +259,12 @@ def main() -> int:
         "chapter_count": len(chapters),
         "included_count": len(included),
         "explicitly_omitted_count": len(excluded),
+        "review_count": len(review),
+        "review_queue": [
+            {"heading": ch["heading"], "section_id": ch.get("section_id"),
+             "display_path": ch.get("display_path")}
+            for ch in review
+        ],
         "word_count": sum(len(words(ch["body"])) for ch in included),
         "duplicate_headings": duplicate_headings,
         "chapters": chapter_audits,
@@ -287,6 +295,7 @@ def main() -> int:
         "chapters": len(chapters),
         "included": len(included),
         "explicitly_omitted": len(excluded),
+        "review": len(review),
         "words": report["word_count"],
         "duplicate_headings": duplicate_headings,
         "flags": {item["heading"]: item["flags"] for item in chapter_audits if item["flags"]},

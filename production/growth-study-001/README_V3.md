@@ -72,3 +72,15 @@ The body remains a voxel-fused anatomical blockout with heuristic nearest-bone w
 3. Compare silhouette and landmarks across stages; do not accept growth that distorts limb length or joint placement.
 4. Calibrate skin, cloth, and lighting after anatomy and deformation are stable.
 5. Update the V4 status and review records only after actual render evidence exists.
+
+
+## Temporary live sculpture viewer
+
+A local bidirectional viewer is now included:
+- production/growth-study-001/blender_live_bridge.py — loopback-only HTTP bridge running inside the open Blender V4 scene.
+- production/growth-study-001/viewer/index.html — Three.js viewer with orbit/zoom, growth stages, a continuous growth slider, and club-lighting control.
+- production/growth-study-001/LIVE_VIEWER.md — startup and operating instructions.
+
+The Blender scene remains authoritative. The bridge streams evaluated body/clothing mesh geometry to the viewer; viewer controls update the existing GROWTH_RIG master control growth and club_energy properties. Start the bridge from Blender, serve this directory with python -m http.server 8000, then open http://127.0.0.1:8000/viewer/.
+
+This is a local browser viewer, not an embedded ChatGPT 3D runtime. It has not yet been executed in Blender or browser-tested in this environment. The V4 blockout and its deformation limitations remain unchanged.

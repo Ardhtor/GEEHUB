@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-25T22:12:08.687Z",
+  "generated": "2026-12-26T02:23:04.095Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00327",
+      "at": "2026-12-26T02:23:04.095Z",
+      "from": "geehub-long-play",
+      "to": "tyler",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / DEEP LORE → DISCOVERY / TYLER",
+      "body": "The world crossed the existing relation \"THE WORLD TELLS ON ITSELF\" from DEEP LORE into DISCOVERY. Scale increased from 23.33× to 23.38×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00327",
+      "live": true,
+      "regionId": "discovery",
+      "previousRegionId": "deep-lore",
+      "relation": "THE WORLD TELLS ON ITSELF"
+    },
     {
       "id": "scheduled-long-play-00326",
       "at": "2026-12-25T22:12:08.687Z",
@@ -1488,21 +1503,6 @@
       "regionId": "northgate-library",
       "previousRegionId": "common-table",
       "relation": "CAMPUS AFTER HOURS"
-    },
-    {
-      "id": "scheduled-long-play-00227",
-      "at": "2026-11-21T08:48:40.111Z",
-      "from": "geehub-long-play",
-      "to": "tyler",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / CEDAR HOUSE → THE COMMON TABLE / TYLER",
-      "body": "The world crossed the existing relation \"A TABLE IS SET\" from CEDAR HOUSE into THE COMMON TABLE. Scale increased from 16.93× to 16.98×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00227",
-      "live": true,
-      "regionId": "common-table",
-      "previousRegionId": "cedar-house",
-      "relation": "A TABLE IS SET"
     }
   ]
 }

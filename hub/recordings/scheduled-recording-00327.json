@@ -1,0 +1,79 @@
+{
+  "id": "scheduled-recording-00327",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "discovery",
+  "position": {
+    "x": 78,
+    "y": 83,
+    "z": 0
+  },
+  "camera": {
+    "x": 78,
+    "y": 83,
+    "z": 1.7,
+    "heading": 321,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "tyler",
+    "scale": 23.38,
+    "priorScale": 23.33,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 23.38,
+    "clearance": 0.0428,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 1,
+    "relation": "THE WORLD TELLS ON ITSELF"
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "deep-lore",
+      "name": "DEEP LORE"
+    },
+    {
+      "type": "region",
+      "id": "discovery",
+      "name": "DISCOVERY"
+    },
+    {
+      "type": "relation",
+      "title": "THE WORLD TELLS ON ITSELF"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 23.33,
+      "to": 23.38
+    },
+    {
+      "property": "location.regionId",
+      "from": "deep-lore",
+      "to": "discovery",
+      "relation": "THE WORLD TELLS ON ITSELF"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0429,
+      "to": 0.0428
+    }
+  ],
+  "intent": "LONG PLAY / DEEP LORE → DISCOVERY / TYLER",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 327,
+    "previousRegionId": "deep-lore",
+    "regionId": "discovery",
+    "relation": "THE WORLD TELLS ON ITSELF",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 23.33,
+    "scaleBaselineTo": 23.38
+  },
+  "timestamp": "2026-12-26T02:23:04.095Z"
+}

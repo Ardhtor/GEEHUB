@@ -2,6 +2,48 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-sound-00327",
+      "type": "SOUND",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00327.json",
+      "route": {
+        "from": "deep-lore",
+        "to": "discovery",
+        "relation": "THE WORLD TELLS ON ITSELF"
+      },
+      "target": "sound",
+      "output": "inherited world sound state",
+      "created": "2026-12-26T02:23:04.095Z"
+    },
+    {
+      "id": "scheduled-video-00327",
+      "type": "VIDEO",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00327.json",
+      "route": {
+        "from": "deep-lore",
+        "to": "discovery",
+        "relation": "THE WORLD TELLS ON ITSELF"
+      },
+      "target": "video",
+      "output": "inherited world video state",
+      "created": "2026-12-26T02:23:04.095Z"
+    },
+    {
+      "id": "scheduled-space-00327",
+      "type": "SPACE",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00327.json",
+      "route": {
+        "from": "deep-lore",
+        "to": "discovery",
+        "relation": "THE WORLD TELLS ON ITSELF"
+      },
+      "target": "spatial-perception",
+      "output": "inherited world space state",
+      "created": "2026-12-26T02:23:04.095Z"
+    },
+    {
       "id": "scheduled-sound-00326",
       "type": "SOUND",
       "status": "QUEUED",
@@ -4158,48 +4200,6 @@
       "target": "spatial-perception",
       "output": "inherited world space state",
       "created": "2026-11-21T16:40:48.740Z"
-    },
-    {
-      "id": "scheduled-sound-00227",
-      "type": "SOUND",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00227.json",
-      "route": {
-        "from": "cedar-house",
-        "to": "common-table",
-        "relation": "A TABLE IS SET"
-      },
-      "target": "sound",
-      "output": "inherited world sound state",
-      "created": "2026-11-21T08:48:40.111Z"
-    },
-    {
-      "id": "scheduled-video-00227",
-      "type": "VIDEO",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00227.json",
-      "route": {
-        "from": "cedar-house",
-        "to": "common-table",
-        "relation": "A TABLE IS SET"
-      },
-      "target": "video",
-      "output": "inherited world video state",
-      "created": "2026-11-21T08:48:40.111Z"
-    },
-    {
-      "id": "scheduled-space-00227",
-      "type": "SPACE",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00227.json",
-      "route": {
-        "from": "cedar-house",
-        "to": "common-table",
-        "relation": "A TABLE IS SET"
-      },
-      "target": "spatial-perception",
-      "output": "inherited world space state",
-      "created": "2026-11-21T08:48:40.111Z"
     }
   ]
 }

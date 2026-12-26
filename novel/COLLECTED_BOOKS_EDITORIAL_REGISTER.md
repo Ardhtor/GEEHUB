@@ -52,6 +52,23 @@ The outline itself exposes structural issues that a publisher's edition must res
 
 This is a source-structure finding, not a final judgment on the prose of every chapter. The five-book collection must be rebuilt from the actual manuscript text in narrative order. The Paper source remains intact; the publisher's edition will be a separate curated reading document, with omissions recorded and source material preserved.
 
+## Book I line-edit pass — Dropbox Paper revision 284
+
+The first six Book I chapters have now received a paragraph-level pass in the working Paper collection. Dialogue and action that belonged to the same beat were recombined; isolated exchanges were reduced without flattening speaker turns; the Chapter V source/status block was removed from reader-facing prose. Chapter III and IV were checked and left substantially intact.
+
+A read-back of the revised Paper sections confirms the change:
+
+| Chapter | Paragraphs before → after | Median words before → after | Paragraphs under 12 words after |
+|---|---:|---:|---:|
+| I — The Road of Seven Wells | 41 → 27 | 35 → 50 | 1 |
+| II — The First Return | 21 → 12 | 54 → 91 | 0 |
+| III — Big Daddy's Voice | 11 → 11 | 79 → 79 | 0 |
+| IV — The Men Inside the Devices | 11 → 11 | 54 → 54 | 2 |
+| V — The House of Open Screens | 18 → 10 | 58 → 82 | 0 |
+| VI — The Blue Hall | 22 → 12 | 12 → 78 | 0 |
+
+These measurements are editorial diagnostics, not a target to maximize. The purpose is to let a paragraph carry a complete movement of attention, action, and response. Chapter I retains one very short paragraph where the beat benefits from it; the others no longer rely on isolated dialogue fragments for ordinary exchanges. The next pass continues in sequence through Book I, with continuity and chapter progression reviewed alongside the prose.
+
 ## Editorial issues carried into the working collection
 
 - **Book I:** the rewritten opening is the principal text candidate, but Chapters LXIII–LXVI overlap Continuation 02 and Chapters LXVII–LXXII overlap Continuation 03. The final movement supplies Chapters LXXIII–LXXVIII. The alternate branches remain preserved; they have not been silently appended or discarded.

@@ -1,0 +1,198 @@
+#!/usr/bin/env python3
+"""GEEHUB procedural Blender still-image generator.
+
+Run:
+  blender --background --python engine/blender_image_generator.py -- --config job.json
+Outputs render.png, scene.blend and render.json in the requested output directory.
+This is a real Blender scene generator, not a diffusion-model wrapper.
+"""
+from __future__ import annotations
+import argparse, json, math, os, sys
+from pathlib import Path
+import bpy
+from mathutils import Vector
+
+def args_after_separator():
+    argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--config", required=True)
+    return parser.parse_args(argv)
+
+def clamp(value, low, high):
+    return max(low, min(high, float(value)))
+
+def material(name, color, roughness=.42, metallic=0.0, subsurface=0.0):
+    mat = bpy.data.materials.new(name)
+    mat.diffuse_color = (*color, 1)
+    mat.use_nodes = True
+    bs = mat.node_tree.nodes.get("Principled BSDF")
+    bs.inputs["Base Color"].default_value = (*color, 1)
+    bs.inputs["Roughness"].default_value = roughness
+    bs.inputs["Metallic"].default_value = metallic
+    if "Subsurface Weight" in bs.inputs:
+        bs.inputs["Subsurface Weight"].default_value = subsurface
+    return mat
+
+def ellipsoid(name, loc, scale, mat, segments=48, rings=32):
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=segments, ring_count=rings, location=loc)
+    obj = bpy.context.object
+    obj.name = name
+    obj.scale = scale
+    obj.data.materials.append(mat)
+    for face in obj.data.polygons:
+        face.use_smooth = True
+    return obj
+
+def limb(name, a, b, radius_a, radius_b, mat):
+    va, vb = Vector(a), Vector(b)
+    delta = vb - va
+    bpy.ops.mesh.primitive_cone_add(vertices=48, radius1=radius_a, radius2=radius_b,
+                                    depth=delta.length, location=(va + vb) / 2)
+    obj = bpy.context.object
+    obj.name = name
+    obj.rotation_euler = delta.to_track_quat("Z", "Y").to_euler()
+    obj.data.materials.append(mat)
+    bevel = obj.modifiers.new("Soft anatomical transitions", "BEVEL")
+    bevel.width = .055
+    bevel.segments = 3
+    obj.modifiers.new("Weighted corner normals", "WEIGHTED_NORMAL")
+    return obj
+
+def build_subject(cfg):
+    scale = clamp(cfg.get("body_scale", 1.0), .8, 2.6)
+    shoulder = clamp(cfg.get("shoulder_width", 1.0), .75, 1.9)
+    chest = clamp(cfg.get("chest_depth", 1.0), .75, 2.0)
+    arms = clamp(cfg.get("arm_size", 1.0), .75, 2.1)
+    legs = clamp(cfg.get("leg_size", 1.0), .75, 1.8)
+    skin_rgb = cfg.get("skin_color", [0.48, 0.27, 0.19])
+    if not isinstance(skin_rgb, list) or len(skin_rgb) != 3:
+        skin_rgb = [0.48, 0.27, 0.19]
+    skin_rgb = [clamp(x, 0, 1) for x in skin_rgb]
+    skin = material("Skin / warm natural", skin_rgb, .38, 0, .07)
+    shade = material("Skin / anatomical shadow", [x*.62 for x in skin_rgb], .46)
+    fabric = material("Wardrobe / graphite", (.025, .04, .05), .62)
+    accent = material("Wardrobe / seam", (.11, .32, .34), .5, .15)
+    # Stable head scale is intentionally independent from physique controls.
+    ellipsoid("Head / identity anchor", (0, 0, 2.04), (.145, .18, .205), skin)
+    ellipsoid("Hair", (0, .015, 2.19), (.15, .17, .105), shade)
+    ellipsoid("Neck", (0, 0, 1.76), (.105, .11, .22), skin)
+    torso_w = .31 * scale
+    ellipsoid("Torso / continuous base", (0, 0, 1.12), (torso_w, .19*chest, .60*scale), skin)
+    ellipsoid("Upper chest", (0, -.012, 1.49), (.39*shoulder*scale, .245*chest*scale, .29*scale), skin)
+    for side in (-1, 1):
+        x = side * .205 * shoulder * scale
+        ellipsoid("Pectoral " + str(side), (x, -.185*chest*scale, 1.49),
+                  (.235*shoulder*scale, .125*chest*scale, .205*scale), skin)
+        ellipsoid("Deltoid " + str(side), (side*.43*shoulder*scale, 0, 1.47),
+                  (.19*shoulder*scale, .19*scale, .205*scale), skin)
+        shoulder_pt = (side*.48*shoulder*scale, 0, 1.42)
+        elbow = (side*.56*shoulder*scale, -.015, .91)
+        wrist = (side*.59*shoulder*scale, -.035, .47)
+        limb("Upper arm " + str(side), shoulder_pt, elbow, .145*arms*scale, .105*arms*scale, skin)
+        ellipsoid("Biceps " + str(side), (side*.54*shoulder*scale, -.095, 1.12),
+                  (.135*arms*scale, .13*arms*scale, .245*arms*scale), skin)
+        ellipsoid("Triceps " + str(side), (side*.57*shoulder*scale, .085, 1.12),
+                  (.12*arms*scale, .12*arms*scale, .23*arms*scale), shade)
+        limb("Forearm " + str(side), elbow, wrist, .105*arms*scale, .072*arms*scale, skin)
+        ellipsoid("Hand " + str(side), (side*.60*shoulder*scale, -.04, .39), (.075, .055, .12), skin)
+        ellipsoid("Lat " + str(side), (side*.23*scale, .105, 1.12), (.16*scale, .10, .42*scale), shade)
+        ellipsoid("Glute " + str(side), (side*.15*scale, .025, .53), (.17*scale, .17, .22*scale), skin)
+        hip = (side*.16*scale, 0, .51)
+        knee = (side*.18*scale, 0, .24)
+        ankle = (side*.18*scale, -.005, .055)
+        limb("Thigh " + str(side), hip, knee, .18*legs*scale, .125*legs*scale, skin)
+        ellipsoid("Quadriceps " + str(side), (side*.18*scale, -.115, .37),
+                  (.15*legs*scale, .12, .22*legs*scale), skin)
+        limb("Calf " + str(side), knee, ankle, .12*legs*scale, .075*legs*scale, skin)
+        ellipsoid("Foot " + str(side), (side*.18*scale, -.10, .035), (.085, .19, .055), skin)
+    ellipsoid("Abdominal region", (0, -.145, 1.02), (.235*scale, .055, .34*scale), skin)
+    for row, z in enumerate((1.24, 1.10, .96)):
+        for side in (-1, 1):
+            ellipsoid("Abdominal definition %s %s" % (row, side),
+                      (side*.105*scale, -.198, z), (.092*scale, .026, .065*scale), skin, 32, 20)
+    ellipsoid("Waistband", (0, 0, .66), (.30*scale, .20, .14), fabric)
+    ellipsoid("Shorts front", (0, -.09, .57), (.30*scale, .13, .20), fabric)
+    for side in (-1, 1):
+        ellipsoid("Shorts hem " + str(side), (side*.17*scale, -.04, .43), (.14*scale, .14, .06), accent)
+    pose = cfg.get("pose", "relaxed")
+    if pose == "front_double_biceps":
+        # Arms raised as a simple, readable bodybuilding pose.
+        for obj in bpy.data.objects:
+            if obj.name.startswith(("Upper arm", "Biceps", "Triceps", "Forearm", "Hand")):
+                side = -1 if obj.name.endswith("-1") else 1
+                obj.rotation_euler.y += side * .55
+    return {"body_scale": scale, "shoulder_width": shoulder, "chest_depth": chest,
+            "arm_size": arms, "leg_size": legs, "pose": pose}
+
+def setup_scene(cfg, out):
+    bpy.ops.object.select_all(action="SELECT")
+    bpy.ops.object.delete(use_global=False)
+    for block in bpy.data.materials:
+        if block.users == 0: bpy.data.materials.remove(block)
+    world = bpy.context.scene.world
+    world.color = (.055, .065, .08)
+    world.use_nodes = True
+    world.node_tree.nodes["Background"].inputs["Color"].default_value = (.035, .045, .06, 1)
+    world.node_tree.nodes["Background"].inputs["Strength"].default_value = .35
+    background = cfg.get("environment", "studio")
+    floor_mat = material("Environment / floor", (.025, .035, .045) if background == "studio" else (.055, .075, .065), .78)
+    bpy.ops.mesh.primitive_plane_add(size=200, location=(0, 0, -.025))
+    bpy.context.object.name = "Ground"
+    bpy.context.object.data.materials.append(floor_mat)
+    subject = build_subject(cfg)
+    if background == "gym":
+        for x in (-2.8, 2.8):
+            bpy.ops.mesh.primitive_cube_add(size=1, location=(x, .9, 1.0))
+            obj=bpy.context.object; obj.name="Gym architectural block"; obj.scale=(.12,.12,1.0)
+            obj.data.materials.append(material("Gym steel",(.10,.13,.16),.35,.7))
+    bpy.ops.object.camera_add(location=(3.25, -7.2, 1.25))
+    camera=bpy.context.object; camera.name="Portrait camera"
+    target=Vector((0,0,1.06))
+    camera.rotation_euler=(target- camera.location).to_track_quat("-Z","Y").to_euler()
+    camera.data.lens=55
+    angle=cfg.get("camera", "three_quarter")
+    if angle == "front":
+        camera.location=(0,-8.0,1.25)
+    elif angle == "side":
+        camera.location=(7.8,-.2,1.25)
+    camera.rotation_euler=(target-camera.location).to_track_quat("-Z","Y").to_euler()
+    bpy.context.scene.camera=camera
+    def area(name, loc, power, size, color):
+        bpy.ops.object.light_add(type="AREA", location=loc)
+        lamp=bpy.context.object;lamp.name=name;lamp.data.energy=power;lamp.data.shape="DISK";lamp.data.size=size;lamp.data.color=color
+        lamp.rotation_euler=(target-lamp.location).to_track_quat("-Z","Y").to_euler()
+    area("Key / large softbox",(-3.8,-4.2,5.0),850,4.0,(1.0,.82,.70))
+    area("Fill / cool", (4.0,-2.8,3.1),520,3.5,(.68,.82,1.0))
+    area("Rim / separation", (1.0,2.7,4.2),1050,2.5,(.65,.84,1.0))
+    scene=bpy.context.scene
+    width=int(clamp(cfg.get("width",1024),512,2048))
+    height=int(clamp(cfg.get("height",1536),512,2048))
+    scene.render.engine="BLENDER_EEVEE_NEXT"
+    scene.eevee.taa_render_samples=48
+    scene.render.resolution_x=width;scene.render.resolution_y=height;scene.render.resolution_percentage=100
+    scene.render.image_settings.file_format="PNG";scene.render.film_transparent=False
+    scene.view_settings.view_transform="AgX"
+    scene.render.filepath=str(out/"render.png")
+    scene.camera.data.dof.use_dof=True
+    scene.camera.data.dof.focus_object=None
+    scene.camera.data.dof.focus_distance=7.2
+    scene.camera.data.dof.aperture_fstop=8.0
+    bpy.ops.wm.save_as_mainfile(filepath=str(out/"scene.blend"))
+    bpy.ops.render.render(write_still=True)
+    return subject, width, height
+
+def main():
+    args=args_after_separator()
+    config_path=Path(args.config).resolve()
+    cfg=json.loads(config_path.read_text(encoding="utf-8"))
+    out=Path(cfg.get("output_dir", config_path.parent/"output")).resolve()
+    out.mkdir(parents=True,exist_ok=True)
+    subject,width,height=setup_scene(cfg,out)
+    meta={"engine":"Blender","engine_version":bpy.app.version_string,"status":"RENDERED_REVIEW_REQUIRED",
+          "render":"render.png","project":"scene.blend","width":width,"height":height,
+          "subject":subject,"prompt":str(cfg.get("prompt",""))[:2000],
+          "created_at":__import__("datetime").datetime.now().astimezone().isoformat()}
+    (out/"render.json").write_text(json.dumps(meta,indent=2),encoding="utf-8")
+    print(json.dumps(meta))
+if __name__=="__main__":
+    main()

@@ -4,33 +4,23 @@
 
 ## Chapter I: The Road of Seven Wells
 
-**SETH:** North of the last city, the road gets quiet. Buildings thin out, fields widen, and the hills take up more of the view than the settlements do. On an ordinary map, it looks like a short trip into the country. Out here, a short line can mean days on foot.
+**SETH:** North of the last city, the road goes quiet in the way a sea does before weather turns. Buildings fall behind, fields open wide, and the hills take command of the horizon. On an ordinary map, it looks like a short run into the country. A map is a promise made by someone who has not yet paid the distance; out here, a short line can cost a party several days on foot.
 
 **SETH:** The travelers still had the small habits of a party on the road. A strap was loosened, a horse was watered, and the physician checked that the apprentice had eaten. Beyond the camp the country remained wide and indifferent; beside the fire, the men could speak in ordinary voices.
 
-**NICK:** Rain is coming across the open ground. The amber forest sits on the horizon like a wall, and the old survey marks are getting harder to trust. The northern works are somewhere behind the travelers now. They can't see them anymore, even though they haven't gone very far.
+**NICK:** Rain is coming across the open ground. The amber forest sits on the horizon like a wall, and the old survey marks are losing their nerve. The northern works are somewhere astern now, out of sight though the party has not traveled far. That's the trick of this country: it can take a landmark from you without bothering to move.
 
 Seventeen people left the works: soldiers, porters, two scribes, an old chief physician, and an apprentice carrying a glass vessel beneath his coat. He had been told the vessel was empty. It was warm against his ribs, and its weight seemed to change whenever he paid attention to it. The physician walked at the front with the settled manner of someone whose instructions had been followed for so long that people no longer asked why.
 
 **SETH:** There's no gate closing behind them, no marked border. Just a wet bridge, the sound of rain on the road, and the last tower slipping out of sight.
 
-The apprentice stopped to look back. The northern works had vanished behind the weather.
+The apprentice stopped to look back. The northern works had vanished behind the weather. “Don't measure the distance by what you can see,” the physician told him. “Then how?” “By what you have already left behind.”
 
-“Don't measure the distance by what you can see,” the physician told him.
-
-“Then how?”
-
-“By what you have already left behind.”
-
-They continued north. The road crossed three bridges, each one set in a different stretch of country. At the first, a horse seemed a little taller. At the second, its harness no longer sat properly. By the third, the leather hung loose around its body. The soldiers wanted to leave the animal behind. The apprentice argued that it had carried them through the works and belonged with the expedition.
-
-The physician considered him, then looked along the wet road.
-
-“Then walk slower.”
+They continued north. The road crossed three bridges, each one set in a different stretch of country. At the first, a horse seemed a little taller. At the second, its harness no longer sat properly. By the third, the leather hung loose around its body. The soldiers wanted to leave the animal behind, but the apprentice argued that it had carried them through the works and belonged with the expedition. The physician considered him, then looked along the wet road. “Then walk slower.”
 
 The group slowed down. The road dropped into a wide basin of grass and low stone ridges. Trees stood far apart, and clouds had room to build whole landscapes of their own. A mountain could remain the same size in the view for an entire afternoon. The apprentice began to understand why the old maps left so much blank paper between their marks. The blank areas were not empty. They were places whose scale the surveyors had never managed to describe.
 
-**NICK:** The map isn't necessarily wrong. It's just too small for the job. A line tells you where the road is; it doesn't tell you what it costs to cross the land around it.
+**NICK:** The map isn't wrong so much as under-crewed. A line can show you where the road runs; it cannot tell you what the land will demand before it lets you pass. Keep the map, certainly. Just don't mistake it for the country.
 
 The vessel beneath the apprentice's coat grew heavier as they approached the wells. At the first, water ran uphill along a stone channel. At the second, raindrops touched the surface without making ripples. At the third, footsteps sounded below the paving. At the fourth, the travelers saw their own tracks approaching from the opposite direction. The scribes tried to record every detail. The physician ordered them to stop. They carried on writing in secret.
 
@@ -42,9 +32,7 @@ By evening, the expedition had become a row of small figures against an enormous
 
 The seventh well had no water. A staircase descended through its stone rim into a chamber damp with condensation. Names covered the walls. Some belonged to members of the expedition. Others belonged to people who had died before the northern works were built. The apprentice found his own name beside a date that had not yet arrived.
 
-He reached toward it. The physician caught his wrist.
-
-“Not yet.”
+He reached toward it. The physician caught his wrist. “Not yet.”
 
 They climbed out at dawn. The rain had passed, leaving clear bands of sunlight across the northern plain. Valleys and ridges appeared in the distance, and the road split, disappeared, and returned farther away. The travelers had no reliable map for what lay beyond the last surveyed boundary, but they set out anyway. Before noon, a brass key was in the apprentice's hand. He could not remember picking it up.
 
@@ -52,49 +40,29 @@ Days later, they reached a house standing alone in a field. Forest stretched beh
 
 Luke, Tyler, Kirk, and Joseph would later remember the journey differently. Luke remembered three days. Tyler remembered one afternoon. Kirk remembered sleeping beneath a tree that nobody else could recall. Joseph remembered little except that they had walked together. Their accounts did not match, but each man was certain of his own version.
 
-**NICK:** Same road, same group, four different memories. We don't need to explain that away yet. It's simply part of what happened to them.
+**NICK:** Same road, same company, four accounts of the voyage. No need to force them into one logbook yet. A good crew can disagree about the weather and still know they crossed the same water.
 
-Inside the house, four chairs stood around a wooden table. A fifth appeared while the men were looking elsewhere. Luke moved toward it, but Tyler stopped him.
-
-“Don't.”
-
-“Why?”
-
-Tyler kept his eyes on the chair. “Because somebody was sitting there.”
+Inside the house, four chairs stood around a wooden table. A fifth appeared while the men were looking elsewhere. Luke moved toward it, but Tyler stopped him. “Don't.” “Why?” Tyler kept his eyes on the chair. “Because somebody was sitting there.”
 
 The seat was still warm. A cup beside it held water. In the water, Kirk saw a ceiling that did not belong to the room. Joseph rested his hand on the table and heard footsteps overhead.
 
-Upstairs, four beds stood beneath a sloping ceiling. A narrow wardrobe occupied the far wall. Each bed held an object: a brass key, a black stone, a folded map, and a sheet of blank paper. Luke carried the key toward the door, and the hallway seemed to lengthen. When Tyler lifted the stone, the walls appeared deeper. Kirk unfolded the map and found roads around the house that none of them had walked. Joseph watched words appear on the paper and fade before he could read them.
-
-One sentence remained on the back: WAIT UNTIL THEY ARE READY.
+Upstairs, four beds stood beneath a sloping ceiling. A narrow wardrobe occupied the far wall. Each bed held an object: a brass key, a black stone, a folded map, and a sheet of blank paper. Luke carried the key toward the door, and the hallway seemed to lengthen. When Tyler lifted the stone, the walls appeared deeper. Kirk unfolded the map and found roads around the house that none of them had walked. Joseph watched words appear on the paper and fade before he could read them. One sentence remained on the back: WAIT UNTIL THEY ARE READY.
 
 When they returned downstairs, a man was sitting in the fifth chair. He did not look surprised to see them. The room seemed to fit him, though he was not especially large. He gestured to the table.
 
-“Sit.”
-
-They did. Through the windows, the field ran toward a distant line of trees. The road they had followed was barely visible now. Beyond the forest lay hills and more country than any of their maps could name. A kettle began to heat on the table, although there was no fire beneath it.
-
-“Who are you?” Joseph asked.
-
-The man glanced toward the staircase.
-
-“I am the part of the story that waited.”
+They did. Through the windows, the field ran toward a distant line of trees. The road they had followed was barely visible now. Beyond the forest lay hills and more country than any of their maps could name. A kettle began to heat on the table, although there was no fire beneath it. “Who are you?” Joseph asked. The man glanced toward the staircase. “I am the part of the story that waited.”
 
 Seven lights appeared across the land beyond the windows. They were small and steady, separated by long stretches of darkening field.
 
-**SETH:** A house in open country. Seven lights in the distance. Four men who don't yet agree on what brought them here.
+**SETH:** A house in open country. Seven lights holding their places beyond the fields. Four men who do not yet agree on what brought them here, but have not deserted one another. That's a beginning worth keeping.
 
-**NICK:** The place is bigger than the explanation. We'll learn more as they do.
-
-## Revision rule for the remaining manuscript
-
-The rest of the book should follow this treatment chapter by chapter: preserve the people, events, artifacts, and continuity that matter, but make the prose legible on first reading. Let the reader see and hear the place before asking them to interpret it. Keep the uncanny details concrete and restrained. Remove repeated explanations, grand claims, and jargon when an ordinary description can carry the same meaning. Serum remains a minor strand of lore, not the world's master key. Paragraphs should turn with changes in setting, sound, light, distance, architecture, or physical atmosphere. Seth and Nick act as conversational environmental announcers; their presence should clarify the scene rather than make it more obscure.
+**NICK:** The place is bigger than the explanation, mate. We'll take the next bearing when we have it.
 
 ## Chapter II: The First Return
 
 **SETH:** The first return to the northern country wasn't an expedition looking for a new view. It was a sister looking for her brother. She's got a lantern, a blanket, a knife, and a map copied from a map copied from the original survey. The paper is old at the folds, softened by hands, and much too confident about the distances printed on it.
 
-**NICK:** They stopped where the ridge opened onto a sheltered patch of grass. Boots dried near the fire, bread was divided without ceremony, and the woman listened to the others talk about the next stretch of road. The missing brother remained in her thoughts, but the evening did not have to become only that.
+**NICK:** They made camp where the ridge opened onto a sheltered patch of grass. Boots dried by the fire, bread went around, and the woman heard the others argue amiably over the next stretch of road. Her brother was still the reason they had come, but a crew that stops eating and laughing has already let the dark win more than it should.
 
 **NICK:** Twelve days, somebody told her. It took longer. The southern road dwindled into fields, the fields lifted into low country, and the low country gradually turned into hills and amber woods. Each change in the land took away another familiar reference point. By the time the trees crowded close, she had stopped asking when they would arrive. What she wanted to know was how a person could disappear into so much country without leaving enough behind to be found.
 
@@ -102,35 +70,17 @@ Her companions reminded her that her brother had worked at the northern laborato
 
 **SETH:** Look at the gate. The hinges are dark with damp, and the stone around the entrance has the green stain of years of rain. Nothing about it suggests the lake and city waiting below. The air inside smells of wet copper, cold stone, and something faintly sweet.
 
-The outer gate of the seventh well stood open. The sister called her brother's name, and from below came the sound of a door opening. The stairs descended into a chamber far larger than the hill above it could have held. What had once been a reservoir had become a lake, its opposite shore so distant that the lights there resembled stars. Across the water stood the northern works, but the old laboratory had spread into a city of towers, bridges, and windows glowing without flame. Her brother was standing on one of the bridges. She knew him immediately and lifted her hand toward him.
-
-“Are you there?”
-
-He raised one hand in reply. The lake moved, and silver bands crossed its surface. Each band reflected another version of the city. A tower became two, then four, then a long stand of towers extending toward the horizon. More buildings appeared behind the first skyline, as if the city had been growing in layers while nobody watched. Her brother looked older, then younger, then older again, while the architecture continued to widen around him.
-
-“Come home,” she called.
-
-His voice crossed the water, thin with distance.
-
-“Which home?”
+The outer gate of the seventh well stood open. The sister called her brother's name, and from below came the sound of a door opening. The stairs descended into a chamber far larger than the hill above it could have held. What had once been a reservoir had become a lake, its opposite shore so distant that the lights there resembled stars. Across the water stood the northern works, but the old laboratory had spread into a city of towers, bridges, and windows glowing without flame. Her brother was standing on one of the bridges. She knew him immediately and lifted her hand toward him. “Are you there?” He raised one hand in reply. The lake moved, and silver bands crossed its surface. Each band reflected another version of the city. A tower became two, then four, then a long stand of towers extending toward the horizon. More buildings appeared behind the first skyline, as if the city had been growing in layers while nobody watched. Her brother looked older, then younger, then older again, while the architecture continued to widen around him. “Come home,” she called. His voice crossed the water, thin with distance. “Which home?”
 
 She had no answer. The shore was cold beneath her boots, and wind off the lake tugged at her coat. Her companions sat beneath the stone overhang to eat, their lanterns making small amber pools on the ground. She stayed where she could see the bridge. At dawn the towers looked narrow and pale; by noon they seemed immense, built for bodies larger than ordinary men; at night the windows multiplied until the far shore looked like a second sky. Three days passed in that changing light. Her brother remained visible.
 
-**NICK:** This is the sort of place where the view keeps changing even if you stand still. You don't have to go anywhere to see the city become a different size. The lake has its own weather, and the far shore is never quite the same distance twice.
+**NICK:** Here's a place that changes its distance while you're standing still. You can keep both feet planted and watch the city grow another district across the water. The lake makes its own weather, the far shore keeps shifting its berth, and the sensible thing is to stop pretending the first measurement was final.
 
 On the fourth morning a boat was tied to a post beside the water. No one had seen it arrive, and the post itself had not been there the previous night. Its boards were dark and smooth, worn by hands and weather, and a thin rope rested in a neat coil on the bow. They boarded and pushed away from the shore. Halfway across, the water beneath them became transparent. Another city lay below the surface, with roads crossing beneath the lake and houses standing above houses. Staircases descended through lower districts, and people walked beneath the boat carrying lanterns. One looked up at the passing hull; another carried a folded map; a third held a blanket like the one the sister had brought from home.
 
 She watched the figures move through the submerged streets and understood that the reservoir was preserving journeys, not simply objects or people. Each traveler left something behind: the touch of a hand, the direction of a choice, the shape of an intention. The lake had become an archive too large for ordinary architecture, and the city had spread because the remembered relationships needed somewhere to exist. Nothing about the scene felt orderly. The underwater streets crossed at odd angles, windows shone in places where there should have been earth, and the lanterns drifted through the blue gloom like slow-moving stars.
 
-Her brother waited on the far shore. He looked neither old nor young; he looked continuous, as if the years had changed around him without quite breaking the person she remembered. She stepped close enough to touch his face. His skin was warm. For a moment neither spoke. The city behind him filled the horizon with stone terraces, high windows, bridges, and quiet passages where the light held a cool blue tint.
-
-“Are you my brother?” she asked.
-
-He smiled. “I am what returned.”
-
-She kept her hand against his cheek, feeling the familiar warmth there while the lake wind moved across the shore. Beyond them, a gate in the city walls opened slowly. Its hinges sounded across the water, and somewhere within the streets a bell rang once.
-
-“Then come home,” she said.
+Her brother waited on the far shore. He looked neither old nor young; he looked continuous, as if the years had changed around him without quite breaking the person she remembered. She stepped close enough to touch his face. His skin was warm. For a moment neither spoke. The city behind him filled the horizon with stone terraces, high windows, bridges, and quiet passages where the light held a cool blue tint. “Are you my brother?” she asked. He smiled. “I am what returned.” She kept her hand against his cheek, feeling the familiar warmth there while the lake wind moved across the shore. Beyond them, a gate in the city walls opened slowly. Its hinges sounded across the water, and somewhere within the streets a bell rang once. “Then come home,” she said.
 
 He looked back across the lake. The city lights trembled on the water between them, and the road home seemed to lie in both directions at once.
 
@@ -140,7 +90,7 @@ He looked back across the lake. The city lights trembled on the water between th
 
 **SETH:** In the archive, the lamps were lit one by one as the daylight withdrew. A clerk brought a fresh pot of tea, another gathered the loose pages, and the phrase stayed on the table while the building settled around them.
 
-**NICK:** The keepers eventually gave one of their habits a name: Big Daddy's Voice. Nobody can agree that Big Daddy was a single man. Some say it came from the chief physician's surviving notes, which repeated themselves more often as the Accident approached. Others think the laboratory developed a voice of its own. A third group believed that attention, held on a thing for long enough, stopped being passive observation and started putting pressure on it. The explanations differ; the effect is familiar. The Voice makes a thing remain in view.
+**NICK:** The keepers eventually gave one of their habits a name: Big Daddy's Voice. Nobody agrees that Big Daddy was one man. Some swear it came from the chief physician's notes, which repeated themselves more often as the Accident approached. Others reckon the laboratory found its own voice. A third crew believed that attention, held on a thing long enough, stopped being a spectator and started taking the helm. The explanations differ; the effect is plain enough. The Voice keeps a thing in view, and what stays in view has a way of answering back.
 
 The phrase appeared in the margins of a manuscript whose author had died three centuries earlier: HERE IS THE ROOM. HERE IS THE ROOM AGAIN. KEEP THE FIRST ROOM. ADD THE SECOND ROOM. DO NOT ERASE WHAT WAS THERE. It turned up again on a survey of the northern road, beside a mountain that had moved several miles since the map was made. It appeared in a physician's journal, next to the name of a patient the writer could no longer reliably remember, and in a copybook kept by a travelling copyist far south of the wells. The words did not behave like a quotation passed from one person to another. They returned with the stubbornness of a place glimpsed through different windows.
 
@@ -152,7 +102,7 @@ When the door opened, he said, “You kept describing me.” An investigator ask
 
 The laboratory changed its methods after that. It stopped correcting every contradiction. A strange measurement stayed in the archive if someone had truly recorded it. An uncertain name remained uncertain if that was how it had been remembered. A road that disappeared from a later map was not erased from the earlier one. The keepers came to understand that differences between records might reveal distance, time, or a person altered between encounters. Their first archival law became simple: preserve the previous state when creating the next one.
 
-**NICK:** That's a practical rule, really. Don't pretend the old room never existed just because a new one has appeared. Keep the earlier map. Keep the old description. Let the differences stay visible.
+**NICK:** That's a captain's rule if ever there was one. Don't sink the old ship just because you've built a new one. Keep the earlier map, keep the first account, and let the differences show you where the water has changed.
 
 The law mattered because the men who would eventually make lives in the country did not arrive as finished characters. Luke, Tyler, Kirk, Joseph, and Bill were not yet known to the researchers. What the archive held were returning presences, fragments of description, and records that seemed to alter the shape of one another. A name would appear in a document years before anyone could say who it belonged to. A familiar gesture might turn up in two different rooms. Each return changed the surrounding history without erasing what had come before.
 
@@ -194,15 +144,7 @@ There were six men in the house at first. One was tall and broad, with a ceremon
 
 **NICK:** They ate together even though nobody could prove they needed to. Meals gave the hours a shape. Someone had to wait for the kettle, someone had to stay seated while another went to fetch a plate, and somebody always started a story that took longer than expected. A chair scraped the floor. Steam clouded a kitchen window. A spoon clicked against a mug. The house stopped feeling like a collection of interfaces and began to feel like somewhere people had actually spent time together.
 
-One winter, snow covered the northern road for eleven days. The forest lost its dark texture beneath the white weather, and the hills faded until the view was mostly sky and snow. Frost gathered at the lower corners of the windows. The house sounded different: footsteps softened, doors shut with a duller thud, and the kettle seemed unusually loud in the kitchen. For the first time the men felt isolated rather than merely located. The restless man grew angry. The patient man laughed. The older man made coffee. The largest man stood at the window for hours, his shoulders filling the space between the curtains.
-
-“What are you looking at?” one of them asked.
-
-“How far away everything is.”
-
-“You can't see anything.”
-
-“Exactly.”
+One winter, snow covered the northern road for eleven days. The forest lost its dark texture beneath the white weather, and the hills faded until the view was mostly sky and snow. Frost gathered at the lower corners of the windows. The house sounded different: footsteps softened, doors shut with a duller thud, and the kettle seemed unusually loud in the kitchen. For the first time the men felt isolated rather than merely located. The restless man grew angry. The patient man laughed. The older man made coffee. The largest man stood at the window for hours, his shoulders filling the space between the curtains. “What are you looking at?” one of them asked. “How far away everything is.” “You can't see anything.” “Exactly.”
 
 The remark stayed with them. Distance was not only the gap between two visible places. It was the part of the world that continued living when no one could see it. The men could not see the road, but the road still crossed the valley. The forest remained beneath the snow. Somewhere beyond the weather, other people were going about their days. The house was not the whole world simply because the world had disappeared from the window.
 
@@ -218,27 +160,13 @@ The largest man discovered that the house could not remain fixed while he remain
 
 **NICK:** Dust lay lightly along the threshold, and the old hinges gave a familiar sound when the door moved. Someone had left a small lamp on in the adjoining room. The men paused long enough to let their eyes adjust before deciding what to do.
 
-They opened it, and the door opened in the photograph.
+They opened it, and the door opened in the photograph. Beyond it was another hallway. They went through that one too. At first the expedition felt like a game. The restless man wanted to run. The older man refused to hurry. The patient man laughed at both of them. The largest man walked slowly, not because he was tired, but because he had begun to notice that the farther they went, the more the hallway seemed to belong to them. The light remained blue, but its shade changed from doorway to doorway, sometimes cold as a computer display, sometimes softened by a faint violet cast. Their footsteps returned to them with a small delay.
 
-Beyond it was another hallway. They went through that one too. At first the expedition felt like a game. The restless man wanted to run. The older man refused to hurry. The patient man laughed at both of them. The largest man walked slowly, not because he was tired, but because he had begun to notice that the farther they went, the more the hallway seemed to belong to them. The light remained blue, but its shade changed from doorway to doorway, sometimes cold as a computer display, sometimes softened by a faint violet cast. Their footsteps returned to them with a small delay.
-
-At the fifty-seventh opening, a man appeared at the far end. He was broad-shouldered and heavily built, dressed simply, standing beneath the blue light with his arms relaxed at his sides. They enlarged the image. His features became clearer. They enlarged it again, but he stayed centered while the hallway seemed to extend farther behind him.
-
-“He's not getting bigger,” one man said.
-
-“Then what is happening?”
-
-The largest man looked down the corridor. “We're getting farther away.”
+At the fifty-seventh opening, a man appeared at the far end. He was broad-shouldered and heavily built, dressed simply, standing beneath the blue light with his arms relaxed at his sides. They enlarged the image. His features became clearer. They enlarged it again, but he stayed centered while the hallway seemed to extend farther behind him. “He's not getting bigger,” one man said. “Then what is happening?” The largest man looked down the corridor. “We're getting farther away.”
 
 **SETH:** At the seventy-second opening there were two men. At the eightieth, four. At the ninety-first, eight. By the hundredth opening, the hallway had divided into seven separate halls, each holding a different relationship. One had a seated man beneath a lamp, his hands resting on his knees. Another held three men talking beside a stairwell. Another contained empty chairs facing a black screen. In one, a huge man stood beneath a low doorframe. One hall held only the Voice. Another contained the seventh well. The final hall had a wooden table and a glass vessel full of luminous Serum.
 
-A researcher said they had reached the source.
-
-“No,” said the Voice.
-
-“Then what is this?”
-
-“The next room.”
+A researcher said they had reached the source. “No,” said the Voice. “Then what is this?” “The next room.”
 
 Nobody laughed. The table's surface was worn pale along one edge, and a faint ring marked where the vessel had stood before. The light moved inside the glass without illuminating the room evenly. Behind the table, the hallway continued past the point where the walls ought to have met. Nothing looked like a final destination. Even the vessel, for all its strange light, sat on an ordinary table in a room that smelled of dust and warm electronics.
 
@@ -246,17 +174,11 @@ The Blue Hall taught the archivists that distance could be a form of memory. Eac
 
 The men weren't copies. Each belonged to a different relation: the man as first seen, the man after being remembered, the man after being enlarged, the man after the room adapted to him, the man described by someone who had never seen him, and the man imagined by someone who had loved him. The seventh stood beneath the low door, not quite hidden by it, his posture relaxed despite the strange proportions of the frame.
 
-The archivists argued about which one was real. The Voice interrupted them.
-
-“Which one remembers the others?”
+The archivists argued about which one was real. The Voice interrupted them. “Which one remembers the others?”
 
 No one answered. The largest man stepped away from the wall. The hallway did not shrink around him; the walls moved outward. He approached the observers without hurry, and the blue light seemed to travel with him across the floor. When he reached the boundary between image and observer, he placed his palm against the surface. It bowed beneath his hand.
 
-“The room is not behind the screen,” he said.
-
-He looked down the endless hall, where the blue light continued through doorway after doorway.
-
-“The room is what remains between us.”
+“The room is not behind the screen,” he said. He looked down the endless hall, where the blue light continued through doorway after doorway. “The room is what remains between us.”
 
 ## Chapter VII: The Seventh Man — The Road Remembered
 

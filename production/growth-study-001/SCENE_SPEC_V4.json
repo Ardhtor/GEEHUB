@@ -209,5 +209,25 @@
       1350
     ],
     "preview_percentage": 80
+  },
+  "research_pipeline": {
+    "script": "research_anatomy.py",
+    "brief": "RESEARCH_BRIEF.md",
+    "evidence_outputs": [
+      "research/ANATOMY_EVIDENCE.json",
+      "research/ANATOMY_EVIDENCE.md"
+    ],
+    "provider": "Europe PMC REST API",
+    "topics": [
+      "whole_body_muscle_and_skeleton",
+      "bodybuilding_athlete_morphology",
+      "regional_hypertrophy",
+      "three_dimensional_muscle_architecture",
+      "muscle_shape_and_morphometry"
+    ],
+    "automation": ".github/workflows/anatomy-research.yml",
+    "cadence": "weekly Monday plus manual workflow dispatch",
+    "status": "implemented_not_yet_executed_by_github_actions",
+    "policy": "discovered literature is reviewed as evidence; no automatic geometry changes"
   }
 }

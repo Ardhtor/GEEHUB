@@ -79,6 +79,7 @@ def build_subject(cfg):
     torso_w = .31 * scale
     ellipsoid("Torso / continuous base", (0, 0, 1.12), (torso_w, .19*chest, .60*scale), skin)
     ellipsoid("Upper chest", (0, -.012, 1.49), (.39*shoulder*scale, .245*chest*scale, .29*scale), skin)
+    pose = cfg.get("pose", "relaxed")
     for side in (-1, 1):
         x = side * .205 * shoulder * scale
         ellipsoid("Pectoral " + str(side), (x, -.185*chest*scale, 1.49),
@@ -86,15 +87,21 @@ def build_subject(cfg):
         ellipsoid("Deltoid " + str(side), (side*.43*shoulder*scale, 0, 1.47),
                   (.19*shoulder*scale, .19*scale, .205*scale), skin)
         shoulder_pt = (side*.48*shoulder*scale, 0, 1.42)
-        elbow = (side*.56*shoulder*scale, -.015, .91)
-        wrist = (side*.59*shoulder*scale, -.035, .47)
+        if pose == "front_double_biceps":
+            elbow = (side*.69*shoulder*scale, -.015, 1.77)
+            wrist = (side*.47*shoulder*scale, -.035, 2.02)
+        else:
+            elbow = (side*.56*shoulder*scale, -.015, .91)
+            wrist = (side*.59*shoulder*scale, -.035, .47)
         limb("Upper arm " + str(side), shoulder_pt, elbow, .145*arms*scale, .105*arms*scale, skin)
-        ellipsoid("Biceps " + str(side), (side*.54*shoulder*scale, -.095, 1.12),
+        muscle_z = 1.61 if pose == "front_double_biceps" else 1.12
+        ellipsoid("Biceps " + str(side), (side*.62*shoulder*scale, -.095, muscle_z),
                   (.135*arms*scale, .13*arms*scale, .245*arms*scale), skin)
-        ellipsoid("Triceps " + str(side), (side*.57*shoulder*scale, .085, 1.12),
+        ellipsoid("Triceps " + str(side), (side*.64*shoulder*scale, .085, muscle_z),
                   (.12*arms*scale, .12*arms*scale, .23*arms*scale), shade)
         limb("Forearm " + str(side), elbow, wrist, .105*arms*scale, .072*arms*scale, skin)
-        ellipsoid("Hand " + str(side), (side*.60*shoulder*scale, -.04, .39), (.075, .055, .12), skin)
+        hand_loc = (side*.47*shoulder*scale, -.04, 2.10) if pose == "front_double_biceps" else (side*.60*shoulder*scale, -.04, .39)
+        ellipsoid("Hand " + str(side), hand_loc, (.075, .055, .12), skin)
         ellipsoid("Lat " + str(side), (side*.23*scale, .105, 1.12), (.16*scale, .10, .42*scale), shade)
         ellipsoid("Glute " + str(side), (side*.15*scale, .025, .53), (.17*scale, .17, .22*scale), skin)
         hip = (side*.16*scale, 0, .51)
@@ -114,13 +121,6 @@ def build_subject(cfg):
     ellipsoid("Shorts front", (0, -.09, .57), (.30*scale, .13, .20), fabric)
     for side in (-1, 1):
         ellipsoid("Shorts hem " + str(side), (side*.17*scale, -.04, .43), (.14*scale, .14, .06), accent)
-    pose = cfg.get("pose", "relaxed")
-    if pose == "front_double_biceps":
-        # Arms raised as a simple, readable bodybuilding pose.
-        for obj in bpy.data.objects:
-            if obj.name.startswith(("Upper arm", "Biceps", "Triceps", "Forearm", "Hand")):
-                side = -1 if obj.name.endswith("-1") else 1
-                obj.rotation_euler.y += side * .55
     return {"body_scale": scale, "shoulder_width": shoulder, "chest_depth": chest,
             "arm_size": arms, "leg_size": legs, "pose": pose}
 

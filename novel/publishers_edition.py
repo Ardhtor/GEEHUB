@@ -14,7 +14,7 @@ from collections import Counter
 from pathlib import Path
 from typing import Any
 
-HEADING = re.compile(r"^#{1,3}\s+(.+?)\s*$")
+HEADING = re.compile(r"^(?P<level>#{1,3})\s+(?P<title>.+?)\s*$")
 WORD = re.compile(r"[A-Za-z0-9]+(?:['’][A-Za-z0-9]+)?")
 SENTENCE = re.compile(r"[.!?]+(?:[”’\"')\]]*)?(?=\s|$)")
 MIN_SUBSTANTIAL_WORDS = 45

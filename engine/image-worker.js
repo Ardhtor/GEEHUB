@@ -491,7 +491,7 @@
   async function buildSceneSeries() {
     if (state.running) return;
     const locations = String(state.sceneLocations || '')
-      .split(/\\r?\\n/)
+      .split(/\r?\n/)
       .map(value => value.trim())
       .filter(Boolean);
     if (!state.sourceDataUrl) {
@@ -506,7 +506,6 @@
     }
     const basePrompt = host.querySelector('#imagePrompt')?.value || state.prompt;
     const strength = Number(host.querySelector('#imageStrength')?.value || 0.62);
-    const profileId = state.selectedProfileId;
     const sourceDataUrl = state.sourceDataUrl;
     const seriesId = 'image-series-' + Date.now();
     const completed = [];
@@ -521,12 +520,12 @@
         'Keep the full subject and enough surrounding architecture, objects or people in frame to establish the new place. Human-height, level, natural perspective; no automatic low-angle hero shot.',
         'This is a location variation, not another growth pass. Do not enlarge or reduce the physique in this series.'
       ].join(' ');
-      await build({
+      const result = await build({
         title: sceneName,
         prompt,
         sourceDataUrl,
         sceneName,
-          seriesId,
+        seriesId,
         seriesIndex: index + 1,
         seriesCount: locations.length,
         denoisingStrength: strength

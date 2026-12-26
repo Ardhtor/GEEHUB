@@ -220,10 +220,19 @@ const server=http.createServer(async(req,res)=>{
         id:input.id,
         mode:String(rawImageJob.mode||"TEXT_TO_IMAGE").slice(0,40),
         prompt:String(rawImageJob.prompt||"").slice(0,12000),
+        negative_prompt:String(rawImageJob.negativePrompt||"").slice(0,6000),
         denoising_strength:Number.isFinite(Number(rawImageJob.denoisingStrength))?Number(rawImageJob.denoisingStrength):null,
         source_file:sourceFile,
         source_reference:sourceReference,
-        engine:String(rawImageJob.engine||"").slice(0,300)
+        engine:String(rawImageJob.engine||"").slice(0,300),
+        physique_profile:rawImageJob.physiqueProfile&&typeof rawImageJob.physiqueProfile==="object"?rawImageJob.physiqueProfile:null,
+        scene_name:String(rawImageJob.sceneName||"").slice(0,300)||null,
+        series_id:String(rawImageJob.seriesId||"").slice(0,160)||null,
+        series_mode:String(rawImageJob.seriesMode||"").slice(0,80)||null,
+        series_index:Number.isFinite(Number(rawImageJob.seriesIndex))?Number(rawImageJob.seriesIndex):null,
+        series_count:Number.isFinite(Number(rawImageJob.seriesCount))?Number(rawImageJob.seriesCount):null,
+        growth_state:rawImageJob.growthState&&typeof rawImageJob.growthState==="object"?rawImageJob.growthState:null,
+        parent_artifact_id:String(rawImageJob.parentArtifactId||"").slice(0,160)||null
       };
       const event={
         id:"image-artifact-"+input.id,
@@ -233,6 +242,11 @@ const server=http.createServer(async(req,res)=>{
         title:input.title,
         body:"A generated image was written to the local GEEHUB production library and registered with its source lineage.",
         source:"GEEHUB image worker",
+        source_ids:sourceReference?[sourceReference.path]:[],
+        parent_artifact_id:imageJob.parent_artifact_id,
+        series_id:imageJob.series_id,
+        series_index:imageJob.series_index,
+        growth_state:imageJob.growth_state,
         media_path:relativePath,
         media_mime:mime,
         media_sha256:sha256,

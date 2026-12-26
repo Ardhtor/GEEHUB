@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-26T02:23:04.095Z",
+  "generated": "2026-12-26T08:56:16.863Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00328",
+      "at": "2026-12-26T08:56:16.863Z",
+      "from": "geehub-long-play",
+      "to": "andrew",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / DISCOVERY → VEYRTHALIS / ANDREW",
+      "body": "The world crossed the existing relation \"THE DOOR REMEMBERS\" from DISCOVERY into VEYRTHALIS. Scale increased from 23.38× to 23.46×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00328",
+      "live": true,
+      "regionId": "veyrthalis",
+      "previousRegionId": "discovery",
+      "relation": "THE DOOR REMEMBERS"
+    },
     {
       "id": "scheduled-long-play-00327",
       "at": "2026-12-26T02:23:04.095Z",
@@ -1488,21 +1503,6 @@
       "regionId": "northgate-university",
       "previousRegionId": "northgate-library",
       "relation": "THE LATE LAMPS OF NORTHGATE"
-    },
-    {
-      "id": "scheduled-long-play-00228",
-      "at": "2026-11-21T16:40:48.740Z",
-      "from": "geehub-long-play",
-      "to": "andrew",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / THE COMMON TABLE → NORTHGATE LIBRARY / ANDREW",
-      "body": "The world crossed the existing relation \"CAMPUS AFTER HOURS\" from THE COMMON TABLE into NORTHGATE LIBRARY. Scale increased from 16.98× to 17.06×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00228",
-      "live": true,
-      "regionId": "northgate-library",
-      "previousRegionId": "common-table",
-      "relation": "CAMPUS AFTER HOURS"
     }
   ]
 }

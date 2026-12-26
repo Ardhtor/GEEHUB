@@ -2,6 +2,48 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-sound-00328",
+      "type": "SOUND",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00328.json",
+      "route": {
+        "from": "discovery",
+        "to": "veyrthalis",
+        "relation": "THE DOOR REMEMBERS"
+      },
+      "target": "sound",
+      "output": "inherited world sound state",
+      "created": "2026-12-26T08:56:16.863Z"
+    },
+    {
+      "id": "scheduled-video-00328",
+      "type": "VIDEO",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00328.json",
+      "route": {
+        "from": "discovery",
+        "to": "veyrthalis",
+        "relation": "THE DOOR REMEMBERS"
+      },
+      "target": "video",
+      "output": "inherited world video state",
+      "created": "2026-12-26T08:56:16.863Z"
+    },
+    {
+      "id": "scheduled-space-00328",
+      "type": "SPACE",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00328.json",
+      "route": {
+        "from": "discovery",
+        "to": "veyrthalis",
+        "relation": "THE DOOR REMEMBERS"
+      },
+      "target": "spatial-perception",
+      "output": "inherited world space state",
+      "created": "2026-12-26T08:56:16.863Z"
+    },
+    {
       "id": "scheduled-sound-00327",
       "type": "SOUND",
       "status": "QUEUED",
@@ -4158,48 +4200,6 @@
       "target": "spatial-perception",
       "output": "inherited world space state",
       "created": "2026-11-21T21:55:00.442Z"
-    },
-    {
-      "id": "scheduled-sound-00228",
-      "type": "SOUND",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00228.json",
-      "route": {
-        "from": "common-table",
-        "to": "northgate-library",
-        "relation": "CAMPUS AFTER HOURS"
-      },
-      "target": "sound",
-      "output": "inherited world sound state",
-      "created": "2026-11-21T16:40:48.740Z"
-    },
-    {
-      "id": "scheduled-video-00228",
-      "type": "VIDEO",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00228.json",
-      "route": {
-        "from": "common-table",
-        "to": "northgate-library",
-        "relation": "CAMPUS AFTER HOURS"
-      },
-      "target": "video",
-      "output": "inherited world video state",
-      "created": "2026-11-21T16:40:48.740Z"
-    },
-    {
-      "id": "scheduled-space-00228",
-      "type": "SPACE",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00228.json",
-      "route": {
-        "from": "common-table",
-        "to": "northgate-library",
-        "relation": "CAMPUS AFTER HOURS"
-      },
-      "target": "spatial-perception",
-      "output": "inherited world space state",
-      "created": "2026-11-21T16:40:48.740Z"
     }
   ]
 }

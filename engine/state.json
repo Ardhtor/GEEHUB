@@ -1,5 +1,5 @@
 {
-  "pulse": 539,
+  "pulse": 540,
   "events": [
     {
       "pulse": 1,
@@ -11721,6 +11721,37 @@
       "occurred_at": "2026-12-26T08:57:17.642960+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000540",
+      "pulse": 540,
+      "time": "2026-12-26T15:38:00.138007+00:00",
+      "actor": "LUKE",
+      "world": "DISCOVERY",
+      "region_id": "discovery",
+      "previous_region_id": "discovery",
+      "phase": "ATMOSPHERE",
+      "breath": {
+        "cycle": 135,
+        "pulse": 540,
+        "phase": "INHALE",
+        "world_phase": "ATMOSPHERE",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "take in the current place and its conditions"
+      },
+      "source": "README.md",
+      "desire_state": "attention",
+      "action": "SETH: Rain shifts across the northern road. A loose sign turns twice against its post, and water gathers in the wagon ruts while the amber tree line stays distant.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "narrative_rule": "approach extends geography",
+      "relation": null,
+      "next_region": null,
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-26T15:38:00.138007+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -11771,7 +11802,7 @@
     "northgate-library": 463,
     "athletic-commons": 468.5
   },
-  "pressure": 1,
+  "pressure": 1.0,
   "memory": 1,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 15,
@@ -11782,7 +11813,7 @@
     "archive/male-harem/README.md": 27,
     "research/embodied-scale/colossal-escalation.json": 31,
     "projects.json": 13,
-    "README.md": 15,
+    "README.md": 16,
     "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md": 18,
     "index.html": 19,
     "worlds/common-table/README.md": 41,
@@ -11797,9 +11828,9 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 0,
+  "phase": 1,
   "active_region": "discovery",
-  "current_phase": "LONG_PLAY_CROSSING",
+  "current_phase": "ATMOSPHERE",
   "current_desire_state": "attention",
   "current_question": "What does this place do while nobody intervenes?",
   "current_narrative_rule": "approach extends geography",
@@ -13124,7 +13155,7 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 135,
-    "pulse": 539,
+    "pulse": 540,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

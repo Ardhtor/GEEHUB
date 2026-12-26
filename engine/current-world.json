@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 910,
-  "updated_at": "2026-12-26T08:57:17.795076+00:00",
+  "event_count": 912,
+  "updated_at": "2026-12-26T15:38:00.366835+00:00",
   "current_location": {
     "id": "male-harem",
     "name": "MALE HAREM",
@@ -19,9 +19,9 @@
   "focus": null,
   "actors": {
     "LUKE": {
-      "last_event_id": "world-pulse-000539",
+      "last_event_id": "world-pulse-000540",
       "type": "EVENT",
-      "at": "2026-12-26T08:57:17.642960+00:00"
+      "at": "2026-12-26T15:38:00.138007+00:00"
     },
     "TYLER": {
       "last_event_id": "world-pulse-000527",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00370",
+    "id": "northgate-campus-00371",
     "type": "EVENT",
-    "title": "THE MUSIC SOCIETY REHEARSAL",
-    "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
-    "at": "2026-12-26T08:57:17.795076+00:00",
+    "title": "THE COURTYARD AFTER RAIN",
+    "body": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
+    "at": "2026-12-26T15:38:00.366835+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "world-pulse-000490",
-      "type": "EVENT",
-      "title": "world-pulse-000490",
-      "body": "SETH: Fog threads between amber trunks and softens the stone base of the Digitorium. Blue windows brighten one after another above wet steps, and the Procession remains quiet on its bridge.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
-      "at": "2026-12-16T22:41:11.845285+00:00",
-      "source": "tractus-world-engine"
-    },
-    {
-      "id": "northgate-campus-00321",
-      "type": "EVENT",
-      "title": "THE FILM ARCHIVE CLUB",
-      "body": "The media room screens a short sequence from the university archive. The group pauses on a camera move, rewinds it, and talks about light, scale and continuity. One student makes a note to try the same movement in the campus workshop.",
-      "at": "2026-12-16T22:41:11.951127+00:00",
-      "source": "northgate-campus-engine"
-    },
     {
       "id": "world-pulse-000491",
       "type": "EVENT",
@@ -857,11 +841,27 @@
       "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
       "at": "2026-12-26T08:57:17.795076+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000540",
+      "type": "EVENT",
+      "title": "world-pulse-000540",
+      "body": "SETH: Rain shifts across the northern road. A loose sign turns twice against its post, and water gathers in the wagon ruts while the amber tree line stays distant.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-12-26T15:38:00.138007+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00371",
+      "type": "EVENT",
+      "title": "THE COURTYARD AFTER RAIN",
+      "body": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
+      "at": "2026-12-26T15:38:00.366835+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
     "cycle": 135,
-    "pulse": 539,
+    "pulse": 540,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

@@ -4253,3 +4253,11 @@ NICK: The world crosses the route from DISCOVERY into VEYRTHALIS. The earlier pl
 SETH: Fog, amber woods, Digitorium, Procession, Binding, Temple of Moon. Relation carried forward: THE DOOR REMEMBERS.
 
 Rule: meaningful change becomes an outward-facing signal
+
+### Pulse 544 — ATMOSPHERE / DEEP LORE / 2026-12-26T19:44:39.973898+00:00
+
+SETH: Several scratches on the wall resolve into marks made at different times. Dust sits in the baseboard groove beside a small object someone left and did not retrieve.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Rule: approach extends geography

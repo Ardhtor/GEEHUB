@@ -375,6 +375,7 @@
       const encoded = Array.isArray(data.images) ? data.images[0] : null;
       if (!encoded) throw new Error('NO IMAGE RETURNED');
       generatedDataUrl = encoded.startsWith('data:') ? encoded : 'data:image/png;base64,' + encoded;
+      const generatedDimensions = await imageDimensions(generatedDataUrl);
 
       const mediaResponse = await fetch('/api/geehub/media', {
         method: 'POST',
@@ -385,8 +386,8 @@
           title: (mode === 'IMAGE_TO_IMAGE' ? 'IMAGE EDIT / ' : 'IMAGE / ') + title,
           dataUrl: generatedDataUrl,
           sourceDataUrl: mode === 'IMAGE_TO_IMAGE' ? sourceDataUrl : null,
-          width: sourceFile?.width || (mode === 'TEXT_TO_IMAGE' ? 1024 : null),
-          height: sourceFile?.height || (mode === 'TEXT_TO_IMAGE' ? 1024 : null),
+          width: generatedDimensions.width,
+          height: generatedDimensions.height,
           imageJob: {
             id: job.id,
             mode,

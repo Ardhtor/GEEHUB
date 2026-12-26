@@ -1,0 +1,92 @@
+{
+  "project": "GEEHUB Growth Study 001",
+  "version": 4,
+  "title": "Anatomical Proportion Study",
+  "status": {
+    "specification": "created",
+    "source_validation": "pending",
+    "blender_execution": "not_run",
+    "render_validation": "pending",
+    "visual_acceptance": "pending"
+  },
+  "inherits": {
+    "scene_generator": "geehub_growth_study_v3.py",
+    "prior_scene_spec": "SCENE_SPEC_V3.json",
+    "growth_control": "GROWTH_RIG — master control.growth",
+    "growth_stages": [
+      {"name": "REST", "value": 0.0, "frame": 1},
+      {"name": "WARM", "value": 0.28, "frame": 36},
+      {"name": "BUILD", "value": 0.62, "frame": 72},
+      {"name": "MAX", "value": 1.0, "frame": 108}
+    ]
+  },
+  "subject": {
+    "type": "adult_male_anatomy_study_figure",
+    "identity": "generic study figure; no real-person identity transfer",
+    "wardrobe": "opaque fitted training shorts",
+    "anatomy_policy": "coherent connected muscle groups and plausible human joints",
+    "measurement_policy": "do not invent height, circumference, skeletal dimensions, or muscle measurements"
+  },
+  "comparison_views": [
+    {"name": "FRONT", "purpose": "shoulder, chest, waist, pelvis, limb breadth and full-body silhouette", "full_body": true},
+    {"name": "SIDE", "purpose": "chest projection, torso depth, gluteal contour, thigh depth and calf profile", "full_body": true},
+    {"name": "REAR", "purpose": "lat width, upper-back depth, rear deltoids, glutes, hamstrings and calves", "full_body": true},
+    {"name": "THREE_QUARTER", "purpose": "integrated chest depth, shoulder breadth and back width", "full_body": true},
+    {"name": "ANATOMY_DETAILS", "purpose": "inspect shoulder, chest, elbow, waist-pelvis, hip, knee and calf transitions", "full_body": false}
+  ],
+  "camera_policy": {
+    "primary_height": "natural_human_viewing_height",
+    "perspective": "neutral_repeatable_lens_or_orthographic_scale",
+    "lock_between_stages": true,
+    "avoid": ["repeated_low_angle", "overhead_default", "perspective_as_false_growth", "cropped_feet"],
+    "lighting_for_comparison": "neutral_repeatable",
+    "look_development_is_separate": true
+  },
+  "proportion_landmarks": [
+    "shoulder_breadth", "ribcage_breadth", "waist_breadth", "pelvic_breadth",
+    "head_to_body_scale", "torso_length", "arm_length", "forearm_length",
+    "thigh_length", "lower_leg_length", "chest_projection", "deltoid_depth",
+    "upper_arm_thickness", "forearm_thickness", "lat_width", "back_depth",
+    "abdominal_depth", "gluteal_projection", "quadriceps_sweep",
+    "hamstring_depth", "calf_volume", "hand_scale", "foot_scale"
+  ],
+  "regions": {
+    "frame": ["shoulder", "ribcage", "pelvis", "waist", "head", "limb_lengths"],
+    "upper_body": ["pectorals", "deltoids", "trapezius", "latissimus", "biceps", "triceps", "forearms"],
+    "trunk": ["abdominals", "obliques", "spinal_erectors"],
+    "lower_body": ["glutes", "quadriceps", "adductors", "hamstrings", "knees", "calves", "ankles", "feet"]
+  },
+  "growth_rules": {
+    "regional_volume_change": true,
+    "uniform_mesh_scaling_as_default": false,
+    "preserve_skeleton_and_identity": true,
+    "preserve_head_scale": true,
+    "preserve_torso_and_limb_lengths": true,
+    "preserve_joint_landmarks": true,
+    "separate_pose_camera_lighting_material_from_growth": true
+  },
+  "acceptance_gates": [
+    "silhouette", "proportion", "joint_continuity", "scale_continuity",
+    "pose_and_balance", "camera_integrity", "surface_finish", "temporal_continuity"
+  ],
+  "review_status_vocabulary": ["PASS", "REVISE", "UNCERTAIN"],
+  "provenance": {
+    "pose_reference": "VIDEO6_REFERENCE_ANALYSIS.md",
+    "quality_standard": "../../docs/VISUAL_QUALITY_ACCEPTANCE_STANDARD.md",
+    "portrait_continuity": "../../docs/visual-continuity/bodybuilder-portrait-standard.md",
+    "physique_reference_atlas": "../../characters/PHYSIQUE_REFERENCE_ATLAS.md",
+    "limitations": [
+      "Video 6 is a pose and timing reference, not calibrated anatomy or measurement evidence",
+      "V3 is a voxel-fused blockout with heuristic weights",
+      "no Blender execution or render inspection is claimed by this specification"
+    ]
+  },
+  "implementation_order": [
+    "render neutral baseline in all comparison views",
+    "repair base anatomy and joint transitions",
+    "render REST WARM BUILD and MAX with locked cameras",
+    "compare corresponding landmarks and image-space ratios",
+    "repair largest visible discrepancy first",
+    "run Blender and record evidence before acceptance"
+  ]
+}

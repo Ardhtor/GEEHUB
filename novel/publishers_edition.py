@@ -170,18 +170,33 @@ def audit_chapter(chapter: dict[str, Any], index: int) -> dict[str, Any]:
 def apply_decisions(chapters: list[dict[str, Any]], decisions: dict[str, Any]) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     rules = decisions.get("chapters", {})
     included, excluded = [], []
+    omitted_paths: list[tuple[str, str]] = []
     for index, chapter in enumerate(chapters, 1):
-        key = str(index)
-        rule = rules.get(key, {})
+        key = chapter.get("section_id") or str(index)
+        rule = rules.get(key, rules.get(str(index), {}))
         action = rule.get("action", "review")
         if action not in {"include", "omit", "review"}:
             raise ValueError(f"Invalid editorial action for chapter {key}: {action}")
-        record = {**chapter, "editorial_action": action, "editorial_reason": rule.get("reason", "")}
+        path = chapter.get("display_path", "")
+        inherited = next(
+            ((parent, reason) for parent, reason in omitted_paths
+             if path and parent and path.startswith(parent.rstrip("/") + "/")),
+            None,
+        )
+        if inherited:
+            action = "omit"
+            reason = "Omitted with parent section: " + inherited[0]
+        else:
+            reason = rule.get("reason", "")
+        record = {**chapter, "editorial_action": action, "editorial_reason": reason}
         if action == "omit":
             excluded.append(record)
+            if path:
+                omitted_paths.append((path, reason))
         else:
             included.append(record)
     return included, excluded
+
 
 
 def main() -> int:

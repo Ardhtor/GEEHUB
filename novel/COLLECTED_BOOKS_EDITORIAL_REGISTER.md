@@ -87,6 +87,8 @@ Two repeated titles need structural treatment rather than blind deletion. **The 
 
 The Book I Chapter LXVIII scene, **The Unnamed Man**, has also been consolidated in Dropbox Paper revision 285 and reconciled to GitHub commit `83659f46614fa90d10ee27488aa63c864ee0a966`. Its 24 paragraph blocks were reduced to 13 developed paragraphs; the median paragraph length rose from 12 to 45 words, with no paragraph under 12 words. The exchange around physical contact, the room's orientation, and the unnamed figure's choice to stay remains intact; only routine dialogue/action fragments were recombined.
 
+The continuation currently numbered LXXIII–LXXVIII in Paper forms a coherent closing movement: the house follows the men, their footprints become evidence of continuity, the city leads them to a library, they write their shared history, and the key becomes an artifact that no longer demands another door. It is not an unrelated branch and should not be discarded. The two consecutive **The Door Left Open** sections are one scene; the continuation should be merged into Chapter LXXII, and the following chapters renumbered LXXIII–LXXVII. Their present one-line paragraphing still needs a full prose pass. The canonical GitHub Book I manuscript currently ends at LXXII, so this closing sequence has not yet been promoted into it.
+
 ## Editorial issues carried into the working collection
 
 - **Book I:** the rewritten opening is the principal text candidate, but Chapters LXIII–LXVI overlap Continuation 02 and Chapters LXVII–LXXII overlap Continuation 03. The final movement supplies Chapters LXXIII–LXXVIII. The alternate branches remain preserved; they have not been silently appended or discarded.

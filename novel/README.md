@@ -83,6 +83,7 @@ This is the local navigation page for `novel/`. The lists below link to immediat
 
 - [Chapter Expansion Protocol](./CHAPTER_EXPANSION_PROTOCOL.md) — defines the global chapter-by-chapter revision operation.
 - [Publisher's Edition Pipeline](./PUBLISHERS_EDITION_PIPELINE.md) and [audit tool](./publishers_edition.py) — audit Dropbox Paper snapshots, review chapter progression, and assemble an explicitly curated reading edition without deleting source material.
+- [Publisher's Edition Decisions](./publishers_edition_decisions.json) — stable Paper section IDs with explicit include/omit decisions and editorial reasons.
 - [Book I Expansion Register](./BOOK_I_EXPANSION_REGISTER.json) — tracks all 72 chapter headings in *The Road of Seven Wells*, Book I, including current baseline lengths and revision status.
 
 

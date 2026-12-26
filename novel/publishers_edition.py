@@ -74,7 +74,8 @@ def paper_snapshot_to_markdown(data: dict[str, Any]) -> tuple[str, list[dict[str
         })
         chunks.extend(body)
         line_cursor += len(body) * 2
-    separator = chr(10) + chr(10)\n    return separator.join(chunks).strip() + chr(10), provenance
+    separator = chr(10) + chr(10)
+    return separator.join(chunks).strip() + chr(10), provenance
 
 
 def parse_chapters(markdown: str) -> list[dict[str, Any]]:

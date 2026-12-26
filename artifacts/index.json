@@ -37433,6 +37433,114 @@
       "canon": "unclassified",
       "dreamable": true,
       "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "activity-world-pulse-000539",
+      "created_at": "2026-12-26T08:57:17.642960+00:00",
+      "source": "tractus-world-engine",
+      "kind": "activity-event",
+      "title": "VEYRTHALIS",
+      "content": "SETH: Fog threads between amber trunks and softens the stone base of the Digitorium. Blue windows brighten one after another above wet steps, and the Procession remains quiet on its bridge.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "lineage": {
+        "event_id": "world-pulse-000539",
+        "event": {
+          "id": "world-pulse-000539",
+          "pulse": 539,
+          "time": "2026-12-26T08:57:17.642960+00:00",
+          "actor": "LUKE",
+          "world": "VEYRTHALIS",
+          "region_id": "veyrthalis",
+          "previous_region_id": "veyrthalis",
+          "phase": "ATMOSPHERE",
+          "breath": {
+            "cycle": 135,
+            "pulse": 539,
+            "phase": "INHALE",
+            "world_phase": "ATMOSPHERE",
+            "target_interval_minutes": 15,
+            "cycle_minutes": 60,
+            "meaning": "take in the current place and its conditions"
+          },
+          "source": "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md",
+          "desire_state": "attention",
+          "action": "SETH: Fog threads between amber trunks and softens the stone base of the Digitorium. Blue windows brighten one after another above wet steps, and the Procession remains quiet on its bridge.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+          "narrative_rule": "approach extends geography",
+          "relation": null,
+          "next_region": null,
+          "pressure": 1.0,
+          "memory": 1.0,
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-26T08:57:17.642960+00:00",
+          "inscription": "same-event",
+          "inscription_source": "tractus-world-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "world-production-000539",
+      "created_at": "2026-12-26T08:57:17.642960+00:00",
+      "source": "GEEHUB autonomous world engine",
+      "kind": "world-production",
+      "title": "ATMOSPHERE / VEYRTHALIS / lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md",
+      "content": "SETH: Fog threads between amber trunks and softens the stone base of the Digitorium. Blue windows brighten one after another above wet steps, and the Procession remains quiet on its bridge.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "production_note": "The world resolved its atmosphere rule and retained the earlier state. Breath inhale / cycle 135.",
+      "lineage": {
+        "pulse": 539,
+        "actor": "LUKE",
+        "world": "VEYRTHALIS",
+        "region_id": "veyrthalis",
+        "source": "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md",
+        "phase": "ATMOSPHERE",
+        "breath": {
+          "cycle": 135,
+          "pulse": 539,
+          "phase": "INHALE",
+          "world_phase": "ATMOSPHERE",
+          "target_interval_minutes": 15,
+          "cycle_minutes": 60,
+          "meaning": "take in the current place and its conditions"
+        },
+        "relation": null
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue the retained world state"
+    },
+    {
+      "id": "activity-northgate-campus-00370",
+      "created_at": "2026-12-26T08:57:17.795076+00:00",
+      "source": "northgate-campus-engine",
+      "kind": "activity-event",
+      "title": "THE MUSIC SOCIETY REHEARSAL",
+      "content": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
+      "lineage": {
+        "event_id": "northgate-campus-00370",
+        "event": {
+          "id": "northgate-campus-00370",
+          "cycle": 370,
+          "world_pulse": 539,
+          "at": "2026-12-26T08:57:17.795076+00:00",
+          "region": "northgate-university",
+          "title": "THE MUSIC SOCIETY REHEARSAL",
+          "kind": "music",
+          "participants": [
+            "Adrian Varga",
+            "Elliot Ward",
+            "Dan Roman"
+          ],
+          "description": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-26T08:57:17.795076+00:00",
+          "inscription": "same-event",
+          "inscription_source": "northgate-campus-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
     }
   ]
 }

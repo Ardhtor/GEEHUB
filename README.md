@@ -21,6 +21,7 @@ The Tractus is the continuity model underneath that work. It connects events, pl
 - [Universal Growth Engine](docs/GROWTH.md) — the shared process for encounter, observation, research, interpretation, experiment, growth, review, and integration.
 - [Unified Tool Layer](docs/UNIFIED_TOOL_LAYER.md) — task-level tools that compose the home page's existing executable engines.
 - [Image Worker](docs/IMAGE_WORKER.md) — create images or edit a selected source image through the local visual engine.
+- [Blender Image Studio](engine/blender-image-studio.html) — build editable 3D character images and retain the Blender scene alongside each render.
 - [Anticipatory Presence](docs/ANTICIPATORY_PRESENCE.md) — how the hub prepares relevant possibilities before an explicit touch, and how user and assistant contributions change the environment.
 - [Tractus Preference Engine](docs/TRACTUS_PREFERENCE_ENGINE.md) — how creative work is selected, shaped, self-reviewed, and calibrated from explicit feedback.
 - [Interest-Based Content Engine](docs/INTEREST_BASED_CONTENT_ENGINE.md) — rank and diversify a personal stream of content using explicit interests and feedback.

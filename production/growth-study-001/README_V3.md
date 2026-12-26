@@ -16,6 +16,9 @@ V3 changes the presentation from a dark technical studio into a small, colorful 
 
 - geehub_growth_study_v3.py — V3 Blender scene generator.
 - SCENE_SPEC_V3.json — structured scene and control specification.
+- ANATOMY_PROPORTION_STUDY_V4.md — V4 anatomical proportion review protocol.
+- SCENE_SPEC_V4.json — structured V4 comparison views, landmarks, growth rules, and acceptance gates.
+- validate_anatomy_study_v4.py — static validator for the V4 study contract.
 - README_V3.md — this document.
 - geehub_growth_study_v2.py and geehub_growth_study.py — prior versions kept for comparison and fallback.
 

@@ -278,6 +278,61 @@ const server=http.createServer(async(req,res)=>{
       return send(res,error.message==="Invalid JSON"?400:error.message==="Request too large"?413:500,{ok:false,error:error.message||"Image persistence failed"});
     }
   }
+  if(req.method==="POST" && url.pathname==="/api/geehub/blender/render"){
+    try{
+      const input=await bodyOf(req,64_000);
+      const id=String(input.id||"").slice(0,100);
+      if(!/^[A-Za-z0-9][A-Za-z0-9._-]{0,99}$/.test(id))return send(res,400,{ok:false,error:"A safe render id is required."});
+      const config=input.config&&typeof input.config==="object"&&!Array.isArray(input.config)?input.config:{};
+      const blender=process.env.GEEHUB_BLENDER||"blender";
+      const jobRoot=path.join(ROOT,"production","generated","blender",id);
+      const configPath=path.join(jobRoot,"job.json");
+      await mkdir(jobRoot,{recursive:true});
+      const safeConfig={
+        prompt:String(config.prompt||"").slice(0,2000),
+        body_scale:Number(config.body_scale||1),
+        shoulder_width:Number(config.shoulder_width||1),
+        chest_depth:Number(config.chest_depth||1),
+        arm_size:Number(config.arm_size||1),
+        leg_size:Number(config.leg_size||1),
+        pose:["relaxed","front_double_biceps"].includes(config.pose)?config.pose:"relaxed",
+        camera:["front","three_quarter","side"].includes(config.camera)?config.camera:"three_quarter",
+        environment:["studio","gym"].includes(config.environment)?config.environment:"studio",
+        width:Number(config.width||1024),height:Number(config.height||1536),
+        skin_color:Array.isArray(config.skin_color)?config.skin_color.slice(0,3):[0.48,0.27,0.19],
+        output_dir:jobRoot
+      };
+      try{await writeFile(configPath,JSON.stringify(safeConfig,null,2),{flag:"wx"});}
+      catch(error){if(error.code==="EEXIST")return send(res,409,{ok:false,error:"That Blender render id already exists. Start a new render with a fresh id."});throw error;}
+      const scriptPath=path.join(ROOT,"engine","blender_image_generator.py");
+      const result=await new Promise((resolve,reject)=>{
+        const child=spawn(blender,["--background","--python",scriptPath,"--","--config",configPath],{cwd:ROOT,stdio:["ignore","pipe","pipe"]});
+        let stdout="",stderr="",settled=false;
+        const timer=setTimeout(()=>{child.kill("SIGTERM");if(!settled){settled=true;reject(new Error("Blender render exceeded the 120-second job limit."));}},120_000);
+        child.stdout.setEncoding("utf8");child.stderr.setEncoding("utf8");
+        child.stdout.on("data",chunk=>stdout+=chunk);child.stderr.on("data",chunk=>stderr+=chunk);
+        child.on("error",error=>{clearTimeout(timer);if(!settled){settled=true;reject(error);}});
+        child.on("close",code=>{clearTimeout(timer);if(settled)return;settled=true;if(code!==0)return reject(new Error((stderr||stdout||"Blender failed.").slice(-3000)));resolve({stdout,stderr});});
+      });
+      const imagePath=path.join(jobRoot,"render.png");
+      const bytes=await readFile(imagePath);
+      if(bytes.length<24||!bytes.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10])))return send(res,500,{ok:false,error:"Blender did not return a valid PNG."});
+      const sha256=createHash("sha256").update(bytes).digest("hex");
+      const relativePath=path.relative(ROOT,imagePath).split(path.sep).join("/");
+      const width=bytes.readUInt32BE(16),height=bytes.readUInt32BE(20);
+      const event=await inscribeOccurrence({
+        id:"blender-image-"+id,at:new Date().toISOString(),type:"RETURN",artifact_kind:"blender-render",
+        title:String(input.title||"Blender image / "+id).slice(0,300),
+        body:"A procedural Blender scene was rendered and retained as a GEEHUB image artifact.",
+        source:"GEEHUB Blender image generator",media_path:relativePath,media_mime:"image/png",
+        media_sha256:sha256,media_bytes:bytes.length,media_width:width,media_height:height,
+        image_job:{id,engine:"Blender "+(process.env.GEEHUB_BLENDER||"blender"),prompt:safeConfig.prompt,
+          subject:{body_scale:safeConfig.body_scale,shoulder_width:safeConfig.shoulder_width,chest_depth:safeConfig.chest_depth,arm_size:safeConfig.arm_size,leg_size:safeConfig.leg_size},
+          camera:safeConfig.camera,pose:safeConfig.pose,environment:safeConfig.environment,project_path:path.relative(ROOT,path.join(jobRoot,"scene.blend")).split(path.sep).join("/"),review_status:"REVIEW_REQUIRED"}
+      });
+      return send(res,200,{ok:true,id,media_path:relativePath,media_url:"/"+relativePath,project_path:path.relative(ROOT,path.join(jobRoot,"scene.blend")).split(path.sep).join("/"),sha256,bytes:bytes.length,width,height,review_status:"REVIEW_REQUIRED",event:event.event||event,log:(result.stdout||"").slice(-1200)});
+    }catch(error){return send(res,500,{ok:false,error:error.message||"Blender render failed."});}
+  }
   if(req.method==="POST" && url.pathname==="/api/geehub/turn"){
     try{
       const input=await bodyOf(req);

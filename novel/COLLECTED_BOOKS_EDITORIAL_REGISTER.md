@@ -98,3 +98,16 @@ The continuation currently numbered LXXIII–LXXVIII in Paper forms a coherent c
 ## Editorial rule
 
 Preserve each book's voice, point of view, chapter order, and internal structure. Resolve overlapping drafts and duplicate headings before line-editing. Record accepted changes in the canonical source manuscript and update the Novel Manifest only when a consequential canon or status decision has been made.
+
+
+## Book I ending review — Dropbox Paper revision 294
+
+A narrative review of the final sequence found that the Paper continuation after Chapter LXXII does not form a coherent ending. Chapters LXXIII–LXXVIII shift abruptly from the return of the man from beneath the seventh well into an abstract account of discarded realities, a city and library that appear without a developed journey, and a self-referential manuscript about writing the story. The sequence repeatedly explains continuity and memory instead of dramatizing consequences. It also introduces unsupported transitions and repeats its own closing ideas. These chapters are omitted from the working reading text; the original material remains recoverable through Paper revision history.
+
+Chapter LXXIII, “The Things That Returned,” was removed as a duplicate continuation heading. The bodies of Chapters LXXIV–LXXVIII were cleared from the reading copy rather than polished into a sequence whose causal links are absent. No attempt was made to invent connective plot to justify them.
+
+Chapter LXXII, “The Door Left Open,” remains after a focused rewrite. The editorial speaker labels were removed, the scene was condensed into six continuous paragraphs, and the descent/return imagery was made more direct. It now ends with the returned man addressing Luke and the house making room for him. This is a deliberate unresolved ending, not a claim that the larger mystery has been explained.
+
+**Dropbox state:** working collection revision 294. Chapter LXXII was read back and verified. Chapters LXXIV–LXXVIII no longer contain reader-facing text; Chapter LXXIII no longer appears in the outline. The original Paper revision history preserves the prior material.
+
+**GitHub reconciliation:** the canonical Book I manuscript `novel/REWRITTEN_OPENING.md` already ends at Chapter LXXII, so no chapter text was added or removed there. The register records this decision. The full collection is not yet publication-ready; the ending decision is limited to Book I's current closing sequence.

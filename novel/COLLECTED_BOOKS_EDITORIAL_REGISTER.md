@@ -79,6 +79,12 @@ The initial structural scan found two different editorial conditions. Early chap
 
 The Book I Chapters I–VI pass is now reconciled between Dropbox Paper revision 284 and the canonical GitHub source `novel/REWRITTEN_OPENING.md`. The updated GitHub commit is `b53069b7c54a52276a327faddf2215c4bb2c34ae`. All six chapter bodies were read back and matched against the edited Paper text. The source's stray instruction block inside Chapter I was not carried into the manuscript; the newer Paper wording and the paragraph consolidations were retained. Chapter VII onward was left untouched in this pass.
 
+## Book I structural decisions under review
+
+The Book I outline has one section that does not belong in the reading sequence as currently placed: **Epilogue: The Next Sight** (Paper section `806135646116139485692724`) is a future-facing synopsis inserted between Chapters XII and XIII. It previews later wars, cities, and devices before the reader reaches those events, then says the first book has not ended. It interrupts rather than advances the chapter sequence. It is therefore explicitly omitted from the publisher's reading edition while remaining in the Paper source archive. This is the first recorded decision in [`publishers_edition_decisions.json`](./publishers_edition_decisions.json).
+
+Two repeated titles need structural treatment rather than blind deletion. **The Country Between** at Chapters IX and XXVIII describes different journeys; Chapter XXVIII concerns the country of unchosen memories and should receive a distinct title. **The Door Left Open** at Chapters LXXII and LXXIII is one continuous scene split across two numbered chapters; Chapter LXXII also contains a plainly marked editorial note. The scene should be consolidated into one chapter, with the note removed from reader-facing text. Chapter LXXVIII, **The World Remains**, is a legitimate closing movement but its one-line paragraph sequence needs a full prose pass before acceptance.
+
 ## Editorial issues carried into the working collection
 
 - **Book I:** the rewritten opening is the principal text candidate, but Chapters LXIII–LXVI overlap Continuation 02 and Chapters LXVII–LXXII overlap Continuation 03. The final movement supplies Chapters LXXIII–LXXVIII. The alternate branches remain preserved; they have not been silently appended or discarded.

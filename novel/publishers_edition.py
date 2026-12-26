@@ -61,7 +61,7 @@ def paper_snapshot_to_markdown(data: dict[str, Any]) -> tuple[str, list[dict[str
             grouped.get(sid, []),
             key=lambda item: item.get("sectionLine", item.get("section_line", 0)),
         )
-        body = [entry.get("markdown", "") for entry in entries]
+        body = [entry.get("markdown", "") for entry in entries if entry.get("markdown", "").strip()]
         if not body:
             continue
         path = section.get("displayPath") or section.get("display_path", "")

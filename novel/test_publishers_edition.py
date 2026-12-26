@@ -1,6 +1,11 @@
 import unittest
 
-from publishers_edition import apply_decisions, parse_chapters, split_paragraphs
+from publishers_edition import (
+    apply_decisions,
+    paper_snapshot_to_markdown,
+    parse_chapters,
+    split_paragraphs,
+)
 
 
 class PublisherEditionTests(unittest.TestCase):
@@ -9,6 +14,35 @@ class PublisherEditionTests(unittest.TestCase):
         chapters = parse_chapters(source)
         self.assertEqual([item["heading"] for item in chapters], ["Chapter I — Arrival", "Chapter II — Return"])
         self.assertEqual(len(split_paragraphs(chapters[0]["body_lines"])), 2)
+
+    def test_paper_snapshot_preserves_paragraphs_and_section_provenance(self):
+        snapshot = {
+            "docId": "id:example",
+            "revision": "12",
+            "sections": [{"id": "chapter-a", "displayPath": "/Book/Chapter A"}],
+            "sectionLines": [
+                {"sectionId": "chapter-a", "sectionLine": 0, "markdown": "## Chapter A"},
+                {"sectionId": "chapter-a", "sectionLine": 1, "markdown": "First developed paragraph."},
+                {"sectionId": "chapter-a", "sectionLine": 2, "markdown": "Second developed paragraph."},
+            ],
+        }
+        markdown, provenance = paper_snapshot_to_markdown(snapshot)
+        chapters = parse_chapters(markdown)
+        self.assertEqual(len(split_paragraphs(chapters[0]["body_lines"])), 2)
+        self.assertEqual(provenance[0]["section_id"], "chapter-a")
+        self.assertEqual(provenance[0]["source_revision"], "12")
+
+    def test_omitting_parent_also_omits_nested_sections(self):
+        chapters = [
+            {"heading": "Book", "section_id": "book", "display_path": "/Book"},
+            {"heading": "Chapter I", "section_id": "chapter-1", "display_path": "/Book/Chapter I"},
+            {"heading": "Other Book", "section_id": "other", "display_path": "/Other Book"},
+        ]
+        included, omitted = apply_decisions(chapters, {
+            "chapters": {"book": {"action": "omit", "reason": "Separate narrative."}}
+        })
+        self.assertEqual([item["heading"] for item in included], ["Other Book"])
+        self.assertEqual([item["heading"] for item in omitted], ["Book", "Chapter I"])
 
     def test_omission_requires_an_explicit_decision_and_is_recorded(self):
         chapters = parse_chapters("## Chapter I\n\nFirst.\n\n## Chapter II\n\nSecond.")

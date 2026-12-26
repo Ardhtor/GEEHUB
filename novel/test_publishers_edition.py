@@ -39,21 +39,38 @@ class PublisherEditionTests(unittest.TestCase):
             {"heading": "Chapter I", "section_id": "chapter-1", "display_path": "/Book/Chapter I"},
             {"heading": "Other Book", "section_id": "other", "display_path": "/Other Book"},
         ]
-        included, omitted = apply_decisions(chapters, {
-            "chapters": {"book": {"action": "omit", "reason": "Separate narrative."}}
+        included, omitted, review = apply_decisions(chapters, {
+            "chapters": {
+                "book": {"action": "omit", "reason": "Separate narrative."},
+                "other": {"action": "include"},
+            }
         })
         self.assertEqual([item["heading"] for item in included], ["Other Book"])
         self.assertEqual([item["heading"] for item in omitted], ["Book", "Chapter I"])
+        self.assertEqual(review, [])
+
+    def test_unreviewed_sections_are_not_exported(self):
+        chapters = parse_chapters("## Chapter I\n\nFirst.\n\n## Chapter II\n\nSecond.")
+        included, omitted, review = apply_decisions(chapters, {
+            "chapters": {"1": {"action": "include"}}
+        })
+        self.assertEqual([item["heading"] for item in included], ["Chapter I"])
+        self.assertEqual([item["heading"] for item in review], ["Chapter II"])
+        self.assertEqual(omitted, [])
 
     def test_omission_requires_an_explicit_decision_and_is_recorded(self):
         chapters = parse_chapters("## Chapter I\n\nFirst.\n\n## Chapter II\n\nSecond.")
-        included, omitted = apply_decisions(chapters, {
-            "chapters": {"2": {"action": "omit", "reason": "Does not continue the first chapter."}}
+        included, omitted, review = apply_decisions(chapters, {
+            "chapters": {
+                "1": {"action": "include"},
+                "2": {"action": "omit", "reason": "Does not continue the first chapter."},
+            }
         })
         self.assertEqual(len(included), 1)
         self.assertEqual(len(omitted), 1)
         self.assertEqual(omitted[0]["heading"], "Chapter II")
         self.assertEqual(omitted[0]["editorial_reason"], "Does not continue the first chapter.")
+        self.assertEqual(review, [])
 
     def test_invalid_actions_are_rejected(self):
         chapters = parse_chapters("## Chapter I\n\nText.")

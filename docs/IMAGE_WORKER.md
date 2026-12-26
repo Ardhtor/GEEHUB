@@ -34,6 +34,22 @@ That document is a scene-specific option, not a global style override. Its high 
 
 The worker-to-adapter path is wired in code and read back from GitHub. A live browser, local-server, and image-engine run is still required to verify module loading and end-to-end rendering.
 
+## Image Studio
+
+Open `engine/image-studio.html` from the local Hub server at `http://127.0.0.1:8788/engine/image-studio.html`. The page provides a dedicated, quiet workspace around the shared image worker. Its source picker accepts a file selected directly from this PC, including a file in the Windows Temp directory; the file does not need to be copied into the repository first. The selected source is held in the browser for the session and sent to the configured local renderer when a job is run.
+
+The studio currently uses the existing Automatic1111-compatible API. It is a dedicated production surface, not a second renderer implementation; ComfyUI support remains future work.
+
+## Progressive growth chains
+
+**PROGRESSIVE GROWTH SERIES** creates four cumulative image-to-image stages from a selected master reference. Each successful stage is inscribed before the next begins, and the next stage uses the immediately preceding returned image as its source. The original master is never overwritten. The stage targets are labeled +12%, +28%, +48%, and +70% relative to the master baseline as artistic prompt targets, not measured physical claims.
+
+The prompt keeps identity, face, hair, expression, camera, framing, lighting and setting stable while directing staggered development across shoulder breadth, chest depth, deltoids, arms, torso, hips and legs. It explicitly guards against head shrinkage, torso compression, shortened legs, disproportionate feet and uniform ballooning. These are prompt constraints, not an automatic visual-quality guarantee.
+
+Each generated artifact records its series ID, stage index/count, growth-state focus, source-reference digest and parent artifact ID. The server retains this metadata in the Tractus `RETURN` event so the sequence can be reconstructed as a lineage rather than a loose group of files. The original image and every intermediate result remain separate artifacts. All stages remain `REVIEW_REQUIRED`; successful persistence does not imply visual approval.
+
+**BUILD SCENE SERIES** remains a separate operation: each location variation starts from the same selected baseline and holds physique size constant. Growth chains and scene variation are deliberately independent operations.
+
 ## Local run
 
 Run the GEEHUB server from the repository root:

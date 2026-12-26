@@ -485,8 +485,8 @@
 
     state.running = false;
     render();
+    return job;
   }
-
 
   async function buildSceneSeries() {
     if (state.running) return;

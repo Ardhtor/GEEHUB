@@ -269,12 +269,16 @@ def main() -> int:
     }
 
     if args.output:
-        output = "\n\n".join(
-            (("# " + title) if chapter["heading"] == "Preamble" else
-             "#" * chapter.get("heading_level", 2) + " " + chapter["heading"])
-            + ("\n\n" + chapter["body"] if chapter["body"] else "")
-            for chapter in included
-        ).strip() + "\n"
+        output_blocks = []
+        if not any(chapter["heading"] == "Preamble" for chapter in included):
+            output_blocks.append("# " + title)
+        for chapter in included:
+            heading = (
+                "# " + title if chapter["heading"] == "Preamble" else
+                "#" * chapter.get("heading_level", 2) + " " + chapter["heading"]
+            )
+            output_blocks.append(heading + ("\n\n" + chapter["body"] if chapter["body"] else ""))
+        output = "\n\n".join(output_blocks).strip() + "\n"
         args.output.write_text(output, encoding="utf-8")
     if args.report:
         args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

@@ -1759,3 +1759,11 @@ SETH: A line becomes visible between DEEP LORE and EMBODIED SCALE. The archive n
 NICK: Previous baselines are not discarded. Doorways, rooms, photographs, and memories testify that another form once occupied the world. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Source retained: lore/DEEP_LORE.md. Pressure 1.00; memory 1.00.
+
+## EMBODIED SCALE / pulse 547 / CROSSING
+
+NICK: The world crosses the route from DEEP LORE into EMBODIED SCALE. The earlier place remains in the history; this is a crossing, not a replacement.
+
+SETH: Body-relative perception, affordances, proximity, architectural response, and remembered scale. Relation carried forward: THE OLD WORLD BECOMES EVIDENCE.
+
+Source retained: research/embodied-scale/README.md. Pressure 0.88; memory 1.00.

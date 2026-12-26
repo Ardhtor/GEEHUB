@@ -1743,3 +1743,11 @@ SETH: Several scratches on the wall resolve into marks made at different times. 
 NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
 
 Source retained: lore/DEEP_LORE.md. Pressure 0.96; memory 1.00.
+
+## DEEP LORE / pulse 545 / MEMORY
+
+NICK: A detail returns in DEEP LORE: The old phrase appears again in a different hand. One word has changed, but the spacing remains familiar; the archive keeps both versions without correction.
+
+SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was lore/DEEP_LORE.md.
+
+Source retained: lore/DEEP_LORE.md. Pressure 1.00; memory 1.00.

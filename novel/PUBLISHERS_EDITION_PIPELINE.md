@@ -26,7 +26,7 @@ For Paper snapshots, key decisions by stable `section_id`, not by chapter positi
 }
 ```
 
-Allowed actions are `include`, `omit`, and `review`. Unspecified chapters remain in the draft and are marked for review. The chapter number is the chapter's position in the imported source, not its printed chapter numeral.
+Allowed actions are `include`, `omit`, and `review`. Only explicitly included sections are exported. Unspecified sections remain in the review queue and do not enter the publisher's edition; an omitted parent also omits its nested descendants. The chapter number is the chapter's position in the imported source, not its printed chapter numeral.
 
 ## Editorial acceptance standard
 

@@ -86,3 +86,18 @@ Each job records its scene name, series ID, position in the series, series lengt
 A scene series is deliberately not a growth sequence. Its prompt explicitly holds physique size and proportions constant. To make the subject larger, create or select a new reviewed growth-state image first, then use that image as the source for a new location series. This separates two independent transformations: **growth changes the subject; scene variation changes where and how the subject is encountered.** Keep the prior baseline and every returned scene as separate artifacts.
 
 The series runner requires a selected source image and at least one non-empty location line. It runs sequentially to avoid concurrent jobs competing for the same source or local renderer. The worker code has been updated; end-to-end behavior still requires a local browser/server and image-engine run.
+
+
+## Native Blender image generation
+
+The dedicated [Blender Image Studio](../engine/blender-image-studio.html) is a native 3D still-image path alongside the existing diffusion image worker. It builds a procedural adult character scene in Blender, exposes independently adjustable overall physique, shoulder span, chest depth, arm mass, leg mass, pose, camera and environment, and produces both a PNG render and an editable `.blend` project.
+
+Run the GEEHUB server with Blender installed on the same machine:
+
+```sh
+node server/geehub-server.mjs
+```
+
+If Blender is not on `PATH`, set `GEEHUB_BLENDER` to the executable path before starting the server. The studio submits a bounded job to `POST /api/geehub/blender/render`; the server invokes `engine/blender_image_generator.py` in background mode. Each render is retained under `production/generated/blender/<job-id>/`, including `render.png`, `scene.blend`, `job.json` and `render.json`. The server inscribes a `RETURN` event with the render's dimensions, digest, configuration and editable project path.
+
+This first native generator is a procedural anatomy and lighting foundation. It does not yet reproduce a specific person's likeness, import a source photograph as a fitted 3D head, or provide a diffusion-quality text-to-image model. Use the existing image worker for source-conditioned photographic edits. Blender output is always `REVIEW_REQUIRED` until visually inspected. The server endpoint and repository implementation are committed; an actual Blender render still requires Blender installed on the user's machine and has not been claimed as tested here.

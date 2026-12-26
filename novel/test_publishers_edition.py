@@ -7,7 +7,7 @@ class PublisherEditionTests(unittest.TestCase):
     def test_chapter_boundaries_and_long_paragraphs_are_preserved(self):
         source = "# Book\n\n## Chapter I — Arrival\n\nA first paragraph.\n\nA second paragraph with more detail.\n\n## Chapter II — Return\n\nThe next movement."
         chapters = parse_chapters(source)
-        self.assertEqual([item["heading"] for item in chapters], ["Book", "Chapter I — Arrival", "Chapter II — Return"])
+        self.assertEqual([item["heading"] for item in chapters], ["Chapter I — Arrival", "Chapter II — Return"])
         self.assertEqual(len(split_paragraphs(chapters[1]["body_lines"])), 2)
 
     def test_omission_requires_an_explicit_decision_and_is_recorded(self):

@@ -1727,3 +1727,11 @@ SETH: A line becomes visible between DISCOVERY and VEYRTHALIS. The archive names
 NICK: A new encounter illuminates an older node that had been waiting for it. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Source retained: README.md. Pressure 1.00; memory 1.00.
+
+## VEYRTHALIS / pulse 543 / CROSSING
+
+NICK: The world crosses the route from DISCOVERY into VEYRTHALIS. The earlier place remains in the history; this is a crossing, not a replacement.
+
+SETH: Fog, amber woods, Digitorium, Procession, Binding, Temple of Moon. Relation carried forward: THE DOOR REMEMBERS.
+
+Source retained: lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md. Pressure 0.88; memory 1.00.

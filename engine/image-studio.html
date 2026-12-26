@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090c0f">
+<title>GEEHUB / IMAGE STUDIO</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="./image-worker.css">
+<link rel="stylesheet" href="./image-studio.css">
+</head>
+<body class="image-studio-body">
+<main class="image-studio-shell">
+<header class="image-studio-top">
+<a href="../index.html" aria-label="Back to GEEHUB">← HUB</a>
+<div><span class="eyebrow">LOCAL VISUAL SYNTHESIS</span><strong>IMAGE STUDIO</strong></div>
+<span class="image-studio-engine">SOURCE → GENERATION → INSCRIPTION</span>
+</header>
+<section class="image-studio-intro">
+<div class="eyebrow">YOUR LOCAL IMAGE ENGINE</div>
+<h1>Make the next image.</h1>
+<p>Choose an image from this PC—including the Temp folder—then direct an edit, build a scene series, or continue from a reviewed result. The source stays on this machine and is sent to the local renderer.</p>
+</section>
+<section id="imageWorker" class="image-worker" aria-label="Image generation workspace"></section>
+<footer class="image-studio-footer">
+<span>LOCAL SOURCE FILES / NO UPLOAD REQUIRED TO SELECT</span>
+<span>RENDERER: AUTOMATIC1111-COMPATIBLE / 127.0.0.1:7860</span>
+<a href="../docs/IMAGE_WORKER.md">WORKFLOW NOTES ↗</a>
+</footer>
+</main>
+<script src="./image-worker.js"></script>
+</body>
+</html>

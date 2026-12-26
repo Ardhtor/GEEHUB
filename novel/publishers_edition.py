@@ -155,6 +155,8 @@ def audit_chapter(chapter: dict[str, Any], index: int) -> dict[str, Any]:
         "index": index,
         "heading": chapter["heading"],
         "heading_line": chapter["heading_line"],
+        "section_id": chapter.get("section_id"),
+        "display_path": chapter.get("display_path"),
         "word_count": len(tokens),
         "paragraph_count": len(paragraphs),
         "paragraph_word_counts": paragraph_word_counts,
@@ -258,7 +260,11 @@ def main() -> int:
         "word_count": sum(len(words(ch["body"])) for ch in included),
         "duplicate_headings": duplicate_headings,
         "chapters": chapter_audits,
-        "omissions": [{"heading": ch["heading"], "reason": ch["editorial_reason"]} for ch in excluded],
+        "omissions": [
+            {"heading": ch["heading"], "section_id": ch.get("section_id"),
+             "display_path": ch.get("display_path"), "reason": ch["editorial_reason"]}
+            for ch in excluded
+        ],
         "editorial_limit": "Mechanical checks identify review targets; they do not decide narrative coherence or authorize omissions.",
     }
 

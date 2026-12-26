@@ -38,6 +38,20 @@ The active Paper document, **The Song of the Sword — Publishers Edition (Full 
 
 The next prose pass should therefore dramatize Chapters 4–14 in sequence, remove explanatory repetition and empty achievement placeholders, and leave Chapters 15 and 18–20 out of the curated edition for now. This is a provisional editorial decision for the reading edition; it does not delete the source material from Dropbox Paper.
 
+## Collection structure review — Dropbox Paper revision 280
+
+The live **Collected Books (Working Editorial Edition)** Paper document was inspected at revision 280. Its outline contains 416 sections. The present collection includes the Book I sequence (*The Road of Seven Wells*), Book II (*The Golden Lion and the Seven Great Houses*), Book IV (*Knowing What to Do in the Situation*), Book V (*The Things We Make of It*), and the separate *The Song of the Sword* narrative. **Book III, *The Many Open Ends*, is not present as a titled book in this Paper document.** It remains available as a GitHub source and must be assessed separately before the collection can claim to contain all five numbered books.
+
+The outline itself exposes structural issues that a publisher's edition must resolve rather than conceal:
+
+- Book I's **Epilogue: The Next Sight** appears between Chapters XII and XIII, not at the end of the sequence.
+- Book I repeats the title **The Country Between** at Chapters IX and XXVIII, and **The Door Left Open** at Chapters LXXII and LXXIII. These require body-level comparison, not automatic deletion.
+- Book II is arranged through nested thematic containers and chapter groups. Its complete chapter order needs to be reconstructed from the actual prose rather than flattened from the Paper outline.
+- Book V is split across several root sections, including two versions of *The Things We Make of It*, a Chapter XIV branch, a Chapter XXIV branch, and a Chapter XXXV branch. The first chapter title appears twice. This is not yet a stable, reader-facing book structure.
+- The separate *The Song of the Sword* material contains a run of numbered sections followed by malformed iteration headings such as 81, 11121, 11133, and 11134. Those later records are not accepted as numbered chapters merely because they occur in the document.
+
+This is a source-structure finding, not a final judgment on the prose of every chapter. The five-book collection must be rebuilt from the actual manuscript text in narrative order. The Paper source remains intact; the publisher's edition will be a separate curated reading document, with omissions recorded and source material preserved.
+
 ## Editorial issues carried into the working collection
 
 - **Book I:** the rewritten opening is the principal text candidate, but Chapters LXIII–LXVI overlap Continuation 02 and Chapters LXVII–LXXII overlap Continuation 03. The final movement supplies Chapters LXXIII–LXXVIII. The alternate branches remain preserved; they have not been silently appended or discarded.

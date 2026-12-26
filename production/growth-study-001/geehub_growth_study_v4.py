@@ -665,6 +665,14 @@ def render_anatomy_matrix(cameras):
         "CAM_V4_ANATOMY_DETAIL",
     ]
 
+    # The anatomy pass uses a clean, repeatable studio field. The Growth Club
+    # set remains in the saved scene but must not occlude the rear camera.
+    hidden_set_objects = []
+    for obj in scene.objects:
+        if obj.name.startswith(("ENV_", "PROP_", "SIGN_")):
+            hidden_set_objects.append((obj, obj.hide_render))
+            obj.hide_render = True
+
     manifest = []
     for frame, stage in stages:
         scene.frame_set(frame)
@@ -694,6 +702,9 @@ def render_anatomy_matrix(cameras):
             "views": view_order,
             "renders": manifest,
         }, handle, indent=2)
+
+    for obj, prior_state in hidden_set_objects:
+        obj.hide_render = prior_state
 
     scene.frame_set(1)
     scene.camera = cameras["CAM_V4_FRONT"]

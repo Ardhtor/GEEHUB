@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 912,
-  "updated_at": "2026-12-26T15:38:00.366835+00:00",
+  "event_count": 914,
+  "updated_at": "2026-12-26T18:56:36.680239+00:00",
   "current_location": {
     "id": "male-harem",
     "name": "MALE HAREM",
@@ -24,9 +24,9 @@
       "at": "2026-12-26T15:38:00.138007+00:00"
     },
     "TYLER": {
-      "last_event_id": "world-pulse-000527",
+      "last_event_id": "world-pulse-000541",
       "type": "EVENT",
-      "at": "2026-12-23T20:04:12.699446+00:00"
+      "at": "2026-12-26T18:56:36.577216+00:00"
     },
     "KIRK": {
       "last_event_id": "world-pulse-000528",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00371",
+    "id": "northgate-campus-00372",
     "type": "EVENT",
-    "title": "THE COURTYARD AFTER RAIN",
-    "body": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
-    "at": "2026-12-26T15:38:00.366835+00:00",
+    "title": "OPEN GYM AND RECOVERY",
+    "body": "The Commons holds an open session for anyone who wants to train. Experienced students help newcomers set up safely, and the recovery wing stays busy with stretching and quiet conversation. The strongest presence in the room is not a contest; it is the ease of people who know one another.",
+    "at": "2026-12-26T18:56:36.680239+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "world-pulse-000491",
-      "type": "EVENT",
-      "title": "world-pulse-000491",
-      "body": "SETH: Rain shifts across the northern road. A loose sign turns twice against its post, and water gathers in the wagon ruts while the amber tree line stays distant.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
-      "at": "2026-12-17T02:52:32.670037+00:00",
-      "source": "tractus-world-engine"
-    },
-    {
-      "id": "northgate-campus-00322",
-      "type": "EVENT",
-      "title": "THE CLUBS AND SOCIETIES FAIR",
-      "body": "Tables appear beneath the arcade: architecture, music, rowing, film, natural history, computing and the old debating society. New students drift between them while returning members explain what they actually do, rather than reciting polished pitches.",
-      "at": "2026-12-17T02:52:32.779682+00:00",
-      "source": "northgate-campus-engine"
-    },
     {
       "id": "world-pulse-000492",
       "type": "EVENT",
@@ -857,15 +841,31 @@
       "body": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
       "at": "2026-12-26T15:38:00.366835+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000541",
+      "type": "EVENT",
+      "title": "world-pulse-000541",
+      "body": "NICK: A detail returns in DISCOVERY: The fog comes closer to the road and reveals a second track just inside the trees. No traveler is visible, but a set of prints appears where the mud was smooth before.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was README.md.",
+      "at": "2026-12-26T18:56:36.577216+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00372",
+      "type": "EVENT",
+      "title": "OPEN GYM AND RECOVERY",
+      "body": "The Commons holds an open session for anyone who wants to train. Experienced students help newcomers set up safely, and the recovery wing stays busy with stretching and quiet conversation. The strongest presence in the room is not a contest; it is the ease of people who know one another.",
+      "at": "2026-12-26T18:56:36.680239+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
-    "cycle": 135,
-    "pulse": 540,
-    "phase": "INHALE",
-    "world_phase": "ATMOSPHERE",
+    "cycle": 136,
+    "pulse": 541,
+    "phase": "HOLD",
+    "world_phase": "MEMORY",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "take in the current place and its conditions"
+    "meaning": "retain a detail without forcing change"
   }
 }

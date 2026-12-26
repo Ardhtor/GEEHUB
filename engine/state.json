@@ -1,5 +1,5 @@
 {
-  "pulse": 540,
+  "pulse": 541,
   "events": [
     {
       "pulse": 1,
@@ -11752,6 +11752,37 @@
       "occurred_at": "2026-12-26T15:38:00.138007+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000541",
+      "pulse": 541,
+      "time": "2026-12-26T18:56:36.577216+00:00",
+      "actor": "TYLER",
+      "world": "DISCOVERY",
+      "region_id": "discovery",
+      "previous_region_id": "discovery",
+      "phase": "MEMORY",
+      "breath": {
+        "cycle": 136,
+        "pulse": 541,
+        "phase": "HOLD",
+        "world_phase": "MEMORY",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "retain a detail without forcing change"
+      },
+      "source": "novel/REWRITTEN_OPENING.md",
+      "desire_state": "recognition",
+      "action": "NICK: A detail returns in DISCOVERY: The fog comes closer to the road and reveals a second track just inside the trees. No traveler is visible, but a set of prints appears where the mud was smooth before.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was README.md.",
+      "narrative_rule": "comparison can become differentiation",
+      "relation": null,
+      "next_region": null,
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-26T18:56:36.577216+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -11803,9 +11834,9 @@
     "athletic-commons": 468.5
   },
   "pressure": 1.0,
-  "memory": 1,
+  "memory": 1.0,
   "source_counts": {
-    "novel/REWRITTEN_OPENING.md": 15,
+    "novel/REWRITTEN_OPENING.md": 16,
     "creative/luke-bwomph.json": 28,
     "lore/DEEP_LORE.md": 26,
     "world.json": 26,
@@ -11828,12 +11859,12 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 1,
+  "phase": 2,
   "active_region": "discovery",
-  "current_phase": "ATMOSPHERE",
-  "current_desire_state": "attention",
-  "current_question": "What does this place do while nobody intervenes?",
-  "current_narrative_rule": "approach extends geography",
+  "current_phase": "MEMORY",
+  "current_desire_state": "recognition",
+  "current_question": "Which detail remains from the prior state?",
+  "current_narrative_rule": "comparison can become differentiation",
   "next_relation": null,
   "long_play": {
     "cycle": 329,
@@ -13154,12 +13185,12 @@
   ],
   "last_action": "write-the-unentered-place",
   "breath": {
-    "cycle": 135,
-    "pulse": 540,
-    "phase": "INHALE",
-    "world_phase": "ATMOSPHERE",
+    "cycle": 136,
+    "pulse": 541,
+    "phase": "HOLD",
+    "world_phase": "MEMORY",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "take in the current place and its conditions"
+    "meaning": "retain a detail without forcing change"
   }
 }

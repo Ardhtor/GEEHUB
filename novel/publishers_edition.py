@@ -10,15 +10,13 @@ from __future__ import annotations
 import argparse
 import json
 import re
-import sys
 from collections import Counter
 from pathlib import Path
 from typing import Any
 
-HEADING = re.compile(r"^#{1,3}\\s+(.+?)\\s*$")
-CHAPTER = re.compile(r"(?i)\\b(?:chapter|part|book)\\s+([ivxlcdm]+|\\d+)\\b")
+HEADING = re.compile(r"^#{1,3}\s+(.+?)\s*$")
 WORD = re.compile(r"[A-Za-z0-9]+(?:['’][A-Za-z0-9]+)?")
-SENTENCE = re.compile(r"[.!?]+(?:[”’\"')\\]]*)?(?=\\s|$)")
+SENTENCE = re.compile(r"[.!?]+(?:[”’\"')\]]*)?(?=\s|$)")
 MIN_SUBSTANTIAL_WORDS = 45
 FRAGMENT_WORDS = 12
 
@@ -77,7 +75,7 @@ def paper_snapshot_to_markdown(data: dict[str, Any]) -> tuple[str, list[dict[str
             "line_count": len(body),
             "source_revision": data.get("revision"),
         })
-    return "\\n".join(chunks).strip() + "\\n", provenance
+    return "\n".join(chunks).strip() + "\n", provenance
 
 
 def parse_chapters(markdown: str) -> list[dict[str, Any]]:
@@ -95,7 +93,7 @@ def parse_chapters(markdown: str) -> list[dict[str, Any]]:
         chapters.append({
             "heading": "Preamble",
             "heading_line": 1,
-            "body": "\\n".join(lines[:starts[0]]).strip(),
+            "body": "\n".join(lines[:starts[0]]).strip(),
             "body_lines": lines[:starts[0]],
         })
     for index, start in enumerate(starts):
@@ -105,7 +103,7 @@ def parse_chapters(markdown: str) -> list[dict[str, Any]]:
         chapters.append({
             "heading": heading,
             "heading_line": start + 1,
-            "body": "\\n".join(body_lines).strip(),
+            "body": "\n".join(body_lines).strip(),
             "body_lines": body_lines,
         })
     return chapters
@@ -173,6 +171,8 @@ def apply_decisions(chapters: list[dict[str, Any]], decisions: dict[str, Any]) -
         key = str(index)
         rule = rules.get(key, {})
         action = rule.get("action", "review")
+        if action not in {"include", "omit", "review"}:
+            raise ValueError(f"Invalid editorial action for chapter {key}: {action}")
         record = {**chapter, "editorial_action": action, "editorial_reason": rule.get("reason", "")}
         if action == "omit":
             excluded.append(record)
@@ -226,16 +226,16 @@ def main() -> int:
     }
 
     if args.output:
-        output = "\\n\\n".join(
+        output = "\n\n".join(
             (("# " + title) if i == 0 and chapter["heading"] == "Preamble" else
              chapter["heading"] if chapter["heading"].startswith("#") else
              "## " + chapter["heading"])
-            + ("\\n\\n" + chapter["body"] if chapter["body"] else "")
+            + ("\n\n" + chapter["body"] if chapter["body"] else "")
             for i, chapter in enumerate(included)
-        ).strip() + "\\n"
+        ).strip() + "\n"
         args.output.write_text(output, encoding="utf-8")
     if args.report:
-        args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+        args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({
         "title": title,
         "chapters": len(chapters),

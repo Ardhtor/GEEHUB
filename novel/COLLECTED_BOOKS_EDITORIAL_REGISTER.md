@@ -111,3 +111,20 @@ Chapter LXXII, “The Door Left Open,” remains after a focused rewrite. The ed
 **Dropbox state:** working collection revision 294. Chapter LXXII was read back and verified. Chapters LXXIV–LXXVIII no longer contain reader-facing text; Chapter LXXIII no longer appears in the outline. The original Paper revision history preserves the prior material.
 
 **GitHub reconciliation:** the canonical Book I manuscript `novel/REWRITTEN_OPENING.md` already ends at Chapter LXXII, so no chapter text was added or removed there. The register records this decision. The full collection is not yet publication-ready; the ending decision is limited to Book I's current closing sequence.
+
+## Current Book I editorial state — Dropbox Paper revision 320
+
+This section supersedes earlier provisional assessments in this register, especially the earlier view that Chapters LXXIII–LXXVIII formed a coherent closing movement. That continuation was rejected after narrative review. Its reader-facing text remains omitted; the original material is preserved in Paper revision history. Chapter LXXII, “The Door Left Open,” is the deliberate unresolved ending.
+
+The remaining Book I sequence has now received a substantive prose and continuity pass in Dropbox Paper. Chapters VII–LXXI were revised for scene clarity, causal progression, distinct character interaction, more natural dialogue, and continuous readable paragraphs. Repetitive editorial speaker labels and placeholder action blocks were removed. The revisions preserve the book's central movement—from the northern road and the House, through the cities and the living country, into hyperspace and the unfinished novel, and back to the first man and the open door—without trying to explain every mystery before its dramatic moment.
+
+Two structural repairs were made during the pass:
+- The duplicate title at Chapter XXVIII was changed to “The Country That Wouldn't Hold Still,” distinguishing it from Chapter IX, “The Country Between.”
+- The anomalously numbered “Chapter XLIX-I: The Men Who Stayed” was integrated as Chapter XLIX, restoring the sequence before Chapter L.
+- Chapter LVI was retitled “The Button Marked Make” to distinguish it from Chapter LIV, “Play Again.”
+
+The Book I canonical manuscript `novel/REWRITTEN_OPENING.md` was reconciled against the edited Paper chapters and read back. The chapter sequence now runs through LXXII; the newly numbered Chapter XLIX is present, and the omitted continuation after LXXII is not appended. The large run of empty Paper blocks after Chapter LXXII was also removed, leaving the ending as six paragraphs.
+
+**Current source state:** Dropbox Paper revision 320. GitHub manuscript reconciliation commits: `763c730b1a105fefe09a9ae7d99bd6e0828d52fe` (chapters VII–LXXI) and `031fd33a507fbe663c5689bb9ca4c74b58228459` (Chapter XXVIII title and Chapter XLIX numbering/content). The manuscript file was read back after each write.
+
+This completes the remaining Book I chapter edit, not the full collection's publication edit. The other books and branches still require their own structural, continuity, and line-editing passes. Book I also needs one final uninterrupted read for overall rhythm and consistency after the chapter-level revisions; no claim of final publication readiness is made.

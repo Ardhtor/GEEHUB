@@ -57,6 +57,7 @@
     prompt: DEFAULT_EDIT_PROMPT,
     profiles: [],
     selectedProfileId: '',
+    sceneLocations: '',
     buildPhysiquePrompt: null
   };
 
@@ -161,8 +162,9 @@
         '<label>CHARACTER PHYSIQUE PROFILE<select id="imagePhysiqueProfile"><option value="">GENERAL IMAGE / NO CHARACTER PROFILE</option>' + state.profiles.map(profile => '<option value="' + esc(profile.characterId) + '"' + (state.selectedProfileId === profile.characterId ? ' selected' : '') + '>' + esc(profile.name + ' / ' + profile.status) + '</option>').join('') + '</select></label>' +
         '<label class="image-worker-wide">SOURCE IMAGE<input id="imageSourceFile" type="file" accept="image/png,image/jpeg,image/webp"></label>' +
         '<label class="image-worker-wide">EDIT INSTRUCTION<textarea id="imagePrompt" rows="4">' + esc(state.prompt) + '</textarea></label>' +
+        '<label class="image-worker-wide">SCENE LOCATIONS / ONE PER LINE<textarea id="imageSceneLocations" rows="4" placeholder="sunlit gym floor\nquiet lakeside path\nlarge stone courtyard">' + esc(state.sceneLocations) + '</textarea></label>' +
         '<label class="image-worker-strength">EDIT STRENGTH <span id="imageStrengthValue">0.62</span><input id="imageStrength" type="range" min="0.20" max="0.75" step="0.05" value="0.62"></label>' +
-        '<button id="buildImage" class="run-button" type="button" ' + (state.running ? 'disabled' : '') + '>' + (state.sourceDataUrl ? 'EDIT SOURCE IMAGE' : 'BUILD NEW IMAGE') + '</button>' +
+        '<div class="image-worker-actions"><button id="buildImage" class="run-button" type="button" ' + (state.running ? 'disabled' : '') + '>' + (state.sourceDataUrl ? 'EDIT SOURCE IMAGE' : 'BUILD NEW IMAGE') + '</button><button id="buildSceneSeries" class="run-button" type="button" ' + (state.running ? 'disabled' : '') + '>BUILD SCENE SERIES</button></div>' +
       '</div>' +
       '<div class="image-worker-media-grid">' +
         '<div class="image-worker-source"><div class="image-worker-panel-label">SOURCE</div>' + sourcePanel + '</div>' +
@@ -210,6 +212,12 @@
     host.querySelector('#imagePrompt').addEventListener('input', event => {
       state.prompt = event.target.value;
     });
+
+    host.querySelector('#imageSceneLocations').addEventListener('input', event => {
+      state.sceneLocations = event.target.value;
+    });
+
+    host.querySelector('#buildSceneSeries').addEventListener('click', () => buildSceneSeries());
 
     host.querySelector('#imagePhysiqueProfile').addEventListener('change', event => {
       state.selectedProfileId = event.target.value;
@@ -317,6 +325,8 @@
     const job = queueJob(title, prompt, mode, sourceFile, denoisingStrength, endpoint);
     job.negativePrompt = negativePrompt;
     job.physiqueProfile = physiqueMetadata;
+    job.sceneName = detail?.sceneName || null;
+    job.growthState = detail?.growthState || null;
     upsertJob(job);
     const result = host.querySelector('#imageResult');
     if (result) result.innerHTML = '<div class="image-worker-panel-label">RESULT</div><span>JOB CREATED / CONTACTING VISUAL ENGINE…</span>';
@@ -377,7 +387,9 @@
             sourceFile,
             engine: endpoint,
             negativePrompt,
-            physiqueProfile: physiqueMetadata
+            physiqueProfile: physiqueMetadata,
+            sceneName: detail?.sceneName || null,
+            growthState: detail?.growthState || null
           }
         })
       });
@@ -418,6 +430,8 @@
           sourceFile,
           denoisingStrength: mode === 'IMAGE_TO_IMAGE' ? denoisingStrength : null,
           physiqueProfile: physiqueMetadata,
+          sceneName: detail?.sceneName || null,
+          growthState: detail?.growthState || null,
           mediaPath: mediaReceipt.media_path,
           mediaSha256: mediaReceipt.sha256,
           sourceReference: mediaReceipt.source_reference || null
@@ -464,7 +478,60 @@
     render();
   }
 
-  window.GEEHUB_IMAGE_WORKER = {build, queueJob, promptFor, syncCanonicalQueue, config:CONFIG};
+
+  async function buildSceneSeries() {
+    if (state.running) return;
+    const locations = String(state.sceneLocations || '')
+      .split(/\\r?\\n/)
+      .map(value => value.trim())
+      .filter(Boolean);
+    if (!state.sourceDataUrl) {
+      state.last = {title:'SCENE SERIES', html:'<span>SELECT ONE SOURCE IMAGE FIRST. Every scene will be generated from that same source to preserve identity and physique continuity.</span>'};
+      render();
+      return;
+    }
+    if (!locations.length) {
+      state.last = {title:'SCENE SERIES', html:'<span>ADD AT LEAST ONE SCENE LOCATION, ONE PER LINE.</span>'};
+      render();
+      return;
+    }
+    const basePrompt = host.querySelector('#imagePrompt')?.value || state.prompt;
+    const strength = Number(host.querySelector('#imageStrength')?.value || 0.62);
+    const profileId = state.selectedProfileId;
+    const sourceDataUrl = state.sourceDataUrl;
+    const seriesId = 'image-series-' + Date.now();
+    const completed = [];
+    for (let index = 0; index < locations.length; index += 1) {
+      const sceneName = locations[index];
+      const prompt = [
+        basePrompt,
+        'SCENE VARIANT ' + (index + 1) + ' OF ' + locations.length + '.',
+        'Place the same adult man in this distinct location: ' + sceneName + '.',
+        'Preserve the exact same recognizable face, hair, age, body identity, current muscle size, proportions, natural skin and body hair from the selected source image.',
+        'Change the environment, activity and naturally appropriate camera placement to suit this location. Do not repeat the source room or substitute a different man.',
+        'Keep the full subject and enough surrounding architecture, objects or people in frame to establish the new place. Human-height, level, natural perspective; no automatic low-angle hero shot.',
+        'This is a location variation, not another growth pass. Do not enlarge or reduce the physique in this series.'
+      ].join(' ');
+      await build({
+        title: sceneName,
+        prompt,
+        sourceDataUrl,
+        sceneName,
+        seriesId,
+        seriesIndex: index + 1,
+        seriesCount: locations.length,
+        denoisingStrength: strength
+      });
+      if (state.last?.title === sceneName) completed.push(sceneName);
+    }
+    state.last = {
+      title: 'SCENE SERIES / ' + completed.length + ' OF ' + locations.length,
+      html: '<div class="image-worker-return">SERIES COMPLETE / ' + completed.length + ' OF ' + locations.length + ' SCENES RETURNED. Each scene inherited the same source image and identity baseline.</div>'
+    };
+    render();
+  }
+
+  window.GEEHUB_IMAGE_WORKER = {build, buildSceneSeries, queueJob, promptFor, syncCanonicalQueue, config:CONFIG};
   render();
   loadPhysiqueProfiles().then(render).catch(error => {
     console.warn('GEEHUB physique profiles could not be loaded:', error);

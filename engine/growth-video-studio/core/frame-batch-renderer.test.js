@@ -813,6 +813,18 @@ test("composes actual batch-renderer files after FFmpeg source revalidation", { 
 
   assert.equal(composed.status, "complete");
   assert.equal(composed.compositionStatus, "partial-sequence");
+  const sequenceReceiptBytes = await readFile(composed.receiptPath);
+  assert.equal(sha256(sequenceReceiptBytes), composed.receiptSha256);
+  const persistedSequenceReceipt = JSON.parse(sequenceReceiptBytes.toString("utf8"));
+  assert.equal(persistedSequenceReceipt.schema, "geehub.composited-growth-frame-sequence-receipt.v1");
+  assert.equal(persistedSequenceReceipt.batchReceipt.sha256, batch.receiptSha256);
+  assert.equal(persistedSequenceReceipt.allFramesAccountedFor, true);
+  assert.equal(persistedSequenceReceipt.frames.length, extraction.index.frames.length);
+  assert.deepEqual(
+    persistedSequenceReceipt.frames.map(frame => frame.receiptSha256),
+    composed.frames.map(frame => frame.receiptSha256)
+  );
+  assert.equal((await readdir(composed.outputDirectory)).filter(name => name === "sequence.receipt.json").length, 1);
   assert.equal(composed.allFramesAccountedFor, true);
   assert.equal(composed.frameCount, 2);
   assert.equal(composed.sourceFrameDerivationVerified, true);

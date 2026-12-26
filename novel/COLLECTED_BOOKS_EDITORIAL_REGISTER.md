@@ -18,6 +18,10 @@ This Dropbox Paper document contains the current full source snapshots of the fi
 
 [The Song of the Sword — full manuscript](./THE_SONG_OF_THE_SWORD_PUBLISHERS_EDITION.md) remains separate from the numbered five-book sequence.
 
+## Editorial production method
+
+Dropbox Paper remains the active editorial surface. The GitHub [Publisher's Edition Pipeline](./PUBLISHERS_EDITION_PIPELINE.md) and [audit tool](./publishers_edition.py) process revision-stamped Paper snapshots, flag mechanical issues, preserve section provenance, and assemble a separate curated manuscript from explicit editorial decisions. They do not automatically decide narrative coherence or delete source text. Each accepted change is applied to Paper, read back, and then reconciled to the canonical GitHub manuscript.
+
 ## Editorial issues carried into the working collection
 
 - **Book I:** the rewritten opening is the principal text candidate, but Chapters LXIII–LXVI overlap Continuation 02 and Chapters LXVII–LXXII overlap Continuation 03. The final movement supplies Chapters LXXIII–LXXVIII. The alternate branches remain preserved; they have not been silently appended or discarded.

@@ -4285,3 +4285,11 @@ NICK: The world crosses the route from DEEP LORE into EMBODIED SCALE. The earlie
 SETH: Body-relative perception, affordances, proximity, architectural response, and remembered scale. Relation carried forward: THE OLD WORLD BECOMES EVIDENCE.
 
 Rule: meaningful change becomes an outward-facing signal
+
+### Pulse 548 — ATMOSPHERE / THE FACILITY / 2026-12-26T23:08:30.434002+00:00
+
+SETH: The ventilation hum settles into a lower register. Blue light crosses the observation glass and shows the technician's reflection over the broad figure behind it.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Rule: approach extends geography

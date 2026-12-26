@@ -33,3 +33,12 @@ The user has indicated that a Blender connector/stand workspace exists on the sa
 ## Operating principle
 
 Do not treat a render as the end product. A useful Blender artifact should feed something back into the constellation: a reusable asset, a scene, a proportion rule, a visual grammar, a canon entry, or a new experiment.
+
+
+## Native still-image generator
+
+Open [Blender Image Studio](../engine/blender-image-studio.html) from the running GEEHUB server. It is a real Blender background-render workflow, not a browser canvas approximation. The UI sends a constrained scene configuration to `/api/geehub/blender/render`; the server runs `engine/blender_image_generator.py` and retains an editable `.blend` plus PNG and JSON job metadata under `production/generated/blender/`.
+
+The first pass exposes overall physique, shoulder span, chest depth, arm mass, leg mass, pose, camera, environment and output resolution. Its procedural adult figure is a reusable blockout for proportion and presentation studies. It is not a source-fitted likeness rig or a replacement for the existing diffusion image worker. Those paths should remain complementary: diffusion for photographic source edits, Blender for repeatable geometry, camera, lighting, scene continuity and editable 3D assets.
+
+A returned render is a production artifact, not an approved likeness. Keep the review state at `REVIEW_REQUIRED` until the result has been inspected against the source and character profile.

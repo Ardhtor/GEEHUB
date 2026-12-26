@@ -25,6 +25,18 @@
       "status": "queued",
       "source": "sound",
       "queue": "./hub/render-jobs.json"
+    },
+    {
+      "id": "blender-image",
+      "status": "implemented-local-unverified",
+      "source": "engine/blender_image_generator.py",
+      "studio": "engine/blender-image-studio.html",
+      "endpoint": "POST /api/geehub/blender/render",
+      "outputs": [
+        "PNG",
+        "BLEND",
+        "JSON"
+      ]
     }
   ],
   "rule": "The map is upstream of every renderer."

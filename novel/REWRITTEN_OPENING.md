@@ -1,6 +1,4 @@
-# BOOK I — THE HOUSE OF OPEN SCREENS
-## Full environmental rewrite · Chapters I–LXXII
-*Podcast-style narration by Seth Feroce and Nick Mercx; continuous paragraphs, with scene transitions led by place, atmosphere, bodies, and incidental detail.*
+# Book I — The House of Open Screens
 
 ## Chapter I: The Road of Seven Wells
 

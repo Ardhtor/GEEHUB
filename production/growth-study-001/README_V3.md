@@ -12,6 +12,16 @@ V4 adds a dedicated anatomical comparison render pipeline to the V3 Growth Club 
 - Two master controls on GROWTH_RIG — master control: growth (0–1) changes the body progression; club_energy (0–2) adjusts the club's lighting intensity through drivers.
 - A wider 1600 × 1200 composition and two preview render targets.
 
+## Independent anatomy research
+
+`research_anatomy.py` queries Europe PMC across five anatomy and physique topics, deduplicates by DOI/PMID, and writes a source-linked evidence bundle under `research/`. The curated interpretation and modelling consequences are in `RESEARCH_BRIEF.md`. GitHub Actions refreshes the bundle weekly and supports manual dispatch; newly discovered papers are evidence leads and are not applied automatically to geometry.
+
+Run locally with:
+
+```bash
+python research_anatomy.py --output-dir research --page-size 40
+```
+
 ## Files
 
 - geehub_growth_study_v4.py — V4 Blender scene generator and 20-image comparison render pipeline.

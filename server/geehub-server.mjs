@@ -178,9 +178,9 @@ const server=http.createServer(async(req,res)=>{
       if(!validSignature)return send(res,415,{ok:false,error:"Image bytes do not match their declared media type."});
       const extension=mime==="image/jpeg"?"jpg":mime==="image/webp"?"webp":"png";
       if(typeof input.sourceDataUrl==="string" && input.sourceDataUrl){
-        const sourceCheck=input.sourceDataUrl.match(/^data:(image\\/(?:png|jpeg|webp));base64,([A-Za-z0-9+/=\\r\\n]+)$/);
+        const sourceCheck=input.sourceDataUrl.match(/^data:(image\/(?:png|jpeg|webp));base64,([A-Za-z0-9+/=\r\n]+)$/);
         if(!sourceCheck)return send(res,415,{ok:false,error:"The retained source must be a PNG, JPEG, or WebP data URL."});
-        const sourceMimeCheck=sourceCheck[1],sourceBytesCheck=Buffer.from(sourceCheck[2].replace(/\\s/g,""),"base64");
+        const sourceMimeCheck=sourceCheck[1],sourceBytesCheck=Buffer.from(sourceCheck[2].replace(/\s/g,""),"base64");
         if(!sourceBytesCheck.length||sourceBytesCheck.length>MAX_MEDIA_BYTES)return send(res,413,{ok:false,error:"The source reference is empty or exceeds the 16 MB limit."});
         const sourceValidCheck=sourceMimeCheck==="image/png"?sourceBytesCheck.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10])):sourceMimeCheck==="image/jpeg"?(sourceBytesCheck[0]===255&&sourceBytesCheck[1]===216&&sourceBytesCheck[2]===255):(sourceBytesCheck.toString("ascii",0,4)==="RIFF"&&sourceBytesCheck.toString("ascii",8,12)==="WEBP");
         if(!sourceValidCheck)return send(res,415,{ok:false,error:"Source bytes do not match their declared media type."});

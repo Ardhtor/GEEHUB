@@ -346,8 +346,8 @@
             negative_prompt: negativePrompt,
             init_images: [rawBase64(sourceDataUrl)],
             denoising_strength: Math.max(0.20, Math.min(0.75, denoisingStrength)),
-            width: Math.max(64, Math.round(state.sourceWidth / 8) * 8),
-            height: Math.max(64, Math.round(state.sourceHeight / 8) * 8),
+            width: Math.max(64, Math.round(sourceDimensions.width / 8) * 8),
+            height: Math.max(64, Math.round(sourceDimensions.height / 8) * 8),
             resize_mode: 0,
             steps: 32,
             cfg_scale: 6.5,
@@ -544,7 +544,7 @@
       if (result?.status !== 'RETURNED_AND_INSCRIBED' || !state.lastDataUrl) break;
       completed.push(stage.label);
       parentDataUrl = state.lastDataUrl;
-      parentArtifactId = result.id;
+      parentArtifactId = 'image-artifact-' + result.id;
     }
     state.last = {
       title:'PROGRESSIVE GROWTH / ' + completed.length + ' OF ' + stages.length,

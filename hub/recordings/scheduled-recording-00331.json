@@ -1,0 +1,79 @@
+{
+  "id": "scheduled-recording-00331",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "facility",
+  "position": {
+    "x": 80,
+    "y": 57,
+    "z": 0
+  },
+  "camera": {
+    "x": 80,
+    "y": 57,
+    "z": 1.7,
+    "heading": 53,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "luke",
+    "scale": 23.65,
+    "priorScale": 23.62,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 23.65,
+    "clearance": 0.0423,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 0.88,
+    "relation": "THE FLOOR REPLIES"
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "embodied-scale",
+      "name": "EMBODIED SCALE"
+    },
+    {
+      "type": "region",
+      "id": "facility",
+      "name": "THE FACILITY"
+    },
+    {
+      "type": "relation",
+      "title": "THE FLOOR REPLIES"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 23.62,
+      "to": 23.65
+    },
+    {
+      "property": "location.regionId",
+      "from": "embodied-scale",
+      "to": "facility",
+      "relation": "THE FLOOR REPLIES"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0423,
+      "to": 0.0423
+    }
+  ],
+  "intent": "LONG PLAY / EMBODIED SCALE → THE FACILITY / LUKE",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 331,
+    "previousRegionId": "embodied-scale",
+    "regionId": "facility",
+    "relation": "THE FLOOR REPLIES",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 23.62,
+    "scaleBaselineTo": 23.65
+  },
+  "timestamp": "2026-12-26T23:06:58.281Z"
+}

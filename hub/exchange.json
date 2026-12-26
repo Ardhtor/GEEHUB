@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-26T19:44:14.273Z",
+  "generated": "2026-12-26T23:06:58.281Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00331",
+      "at": "2026-12-26T23:06:58.281Z",
+      "from": "geehub-long-play",
+      "to": "luke",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / EMBODIED SCALE → THE FACILITY / LUKE",
+      "body": "The world crossed the existing relation \"THE FLOOR REPLIES\" from EMBODIED SCALE into THE FACILITY. Scale increased from 23.62× to 23.65×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00331",
+      "live": true,
+      "regionId": "facility",
+      "previousRegionId": "embodied-scale",
+      "relation": "THE FLOOR REPLIES"
+    },
     {
       "id": "scheduled-long-play-00330",
       "at": "2026-12-26T19:44:14.273Z",
@@ -1487,21 +1502,6 @@
       "live": true,
       "regionId": "athletic-commons",
       "previousRegionId": "northgate-university",
-      "relation": "STRENGTH WITHOUT CONFLICT"
-    },
-    {
-      "id": "scheduled-long-play-00231",
-      "at": "2026-11-22T09:39:49.938Z",
-      "from": "geehub-long-play",
-      "to": "luke",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / ATHLETIC COMMONS → NORTHGATE UNIVERSITY / LUKE",
-      "body": "The world crossed the existing relation \"STRENGTH WITHOUT CONFLICT\" from ATHLETIC COMMONS into NORTHGATE UNIVERSITY. Scale increased from 17.22× to 17.25×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00231",
-      "live": true,
-      "regionId": "northgate-university",
-      "previousRegionId": "athletic-commons",
       "relation": "STRENGTH WITHOUT CONFLICT"
     }
   ]

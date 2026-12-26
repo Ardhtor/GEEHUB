@@ -69,6 +69,14 @@ A read-back of the revised Paper sections confirms the change:
 
 These measurements are editorial diagnostics, not a target to maximize. The purpose is to let a paragraph carry a complete movement of attention, action, and response. Chapter I retains one very short paragraph where the beat benefits from it; the others no longer rely on isolated dialogue fragments for ordinary exchanges. The next pass continues in sequence through Book I, with continuity and chapter progression reviewed alongside the prose.
 
+## Book III source review — GitHub manuscript
+
+The absent Book III source, [*The Many Open Ends*](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md), is present in GitHub and is substantial: 74 numbered chapters and approximately 58,500 words. Its opening explicitly establishes a braided, multi-location form rather than a single linear quest. That is a defensible structural choice, not by itself a reason to exclude the book.
+
+The initial structural scan found two different editorial conditions. Early chapters I–X are mostly compact, self-contained movements with developed paragraphs; Chapters XI–XII expand into longer scenes. Later chapters XXXV–XL contain some long, substantial scenes alongside unusually fragmented passages, and Chapters LX–LXVII show a pronounced run of short paragraph blocks. The last chapters return to more developed paragraphing. This variation needs a narrative-level review: some short exchanges are legitimate dialogue, while repeated one-line blocks and abrupt transitions need consolidation.
+
+**Decision:** retain Book III as a candidate for the collection, but do not insert it as a complete book until its chapter-to-chapter thread has been read and the fragmented late sequence has been edited. The source remains authoritative and untouched. The absence from Paper revision 280 is a collection gap, not a decision that the book should be omitted.
+
 ## Editorial issues carried into the working collection
 
 - **Book I:** the rewritten opening is the principal text candidate, but Chapters LXIII–LXVI overlap Continuation 02 and Chapters LXVII–LXXII overlap Continuation 03. The final movement supplies Chapters LXXIII–LXXVIII. The alternate branches remain preserved; they have not been silently appended or discarded.

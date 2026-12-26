@@ -1,6 +1,6 @@
-# GEEHUB Growth Study 001 — V3: Growth Club
+# GEEHUB Growth Study 001 — V4: Anatomical Proportion Study
 
-V3 changes the presentation from a dark technical studio into a small, colorful training club. The connected-body blockout and four growth stages from V2 remain, but the scene now has a more inviting setting and simple play-like controls.
+V4 adds a dedicated anatomical comparison render pipeline to the V3 Growth Club scene. The club remains available in the saved Blender project, while the anatomy render pass hides the set dressing so the rear and side views are not obstructed.
 
 ## What's new
 
@@ -14,23 +14,32 @@ V3 changes the presentation from a dark technical studio into a small, colorful 
 
 ## Files
 
-- geehub_growth_study_v3.py — V3 Blender scene generator.
+- geehub_growth_study_v4.py — V4 Blender scene generator and 20-image comparison render pipeline.
+- geehub_growth_study_v3.py — prior V3 Growth Club generator.
 - SCENE_SPEC_V3.json — structured scene and control specification.
 - ANATOMY_PROPORTION_STUDY_V4.md — V4 anatomical proportion review protocol.
-- SCENE_SPEC_V4.json — structured V4 comparison views, landmarks, growth rules, and acceptance gates.
+- SCENE_SPEC_V4.json — structured V4 comparison views, landmarks, growth rules, acceptance gates, and render matrix.
 - validate_anatomy_study_v4.py — static validator for the V4 study contract.
 - README_V3.md — this document.
 - geehub_growth_study_v2.py and geehub_growth_study.py — prior versions kept for comparison and fallback.
 
-## Run
+## Run V4
 
-Target: Blender 4.x. Open Blender's Scripting workspace, load geehub_growth_study_v3.py, and run it. Or use:
+Target: Blender 4.x. Run the V4 generator from this directory:
 
 ```bash
-blender --background --python geehub_growth_study_v3.py
+blender --background --python geehub_growth_study_v4.py
 ```
 
-The script is configured to save a .blend project and two PNG previews beside the script (when run standalone) or beside the currently saved Blender project. Preview frames are frame 1 (REST) and frame 108 (MAX).
+The generator saves a V4 .blend project and renders 20 PNGs under `renders_v4/`: four stages (REST, WARM, BUILD, MAX) across FRONT, SIDE, REAR, THREE_QUARTER, and ANATOMY_DETAIL views. The five cameras remain fixed across stages. The V4 anatomy pass hides the Growth Club environment props and signage during rendering so they cannot obstruct the rear view; the set remains in the saved scene. A `V4_RENDER_MANIFEST.json` records the stage, frame, growth value, camera, and relative output path for each image. Preview renders use 80% of 1080 × 1350.
+
+Run the static source/specification check with:
+
+```bash
+python validate_anatomy_study_v4.py
+```
+
+This compiles the generator source and checks the scene specification without importing Blender.
 
 ## Controls
 
@@ -42,14 +51,14 @@ The timeline contains named markers at frames 1, 36, 72, and 108. The halo rotat
 
 ## Validation and limitations
 
-The V3 script passes Python syntax compilation locally. Blender is not installed in the authoring environment, so the Blender scene has not yet been executed, rendered, or visually inspected. Geometry, rig behavior, lighting, drivers, and render output remain pending a Blender run.
+The V4 static validator is designed to compile the generator and validate the render-matrix contract. Blender is not available in this authoring environment, so the V4 scene has not yet been executed, rendered, or visually inspected. Geometry, rig behavior, lighting, drivers, and render output remain pending a Blender run.
 
 The body remains a voxel-fused anatomical blockout with heuristic nearest-bone weights. It is not yet a production-quality anatomical mesh and has no corrective shapes, muscle sliding, detailed hands, facial performance, or cloth simulation. The set props and signs are procedural blockouts, not finished assets. The current interaction model is based on Blender custom properties and timeline controls, not a standalone game interface.
 
 ## Next pass
 
-1. Run V3 in Blender and inspect camera framing, signage, props, and render exposure.
-2. Validate the club_energy drivers and the halo animation.
-3. Repair shoulders, elbows, hips, and knees in the growth sequence.
-4. Improve skin, cloth, hair, and footwear materials after the scene is rendering reliably.
-5. Add a short camera move and a playful training-club sequence after rig validation.
+1. Execute the V4 generator in Blender and inspect all 20 comparison renders.
+2. Correct the largest visible shoulder, elbow, hip, knee, and torso continuity failures.
+3. Compare silhouette and landmarks across stages; do not accept growth that distorts limb length or joint placement.
+4. Calibrate skin, cloth, and lighting after anatomy and deformation are stable.
+5. Update the V4 status and review records only after actual render evidence exists.

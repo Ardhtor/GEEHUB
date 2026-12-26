@@ -51,7 +51,7 @@ class PublisherEditionTests(unittest.TestCase):
         })
         self.assertEqual(len(included), 1)
         self.assertEqual(len(omitted), 1)
-        self.assertEqual(omitted[0]["heading"], "Chapter I")
+        self.assertEqual(omitted[0]["heading"], "Chapter II")
         self.assertEqual(omitted[0]["editorial_reason"], "Does not continue the first chapter.")
 
     def test_invalid_actions_are_rejected(self):

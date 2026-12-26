@@ -1,0 +1,25 @@
+name: Publisher's Edition Tests
+
+on:
+  push:
+    paths:
+      - "novel/publishers_edition.py"
+      - "novel/test_publishers_edition.py"
+      - ".github/workflows/publishers-edition-tests.yml"
+  pull_request:
+    paths:
+      - "novel/publishers_edition.py"
+      - "novel/test_publishers_edition.py"
+      - ".github/workflows/publishers-edition-tests.yml"
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run publisher's edition tests
+        run: python -m unittest discover -s novel -p "test_publishers_edition.py" -v

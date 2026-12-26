@@ -208,5 +208,119 @@
     "artifact_projection": "Persist the file reference and media metadata in the canonical artifact ledger.",
     "failure_rule": "A rendered preview without a saved file and inscription receipt is RETURNED_LOCAL_ONLY, not a completed durable artifact.",
     "remote_sync": "GitHub commit and Dropbox transfer are separate, explicitly verified operations."
+  },
+  "video_production": {
+    "enabled": true,
+    "integration": "Video Maker is an execution adapter inside the existing production cycle; it is not a parallel project system or a replacement for local GEEHUB rendering.",
+    "dispatch": {
+      "source_of_truth": "engine/production_manifest.json",
+      "task_instance": "execution",
+      "stages": [
+        "scan",
+        "observe",
+        "transform",
+        "produce",
+        "verify_outputs",
+        "persist",
+        "remember"
+      ],
+      "inherit": [
+        "task_id",
+        "source_ids",
+        "source_lineage",
+        "parent_state_id",
+        "character_identities",
+        "world_id",
+        "location_id",
+        "creative_constraints",
+        "production_manifest",
+        "unfinished_work"
+      ],
+      "reuse_existing_engines_first": true
+    },
+    "adapters": {
+      "video_maker": {
+        "service": "Video Maker",
+        "availability_check": "mcp__Video_Maker__check_video_maker_services",
+        "availability": "Check once at the start of a Video Maker session; invoke only services reported available.",
+        "operations": {
+          "create_video": "Slide-based video from authored production beats and supplied images; maximum 30 slides and 120 seconds; silent output.",
+          "images_to_video": "Photo/image sequence with optional captions; maximum 10 images; silent output.",
+          "text_to_video": "Authored text or script to animated text scenes; silent output.",
+          "get_video_info": "Inspect media metadata.",
+          "trim_video": "Extract a selected source interval.",
+          "convert_video": "Format, dimensions, frame-rate, compression and audio extraction/conversion.",
+          "add_text_to_video": "Burn titles or timed captions.",
+          "video_to_gif": "Create a short looping GIF.",
+          "extract_video_frame": "Extract a still frame or thumbnail.",
+          "create_video_tool_link": "Handoff for external AI-generated moving footage; link creation is not generation or a completed render."
+        },
+        "limits": {
+          "maximum_video_duration_seconds": 120,
+          "generated_video_audio": false,
+          "generated_video_download_reference_minutes": 60,
+          "ai_footage_generation": "External handoff only; user must open the generated link and complete generation in that service."
+        }
+      },
+      "local_video_engine": {
+        "service": "GEEHUB Blender and FFmpeg engine",
+        "role": "Preferred for procedural 3D scenes, rigged characters, continuous deformation, camera direction, soundtrack mixing and reproducible local renders.",
+        "precedence": "Use the local engine when the production manifest requires editable scene geometry, procedural animation, soundtrack or repeatable render configuration; use Video Maker for its supported slide, text, photo and finishing operations."
+      }
+    },
+    "routing": [
+      {
+        "when": "procedural 3D, rigged character, continuous morph, scene geometry or soundtrack is required",
+        "use": "local_video_engine"
+      },
+      {
+        "when": "slides, text scenes, image sequence, trim, conversion, captions, GIF or thumbnail is required",
+        "use": "video_maker"
+      },
+      {
+        "when": "AI-generated moving footage is requested",
+        "use": "create_video_tool_link",
+        "qualification": "external handoff; not an executed render"
+      }
+    ],
+    "artifact_contract": {
+      "preserve_source": true,
+      "retain_parent_and_source_ids": true,
+      "record": [
+        "provider",
+        "operation",
+        "task_id",
+        "source_ids",
+        "source_manifest",
+        "parameters",
+        "tool_video_id",
+        "temporary_download_url_expiry_minutes",
+        "duration_seconds",
+        "width",
+        "height",
+        "format",
+        "file_size_bytes",
+        "notes",
+        "verification_level",
+        "created_at",
+        "persisted_path",
+        "sha256"
+      ],
+      "temporary_links_are_not_durable_artifacts": true,
+      "durable_status_requires": "The output file has been copied or downloaded into the configured production output area, integrity checked, and inscribed through the existing artifact and activity persistence path.",
+      "output_location": "production/generated/",
+      "lineage": "Link each derivative to its immediate parent and preserve the original source record; never overwrite source media.",
+      "failure": "If a generated file cannot be staged or inscribed, retain its execution metadata as pending/local-only and do not mark production complete."
+    },
+    "verification": {
+      "levels": [
+        "executed",
+        "metadata_checked",
+        "structurally_checked",
+        "visually_or_playback_reviewed",
+        "persisted_and_inscribed"
+      ],
+      "completion": "A provider response proves execution only. Durable completion requires file staging, integrity validation, artifact-ledger registration and canonical inscription. Report the actual verification level."
+    }
   }
 }

@@ -77,6 +77,8 @@ The initial structural scan found two different editorial conditions. Early chap
 
 **Decision:** retain Book III as a candidate for the collection, but do not insert it as a complete book until its chapter-to-chapter thread has been read and the fragmented late sequence has been edited. The source remains authoritative and untouched. The absence from Paper revision 280 is a collection gap, not a decision that the book should be omitted.
 
+The Book I Chapters I–VI pass is now reconciled between Dropbox Paper revision 284 and the canonical GitHub source `novel/REWRITTEN_OPENING.md`. The updated GitHub commit is `b53069b7c54a52276a327faddf2215c4bb2c34ae`. All six chapter bodies were read back and matched against the edited Paper text. The source's stray instruction block inside Chapter I was not carried into the manuscript; the newer Paper wording and the paragraph consolidations were retained. Chapter VII onward was left untouched in this pass.
+
 ## Editorial issues carried into the working collection
 
 - **Book I:** the rewritten opening is the principal text candidate, but Chapters LXIII–LXVI overlap Continuation 02 and Chapters LXVII–LXXII overlap Continuation 03. The final movement supplies Chapters LXXIII–LXXVIII. The alternate branches remain preserved; they have not been silently appended or discarded.

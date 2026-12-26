@@ -1475,6 +1475,41 @@ Behind them, the notice stayed level on the wall.
 
 &emsp;&emsp;Kirk read the public comments after Joseph had gone to bed. He laughed at the drawings, disliked the arguments over who had changed whom, and saved one observation because it was accurate: Joseph always turned toward him when a room became difficult. In the morning he told him. Joseph looked mortified. “I don't want to be predictable.” “You're not,” Kirk said. “You just know where I am.” He let the sentence stand.
 
+
+
+&emsp;&emsp;At lunch, the notice became useful in a less flattering way. A delivery had arrived with two boxes marked for the eastern room, though nobody had requested them. The man carrying them had been told that the frame on the wall showed where everything belonged. He had set the boxes beneath it and was waiting for someone to tell him where to put them.
+
+&emsp;&emsp;Joseph read the labels, then looked at Kirk. The old reflex was there: ask him, let his certainty settle the matter. Kirk saw it and raised an eyebrow.
+
+&emsp;&emsp;“They're not ours,” Joseph said.
+
+&emsp;&emsp;“Then don't make them ours because they're in the room.”
+
+&emsp;&emsp;Joseph turned to the delivery man. The paperwork named another building, and the driver confirmed that the route sheet had been changed that morning. Joseph called the number printed beside the destination, waited while a supervisor checked the order, and arranged for the boxes to be collected. He did not ask Kirk to make the call or to stand beside him while he did it.
+
+&emsp;&emsp;When the driver had gone, Kirk glanced at the notice. “It didn't tell him where the boxes belonged.”
+
+&emsp;&emsp;“No. It told him who had made the room decisions. He guessed the rest.”
+
+&emsp;&emsp;“A frame with too much authority.”
+
+&emsp;&emsp;“A frame with a very limited job.”
+
+&emsp;&emsp;Kirk smiled. “You'll have to put that on the next notice.”
+
+&emsp;&emsp;Joseph took the tablet and added a short clarification beneath the room record: the notice identified current decisions and responsible people; deliveries still required a matching order and destination. He asked Andrew to review the wording before it was treated as a standing instruction. The correction was small, but it prevented the record from becoming a substitute for asking.
+
+&emsp;&emsp;“You didn't turn to me,” Kirk said as they carried the empty trolley back toward the corridor.
+
+&emsp;&emsp;“I did turn.”
+
+&emsp;&emsp;“You looked at me.”
+
+&emsp;&emsp;“That's not the same as asking you to decide.”
+
+&emsp;&emsp;“No,” Kirk said. “It isn't.”
+
+&emsp;&emsp;They left the trolley where the delivery crew kept it. Joseph had handled the mistake, Kirk had noticed the distinction, and neither had needed to make the other responsible for the whole thing. The joke about the frame remained available, but now it had acquired a second use: whenever someone tried to make an object or a record carry more authority than it possessed, one of them could say it had become a very important frame.
 ## Chapter VIII — Where the Light Ends
 
 The gym was almost empty when Kirk found Joey.

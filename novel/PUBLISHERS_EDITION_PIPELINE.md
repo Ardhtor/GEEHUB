@@ -5,7 +5,7 @@ The publisher's edition is an editorially selected work, not a complete dump of 
 ## Operating cycle
 
 1. Read the current Dropbox Paper document and record its document ID, title, revision, section IDs, and source lines.
-2. Export or save that exact read snapshot as JSON, retaining `revision`, `sections`, and `sectionLines`. Alternatively export the Paper body as Markdown.
+2. Export or save that exact read snapshot as JSON, retaining `docId`, `revision`, the complete `sections` outline, and every `sectionLines` batch. If the Paper read returns an outline because the document is too large, read the remaining section IDs in batches and combine them without changing their order. The tool flags missing section content rather than treating a partial read as a complete audit. Alternatively export the Paper body as Markdown.
 3. Run `python3 novel/publishers_edition.py snapshot.json --format paper-json --report editorial-audit.json`. For a Markdown export, omit `--format paper-json`.
 4. Read the audit as a map of mechanical issues: paragraph fragmentation, chapter scale, point-of-view profile, repeated phrases, duplicate headings, and opening/closing continuity cues. These flags are prompts for editorial judgment, not automatic verdicts.
 5. Run the focused parser tests with `python3 -m unittest discover -s novel -p 'test_publishers_edition.py'`. Decide chapter inclusion only after reading the actual prose in sequence. Record each omission with a reason in a decisions JSON file. The program never removes source text or silently omits a chapter.
@@ -15,7 +15,7 @@ The publisher's edition is an editorially selected work, not a complete dump of 
 
 ## Decision file
 
-The decisions file is explicit and human-authored:
+For Paper snapshots, key decisions by stable `section_id`, not by chapter position. Omitting a parent section also omits its nested descendants in the assembled edition. For Markdown imports, the chapter's one-based position is the fallback key.\n\nThe decisions file is explicit and human-authored:
 
 ```json
 {

@@ -59,3 +59,14 @@ The generated file is durable in the local repository workspace, but it is not a
 ## Review state
 
 A successful engine response and durable inscription are not visual approval. The worker records `reviewStatus: REVIEW_REQUIRED` and labels the returned image accordingly. A human must compare the result with its retained source and the applicable visual acceptance standard before the asset can be marked `ACCEPTED`. The worker does not claim that it can automatically judge visual fidelity.
+
+
+## Identity-preserving scene series
+
+The image worker can now produce a set of location variations from one selected source image. Enter one scene location per line and run **BUILD SCENE SERIES**. The worker submits one sequential image-to-image job per location, always using the same original source bytes rather than chaining one generated scene into the next. This keeps the face, body identity, current physique, and surface character anchored to one baseline while allowing the environment, activity, and naturally appropriate camera placement to change.
+
+Each job records its scene name, series ID, position in the series, series length, selected physique profile, and inherited growth state. The generated images still pass through the normal media endpoint and Tractus inscription path. Only confirmed RETURNED_AND_INSCRIBED jobs count as completed scene outputs; an engine failure or local-only preview is not reported as a durable return.
+
+A scene series is deliberately not a growth sequence. Its prompt explicitly holds physique size and proportions constant. To make the subject larger, create or select a new reviewed growth-state image first, then use that image as the source for a new location series. This separates two independent transformations: **growth changes the subject; scene variation changes where and how the subject is encountered.** Keep the prior baseline and every returned scene as separate artifacts.
+
+The series runner requires a selected source image and at least one non-empty location line. It runs sequentially to avoid concurrent jobs competing for the same source or local renderer. The worker code has been updated; end-to-end behavior still requires a local browser/server and image-engine run.

@@ -38190,6 +38190,114 @@
       "canon": "unclassified",
       "dreamable": true,
       "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "activity-world-pulse-000546",
+      "created_at": "2026-12-26T22:41:26.050902+00:00",
+      "source": "tractus-world-engine",
+      "kind": "activity-event",
+      "title": "DEEP LORE",
+      "content": "SETH: A line becomes visible between DEEP LORE and EMBODIED SCALE. The archive names the relation \"THE OLD WORLD BECOMES EVIDENCE\".\n\nNICK: Previous baselines are not discarded. Doorways, rooms, photographs, and memories testify that another form once occupied the world. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "lineage": {
+        "event_id": "world-pulse-000546",
+        "event": {
+          "id": "world-pulse-000546",
+          "pulse": 546,
+          "time": "2026-12-26T22:41:26.050902+00:00",
+          "actor": "KIRK",
+          "world": "DEEP LORE",
+          "region_id": "deep-lore",
+          "previous_region_id": "deep-lore",
+          "phase": "ROUTE_OPEN",
+          "breath": {
+            "cycle": 137,
+            "pulse": 546,
+            "phase": "EXHALE",
+            "world_phase": "ROUTE_OPEN",
+            "target_interval_minutes": 15,
+            "cycle_minutes": 60,
+            "meaning": "open a route supported by an existing relation"
+          },
+          "source": "lore/DEEP_LORE.md",
+          "desire_state": "tension",
+          "action": "SETH: A line becomes visible between DEEP LORE and EMBODIED SCALE. The archive names the relation \"THE OLD WORLD BECOMES EVIDENCE\".\n\nNICK: Previous baselines are not discarded. Doorways, rooms, photographs, and memories testify that another form once occupied the world. The current place remains visible; the route is open, but nobody has crossed it yet.",
+          "narrative_rule": "arrival activates aftermath",
+          "relation": "THE OLD WORLD BECOMES EVIDENCE",
+          "next_region": "embodied-scale",
+          "pressure": 1.0,
+          "memory": 1.0,
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-26T22:41:26.050902+00:00",
+          "inscription": "same-event",
+          "inscription_source": "tractus-world-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "world-production-000546",
+      "created_at": "2026-12-26T22:41:26.050902+00:00",
+      "source": "GEEHUB autonomous world engine",
+      "kind": "world-production",
+      "title": "ROUTE_OPEN / DEEP LORE / lore/DEEP_LORE.md",
+      "content": "SETH: A line becomes visible between DEEP LORE and EMBODIED SCALE. The archive names the relation \"THE OLD WORLD BECOMES EVIDENCE\".\n\nNICK: Previous baselines are not discarded. Doorways, rooms, photographs, and memories testify that another form once occupied the world. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "production_note": "The world resolved its route_open rule and retained the earlier state. Breath exhale / cycle 137.",
+      "lineage": {
+        "pulse": 546,
+        "actor": "KIRK",
+        "world": "DEEP LORE",
+        "region_id": "deep-lore",
+        "source": "lore/DEEP_LORE.md",
+        "phase": "ROUTE_OPEN",
+        "breath": {
+          "cycle": 137,
+          "pulse": 546,
+          "phase": "EXHALE",
+          "world_phase": "ROUTE_OPEN",
+          "target_interval_minutes": 15,
+          "cycle_minutes": 60,
+          "meaning": "open a route supported by an existing relation"
+        },
+        "relation": "THE OLD WORLD BECOMES EVIDENCE"
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue the retained world state"
+    },
+    {
+      "id": "activity-northgate-campus-00377",
+      "created_at": "2026-12-26T22:41:26.210189+00:00",
+      "source": "northgate-campus-engine",
+      "kind": "activity-event",
+      "title": "THE ARCHIVE IS OPEN",
+      "content": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
+      "lineage": {
+        "event_id": "northgate-campus-00377",
+        "event": {
+          "id": "northgate-campus-00377",
+          "cycle": 377,
+          "world_pulse": 546,
+          "at": "2026-12-26T22:41:26.210189+00:00",
+          "region": "northgate-library",
+          "title": "THE ARCHIVE IS OPEN",
+          "kind": "archive",
+          "participants": [
+            "Marek Ionescu",
+            "Elliot Ward",
+            "Dan Roman"
+          ],
+          "description": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-26T22:41:26.210189+00:00",
+          "inscription": "same-event",
+          "inscription_source": "northgate-campus-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
     }
   ]
 }

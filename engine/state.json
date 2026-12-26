@@ -1,5 +1,5 @@
 {
-  "pulse": 545,
+  "pulse": 546,
   "events": [
     {
       "pulse": 1,
@@ -11907,6 +11907,37 @@
       "occurred_at": "2026-12-26T22:40:53.868642+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000546",
+      "pulse": 546,
+      "time": "2026-12-26T22:41:26.050902+00:00",
+      "actor": "KIRK",
+      "world": "DEEP LORE",
+      "region_id": "deep-lore",
+      "previous_region_id": "deep-lore",
+      "phase": "ROUTE_OPEN",
+      "breath": {
+        "cycle": 137,
+        "pulse": 546,
+        "phase": "EXHALE",
+        "world_phase": "ROUTE_OPEN",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "open a route supported by an existing relation"
+      },
+      "source": "lore/DEEP_LORE.md",
+      "desire_state": "tension",
+      "action": "SETH: A line becomes visible between DEEP LORE and EMBODIED SCALE. The archive names the relation \"THE OLD WORLD BECOMES EVIDENCE\".\n\nNICK: Previous baselines are not discarded. Doorways, rooms, photographs, and memories testify that another form once occupied the world. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "narrative_rule": "arrival activates aftermath",
+      "relation": "THE OLD WORLD BECOMES EVIDENCE",
+      "next_region": "embodied-scale",
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-26T22:41:26.050902+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -11962,7 +11993,7 @@
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 16,
     "creative/luke-bwomph.json": 28,
-    "lore/DEEP_LORE.md": 28,
+    "lore/DEEP_LORE.md": 29,
     "world.json": 26,
     "research/embodied-scale/README.md": 26,
     "archive/male-harem/README.md": 27,
@@ -11982,14 +12013,19 @@
     "worlds/athletic-commons/README.md": 20,
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
-  "next_region": null,
-  "phase": 2,
+  "next_region": "embodied-scale",
+  "phase": 3,
   "active_region": "deep-lore",
-  "current_phase": "MEMORY",
-  "current_desire_state": "recognition",
-  "current_question": "Which detail remains from the prior state?",
-  "current_narrative_rule": "comparison can become differentiation",
-  "next_relation": null,
+  "current_phase": "ROUTE_OPEN",
+  "current_desire_state": "tension",
+  "current_question": "Which existing relation now becomes traversable?",
+  "current_narrative_rule": "arrival activates aftermath",
+  "next_relation": {
+    "title": "THE OLD WORLD BECOMES EVIDENCE",
+    "text": "Previous baselines are not discarded. Doorways, rooms, photographs, and memories testify that another form once occupied the world.",
+    "from": "deep-lore",
+    "to": "embodied-scale"
+  },
   "long_play": {
     "cycle": 330,
     "agent": "chase",
@@ -13310,11 +13346,11 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 137,
-    "pulse": 545,
-    "phase": "HOLD",
-    "world_phase": "MEMORY",
+    "pulse": 546,
+    "phase": "EXHALE",
+    "world_phase": "ROUTE_OPEN",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "retain a detail without forcing change"
+    "meaning": "open a route supported by an existing relation"
   }
 }

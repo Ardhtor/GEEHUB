@@ -4269,3 +4269,11 @@ NICK: A detail returns in DEEP LORE: The old phrase appears again in a different
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was lore/DEEP_LORE.md.
 
 Rule: comparison can become differentiation
+
+### Pulse 546 — ROUTE_OPEN / DEEP LORE / 2026-12-26T22:41:26.050902+00:00
+
+SETH: A line becomes visible between DEEP LORE and EMBODIED SCALE. The archive names the relation "THE OLD WORLD BECOMES EVIDENCE".
+
+NICK: Previous baselines are not discarded. Doorways, rooms, photographs, and memories testify that another form once occupied the world. The current place remains visible; the route is open, but nobody has crossed it yet.
+
+Rule: arrival activates aftermath

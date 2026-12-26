@@ -234,12 +234,23 @@ def main() -> int:
 
     headings = [chapter["heading"].strip().casefold() for chapter in chapters]
     duplicate_headings = sorted({h for h in headings if headings.count(h) > 1})
+    expected_sections = snapshot.get("sections", []) if args.format == "paper-json" else []
+    expected_ids = {item.get("id") or item.get("section_id") for item in expected_sections}
+    received_ids = {item["section_id"] for item in provenance}
+    missing_sections = [
+        {"section_id": item.get("id") or item.get("section_id"),
+         "display_path": item.get("displayPath") or item.get("display_path", "")}
+        for item in expected_sections
+        if (item.get("id") or item.get("section_id")) not in received_ids
+    ]
     report = {
         "title": title,
         "source": str(args.source),
         "source_format": args.format,
         "dropbox_paper_revision": revision,
         "source_provenance": provenance,
+        "snapshot_complete": not missing_sections,
+        "missing_sections": missing_sections,
         "chapter_count": len(chapters),
         "included_count": len(included),
         "explicitly_omitted_count": len(excluded),

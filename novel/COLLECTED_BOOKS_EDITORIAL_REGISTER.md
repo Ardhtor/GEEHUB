@@ -85,6 +85,8 @@ The Book I outline has one section that does not belong in the reading sequence 
 
 Two repeated titles need structural treatment rather than blind deletion. **The Country Between** at Chapters IX and XXVIII describes different journeys; Chapter XXVIII concerns the country of unchosen memories and should receive a distinct title. **The Door Left Open** at Chapters LXXII and LXXIII is one continuous scene split across two numbered chapters; Chapter LXXII also contains a plainly marked editorial note. The scene should be consolidated into one chapter, with the note removed from reader-facing text. Chapter LXXVIII, **The World Remains**, is a legitimate closing movement but its one-line paragraph sequence needs a full prose pass before acceptance.
 
+The Book I Chapter LXVIII scene, **The Unnamed Man**, has also been consolidated in Dropbox Paper revision 285 and reconciled to GitHub commit `83659f46614fa90d10ee27488aa63c864ee0a966`. Its 24 paragraph blocks were reduced to 13 developed paragraphs; the median paragraph length rose from 12 to 45 words, with no paragraph under 12 words. The exchange around physical contact, the room's orientation, and the unnamed figure's choice to stay remains intact; only routine dialogue/action fragments were recombined.
+
 ## Editorial issues carried into the working collection
 
 - **Book I:** the rewritten opening is the principal text candidate, but Chapters LXIII–LXVI overlap Continuation 02 and Chapters LXVII–LXXII overlap Continuation 03. The final movement supplies Chapters LXXIII–LXXVIII. The alternate branches remain preserved; they have not been silently appended or discarded.

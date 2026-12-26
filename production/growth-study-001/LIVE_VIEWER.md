@@ -6,8 +6,7 @@ The V4 Blender scene is the source of truth. The local bridge streams evaluated 
 
 1. Generate and open the V4 scene in Blender 4.x.
 2. In Blender's Scripting workspace, run `blender_live_bridge.py` from this directory. It starts the local bridge automatically.
-3. In this directory, run `python -m http.server 8000`.
-4. Open `http://127.0.0.1:8000/viewer/` in a browser.
+3. On Windows, double-click `start_live_viewer.bat`; it starts the local static server and opens the viewer. Alternatively, run `python -m http.server 8000 --bind 127.0.0.1` here and open `http://127.0.0.1:8000/viewer/`.
 
 The viewer needs internet access for the Three.js CDN. The bridge itself uses only Blender's Python API and the standard library.
 

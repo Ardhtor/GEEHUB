@@ -15,7 +15,7 @@ The publisher's edition is an editorially selected work, not a complete dump of 
 
 ## Decision file
 
-For Paper snapshots, key decisions by stable `section_id`, not by chapter position. Omitting a parent section also omits its nested descendants in the assembled edition. For Markdown imports, the chapter's one-based position is the fallback key.\n\nThe decisions file is explicit and human-authored:
+For Paper snapshots, key decisions by stable `section_id`, not by chapter position. Omitting a parent section also omits its nested descendants in the assembled edition. For Markdown imports, the chapter's one-based position is the fallback key.\n\nThe live decision register is [`publishers_edition_decisions.json`](./publishers_edition_decisions.json). The decisions file is explicit and human-authored:
 
 ```json
 {

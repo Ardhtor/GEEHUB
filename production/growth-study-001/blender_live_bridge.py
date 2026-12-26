@@ -92,7 +92,11 @@ class Handler(BaseHTTPRequestHandler):
         since=parse_qs(urlparse(self.path).query).get("since",[None])[0]
         with _lock: data=dict(_state)
         if since is not None and str(data["revision"])==str(since):
-            self.send_response(204); self.send_header("Access-Control-Allow-Origin","*")
+            self.send_response(204)
+            origin = self.headers.get("Origin", "")
+            if origin in ("http://127.0.0.1:8000", "http://localhost:8000"):
+                self.send_header("Access-Control-Allow-Origin", origin)
+                self.send_header("Vary", "Origin")
             self.send_header("Cache-Control","no-store"); self.end_headers(); return
         self.send_json(200,data)
     def do_POST(self):

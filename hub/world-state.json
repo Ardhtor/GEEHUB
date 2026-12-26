@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00329.json",
+  "activeRecording": "./recordings/scheduled-recording-00330.json",
   "activeEncounter": {
-    "regionId": "discovery",
-    "regionName": "DISCOVERY",
+    "regionId": "deep-lore",
+    "regionName": "DEEP LORE",
     "subject": {
-      "agent": "joseph",
-      "scale": 23.58,
+      "agent": "chase",
+      "scale": 23.62,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / VEYRTHALIS → DISCOVERY / JOSEPH",
+    "intent": "LONG PLAY / VEYRTHALIS → DEEP LORE / CHASE",
     "continuity": [
       "face",
       "identity",
@@ -21,9 +21,9 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 23.46× → 23.58×",
-      "VEYRTHALIS → DISCOVERY",
-      "relation: THE DOOR REMEMBERS",
+      "scale 23.58× → 23.62×",
+      "VEYRTHALIS → DEEP LORE",
+      "relation: DEPARTURE LEAVES A SHAPE",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
@@ -37,18 +37,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-12-26T15:37:22.713Z",
+  "snapshot": "2026-12-26T19:44:14.273Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 329,
-    "agent": "joseph",
+    "cycle": 330,
+    "agent": "chase",
     "previousRegionId": "veyrthalis",
-    "regionId": "discovery",
-    "relation": "THE DOOR REMEMBERS",
+    "regionId": "deep-lore",
+    "relation": "DEPARTURE LEAVES A SHAPE",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 23.46,
-    "scale": 23.58,
-    "recording": "scheduled-recording-00329",
-    "at": "2026-12-26T15:37:22.713Z"
+    "previousScale": 23.58,
+    "scale": 23.62,
+    "recording": "scheduled-recording-00330",
+    "at": "2026-12-26T19:44:14.273Z"
   }
 }

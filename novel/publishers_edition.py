@@ -41,41 +41,40 @@ def split_paragraphs(lines: list[str]) -> list[str]:
 
 
 def paper_snapshot_to_markdown(data: dict[str, Any]) -> tuple[str, list[dict[str, Any]]]:
-    """Convert a Paper read snapshot while retaining section provenance."""
+    """Flatten a Paper snapshot while retaining stable section IDs and paths."""
     lines = data.get("sectionLines") or data.get("section_lines") or []
     sections = data.get("sections") or []
-    path_by_id = {
-        section.get("id") or section.get("section_id"): section.get("displayPath") or section.get("display_path", "")
-        for section in sections
-    }
     grouped: dict[str, list[dict[str, Any]]] = {}
     for line in lines:
         sid = line.get("sectionId") or line.get("section_id")
         if sid:
             grouped.setdefault(sid, []).append(line)
-    ordered_ids = [s.get("id") or s.get("section_id") for s in sections]
+
     chunks: list[str] = []
     provenance: list[dict[str, Any]] = []
-    for sid in ordered_ids:
+    line_cursor = 1
+    for section in sections:
+        sid = section.get("id") or section.get("section_id")
         if not sid:
             continue
-        entries = sorted(grouped.get(sid, []), key=lambda item: item.get("sectionLine", item.get("section_line", 0)))
-        body = [entry.get("markdown", "") for entry in entries if not entry.get("readonly", False)]
+        entries = sorted(
+            grouped.get(sid, []),
+            key=lambda item: item.get("sectionLine", item.get("section_line", 0)),
+        )
+        body = [entry.get("markdown", "") for entry in entries]
         if not body:
             continue
-        path = path_by_id.get(sid, "")
-        if path not in ("", "/"):
-            # Paper section headings are represented by their first line; retain
-            # the native heading rather than synthesizing a second one.
-            pass
-        chunks.extend(body)
+        path = section.get("displayPath") or section.get("display_path", "")
         provenance.append({
             "section_id": sid,
             "display_path": path,
             "line_count": len(body),
+            "start_line": line_cursor,
             "source_revision": data.get("revision"),
         })
-    return "\n".join(chunks).strip() + "\n", provenance
+        chunks.extend(body)
+        line_cursor += len(body)
+    return chr(10).join(chunks).strip() + chr(10), provenance
 
 
 def parse_chapters(markdown: str) -> list[dict[str, Any]]:

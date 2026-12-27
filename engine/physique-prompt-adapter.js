@@ -20,10 +20,13 @@ export function buildMasculineAppealDirective(model = {}) {
   const thesis = model.designThesis || "Build a compelling, recognizable adult man whose face, physique, bearing, movement, styling and expression form one coherent presence.";
   const dimensions = Array.isArray(model.dimensions) ? model.dimensions : [];
   const dimensionText = dimensions.map(item => item && item.label ? item.label : "").filter(Boolean).join("; ");
+  const pectorals = dimensions.find(item => item && item.id === "physique")?.pectorals || null;
+  const pecText = pectorals ? [pectorals.designIntent, ...(pectorals.shapeCharacteristics || []), "Anatomical heads: " + (pectorals.anatomicalStructure || []).map(part => part.name + " — " + part.visualRole).join("; "), "Integration: " + (pectorals.integration || []).join(", "), "Avoid: " + (pectorals.avoid || []).join(", ")].filter(Boolean).join("\\n") : "";
   return [
     "MASCULINE APPEAL IS THE PRIMARY DESIGN OBJECTIVE, NOT A DECORATIVE FINISH.",
     thesis,
     dimensionText ? "Coordinate these dimensions as one man: " + dimensionText + "." : "",
+    pecText ? "SIGNATURE PECTORAL ANATOMY — FOLLOW THIS SHAPE SPECIFICATION:\\n" + pecText : "",
     "Make the subject attractive and individually memorable at ordinary human eye level, in relaxed posture and in natural scenes—not only in a flexed bodybuilding pose.",
     "Muscularity must support the man's total appeal. Do not use more size, leanness, aggression or swagger as an automatic substitute for beauty, proportion, expression, bearing or presence.",
     "Preserve target identity. Do not average reference people into a generic composite. Borrow only explicitly selected traits."
@@ -107,7 +110,7 @@ export function buildPhysiquePrompt({ character, profile, scene, growthState, re
   const negativePrompt = [
     "generic bodybuilder substitute",
     "identity drift, changed face, changed head proportions",
-    "disconnected muscle lumps, impossible insertions, broken joints",
+    "disconnected muscle lumps, single spherical pec balloons, flat slab chest, floating pectoral halves, exaggerated cleavage trench, impossible pectoral insertions, broken joints",
     "plastic skin, waxy skin, triangular lattice, crosshatch surface artifacts",
     "flattened chest in side view, shrinking legs when seated, inconsistent back",
     "unearned extreme conditioning, arbitrary proportions, fabricated anatomical detail",
@@ -127,6 +130,7 @@ export function buildPhysiquePrompt({ character, profile, scene, growthState, re
       referenceSources: referenceMetadata,
       masculineAppealModel: appealModel.schema || null,
       appealPriority: appealModel.priority || "centerpiece",
+      pectoralAnatomy: appealModel.dimensions?.find(item => item.id === "physique")?.pectorals || null,
       transferPolicy: profile.transferPolicy,
       reviewRequired: true
     }

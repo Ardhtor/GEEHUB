@@ -1,0 +1,491 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "tractus-physique-reference-library",
+  "status": "active-source-index",
+  "purpose": "Shared, source-linked reference records for research, image generation, sculpting, rigging, animation and evaluation engines.",
+  "consumption": {
+    "canonicalPath": "characters/PHYSIQUE_REFERENCE_SOURCES.json",
+    "companionCharacterProfiles": "characters/PHYSIQUE_IMAGE_PROFILES.json",
+    "atlas": "characters/PHYSIQUE_REFERENCE_ATLAS.md",
+    "rule": "Engines resolve sourceIds from this registry, retrieve public source material through permitted access, record the exact asset URL and observation locator, and pass only reviewed observations into modelling. Never treat a profile's modelling focus as a measured anatomical fact."
+  },
+  "accessPolicy": {
+    "publicSources": "Use creator-owned channels, official athlete sites, federation galleries and other publicly accessible sources.",
+    "assetRetention": "Store local copies only when the source license, platform terms and applicable permissions allow it. Otherwise retain source URLs, metadata, permitted thumbnails or user-provided assets.",
+    "provenance": "Every retrieved image/video must retain source URL, creator/publisher, retrieval date, publication date when available, media type, event/pose, timestamp or frame locator, and rights/access notes.",
+    "noBypass": "Do not bypass logins, paywalls, DRM, access controls or platform restrictions.",
+    "privacy": "Use public professional material only; do not seek private or personal material.",
+    "attribution": "Generated models and renders are GEEHUB outputs informed by references, not representations endorsed by the referenced men."
+  },
+  "observationProtocol": {
+    "views": [
+      "front relaxed",
+      "front double biceps",
+      "side relaxed",
+      "side chest",
+      "rear relaxed",
+      "rear double biceps",
+      "three-quarter",
+      "walking or ordinary movement"
+    ],
+    "anatomy": [
+      "overall frame and skeletal breadth",
+      "shoulder breadth and deltoid shape",
+      "pectoral width, depth and projection",
+      "lat width and upper-back thickness",
+      "trapezius and rear-deltoid development",
+      "arm volume and proportions",
+      "waist and abdominal structure",
+      "pelvis, glutes, quadriceps, hamstrings and calves",
+      "joint landmarks and limb lengths"
+    ],
+    "presentation": [
+      "muscle fullness and conditioning as seen in that specific source",
+      "posture, stance, bearing and movement",
+      "facial identity and expression only where relevant and publicly sourced"
+    ],
+    "evidenceLevels": [
+      "observed",
+      "cross-view-supported",
+      "interpretation",
+      "unresolved"
+    ],
+    "measurementRule": "Do not infer exact height, weight, circumference or body-part measurements from photos or video. Record estimates only when explicitly labelled as estimates and never as source facts."
+  },
+  "transferRules": [
+    "The existing GEEHUB body prototype is the shared anatomical target and must not be replaced by a collage or an average of the references.",
+    "Each reference contributes selected proportional or presentation features; no one man's complete physique is copied wholesale.",
+    "Keep source observations separate from design interpretation and from deliberate exaggeration.",
+    "Compare equivalent poses, camera angles, distances, lighting and conditioning states before judging proportions.",
+    "Use multiple views and motion where available; a single stage pose is not a complete anatomical record.",
+    "Preserve the target character's identity, head, frame, limb lengths, stance and existing silhouette unless the task explicitly changes them.",
+    "All engines read the same registry and write their derived observations to traceable project artifacts; no engine maintains a private conflicting copy."
+  ],
+  "references": [
+    {
+      "id": "pete-hartin",
+      "name": "Pete Hartin",
+      "aliases": [
+        "Texas Pete",
+        "TXPete"
+      ],
+      "status": "source-indexed",
+      "publicIdentity": "Bodybuilder; owner of Metroflex Mansfield.",
+      "sourceLinks": [
+        {
+          "kind": "creator-hub",
+          "url": "https://linktr.ee/txpete",
+          "label": "Pete Hartin official Linktree",
+          "priority": 1
+        },
+        {
+          "kind": "gym",
+          "url": "https://www.metroflexgym.com/",
+          "label": "Metroflex Gym",
+          "priority": 2
+        }
+      ],
+      "modellingFocus": [
+        "dense heavyweight musculature",
+        "three-dimensional back development",
+        "thick torso and muscular density"
+      ],
+      "focusProvenance": "User-selected reference; back-density emphasis is a modelling direction to verify against actual multi-view footage, not a measured claim.",
+      "retrievalTargets": [
+        "creator-posted full-body physique updates",
+        "training footage with back and torso views",
+        "posing footage with front, side and rear comparisons"
+      ],
+      "unresolved": [
+        "direct channel and individual media URLs to be resolved from the creator hub",
+        "multi-view visual review",
+        "source-specific pose and date annotations"
+      ],
+      "assetRecords": [],
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "iain-valliere",
+      "name": "Iain Valliere",
+      "aliases": [
+        "Ian Valliere (user spelling)"
+      ],
+      "status": "source-indexed",
+      "publicIdentity": "IFBB professional bodybuilder; creator of training and physique-update videos.",
+      "sourceLinks": [
+        {
+          "kind": "creator-youtube",
+          "url": "https://www.youtube.com/@iain_valliere",
+          "label": "Iain Valliere official YouTube channel",
+          "priority": 1
+        },
+        {
+          "kind": "creator-instagram",
+          "url": "https://www.instagram.com/iainvalliere/",
+          "label": "Iain Valliere Instagram",
+          "priority": 1
+        },
+        {
+          "kind": "editorial-video",
+          "url": "https://www.youtube.com/watch?v=C6nFBPePJuk",
+          "label": "The Next Chapter — channel video referenced by BarBend",
+          "priority": 2
+        }
+      ],
+      "modellingFocus": [
+        "dense professional-bodybuilding mass",
+        "thick chest and arms",
+        "back and shoulder development",
+        "heavy, grounded physical presence"
+      ],
+      "focusProvenance": "Initial modelling focus; confirm each feature against selected source frames before applying it to the target mesh.",
+      "retrievalTargets": [
+        "current physique updates",
+        "full training sessions",
+        "front/side/rear posing and competition footage"
+      ],
+      "unresolved": [
+        "select representative dates and conditioning states",
+        "multi-view feature review"
+      ],
+      "assetRecords": [],
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "derek-lunsford",
+      "name": "Derek Lunsford",
+      "aliases": [],
+      "status": "source-indexed",
+      "publicIdentity": "IFBB Pro League bodybuilder; two-time Mr. Olympia champion according to his public creator profile.",
+      "sourceLinks": [
+        {
+          "kind": "creator-hub",
+          "url": "https://linktr.ee/dereklunsford",
+          "label": "Derek Lunsford official link hub",
+          "priority": 1
+        },
+        {
+          "kind": "creator-youtube",
+          "url": "https://www.youtube.com/channel/UCjwOzMemaGoKI3L745Asd8Q",
+          "label": "Derek Lunsford YouTube channel",
+          "priority": 1
+        },
+        {
+          "kind": "creator-instagram",
+          "url": "https://www.instagram.com/dereklunsford_/",
+          "label": "Derek Lunsford Instagram",
+          "priority": 1
+        }
+      ],
+      "modellingFocus": [
+        "modern professional-bodybuilding mass",
+        "chest and shoulder fullness",
+        "back thickness and lat development",
+        "quadriceps development",
+        "overall muscle density"
+      ],
+      "focusProvenance": "Existing GEEHUB comparative benchmark; use selected relationships only, never as the default body template.",
+      "retrievalTargets": [
+        "competition galleries",
+        "posing routines",
+        "training footage",
+        "off-season and contest-condition comparisons"
+      ],
+      "unresolved": [
+        "choose consistent reference years and condition states",
+        "review proportions across front, side and rear"
+      ],
+      "assetRecords": [],
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "mike-thurston",
+      "name": "Mike Thurston",
+      "aliases": [],
+      "status": "source-indexed",
+      "publicIdentity": "Fitness creator and entrepreneur with creator-published training and lifestyle video.",
+      "sourceLinks": [
+        {
+          "kind": "creator-youtube",
+          "url": "https://www.youtube.com/@MikeThurston",
+          "label": "Mike Thurston verified YouTube channel",
+          "priority": 1
+        },
+        {
+          "kind": "creator-site",
+          "url": "https://www.mikethurston.co.uk/",
+          "label": "Mike Thurston official site",
+          "priority": 1
+        },
+        {
+          "kind": "creator-instagram",
+          "url": "https://www.instagram.com/mikethurston/",
+          "label": "Mike Thurston Instagram",
+          "priority": 1
+        }
+      ],
+      "modellingFocus": [
+        "aesthetic presentation",
+        "balanced muscular proportions",
+        "shoulder-to-waist relationship",
+        "natural movement and bearing"
+      ],
+      "focusProvenance": "User-selected aesthetic reference; translate as selected visual relationships, not an instruction to reduce or replace the prototype's muscularity.",
+      "retrievalTargets": [
+        "full-body creator photos",
+        "training and lifestyle footage",
+        "consistent front, side and rear views"
+      ],
+      "unresolved": [
+        "select representative source dates",
+        "confirm anatomical features across multiple views"
+      ],
+      "assetRecords": [],
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "marco-sarcone",
+      "name": "Marco Sarcone",
+      "aliases": [],
+      "status": "source-indexed",
+      "publicIdentity": "IFBB Pro 212 bodybuilder.",
+      "sourceLinks": [
+        {
+          "kind": "creator-youtube",
+          "url": "https://www.youtube.com/@MarcoSarcone",
+          "label": "Marco Sarcone IFBB PRO YouTube channel",
+          "priority": 1
+        },
+        {
+          "kind": "creator-instagram",
+          "url": "https://www.instagram.com/marcosarcone/",
+          "label": "Marco Sarcone Instagram",
+          "priority": 1
+        },
+        {
+          "kind": "federation-gallery",
+          "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_spain_pro_show/q54e/marco_sarcone",
+          "label": "NPC News Online contest gallery/profile",
+          "priority": 2
+        }
+      ],
+      "modellingFocus": [
+        "212-division muscular proportions",
+        "compact mass distribution",
+        "chest, shoulder and arm development",
+        "posing and movement presentation"
+      ],
+      "focusProvenance": "Initial modelling focus; verify against selected contest and training footage.",
+      "retrievalTargets": [
+        "contest galleries",
+        "posing routines",
+        "back and chest training footage",
+        "off-season physique updates"
+      ],
+      "unresolved": [
+        "select matching contest year and conditioning state",
+        "verify front, side and rear proportions"
+      ],
+      "assetRecords": [],
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "jay-cutler",
+      "name": "Jay Cutler",
+      "aliases": [],
+      "status": "source-indexed",
+      "publicIdentity": "Four-time Mr. Olympia champion.",
+      "sourceLinks": [
+        {
+          "kind": "creator-site",
+          "url": "https://jaycutler.com/pages/about-us",
+          "label": "Jay Cutler official site and biography",
+          "priority": 1
+        },
+        {
+          "kind": "official-media",
+          "url": "https://jaycutler.com/products/autographed-mr-olympia-2006-2007-2009-2010",
+          "label": "Official 2006/2007/2009/2010 Mr. Olympia photo",
+          "priority": 2
+        },
+        {
+          "kind": "licensed-archive",
+          "url": "https://www.gmv.com.au/default.asp?pageid=gallery&sid=1754&template=content",
+          "label": "Jay Cutler photo gallery at GMV",
+          "priority": 3
+        }
+      ],
+      "modellingFocus": [
+        "classic open-bodybuilding mass",
+        "broad dense torso",
+        "thick quadriceps and arms",
+        "stage presentation and posing"
+      ],
+      "focusProvenance": "Historical physique reference; choose a specific competitive year and distinguish contest conditioning from off-season mass.",
+      "retrievalTargets": [
+        "official stage photographs",
+        "licensed historical galleries",
+        "posing and training footage"
+      ],
+      "unresolved": [
+        "select a consistent competitive era",
+        "verify image rights before local retention",
+        "annotate year and pose for every asset"
+      ],
+      "assetRecords": [],
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "eric-janicki",
+      "name": "Eric Janicki",
+      "aliases": [],
+      "status": "source-indexed",
+      "publicIdentity": "Bodybuilding and fitness creator; publishes training and physique videos.",
+      "sourceLinks": [
+        {
+          "kind": "creator-youtube",
+          "url": "https://www.youtube.com/@ericjanickifitness",
+          "label": "Eric Janicki verified YouTube channel",
+          "priority": 1
+        },
+        {
+          "kind": "creator-instagram",
+          "url": "https://www.instagram.com/ericjanickifitness/",
+          "label": "Eric Janicki Instagram",
+          "priority": 1
+        }
+      ],
+      "modellingFocus": [
+        "large muscular upper body",
+        "arm and shoulder development",
+        "back width and thickness",
+        "training movement and physical personality"
+      ],
+      "focusProvenance": "Initial modelling focus; individual proportions must be observed in source material rather than inferred from training commentary.",
+      "retrievalTargets": [
+        "full-body physique updates",
+        "front/side/rear poses",
+        "back, shoulder and arm training footage"
+      ],
+      "unresolved": [
+        "select stable source dates",
+        "verify lower-body proportions and full-body balance"
+      ],
+      "assetRecords": [],
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "martin-fitzwater",
+      "name": "Martin Fitzwater",
+      "aliases": [
+        "The Martian"
+      ],
+      "status": "source-indexed",
+      "publicIdentity": "IFBB Pro bodybuilder; publishes training, physique updates and contest-preparation footage.",
+      "sourceLinks": [
+        {
+          "kind": "creator-youtube",
+          "url": "https://www.youtube.com/@Martin-theMartian-Fitzwater",
+          "label": "Martin Fitzwater creator YouTube channel",
+          "priority": 1
+        },
+        {
+          "kind": "creator-site",
+          "url": "https://martinthemartian.com/",
+          "label": "Martin Fitzwater official site",
+          "priority": 1
+        },
+        {
+          "kind": "federation-gallery",
+          "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_mr_olympia/pneb/martin_fitzwater",
+          "label": "NPC News Online contest gallery/profile",
+          "priority": 2
+        },
+        {
+          "kind": "federation-training-video",
+          "url": "https://npcnewsonline.com/2025-road-to-ifbb-pro-league-pittsburgh-pro-martin-fitzwater-training-hd-video/978079/",
+          "label": "NPC News Online training video",
+          "priority": 2
+        }
+      ],
+      "modellingFocus": [
+        "open-bodybuilding muscular density",
+        "torso and back development",
+        "leg mass and separation",
+        "conditioning-dependent silhouette"
+      ],
+      "focusProvenance": "Initial modelling focus; compare off-season and contest-condition sources separately.",
+      "retrievalTargets": [
+        "official contest galleries",
+        "training videos",
+        "physique updates at multiple preparation stages"
+      ],
+      "unresolved": [
+        "select comparable dates and conditioning states",
+        "review all major views"
+      ],
+      "assetRecords": [],
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "chris-bumstead",
+      "name": "Chris Bumstead",
+      "aliases": [
+        "CBum"
+      ],
+      "status": "source-indexed",
+      "publicIdentity": "Six-time Classic Physique Olympia champion; retired from competition after the 2024 season.",
+      "sourceLinks": [
+        {
+          "kind": "creator-instagram",
+          "url": "https://www.instagram.com/cbum/",
+          "label": "Chris Bumstead Instagram",
+          "priority": 1
+        },
+        {
+          "kind": "federation-video",
+          "url": "https://npcnewsonline.com/2022-ifbb-pro-league-classic-physique-olympia-champion-chris-bumstead-posing-awards-speech-4k-video/822897/",
+          "label": "NPC News Online 2022 Olympia posing video",
+          "priority": 2
+        },
+        {
+          "kind": "federation-retrospective",
+          "url": "https://npcnewstv.com/2024-ifbb-pro-league-classic-physique-olympia-chris-bumstead-retrospective/",
+          "label": "NPC News TV 2024 career retrospective",
+          "priority": 2
+        }
+      ],
+      "modellingFocus": [
+        "Classic Physique proportions",
+        "aesthetic shoulder-to-waist ratio",
+        "chest and arm shape",
+        "leg balance and posing lines"
+      ],
+      "focusProvenance": "User-selected primary aesthetic reference for a character lineage; preserve the distinction between Classic Physique proportions and Open bodybuilding mass.",
+      "retrievalTargets": [
+        "Classic Physique stage comparisons",
+        "front/side/rear posing",
+        "creator-published physique updates"
+      ],
+      "unresolved": [
+        "choose competition years and condition states",
+        "record which traits belong to the target character rather than transferring the whole physique"
+      ],
+      "assetRecords": [],
+      "reviewStatus": "pending"
+    }
+  ],
+  "futureReferenceQueue": [
+    {
+      "name": "Additional men named by the user",
+      "status": "add-on-request",
+      "rule": "Add each named reference as a separate source record; do not merge identities or physiques."
+    }
+  ],
+  "schemaNotes": {
+    "sourceLinks": "Public discovery and access points; not proof that assets have been downloaded or reviewed.",
+    "modellingFocus": "Selection guidance, not verified anatomical observation.",
+    "assetRecords": "Must remain empty until exact media has been located and inspected.",
+    "reviewStatus": "pending means the reference has not yet passed visual, multi-view review."
+  }
+}

@@ -1871,3 +1871,11 @@ NICK: A detail returns in CEDAR HOUSE: Someone has set an extra place at the kit
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/cedar-house/README.md.
 
 Source retained: worlds/cedar-house/README.md. Pressure 0.94; memory 1.00.
+
+## CEDAR HOUSE / pulse 561 / ROUTE_OPEN
+
+SETH: A line becomes visible between CEDAR HOUSE and THE COMMON TABLE. The archive names the relation "A TABLE IS SET".
+
+NICK: A route through the kitchen turns an arrival into a shared meal without requiring an invitation speech. The current place remains visible; the route is open, but nobody has crossed it yet.
+
+Source retained: worlds/cedar-house/README.md. Pressure 1.00; memory 1.00.

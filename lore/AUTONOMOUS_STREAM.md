@@ -4389,3 +4389,11 @@ NICK: A detail returns in CEDAR HOUSE: Someone has set an extra place at the kit
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/cedar-house/README.md.
 
 Rule: comparison can become differentiation
+
+### Pulse 561 — ROUTE_OPEN / CEDAR HOUSE / 2026-12-27T17:28:06.096193+00:00
+
+SETH: A line becomes visible between CEDAR HOUSE and THE COMMON TABLE. The archive names the relation "A TABLE IS SET".
+
+NICK: A route through the kitchen turns an arrival into a shared meal without requiring an invitation speech. The current place remains visible; the route is open, but nobody has crossed it yet.
+
+Rule: arrival activates aftermath

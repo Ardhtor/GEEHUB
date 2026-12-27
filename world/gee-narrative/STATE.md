@@ -1,5 +1,14 @@
 # GEEHUB construction state
 
+## Scene-plate artifact payloads receive full read-back verification — 2026-12-27
+- Extended the file-backed camera/scene-plate integration test to reopen every payload named by the persisted scene-plate receipt: the RGBA plate, coverage mask, unresolved mask, and donor-provenance stream.
+- For each payload, the test now checks actual byte length and SHA-256 against the receipt, verifies the receipt's own byte digest against the writer's returned digest, and asserts that the output directory contains exactly the four declared payloads plus the receipt.
+- This closes a test-coverage gap: the prior integration checked only the plate PNG digest, leaving the two masks and binary donor ledger unverified at the persistence boundary. No production writer behavior changed.
+- Commit: [2dc27155bd36f18ef9a0efe204c44b0fbbd9f7c2](https://github.com/Ardhtor/GEEHUB/commit/2dc27155bd36f18ef9a0efe204c44b0fbbd9f7c2). The new test has not yet run locally or in CI; no pass is claimed.
+- The fixture remains synthetic. Its camera registration is independently revalidated against its files, but source-video derivation and anatomical mask semantics remain unverified. No local Resolve, Dropbox mirror, or personal footage was accessed. `readyForExport=false` and `pixelSemanticsVerified=false` remain unchanged.
+- Next: replace the camera-path fixture's synthetic batch receipt with a complete queued job and a real synthetic FFmpeg extraction passed through `renderGrowthFrameBatchFiles()`, then carry that persisted receipt through camera and scene-plate composition.
+
+
 ## Camera-registration fixture now refuses synthetic batch evidence — 2026-12-25
 - Inspected the latest package workflow for commit `da82f68b4d7784890d3e4208872b270d020ae068`: 231 Node tests ran, 228 passed, and three failed in the camera-registration file-backed integration. The failures were concrete fixture defects: a literal backslash-n made one mutated receipt invalid JSON; two tests expected sequence composition to succeed even though their helper deliberately emits `synthetic-fixture-unverified` source derivation evidence.
 - Corrected the escaped newline and changed the camera fixture's integration assertions to require preflight rejection with `sequence-composite-batch-invalid`, before an output directory is created. The fixture now explicitly asserts both derivation flags remain false. A mutated mask cannot make this synthetic receipt eligible for production composition.

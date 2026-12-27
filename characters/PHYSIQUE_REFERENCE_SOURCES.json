@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "1.1.0",
   "id": "tractus-physique-reference-library",
   "status": "active-source-index",
   "purpose": "Shared, source-linked reference records for research, image generation, sculpting, rigging, animation and evaluation engines.",
@@ -73,6 +73,16 @@
       "publicIdentity": "Bodybuilder; owner of Metroflex Mansfield.",
       "sourceLinks": [
         {
+          "kind": "creator-youtube",
+          "url": "https://www.youtube.com/@PeteHartin",
+          "label": "Pete Hartin YouTube channel (linked from official Linktree)",
+          "priority": 1,
+          "verification": {
+            "method": "official creator link hub",
+            "checkedAt": "2026-12-27"
+          }
+        },
+        {
           "kind": "creator-hub",
           "url": "https://linktr.ee/txpete",
           "label": "Pete Hartin official Linktree",
@@ -102,7 +112,8 @@
         "source-specific pose and date annotations"
       ],
       "assetRecords": [],
-      "reviewStatus": "pending"
+      "reviewStatus": "source-channel-verified-awaiting-asset-selection",
+      "discoveryCheckedAt": "2026-12-27"
     },
     {
       "id": "iain-valliere",
@@ -149,7 +160,8 @@
         "multi-view feature review"
       ],
       "assetRecords": [],
-      "reviewStatus": "pending"
+      "reviewStatus": "source-channel-verified-awaiting-asset-selection",
+      "discoveryCheckedAt": "2026-12-27"
     },
     {
       "id": "derek-lunsford",
@@ -195,8 +207,25 @@
         "choose consistent reference years and condition states",
         "review proportions across front, side and rear"
       ],
-      "assetRecords": [],
-      "reviewStatus": "pending"
+      "assetRecords": [
+        {
+          "assetId": "derek-lunsford-intense-back-day-offseason-pivot-ep6",
+          "mediaType": "video",
+          "title": "Intense Back Day! | Offseason Pivot episode 6",
+          "url": "https://www.youtube.com/watch?v=BKHwgKAm_G0",
+          "publisher": "Derek Lunsford",
+          "publishedAt": "2026-01-29",
+          "access": "creator-published public YouTube video",
+          "usefulViews": [
+            "back training and torso development",
+            "rear shoulder and lat movement"
+          ],
+          "frameAnnotations": [],
+          "reviewStatus": "retrieved-link-not-visually-reviewed"
+        }
+      ],
+      "reviewStatus": "assets-indexed-not-reviewed",
+      "discoveryCheckedAt": "2026-12-27"
     },
     {
       "id": "mike-thurston",
@@ -241,7 +270,8 @@
         "confirm anatomical features across multiple views"
       ],
       "assetRecords": [],
-      "reviewStatus": "pending"
+      "reviewStatus": "source-channel-verified-awaiting-asset-selection",
+      "discoveryCheckedAt": "2026-12-27"
     },
     {
       "id": "marco-sarcone",
@@ -287,7 +317,8 @@
         "verify front, side and rear proportions"
       ],
       "assetRecords": [],
-      "reviewStatus": "pending"
+      "reviewStatus": "source-channel-verified-awaiting-asset-selection",
+      "discoveryCheckedAt": "2026-12-27"
     },
     {
       "id": "jay-cutler",
@@ -332,8 +363,44 @@
         "verify image rights before local retention",
         "annotate year and pose for every asset"
       ],
-      "assetRecords": [],
-      "reviewStatus": "pending"
+      "assetRecords": [
+        {
+          "assetId": "jay-cutler-flex-photo-zone",
+          "mediaType": "photo-gallery-collection",
+          "title": "Jay Cutler Photo Zone",
+          "url": "https://www.muscleandfitness.com/flexonline/flex-news/jay-cutler-photo-zone/",
+          "publisher": "Flex / Muscle & Fitness",
+          "publishedAt": null,
+          "access": "publisher-hosted editorial photo gallery",
+          "usefulViews": [
+            "early career",
+            "2001 competitive era",
+            "post-2009 Olympia photoshoot",
+            "post-2011 Olympia photoshoot",
+            "2013 guest posing"
+          ],
+          "rightsNote": "Publisher-hosted imagery; retain source links and metadata only unless separate reuse permission is confirmed.",
+          "frameAnnotations": [],
+          "reviewStatus": "gallery-indexed-not-visually-reviewed"
+        },
+        {
+          "assetId": "jay-cutler-retro-gallery",
+          "mediaType": "photo-gallery-collection",
+          "title": "Retro Gallery: Jay Cutler",
+          "url": "https://www.muscleandfitness.com/flexonline/ifbb/retro-gallery-jay-cutler/",
+          "publisher": "Muscle & Fitness",
+          "publishedAt": null,
+          "access": "publisher-hosted editorial photo gallery",
+          "usefulViews": [
+            "14-image historical gallery for comparative physique study"
+          ],
+          "rightsNote": "Publisher-hosted imagery; retain source links and metadata only unless separate reuse permission is confirmed.",
+          "frameAnnotations": [],
+          "reviewStatus": "gallery-indexed-not-visually-reviewed"
+        }
+      ],
+      "reviewStatus": "assets-indexed-not-reviewed",
+      "discoveryCheckedAt": "2026-12-27"
     },
     {
       "id": "eric-janicki",
@@ -372,7 +439,8 @@
         "verify lower-body proportions and full-body balance"
       ],
       "assetRecords": [],
-      "reviewStatus": "pending"
+      "reviewStatus": "source-channel-verified-awaiting-asset-selection",
+      "discoveryCheckedAt": "2026-12-27"
     },
     {
       "id": "martin-fitzwater",
@@ -425,7 +493,8 @@
         "review all major views"
       ],
       "assetRecords": [],
-      "reviewStatus": "pending"
+      "reviewStatus": "source-channel-verified-awaiting-asset-selection",
+      "discoveryCheckedAt": "2026-12-27"
     },
     {
       "id": "chris-bumstead",
@@ -436,6 +505,17 @@
       "status": "source-indexed",
       "publicIdentity": "Six-time Classic Physique Olympia champion; retired from competition after the 2024 season.",
       "sourceLinks": [
+        {
+          "kind": "creator-youtube",
+          "url": "https://www.youtube.com/@ChrisBumstead",
+          "label": "Chris Bumstead verified creator YouTube channel",
+          "priority": 1,
+          "verification": {
+            "method": "verified YouTube channel",
+            "checkedAt": "2026-12-27",
+            "channelId": "UC4514FwdRy5gI6CdC9GPb0w"
+          }
+        },
         {
           "kind": "creator-instagram",
           "url": "https://www.instagram.com/cbum/",
@@ -471,8 +551,25 @@
         "choose competition years and condition states",
         "record which traits belong to the target character rather than transferring the whole physique"
       ],
-      "assetRecords": [],
-      "reviewStatus": "pending"
+      "assetRecords": [
+        {
+          "assetId": "chris-bumstead-evls-prague-pro-open-posing-2024",
+          "mediaType": "video",
+          "title": "Chris Bumstead Open Bodybuilding Posing Routine | EVLS Prague Pro",
+          "url": "https://www.youtube.com/watch?v=S08Ll8VMLic",
+          "publisher": "Chris Bumstead",
+          "publishedAt": "2024-11-20",
+          "access": "creator-published public YouTube video",
+          "usefulViews": [
+            "continuous posing and transitions",
+            "full-body presentation and muscular proportions"
+          ],
+          "frameAnnotations": [],
+          "reviewStatus": "retrieved-link-not-visually-reviewed"
+        }
+      ],
+      "reviewStatus": "assets-indexed-not-reviewed",
+      "discoveryCheckedAt": "2026-12-27"
     }
   ],
   "futureReferenceQueue": [
@@ -487,5 +584,20 @@
     "modellingFocus": "Selection guidance, not verified anatomical observation.",
     "assetRecords": "Must remain empty until exact media has been located and inspected.",
     "reviewStatus": "pending means the reference has not yet passed visual, multi-view review."
+  },
+  "sourceVerification": {
+    "checkedAt": "2026-12-27",
+    "rule": "Verified channel links are confirmed public access points, not evidence that every channel video has been inspected. Asset links are indexed but remain unreviewed until frames are actually examined and annotated.",
+    "checkedAccessPoints": [
+      "Pete Hartin official Linktree to YouTube",
+      "Iain Valliere YouTube channel",
+      "Derek Lunsford creator YouTube channel",
+      "Mike Thurston verified YouTube channel",
+      "Marco Sarcone YouTube channel",
+      "Eric Janicki verified YouTube channel",
+      "Martin Fitzwater YouTube channel",
+      "Chris Bumstead verified YouTube channel",
+      "Jay Cutler publisher photo galleries"
+    ]
   }
 }

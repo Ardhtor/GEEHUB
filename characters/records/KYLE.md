@@ -17,6 +17,10 @@ The subsequent generated growth study explores a much more massive, exaggerated 
 
 **Identity rule:** Kyle's face, hair, beard, complexion, and characteristic expression are identity anchors. Growth may change scale and proportions, but must not silently replace his identity with a different man.
 
+## Photographic reference set
+
+The reviewed multi-image source set is consolidated in [Kyle — Photographic Reference Atlas](./KYLE_PHOTO_ATLAS.md). It compares the five Library gym portraits, separates identity anchors from physique-scale studies, and records production constraints. The source image binaries remain in the ChatGPT Library; the atlas does not claim they are hosted in this repository.
+
 ## Person profile
 
 - **Display name:** Kyle

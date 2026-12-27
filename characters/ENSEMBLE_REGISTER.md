@@ -109,3 +109,8 @@ These three provisional fictional adult men were introduced together in the shor
 - **Cal** — right-side man; short dark hair and full beard; warm, unhurried encouragement. [Record](records/CAL_BODYBUILDER.md)
 
 Their first exchange is the only established relationship evidence: Matt teases Reed, Reed answers evenly, and Cal invites the next effort. Training rapport is visible; duration of friendship, occupations, homes, accents, measurements, and histories remain open. See the [production project](../production/projects/bodybuilder-trio-gym-001/README.md) and its machine-readable [cast data](../production/projects/bodybuilder-trio-gym-001/cast.json).
+
+
+## Independent growth subject — 27 December 2026
+
+- **Kyle (Subject 002)** — independent adult character with a user-designated photographic identity anchor and a developing Titan-class physique. Growth Phase 2 is a visual study, not a measured body specification. Kyle is separate from Subject 001 and its body prototype. [Character record](records/KYLE.md)

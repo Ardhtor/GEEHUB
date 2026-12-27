@@ -40,6 +40,9 @@ export function buildPhysiquePrompt({ character, profile, scene, growthState, re
   const sourceText = selectedSources.map(source => [
     `Reference ${source.name} (${source.id}) — selected comparison only; never replace the target character's identity.`,
     section("Selected modelling focus (requires visual verification)", source.modellingFocus),
+    section("Distinctive visual signature (curatorial lens; verify against media)", source.appealProfile?.visualSignature),
+    section("Presence and appeal lens (curatorial lens; verify against media)", source.appealProfile?.presenceLens),
+    section("How to transfer the reference", source.appealProfile?.sourceUse),
     section("Evidence status", source.reviewStatus || source.status || "unreviewed"),
     "Reference media has not been loaded into this image model by the prompt adapter."
   ].filter(Boolean).join("\n")).join("\n\n");
@@ -48,6 +51,7 @@ export function buildPhysiquePrompt({ character, profile, scene, growthState, re
     id: source.id,
     name: source.name,
     reviewStatus: source.reviewStatus || source.status || "unreviewed",
+    appealProfile: source.appealProfile || null,
     sourceLinks: (Array.isArray(source.sourceLinks) ? source.sourceLinks : [])
       .filter(link => link && link.url)
       .map(link => ({kind: link.kind || "", label: link.label || "", url: link.url})),
@@ -71,7 +75,9 @@ export function buildPhysiquePrompt({ character, profile, scene, growthState, re
     : "";
 
   const prompt = [
-    "Create one finished, intentional image. Follow the supplied scene and camera direction.",
+    "Create one finished, intentional image. Follow the supplied scene and camera direction. Build a coherent, attractive adult man rather than a generic bodybuilding body.",
+    "Treat face and expression, physique and silhouette, bearing and posture, movement, grooming and styling, and overall presence as distinct but coordinated design dimensions. Do not reduce appeal to muscle size.",
+    "Do not average references into a generic composite. Select specific traits from each reference, preserve their distinct signatures, and keep the target character identity authoritative.",
     section("Character identity — preserve exactly", identity),
     section("Character-specific physique", anatomy),
     section("Character-specific surface details", surface),

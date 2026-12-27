@@ -162,5 +162,16 @@
     "issues": [
       "First implementation pass requires Blender execution and visual review before status can advance to validated."
     ]
+  },
+  "reference_registry": {
+    "path": "characters/PHYSIQUE_REFERENCE_SOURCES.json",
+    "javascript_access": "engine/physique-reference-library.mjs",
+    "python_access": "engine/physique_reference_library.py",
+    "blender_consumer": "engine/video/rigged_character.py",
+    "default_reference_ids": [],
+    "selection_policy": "explicit-per-build",
+    "target_policy": "The existing body prototype remains authoritative; source references contribute only selected, reviewed traits.",
+    "media_conditioned": false,
+    "review_required": true
   }
 }

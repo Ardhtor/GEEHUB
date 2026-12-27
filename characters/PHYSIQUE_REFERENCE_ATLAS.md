@@ -140,3 +140,12 @@ The existing `engine/physique-prompt-adapter.js` now accepts an optional `refere
 All engines should use `engine/physique-reference-library.mjs` rather than copying the registry or maintaining private name lists. It exposes `loadPhysiqueReferenceLibrary()`, `resolvePhysiqueReferences(registry, ids)`, `listPhysiqueReferenceAssets(registry, id?)` and `buildPhysiqueReferenceContext(registry, ids)`. The image worker already loads this module, offers multi-select reference access and passes selected source records into the existing prompt adapter. Other engines can import the same module to resolve the identical records and asset pointers.
 
 The prompt adapter keeps source links and asset URLs in structured metadata, not in the image-generation prompt. A URL is not an image input. Actual visual influence requires permitted source media to be retrieved, inspected and supplied as media to the relevant model or sculpting process. The registry's review state must remain pending until that has happened.
+
+
+### Blender sculpting integration
+
+The Blender-side counterpart is `engine/physique_reference_library.py`. The existing unified humanoid rig in `engine/video/rigged_character.py` now accepts explicit `reference_ids` or the `GEEHUB_PHYSIQUE_REFERENCE_IDS` environment variable. It resolves those IDs from the same canonical JSON registry and attaches the selected source context to the generated mesh, armature and scene as inspectable custom properties. This keeps the reference lineage with the sculpt artifact.
+
+This integration deliberately does not deform the mesh from unreviewed source notes. It does not download media, and its `physique_reference_media_loaded` flag remains false until actual media is supplied to a modelling process. Geometry changes still require reviewed, multi-view observations and an explicit modelling decision.
+
+The JavaScript and Python access modules expose the same core operations: load the registry, resolve stable IDs, enumerate indexed media and build a compact source context. Tests cover registry integrity, selection, provenance propagation and image-worker integration.

@@ -1,6 +1,25 @@
 {
-  "cycle": 392,
+  "cycle": 393,
   "events": [
+    {
+      "id": "northgate-campus-00393",
+      "cycle": 393,
+      "world_pulse": 562,
+      "at": "2026-12-27T17:29:47.996017+00:00",
+      "region": "athletic-commons",
+      "title": "THE EVENING TRAINING GROUP",
+      "kind": "training",
+      "participants": [
+        "Dan Roman",
+        "Noah Bell",
+        "Adrian Varga"
+      ],
+      "description": "The training group gathers beneath the high timber roof. They move through warm-ups, careful sets and recovery work, trading observations about technique. Afterward they linger by the pool windows, making plans to walk back to the dormitory together.",
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-27T17:29:47.996017+00:00",
+      "inscription": "same-event",
+      "inscription_source": "northgate-campus-engine"
+    },
     {
       "id": "northgate-campus-00392",
       "cycle": 392,
@@ -4579,51 +4598,31 @@
       "occurred_at": "2026-11-20T19:37:20.616420+00:00",
       "inscription": "same-event",
       "inscription_source": "northgate-campus-engine"
-    },
-    {
-      "id": "northgate-campus-00153",
-      "cycle": 153,
-      "world_pulse": 322,
-      "at": "2026-11-20T18:54:31.793882+00:00",
-      "region": "northgate-university",
-      "title": "THE CLUBS AND SOCIETIES FAIR",
-      "kind": "community",
-      "participants": [
-        "Dan Roman",
-        "Elliot Ward",
-        "Noah Bell"
-      ],
-      "description": "Tables appear beneath the arcade: architecture, music, rowing, film, natural history, computing and the old debating society. New students drift between them while returning members explain what they actually do, rather than reciting polished pitches.",
-      "status": "OCCURRED_AND_INSCRIBED",
-      "occurred_at": "2026-11-20T18:54:31.793882+00:00",
-      "inscription": "same-event",
-      "inscription_source": "northgate-campus-engine"
     }
   ],
   "attendance": {
-    "Dan Roman": 302,
+    "Dan Roman": 303,
     "Marek Ionescu": 212,
     "Elliot Ward": 242,
-    "Noah Bell": 241,
-    "Adrian Varga": 240
+    "Noah Bell": 242,
+    "Adrian Varga": 241
   },
   "last_event": {
-    "id": "northgate-campus-00392",
-    "cycle": 392,
-    "world_pulse": 561,
-    "at": "2026-12-27T17:28:06.382072+00:00",
-    "region": "founders-dormitory",
-    "title": "SUPPER IN THE COMMON KITCHEN",
-    "kind": "dormitory",
+    "id": "northgate-campus-00393",
+    "cycle": 393,
+    "world_pulse": 562,
+    "at": "2026-12-27T17:29:47.996017+00:00",
+    "region": "athletic-commons",
+    "title": "THE EVENING TRAINING GROUP",
+    "kind": "training",
     "participants": [
       "Dan Roman",
-      "Marek Ionescu",
-      "Elliot Ward",
-      "Noah Bell"
+      "Noah Bell",
+      "Adrian Varga"
     ],
-    "description": "The kitchen fills gradually. Someone has put rice on, another is chopping vegetables, and a third is trying to rescue a pan from yesterday. The conversation moves between coursework, a new record, and who has borrowed the good screwdriver. Nobody eats alone unless he wants to.",
+    "description": "The training group gathers beneath the high timber roof. They move through warm-ups, careful sets and recovery work, trading observations about technique. Afterward they linger by the pool windows, making plans to walk back to the dormitory together.",
     "status": "OCCURRED_AND_INSCRIBED",
-    "occurred_at": "2026-12-27T17:28:06.382072+00:00",
+    "occurred_at": "2026-12-27T17:29:47.996017+00:00",
     "inscription": "same-event",
     "inscription_source": "northgate-campus-engine"
   },

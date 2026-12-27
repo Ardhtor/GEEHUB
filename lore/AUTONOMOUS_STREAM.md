@@ -4397,3 +4397,11 @@ SETH: A line becomes visible between CEDAR HOUSE and THE COMMON TABLE. The archi
 NICK: A route through the kitchen turns an arrival into a shared meal without requiring an invitation speech. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Rule: arrival activates aftermath
+
+### Pulse 562 — CROSSING / THE COMMON TABLE / 2026-12-27T17:29:47.885249+00:00
+
+NICK: The world crosses the route from CEDAR HOUSE into THE COMMON TABLE. The earlier place remains in the history; this is a crossing, not a replacement.
+
+SETH: A generous oak dining hall with seasonal food, fresh bread, a courtyard, and room for newcomers to settle in at their own pace. Relation carried forward: A TABLE IS SET.
+
+Rule: meaningful change becomes an outward-facing signal

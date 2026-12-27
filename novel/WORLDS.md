@@ -1879,3 +1879,11 @@ SETH: A line becomes visible between CEDAR HOUSE and THE COMMON TABLE. The archi
 NICK: A route through the kitchen turns an arrival into a shared meal without requiring an invitation speech. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Source retained: worlds/cedar-house/README.md. Pressure 1.00; memory 1.00.
+
+## THE COMMON TABLE / pulse 562 / CROSSING
+
+NICK: The world crosses the route from CEDAR HOUSE into THE COMMON TABLE. The earlier place remains in the history; this is a crossing, not a replacement.
+
+SETH: A generous oak dining hall with seasonal food, fresh bread, a courtyard, and room for newcomers to settle in at their own pace. Relation carried forward: A TABLE IS SET.
+
+Source retained: worlds/common-table/README.md. Pressure 0.88; memory 1.00.

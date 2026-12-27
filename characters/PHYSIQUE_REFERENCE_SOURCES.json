@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.1.1",
+  "schemaVersion": "1.1.2",
   "id": "tractus-physique-reference-library",
   "status": "active-source-index",
   "purpose": "Shared, source-linked reference records for research, image generation, sculpting, rigging, animation and evaluation engines.",
@@ -736,6 +736,201 @@
       ],
       "reviewStatus": "assets-indexed-not-visually-reviewed",
       "discoveryCheckedAt": "2026-12-27"
+    },
+    {
+      "id": "mike-ohearn",
+      "name": "Mike O'Hearn",
+      "aliases": [
+        "Titan"
+      ],
+      "status": "source-indexed",
+      "publicIdentity": "Bodybuilder, fitness model, powerlifter and actor; creator-published training and physique media.",
+      "sourceLinks": [
+        {
+          "kind": "creator-youtube",
+          "url": "https://www.youtube.com/@MikeOHearnTitan",
+          "label": "Mike O'Hearn official Titan channel",
+          "priority": 1
+        },
+        {
+          "kind": "creator-site",
+          "url": "https://mikeohearn.com/",
+          "label": "Mike O'Hearn official site",
+          "priority": 1
+        },
+        {
+          "kind": "creator-instagram",
+          "url": "https://www.instagram.com/mikeohearn/",
+          "label": "Mike O'Hearn Instagram",
+          "priority": 1
+        }
+      ],
+      "modellingFocus": [
+        "handsome, polished leading-man facial presentation",
+        "broad heroic shoulder line and chest-to-waist silhouette",
+        "balanced muscular proportions with mature, full development",
+        "upright confident posture and composed public presence",
+        "classic fitness-model presentation and visual appeal"
+      ],
+      "focusProvenance": "User-selected aesthetic and physique reference. The requested emphasis is his attractive, polished appearance and bearing as well as his muscular frame. Treat facial presentation, proportions and posture as distinct transferable observations; do not replace the existing prototype identity.",
+      "retrievalTargets": [
+        "creator-published full-body training footage",
+        "front, side and rear views",
+        "portrait and relaxed lifestyle presentation",
+        "consistent dated physique updates"
+      ],
+      "unresolved": [
+        "select a consistent age and physique period",
+        "review facial presentation separately from body proportions",
+        "annotate full-body views and posture from original media"
+      ],
+      "assetRecords": [
+        {
+          "assetId": "mike-ohearn-model-physique-chest-routine-2020",
+          "mediaType": "video",
+          "title": "How To Build A Model Physique | Mike O'Hearn | David Laid Chest Routine",
+          "url": "https://www.youtube.com/watch?v=9qjg3lyxenQ",
+          "publisher": "Mike O'Hearn",
+          "publishedAt": "2020-02-01",
+          "access": "creator-published public YouTube video",
+          "usefulViews": [
+            "fitness-model presentation",
+            "chest and shoulder proportions",
+            "training movement and bearing"
+          ],
+          "frameAnnotations": [],
+          "rightsNote": "Use the original creator-published video; no local copy without permission.",
+          "reviewStatus": "indexed-not-visually-reviewed",
+          "indexedAt": "2026-12-27",
+          "retrievedAt": null,
+          "visualReviewAt": null,
+          "rightsStatus": "source-link-only; local retention not authorized by this registry"
+        },
+        {
+          "assetId": "mike-ohearn-official-warmup-guide-2023",
+          "mediaType": "video",
+          "title": "Official warm up guide | Mike O'Hearn",
+          "url": "https://www.youtube.com/watch?v=uEwzQHIAgz0",
+          "publisher": "Mike O'Hearn",
+          "publishedAt": "2023-09-25",
+          "access": "creator-published public YouTube video",
+          "usefulViews": [
+            "current physique presentation",
+            "movement and posture",
+            "full-body training context"
+          ],
+          "frameAnnotations": [],
+          "rightsNote": "Use the original creator-published video; no local copy without permission.",
+          "reviewStatus": "indexed-not-visually-reviewed",
+          "indexedAt": "2026-12-27",
+          "retrievedAt": null,
+          "visualReviewAt": null,
+          "rightsStatus": "source-link-only; local retention not authorized by this registry"
+        }
+      ],
+      "reviewStatus": "assets-indexed-not-visually-reviewed",
+      "discoveryCheckedAt": "2026-12-27"
+    },
+    {
+      "id": "rich-piana",
+      "name": "Rich Piana",
+      "aliases": [
+        "1DayUMay",
+        "5% founder"
+      ],
+      "status": "source-indexed",
+      "publicIdentity": "Professional bodybuilder and founder of 5% Nutrition; creator-published training, physique and personal archive.",
+      "sourceLinks": [
+        {
+          "kind": "creator-youtube",
+          "url": "https://www.youtube.com/@1DayUMay",
+          "label": "Rich Piana creator YouTube channel",
+          "priority": 1
+        },
+        {
+          "kind": "official-brand-channel",
+          "url": "https://www.youtube.com/@5PercentNutrition",
+          "label": "5% Nutrition official channel and Rich Piana archive",
+          "priority": 1
+        },
+        {
+          "kind": "official-archive",
+          "url": "https://sst.5percentnutrition.com/blogs/rich-piana-uncensored",
+          "label": "5% Nutrition Rich Piana video archive",
+          "priority": 1
+        },
+        {
+          "kind": "official-legacy",
+          "url": "https://5percenteu.com/pages/legend-rich-piana",
+          "label": "5% Nutrition Rich Piana legacy page",
+          "priority": 2
+        }
+      ],
+      "modellingFocus": [
+        "distinctive rugged facial character and expressive presentation",
+        "very large, thick muscular mass and unmistakable silhouette",
+        "prominent arms, shoulders, chest and torso volume",
+        "tattoos and grooming as recognizable visual identity cues",
+        "animated, candid, high-presence manner and physical expressiveness"
+      ],
+      "focusProvenance": "User-selected aesthetic and physique reference. The requested comparison is his striking, charismatic look, not a literal transfer of his identity or every anatomical feature. Separate mass, face, tattoos, grooming and expressive bearing into independently selectable traits.",
+      "retrievalTargets": [
+        "creator-published full-body training videos",
+        "official 5% archive footage",
+        "front, side and rear physique views",
+        "portrait, casual and gym presentation across dated periods"
+      ],
+      "unresolved": [
+        "choose a consistent era and mass/conditioning state",
+        "verify exact full-body proportions across views",
+        "separate tattoo layout and styling from body geometry"
+      ],
+      "assetRecords": [
+        {
+          "assetId": "rich-piana-morning-routine-2015",
+          "mediaType": "video",
+          "title": "Rich Piana's Morning Routine (Part 1)",
+          "url": "https://www.youtube.com/watch?v=OywnwZD6Vw8",
+          "publisher": "5% Nutrition official channel",
+          "publishedAt": "2015-01-19",
+          "access": "public video published by official 5% Nutrition channel",
+          "usefulViews": [
+            "face and grooming",
+            "tattoos and personal presentation",
+            "large-frame proportions in everyday movement",
+            "expressive manner and bearing"
+          ],
+          "frameAnnotations": [],
+          "rightsNote": "Use the official publisher video; no local copy without permission.",
+          "reviewStatus": "indexed-not-visually-reviewed",
+          "indexedAt": "2026-12-27",
+          "retrievedAt": null,
+          "visualReviewAt": null,
+          "rightsStatus": "source-link-only; local retention not authorized by this registry"
+        },
+        {
+          "assetId": "rich-piana-5percent-uncensored-archive",
+          "mediaType": "video-archive",
+          "title": "Rich Piana Uncensored — official 5% Nutrition archive",
+          "url": "https://sst.5percentnutrition.com/blogs/rich-piana-uncensored",
+          "publisher": "5% Nutrition",
+          "publishedAt": null,
+          "access": "official brand-hosted video archive",
+          "usefulViews": [
+            "training footage and physique presentation across multiple periods",
+            "candid expression and physical personality"
+          ],
+          "frameAnnotations": [],
+          "rightsNote": "Use the official archive and its original embedded videos; no local copy without permission.",
+          "reviewStatus": "indexed-not-visually-reviewed",
+          "indexedAt": "2026-12-27",
+          "retrievedAt": null,
+          "visualReviewAt": null,
+          "rightsStatus": "source-link-only; local retention not authorized by this registry"
+        }
+      ],
+      "reviewStatus": "assets-indexed-not-visually-reviewed",
+      "discoveryCheckedAt": "2026-12-27"
     }
   ],
   "futureReferenceQueue": [
@@ -774,7 +969,9 @@
       "Chris Bumstead — creator-published posing routine",
       "Jay Cutler — publisher-hosted photo galleries",
       "Eric Janicki — NPC News Online contest gallery",
-      "Marco Sarcone — creator-published posing check on Instagram"
+      "Marco Sarcone — creator-published posing check on Instagram",
+      "Mike O'Hearn — creator-published model-physique and warm-up videos",
+      "Rich Piana — official 5% Nutrition video and legacy archives"
     ],
     "assetHandlingRule": "An indexed URL is not a retrieved asset. retrievedAt and visualReviewAt remain null until a permitted local working copy or direct review session is actually completed; rightsStatus controls whether local retention is allowed."
   }

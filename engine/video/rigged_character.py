@@ -9,8 +9,17 @@ Run inside Blender's Python environment.
 from __future__ import annotations
 
 import math
+import json
+import os
+import sys
+from pathlib import Path
 from mathutils import Vector
 import bpy
+
+ENGINE_ROOT = Path(__file__).resolve().parents[1]
+if str(ENGINE_ROOT) not in sys.path:
+    sys.path.insert(0, str(ENGINE_ROOT))
+from physique_reference_library import load_physique_reference_library, build_physique_reference_context
 
 
 def _mat(name, color, roughness=0.48, subsurface=0.0):
@@ -238,7 +247,8 @@ def _key_regional_growth(rig, scene, frame, regions, ceiling):
 
 def build_rigged_character(name="GEEHUB / rigged base", animate=False,
                            start_frame=1, end_frame=120, growth_ceiling=1.22,
-                           growth_keyframes=None, regional_growth=None):
+                           growth_keyframes=None, regional_growth=None,
+                           reference_ids=None):
     """Create and return (unified_mesh, armature); safe to call in a clean scene.
 
     growth_ceiling is the maximum regional scale factor, clamped to 1.0–1.8.
@@ -248,9 +258,31 @@ def build_rigged_character(name="GEEHUB / rigged base", animate=False,
     regional_growth supplies a single final intensity map when no keyframe
     sequence is provided. The legacy no-profile animation expands all regions
     together, but no longer scales the entire torso as one undifferentiated unit.
+
+    reference_ids selects source records from the shared registry (or from
+    GEEHUB_PHYSIQUE_REFERENCE_IDS). The records are attached as inspectable
+    Blender metadata. This does not download or image-condition source media,
+    and does not alter prototype geometry by itself.
     """
+    if reference_ids is None:
+        reference_ids = os.environ.get("GEEHUB_PHYSIQUE_REFERENCE_IDS", "")
+    registry = load_physique_reference_library()
+    reference_context = build_physique_reference_context(registry, reference_ids)
+    selected_ids = [reference["id"] for reference in reference_context]
+    context_json = json.dumps(reference_context, ensure_ascii=False, separators=(",", ":"))
     mesh = _anatomy_surface(name)
     rig = _make_armature(mesh, name)
+    for obj in (mesh, rig):
+        obj["physique_reference_registry"] = "characters/PHYSIQUE_REFERENCE_SOURCES.json"
+        obj["physique_reference_ids"] = json.dumps(selected_ids)
+        obj["physique_reference_context"] = context_json
+        obj["physique_reference_media_loaded"] = False
+        obj["physique_reference_review_required"] = any(
+            reference.get("reviewStatus") != "visually-reviewed" for reference in reference_context
+        )
+    scene = bpy.context.scene
+    scene["physique_reference_registry"] = "characters/PHYSIQUE_REFERENCE_SOURCES.json"
+    scene["physique_reference_ids"] = json.dumps(selected_ids)
     if animate:
         scene = bpy.context.scene
         start_frame = max(1, int(start_frame))

@@ -683,3 +683,13 @@ The production batch has already carried its source-video proof into the composi
 This is a small persistence guarantee at the end of the pipeline: the batch proof and each frame's proof must still be traceable after the compositor has closed its work. The new assertion is committed as [b3c4bbb6142696489e4a950d0bc505fd92e4fc95](https://github.com/Ardhtor/GEEHUB/commit/b3c4bbb6142696489e4a950d0bc505fd92e4fc95), and the test source was read back from the branch. No test run or CI result is yet available for this addition, so the workshop records the guard as written, not yet exercised.
 
 The fixture still uses a synthetic two-frame video and synthetic segmentation. FFmpeg extraction and pixel revalidation are exercised, but anatomical mask meaning is not. Its scene plate intentionally leaves unresolved pixels, so the sequence remains partial and not ready for export. The separate camera-registration fixture still has not been joined to this production receipt path. The next work is to bring that measured camera and plate evidence into the same source-bound batch passage, preserving the distinction between a verified file and a verified body.
+
+## 2026-12-27 — The repair plate's four witnesses are read back
+
+At the scene-plate bench, the receipt had named four separate objects: the reconstructed surface, its coverage mask, the unresolved mask, and the compact ledger of donor frames. Until now, the camera-room integration reopened the receipt and checked the plate image, but the other three objects were trusted by name and digest alone.
+
+The test now opens every declared payload from the finished directory. It compares the actual byte count and SHA-256 of each object with its receipt entry, checks the receipt bytes against the writer's returned digest, and confirms that no undeclared fifth payload has appeared. The four witnesses and their envelope must agree after the writer has finished.
+
+This is a persistence test, not a new reconstruction method. It does not make the donor plate more complete, prove that the masks describe anatomy, or connect the camera fixture to the production batch worker. The synthetic fixture still keeps source-video derivation and pixel semantics explicitly unverified. The change is committed as [2dc27155bd36f18ef9a0efe204c44b0fbbd9f7c2](https://github.com/Ardhtor/GEEHUB/commit/2dc27155bd36f18ef9a0efe204c44b0fbbd9f7c2); the updated test has not yet run locally or in CI.
+
+The next construction is still the source-bound passage: prepare a complete queued job, extract a synthetic source through FFmpeg, let the production batch worker write its own receipt, and carry that receipt through this camera and plate room without lending synthetic masks any anatomical authority.

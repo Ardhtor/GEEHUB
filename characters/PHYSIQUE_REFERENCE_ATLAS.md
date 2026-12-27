@@ -133,3 +133,10 @@ The registry currently indexes Pete Hartin, Iain Valliere, Derek Lunsford, Mike 
 The existing `engine/physique-prompt-adapter.js` now accepts an optional `referenceSources` array and includes selected source guidance and provenance IDs in the assembled prompt metadata. The existing character-specific `PHYSIQUE_IMAGE_PROFILES.json` remains separate: it describes fictional character identity, while the new registry describes real-world source references.
 
 **Current state:** source discovery is populated; asset-level retrieval, frame annotation, multi-view anatomical review and prototype-specific transfer are still pending. Do not mark a reference as visually reviewed until those steps have actually happened.
+
+
+### Shared runtime access module
+
+All engines should use `engine/physique-reference-library.mjs` rather than copying the registry or maintaining private name lists. It exposes `loadPhysiqueReferenceLibrary()`, `resolvePhysiqueReferences(registry, ids)`, `listPhysiqueReferenceAssets(registry, id?)` and `buildPhysiqueReferenceContext(registry, ids)`. The image worker already loads this module, offers multi-select reference access and passes selected source records into the existing prompt adapter. Other engines can import the same module to resolve the identical records and asset pointers.
+
+The prompt adapter keeps source links and asset URLs in structured metadata, not in the image-generation prompt. A URL is not an image input. Actual visual influence requires permitted source media to be retrieved, inspected and supplied as media to the relevant model or sculpting process. The registry's review state must remain pending until that has happened.

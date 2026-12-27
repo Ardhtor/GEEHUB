@@ -38623,6 +38623,114 @@
       "canon": "unclassified",
       "dreamable": true,
       "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "activity-world-pulse-000550",
+      "created_at": "2026-12-27T09:29:40.171542+00:00",
+      "source": "tractus-world-engine",
+      "kind": "activity-event",
+      "title": "THE FACILITY",
+      "content": "SETH: The ventilation hum settles into a lower register. Blue light crosses the observation glass and shows the technician's reflection over the broad figure behind it.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "lineage": {
+        "event_id": "world-pulse-000550",
+        "event": {
+          "id": "world-pulse-000550",
+          "pulse": 550,
+          "time": "2026-12-27T09:29:40.171542+00:00",
+          "actor": "LUKE",
+          "world": "THE FACILITY",
+          "region_id": "facility",
+          "previous_region_id": "facility",
+          "phase": "ATMOSPHERE",
+          "breath": {
+            "cycle": 138,
+            "pulse": 550,
+            "phase": "INHALE",
+            "world_phase": "ATMOSPHERE",
+            "target_interval_minutes": 15,
+            "cycle_minutes": 60,
+            "meaning": "take in the current place and its conditions"
+          },
+          "source": "world.json",
+          "desire_state": "attention",
+          "action": "SETH: The ventilation hum settles into a lower register. Blue light crosses the observation glass and shows the technician's reflection over the broad figure behind it.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+          "narrative_rule": "approach extends geography",
+          "relation": null,
+          "next_region": null,
+          "pressure": 1.0,
+          "memory": 1.0,
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-27T09:29:40.171542+00:00",
+          "inscription": "same-event",
+          "inscription_source": "tractus-world-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "world-production-000550",
+      "created_at": "2026-12-27T09:29:40.171542+00:00",
+      "source": "GEEHUB autonomous world engine",
+      "kind": "world-production",
+      "title": "ATMOSPHERE / THE FACILITY / world.json",
+      "content": "SETH: The ventilation hum settles into a lower register. Blue light crosses the observation glass and shows the technician's reflection over the broad figure behind it.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "production_note": "The world resolved its atmosphere rule and retained the earlier state. Breath inhale / cycle 138.",
+      "lineage": {
+        "pulse": 550,
+        "actor": "LUKE",
+        "world": "THE FACILITY",
+        "region_id": "facility",
+        "source": "world.json",
+        "phase": "ATMOSPHERE",
+        "breath": {
+          "cycle": 138,
+          "pulse": 550,
+          "phase": "INHALE",
+          "world_phase": "ATMOSPHERE",
+          "target_interval_minutes": 15,
+          "cycle_minutes": 60,
+          "meaning": "take in the current place and its conditions"
+        },
+        "relation": null
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue the retained world state"
+    },
+    {
+      "id": "activity-northgate-campus-00381",
+      "created_at": "2026-12-27T09:29:40.821548+00:00",
+      "source": "northgate-campus-engine",
+      "kind": "activity-event",
+      "title": "THE LATE READING ROOM",
+      "content": "The oak reading hall settles into its evening rhythm. A student edits a short film in the lower media suite while two others compare notes at a green-shaded lamp. Someone finds a reference that had eluded the group all week and quietly sends the page number around.",
+      "lineage": {
+        "event_id": "northgate-campus-00381",
+        "event": {
+          "id": "northgate-campus-00381",
+          "cycle": 381,
+          "world_pulse": 550,
+          "at": "2026-12-27T09:29:40.821548+00:00",
+          "region": "northgate-library",
+          "title": "THE LATE READING ROOM",
+          "kind": "research",
+          "participants": [
+            "Marek Ionescu",
+            "Elliot Ward",
+            "Noah Bell"
+          ],
+          "description": "The oak reading hall settles into its evening rhythm. A student edits a short film in the lower media suite while two others compare notes at a green-shaded lamp. Someone finds a reference that had eluded the group all week and quietly sends the page number around.",
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-27T09:29:40.821548+00:00",
+          "inscription": "same-event",
+          "inscription_source": "northgate-campus-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
     }
   ]
 }

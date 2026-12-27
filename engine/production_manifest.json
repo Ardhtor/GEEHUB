@@ -357,6 +357,17 @@
     "verification_tests": [
       "engine/test-physique-reference-integration.mjs",
       "engine/test_physique_reference_library.py"
+    ],
+    "intake_tool": "engine/video/source-review.html",
+    "intake_script": "engine/video/source-review.js",
+    "intake_schema": "geehub.source-review.v2",
+    "intake_output": "Local contact-sheet report with selected reference ID, indexed asset ID, source URL, publisher, rights status, frame timestamps and explicit local-file match confirmation.",
+    "intake_limitations": [
+      "No source URL downloading",
+      "No identity inference",
+      "No SHA-256 in browser-only pass",
+      "No automatic promotion to visually reviewed",
+      "No source upload or modification"
     ]
   }
 }

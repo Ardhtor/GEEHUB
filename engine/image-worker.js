@@ -57,6 +57,8 @@
     sourceHeight: 0,
     prompt: DEFAULT_EDIT_PROMPT,
     profiles: [],
+    referenceSources: [],
+    selectedReferenceIds: [],
     selectedProfileId: '',
     sceneLocations: '',
     buildPhysiquePrompt: null
@@ -64,13 +66,16 @@
 
   async function loadPhysiqueProfiles() {
     if (state.buildPhysiquePrompt) return;
-    const [response, adapter] = await Promise.all([
+    const [profileResponse, referenceResponse, adapter] = await Promise.all([
       fetch(new URL('../characters/PHYSIQUE_IMAGE_PROFILES.json', SCRIPT_URL), {cache:'no-store'}),
+      fetch(new URL('../characters/PHYSIQUE_REFERENCE_SOURCES.json', SCRIPT_URL), {cache:'no-store'}),
       import(new URL('./physique-prompt-adapter.js', SCRIPT_URL).href)
     ]);
-    if (!response.ok) throw new Error('PHYSIQUE_PROFILES_HTTP_' + response.status);
-    const data = await response.json();
+    if (!profileResponse.ok) throw new Error('PHYSIQUE_PROFILES_HTTP_' + profileResponse.status);
+    if (!referenceResponse.ok) throw new Error('PHYSIQUE_REFERENCE_SOURCES_HTTP_' + referenceResponse.status);
+    const [data, references] = await Promise.all([profileResponse.json(), referenceResponse.json()]);
     state.profiles = Array.isArray(data.profiles) ? data.profiles : [];
+    state.referenceSources = Array.isArray(references.references) ? references.references : [];
     state.buildPhysiquePrompt = adapter.buildPhysiquePrompt;
   }
 
@@ -161,6 +166,7 @@
         '<label>JOB NAME<input id="imageEncounter" value="' + esc(state.last?.title || CONFIG.defaultEncounter.title) + '"></label>' +
         '<label>LOCAL IMAGE ENGINE<input id="imageEndpoint" value="' + esc(getEndpoint()) + '"></label>' +
         '<label>CHARACTER PHYSIQUE PROFILE<select id="imagePhysiqueProfile"><option value="">GENERAL IMAGE / NO CHARACTER PROFILE</option>' + state.profiles.map(profile => '<option value="' + esc(profile.characterId) + '"' + (state.selectedProfileId === profile.characterId ? ' selected' : '') + '>' + esc(profile.name + ' / ' + profile.status) + '</option>').join('') + '</select></label>' +
+        '<label class="image-worker-wide">SHARED PHYSIQUE REFERENCES<select id="imagePhysiqueReferences" multiple size="6" aria-label="Select one or more physique references">' + state.referenceSources.map(source => '<option value="' + esc(source.id) + '"' + (state.selectedReferenceIds.includes(source.id) ? ' selected' : '') + '>' + esc(source.name + ' / ' + (source.assetRecords?.length || 0) + ' indexed media') + '</option>').join('') + '</select><small>Choose references to inform this build. The original prototype and character identity remain authoritative; source links are not automatically downloaded.</small></label>' +
         '<label class="image-worker-wide">SOURCE IMAGE<input id="imageSourceFile" type="file" accept="image/png,image/jpeg,image/webp"></label>' +
         '<label class="image-worker-wide">EDIT INSTRUCTION<textarea id="imagePrompt" rows="4">' + esc(state.prompt) + '</textarea></label>' +
         '<label class="image-worker-wide">SCENE LOCATIONS / ONE PER LINE<textarea id="imageSceneLocations" rows="4" placeholder="sunlit gym floor\nquiet lakeside path\nlarge stone courtyard">' + esc(state.sceneLocations) + '</textarea></label>' +
@@ -171,6 +177,11 @@
         '<div class="image-worker-source"><div class="image-worker-panel-label">SOURCE</div>' + sourcePanel + '</div>' +
         '<div id="imageResult" class="image-result"><div class="image-worker-panel-label">RESULT</div>' + resultPanel + '</div>' +
       '</div>';
+
+    const referenceSelect = host.querySelector('#imagePhysiqueReferences');
+    referenceSelect?.addEventListener('change', () => {
+      state.selectedReferenceIds = Array.from(referenceSelect.selectedOptions).map(option => option.value);
+    });
 
     const fileInput = host.querySelector('#imageSourceFile');
     fileInput.addEventListener('change', async event => {
@@ -297,7 +308,8 @@
           character: {id: profile.characterId, name: profile.name},
           profile,
           scene: prompt,
-          growthState: detail?.growthState
+          growthState: detail?.growthState,
+          referenceSources: state.referenceSources.filter(source => state.selectedReferenceIds.includes(source.id))
         });
         prompt = assembled.prompt;
         negativePrompt = assembled.negativePrompt;
@@ -605,7 +617,11 @@
     render();
   }
 
-  window.GEEHUB_IMAGE_WORKER = {build, buildSceneSeries, queueJob, promptFor, syncCanonicalQueue, config:CONFIG};
+  window.GEEHUB_IMAGE_WORKER = {
+    build, buildSceneSeries, queueJob, promptFor, syncCanonicalQueue, config:CONFIG,
+    getReferenceSources: () => state.referenceSources.slice(),
+    getSelectedReferenceSources: () => state.referenceSources.filter(source => state.selectedReferenceIds.includes(source.id))
+  };
   render();
   loadPhysiqueProfiles().then(render).catch(error => {
     console.warn('GEEHUB physique profiles could not be loaded:', error);

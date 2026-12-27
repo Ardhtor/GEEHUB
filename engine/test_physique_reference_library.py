@@ -29,6 +29,9 @@ class PhysiqueReferenceLibraryTests(unittest.TestCase):
         self.assertEqual(model["priority"], "centerpiece")
         dimension_ids = {item["id"] for item in model["dimensions"]}
         self.assertTrue({"face", "physique", "bearing", "movement", "presence", "appeal"}.issubset(dimension_ids))
+        pectorals = next(item for item in model["dimensions"] if item["id"] == "physique")["pectorals"]
+        anatomy_ids = {part["id"] for part in pectorals["anatomicalStructure"]}
+        self.assertTrue({"clavicular-head", "sternocostal-head", "lower-costal-fullness", "lateral-pec-insertion", "sternal-cleavage"}.issubset(anatomy_ids))
 
     def test_registry_has_unique_source_ids(self):
         ids = [reference["id"] for reference in self.registry["references"]]

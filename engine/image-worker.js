@@ -58,6 +58,8 @@
     prompt: DEFAULT_EDIT_PROMPT,
     profiles: [],
     referenceSources: [],
+    referenceLibrary: null,
+    referenceLibraryApi: null,
     selectedReferenceIds: [],
     selectedProfileId: '',
     sceneLocations: '',
@@ -66,16 +68,17 @@
 
   async function loadPhysiqueProfiles() {
     if (state.buildPhysiquePrompt) return;
-    const [profileResponse, referenceResponse, adapter] = await Promise.all([
+    const [profileResponse, adapter, referenceLibrary] = await Promise.all([
       fetch(new URL('../characters/PHYSIQUE_IMAGE_PROFILES.json', SCRIPT_URL), {cache:'no-store'}),
-      fetch(new URL('../characters/PHYSIQUE_REFERENCE_SOURCES.json', SCRIPT_URL), {cache:'no-store'}),
-      import(new URL('./physique-prompt-adapter.js', SCRIPT_URL).href)
+      import(new URL('./physique-prompt-adapter.js', SCRIPT_URL).href),
+      import(new URL('./physique-reference-library.mjs', SCRIPT_URL).href)
     ]);
     if (!profileResponse.ok) throw new Error('PHYSIQUE_PROFILES_HTTP_' + profileResponse.status);
-    if (!referenceResponse.ok) throw new Error('PHYSIQUE_REFERENCE_SOURCES_HTTP_' + referenceResponse.status);
-    const [data, references] = await Promise.all([profileResponse.json(), referenceResponse.json()]);
+    const data = await profileResponse.json();
     state.profiles = Array.isArray(data.profiles) ? data.profiles : [];
-    state.referenceSources = Array.isArray(references.references) ? references.references : [];
+    state.referenceLibraryApi = referenceLibrary;
+    state.referenceLibrary = await referenceLibrary.loadPhysiqueReferenceLibrary();
+    state.referenceSources = state.referenceLibrary.references;
     state.buildPhysiquePrompt = adapter.buildPhysiquePrompt;
   }
 
@@ -620,7 +623,9 @@
   window.GEEHUB_IMAGE_WORKER = {
     build, buildSceneSeries, queueJob, promptFor, syncCanonicalQueue, config:CONFIG,
     getReferenceSources: () => state.referenceSources.slice(),
-    getSelectedReferenceSources: () => state.referenceSources.filter(source => state.selectedReferenceIds.includes(source.id))
+    getSelectedReferenceSources: () => state.referenceLibraryApi?.resolvePhysiqueReferences(state.referenceLibrary, state.selectedReferenceIds) || [],
+    getReferenceAssets: id => state.referenceLibraryApi?.listPhysiqueReferenceAssets(state.referenceLibrary, id) || [],
+    getReferenceContext: ids => state.referenceLibraryApi?.buildPhysiqueReferenceContext(state.referenceLibrary, ids) || []
   };
   render();
   loadPhysiqueProfiles().then(render).catch(error => {

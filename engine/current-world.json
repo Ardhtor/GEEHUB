@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 950,
-  "updated_at": "2026-12-27T17:25:53.649589+00:00",
+  "event_count": 952,
+  "updated_at": "2026-12-27T17:26:44.160311+00:00",
   "current_location": {
     "id": "male-harem",
     "name": "MALE HAREM",
@@ -24,9 +24,9 @@
       "at": "2026-12-27T17:25:53.501071+00:00"
     },
     "TYLER": {
-      "last_event_id": "world-pulse-000556",
+      "last_event_id": "world-pulse-000560",
       "type": "EVENT",
-      "at": "2026-12-27T17:23:03.037907+00:00"
+      "at": "2026-12-27T17:26:44.008386+00:00"
     },
     "KIRK": {
       "last_event_id": "world-pulse-000557",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00390",
+    "id": "northgate-campus-00391",
     "type": "EVENT",
-    "title": "THE ARCHIVE IS OPEN",
-    "body": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
-    "at": "2026-12-27T17:25:53.649589+00:00",
+    "title": "THE QUAD BETWEEN LECTURES",
+    "body": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
+    "at": "2026-12-27T17:26:44.160311+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "world-pulse-000510",
-      "type": "EVENT",
-      "title": "world-pulse-000510",
-      "body": "SETH: Rain shifts across the northern road. A loose sign turns twice against its post, and water gathers in the wagon ruts while the amber tree line stays distant.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
-      "at": "2026-12-20T21:58:08.133365+00:00",
-      "source": "tractus-world-engine"
-    },
-    {
-      "id": "northgate-campus-00341",
-      "type": "EVENT",
-      "title": "THE EVENING TRAINING GROUP",
-      "body": "The training group gathers beneath the high timber roof. They move through warm-ups, careful sets and recovery work, trading observations about technique. Afterward they linger by the pool windows, making plans to walk back to the dormitory together.",
-      "at": "2026-12-20T21:58:08.246359+00:00",
-      "source": "northgate-campus-engine"
-    },
     {
       "id": "world-pulse-000511",
       "type": "EVENT",
@@ -857,15 +841,31 @@
       "body": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
       "at": "2026-12-27T17:25:53.649589+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000560",
+      "type": "EVENT",
+      "title": "world-pulse-000560",
+      "body": "NICK: A detail returns in CEDAR HOUSE: Someone has set an extra place at the kitchen table. The house is busy with ordinary things—bread cooling, a chair being repaired, a book left open—and nobody is asked to explain why they came.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/cedar-house/README.md.",
+      "at": "2026-12-27T17:26:44.008386+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00391",
+      "type": "EVENT",
+      "title": "THE QUAD BETWEEN LECTURES",
+      "body": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
+      "at": "2026-12-27T17:26:44.160311+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
     "cycle": 140,
-    "pulse": 559,
-    "phase": "INHALE",
-    "world_phase": "ATMOSPHERE",
+    "pulse": 560,
+    "phase": "HOLD",
+    "world_phase": "MEMORY",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "take in the current place and its conditions"
+    "meaning": "retain a detail without forcing change"
   }
 }

@@ -4365,3 +4365,11 @@ SETH: A line becomes visible between THE COMPLEX and CEDAR HOUSE. The archive na
 NICK: The cedar porch offers a warm place to return to after the noise of the district. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Rule: arrival activates aftermath
+
+### Pulse 558 — CROSSING / CEDAR HOUSE / 2026-12-27T17:24:46.265890+00:00
+
+NICK: The world crosses the route from THE COMPLEX into CEDAR HOUSE. The earlier place remains in the history; this is a crossing, not a replacement.
+
+SETH: A warm cedar home with a generous kitchen, deep sitting room, sheltered porch, reading alcove, and an open door for unhurried visits. Relation carried forward: THE HOUSE KEEPS A LIGHT ON.
+
+Rule: meaningful change becomes an outward-facing signal

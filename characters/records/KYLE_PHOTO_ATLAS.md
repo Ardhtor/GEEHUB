@@ -5,6 +5,12 @@
 **Status:** working visual reference set; all five source images were reviewed together on 2026-12-27.  
 **Identity boundary:** Kyle is independent of Subject 001. These references belong to Kyle only.
 
+## Reference contact sheet
+
+![Kyle photographic reference contact sheet](./assets/KYLE_REFERENCE_CONTACT_SHEET.webp)
+
+This compact contact sheet is a repository-hosted visual index of the five reviewed Library photographs. It is a convenience preview, not a replacement for the original-resolution source files.
+
 ## Identity anchors
 
 Across the reviewed gym portraits, preserve the same adult man's recognizable face: short, textured light-brown hair; trimmed beard; fair complexion; strong, composed expression. The recurring outfit and setting are a charcoal/gray stringer tank, American-flag athletic shorts, bare feet, and an industrial-style gym. The camera is near natural standing height, with a frontal full-body presentation.

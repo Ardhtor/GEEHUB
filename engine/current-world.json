@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 958,
-  "updated_at": "2026-12-27T17:30:01.449168+00:00",
+  "event_count": 960,
+  "updated_at": "2026-12-27T17:31:05.262120+00:00",
   "current_location": {
     "id": "male-harem",
     "name": "MALE HAREM",
@@ -24,9 +24,9 @@
       "at": "2026-12-27T17:30:01.322674+00:00"
     },
     "TYLER": {
-      "last_event_id": "world-pulse-000560",
+      "last_event_id": "world-pulse-000564",
       "type": "EVENT",
-      "at": "2026-12-27T17:26:44.008386+00:00"
+      "at": "2026-12-27T17:31:04.780258+00:00"
     },
     "KIRK": {
       "last_event_id": "world-pulse-000561",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00394",
+    "id": "northgate-campus-00395",
     "type": "EVENT",
-    "title": "THE LATE READING ROOM",
-    "body": "The oak reading hall settles into its evening rhythm. A student edits a short film in the lower media suite while two others compare notes at a green-shaded lamp. Someone finds a reference that had eluded the group all week and quietly sends the page number around.",
-    "at": "2026-12-27T17:30:01.449168+00:00",
+    "title": "THE BODY CULTURE CONVERSATION",
+    "body": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
+    "at": "2026-12-27T17:31:05.262120+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "world-pulse-000514",
-      "type": "EVENT",
-      "title": "world-pulse-000514",
-      "body": "NICK: The world crosses the route from VEYRTHALIS into DEEP LORE. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: The world speaking through residue: recurring laws, poetic traces, returns, witnesses, thresholds, names, and things the archive cannot say directly. Relation carried forward: DEPARTURE LEAVES A SHAPE.",
-      "at": "2026-12-21T04:10:20.067140+00:00",
-      "source": "tractus-world-engine"
-    },
-    {
-      "id": "northgate-campus-00345",
-      "type": "EVENT",
-      "title": "THE COURTYARD AFTER RAIN",
-      "body": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
-      "at": "2026-12-21T04:10:20.186376+00:00",
-      "source": "northgate-campus-engine"
-    },
     {
       "id": "world-pulse-000515",
       "type": "EVENT",
@@ -857,15 +841,31 @@
       "body": "The oak reading hall settles into its evening rhythm. A student edits a short film in the lower media suite while two others compare notes at a green-shaded lamp. Someone finds a reference that had eluded the group all week and quietly sends the page number around.",
       "at": "2026-12-27T17:30:01.449168+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000564",
+      "type": "EVENT",
+      "title": "world-pulse-000564",
+      "body": "NICK: A detail returns in THE COMMON TABLE: A late arrival finds a place without ceremony. The conversation continues around the table, and a serving bowl is passed down to make room for one more.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/common-table/README.md.",
+      "at": "2026-12-27T17:31:04.780258+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00395",
+      "type": "EVENT",
+      "title": "THE BODY CULTURE CONVERSATION",
+      "body": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
+      "at": "2026-12-27T17:31:05.262120+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
     "cycle": 141,
-    "pulse": 563,
-    "phase": "INHALE",
-    "world_phase": "ATMOSPHERE",
+    "pulse": 564,
+    "phase": "HOLD",
+    "world_phase": "MEMORY",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "take in the current place and its conditions"
+    "meaning": "retain a detail without forcing change"
   }
 }

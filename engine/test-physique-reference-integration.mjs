@@ -64,9 +64,10 @@ test('prompt adapter carries selected reference guidance and source IDs', () => 
   });
   assert.match(result.prompt, /Pete Hartin/);
   assert.match(result.prompt, /dense heavyweight musculature/);
-  assert.match(result.prompt, /Indexed media pointers/);
+  assert.match(result.prompt, /has not been loaded into this image model/);
   assert.deepEqual(Array.from(result.metadata.referenceSourceIds), ['pete-hartin']);
   assert.deepEqual(Array.from(result.metadata.referenceAssetIds), reference.assetRecords.map(asset => asset.assetId));
+  assert.equal(result.metadata.referenceSources[0].sourceLinks[0].url, reference.sourceLinks[0].url);
   assert.match(result.negativePrompt, /identity drift/);
 });
 

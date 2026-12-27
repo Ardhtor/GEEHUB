@@ -72,8 +72,20 @@ test('prompt adapter carries selected reference guidance and source IDs', () => 
 
 test('image worker loads and passes the shared registry into prompt assembly', () => {
   const worker = fs.readFileSync(workerPath, 'utf8');
-  assert.match(worker, /PHYSIQUE_REFERENCE_SOURCES\.json/);
-  assert.match(worker, /state\.referenceSources/);
-  assert.match(worker, /referenceSources: state\.referenceSources\.filter/);
-  assert.match(worker, /getReferenceSources/);
+  assert.match(worker, /physique-reference-library\\.mjs/);
+  assert.match(worker, /state\\.referenceSources/);
+  assert.match(worker, /referenceSources: state\\.referenceSources\\.filter/);
+  assert.match(worker, /getReferenceAssets/);
+});
+
+test('shared access module resolves records, assets and compact engine context', async () => {
+  const loaded = await loadPhysiqueReferenceLibrary({
+    fetchImpl: async () => ({ok: true, json: async () => registry})
+  });
+  const selected = resolvePhysiqueReferences(loaded, ['pete-hartin', 'derek-lunsford']);
+  assert.deepEqual(selected.map(item => item.id), ['pete-hartin', 'derek-lunsford']);
+  assert.ok(listPhysiqueReferenceAssets(loaded, 'pete-hartin').length >= 1);
+  const context = buildPhysiqueReferenceContext(loaded, ['pete-hartin']);
+  assert.equal(context[0].id, 'pete-hartin');
+  assert.ok(context[0].assetRecords.length >= 1);
 });

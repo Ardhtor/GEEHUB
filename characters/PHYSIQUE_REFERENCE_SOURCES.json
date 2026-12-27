@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.1.1",
   "id": "tractus-physique-reference-library",
   "status": "active-source-index",
   "purpose": "Shared, source-linked reference records for research, image generation, sculpting, rigging, animation and evaluation engines.",
@@ -126,7 +126,11 @@
           ],
           "frameAnnotations": [],
           "rightsNote": "Use as a source link; do not mirror or locally retain without permission.",
-          "reviewStatus": "indexed-not-visually-reviewed"
+          "reviewStatus": "indexed-not-visually-reviewed",
+          "indexedAt": "2026-12-27",
+          "retrievedAt": null,
+          "visualReviewAt": null,
+          "rightsStatus": "source-link-only; local retention not authorized by this registry"
         },
         {
           "assetId": "pete-hartin-muscle-strength-back-session-2026",
@@ -144,7 +148,11 @@
           "frameAnnotations": [],
           "rightsNote": "Do not substitute third-party mirrors for the publisher's canonical asset.",
           "reviewStatus": "indexed-not-visually-reviewed",
-          "metadataNote": "The publisher's video ID is cross-listed with differing display titles by third-party indexes. Confirm the current YouTube title and exact chapters when retrieving; use only the original YouTube URL."
+          "metadataNote": "The publisher's video ID is cross-listed with differing display titles by third-party indexes. Confirm the current YouTube title and exact chapters when retrieving; use only the original YouTube URL.",
+          "indexedAt": "2026-12-27",
+          "retrievedAt": null,
+          "visualReviewAt": null,
+          "rightsStatus": "source-link-only; local retention not authorized by this registry"
         }
       ],
       "reviewStatus": "assets-indexed-not-visually-reviewed",
@@ -209,7 +217,11 @@
           ],
           "frameAnnotations": [],
           "rightsNote": "Use as a source link; no local copy without permission.",
-          "reviewStatus": "indexed-not-visually-reviewed"
+          "reviewStatus": "indexed-not-visually-reviewed",
+          "indexedAt": "2026-12-27",
+          "retrievedAt": null,
+          "visualReviewAt": null,
+          "rightsStatus": "source-link-only; local retention not authorized by this registry"
         }
       ],
       "reviewStatus": "assets-indexed-not-visually-reviewed",
@@ -273,7 +285,11 @@
             "rear shoulder and lat movement"
           ],
           "frameAnnotations": [],
-          "reviewStatus": "retrieved-link-not-visually-reviewed"
+          "reviewStatus": "retrieved-link-not-visually-reviewed",
+          "indexedAt": "2026-12-27",
+          "retrievedAt": null,
+          "visualReviewAt": null,
+          "rightsStatus": "source-link-only; local retention not authorized by this registry"
         }
       ],
       "reviewStatus": "assets-indexed-not-visually-reviewed",
@@ -336,7 +352,11 @@
           ],
           "frameAnnotations": [],
           "rightsNote": "Use as a source link; no local copy without permission.",
-          "reviewStatus": "indexed-not-visually-reviewed"
+          "reviewStatus": "indexed-not-visually-reviewed",
+          "indexedAt": "2026-12-27",
+          "retrievedAt": null,
+          "visualReviewAt": null,
+          "rightsStatus": "source-link-only; local retention not authorized by this registry"
         }
       ],
       "reviewStatus": "assets-indexed-not-visually-reviewed",
@@ -401,7 +421,11 @@
           ],
           "frameAnnotations": [],
           "rightsNote": "Use the original creator post; do not scrape or locally retain without permission.",
-          "reviewStatus": "indexed-not-visually-reviewed"
+          "reviewStatus": "indexed-not-visually-reviewed",
+          "indexedAt": "2026-12-27",
+          "retrievedAt": null,
+          "visualReviewAt": null,
+          "rightsStatus": "source-link-only; local retention not authorized by this registry"
         }
       ],
       "reviewStatus": "assets-indexed-not-visually-reviewed",
@@ -468,7 +492,11 @@
           ],
           "rightsNote": "Publisher-hosted imagery; retain source links and metadata only unless separate reuse permission is confirmed.",
           "frameAnnotations": [],
-          "reviewStatus": "gallery-indexed-not-visually-reviewed"
+          "reviewStatus": "gallery-indexed-not-visually-reviewed",
+          "indexedAt": "2026-12-27",
+          "retrievedAt": null,
+          "visualReviewAt": null,
+          "rightsStatus": "source-link-only; local retention not authorized by this registry"
         },
         {
           "assetId": "jay-cutler-retro-gallery",
@@ -483,7 +511,11 @@
           ],
           "rightsNote": "Publisher-hosted imagery; retain source links and metadata only unless separate reuse permission is confirmed.",
           "frameAnnotations": [],
-          "reviewStatus": "gallery-indexed-not-visually-reviewed"
+          "reviewStatus": "gallery-indexed-not-visually-reviewed",
+          "indexedAt": "2026-12-27",
+          "retrievedAt": null,
+          "visualReviewAt": null,
+          "rightsStatus": "source-link-only; local retention not authorized by this registry"
         }
       ],
       "reviewStatus": "assets-indexed-not-visually-reviewed",
@@ -540,7 +572,11 @@
           ],
           "frameAnnotations": [],
           "rightsNote": "Federation-hosted imagery; retain source metadata only unless separate reuse permission is confirmed.",
-          "reviewStatus": "indexed-not-visually-reviewed"
+          "reviewStatus": "indexed-not-visually-reviewed",
+          "indexedAt": "2026-12-27",
+          "retrievedAt": null,
+          "visualReviewAt": null,
+          "rightsStatus": "source-link-only; local retention not authorized by this registry"
         }
       ],
       "reviewStatus": "assets-indexed-not-visually-reviewed",
@@ -612,7 +648,11 @@
           ],
           "frameAnnotations": [],
           "rightsNote": "Use as a source link; no local copy without permission.",
-          "reviewStatus": "indexed-not-visually-reviewed"
+          "reviewStatus": "indexed-not-visually-reviewed",
+          "indexedAt": "2026-12-27",
+          "retrievedAt": null,
+          "visualReviewAt": null,
+          "rightsStatus": "source-link-only; local retention not authorized by this registry"
         }
       ],
       "reviewStatus": "assets-indexed-not-visually-reviewed",
@@ -687,7 +727,11 @@
             "full-body presentation and muscular proportions"
           ],
           "frameAnnotations": [],
-          "reviewStatus": "retrieved-link-not-visually-reviewed"
+          "reviewStatus": "retrieved-link-not-visually-reviewed",
+          "indexedAt": "2026-12-27",
+          "retrievedAt": null,
+          "visualReviewAt": null,
+          "rightsStatus": "source-link-only; local retention not authorized by this registry"
         }
       ],
       "reviewStatus": "assets-indexed-not-visually-reviewed",
@@ -731,6 +775,7 @@
       "Jay Cutler — publisher-hosted photo galleries",
       "Eric Janicki — NPC News Online contest gallery",
       "Marco Sarcone — creator-published posing check on Instagram"
-    ]
+    ],
+    "assetHandlingRule": "An indexed URL is not a retrieved asset. retrievedAt and visualReviewAt remain null until a permitted local working copy or direct review session is actually completed; rightsStatus controls whether local retention is allowed."
   }
 }

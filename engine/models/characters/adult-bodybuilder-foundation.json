@@ -34,7 +34,7 @@
           1.8
         ],
         "priority": "signature",
-        "notes": "Rounded, forward-projecting pectoral mass with a clear central separation; preserve natural transition into deltoids and torso."
+        "notes": "Signature chest region. Build anatomically differentiated left and right pectoralis major forms: broad clavicular head; dominant thick sternocostal mass; heavy rounded lower/costal fullness; dense lateral sweep converging toward the humeral insertion and blending with the anterior deltoid; narrow natural sternal separation. Strong forward projection and three-dimensional depth, not a flat slab or detached spherical lobes. Continuous skin surface and natural infrapectoral contour."
       },
       "shoulders": {
         "baseline": 1,
@@ -76,6 +76,37 @@
           1.7
         ],
         "priority": "high"
+      },
+      "pectorals": {
+        "baseline": 1,
+        "variation": [
+          1,
+          2
+        ],
+        "priority": "signature-anatomical-feature",
+        "anatomy": [
+          "clavicular head",
+          "sternocostal head",
+          "lower/costal fullness",
+          "lateral sweep and humeral insertion",
+          "natural sternal separation"
+        ],
+        "shape": [
+          "deep forward projection",
+          "broad upper chest",
+          "thick rounded lower pecs",
+          "dense lateral tie-in to anterior deltoid and upper arm"
+        ],
+        "deformation": "Pectoral forms move as a continuous chest surface with the shoulder girdle; preserve natural attachments and avoid detached muscle balloons.",
+        "review_views": [
+          "front relaxed",
+          "front flexed",
+          "three-quarter relaxed",
+          "side profile",
+          "arms-forward",
+          "arms-raised"
+        ],
+        "measurement_policy": "No invented measurements; tune from reviewed references and the existing prototype."
       }
     },
     "deformation_policy": {

@@ -206,3 +206,16 @@ The creator-published [Mike O'Hearn and Rich Piana arm-day video](https://www.yo
 ### How this enters production
 
 Each registry record now carries an `appealProfile` with a visual signature, a presence lens and a transfer note. The shared JavaScript and Python access layers expose that profile. The prompt adapter now explicitly asks the image model to coordinate face, physique, posture, movement, styling and presence without collapsing them into muscle size or averaging references. These fields remain provenance-labelled curatorial lenses until reviewed media supplies concrete observations.
+
+
+## Masculine appeal is the centerpiece
+
+The canonical design model is now `characters/MASCULINE_APPEAL_MODEL.json`. This is the primary creative objective across character design, image generation, sculpting, rigging, animation and evaluation—not a secondary style layer added after anatomy.
+
+The aim is to build a compelling whole man: handsome or rugged in a way that is specific to him, physically substantial without losing proportion, expressive without theatrical posing, confident without defaulting to aggression, and recognizable in ordinary scenes. Face, physique, bearing, movement, grooming and styling, presence, and overall aesthetic harmony are designed together. Muscle is important, but it serves the whole impression.
+
+Production order is intentional: establish identity and intended appeal; establish the whole-body silhouette; coordinate face, expression, posture and bearing; test movement and weight; then refine styling and surface detail. Evaluate relaxed standing, portrait, seated and moving views as well as bodybuilding poses. If a man only looks compelling while flexing under flattering light, the design is not finished.
+
+Every reference contributes selected qualities rather than a copied identity. Mike O'Hearn's polished leading-man appeal, Chris Bumstead's poise, Mike Thurston's aesthetic ease, Rich Piana's rugged expressiveness, and the distinct mass and competitive physicality of the other references should remain distinguishable. Do not average them into one generic ideal. Keep observation separate from interpretation and design decisions.
+
+The image worker now applies this centerpiece even when no named character profile is selected. Character-profile builds receive the same model alongside their selected references. Blender scenes and objects carry the model path, priority and full model context as inspectable metadata; this does not silently deform the existing prototype. The foundation model and production manifest identify the same canonical source.

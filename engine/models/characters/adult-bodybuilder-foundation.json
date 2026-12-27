@@ -173,5 +173,12 @@
     "target_policy": "The existing body prototype remains authoritative; source references contribute only selected, reviewed traits.",
     "media_conditioned": false,
     "review_required": true
+  },
+  "masculine_appeal": {
+    "model": "characters/MASCULINE_APPEAL_MODEL.json",
+    "priority": "centerpiece",
+    "design_rule": "Design the complete compelling man first. Face, physique, bearing, movement, presentation and presence are co-primary design dimensions; muscularity supports total appeal rather than replacing it.",
+    "geometry_rule": "The existing unified-mesh prototype remains the geometry foundation. The appeal model guides design and evaluation; it does not silently alter mesh dimensions.",
+    "evaluation_rule": "Evaluate neutral full-body, portrait, relaxed standing, seated and movement views. Do not score appeal from a single flexed pose."
   }
 }

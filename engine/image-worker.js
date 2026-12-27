@@ -60,6 +60,8 @@
     referenceSources: [],
     referenceLibrary: null,
     referenceLibraryApi: null,
+    masculineAppealModel: null,
+    buildMasculineAppealDirective: null,
     selectedReferenceIds: [],
     selectedProfileId: '',
     sceneLocations: '',
@@ -78,8 +80,10 @@
     state.profiles = Array.isArray(data.profiles) ? data.profiles : [];
     state.referenceLibraryApi = referenceLibrary;
     state.referenceLibrary = await referenceLibrary.loadPhysiqueReferenceLibrary();
+    state.masculineAppealModel = await referenceLibrary.loadMasculineAppealModel();
     state.referenceSources = state.referenceLibrary.references;
     state.buildPhysiquePrompt = adapter.buildPhysiquePrompt;
+    state.buildMasculineAppealDirective = adapter.buildMasculineAppealDirective;
   }
 
   function readJobs() {
@@ -302,9 +306,9 @@
     let prompt = detail?.prompt || host.querySelector('#imagePrompt')?.value || promptFor(title, CONFIG.defaultEncounter.tags);
     let negativePrompt = DEFAULT_NEGATIVE_PROMPT;
     let physiqueMetadata = null;
-    if (state.selectedProfileId) {
-      try {
-        await loadPhysiqueProfiles();
+    try {
+      await loadPhysiqueProfiles();
+      if (state.selectedProfileId) {
         const profile = state.profiles.find(item => item.characterId === state.selectedProfileId);
         if (!profile) throw new Error('SELECTED_PHYSIQUE_PROFILE_NOT_FOUND');
         const assembled = state.buildPhysiquePrompt({
@@ -312,16 +316,20 @@
           profile,
           scene: prompt,
           growthState: detail?.growthState,
-          referenceSources: state.referenceSources.filter(source => state.selectedReferenceIds.includes(source.id))
+          referenceSources: state.referenceSources.filter(source => state.selectedReferenceIds.includes(source.id)),
+          appealModel: state.masculineAppealModel
         });
         prompt = assembled.prompt;
         negativePrompt = assembled.negativePrompt;
         physiqueMetadata = assembled.metadata;
-      } catch (error) {
+      } else {
+        prompt = state.buildMasculineAppealDirective(state.masculineAppealModel) + '\\n\\n' + prompt;
+        physiqueMetadata = {masculineAppealModel: state.masculineAppealModel.schema, appealPriority: 'centerpiece'};
+      }
+    } catch (error) {
         state.last = {title:'PHYSIQUE PROFILE', html:'<span>' + esc(error.message || error) + '</span>'};
         render();
-        return;
-      }
+      return;
     }
     const sourceDataUrl = detail?.sourceDataUrl || state.sourceDataUrl;
     const sourceDimensions = sourceDataUrl ? await imageDimensions(sourceDataUrl) : null;

@@ -1887,3 +1887,11 @@ NICK: The world crosses the route from CEDAR HOUSE into THE COMMON TABLE. The ea
 SETH: A generous oak dining hall with seasonal food, fresh bread, a courtyard, and room for newcomers to settle in at their own pace. Relation carried forward: A TABLE IS SET.
 
 Source retained: worlds/common-table/README.md. Pressure 0.88; memory 1.00.
+
+## THE COMMON TABLE / pulse 563 / ATMOSPHERE
+
+SETH: Fresh bread is cooling at the end of the oak table. Soup, roasted vegetables, fruit, and water are set out beneath the high windows, with the courtyard doors open to the evening air.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Source retained: worlds/common-table/README.md. Pressure 0.90; memory 1.00.

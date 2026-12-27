@@ -609,6 +609,22 @@ He closed the book. The eastern room was untidy. The board had a blank space. An
 
 For once, Joseph let the distance remain a distance. It did not need to be repaired.
 
+
+
+&emsp;&emsp;The next morning, Andrew woke to rain ticking against the sill. He had slept later than he usually did, and the unfamiliar luxury of it made him suspicious until he remembered that nobody was waiting for him downstairs. He dressed, went out without checking the weather twice, and found the market setting up beneath striped awnings. The first stalls smelled of wet canvas, coffee, bruised apples, and warm pastry. He bought a paper cup and walked the length of the square before deciding what he wanted for breakfast.
+
+&emsp;&emsp;At a bookstall, he stopped over a battered local map. The seller pointed out a footpath along the river that had been closed the previous season and reopened after repairs. Andrew asked whether the path was muddy. The seller laughed and said it was a river path in December; Andrew could decide what that meant. He bought the map anyway. He liked the answer because it did not pretend to make the choice for him.
+
+&emsp;&emsp;He took the path after breakfast. A section near the lower steps was slick with leaves, and a temporary barrier narrowed the way around a drainage crew. Andrew waited while a worker carried a length of pipe across, then asked whether the detour continued to the bridge. The worker explained the route and pointed to a sign Andrew had not noticed. Andrew thanked him and followed it. He did not offer to help move the pipe. The crew had its own plan, and he was a passer-by. For once, being useful meant taking the information and not adding himself to the work.
+
+&emsp;&emsp;At the bridge he sat beneath the shelter and unfolded the map. The town was larger than the part he had seen on the first day. He marked the riverside path, then noticed that he had begun to plan the afternoon as if he were preparing a work schedule. The habit was familiar: route, duration, contingencies, return. He folded the map and let the next street be chosen by the weather. When the rain eased, he walked toward the older quarter because its roofs caught the light.
+
+&emsp;&emsp;He did think of the Cave. He wondered whether Tyler had moved the table again and whether Kirk had fitted the second wedge. The thoughts came and went without becoming instructions. At a café he ordered soup and bread, sat by the window, and read three pages of a book before realising he had not looked at his phone. There were no messages. He felt a small, unexpected pleasure—not because nobody needed him, but because the day had not been divided into intervals of readiness.
+
+&emsp;&emsp;That evening he considered extending his stay by one night. The decision was modest, but he noticed how quickly he began composing an explanation that would make it acceptable to everyone else. He stopped and sent Joseph a short message: he was well, he would stay one extra night, and he would be back the following afternoon. He did not ask whether that was all right. He did not conceal the change either. Joseph replied that the room was fine and that he hoped Andrew was enjoying himself. Nothing else was attached.
+
+&emsp;&emsp;Andrew read the message twice, then put the phone away. He had not escaped responsibility; he had handled the one responsibility that belonged to him. The distinction left the evening clear. He ordered another pot of tea, watched the lamps come on along the street, and let the town remain unfamiliar for a little longer.
+
 &emsp;&emsp;Kirk noticed the room's change only after Andrew had gone. The space beside the board was still empty, and nobody had rushed to fill it with a name. Tyler had taken responsibility for the corridor because he wanted the passage clear, not because the work had been assigned. Joseph had left the evening check open. An unfilled space could mean neglect, Kirk thought, but it could also mean refusing to pretend every need already had an owner. He left it open another day.
 
 ## Chapter IV — The Man Who Became Beast

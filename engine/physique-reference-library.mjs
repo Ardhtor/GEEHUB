@@ -52,6 +52,7 @@ export function buildPhysiqueReferenceContext(registry, ids = []) {
     id: reference.id,
     name: reference.name,
     modellingFocus: reference.modellingFocus || [],
+    appealProfile: reference.appealProfile || null,
     focusProvenance: reference.focusProvenance || '',
     sourceLinks: (reference.sourceLinks || []).map(link => ({
       kind: link.kind || '',

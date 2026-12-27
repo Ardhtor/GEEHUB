@@ -4357,3 +4357,11 @@ NICK: A detail returns in THE COMPLEX: A passage has appeared beyond the turning
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was projects.json.
 
 Rule: comparison can become differentiation
+
+### Pulse 557 — ROUTE_OPEN / THE COMPLEX / 2026-12-27T17:24:28.495778+00:00
+
+SETH: A line becomes visible between THE COMPLEX and CEDAR HOUSE. The archive names the relation "THE HOUSE KEEPS A LIGHT ON".
+
+NICK: The cedar porch offers a warm place to return to after the noise of the district. The current place remains visible; the route is open, but nobody has crossed it yet.
+
+Rule: arrival activates aftermath

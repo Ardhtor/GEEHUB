@@ -36,25 +36,31 @@ export function buildPhysiquePrompt({ character, profile, scene, growthState, re
     ? scene.trim()
     : clean(scene?.description || scene?.brief);
 
-  const sourceText = (Array.isArray(referenceSources) ? referenceSources : [])
-    .filter(source => source && source.id && source.name)
-    .map(source => {
-      const links = Array.isArray(source.sourceLinks)
-        ? source.sourceLinks.map(link => link && link.url ? `${link.label || link.kind || "Source"}: ${link.url}` : "").filter(Boolean).join("; ")
-        : "";
-      const assets = Array.isArray(source.assetRecords)
-        ? source.assetRecords.map(asset => asset && asset.url
-          ? `${asset.title || asset.assetId || "Media"}: ${asset.url} [${asset.reviewStatus || "unreviewed"}]`
-          : "").filter(Boolean).join("; ")
-        : "";
-      return [
-        `Reference ${source.name} (${source.id}) — use as a selective comparison, not an identity replacement.`,
-        section("Selected modelling focus (verify against media)", source.modellingFocus),
-        section("Source access", links),
-        section("Indexed media pointers (not image-conditioned by this prompt adapter)", assets),
-        section("Evidence status", source.reviewStatus || source.status || "unreviewed")
-      ].filter(Boolean).join("\n");
-    }).join("\n\n");
+  const selectedSources = Array.isArray(referenceSources) ? referenceSources.filter(source => source && source.id && source.name) : [];
+  const sourceText = selectedSources.map(source => [
+    `Reference ${source.name} (${source.id}) — selected comparison only; never replace the target character's identity.`,
+    section("Selected modelling focus (requires visual verification)", source.modellingFocus),
+    section("Evidence status", source.reviewStatus || source.status || "unreviewed"),
+    "Reference media has not been loaded into this image model by the prompt adapter."
+  ].filter(Boolean).join("\n")).join("\n\n");
+
+  const referenceMetadata = selectedSources.map(source => ({
+    id: source.id,
+    name: source.name,
+    reviewStatus: source.reviewStatus || source.status || "unreviewed",
+    sourceLinks: (Array.isArray(source.sourceLinks) ? source.sourceLinks : [])
+      .filter(link => link && link.url)
+      .map(link => ({kind: link.kind || "", label: link.label || "", url: link.url})),
+    assetRecords: (Array.isArray(source.assetRecords) ? source.assetRecords : [])
+      .filter(asset => asset && asset.url)
+      .map(asset => ({
+        assetId: asset.assetId || "",
+        mediaType: asset.mediaType || "",
+        title: asset.title || "",
+        url: asset.url,
+        reviewStatus: asset.reviewStatus || "unreviewed"
+      }))
+  }));
 
   const growthText = growthState
     ? [
@@ -94,8 +100,9 @@ export function buildPhysiquePrompt({ character, profile, scene, growthState, re
       profileStatus: profile.status,
       characterRecord: profile.record,
       sourceBasis: profile.sourceBasis,
-      referenceSourceIds: (Array.isArray(referenceSources) ? referenceSources : []).map(source => source?.id).filter(Boolean),
-      referenceAssetIds: (Array.isArray(referenceSources) ? referenceSources : []).flatMap(source => Array.isArray(source?.assetRecords) ? source.assetRecords.map(asset => asset?.assetId).filter(Boolean) : []),
+      referenceSourceIds: selectedSources.map(source => source.id),
+      referenceAssetIds: referenceMetadata.flatMap(source => source.assetRecords.map(asset => asset.assetId).filter(Boolean)),
+      referenceSources: referenceMetadata,
       transferPolicy: profile.transferPolicy,
       reviewRequired: true
     }

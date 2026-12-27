@@ -156,7 +156,14 @@
         }
       ],
       "reviewStatus": "assets-indexed-not-visually-reviewed",
-      "discoveryCheckedAt": "2026-12-27"
+      "discoveryCheckedAt": "2026-12-27",
+      "appealProfile": {
+        "visualSignature": "substantial heavyweight density; thick, three-dimensional torso and back",
+        "presenceLens": "weight, solidity and physical scale",
+        "sourceUse": "Let mass read as integrated and load-bearing, not as disconnected inflated muscles.",
+        "classification": "curatorial-design-lens-not-verified-observation",
+        "visualReviewRequired": true
+      }
     },
     {
       "id": "iain-valliere",
@@ -225,7 +232,14 @@
         }
       ],
       "reviewStatus": "assets-indexed-not-visually-reviewed",
-      "discoveryCheckedAt": "2026-12-27"
+      "discoveryCheckedAt": "2026-12-27",
+      "appealProfile": {
+        "visualSignature": "dense professional-bodybuilding development through chest, arms, back and shoulders",
+        "presenceLens": "grounded intensity and competitive physicality",
+        "sourceUse": "Preserve the impression of a fully developed, heavy athlete.",
+        "classification": "curatorial-design-lens-not-verified-observation",
+        "visualReviewRequired": true
+      }
     },
     {
       "id": "derek-lunsford",
@@ -293,7 +307,14 @@
         }
       ],
       "reviewStatus": "assets-indexed-not-visually-reviewed",
-      "discoveryCheckedAt": "2026-12-27"
+      "discoveryCheckedAt": "2026-12-27",
+      "appealProfile": {
+        "visualSignature": "compact fullness, pronounced chest and shoulder development, back and leg density",
+        "presenceLens": "concentrated power and controlled stage presentation",
+        "sourceUse": "Use selected proportions and muscle relationships without turning him into the default template.",
+        "classification": "curatorial-design-lens-not-verified-observation",
+        "visualReviewRequired": true
+      }
     },
     {
       "id": "mike-thurston",
@@ -360,7 +381,14 @@
         }
       ],
       "reviewStatus": "assets-indexed-not-visually-reviewed",
-      "discoveryCheckedAt": "2026-12-27"
+      "discoveryCheckedAt": "2026-12-27",
+      "appealProfile": {
+        "visualSignature": "balanced muscular proportions and aesthetic presentation",
+        "presenceLens": "beauty, ease, grooming and natural movement",
+        "sourceUse": "Allow attractiveness and bodily elegance to lead; muscularity supports the whole impression.",
+        "classification": "curatorial-design-lens-not-verified-observation",
+        "visualReviewRequired": true
+      }
     },
     {
       "id": "marco-sarcone",
@@ -429,7 +457,14 @@
         }
       ],
       "reviewStatus": "assets-indexed-not-visually-reviewed",
-      "discoveryCheckedAt": "2026-12-27"
+      "discoveryCheckedAt": "2026-12-27",
+      "appealProfile": {
+        "visualSignature": "compact 212-division mass distribution and developed upper body",
+        "presenceLens": "precision, presentation and controlled posing",
+        "sourceUse": "Keep the physique compact and coherent rather than scaling every region equally.",
+        "classification": "curatorial-design-lens-not-verified-observation",
+        "visualReviewRequired": true
+      }
     },
     {
       "id": "jay-cutler",
@@ -519,7 +554,14 @@
         }
       ],
       "reviewStatus": "assets-indexed-not-visually-reviewed",
-      "discoveryCheckedAt": "2026-12-27"
+      "discoveryCheckedAt": "2026-12-27",
+      "appealProfile": {
+        "visualSignature": "classic open-bodybuilding width, torso density, arms and quadriceps",
+        "presenceLens": "monumental scale and practiced stage command",
+        "sourceUse": "Separate competitive-era conditioning from off-season size; era selection matters.",
+        "classification": "curatorial-design-lens-not-verified-observation",
+        "visualReviewRequired": true
+      }
     },
     {
       "id": "eric-janicki",
@@ -580,7 +622,14 @@
         }
       ],
       "reviewStatus": "assets-indexed-not-visually-reviewed",
-      "discoveryCheckedAt": "2026-12-27"
+      "discoveryCheckedAt": "2026-12-27",
+      "appealProfile": {
+        "visualSignature": "large upper-body development, arm and shoulder scale, back width",
+        "presenceLens": "energetic training physicality and contemporary mass",
+        "sourceUse": "Observe the body in motion as well as in posed stills.",
+        "classification": "curatorial-design-lens-not-verified-observation",
+        "visualReviewRequired": true
+      }
     },
     {
       "id": "martin-fitzwater",
@@ -656,7 +705,14 @@
         }
       ],
       "reviewStatus": "assets-indexed-not-visually-reviewed",
-      "discoveryCheckedAt": "2026-12-27"
+      "discoveryCheckedAt": "2026-12-27",
+      "appealProfile": {
+        "visualSignature": "dense open-bodybuilding torso, back and leg development",
+        "presenceLens": "powerful competitive presence",
+        "sourceUse": "Conditioning state changes the silhouette; never blend unlike dates.",
+        "classification": "curatorial-design-lens-not-verified-observation",
+        "visualReviewRequired": true
+      }
     },
     {
       "id": "chris-bumstead",
@@ -735,7 +791,14 @@
         }
       ],
       "reviewStatus": "assets-indexed-not-visually-reviewed",
-      "discoveryCheckedAt": "2026-12-27"
+      "discoveryCheckedAt": "2026-12-27",
+      "appealProfile": {
+        "visualSignature": "Classic Physique lines, shoulder-to-waist contrast, chest, arms and balanced legs",
+        "presenceLens": "beauty, poise, elegance and deliberate presentation",
+        "sourceUse": "Preserve the distinction between Classic Physique aesthetics and Open mass.",
+        "classification": "curatorial-design-lens-not-verified-observation",
+        "visualReviewRequired": true
+      }
     },
     {
       "id": "mike-ohearn",
@@ -826,10 +889,38 @@
           "retrievedAt": null,
           "visualReviewAt": null,
           "rightsStatus": "source-link-only; local retention not authorized by this registry"
+        },
+        {
+          "assetId": "mike-ohearn-rich-piana-joint-arm-day-2015",
+          "mediaType": "video",
+          "title": "Training with Mike O'Hearn and Rich Piana — Arm Day",
+          "url": "https://www.youtube.com/watch?v=IDgpxuUtV_g",
+          "publisher": "Rich Piana",
+          "publishedAt": "2015-01-12",
+          "access": "creator-published public YouTube video",
+          "usefulViews": [
+            "direct side-by-side comparison of two distinct physiques",
+            "shared training environment and movement",
+            "contrasting presentation and physical manner in the same footage"
+          ],
+          "frameAnnotations": [],
+          "rightsNote": "Use the original creator-published video; no local copy without permission.",
+          "reviewStatus": "indexed-not-visually-reviewed",
+          "indexedAt": "2026-12-27",
+          "retrievedAt": null,
+          "visualReviewAt": null,
+          "rightsStatus": "source-link-only; local retention not authorized by this registry"
         }
       ],
       "reviewStatus": "assets-indexed-not-visually-reviewed",
-      "discoveryCheckedAt": "2026-12-27"
+      "discoveryCheckedAt": "2026-12-27",
+      "appealProfile": {
+        "visualSignature": "heroic fitness-model proportions, broad shoulder line and mature muscular fullness",
+        "presenceLens": "handsome leading-man appeal, polish, composure and confident ease",
+        "sourceUse": "Treat face, hair, posture, physique and public-facing charisma as one coherent visual impression, while keeping them separately editable.",
+        "classification": "curatorial-design-lens-not-verified-observation",
+        "visualReviewRequired": true
+      }
     },
     {
       "id": "rich-piana",
@@ -927,10 +1018,38 @@
           "retrievedAt": null,
           "visualReviewAt": null,
           "rightsStatus": "source-link-only; local retention not authorized by this registry"
+        },
+        {
+          "assetId": "mike-ohearn-rich-piana-joint-arm-day-2015",
+          "mediaType": "video",
+          "title": "Training with Mike O'Hearn and Rich Piana — Arm Day",
+          "url": "https://www.youtube.com/watch?v=IDgpxuUtV_g",
+          "publisher": "Rich Piana",
+          "publishedAt": "2015-01-12",
+          "access": "creator-published public YouTube video",
+          "usefulViews": [
+            "direct side-by-side comparison of two distinct physiques",
+            "shared training environment and movement",
+            "contrasting presentation and physical manner in the same footage"
+          ],
+          "frameAnnotations": [],
+          "rightsNote": "Use the original creator-published video; no local copy without permission.",
+          "reviewStatus": "indexed-not-visually-reviewed",
+          "indexedAt": "2026-12-27",
+          "retrievedAt": null,
+          "visualReviewAt": null,
+          "rightsStatus": "source-link-only; local retention not authorized by this registry"
         }
       ],
       "reviewStatus": "assets-indexed-not-visually-reviewed",
-      "discoveryCheckedAt": "2026-12-27"
+      "discoveryCheckedAt": "2026-12-27",
+      "appealProfile": {
+        "visualSignature": "very large muscular volume, thick torso and prominent arms and shoulders",
+        "presenceLens": "rugged attractiveness, expressive face, tattoos, candid charisma and unmistakable silhouette",
+        "sourceUse": "The appeal is not mass alone: preserve expressive character, styling and physical manner as independent traits.",
+        "classification": "curatorial-design-lens-not-verified-observation",
+        "visualReviewRequired": true
+      }
     }
   ],
   "futureReferenceQueue": [
@@ -974,5 +1093,57 @@
       "Rich Piana — official 5% Nutrition video and legacy archives"
     ],
     "assetHandlingRule": "An indexed URL is not a retrieved asset. retrievedAt and visualReviewAt remain null until a permitted local working copy or direct review session is actually completed; rightsStatus controls whether local retention is allowed."
+  },
+  "appealFramework": {
+    "version": "1.0",
+    "purpose": "Represent the total visual and embodied appeal of a reference person, not only anatomical proportions.",
+    "dimensions": [
+      {
+        "id": "face",
+        "label": "Face and expression",
+        "description": "Facial structure, expression range, gaze, smile, age presentation and recognizability."
+      },
+      {
+        "id": "physique",
+        "label": "Physique and silhouette",
+        "description": "Frame, proportions, muscle distribution, density, shape, conditioning and overall outline."
+      },
+      {
+        "id": "bearing",
+        "label": "Bearing and posture",
+        "description": "How he stands, occupies space, carries size, relaxes and holds himself."
+      },
+      {
+        "id": "movement",
+        "label": "Movement and gesture",
+        "description": "Walk, turn, pose transitions, training gestures, rhythm and ease."
+      },
+      {
+        "id": "presentation",
+        "label": "Grooming and styling",
+        "description": "Hair, facial hair, skin presentation, clothing, tattoos and other visible styling choices."
+      },
+      {
+        "id": "presence",
+        "label": "Presence and charisma",
+        "description": "The impression conveyed by expression, timing, composure, intensity, warmth, playfulness or reserve, grounded in public visual material."
+      },
+      {
+        "id": "appeal",
+        "label": "Aesthetic appeal",
+        "description": "The combined impression of beauty, handsomeness, ruggedness, elegance, scale and bodily harmony."
+      }
+    ],
+    "rules": [
+      "Do not reduce attractiveness to body-fat percentage, muscle size or a single face descriptor.",
+      "Do not average different men into a generic composite; preserve each reference's distinct visual signature.",
+      "Keep face, physique, bearing, movement, styling and presence as separate controls that can be combined intentionally.",
+      "Treat source-specific appeal profiles as curatorial design lenses until verified against reviewed media.",
+      "A reference can inform the target's appeal without transferring the real person's identity.",
+      "Keep the target character's established identity and the existing body prototype authoritative.",
+      "Use at least two views for anatomical decisions and moving footage for manner, posture and gesture; do not infer movement from a still.",
+      "Never infer private personality or inner life from appearance. Describe only visible presentation and attributed public statements.",
+      "When references conflict, choose a coherent target design rather than averaging their anatomy."
+    ]
   }
 }

@@ -111,3 +111,16 @@ def build_physique_reference_context(
             "reviewStatus": reference.get("reviewStatus", reference.get("status", "unreviewed")),
         })
     return context
+
+
+DEFAULT_APPEAL_MODEL_PATH = REPOSITORY_ROOT / "characters" / "MASCULINE_APPEAL_MODEL.json"
+
+
+def load_masculine_appeal_model(path: Path | str | None = None) -> dict[str, Any]:
+    """Load the central design objective shared by image and sculpting engines."""
+    model_path = Path(path) if path is not None else DEFAULT_APPEAL_MODEL_PATH
+    with model_path.open("r", encoding="utf-8") as handle:
+        model = json.load(handle)
+    if model.get("priority") != "centerpiece" or not isinstance(model.get("dimensions"), list):
+        raise ValueError("MASCULINE_APPEAL_MODEL_INVALID")
+    return model

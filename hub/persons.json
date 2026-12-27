@@ -1,0 +1,13 @@
+[
+  {
+    "id": "character-kyle",
+    "name": "Kyle",
+    "subject_id": "SUBJECT-002",
+    "status": "provisional",
+    "classification": "Titan-class",
+    "growth_phase": 2,
+    "record": "../characters/records/KYLE.md",
+    "portrait": null,
+    "summary": "Independent character identity and visual-continuity record. Separate from Subject 001."
+  }
+]

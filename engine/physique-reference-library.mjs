@@ -74,3 +74,14 @@ export function buildPhysiqueReferenceContext(registry, ids = []) {
 }
 
 export const PHYSIQUE_REFERENCE_REGISTRY_URL = REGISTRY_URL.href;
+
+export async function loadMasculineAppealModel({fetchImpl = globalThis.fetch, url = new URL('../characters/MASCULINE_APPEAL_MODEL.json', import.meta.url)} = {}) {
+  if (typeof fetchImpl !== 'function') throw new TypeError('A fetch implementation is required');
+  const response = await fetchImpl(url, {cache: 'no-store'});
+  if (!response.ok) throw new Error('MASCULINE_APPEAL_MODEL_HTTP_' + response.status);
+  const model = await response.json();
+  if (!model || model.priority !== 'centerpiece' || !Array.isArray(model.dimensions)) {
+    throw new TypeError('MASCULINE_APPEAL_MODEL_INVALID');
+  }
+  return model;
+}

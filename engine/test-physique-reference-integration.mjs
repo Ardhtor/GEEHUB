@@ -20,7 +20,8 @@ const riggedCharacterPath = path.join(root, 'engine/video/rigged_character.py');
 const registry = JSON.parse(fs.readFileSync(registryPath, 'utf8'));
 const profiles = JSON.parse(fs.readFileSync(profilesPath, 'utf8'));
 const adapterSource = fs.readFileSync(adapterPath, 'utf8')
-  .replace(/^export function buildPhysiquePrompt/m, 'function buildPhysiquePrompt');
+  .replace(/^export function buildPhysiquePrompt/m, 'function buildPhysiquePrompt')
+  .replace(/^export function buildMasculineAppealDirective/m, 'function buildMasculineAppealDirective');
 const sandbox = {};
 vm.runInNewContext(adapterSource + '\nglobalThis.__buildPhysiquePrompt = buildPhysiquePrompt; globalThis.__buildMasculineAppealDirective = buildMasculineAppealDirective;', sandbox);
 const buildPhysiquePrompt = sandbox.__buildPhysiquePrompt;

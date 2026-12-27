@@ -397,5 +397,13 @@
     "animation",
     "evaluation"
   ],
-  "masculine_appeal_rule": "The complete man's appeal is the primary objective. Face, physique, bearing, movement, grooming/styling, presence and overall harmony are co-designed; muscularity is one component. Preserve target identity and existing prototype geometry."
+  "masculine_appeal_rule": "The complete man's appeal is the primary objective. Face, physique, bearing, movement, grooming/styling, presence and overall harmony are co-designed; muscularity is one component. Preserve target identity and existing prototype geometry.",
+  "signature_pectoral_anatomy": {
+    "model": "characters/MASCULINE_APPEAL_MODEL.json#/dimensions/physique/pectorals",
+    "foundation": "engine/models/characters/adult-bodybuilder-foundation.json#/body_model/regions/pectorals",
+    "blender_builder": "engine/video/rigged_character.py",
+    "geometry": "connected-clavicular-sternocostal-lower-costal-lateral-insertion-forms",
+    "growth_region": "pectorals",
+    "status": "implemented-as-procedural-blockout-awaiting-visual-review"
+  }
 }

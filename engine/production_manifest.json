@@ -322,5 +322,24 @@
       ],
       "completion": "A provider response proves execution only. Durable completion requires file staging, integrity validation, artifact-ledger registration and canonical inscription. Report the actual verification level."
     }
+  },
+  "shared_reference_sources": {
+    "enabled": true,
+    "registry": "characters/PHYSIQUE_REFERENCE_SOURCES.json",
+    "atlas": "characters/PHYSIQUE_REFERENCE_ATLAS.md",
+    "character_profiles": "characters/PHYSIQUE_IMAGE_PROFILES.json",
+    "prompt_adapter": "engine/physique-prompt-adapter.js",
+    "consumers": [
+      "research",
+      "image-generation",
+      "sculpting",
+      "rigging",
+      "animation",
+      "evaluation"
+    ],
+    "access": "Resolve references by stable source ID; use permitted public creator/federation material; preserve exact source and asset provenance.",
+    "evidence_rule": "Keep source observations, interpretations, modelling decisions and unresolved details distinct. Never fabricate measurements.",
+    "prototype_rule": "The existing body prototype remains the shared target. References contribute selected proportions and presentation traits; do not replace or average the target.",
+    "completion_rule": "Registry presence is source discovery only. Mark an individual reference visually reviewed only after exact assets have been retrieved, annotated across relevant views and checked against the source."
   }
 }

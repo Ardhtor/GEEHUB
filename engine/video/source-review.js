@@ -2,9 +2,33 @@
 "use strict";
 const $=id=>document.getElementById(id);
 const video=$("sourceVideo");
-let sourceFile=null,sourceUrl=null,report=null,frames=[];
+let sourceFile=null,sourceUrl=null,report=null,frames=[],referenceRegistry=null;
 const checkpoints=[0.02,0.2,0.38,0.56,0.74,0.94];
 const fmt=n=>{const m=Math.floor(n/60),s=n%60;return String(m).padStart(2,"0")+":"+s.toFixed(2).padStart(5,"0");};
+function selectedReference(){return referenceRegistry?.references?.find(item=>item.id===$("referenceId").value)||null;}
+function selectedAsset(){const reference=selectedReference();return reference?.assetRecords?.find(item=>item.assetId===$("assetId").value)||null;}
+function populateAssets(){
+ const reference=selectedReference(),select=$("assetId");select.replaceChildren();
+ const empty=document.createElement("option");empty.value="";empty.textContent=reference?(reference.assetRecords?.length?"SELECT INDEXED MEDIA":"NO INDEXED MEDIA — USE SOURCE URL"):"SELECT A REFERENCE FIRST";select.append(empty);
+ for(const asset of reference?.assetRecords||[]){const option=document.createElement("option");option.value=asset.assetId;option.textContent=(asset.title||asset.assetId)+" / "+(asset.reviewStatus||"unreviewed");select.append(option);}
+}
+async function loadReferenceRegistry(){
+ const response=await fetch(new URL("../../characters/PHYSIQUE_REFERENCE_SOURCES.json",location.href),{cache:"no-store"});
+ if(!response.ok)throw new Error("PHYSIQUE_REFERENCE_SOURCES_HTTP_"+response.status);
+ referenceRegistry=await response.json();
+ const select=$("referenceId");
+ for(const reference of referenceRegistry.references||[]){const option=document.createElement("option");option.value=reference.id;option.textContent=reference.name;select.append(option);}
+ populateAssets();
+}
+$("referenceId").addEventListener("change",populateAssets);
+$("assetId").addEventListener("change",()=>{
+ const asset=selectedAsset();
+ if(asset&&!( $("sourceUrl").value||"" ).trim())$("sourceUrl").value=asset.url||"";
+});
+loadReferenceRegistry().catch(error=>{
+ const note=document.createElement("small");note.textContent="REFERENCE REGISTRY UNAVAILABLE / "+(error.message||error);
+ $("metadata").append(note);
+});
 function meta(label,value){const el=document.createElement("div");el.className="meta";const s=document.createElement("small");s.textContent=label;const b=document.createElement("b");b.textContent=value;el.append(s,b);return el;}
 $("projectId").value=new URLSearchParams(location.search).get("project")||"teal-titan-golds-on-5th";
 $("sourceFile").addEventListener("change",()=>{
@@ -52,12 +76,29 @@ async function capture(){
 function buildReport(){
  if(!sourceFile)return null;
  return {
-  schema:"geehub.source-review.v1",
+  const reference=selectedReference(),asset=selectedAsset();
+ const confirmed=Boolean(asset&&$("sourceMatchConfirmed").checked);
+ return {
+  schema:"geehub.source-review.v2",
   project_id:$("projectId").value.trim()||null,
+  reference_association:{
+   status:confirmed?"user-confirmed":asset?"candidate-unconfirmed":reference?"reference-selected-source-unresolved":"unassigned",
+   reference_id:reference?.id||null,
+   reference_name:reference?.name||null,
+   asset_id:asset?.assetId||null,
+   asset_title:asset?.title||null,
+   indexed_source_url:asset?.url||null,
+   supplied_source_url:$("sourceUrl").value.trim()||null,
+   publisher:asset?.publisher||null,
+   asset_review_status:asset?.reviewStatus||null,
+   rights_status:asset?.rightsStatus||null,
+   local_file_match_confirmed:confirmed
+  },
   source:{filename:sourceFile.name,dropbox_path:$("dropboxPath").value.trim()||null,size_bytes:sourceFile.size,mime_type:sourceFile.type||null,last_modified:new Date(sourceFile.lastModified).toISOString(),duration_seconds:Number(video.duration.toFixed(3)),width:video.videoWidth,height:video.videoHeight,sha256:null,original_modified:false},
   review:{method:"browser-local-video-contact-sheet",frames_sampled:frames.length,frames:frames.map(({thumbnail_data_url,...rest})=>({...rest,thumbnail_data_url}))},
-  limitations:["The browser file picker does not reveal the absolute local path; enter the Dropbox path manually if needed.","No SHA-256 is calculated by this browser-only review pass.","This tool samples frames and does not identify people or infer identity.","The original file is not uploaded, moved, renamed or modified."],
-  next_step:"Select the matching source, record its Dropbox path, then stage a verified working copy for GEEHUB source analysis."
+  limitations:["The browser file picker does not reveal the absolute local path; enter the Dropbox path manually if needed.","No SHA-256 is calculated by this browser-only review pass.","Reference association is user-selected; this tool does not identify people or infer identity.","A source URL is metadata only; this tool does not download that URL.","The original file is not uploaded, moved, renamed or modified."],
+  next_step:"Review the contact sheet against the selected source, annotate the relevant pose and frame/time ranges, calculate a file hash in the staging workflow, and only then promote the asset to visually reviewed."
+ };
  };
 }
 $("captureFrames").addEventListener("click",capture);

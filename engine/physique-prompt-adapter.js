@@ -47,8 +47,8 @@ export function buildPhysiquePrompt({ character, profile, scene, growthState, re
         section("Selected modelling focus (verify against media)", source.modellingFocus),
         section("Source access", links),
         section("Evidence status", source.reviewStatus || source.status || "unreviewed")
-      ].filter(Boolean).join("\\n");
-    }).join("\\n\\n");
+      ].filter(Boolean).join("\n");
+    }).join("\n\n");
 
   const growthText = growthState
     ? [

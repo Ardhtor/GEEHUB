@@ -368,6 +368,12 @@
       "No SHA-256 in browser-only pass",
       "No automatic promotion to visually reviewed",
       "No source upload or modification"
-    ]
+    ],
+    "reference_count": 11,
+    "reference_additions": [
+      "mike-ohearn",
+      "rich-piana"
+    ],
+    "reference_usage_policy": "Separate physique mass, facial presentation, grooming/tattoos, posture and expressive bearing into independently selected traits; preserve target identity and prototype geometry."
   }
 }

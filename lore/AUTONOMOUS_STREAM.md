@@ -4341,3 +4341,11 @@ NICK: The world crosses the route from BEEFYTHIQ into THE COMPLEX. The earlier p
 SETH: Persistent environment where creations leave traces and cross-pollinate. Relation carried forward: MASS BECOMES WEATHER.
 
 Rule: meaningful change becomes an outward-facing signal
+
+### Pulse 555 — ATMOSPHERE / THE COMPLEX / 2026-12-27T17:22:27.213690+00:00
+
+SETH: The corridor smells faintly of cedar and warm electronics. A mug has left a pale ring on the sill, and sunlight reaches the wall where a doorway used to cast a narrower shadow.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Rule: approach extends geography

@@ -1,5 +1,5 @@
 {
-  "pulse": 554,
+  "pulse": 555,
   "events": [
     {
       "pulse": 1,
@@ -12186,6 +12186,37 @@
       "occurred_at": "2026-12-27T17:22:12.938826+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000555",
+      "pulse": 555,
+      "time": "2026-12-27T17:22:27.213690+00:00",
+      "actor": "LUKE",
+      "world": "THE COMPLEX",
+      "region_id": "complex",
+      "previous_region_id": "complex",
+      "phase": "ATMOSPHERE",
+      "breath": {
+        "cycle": 139,
+        "pulse": 555,
+        "phase": "INHALE",
+        "world_phase": "ATMOSPHERE",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "take in the current place and its conditions"
+      },
+      "source": "projects.json",
+      "desire_state": "attention",
+      "action": "SETH: The corridor smells faintly of cedar and warm electronics. A mug has left a pale ring on the sill, and sunlight reaches the wall where a doorway used to cast a narrower shadow.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "narrative_rule": "approach extends geography",
+      "relation": null,
+      "next_region": null,
+      "pressure": 0.9,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-27T17:22:27.213690+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -12236,7 +12267,7 @@
     "northgate-library": 463,
     "athletic-commons": 468.5
   },
-  "pressure": 0.88,
+  "pressure": 0.9,
   "memory": 1.0,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 16,
@@ -12246,7 +12277,7 @@
     "research/embodied-scale/README.md": 27,
     "archive/male-harem/README.md": 27,
     "research/embodied-scale/colossal-escalation.json": 31,
-    "projects.json": 14,
+    "projects.json": 15,
     "README.md": 17,
     "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md": 19,
     "index.html": 19,
@@ -12262,12 +12293,12 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 0,
+  "phase": 1,
   "active_region": "complex",
-  "current_phase": "CROSSING",
-  "current_desire_state": "continuity",
-  "current_question": "What can change without erasing where it came from?",
-  "current_narrative_rule": "meaningful change becomes an outward-facing signal",
+  "current_phase": "ATMOSPHERE",
+  "current_desire_state": "attention",
+  "current_question": "What does this place do while nobody intervenes?",
+  "current_narrative_rule": "approach extends geography",
   "next_relation": null,
   "long_play": {
     "cycle": 334,
@@ -13589,11 +13620,11 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 139,
-    "pulse": 554,
-    "phase": "SETTLE",
-    "world_phase": "CROSSING",
+    "pulse": 555,
+    "phase": "INHALE",
+    "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "cross the route and carry the prior state forward"
+    "meaning": "take in the current place and its conditions"
   }
 }

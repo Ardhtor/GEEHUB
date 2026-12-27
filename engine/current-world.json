@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 940,
-  "updated_at": "2026-12-27T17:22:13.117267+00:00",
+  "event_count": 942,
+  "updated_at": "2026-12-27T17:22:27.392717+00:00",
   "current_location": {
     "id": "male-harem",
     "name": "MALE HAREM",
@@ -19,9 +19,9 @@
   "focus": null,
   "actors": {
     "LUKE": {
-      "last_event_id": "world-pulse-000551",
+      "last_event_id": "world-pulse-000555",
       "type": "EVENT",
-      "at": "2026-12-27T16:35:17.285884+00:00"
+      "at": "2026-12-27T17:22:27.213690+00:00"
     },
     "TYLER": {
       "last_event_id": "world-pulse-000552",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00385",
+    "id": "northgate-campus-00386",
     "type": "EVENT",
-    "title": "OPEN GYM AND RECOVERY",
-    "body": "The Commons holds an open session for anyone who wants to train. Experienced students help newcomers set up safely, and the recovery wing stays busy with stretching and quiet conversation. The strongest presence in the room is not a contest; it is the ease of people who know one another.",
-    "at": "2026-12-27T17:22:13.117267+00:00",
+    "title": "THE FILM ARCHIVE CLUB",
+    "body": "The media room screens a short sequence from the university archive. The group pauses on a camera move, rewinds it, and talks about light, scale and continuity. One student makes a note to try the same movement in the campus workshop.",
+    "at": "2026-12-27T17:22:27.392717+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "world-pulse-000505",
-      "type": "EVENT",
-      "title": "world-pulse-000505",
-      "body": "SETH: The cedar porch holds the last warm light. A kettle sounds in the kitchen, a blanket rests over the deep armchair, and the front door remains open to the garden path.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
-      "at": "2026-12-19T23:05:59.425603+00:00",
-      "source": "tractus-world-engine"
-    },
-    {
-      "id": "northgate-campus-00336",
-      "type": "EVENT",
-      "title": "A ROOM FULL OF PROJECTS",
-      "body": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
-      "at": "2026-12-19T23:05:59.585821+00:00",
-      "source": "northgate-campus-engine"
-    },
     {
       "id": "world-pulse-000506",
       "type": "EVENT",
@@ -857,15 +841,31 @@
       "body": "The Commons holds an open session for anyone who wants to train. Experienced students help newcomers set up safely, and the recovery wing stays busy with stretching and quiet conversation. The strongest presence in the room is not a contest; it is the ease of people who know one another.",
       "at": "2026-12-27T17:22:13.117267+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000555",
+      "type": "EVENT",
+      "title": "world-pulse-000555",
+      "body": "SETH: The corridor smells faintly of cedar and warm electronics. A mug has left a pale ring on the sill, and sunlight reaches the wall where a doorway used to cast a narrower shadow.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-12-27T17:22:27.213690+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00386",
+      "type": "EVENT",
+      "title": "THE FILM ARCHIVE CLUB",
+      "body": "The media room screens a short sequence from the university archive. The group pauses on a camera move, rewinds it, and talks about light, scale and continuity. One student makes a note to try the same movement in the campus workshop.",
+      "at": "2026-12-27T17:22:27.392717+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
     "cycle": 139,
-    "pulse": 554,
-    "phase": "SETTLE",
-    "world_phase": "CROSSING",
+    "pulse": 555,
+    "phase": "INHALE",
+    "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "cross the route and carry the prior state forward"
+    "meaning": "take in the current place and its conditions"
   }
 }

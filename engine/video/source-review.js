@@ -9,6 +9,7 @@ function selectedReference(){return referenceRegistry?.references?.find(item=>it
 function selectedAsset(){const reference=selectedReference();return reference?.assetRecords?.find(item=>item.assetId===$("assetId").value)||null;}
 function populateAssets(){
  const reference=selectedReference(),select=$("assetId");select.replaceChildren();
+ $("sourceUrl").value="";$("sourceMatchConfirmed").checked=false;
  const empty=document.createElement("option");empty.value="";empty.textContent=reference?(reference.assetRecords?.length?"SELECT INDEXED MEDIA":"NO INDEXED MEDIA — USE SOURCE URL"):"SELECT A REFERENCE FIRST";select.append(empty);
  for(const asset of reference?.assetRecords||[]){const option=document.createElement("option");option.value=asset.assetId;option.textContent=(asset.title||asset.assetId)+" / "+(asset.reviewStatus||"unreviewed");select.append(option);}
 }
@@ -21,9 +22,10 @@ async function loadReferenceRegistry(){
  populateAssets();
 }
 $("referenceId").addEventListener("change",populateAssets);
+$("sourceUrl").addEventListener("input",()=>{$("sourceMatchConfirmed").checked=false;});
 $("assetId").addEventListener("change",()=>{
  const asset=selectedAsset();
- if(asset&&!( $("sourceUrl").value||"" ).trim())$("sourceUrl").value=asset.url||"";
+ $("sourceUrl").value=asset?.url||"";$("sourceMatchConfirmed").checked=false;
 });
 loadReferenceRegistry().catch(error=>{
  const note=document.createElement("small");note.textContent="REFERENCE REGISTRY UNAVAILABLE / "+(error.message||error);
@@ -33,6 +35,7 @@ function meta(label,value){const el=document.createElement("div");el.className="
 $("projectId").value=new URLSearchParams(location.search).get("project")||"teal-titan-golds-on-5th";
 $("sourceFile").addEventListener("change",()=>{
  const file=$("sourceFile").files?.[0];if(!file)return;
+ $("sourceMatchConfirmed").checked=false;
  sourceFile=file;if(sourceUrl)URL.revokeObjectURL(sourceUrl);
  sourceUrl=URL.createObjectURL(file);video.src=sourceUrl;video.load();
  $("reviewArea").hidden=false;

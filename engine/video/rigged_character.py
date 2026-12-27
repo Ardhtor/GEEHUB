@@ -77,7 +77,13 @@ def _anatomy_surface(name="GEEHUB / unified humanoid"):
     _add_blob(meta, "trapezius", (0, .055, 2.76), .34, (.92, .66, .52))
     for side in (-1, 1):
         tag = "L" if side < 0 else "R"
-        _add_blob(meta, "pectorals." + tag, (side * .34, -.235, 2.32), .34, (.92, .62, .66))
+        # Pectoralis major is built from connected anatomical heads, not one
+        # spherical insert: clavicular shelf, sternocostal body, lower
+        # costal fullness and lateral convergence into the anterior deltoid.
+        _add_blob(meta, "pec.clavicular." + tag, (side * .31, -.205, 2.48), .245, (.96, .68, .62))
+        _add_blob(meta, "pec.sternocostal." + tag, (side * .365, -.255, 2.285), .335, (.88, .70, .78))
+        _add_blob(meta, "pec.lower_costal." + tag, (side * .355, -.215, 2.105), .255, (.94, .70, .66))
+        _add_blob(meta, "pec.lateral_insertion." + tag, (side * .615, -.155, 2.315), .235, (.88, .72, .90))
         _add_blob(meta, "shoulder." + tag, (side * .78, 0, 2.60), .43, (.78, .66, .70))
         _add_blob(meta, "upperarm." + tag, (side * .96, 0, 2.13), .32, (.55, .52, 1.35))
         _add_blob(meta, "biceps." + tag, (side * .99, -.12, 2.10), .255, (.78, .68, 1.34))
@@ -127,6 +133,7 @@ def _bone_specs():
     }
     for side, tag in ((-1, "L"), (1, "R")):
         specs["clavicle." + tag] = ((0, 0, 2.58), (side * .78, 0, 2.60), "chest")
+        specs["pectorals." + tag] = ((side * .10, -.16, 2.43), (side * .68, -.12, 2.28), "chest")
         specs["upper_arm." + tag] = ((side * .78, 0, 2.60), (side * 1.04, 0, 1.76), "clavicle." + tag)
         specs["forearm." + tag] = ((side * 1.04, 0, 1.76), (side * 1.13, 0, 1.08), "upper_arm." + tag)
         specs["hand." + tag] = ((side * 1.13, 0, 1.08), (side * 1.13, -.08, .78), "forearm." + tag)
@@ -184,7 +191,8 @@ def _make_armature(mesh, name):
 def _regional_bone_intensities(regions):
     """Translate semantic body-region values (0..1) into deform-bone weights."""
     region_bones = {
-        "chest": ("chest",),
+        "chest": ("chest", "pectorals.L", "pectorals.R"),
+        "pectorals": ("pectorals.L", "pectorals.R"),
         "shoulders": ("clavicle.L", "clavicle.R"),
         "back": ("spine", "chest"),
         "arms": ("upper_arm.L", "upper_arm.R", "forearm.L", "forearm.R"),
@@ -256,7 +264,7 @@ def build_rigged_character(name="GEEHUB / rigged base", animate=False,
 
     growth_ceiling is the maximum regional scale factor, clamped to 1.0–1.8.
     growth_keyframes accepts [{"frame": int, "regions": {name: 0..1}}].
-    Region names: chest, shoulders, back, arms, quadriceps, lower_body,
+    Region names: chest, pectorals, shoulders, back, arms, quadriceps, lower_body,
     torso, whole_body. Unspecified regions stay at their neutral scale.
     regional_growth supplies a single final intensity map when no keyframe
     sequence is provided. The legacy no-profile animation expands all regions

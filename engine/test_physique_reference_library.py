@@ -27,6 +27,7 @@ class PhysiqueReferenceLibraryTests(unittest.TestCase):
         ids = [reference["id"] for reference in self.registry["references"]]
         self.assertGreaterEqual(len(ids), 9)
         self.assertEqual(len(ids), len(set(ids)))
+        self.assertTrue(all(reference["assetRecords"] for reference in self.registry["references"]))
 
     def test_resolves_multiple_references_in_registry_order(self):
         selected = resolve_physique_references(
@@ -48,6 +49,7 @@ class PhysiqueReferenceLibraryTests(unittest.TestCase):
         self.assertTrue(context[0]["sourceLinks"])
         self.assertTrue(context[0]["assetRecords"])
         self.assertTrue(context[0]["assetRecords"][0]["url"])
+        self.assertEqual(context[0]["assetRecords"][0]["reviewStatus"], "indexed-not-visually-reviewed")
 
     def test_asset_listing_keeps_reference_lineage(self):
         assets = list_physique_reference_assets(self.registry, "pete-hartin")

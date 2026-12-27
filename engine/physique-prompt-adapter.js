@@ -16,7 +16,7 @@ function section(label, value) {
   return text ? `${label}: ${text}` : "";
 }
 
-export function buildPhysiquePrompt({ character, profile, scene, growthState } = {}) {
+export function buildPhysiquePrompt({ character, profile, scene, growthState, referenceSources = [] } = {}) {
   if (!character || !profile) {
     throw new TypeError("character and physique profile are required");
   }
@@ -36,6 +36,20 @@ export function buildPhysiquePrompt({ character, profile, scene, growthState } =
     ? scene.trim()
     : clean(scene?.description || scene?.brief);
 
+  const sourceText = (Array.isArray(referenceSources) ? referenceSources : [])
+    .filter(source => source && source.id && source.name)
+    .map(source => {
+      const links = Array.isArray(source.sourceLinks)
+        ? source.sourceLinks.map(link => link && link.url ? `${link.label || link.kind || "Source"}: ${link.url}` : "").filter(Boolean).join("; ")
+        : "";
+      return [
+        `Reference ${source.name} (${source.id}) — use as a selective comparison, not an identity replacement.`,
+        section("Selected modelling focus (verify against media)", source.modellingFocus),
+        section("Source access", links),
+        section("Evidence status", source.reviewStatus || source.status || "unreviewed")
+      ].filter(Boolean).join("\\n");
+    }).join("\\n\\n");
+
   const growthText = growthState
     ? [
         section("Requested growth change", growthState.changes),
@@ -49,6 +63,7 @@ export function buildPhysiquePrompt({ character, profile, scene, growthState } =
     section("Character identity — preserve exactly", identity),
     section("Character-specific physique", anatomy),
     section("Character-specific surface details", surface),
+    section("Shared physique reference sources — selected comparisons only", sourceText),
     section("Reference transfer policy", profile.transferPolicy),
     section("Scene", sceneText),
     section("Growth state", growthText),
@@ -73,6 +88,7 @@ export function buildPhysiquePrompt({ character, profile, scene, growthState } =
       profileStatus: profile.status,
       characterRecord: profile.record,
       sourceBasis: profile.sourceBasis,
+      referenceSourceIds: (Array.isArray(referenceSources) ? referenceSources : []).map(source => source?.id).filter(Boolean),
       transferPolicy: profile.transferPolicy,
       reviewRequired: true
     }

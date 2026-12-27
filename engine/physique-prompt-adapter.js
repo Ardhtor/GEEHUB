@@ -42,10 +42,16 @@ export function buildPhysiquePrompt({ character, profile, scene, growthState, re
       const links = Array.isArray(source.sourceLinks)
         ? source.sourceLinks.map(link => link && link.url ? `${link.label || link.kind || "Source"}: ${link.url}` : "").filter(Boolean).join("; ")
         : "";
+      const assets = Array.isArray(source.assetRecords)
+        ? source.assetRecords.map(asset => asset && asset.url
+          ? `${asset.title || asset.assetId || "Media"}: ${asset.url} [${asset.reviewStatus || "unreviewed"}]`
+          : "").filter(Boolean).join("; ")
+        : "";
       return [
         `Reference ${source.name} (${source.id}) — use as a selective comparison, not an identity replacement.`,
         section("Selected modelling focus (verify against media)", source.modellingFocus),
         section("Source access", links),
+        section("Indexed media pointers (not image-conditioned by this prompt adapter)", assets),
         section("Evidence status", source.reviewStatus || source.status || "unreviewed")
       ].filter(Boolean).join("\n");
     }).join("\n\n");
@@ -89,6 +95,7 @@ export function buildPhysiquePrompt({ character, profile, scene, growthState, re
       characterRecord: profile.record,
       sourceBasis: profile.sourceBasis,
       referenceSourceIds: (Array.isArray(referenceSources) ? referenceSources : []).map(source => source?.id).filter(Boolean),
+      referenceAssetIds: (Array.isArray(referenceSources) ? referenceSources : []).flatMap(source => Array.isArray(source?.assetRecords) ? source.assetRecords.map(asset => asset?.assetId).filter(Boolean) : []),
       transferPolicy: profile.transferPolicy,
       reviewRequired: true
     }

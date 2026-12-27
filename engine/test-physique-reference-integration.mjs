@@ -33,10 +33,13 @@ test('shared reference registry has unique stable IDs and usable source links', 
     assert.ok(reference.name);
     assert.ok(reference.sourceLinks.some(link => /^https:\/\//.test(link.url)), reference.id);
     assert.ok(Array.isArray(reference.assetRecords));
+    assert.ok(reference.assetRecords.length >= 1, reference.id);
     for (const asset of reference.assetRecords) {
       assert.ok(asset.assetId);
       assert.ok(/^https:\/\//.test(asset.url), asset.assetId);
       assert.ok(asset.reviewStatus, asset.assetId);
+      assert.equal(asset.retrievedAt, null, asset.assetId);
+      assert.equal(asset.visualReviewAt, null, asset.assetId);
     }
   }
 });

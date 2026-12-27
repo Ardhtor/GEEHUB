@@ -1,5 +1,5 @@
 {
-  "pulse": 572,
+  "pulse": 573,
   "events": [
     {
       "pulse": 1,
@@ -12744,6 +12744,37 @@
       "occurred_at": "2026-12-27T19:46:03.191279+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000573",
+      "pulse": 573,
+      "time": "2026-12-27T19:46:19.023132+00:00",
+      "actor": "KIRK",
+      "world": "THE COMMON TABLE",
+      "region_id": "common-table",
+      "previous_region_id": "common-table",
+      "phase": "ROUTE_OPEN",
+      "breath": {
+        "cycle": 144,
+        "pulse": 573,
+        "phase": "EXHALE",
+        "world_phase": "ROUTE_OPEN",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "open a route supported by an existing relation"
+      },
+      "source": "worlds/common-table/README.md",
+      "desire_state": "tension",
+      "action": "SETH: A line becomes visible between THE COMMON TABLE and NORTHGATE LIBRARY. The archive names the relation \"CAMPUS AFTER HOURS\".\n\nNICK: Students drift from the library to the Common Table for supper, carrying conversations from the reading rooms into the evening. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "narrative_rule": "arrival activates aftermath",
+      "relation": "CAMPUS AFTER HOURS",
+      "next_region": "northgate-library",
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-27T19:46:19.023132+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -12794,7 +12825,7 @@
     "northgate-library": 566,
     "athletic-commons": 468.5
   },
-  "pressure": 0.9400000000000001,
+  "pressure": 1.0,
   "memory": 1.0,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 17,
@@ -12808,7 +12839,7 @@
     "README.md": 17,
     "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md": 19,
     "index.html": 19,
-    "worlds/common-table/README.md": 48,
+    "worlds/common-table/README.md": 49,
     "worlds/cedar-house/README.md": 35,
     "worlds/cat-gardens/README.md": 36,
     "worlds/founders-dormitory/README.md": 30,
@@ -12819,14 +12850,19 @@
     "worlds/athletic-commons/README.md": 20,
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
-  "next_region": null,
-  "phase": 2,
+  "next_region": "northgate-library",
+  "phase": 3,
   "active_region": "common-table",
-  "current_phase": "MEMORY",
-  "current_desire_state": "recognition",
-  "current_question": "Which detail remains from the prior state?",
-  "current_narrative_rule": "comparison can become differentiation",
-  "next_relation": null,
+  "current_phase": "ROUTE_OPEN",
+  "current_desire_state": "tension",
+  "current_question": "Which existing relation now becomes traversable?",
+  "current_narrative_rule": "arrival activates aftermath",
+  "next_relation": {
+    "title": "CAMPUS AFTER HOURS",
+    "text": "Students drift from the library to the Common Table for supper, carrying conversations from the reading rooms into the evening.",
+    "from": "northgate-library",
+    "to": "common-table"
+  },
   "long_play": {
     "cycle": 334,
     "agent": "joseph",
@@ -14146,12 +14182,12 @@
   ],
   "last_action": "write-the-unentered-place",
   "breath": {
-    "cycle": 143,
-    "pulse": 572,
-    "phase": "HOLD",
-    "world_phase": "MEMORY",
+    "cycle": 144,
+    "pulse": 573,
+    "phase": "EXHALE",
+    "world_phase": "ROUTE_OPEN",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "retain a detail without forcing change"
+    "meaning": "open a route supported by an existing relation"
   }
 }

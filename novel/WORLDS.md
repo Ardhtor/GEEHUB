@@ -1807,3 +1807,11 @@ NICK: A detail returns in BEEFYTHIQ: The mirror keeps his familiar face above a 
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was creative/luke-bwomph.json.
 
 Source retained: lore/DEEP_LORE.md. Pressure 1.00; memory 1.00.
+
+## BEEFYTHIQ / pulse 553 / ROUTE_OPEN
+
+SETH: A line becomes visible between BEEFYTHIQ and THE COMPLEX. The archive names the relation "MASS BECOMES WEATHER".
+
+NICK: Accumulation changes the scale of a room until architecture starts responding. The current place remains visible; the route is open, but nobody has crossed it yet.
+
+Source retained: creative/luke-bwomph.json. Pressure 1.00; memory 1.00.

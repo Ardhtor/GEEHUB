@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 936,
-  "updated_at": "2026-12-27T17:20:48.214977+00:00",
+  "event_count": 938,
+  "updated_at": "2026-12-27T17:21:04.369461+00:00",
   "current_location": {
     "id": "male-harem",
     "name": "MALE HAREM",
@@ -29,9 +29,9 @@
       "at": "2026-12-27T17:20:48.058648+00:00"
     },
     "KIRK": {
-      "last_event_id": "world-pulse-000546",
+      "last_event_id": "world-pulse-000553",
       "type": "EVENT",
-      "at": "2026-12-26T22:41:26.050902+00:00"
+      "at": "2026-12-27T17:21:04.210261+00:00"
     },
     "JOSEPH": {
       "last_event_id": "world-pulse-000547",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00383",
+    "id": "northgate-campus-00384",
     "type": "EVENT",
-    "title": "THE MUSIC SOCIETY REHEARSAL",
-    "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
-    "at": "2026-12-27T17:20:48.214977+00:00",
+    "title": "THE COURTYARD AFTER RAIN",
+    "body": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
+    "at": "2026-12-27T17:21:04.369461+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "world-pulse-000503",
-      "type": "EVENT",
-      "title": "world-pulse-000503",
-      "body": "SETH: Founders Dormitory gathers around a sheltered quadrangle of brick, oak and climbing ivy. Warm light falls from the common rooms; shoes wait by the entrance, mugs dry beside the shared kitchen sink, and jackets hang over chair backs.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
-      "at": "2026-12-19T16:52:19.867479+00:00",
-      "source": "tractus-world-engine"
-    },
-    {
-      "id": "northgate-campus-00334",
-      "type": "EVENT",
-      "title": "THE FILM ARCHIVE CLUB",
-      "body": "The media room screens a short sequence from the university archive. The group pauses on a camera move, rewinds it, and talks about light, scale and continuity. One student makes a note to try the same movement in the campus workshop.",
-      "at": "2026-12-19T16:52:20.048180+00:00",
-      "source": "northgate-campus-engine"
-    },
     {
       "id": "world-pulse-000504",
       "type": "EVENT",
@@ -857,15 +841,31 @@
       "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
       "at": "2026-12-27T17:20:48.214977+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000553",
+      "type": "EVENT",
+      "title": "world-pulse-000553",
+      "body": "SETH: A line becomes visible between BEEFYTHIQ and THE COMPLEX. The archive names the relation \"MASS BECOMES WEATHER\".\n\nNICK: Accumulation changes the scale of a room until architecture starts responding. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "at": "2026-12-27T17:21:04.210261+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00384",
+      "type": "EVENT",
+      "title": "THE COURTYARD AFTER RAIN",
+      "body": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
+      "at": "2026-12-27T17:21:04.369461+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
-    "cycle": 138,
-    "pulse": 552,
-    "phase": "HOLD",
-    "world_phase": "MEMORY",
+    "cycle": 139,
+    "pulse": 553,
+    "phase": "EXHALE",
+    "world_phase": "ROUTE_OPEN",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "retain a detail without forcing change"
+    "meaning": "open a route supported by an existing relation"
   }
 }

@@ -4325,3 +4325,11 @@ NICK: A detail returns in BEEFYTHIQ: The mirror keeps his familiar face above a 
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was creative/luke-bwomph.json.
 
 Rule: comparison can become differentiation
+
+### Pulse 553 — ROUTE_OPEN / BEEFYTHIQ / 2026-12-27T17:21:04.210261+00:00
+
+SETH: A line becomes visible between BEEFYTHIQ and THE COMPLEX. The archive names the relation "MASS BECOMES WEATHER".
+
+NICK: Accumulation changes the scale of a room until architecture starts responding. The current place remains visible; the route is open, but nobody has crossed it yet.
+
+Rule: arrival activates aftermath

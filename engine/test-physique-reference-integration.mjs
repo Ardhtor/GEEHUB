@@ -56,6 +56,8 @@ test('masculine appeal is a first-class centerpiece in every image mode', async 
   const directive = buildMasculineAppealDirective(model);
   assert.match(directive, /PRIMARY DESIGN OBJECTIVE/);
   assert.match(directive, /not only in a flexed bodybuilding pose/);
+  assert.match(directive, /SIGNATURE PECTORAL ANATOMY/);
+  assert.match(directive, /Heavy rounded lower-pec volume/);
   const loaded = await loadMasculineAppealModel({
     fetchImpl: async () => ({ok: true, json: async () => model})
   });
@@ -133,6 +135,11 @@ test('Blender rig stores selected source lineage without applying unreviewed geo
   assert.match(rig, /reference_ids=None/);
   assert.match(rig, /physique_reference_context/);
   assert.match(rig, /masculine_appeal_context/);
+  assert.match(rig, /pec\\.clavicular/);
+  assert.match(rig, /pec\\.sternocostal/);
+  assert.match(rig, /pec\\.lower_costal/);
+  assert.match(rig, /pec\\.lateral_insertion/);
+  assert.match(rig, /pectorals\\.L/);
   assert.match(rig, /load_masculine_appeal_model/);
   assert.match(rig, /physique_reference_media_loaded.*False/);
 });

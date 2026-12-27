@@ -16,7 +16,21 @@ function section(label, value) {
   return text ? `${label}: ${text}` : "";
 }
 
-export function buildPhysiquePrompt({ character, profile, scene, growthState, referenceSources = [] } = {}) {
+export function buildMasculineAppealDirective(model = {}) {
+  const thesis = model.designThesis || "Build a compelling, recognizable adult man whose face, physique, bearing, movement, styling and expression form one coherent presence.";
+  const dimensions = Array.isArray(model.dimensions) ? model.dimensions : [];
+  const dimensionText = dimensions.map(item => item && item.label ? item.label : "").filter(Boolean).join("; ");
+  return [
+    "MASCULINE APPEAL IS THE PRIMARY DESIGN OBJECTIVE, NOT A DECORATIVE FINISH.",
+    thesis,
+    dimensionText ? "Coordinate these dimensions as one man: " + dimensionText + "." : "",
+    "Make the subject attractive and individually memorable at ordinary human eye level, in relaxed posture and in natural scenes—not only in a flexed bodybuilding pose.",
+    "Muscularity must support the man's total appeal. Do not use more size, leanness, aggression or swagger as an automatic substitute for beauty, proportion, expression, bearing or presence.",
+    "Preserve target identity. Do not average reference people into a generic composite. Borrow only explicitly selected traits."
+  ].filter(Boolean).join("\n\n");
+}
+
+export function buildPhysiquePrompt({ character, profile, scene, growthState, referenceSources = [], appealModel = {} } = {}) {
   if (!character || !profile) {
     throw new TypeError("character and physique profile are required");
   }
@@ -74,7 +88,9 @@ export function buildPhysiquePrompt({ character, profile, scene, growthState, re
       ].filter(Boolean).join(". ")
     : "";
 
+  const appealDirective = buildMasculineAppealDirective(appealModel);
   const prompt = [
+    appealDirective,
     "Create one finished, intentional image. Follow the supplied scene and camera direction. Build a coherent, attractive adult man rather than a generic bodybuilding body.",
     "Treat face and expression, physique and silhouette, bearing and posture, movement, grooming and styling, and overall presence as distinct but coordinated design dimensions. Do not reduce appeal to muscle size.",
     "Do not average references into a generic composite. Select specific traits from each reference, preserve their distinct signatures, and keep the target character identity authoritative.",
@@ -109,6 +125,8 @@ export function buildPhysiquePrompt({ character, profile, scene, growthState, re
       referenceSourceIds: selectedSources.map(source => source.id),
       referenceAssetIds: referenceMetadata.flatMap(source => source.assetRecords.map(asset => asset.assetId).filter(Boolean)),
       referenceSources: referenceMetadata,
+      masculineAppealModel: appealModel.schema || null,
+      appealPriority: appealModel.priority || "centerpiece",
       transferPolicy: profile.transferPolicy,
       reviewRequired: true
     }

@@ -83,6 +83,7 @@ def build_physique_reference_context(
             "id": reference["id"],
             "name": reference["name"],
             "modellingFocus": reference.get("modellingFocus", []),
+            "appealProfile": reference.get("appealProfile"),
             "focusProvenance": reference.get("focusProvenance", ""),
             "sourceLinks": [
                 {

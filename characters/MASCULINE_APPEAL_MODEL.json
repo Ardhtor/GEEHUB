@@ -43,7 +43,76 @@
         "Do frame, shoulders, chest, waist, arms, back and legs balance as one silhouette?",
         "Does mass feel integrated and weight-bearing?"
       ],
-      "guardrail": "Do not optimize regions independently or sacrifice whole-body harmony."
+      "guardrail": "Do not optimize regions independently or sacrifice whole-body harmony.",
+      "pectorals": {
+        "priority": "signature-anatomical-feature",
+        "designIntent": "Distinctive, exceptionally developed male pectoral architecture: thick, deeply rounded and forward-projecting, with substantial lower-pec fullness, a broad developed clavicular head, dense lateral sweep into anterior deltoids and upper arms, and clear but natural central separation.",
+        "anatomicalStructure": [
+          {
+            "id": "clavicular-head",
+            "name": "Clavicular head",
+            "visualRole": "Broad, thick upper chest plane rising from the clavicle and sweeping outward; full beneath the clavicle without becoming a separate shelf or shoulder cap.",
+            "fiberDirection": "inferolateral toward humeral insertion"
+          },
+          {
+            "id": "sternocostal-head",
+            "name": "Sternocostal head",
+            "visualRole": "Dominant deep chest mass with substantial thickness, convex forward projection and continuous transition from sternum across the chest toward the upper arm.",
+            "fiberDirection": "convergent from sternum and costal cartilage toward humeral insertion"
+          },
+          {
+            "id": "lower-costal-fullness",
+            "name": "Lower/costal fullness",
+            "visualRole": "Heavy rounded lower-pec volume, defined lower contour and natural infrapectoral crease; integrated with rib cage and upper abdomen.",
+            "fiberDirection": "lower sternocostal fibers sweep superolaterally"
+          },
+          {
+            "id": "lateral-pec-insertion",
+            "name": "Lateral sweep and insertion",
+            "visualRole": "Dense outer pec narrowing and blending into anterior deltoid and upper arm; a powerful continuous shoulder-chest junction, not a detached lump.",
+            "fiberDirection": "converges laterally toward humerus"
+          },
+          {
+            "id": "sternal-cleavage",
+            "name": "Sternal separation",
+            "visualRole": "Narrow natural inter-pectoral groove with close-set inner borders; neither a wide empty trench nor an artificial cut."
+          }
+        ],
+        "shapeCharacteristics": [
+          "great anterior depth and forward projection",
+          "broad upper chest beneath the clavicles",
+          "full rounded lower borders",
+          "dense inner chest without exaggerated central gap",
+          "lateral chest thickness integrated with front deltoids",
+          "believable insertions and left-right continuity",
+          "clear pectoral mass in front, three-quarter and side views"
+        ],
+        "integration": [
+          "clavicle",
+          "sternum",
+          "rib cage",
+          "anterior deltoid",
+          "upper arm",
+          "upper abdomen"
+        ],
+        "avoid": [
+          "single spherical pec balloons",
+          "flat slab-like chest",
+          "floating pec halves",
+          "sharp artificial lower-pec outline",
+          "pecs indistinguishable from deltoid caps",
+          "exaggerated cleavage trench",
+          "uniform inflated volume without fiber direction"
+        ],
+        "reviewViews": [
+          "front relaxed",
+          "front flexed",
+          "three-quarter relaxed",
+          "true side profile",
+          "arms-forward and arms-raised deformation"
+        ],
+        "measurementPolicy": "Do not invent circumference, thickness or insertion measurements. Establish form from reviewed reference views and the existing prototype."
+      }
     },
     {
       "id": "bearing",
@@ -167,6 +236,7 @@
   },
   "productionOrder": [
     "Establish target identity and intended appeal before adjusting anatomy.",
+    "Design pectoral anatomy as a signature region: clavicular head, sternocostal mass, lower/costal fullness, lateral insertion and natural sternal separation must read as one integrated muscle architecture.",
     "Set whole-body silhouette and proportion relationships before regional enlargement.",
     "Establish face, expression, bearing and posture in the same design pass.",
     "Use movement tests to validate that the body carries its mass naturally.",

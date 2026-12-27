@@ -84,7 +84,7 @@ function buildReport(){
   schema:"geehub.source-review.v2",
   project_id:$("projectId").value.trim()||null,
   reference_association:{
-   status:confirmed?"user-confirmed":asset?"candidate-unconfirmed":reference?"reference-selected-source-unresolved":"unassigned",
+   status:confirmed?"user-confirmed":asset?"candidate-unconfirmed":reference&&$("sourceUrl").value.trim()?"source-url-supplied-unverified":reference?"reference-selected-source-unresolved":"unassigned",
    reference_id:reference?.id||null,
    reference_name:reference?.name||null,
    asset_id:asset?.assetId||null,

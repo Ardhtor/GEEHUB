@@ -86,7 +86,8 @@ test('prompt adapter carries selected reference guidance and source IDs', () => 
     referenceSources: [reference]
   });
   assert.match(result.prompt, /Pete Hartin/);
-  assert.match(result.prompt, /dense heavyweight musculature/);\n  assert.match(result.prompt, /face and expression, physique and silhouette, bearing and posture/);
+  assert.match(result.prompt, /dense heavyweight musculature/);
+  assert.match(result.prompt, /face and expression, physique and silhouette, bearing and posture/);
   assert.match(result.prompt, /has not been loaded into this image model/);
   assert.deepEqual(Array.from(result.metadata.referenceSourceIds), ['pete-hartin']);
   assert.deepEqual(Array.from(result.metadata.referenceAssetIds), reference.assetRecords.map(asset => asset.assetId));
@@ -113,7 +114,8 @@ test('shared access module resolves records, assets and compact engine context',
   assert.ok(listPhysiqueReferenceAssets(loaded, 'pete-hartin').length >= 1);
   const context = buildPhysiqueReferenceContext(loaded, ['pete-hartin']);
   assert.equal(context[0].id, 'pete-hartin');
-  assert.ok(context[0].assetRecords.length >= 1);\n  assert.equal(context[0].appealProfile.classification, 'curatorial-design-lens-not-verified-observation');
+  assert.ok(context[0].assetRecords.length >= 1);
+  assert.equal(context[0].appealProfile.classification, 'curatorial-design-lens-not-verified-observation');
 });
 
 test('source review intake binds local frame samples to the shared registry', () => {

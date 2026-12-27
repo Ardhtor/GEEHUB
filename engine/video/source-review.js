@@ -75,8 +75,7 @@ async function capture(){
 }
 function buildReport(){
  if(!sourceFile)return null;
- return {
-  const reference=selectedReference(),asset=selectedAsset();
+ const reference=selectedReference(),asset=selectedAsset();
  const confirmed=Boolean(asset&&$("sourceMatchConfirmed").checked);
  return {
   schema:"geehub.source-review.v2",
@@ -98,7 +97,6 @@ function buildReport(){
   review:{method:"browser-local-video-contact-sheet",frames_sampled:frames.length,frames:frames.map(({thumbnail_data_url,...rest})=>({...rest,thumbnail_data_url}))},
   limitations:["The browser file picker does not reveal the absolute local path; enter the Dropbox path manually if needed.","No SHA-256 is calculated by this browser-only review pass.","Reference association is user-selected; this tool does not identify people or infer identity.","A source URL is metadata only; this tool does not download that URL.","The original file is not uploaded, moved, renamed or modified."],
   next_step:"Review the contact sheet against the selected source, annotate the relevant pose and frame/time ranges, calculate a file hash in the staging workflow, and only then promote the asset to visually reviewed."
- };
  };
 }
 $("captureFrames").addEventListener("click",capture);

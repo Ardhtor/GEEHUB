@@ -25,7 +25,7 @@ class PhysiqueReferenceLibraryTests(unittest.TestCase):
 
     def test_registry_has_unique_source_ids(self):
         ids = [reference["id"] for reference in self.registry["references"]]
-        self.assertGreaterEqual(len(ids), 9)
+        self.assertGreaterEqual(len(ids), 11)
         self.assertEqual(len(ids), len(set(ids)))
         self.assertTrue(all(reference["assetRecords"] for reference in self.registry["references"]))
 

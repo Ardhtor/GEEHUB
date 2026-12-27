@@ -219,3 +219,12 @@ Production order is intentional: establish identity and intended appeal; establi
 Every reference contributes selected qualities rather than a copied identity. Mike O'Hearn's polished leading-man appeal, Chris Bumstead's poise, Mike Thurston's aesthetic ease, Rich Piana's rugged expressiveness, and the distinct mass and competitive physicality of the other references should remain distinguishable. Do not average them into one generic ideal. Keep observation separate from interpretation and design decisions.
 
 The image worker now applies this centerpiece even when no named character profile is selected. Character-profile builds receive the same model alongside their selected references. Blender scenes and objects carry the model path, priority and full model context as inspectable metadata; this does not silently deform the existing prototype. The foundation model and production manifest identify the same canonical source.
+
+
+## Signature pectoral anatomy
+
+The chest is not a generic oversized region. Its defining form is a thick, deeply rounded, forward-projecting pair of pectorals with substantial lower-pec fullness, a broad clavicular head, and a dense lateral sweep into the anterior deltoids and upper arms. The sternocostal body supplies the deep central mass; the lower/costal fibers create the full rounded lower border and natural infrapectoral crease; the inner borders retain a narrow natural separation rather than an exaggerated trench.
+
+The procedural Blender body now builds each side from connected clavicular, sternocostal, lower-costal and lateral-insertion metaball forms, then fuses them into the same continuous skin surface. Dedicated left/right pectoral bones and a semantic `pectorals` growth region make the chest independently addressable. The general `chest` region also includes those controls.
+
+This is an anatomical blockout, not a visually validated final sculpt. Review it from relaxed front, flexed front, three-quarter, true side, arms-forward and arms-raised views. Tune the connected forms against reviewed references and the existing prototype; do not invent measurements or allow the pecs to become detached spherical balloons.

@@ -349,6 +349,14 @@
       "list indexed source assets",
       "build compact source context for any engine"
     ],
-    "media_boundary": "Source URLs and asset IDs are carried as metadata. They are not treated as image-conditioned input until actual permitted media bytes are loaded and attached to the relevant model or sculpting process."
+    "media_boundary": "Source URLs and asset IDs are carried as metadata. They are not treated as image-conditioned input until actual permitted media bytes are loaded and attached to the relevant model or sculpting process.",
+    "python_access_module": "engine/physique_reference_library.py",
+    "blender_consumer": "engine/video/rigged_character.py",
+    "blender_selection": "Pass reference_ids to build_rigged_character() or set GEEHUB_PHYSIQUE_REFERENCE_IDS=comma,separated,source-ids.",
+    "blender_output": "Selected source IDs and structured source context are attached to the generated mesh, armature and scene as inspectable Blender custom properties.",
+    "verification_tests": [
+      "engine/test-physique-reference-integration.mjs",
+      "engine/test_physique_reference_library.py"
+    ]
   }
 }

@@ -154,3 +154,12 @@ The JavaScript and Python access modules expose the same core operations: load t
 ### Reference-bound source review
 
 The existing `engine/video/source-review.html` intake now reads the canonical registry and lets a reviewer bind a local video to a stable reference ID and indexed media item. It exports a `geehub.source-review.v2` contact-sheet report with timestamps, source URL, publisher, rights status and explicit local-file match confirmation. The report remains local-only; it does not upload or modify the source file, fetch a URL, calculate a hash or promote an asset to visually reviewed. See `engine/video/SOURCE_INSPECTION.md` for the workflow and evidence boundary.
+
+
+### Additional aesthetic references: Mike O'Hearn and Rich Piana
+
+**Mike O'Hearn** is included for the polished, handsome fitness-model presentation as well as his broad, mature muscular frame, confident posture and composed bearing. His attractive appearance is a distinct reference dimension, not merely another muscle-volume target. Initial creator-published media: [model-physique chest routine](https://www.youtube.com/watch?v=9qjg3lyxenQ) and [official warm-up guide](https://www.youtube.com/watch?v=uEwzQHIAgz0).
+
+**Rich Piana** is included for a different kind of visual appeal: rugged facial character, tattoos and grooming, very large muscular mass, expressive physicality and candid, charismatic presence. These are separate selectable traits; do not collapse them into one generic "mass" parameter. Initial official media: [Rich Piana's Morning Routine](https://www.youtube.com/watch?v=OywnwZD6Vw8) and the [5% Nutrition Rich Piana archive](https://sst.5percentnutrition.com/blogs/rich-piana-uncensored).
+
+Both are now stable IDs in `PHYSIQUE_REFERENCE_SOURCES.json` and can be selected by the same JavaScript, Python and Blender consumers as the other references. Their media remains indexed, not visually reviewed. Robert Laskin's profile now names Chris Bumstead, Mike O'Hearn and Rich Piana as its selectable lineage. The target prototype and character identity remain authoritative.

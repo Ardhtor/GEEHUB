@@ -111,8 +111,42 @@
         "multi-view visual review",
         "source-specific pose and date annotations"
       ],
-      "assetRecords": [],
-      "reviewStatus": "source-channel-verified-awaiting-asset-selection",
+      "assetRecords": [
+        {
+          "assetId": "pete-hartin-heavy-duty-push-day-2024",
+          "mediaType": "video",
+          "title": "Heavy Duty PUSH Day - Justin Abbott & Pete Hartin",
+          "url": "https://www.youtube.com/watch?v=X_CArpQCHYw",
+          "publisher": "GASP & Better Bodies: The Iron World",
+          "publishedAt": "2024-02-04",
+          "access": "public publisher/brand collaboration video featuring Pete Hartin",
+          "usefulViews": [
+            "training footage and movement",
+            "upper-body development in gym context"
+          ],
+          "frameAnnotations": [],
+          "rightsNote": "Use as a source link; do not mirror or locally retain without permission.",
+          "reviewStatus": "indexed-not-visually-reviewed"
+        },
+        {
+          "assetId": "pete-hartin-muscle-strength-back-session-2026",
+          "mediaType": "video",
+          "title": "Is the Row The Best Exercises For Growing Your Back? | Pete Hartin",
+          "url": "https://www.muscleandstrength.com/",
+          "publisher": "Muscle & Strength",
+          "publishedAt": "2026-12-18",
+          "access": "publisher source identified; exact canonical video URL still to be resolved",
+          "usefulViews": [
+            "back training",
+            "barbell row and chest-supported row movement",
+            "lat-focused work"
+          ],
+          "frameAnnotations": [],
+          "rightsNote": "Do not substitute third-party mirrors for the publisher's canonical asset.",
+          "reviewStatus": "publisher-item-identified-url-pending"
+        }
+      ],
+      "reviewStatus": "assets-indexed-not-visually-reviewed",
       "discoveryCheckedAt": "2026-12-27"
     },
     {
@@ -159,8 +193,25 @@
         "select representative dates and conditioning states",
         "multi-view feature review"
       ],
-      "assetRecords": [],
-      "reviewStatus": "source-channel-verified-awaiting-asset-selection",
+      "assetRecords": [
+        {
+          "assetId": "iain-valliere-texas-pro-winning-routine-2021",
+          "mediaType": "video",
+          "title": "Iain Valliere 1st Place Mens Open Winning Posing Routine",
+          "url": "https://www.youtube.com/watch?v=H3a8wEZvMSg",
+          "publisher": "Muscular Development Magazine",
+          "publishedAt": "2021-08-16",
+          "access": "public bodybuilding media publisher video",
+          "usefulViews": [
+            "full posing routine",
+            "front, side and rear competitive presentation"
+          ],
+          "frameAnnotations": [],
+          "rightsNote": "Use as a source link; no local copy without permission.",
+          "reviewStatus": "indexed-not-visually-reviewed"
+        }
+      ],
+      "reviewStatus": "assets-indexed-not-visually-reviewed",
       "discoveryCheckedAt": "2026-12-27"
     },
     {
@@ -224,7 +275,7 @@
           "reviewStatus": "retrieved-link-not-visually-reviewed"
         }
       ],
-      "reviewStatus": "assets-indexed-not-reviewed",
+      "reviewStatus": "assets-indexed-not-visually-reviewed",
       "discoveryCheckedAt": "2026-12-27"
     },
     {
@@ -269,8 +320,25 @@
         "select representative source dates",
         "confirm anatomical features across multiple views"
       ],
-      "assetRecords": [],
-      "reviewStatus": "source-channel-verified-awaiting-asset-selection",
+      "assetRecords": [
+        {
+          "assetId": "mike-thurston-full-body-workout-2022",
+          "mediaType": "video",
+          "title": "The BEST Exercises For A Full Body Workout",
+          "url": "https://www.youtube.com/watch?v=rL5FdSd1tQ4",
+          "publisher": "Mike Thurston",
+          "publishedAt": "2022-11-20",
+          "access": "creator-published public YouTube video",
+          "usefulViews": [
+            "full-body movement and proportions",
+            "shoulder, chest, back and lower-body training context"
+          ],
+          "frameAnnotations": [],
+          "rightsNote": "Use as a source link; no local copy without permission.",
+          "reviewStatus": "indexed-not-visually-reviewed"
+        }
+      ],
+      "reviewStatus": "assets-indexed-not-visually-reviewed",
       "discoveryCheckedAt": "2026-12-27"
     },
     {
@@ -399,7 +467,7 @@
           "reviewStatus": "gallery-indexed-not-visually-reviewed"
         }
       ],
-      "reviewStatus": "assets-indexed-not-reviewed",
+      "reviewStatus": "assets-indexed-not-visually-reviewed",
       "discoveryCheckedAt": "2026-12-27"
     },
     {
@@ -438,8 +506,25 @@
         "select stable source dates",
         "verify lower-body proportions and full-body balance"
       ],
-      "assetRecords": [],
-      "reviewStatus": "source-channel-verified-awaiting-asset-selection",
+      "assetRecords": [
+        {
+          "assetId": "eric-janicki-ifbb-contest-history-gallery-2026",
+          "mediaType": "federation-contest-gallery",
+          "title": "Eric Janicki — 2026 IFBB California State Pro",
+          "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_california_state_pro/o6r6/eric_janicki",
+          "publisher": "NPC News Online",
+          "publishedAt": "2026-05-23",
+          "access": "public federation contest record/gallery",
+          "usefulViews": [
+            "competition physique and stage condition",
+            "official contest history context"
+          ],
+          "frameAnnotations": [],
+          "rightsNote": "Federation-hosted imagery; retain source metadata only unless separate reuse permission is confirmed.",
+          "reviewStatus": "indexed-not-visually-reviewed"
+        }
+      ],
+      "reviewStatus": "assets-indexed-not-visually-reviewed",
       "discoveryCheckedAt": "2026-12-27"
     },
     {
@@ -492,8 +577,26 @@
         "select comparable dates and conditioning states",
         "review all major views"
       ],
-      "assetRecords": [],
-      "reviewStatus": "source-channel-verified-awaiting-asset-selection",
+      "assetRecords": [
+        {
+          "assetId": "martin-fitzwater-full-physique-check-2022",
+          "mediaType": "video",
+          "title": "LAST FULL PHYSIQUE CHECK IN | DIET & TRAINING",
+          "url": "https://www.youtube.com/watch?v=Yvzm3mWElOQ",
+          "publisher": "Martin 'the Martian' Fitzwater",
+          "publishedAt": "2022-07-24",
+          "access": "creator-published public YouTube video",
+          "usefulViews": [
+            "full posing round",
+            "multi-pose physique condition",
+            "front, side and rear comparison if present in footage"
+          ],
+          "frameAnnotations": [],
+          "rightsNote": "Use as a source link; no local copy without permission.",
+          "reviewStatus": "indexed-not-visually-reviewed"
+        }
+      ],
+      "reviewStatus": "assets-indexed-not-visually-reviewed",
       "discoveryCheckedAt": "2026-12-27"
     },
     {
@@ -568,7 +671,7 @@
           "reviewStatus": "retrieved-link-not-visually-reviewed"
         }
       ],
-      "reviewStatus": "assets-indexed-not-reviewed",
+      "reviewStatus": "assets-indexed-not-visually-reviewed",
       "discoveryCheckedAt": "2026-12-27"
     }
   ],
@@ -598,6 +701,16 @@
       "Martin Fitzwater YouTube channel",
       "Chris Bumstead verified YouTube channel",
       "Jay Cutler publisher photo galleries"
+    ],
+    "exactMediaIndexed": [
+      "Pete Hartin — GASP & Better Bodies collaboration",
+      "Iain Valliere — 2021 Texas Pro winning posing routine",
+      "Mike Thurston — creator-published full-body workout",
+      "Martin Fitzwater — creator-published full physique check",
+      "Derek Lunsford — creator-published offseason back session",
+      "Chris Bumstead — creator-published posing routine",
+      "Jay Cutler — publisher-hosted photo galleries",
+      "Eric Janicki — NPC News Online contest gallery"
     ]
   }
 }

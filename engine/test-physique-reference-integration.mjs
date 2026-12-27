@@ -99,11 +99,11 @@ test('prompt adapter carries selected reference guidance and source IDs', () => 
 
 test('image worker loads and passes the shared registry into prompt assembly', () => {
   const worker = fs.readFileSync(workerPath, 'utf8');
-  assert.match(worker, /physique-reference-library\\.mjs/);
+  assert.match(worker, /physique-reference-library\.mjs/);
   assert.match(worker, /buildMasculineAppealDirective/);
   assert.match(worker, /masculineAppealModel/);
-  assert.match(worker, /state\\.referenceSources/);
-  assert.match(worker, /referenceSources: state\\.referenceSources\\.filter/);
+  assert.match(worker, /state\.referenceSources/);
+  assert.match(worker, /referenceSources: state\.referenceSources\.filter/);
   assert.match(worker, /getReferenceAssets/);
 });
 
@@ -135,11 +135,11 @@ test('Blender rig stores selected source lineage without applying unreviewed geo
   assert.match(rig, /reference_ids=None/);
   assert.match(rig, /physique_reference_context/);
   assert.match(rig, /masculine_appeal_context/);
-  assert.match(rig, /pec\\.clavicular/);
-  assert.match(rig, /pec\\.sternocostal/);
-  assert.match(rig, /pec\\.lower_costal/);
-  assert.match(rig, /pec\\.lateral_insertion/);
-  assert.match(rig, /pectorals\\.L/);
+  assert.match(rig, /pec\.clavicular/);
+  assert.match(rig, /pec\.sternocostal/);
+  assert.match(rig, /pec\.lower_costal/);
+  assert.match(rig, /pec\.lateral_insertion/);
+  assert.match(rig, /pectorals\.L/);
   assert.match(rig, /load_masculine_appeal_model/);
   assert.match(rig, /physique_reference_media_loaded.*False/);
 });

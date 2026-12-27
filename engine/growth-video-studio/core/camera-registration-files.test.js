@@ -442,16 +442,25 @@ test("rebuilds and persists a scene plate from the exact camera-registered sourc
     assert.equal(result.sourceFrameDerivationVerified, false);
     assert.equal(result.pixelSemanticsVerified, false);
     assert.equal(result.cameraRegistrationArtifactSha256, camera.artifactSha256);
-    const receipt = JSON.parse((await readFile(result.receiptPath)).toString("utf8"));
+    const receiptBytes = await readFile(result.receiptPath);
+    const receipt = JSON.parse(receiptBytes.toString("utf8"));
+    assert.equal(digest(receiptBytes), result.receiptSha256);
     assert.equal(receipt.cameraRegistrationIndependentlyVerified, true);
     assert.equal(receipt.cameraRegistration.artifactSha256, camera.artifactSha256);
     assert.equal(receipt.sourceEvidence.schema, "geehub.scene-plate-source-evidence.v1");
     assert.equal(receipt.sourceEvidence.frames.length, 3);
     assert.equal(receipt.sourceEvidence.sourceFrameDerivationVerified, false);
     assert.equal(receipt.sourceEvidence.pixelSemanticsVerified, false);
-    assert.equal(receipt.files.plate.sha256, digest(await readFile(
-      path.join(result.outputDirectory, "scene-plate.png")
-    )));
+    for (const record of Object.values(receipt.files)) {
+      const bytes = await readFile(path.join(result.outputDirectory, record.file));
+      assert.equal(bytes.length, record.byteLength, record.file + " byte length");
+      assert.equal(digest(bytes), record.sha256, record.file + " SHA-256");
+    }
+    assert.deepEqual(
+      (await readdir(result.outputDirectory)).sort(),
+      ["coverage-mask.png", "donor-provenance.bin", "scene-plate.png",
+        "scene-plate.receipt.json", "unresolved-mask.png"].sort()
+    );
   });
 });
 

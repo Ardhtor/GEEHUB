@@ -24,6 +24,7 @@ This is the navigation page for the individual character records. These files pr
 - [`JOEY.md`](./JOEY.md)
 - [`JOSEPH.md`](./JOSEPH.md)
 - [`KYLE.md`](./KYLE.md) — Subject 002; independent Titan-class growth and visual-continuity record.
+- [`KYLE_PHOTO_ATLAS.md`](./KYLE_PHOTO_ATLAS.md) — reviewed five-image photographic reference atlas and production continuity rules.
 - [`LEXOR.md`](./LEXOR.md)
 - [`LUKE_MERCER.md`](./LUKE_MERCER.md)
 - [`LUKE.md`](./LUKE.md)

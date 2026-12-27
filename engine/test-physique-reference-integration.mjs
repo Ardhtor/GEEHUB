@@ -7,7 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import {fileURLToPath} from 'node:url';
-import {loadPhysiqueReferenceLibrary, resolvePhysiqueReferences, listPhysiqueReferenceAssets, buildPhysiqueReferenceContext} from './physique-reference-library.mjs';
+import {loadPhysiqueReferenceLibrary, loadMasculineAppealModel, resolvePhysiqueReferences, listPhysiqueReferenceAssets, buildPhysiqueReferenceContext} from './physique-reference-library.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const registryPath = path.join(root, 'characters/PHYSIQUE_REFERENCE_SOURCES.json');
@@ -22,8 +22,9 @@ const profiles = JSON.parse(fs.readFileSync(profilesPath, 'utf8'));
 const adapterSource = fs.readFileSync(adapterPath, 'utf8')
   .replace(/^export function buildPhysiquePrompt/m, 'function buildPhysiquePrompt');
 const sandbox = {};
-vm.runInNewContext(adapterSource + '\nglobalThis.__buildPhysiquePrompt = buildPhysiquePrompt;', sandbox);
+vm.runInNewContext(adapterSource + '\nglobalThis.__buildPhysiquePrompt = buildPhysiquePrompt; globalThis.__buildMasculineAppealDirective = buildMasculineAppealDirective;', sandbox);
 const buildPhysiquePrompt = sandbox.__buildPhysiquePrompt;
+const buildMasculineAppealDirective = sandbox.__buildMasculineAppealDirective;
 
 test('shared reference registry has unique stable IDs and usable source links', () => {
   const ids = registry.references.map(item => item.id);
@@ -42,6 +43,22 @@ test('shared reference registry has unique stable IDs and usable source links', 
       assert.equal(asset.visualReviewAt, null, asset.assetId);
     }
   }
+});
+
+
+test('masculine appeal is a first-class centerpiece in every image mode', async () => {
+  const model = JSON.parse(fs.readFileSync(path.join(root, 'characters/MASCULINE_APPEAL_MODEL.json'), 'utf8'));
+  assert.equal(model.priority, 'centerpiece');
+  assert.ok(model.dimensions.some(item => item.id === 'face'));
+  assert.ok(model.dimensions.some(item => item.id === 'bearing'));
+  assert.ok(model.dimensions.some(item => item.id === 'presence'));
+  const directive = buildMasculineAppealDirective(model);
+  assert.match(directive, /PRIMARY DESIGN OBJECTIVE/);
+  assert.match(directive, /not only in a flexed bodybuilding pose/);
+  const loaded = await loadMasculineAppealModel({
+    fetchImpl: async () => ({ok: true, json: async () => model})
+  });
+  assert.equal(loaded.schema, model.schema);
 });
 
 test('character profile catalogue remains separate from real-person source registry', () => {
@@ -79,6 +96,8 @@ test('prompt adapter carries selected reference guidance and source IDs', () => 
 test('image worker loads and passes the shared registry into prompt assembly', () => {
   const worker = fs.readFileSync(workerPath, 'utf8');
   assert.match(worker, /physique-reference-library\\.mjs/);
+  assert.match(worker, /buildMasculineAppealDirective/);
+  assert.match(worker, /masculineAppealModel/);
   assert.match(worker, /state\\.referenceSources/);
   assert.match(worker, /referenceSources: state\\.referenceSources\\.filter/);
   assert.match(worker, /getReferenceAssets/);
@@ -110,5 +129,7 @@ test('Blender rig stores selected source lineage without applying unreviewed geo
   assert.match(rig, /physique_reference_library/);
   assert.match(rig, /reference_ids=None/);
   assert.match(rig, /physique_reference_context/);
+  assert.match(rig, /masculine_appeal_context/);
+  assert.match(rig, /load_masculine_appeal_model/);
   assert.match(rig, /physique_reference_media_loaded.*False/);
 });

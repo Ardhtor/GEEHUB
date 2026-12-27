@@ -21,12 +21,12 @@ export function buildMasculineAppealDirective(model = {}) {
   const dimensions = Array.isArray(model.dimensions) ? model.dimensions : [];
   const dimensionText = dimensions.map(item => item && item.label ? item.label : "").filter(Boolean).join("; ");
   const pectorals = dimensions.find(item => item && item.id === "physique")?.pectorals || null;
-  const pecText = pectorals ? [pectorals.designIntent, ...(pectorals.shapeCharacteristics || []), "Anatomical heads: " + (pectorals.anatomicalStructure || []).map(part => part.name + " — " + part.visualRole).join("; "), "Integration: " + (pectorals.integration || []).join(", "), "Avoid: " + (pectorals.avoid || []).join(", ")].filter(Boolean).join("\\n") : "";
+  const pecText = pectorals ? [pectorals.designIntent, ...(pectorals.shapeCharacteristics || []), "Anatomical heads: " + (pectorals.anatomicalStructure || []).map(part => part.name + " — " + part.visualRole).join("; "), "Integration: " + (pectorals.integration || []).join(", "), "Avoid: " + (pectorals.avoid || []).join(", ")].filter(Boolean).join("\n") : "";
   return [
     "MASCULINE APPEAL IS THE PRIMARY DESIGN OBJECTIVE, NOT A DECORATIVE FINISH.",
     thesis,
     dimensionText ? "Coordinate these dimensions as one man: " + dimensionText + "." : "",
-    pecText ? "SIGNATURE PECTORAL ANATOMY — FOLLOW THIS SHAPE SPECIFICATION:\\n" + pecText : "",
+    pecText ? "SIGNATURE PECTORAL ANATOMY — FOLLOW THIS SHAPE SPECIFICATION:\n" + pecText : "",
     "Make the subject attractive and individually memorable at ordinary human eye level, in relaxed posture and in natural scenes—not only in a flexed bodybuilding pose.",
     "Muscularity must support the man's total appeal. Do not use more size, leanness, aggression or swagger as an automatic substitute for beauty, proportion, expression, bearing or presence.",
     "Preserve target identity. Do not average reference people into a generic composite. Borrow only explicitly selected traits."

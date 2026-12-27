@@ -1815,3 +1815,11 @@ SETH: A line becomes visible between BEEFYTHIQ and THE COMPLEX. The archive name
 NICK: Accumulation changes the scale of a room until architecture starts responding. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Source retained: creative/luke-bwomph.json. Pressure 1.00; memory 1.00.
+
+## THE COMPLEX / pulse 554 / CROSSING
+
+NICK: The world crosses the route from BEEFYTHIQ into THE COMPLEX. The earlier place remains in the history; this is a crossing, not a replacement.
+
+SETH: Persistent environment where creations leave traces and cross-pollinate. Relation carried forward: MASS BECOMES WEATHER.
+
+Source retained: projects.json. Pressure 0.88; memory 1.00.

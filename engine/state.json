@@ -1,5 +1,5 @@
 {
-  "pulse": 553,
+  "pulse": 554,
   "events": [
     {
       "pulse": 1,
@@ -12155,10 +12155,41 @@
       "occurred_at": "2026-12-27T17:21:04.210261+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000554",
+      "pulse": 554,
+      "time": "2026-12-27T17:22:12.938826+00:00",
+      "actor": "JOSEPH",
+      "world": "THE COMPLEX",
+      "region_id": "complex",
+      "previous_region_id": "beefythiq",
+      "phase": "CROSSING",
+      "breath": {
+        "cycle": 139,
+        "pulse": 554,
+        "phase": "SETTLE",
+        "world_phase": "CROSSING",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "cross the route and carry the prior state forward"
+      },
+      "source": "projects.json",
+      "desire_state": "continuity",
+      "action": "NICK: The world crosses the route from BEEFYTHIQ into THE COMPLEX. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: Persistent environment where creations leave traces and cross-pollinate. Relation carried forward: MASS BECOMES WEATHER.",
+      "narrative_rule": "meaningful change becomes an outward-facing signal",
+      "relation": "MASS BECOMES WEATHER",
+      "next_region": null,
+      "pressure": 0.88,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-27T17:22:12.938826+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
-    "complex": 18,
+    "complex": 19,
     "beefythiq": 18,
     "facility": 19,
     "embodied-scale": 19,
@@ -12182,7 +12213,7 @@
     "athletic-commons": 11
   },
   "last_visits": {
-    "complex": 505.5,
+    "complex": 554,
     "beefythiq": 550.5,
     "facility": 549.5,
     "embodied-scale": 547,
@@ -12205,7 +12236,7 @@
     "northgate-library": 463,
     "athletic-commons": 468.5
   },
-  "pressure": 1.0,
+  "pressure": 0.88,
   "memory": 1.0,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 16,
@@ -12215,7 +12246,7 @@
     "research/embodied-scale/README.md": 27,
     "archive/male-harem/README.md": 27,
     "research/embodied-scale/colossal-escalation.json": 31,
-    "projects.json": 13,
+    "projects.json": 14,
     "README.md": 17,
     "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md": 19,
     "index.html": 19,
@@ -12230,19 +12261,14 @@
     "worlds/athletic-commons/README.md": 20,
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
-  "next_region": "complex",
-  "phase": 3,
-  "active_region": "beefythiq",
-  "current_phase": "ROUTE_OPEN",
-  "current_desire_state": "tension",
-  "current_question": "Which existing relation now becomes traversable?",
-  "current_narrative_rule": "arrival activates aftermath",
-  "next_relation": {
-    "title": "MASS BECOMES WEATHER",
-    "text": "Accumulation changes the scale of a room until architecture starts responding.",
-    "from": "beefythiq",
-    "to": "complex"
-  },
+  "next_region": null,
+  "phase": 0,
+  "active_region": "complex",
+  "current_phase": "CROSSING",
+  "current_desire_state": "continuity",
+  "current_question": "What can change without erasing where it came from?",
+  "current_narrative_rule": "meaningful change becomes an outward-facing signal",
+  "next_relation": null,
   "long_play": {
     "cycle": 334,
     "agent": "joseph",
@@ -13563,11 +13589,11 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 139,
-    "pulse": 553,
-    "phase": "EXHALE",
-    "world_phase": "ROUTE_OPEN",
+    "pulse": 554,
+    "phase": "SETTLE",
+    "world_phase": "CROSSING",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "open a route supported by an existing relation"
+    "meaning": "cross the route and carry the prior state forward"
   }
 }

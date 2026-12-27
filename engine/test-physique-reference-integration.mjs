@@ -1,0 +1,76 @@
+#!/usr/bin/env node
+'use strict';
+
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import vm from 'node:vm';
+import {fileURLToPath} from 'node:url';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const registryPath = path.join(root, 'characters/PHYSIQUE_REFERENCE_SOURCES.json');
+const profilesPath = path.join(root, 'characters/PHYSIQUE_IMAGE_PROFILES.json');
+const adapterPath = path.join(root, 'engine/physique-prompt-adapter.js');
+const workerPath = path.join(root, 'engine/image-worker.js');
+
+const registry = JSON.parse(fs.readFileSync(registryPath, 'utf8'));
+const profiles = JSON.parse(fs.readFileSync(profilesPath, 'utf8'));
+const adapterSource = fs.readFileSync(adapterPath, 'utf8')
+  .replace(/^export function buildPhysiquePrompt/m, 'function buildPhysiquePrompt');
+const sandbox = {};
+vm.runInNewContext(adapterSource + '\nglobalThis.__buildPhysiquePrompt = buildPhysiquePrompt;', sandbox);
+const buildPhysiquePrompt = sandbox.__buildPhysiquePrompt;
+
+test('shared reference registry has unique stable IDs and usable source links', () => {
+  const ids = registry.references.map(item => item.id);
+  assert.equal(new Set(ids).size, ids.length);
+  assert.ok(ids.length >= 9);
+  for (const reference of registry.references) {
+    assert.ok(reference.name);
+    assert.ok(reference.sourceLinks.some(link => /^https:\/\//.test(link.url)), reference.id);
+    assert.ok(Array.isArray(reference.assetRecords));
+    for (const asset of reference.assetRecords) {
+      assert.ok(asset.assetId);
+      assert.ok(/^https:\/\//.test(asset.url), asset.assetId);
+      assert.ok(asset.reviewStatus, asset.assetId);
+    }
+  }
+});
+
+test('character profile catalogue remains separate from real-person source registry', () => {
+  assert.ok(Array.isArray(profiles.profiles));
+  assert.ok(profiles.profiles.length > 0);
+  assert.ok(registry.references.every(reference => reference.id && reference.name));
+  assert.ok(profiles.profiles.every(profile => profile.characterId));
+});
+
+test('prompt adapter carries selected reference guidance and source IDs', () => {
+  const reference = registry.references.find(item => item.id === 'pete-hartin');
+  const result = buildPhysiquePrompt({
+    character: {id: 'prototype', name: 'Existing Body Prototype'},
+    profile: {
+      characterId: 'prototype',
+      name: 'Existing Body Prototype',
+      identityAnchors: ['preserve target identity'],
+      anatomy: ['existing unified body prototype'],
+      surfaceAnchors: ['continuous realistic skin'],
+      transferPolicy: 'Use only selected traits; preserve the prototype.',
+      unresolved: ['exact measurements remain unknown']
+    },
+    scene: 'Neutral full-body turnaround',
+    referenceSources: [reference]
+  });
+  assert.match(result.prompt, /Pete Hartin/);
+  assert.match(result.prompt, /dense heavyweight musculature/);
+  assert.deepEqual(Array.from(result.metadata.referenceSourceIds), ['pete-hartin']);
+  assert.match(result.negativePrompt, /identity drift/);
+});
+
+test('image worker loads and passes the shared registry into prompt assembly', () => {
+  const worker = fs.readFileSync(workerPath, 'utf8');
+  assert.match(worker, /PHYSIQUE_REFERENCE_SOURCES\.json/);
+  assert.match(worker, /state\.referenceSources/);
+  assert.match(worker, /referenceSources: state\.referenceSources\.filter/);
+  assert.match(worker, /getReferenceSources/);
+});

@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import {fileURLToPath} from 'node:url';
+import {loadPhysiqueReferenceLibrary, resolvePhysiqueReferences, listPhysiqueReferenceAssets, buildPhysiqueReferenceContext} from './physique-reference-library.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const registryPath = path.join(root, 'characters/PHYSIQUE_REFERENCE_SOURCES.json');
@@ -63,7 +64,9 @@ test('prompt adapter carries selected reference guidance and source IDs', () => 
   });
   assert.match(result.prompt, /Pete Hartin/);
   assert.match(result.prompt, /dense heavyweight musculature/);
+  assert.match(result.prompt, /Indexed media pointers/);
   assert.deepEqual(Array.from(result.metadata.referenceSourceIds), ['pete-hartin']);
+  assert.deepEqual(Array.from(result.metadata.referenceAssetIds), reference.assetRecords.map(asset => asset.assetId));
   assert.match(result.negativePrompt, /identity drift/);
 });
 

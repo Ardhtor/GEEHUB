@@ -283,6 +283,11 @@ def build_rigged_character(name="GEEHUB / rigged base", animate=False,
     scene = bpy.context.scene
     scene["physique_reference_registry"] = "characters/PHYSIQUE_REFERENCE_SOURCES.json"
     scene["physique_reference_ids"] = json.dumps(selected_ids)
+    scene["physique_reference_context"] = context_json
+    scene["physique_reference_media_loaded"] = False
+    scene["physique_reference_review_required"] = any(
+        reference.get("reviewStatus") != "visually-reviewed" for reference in reference_context
+    )
     if animate:
         scene = bpy.context.scene
         start_frame = max(1, int(start_frame))

@@ -163,3 +163,46 @@ The existing `engine/video/source-review.html` intake now reads the canonical re
 **Rich Piana** is included for a different kind of visual appeal: rugged facial character, tattoos and grooming, very large muscular mass, expressive physicality and candid, charismatic presence. These are separate selectable traits; do not collapse them into one generic "mass" parameter. Initial official media: [Rich Piana's Morning Routine](https://www.youtube.com/watch?v=OywnwZD6Vw8) and the [5% Nutrition Rich Piana archive](https://sst.5percentnutrition.com/blogs/rich-piana-uncensored).
 
 Both are now stable IDs in `PHYSIQUE_REFERENCE_SOURCES.json` and can be selected by the same JavaScript, Python and Blender consumers as the other references. Their media remains indexed, not visually reviewed. Robert Laskin's profile now names Chris Bumstead, Mike O'Hearn and Rich Piana as its selectable lineage. The target prototype and character identity remain authoritative.
+
+
+## The embodied-appeal model
+
+The reference library is not merely an anatomy catalogue. It is a visual and embodied-appeal library: the aim is to preserve what makes a particular man compelling, not just copy a set of muscle dimensions. A successful character should read as a whole person whose face, physique, bearing, movement and presentation belong together.
+
+The seven reference dimensions are:
+
+1. **Face and expression** — facial structure, gaze, smile, expression range, age presentation and recognizability.
+2. **Physique and silhouette** — frame, proportions, muscle distribution, density, shape, conditioning and outline.
+3. **Bearing and posture** — how he stands, occupies space, carries his size, relaxes and holds himself.
+4. **Movement and gesture** — walking, turning, posing transitions, training gestures, rhythm and ease.
+5. **Grooming and styling** — hair, facial hair, skin presentation, clothing, tattoos and visible styling choices.
+6. **Presence and charisma** — the visible impression of composure, intensity, warmth, playfulness, reserve or expressiveness. This is not a claim about private personality.
+7. **Aesthetic appeal** — the combined impression of beauty, handsomeness, ruggedness, elegance, scale and bodily harmony.
+
+These are separate controls, not a single attractiveness score. Do not reduce appeal to muscle size or leanness. Do not average the men into a generic composite. Select traits deliberately, preserve the source's distinctive signature, and keep the target character's identity and the existing prototype authoritative. A still image can inform shape and presentation, but movement and manner require moving footage. Anatomical changes require multiple views. Until source media has actually been reviewed, the per-person appeal profiles are curatorial design lenses, not verified observations.
+
+### Distinctive reference roles
+
+| Reference | Distinctive appeal lens |
+|---|---|
+| Pete Hartin | Heavyweight solidity, dense muscular mass and a thick, three-dimensional torso. |
+| Iain Valliere | Grounded competitive intensity and dense, fully developed muscularity. |
+| Derek Lunsford | Concentrated power, compact fullness and controlled stage presentation. |
+| Mike Thurston | Beauty, proportion, grooming, ease and natural movement; muscularity supports the overall impression. |
+| Marco Sarcone | Compact mass, precision and deliberate posing presentation. |
+| Jay Cutler | Monumental classic bodybuilding scale and practiced stage command; competitive era must be specified. |
+| Eric Janicki | Contemporary upper-body mass and energetic training physicality. |
+| Martin Fitzwater | Dense competitive presence, with conditioning state treated as a separate variable. |
+| Chris Bumstead | Classic lines, beauty, poise, elegance and deliberate presentation. |
+| Mike O'Hearn | Handsome leading-man appeal, polished fitness-model presentation, heroic proportions and composed confidence. |
+| Rich Piana | Rugged attractiveness, expressive face, tattoos, candid charisma and unmistakable muscular silhouette. |
+
+These descriptions are selection guidance, not claims that the linked footage has already been visually inspected. The character can borrow, for example, Mike O'Hearn's polished leading-man appeal without inheriting his exact face, and Rich Piana's rugged expressive presence without copying his tattoos or entire physique.
+
+### A useful direct comparison
+
+The creator-published [Mike O'Hearn and Rich Piana arm-day video](https://www.youtube.com/watch?v=IDgpxuUtV_g) places both men in the same training environment. It is especially useful for comparative research: two distinct physiques, bearing styles and public presentations can be considered under the same camera and activity conditions. The video is indexed for both references; it has not yet been retrieved or visually reviewed in this repository.
+
+### How this enters production
+
+Each registry record now carries an `appealProfile` with a visual signature, a presence lens and a transfer note. The shared JavaScript and Python access layers expose that profile. The prompt adapter now explicitly asks the image model to coordinate face, physique, posture, movement, styling and presence without collapsing them into muscle size or averaging references. These fields remain provenance-labelled curatorial lenses until reviewed media supplies concrete observations.

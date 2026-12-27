@@ -28,7 +28,7 @@ const buildPhysiquePrompt = sandbox.__buildPhysiquePrompt;
 test('shared reference registry has unique stable IDs and usable source links', () => {
   const ids = registry.references.map(item => item.id);
   assert.equal(new Set(ids).size, ids.length);
-  assert.ok(ids.length >= 9);
+  assert.ok(ids.length >= 11);
   for (const reference of registry.references) {
     assert.ok(reference.name);
     assert.ok(reference.sourceLinks.some(link => /^https:\/\//.test(link.url)), reference.id);

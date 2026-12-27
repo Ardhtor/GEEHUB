@@ -14,6 +14,7 @@ from physique_reference_library import (
     build_physique_reference_context,
     list_physique_reference_assets,
     load_physique_reference_library,
+    load_masculine_appeal_model,
     resolve_physique_references,
 )
 
@@ -22,6 +23,12 @@ class PhysiqueReferenceLibraryTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.registry = load_physique_reference_library()
+
+    def test_masculine_appeal_model_is_the_central_design_objective(self):
+        model = load_masculine_appeal_model()
+        self.assertEqual(model["priority"], "centerpiece")
+        dimension_ids = {item["id"] for item in model["dimensions"]}
+        self.assertTrue({"face", "physique", "bearing", "movement", "presence", "appeal"}.issubset(dimension_ids))
 
     def test_registry_has_unique_source_ids(self):
         ids = [reference["id"] for reference in self.registry["references"]]

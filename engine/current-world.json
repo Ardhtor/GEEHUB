@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 934,
-  "updated_at": "2026-12-27T16:35:17.438342+00:00",
+  "event_count": 936,
+  "updated_at": "2026-12-27T17:20:48.214977+00:00",
   "current_location": {
     "id": "male-harem",
     "name": "MALE HAREM",
@@ -24,9 +24,9 @@
       "at": "2026-12-27T16:35:17.285884+00:00"
     },
     "TYLER": {
-      "last_event_id": "world-pulse-000545",
+      "last_event_id": "world-pulse-000552",
       "type": "EVENT",
-      "at": "2026-12-26T22:40:53.868642+00:00"
+      "at": "2026-12-27T17:20:48.058648+00:00"
     },
     "KIRK": {
       "last_event_id": "world-pulse-000546",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00382",
+    "id": "northgate-campus-00383",
     "type": "EVENT",
-    "title": "THE BODY CULTURE CONVERSATION",
-    "body": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
-    "at": "2026-12-27T16:35:17.438342+00:00",
+    "title": "THE MUSIC SOCIETY REHEARSAL",
+    "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
+    "at": "2026-12-27T17:20:48.214977+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "world-pulse-000502",
-      "type": "EVENT",
-      "title": "world-pulse-000502",
-      "body": "SETH: Founders Dormitory gathers around a sheltered quadrangle of brick, oak and climbing ivy. Warm light falls from the common rooms; shoes wait by the entrance, mugs dry beside the shared kitchen sink, and jackets hang over chair backs.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
-      "at": "2026-12-19T11:47:41.391434+00:00",
-      "source": "tractus-world-engine"
-    },
-    {
-      "id": "northgate-campus-00333",
-      "type": "EVENT",
-      "title": "OPEN GYM AND RECOVERY",
-      "body": "The Commons holds an open session for anyone who wants to train. Experienced students help newcomers set up safely, and the recovery wing stays busy with stretching and quiet conversation. The strongest presence in the room is not a contest; it is the ease of people who know one another.",
-      "at": "2026-12-19T11:47:41.530545+00:00",
-      "source": "northgate-campus-engine"
-    },
     {
       "id": "world-pulse-000503",
       "type": "EVENT",
@@ -857,15 +841,31 @@
       "body": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
       "at": "2026-12-27T16:35:17.438342+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000552",
+      "type": "EVENT",
+      "title": "world-pulse-000552",
+      "body": "NICK: A detail returns in BEEFYTHIQ: The mirror keeps his familiar face above a wider chest. A doorway that fitted yesterday sits closer to the shoulder today; the room records the difference as a new baseline.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was creative/luke-bwomph.json.",
+      "at": "2026-12-27T17:20:48.058648+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00383",
+      "type": "EVENT",
+      "title": "THE MUSIC SOCIETY REHEARSAL",
+      "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
+      "at": "2026-12-27T17:20:48.214977+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
     "cycle": 138,
-    "pulse": 551,
-    "phase": "INHALE",
-    "world_phase": "ATMOSPHERE",
+    "pulse": 552,
+    "phase": "HOLD",
+    "world_phase": "MEMORY",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "take in the current place and its conditions"
+    "meaning": "retain a detail without forcing change"
   }
 }

@@ -1,0 +1,30 @@
+{
+  "id": "world-production-000552",
+  "created_at": "2026-12-27T17:20:48.058648+00:00",
+  "source": "GEEHUB autonomous world engine",
+  "kind": "world-production",
+  "title": "MEMORY / BEEFYTHIQ / lore/DEEP_LORE.md",
+  "content": "NICK: A detail returns in BEEFYTHIQ: The mirror keeps his familiar face above a wider chest. A doorway that fitted yesterday sits closer to the shoulder today; the room records the difference as a new baseline.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was creative/luke-bwomph.json.",
+  "production_note": "The world resolved its memory rule and retained the earlier state. Breath hold / cycle 138.",
+  "lineage": {
+    "pulse": 552,
+    "actor": "TYLER",
+    "world": "BEEFYTHIQ",
+    "region_id": "beefythiq",
+    "source": "lore/DEEP_LORE.md",
+    "phase": "MEMORY",
+    "breath": {
+      "cycle": 138,
+      "pulse": 552,
+      "phase": "HOLD",
+      "world_phase": "MEMORY",
+      "target_interval_minutes": 15,
+      "cycle_minutes": 60,
+      "meaning": "retain a detail without forcing change"
+    },
+    "relation": null
+  },
+  "canon": "unclassified",
+  "dreamable": true,
+  "next_action": "continue the retained world state"
+}

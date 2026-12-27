@@ -14,6 +14,8 @@ const registryPath = path.join(root, 'characters/PHYSIQUE_REFERENCE_SOURCES.json
 const profilesPath = path.join(root, 'characters/PHYSIQUE_IMAGE_PROFILES.json');
 const adapterPath = path.join(root, 'engine/physique-prompt-adapter.js');
 const workerPath = path.join(root, 'engine/image-worker.js');
+const sourceReviewPath = path.join(root, 'engine/video/source-review.js');
+const riggedCharacterPath = path.join(root, 'engine/video/rigged_character.py');
 
 const registry = JSON.parse(fs.readFileSync(registryPath, 'utf8'));
 const profiles = JSON.parse(fs.readFileSync(profilesPath, 'utf8'));
@@ -89,4 +91,21 @@ test('shared access module resolves records, assets and compact engine context',
   const context = buildPhysiqueReferenceContext(loaded, ['pete-hartin']);
   assert.equal(context[0].id, 'pete-hartin');
   assert.ok(context[0].assetRecords.length >= 1);
+});
+
+test('source review intake binds local frame samples to the shared registry', () => {
+  const review = fs.readFileSync(sourceReviewPath, 'utf8');
+  assert.doesNotThrow(() => new Function(review));
+  assert.match(review, /PHYSIQUE_REFERENCE_SOURCES\.json/);
+  assert.match(review, /geehub\.source-review\.v2/);
+  assert.match(review, /local_file_match_confirmed/);
+  assert.match(review, /frames_sampled/);
+});
+
+test('Blender rig stores selected source lineage without applying unreviewed geometry', () => {
+  const rig = fs.readFileSync(riggedCharacterPath, 'utf8');
+  assert.match(rig, /physique_reference_library/);
+  assert.match(rig, /reference_ids=None/);
+  assert.match(rig, /physique_reference_context/);
+  assert.match(rig, /physique_reference_media_loaded.*False/);
 });

@@ -131,7 +131,7 @@
         {
           "assetId": "pete-hartin-muscle-strength-back-session-2026",
           "mediaType": "video",
-          "title": "Is the Row The Best Exercises For Growing Your Back? | Pete Hartin",
+          "title": "Pete Hartin — Muscle & Strength heavy pull-day video",
           "url": "https://www.youtube.com/watch?v=Ihb34AlqqSU",
           "publisher": "Muscle & Strength",
           "publishedAt": "2026-12-18",
@@ -143,7 +143,8 @@
           ],
           "frameAnnotations": [],
           "rightsNote": "Do not substitute third-party mirrors for the publisher's canonical asset.",
-          "reviewStatus": "indexed-not-visually-reviewed"
+          "reviewStatus": "indexed-not-visually-reviewed",
+          "metadataNote": "The publisher's video ID is cross-listed with differing display titles by third-party indexes. Confirm the current YouTube title and exact chapters when retrieving; use only the original YouTube URL."
         }
       ],
       "reviewStatus": "assets-indexed-not-visually-reviewed",
@@ -384,8 +385,26 @@
         "select matching contest year and conditioning state",
         "verify front, side and rear proportions"
       ],
-      "assetRecords": [],
-      "reviewStatus": "source-channel-verified-awaiting-asset-selection",
+      "assetRecords": [
+        {
+          "assetId": "marco-sarcone-posing-check-2025",
+          "mediaType": "instagram-reel",
+          "title": "Posing check with my coach",
+          "url": "https://www.instagram.com/reel/DFbExgJonl0/",
+          "publisher": "Marco Sarcone (@marcosarcone_ifbbpro)",
+          "publishedAt": "2025-01-29",
+          "access": "creator-published public Instagram reel; direct post URL identified in public index",
+          "usefulViews": [
+            "posing check",
+            "full-body muscular presentation",
+            "condition and proportions at this preparation stage"
+          ],
+          "frameAnnotations": [],
+          "rightsNote": "Use the original creator post; do not scrape or locally retain without permission.",
+          "reviewStatus": "indexed-not-visually-reviewed"
+        }
+      ],
+      "reviewStatus": "assets-indexed-not-visually-reviewed",
       "discoveryCheckedAt": "2026-12-27"
     },
     {
@@ -710,7 +729,8 @@
       "Derek Lunsford — creator-published offseason back session",
       "Chris Bumstead — creator-published posing routine",
       "Jay Cutler — publisher-hosted photo galleries",
-      "Eric Janicki — NPC News Online contest gallery"
+      "Eric Janicki — NPC News Online contest gallery",
+      "Marco Sarcone — creator-published posing check on Instagram"
     ]
   }
 }

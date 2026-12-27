@@ -112,3 +112,24 @@ The default deliverable is a finished, intentional image, not a collage of unrel
 ## Acceptance test
 
 A character's image mapping is ready for production only when a reviewer can identify the man, recognize the intended reference-derived proportions, distinguish him from the other men, and see that those proportions remain coherent in the requested scene or growth stage. If the image merely looks like “a very muscular man,” the mapping has failed.
+
+
+## Shared source registry for every engine
+
+The canonical, machine-readable source collection is **[PHYSIQUE_REFERENCE_SOURCES.json](./PHYSIQUE_REFERENCE_SOURCES.json)**. It is the shared entry point for research, image generation, sculpting, rigging, animation and evaluation. Do not create engine-specific copies of these records.
+
+The registry currently indexes Pete Hartin, Iain Valliere, Derek Lunsford, Mike Thurston, Marco Sarcone, Jay Cutler, Eric Janicki, Martin Fitzwater and Chris Bumstead. Each record contains public creator or federation access points, a selected modelling focus, retrieval targets, unresolved work and an explicit review state. A source link means the source is discoverable; it does **not** mean that images have already been downloaded, inspected or approved.
+
+### Shared engine contract
+
+1. Resolve the reference by its stable ID in `PHYSIQUE_REFERENCE_SOURCES.json`.
+2. Retrieve public material from the listed creator or federation source, respecting platform access and rights. Do not bypass logins, paywalls, DRM or other restrictions.
+3. Record each exact image or video as an asset entry with its original URL, creator/publisher, publication date when known, retrieval date, media type, pose/event, timestamp or frame locator, and rights/access notes.
+4. Record visible observations separately from interpretation. Use `observed`, `cross-view-supported`, `interpretation` and `unresolved` evidence levels. Do not invent height, weight, circumference or body-part measurements.
+5. Pass reviewed observations and selected reference IDs to the existing image prompt adapter and sculpt/animation pipeline. The source man's identity is not the generated character's identity.
+6. Preserve the existing body prototype as the common target. Apply only selected proportional relationships; never average the men into a generic composite.
+7. Write derived observations and generated artifacts with provenance so every engine can reuse the same reviewed material.
+
+The existing `engine/physique-prompt-adapter.js` now accepts an optional `referenceSources` array and includes selected source guidance and provenance IDs in the assembled prompt metadata. The existing character-specific `PHYSIQUE_IMAGE_PROFILES.json` remains separate: it describes fictional character identity, while the new registry describes real-world source references.
+
+**Current state:** source discovery is populated; asset-level retrieval, frame annotation, multi-view anatomical review and prototype-specific transfer are still pending. Do not mark a reference as visually reviewed until those steps have actually happened.

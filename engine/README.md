@@ -126,7 +126,7 @@ This is the local navigation page for `engine/`. The lists below link to immedia
 - [`innervation_cues.jsonl`](./innervation_cues.jsonl)
 - [`revision_history.jsonl`](./revision_history.jsonl)
 
-### MD (14)
+### MD (15)
 
 - [`BOOK_CREATION_ENGINE.md`](./BOOK_CREATION_ENGINE.md)
 - [`DROPBOX_BRIDGE.md`](./DROPBOX_BRIDGE.md)
@@ -139,6 +139,7 @@ This is the local navigation page for `engine/`. The lists below link to immedia
 - [`MUSIC_SAMPLING.md`](./MUSIC_SAMPLING.md)
 - [`PLACE_ACTIVITY_PROJECTION.md`](./PLACE_ACTIVITY_PROJECTION.md)
 - [`PEC_CIRCUIT.md`](./PEC_CIRCUIT.md)
+- [`PRODUCTION_CONTRACT.md`](./PRODUCTION_CONTRACT.md)
 - [`RECURSIVE_NARRATIVE_CONTROL.md`](./RECURSIVE_NARRATIVE_CONTROL.md)
 - [`UNFINISHED.md`](./UNFINISHED.md)
 - [`VOCAL_FREQUENCY_ATLAS.md`](./VOCAL_FREQUENCY_ATLAS.md)

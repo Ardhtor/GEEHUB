@@ -132,10 +132,10 @@
           "assetId": "pete-hartin-muscle-strength-back-session-2026",
           "mediaType": "video",
           "title": "Is the Row The Best Exercises For Growing Your Back? | Pete Hartin",
-          "url": "https://www.muscleandstrength.com/",
+          "url": "https://www.youtube.com/watch?v=Ihb34AlqqSU",
           "publisher": "Muscle & Strength",
           "publishedAt": "2026-12-18",
-          "access": "publisher source identified; exact canonical video URL still to be resolved",
+          "access": "public YouTube video published by Muscle & Strength; canonical video ID cross-checked against channel video index",
           "usefulViews": [
             "back training",
             "barbell row and chest-supported row movement",
@@ -143,7 +143,7 @@
           ],
           "frameAnnotations": [],
           "rightsNote": "Do not substitute third-party mirrors for the publisher's canonical asset.",
-          "reviewStatus": "publisher-item-identified-url-pending"
+          "reviewStatus": "indexed-not-visually-reviewed"
         }
       ],
       "reviewStatus": "assets-indexed-not-visually-reviewed",

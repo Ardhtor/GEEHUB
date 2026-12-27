@@ -1,0 +1,219 @@
+{
+  "schema": "geehub.masculine-appeal/1",
+  "version": "1.0.0",
+  "status": "active-design-centerpiece",
+  "title": "Masculine Appeal",
+  "purpose": "Make the complete visual and embodied appeal of an adult man the primary design objective across character design, image generation, sculpting, rigging, animation and evaluation. Muscular development is one expressive component, not the whole objective.",
+  "priority": "centerpiece",
+  "designThesis": "Build a compelling, recognizable man whose face, physique, bearing, movement, styling and expression feel like one coherent presence: handsome, physically substantial, alive, self-possessed and individually memorable—not a generic bodybuilder assembled from isolated measurements.",
+  "dimensions": [
+    {
+      "id": "face",
+      "label": "Face and expression",
+      "priority": "co-primary",
+      "controls": [
+        "facial structure",
+        "eyes and gaze",
+        "brow and expression",
+        "smile and mouth",
+        "facial hair",
+        "age presentation"
+      ],
+      "reviewQuestions": [
+        "Is the face distinctive and appealing at ordinary viewing distance?",
+        "Does expression feel alive and self-possessed?",
+        "Does identity remain stable through body and camera changes?"
+      ],
+      "guardrail": "Never overwrite target identity from a physique reference."
+    },
+    {
+      "id": "physique",
+      "label": "Physique and silhouette",
+      "priority": "co-primary",
+      "controls": [
+        "skeletal frame",
+        "whole-body proportions",
+        "muscle distribution",
+        "fullness and density",
+        "conditioning",
+        "skin and anatomical transitions"
+      ],
+      "reviewQuestions": [
+        "Does the whole body read as a coherent desirable form?",
+        "Do frame, shoulders, chest, waist, arms, back and legs balance as one silhouette?",
+        "Does mass feel integrated and weight-bearing?"
+      ],
+      "guardrail": "Do not optimize regions independently or sacrifice whole-body harmony."
+    },
+    {
+      "id": "bearing",
+      "label": "Bearing and posture",
+      "priority": "co-primary",
+      "controls": [
+        "stance",
+        "spinal carriage",
+        "shoulder set",
+        "head carriage",
+        "weight distribution",
+        "relaxed versus posed state"
+      ],
+      "reviewQuestions": [
+        "Does he occupy space naturally and confidently?",
+        "Can his size read when relaxed, not only flexing?",
+        "Does stance communicate balance and ease?"
+      ],
+      "guardrail": "Avoid permanent flexing, exaggerated swagger and unnatural heroic posture."
+    },
+    {
+      "id": "movement",
+      "label": "Movement and gesture",
+      "priority": "co-primary",
+      "controls": [
+        "gait",
+        "turns",
+        "pose transitions",
+        "hand gestures",
+        "tempo",
+        "inertia and follow-through"
+      ],
+      "reviewQuestions": [
+        "Does he move like a person inhabiting a large body?",
+        "Are turns, gait, reach and gestures fluid and weighted?",
+        "Does manner remain identifiable across actions?"
+      ],
+      "guardrail": "A still image cannot establish movement; use reviewed moving footage."
+    },
+    {
+      "id": "presentation",
+      "label": "Grooming and styling",
+      "priority": "supporting",
+      "controls": [
+        "hair",
+        "facial hair",
+        "skin presentation",
+        "clothing fit",
+        "tattoos",
+        "grooming"
+      ],
+      "reviewQuestions": [
+        "Do styling choices reinforce the intended appeal?",
+        "Are identity markers specific to the target rather than copied indiscriminately?"
+      ],
+      "guardrail": "Transfer styling selectively; do not treat another person's identity markers as generic anatomy."
+    },
+    {
+      "id": "presence",
+      "label": "Presence and charisma",
+      "priority": "co-primary",
+      "controls": [
+        "gaze",
+        "expression",
+        "composure",
+        "expressiveness",
+        "social distance",
+        "physical ease"
+      ],
+      "reviewQuestions": [
+        "Does he feel present rather than like an anatomical display?",
+        "Is there a legible visible quality such as warmth, intensity, ease, playfulness, reserve or command?",
+        "Does that quality persist when he is not performing?"
+      ],
+      "guardrail": "Describe visible presentation, not private personality or unsupported psychological claims."
+    },
+    {
+      "id": "appeal",
+      "label": "Overall aesthetic appeal",
+      "priority": "primary-integrator",
+      "controls": [
+        "harmony",
+        "distinctiveness",
+        "beauty or ruggedness",
+        "maturity",
+        "proportion coherence",
+        "scene-level presence"
+      ],
+      "reviewQuestions": [
+        "Do all dimensions combine into a memorable attractive whole?",
+        "Does appeal hold across front, side, three-quarter, rear and ordinary scenes?",
+        "Is he compelling without flattering camera tricks?"
+      ],
+      "guardrail": "No single attractiveness score; evaluate with specific observations and multiple views."
+    }
+  ],
+  "referenceMethod": {
+    "rule": "Treat each real-person reference as a distinct source of selected traits, never as a template to copy wholesale.",
+    "transferDimensions": [
+      "face",
+      "physique",
+      "bearing",
+      "movement",
+      "presentation",
+      "presence",
+      "appeal"
+    ],
+    "noAveraging": true,
+    "separateObservationFromInterpretation": true,
+    "evidenceRequired": [
+      "source identity and URL",
+      "date or era",
+      "view or camera angle",
+      "still or moving media",
+      "timestamp or frame reference",
+      "confidence",
+      "reviewer note"
+    ],
+    "periodConsistency": "Do not blend different physique eras, conditioning states or grooming periods without explicitly selecting a composite target direction.",
+    "identityBoundary": "Preserve target character identity and the existing body prototype. Borrow appeal qualities; do not clone a real person's face or identity."
+  },
+  "productionOrder": [
+    "Establish target identity and intended appeal before adjusting anatomy.",
+    "Set whole-body silhouette and proportion relationships before regional enlargement.",
+    "Establish face, expression, bearing and posture in the same design pass.",
+    "Use movement tests to validate that the body carries its mass naturally.",
+    "Apply grooming, styling and surface detail as coherent finishing choices.",
+    "Review the complete man in ordinary scenes and neutral turnarounds, not only idealized bodybuilding poses."
+  ],
+  "evaluation": {
+    "status": "criteria-defined-not-yet-scored",
+    "rubric": [
+      {
+        "id": "recognizable-whole",
+        "criterion": "Target remains recognizable across views and states."
+      },
+      {
+        "id": "coherent-silhouette",
+        "criterion": "Whole-body proportions form a coherent appealing silhouette."
+      },
+      {
+        "id": "face-presence",
+        "criterion": "Face and expression remain specific, alive and appealing."
+      },
+      {
+        "id": "natural-bearing",
+        "criterion": "Posture and weight distribution feel comfortable and self-possessed."
+      },
+      {
+        "id": "embodied-motion",
+        "criterion": "Movement communicates mass, balance, ease and continuity."
+      },
+      {
+        "id": "distinctive-appeal",
+        "criterion": "The man has a memorable visual signature rather than generic styling."
+      },
+      {
+        "id": "scene-resilience",
+        "criterion": "Appeal holds in ordinary lighting, neutral camera angles and non-posing scenes."
+      }
+    ],
+    "scoring": "Use evidence and reviewer notes per criterion. Do not fabricate numerical scores before human review."
+  },
+  "constraints": [
+    "Adult male subjects only.",
+    "The existing body prototype remains the geometry foundation until explicitly revised.",
+    "Do not make extreme size the default answer to every request.",
+    "Do not flatten masculine appeal into aggression, dominance or permanent flexing.",
+    "Do not assume all attractive men share one face, physique, haircut or personality.",
+    "Preserve natural skin, believable anatomy, joints, hands, feet and movement.",
+    "Distinguish source observation, design interpretation, target decision and unresolved uncertainty."
+  ]
+}

@@ -19,7 +19,10 @@ import bpy
 ENGINE_ROOT = Path(__file__).resolve().parents[1]
 if str(ENGINE_ROOT) not in sys.path:
     sys.path.insert(0, str(ENGINE_ROOT))
-from physique_reference_library import load_physique_reference_library, build_physique_reference_context
+from physique_reference_library import (
+    load_physique_reference_library, build_physique_reference_context,
+    load_masculine_appeal_model,
+)
 
 
 def _mat(name, color, roughness=0.48, subsurface=0.0):
@@ -268,6 +271,8 @@ def build_rigged_character(name="GEEHUB / rigged base", animate=False,
         reference_ids = os.environ.get("GEEHUB_PHYSIQUE_REFERENCE_IDS", "")
     registry = load_physique_reference_library()
     reference_context = build_physique_reference_context(registry, reference_ids)
+    appeal_model = load_masculine_appeal_model()
+    appeal_json = json.dumps(appeal_model, ensure_ascii=False, separators=(",", ":"))
     selected_ids = [reference["id"] for reference in reference_context]
     context_json = json.dumps(reference_context, ensure_ascii=False, separators=(",", ":"))
     mesh = _anatomy_surface(name)
@@ -280,6 +285,9 @@ def build_rigged_character(name="GEEHUB / rigged base", animate=False,
         obj["physique_reference_review_required"] = any(
             reference.get("reviewStatus") != "visually-reviewed" for reference in reference_context
         )
+        obj["masculine_appeal_model"] = "characters/MASCULINE_APPEAL_MODEL.json"
+        obj["masculine_appeal_priority"] = appeal_model.get("priority", "centerpiece")
+        obj["masculine_appeal_context"] = appeal_json
     scene = bpy.context.scene
     scene["physique_reference_registry"] = "characters/PHYSIQUE_REFERENCE_SOURCES.json"
     scene["physique_reference_ids"] = json.dumps(selected_ids)
@@ -288,6 +296,9 @@ def build_rigged_character(name="GEEHUB / rigged base", animate=False,
     scene["physique_reference_review_required"] = any(
         reference.get("reviewStatus") != "visually-reviewed" for reference in reference_context
     )
+    scene["masculine_appeal_model"] = "characters/MASCULINE_APPEAL_MODEL.json"
+    scene["masculine_appeal_priority"] = appeal_model.get("priority", "centerpiece")
+    scene["masculine_appeal_context"] = appeal_json
     if animate:
         scene = bpy.context.scene
         start_frame = max(1, int(start_frame))

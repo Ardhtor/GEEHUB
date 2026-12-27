@@ -374,6 +374,17 @@
       "mike-ohearn",
       "rich-piana"
     ],
-    "reference_usage_policy": "Separate physique mass, facial presentation, grooming/tattoos, posture and expressive bearing into independently selected traits; preserve target identity and prototype geometry."
+    "reference_usage_policy": "Separate physique mass, facial presentation, grooming/tattoos, posture and expressive bearing into independently selected traits; preserve target identity and prototype geometry.",
+    "appeal_framework": "characters/PHYSIQUE_REFERENCE_SOURCES.json#appealFramework",
+    "appeal_dimensions": [
+      "face-and-expression",
+      "physique-and-silhouette",
+      "bearing-and-posture",
+      "movement-and-gesture",
+      "grooming-and-styling",
+      "presence-and-charisma",
+      "aesthetic-appeal"
+    ],
+    "appeal_transfer_rule": "Treat each reference as a distinctive whole-person visual signature. Select face, physique, bearing, movement, styling and presence traits independently; never reduce appeal to muscle size or average references into a generic composite. Curatorial profiles are not verified observations until source media is reviewed."
   }
 }

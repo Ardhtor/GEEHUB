@@ -81,12 +81,17 @@
         "dense polished bodybuilding presence",
         "imposing mature mass"
       ],
-      "transferPolicy": "Preserve the existing Chris Bumstead and Mike O'Hearn design lineage. Derek Lunsford may inform a separately selected feature only; never replace the established lineage.",
+      "transferPolicy": "Preserve the established Chris Bumstead and Mike O'Hearn design lineage, with Rich Piana available as an additional selective reference for rugged charisma, expressive bearing and visual identity cues. Apply each trait independently; never replace Robert's established identity or the existing body prototype.",
       "unresolved": [
         "specific facial and hair anchors",
         "exact muscle distribution",
         "measurements",
         "verified front-side-rear reference"
+      ],
+      "referenceSourceIds": [
+        "chris-bumstead",
+        "mike-ohearn",
+        "rich-piana"
       ]
     },
     {

@@ -1,0 +1,79 @@
+{
+  "id": "scheduled-recording-00334",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "beefythiq",
+  "position": {
+    "x": 47,
+    "y": 17,
+    "z": 0
+  },
+  "camera": {
+    "x": 47,
+    "y": 17,
+    "z": 1.7,
+    "heading": 122,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "joseph",
+    "scale": 23.9,
+    "priorScale": 23.78,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 23.9,
+    "clearance": 0.0418,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 1,
+    "relation": "THE ROOM GETS SMALLER"
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "facility",
+      "name": "THE FACILITY"
+    },
+    {
+      "type": "region",
+      "id": "beefythiq",
+      "name": "BEEFYTHIQ"
+    },
+    {
+      "type": "relation",
+      "title": "THE ROOM GETS SMALLER"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 23.78,
+      "to": 23.9
+    },
+    {
+      "property": "location.regionId",
+      "from": "facility",
+      "to": "beefythiq",
+      "relation": "THE ROOM GETS SMALLER"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0421,
+      "to": 0.0418
+    }
+  ],
+  "intent": "LONG PLAY / THE FACILITY → BEEFYTHIQ / JOSEPH",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 334,
+    "previousRegionId": "facility",
+    "regionId": "beefythiq",
+    "relation": "THE ROOM GETS SMALLER",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 23.78,
+    "scaleBaselineTo": 23.9
+  },
+  "timestamp": "2026-12-27T16:32:52.237Z"
+}

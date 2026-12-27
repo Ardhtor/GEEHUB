@@ -11,8 +11,16 @@
 <header><a href="./imagine-studio.html" aria-label="Back">←</a><div class="brand" aria-hidden="true">◉</div><span class="status">LOCAL</span></header>
 
 <section class="source-select">
+<label for="referenceId">PHYSIQUE REFERENCE</label>
+<select id="referenceId"><option value="">UNASSIGNED / GENERAL SOURCE</option></select>
+<label for="assetId">INDEXED MEDIA ITEM</label>
+<select id="assetId"><option value="">SELECT A REFERENCE FIRST</option></select>
+<label for="sourceUrl">ORIGINAL SOURCE URL</label>
+<input id="sourceUrl" type="url" placeholder="https://...">
 <label for="sourceFile">SOURCE VIDEO</label>
 <input id="sourceFile" type="file" accept="video/*">
+<label for="sourceMatchConfirmed">CONFIRM MATCH</label>
+<div><input id="sourceMatchConfirmed" type="checkbox"> <small>The selected local video is the indexed source item above.</small></div>
 <label for="dropboxPath">DROPBOX PATH / OPTIONAL</label>
 <input id="dropboxPath" type="text" placeholder="/GEEHUB/production/.../source.mp4">
 <label for="projectId">PROJECT ID</label>

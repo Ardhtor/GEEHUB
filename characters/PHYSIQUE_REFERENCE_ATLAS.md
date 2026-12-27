@@ -149,3 +149,8 @@ The Blender-side counterpart is `engine/physique_reference_library.py`. The exis
 This integration deliberately does not deform the mesh from unreviewed source notes. It does not download media, and its `physique_reference_media_loaded` flag remains false until actual media is supplied to a modelling process. Geometry changes still require reviewed, multi-view observations and an explicit modelling decision.
 
 The JavaScript and Python access modules expose the same core operations: load the registry, resolve stable IDs, enumerate indexed media and build a compact source context. Tests cover registry integrity, selection, provenance propagation and image-worker integration.
+
+
+### Reference-bound source review
+
+The existing `engine/video/source-review.html` intake now reads the canonical registry and lets a reviewer bind a local video to a stable reference ID and indexed media item. It exports a `geehub.source-review.v2` contact-sheet report with timestamps, source URL, publisher, rights status and explicit local-file match confirmation. The report remains local-only; it does not upload or modify the source file, fetch a URL, calculate a hash or promote an asset to visually reviewed. See `engine/video/SOURCE_INSPECTION.md` for the workflow and evidence boundary.

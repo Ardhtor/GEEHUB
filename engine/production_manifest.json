@@ -386,5 +386,16 @@
       "aesthetic-appeal"
     ],
     "appeal_transfer_rule": "Treat each reference as a distinctive whole-person visual signature. Select face, physique, bearing, movement, styling and presence traits independently; never reduce appeal to muscle size or average references into a generic composite. Curatorial profiles are not verified observations until source media is reviewed."
-  }
+  },
+  "masculine_appeal_model": "characters/MASCULINE_APPEAL_MODEL.json",
+  "masculine_appeal_priority": "centerpiece",
+  "masculine_appeal_consumers": [
+    "image-generation",
+    "character-profiles",
+    "sculpting",
+    "rigging",
+    "animation",
+    "evaluation"
+  ],
+  "masculine_appeal_rule": "The complete man's appeal is the primary objective. Face, physique, bearing, movement, grooming/styling, presence and overall harmony are co-designed; muscularity is one component. Preserve target identity and existing prototype geometry."
 }

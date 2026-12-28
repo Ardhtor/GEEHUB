@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-28T01:10:59.538Z",
+  "generated": "2026-12-28T08:14:13.438Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00337",
+      "at": "2026-12-28T08:14:13.438Z",
+      "from": "geehub-long-play",
+      "to": "tyler",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / ATHLETIC COMMONS → NORTHGATE UNIVERSITY / TYLER",
+      "body": "The world crossed the existing relation \"STRENGTH WITHOUT CONFLICT\" from ATHLETIC COMMONS into NORTHGATE UNIVERSITY. Scale increased from 23.97× to 24.02×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00337",
+      "live": true,
+      "regionId": "northgate-university",
+      "previousRegionId": "athletic-commons",
+      "relation": "STRENGTH WITHOUT CONFLICT"
+    },
     {
       "id": "scheduled-long-play-00336",
       "at": "2026-12-28T01:10:59.538Z",
@@ -1488,21 +1503,6 @@
       "regionId": "founders-dormitory",
       "previousRegionId": "cat-gardens",
       "relation": "THE DORM GARDEN PATH"
-    },
-    {
-      "id": "scheduled-long-play-00237",
-      "at": "2026-11-24T10:46:55.140Z",
-      "from": "geehub-long-play",
-      "to": "tyler",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / CEDAR HOUSE → THE COMMON TABLE / TYLER",
-      "body": "The world crossed the existing relation \"A TABLE IS SET\" from CEDAR HOUSE into THE COMMON TABLE. Scale increased from 17.57× to 17.62×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00237",
-      "live": true,
-      "regionId": "common-table",
-      "previousRegionId": "cedar-house",
-      "relation": "A TABLE IS SET"
     }
   ]
 }

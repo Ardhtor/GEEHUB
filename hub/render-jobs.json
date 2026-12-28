@@ -2,6 +2,48 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-sound-00336",
+      "type": "SOUND",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00336.json",
+      "route": {
+        "from": "northgate-university",
+        "to": "athletic-commons",
+        "relation": "STRENGTH WITHOUT CONFLICT"
+      },
+      "target": "sound",
+      "output": "inherited world sound state",
+      "created": "2026-12-28T01:10:59.538Z"
+    },
+    {
+      "id": "scheduled-video-00336",
+      "type": "VIDEO",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00336.json",
+      "route": {
+        "from": "northgate-university",
+        "to": "athletic-commons",
+        "relation": "STRENGTH WITHOUT CONFLICT"
+      },
+      "target": "video",
+      "output": "inherited world video state",
+      "created": "2026-12-28T01:10:59.538Z"
+    },
+    {
+      "id": "scheduled-space-00336",
+      "type": "SPACE",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00336.json",
+      "route": {
+        "from": "northgate-university",
+        "to": "athletic-commons",
+        "relation": "STRENGTH WITHOUT CONFLICT"
+      },
+      "target": "spatial-perception",
+      "output": "inherited world space state",
+      "created": "2026-12-28T01:10:59.538Z"
+    },
+    {
       "id": "scheduled-sound-00335",
       "type": "SOUND",
       "status": "QUEUED",
@@ -4158,48 +4200,6 @@
       "target": "spatial-perception",
       "output": "inherited world space state",
       "created": "2026-11-24T10:46:55.140Z"
-    },
-    {
-      "id": "scheduled-sound-00236",
-      "type": "SOUND",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00236.json",
-      "route": {
-        "from": "cat-gardens",
-        "to": "cedar-house",
-        "relation": "GOOD LUCK HAS WHISKERS"
-      },
-      "target": "sound",
-      "output": "inherited world sound state",
-      "created": "2026-11-24T00:55:37.628Z"
-    },
-    {
-      "id": "scheduled-video-00236",
-      "type": "VIDEO",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00236.json",
-      "route": {
-        "from": "cat-gardens",
-        "to": "cedar-house",
-        "relation": "GOOD LUCK HAS WHISKERS"
-      },
-      "target": "video",
-      "output": "inherited world video state",
-      "created": "2026-11-24T00:55:37.628Z"
-    },
-    {
-      "id": "scheduled-space-00236",
-      "type": "SPACE",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00236.json",
-      "route": {
-        "from": "cat-gardens",
-        "to": "cedar-house",
-        "relation": "GOOD LUCK HAS WHISKERS"
-      },
-      "target": "spatial-perception",
-      "output": "inherited world space state",
-      "created": "2026-11-24T00:55:37.628Z"
     }
   ]
 }

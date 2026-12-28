@@ -12863,7 +12863,7 @@
       "relation": null,
       "next_region": null,
       "pressure": 0.96,
-      "memory": 1.0,
+      "memory": 1,
       "status": "OCCURRED_AND_INSCRIBED",
       "occurred_at": "2026-12-27T21:05:48.258330+00:00",
       "inscription": "same-event",
@@ -12892,7 +12892,7 @@
     "bluewater-quay": 14,
     "lantern-market": 15,
     "northgate-library": 15,
-    "athletic-commons": 11
+    "athletic-commons": 12
   },
   "last_visits": {
     "complex": 554,
@@ -12916,7 +12916,7 @@
     "bluewater-quay": 442.5,
     "lantern-market": 441.5,
     "northgate-library": 574,
-    "athletic-commons": 468.5
+    "athletic-commons": 576.5
   },
   "pressure": 0.96,
   "memory": 1,
@@ -12944,29 +12944,42 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 1,
-  "active_region": "northgate-university",
-  "current_phase": "ATMOSPHERE",
+  "phase": 0,
+  "active_region": "athletic-commons",
+  "current_phase": "LONG_PLAY_CROSSING",
   "current_desire_state": "attention",
   "current_question": "What does this place do while nobody intervenes?",
   "current_narrative_rule": "approach extends geography",
   "next_relation": null,
   "long_play": {
-    "cycle": 335,
-    "agent": "chase",
-    "previous_region_id": "northgate-library",
-    "region_id": "northgate-university",
-    "region_name": "NORTHGATE UNIVERSITY",
-    "relation": "THE LATE LAMPS OF NORTHGATE",
+    "cycle": 336,
+    "agent": "luke",
+    "previous_region_id": "northgate-university",
+    "region_id": "athletic-commons",
+    "region_name": "ATHLETIC COMMONS",
+    "relation": "STRENGTH WITHOUT CONFLICT",
     "route_mode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previous_scale": 23.9,
-    "scale": 23.94,
-    "recording": "scheduled-recording-00335",
-    "at": "2026-12-27T21:04:13.617Z"
+    "previous_scale": 23.94,
+    "scale": 23.97,
+    "recording": "scheduled-recording-00336",
+    "at": "2026-12-28T01:10:59.538Z"
   },
-  "last_world_change": "2026-12-27T21:04:13.617Z",
-  "scale": 23.94,
+  "last_world_change": "2026-12-28T01:10:59.538Z",
+  "scale": 23.97,
   "external_events": [
+    {
+      "id": "long-play-00336",
+      "type": "CROSSING",
+      "title": "NORTHGATE UNIVERSITY → ATHLETIC COMMONS",
+      "body": "The world crossed \"STRENGTH WITHOUT CONFLICT\". Scale increased from 23.94× to 23.97×; the earlier location and baseline remain recorded.",
+      "from": "northgate-university",
+      "to": "athletic-commons",
+      "previous_region_id": "northgate-university",
+      "region_id": "athletic-commons",
+      "relation": "STRENGTH WITHOUT CONFLICT",
+      "source": "long-play",
+      "at": "2026-12-28T01:10:59.538Z"
+    },
     {
       "id": "long-play-00335",
       "type": "CROSSING",
@@ -14253,19 +14266,6 @@
       "relation": "A TABLE IS SET",
       "source": "long-play",
       "at": "2026-11-24T10:46:55.140Z"
-    },
-    {
-      "id": "long-play-00236",
-      "type": "CROSSING",
-      "title": "CAT GARDENS → CEDAR HOUSE",
-      "body": "The world crossed \"GOOD LUCK HAS WHISKERS\". Scale increased from 17.54× to 17.57×; the earlier location and baseline remain recorded.",
-      "from": "cat-gardens",
-      "to": "cedar-house",
-      "previous_region_id": "cat-gardens",
-      "region_id": "cedar-house",
-      "relation": "GOOD LUCK HAS WHISKERS",
-      "source": "long-play",
-      "at": "2026-11-24T00:55:37.628Z"
     }
   ],
   "last_action": "write-the-unentered-place",

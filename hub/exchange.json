@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-27T21:04:13.617Z",
+  "generated": "2026-12-28T01:10:59.538Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00336",
+      "at": "2026-12-28T01:10:59.538Z",
+      "from": "geehub-long-play",
+      "to": "luke",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / NORTHGATE UNIVERSITY → ATHLETIC COMMONS / LUKE",
+      "body": "The world crossed the existing relation \"STRENGTH WITHOUT CONFLICT\" from NORTHGATE UNIVERSITY into ATHLETIC COMMONS. Scale increased from 23.94× to 23.97×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00336",
+      "live": true,
+      "regionId": "athletic-commons",
+      "previousRegionId": "northgate-university",
+      "relation": "STRENGTH WITHOUT CONFLICT"
+    },
     {
       "id": "scheduled-long-play-00335",
       "at": "2026-12-27T21:04:13.617Z",
@@ -1488,21 +1503,6 @@
       "regionId": "common-table",
       "previousRegionId": "cedar-house",
       "relation": "A TABLE IS SET"
-    },
-    {
-      "id": "scheduled-long-play-00236",
-      "at": "2026-11-24T00:55:37.628Z",
-      "from": "geehub-long-play",
-      "to": "luke",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / CAT GARDENS → CEDAR HOUSE / LUKE",
-      "body": "The world crossed the existing relation \"GOOD LUCK HAS WHISKERS\" from CAT GARDENS into CEDAR HOUSE. Scale increased from 17.54× to 17.57×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00236",
-      "live": true,
-      "regionId": "cedar-house",
-      "previousRegionId": "cat-gardens",
-      "relation": "GOOD LUCK HAS WHISKERS"
     }
   ]
 }

@@ -2,6 +2,23 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-image-00336",
+      "status": "QUEUED",
+      "type": "IMAGE",
+      "sourceRecording": "./recordings/scheduled-recording-00336.json",
+      "map": "./spatial-world.json",
+      "target": "visual-synthesis",
+      "title": "NORTHGATE UNIVERSITY → ATHLETIC COMMONS / LUKE",
+      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00336. Travel from NORTHGATE UNIVERSITY into ATHLETIC COMMONS through the relation \"STRENGTH WITHOUT CONFLICT\". Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 23.94× to 23.97× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
+      "created": "2026-12-28T01:10:59.538Z",
+      "lineage": {
+        "from": "northgate-university",
+        "to": "athletic-commons",
+        "relation": "STRENGTH WITHOUT CONFLICT",
+        "cycle": 336
+      }
+    },
+    {
       "id": "scheduled-image-00335",
       "status": "QUEUED",
       "type": "IMAGE",
@@ -3382,23 +3399,6 @@
         "to": "deep-lore",
         "relation": "DEPARTURE LEAVES A SHAPE",
         "cycle": 137
-      }
-    },
-    {
-      "id": "scheduled-image-00136",
-      "status": "QUEUED",
-      "type": "IMAGE",
-      "sourceRecording": "./recordings/scheduled-recording-00136.json",
-      "map": "./spatial-world.json",
-      "target": "visual-synthesis",
-      "title": "DISCOVERY → VEYRTHALIS / LUKE",
-      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00136. Travel from DISCOVERY into VEYRTHALIS through the relation \"THE DOOR REMEMBERS\". Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 11.14× to 11.17× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
-      "created": "2026-10-30T15:57:26.821Z",
-      "lineage": {
-        "from": "discovery",
-        "to": "veyrthalis",
-        "relation": "THE DOOR REMEMBERS",
-        "cycle": 136
       }
     }
   ]

@@ -4,12 +4,9 @@
 
 ## Chapter I — The Thought Before the Thing
 
-Joseph had begun to distrust the phrase *I understand*.
+Joseph had begun to distrust the phrase *I understand*. It arrived too quickly, usually just after he had recognised the shape of something and before he had noticed what did not fit. A man would behave in a way Joseph had not predicted; a room would reveal a use he had overlooked; a casual remark would return hours later with a different emphasis. Understanding, he had decided, was less a door than a place one kept revisiting after someone had moved the furniture.
 
-It arrived too quickly. Someone would say something, he would recognize the shape of it, and his mind would close around that recognition as if the matter had been settled. Then the world would do something inconvenient. A man would behave in a way Joseph had not predicted. A room would reveal a purpose he had not seen. A casual remark would stay with him for hours, changing its meaning each time he remembered it.
-
-
-&emsp;&emsp;Outside the eastern room, the day had already found its pace. A kettle clicked off; a door was held for a man carrying a crate; somebody on the landing asked whether the laundry was finished. Joseph liked that the house did not arrange itself around his thoughts. Life continued nearby, available whenever he was ready to rejoin it.
+&emsp;&emsp;The eastern room was already busy. A kettle clicked off in the adjoining kitchen, a man carried a crate through the hall, and somebody on the landing called down to ask about the laundry. Joseph liked that the house did not pause for his thoughts.
 
 He had decided that understanding was not a door one walked through. It was more like a place one kept returning to, finding the furniture moved.
 

@@ -764,3 +764,7 @@ The shared physique atlas now defines both muscular and genital growth as explic
 
 - Book I scene: `novel/REWRITTEN_OPENING.md`
 - Shared anatomy and transformation standard: `characters/PHYSIQUE_REFERENCE_ATLAS.md`
+
+## Book V — Chapter LXXVII, “The Man in the Window” — 28 December 2026
+
+At the survey station after the first bounded observation, Kirk notices a man-shaped figure in the dark window's reflection. The company records independent accounts before discussing it: some see a person, others a distortion, and no one can establish a face or movement. Robert keeps the observation provisional and ends the session for the night. A facilities officer, Ellis, arrives to inspect the heater and explains that the window can reflect a former survey office that once stood beyond the station; he recalls that workers sometimes mistook the reflection for movement in the old building. His recollection is recorded as second-hand pending the site plan, not accepted as a solution. The chapter introduces the station's physical history as a testable lead, extends the anomaly from the clearing to the observation room without confirming a supernatural cause, and preserves the boundary, independent testimony, and ordinary ensemble life.

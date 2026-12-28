@@ -41543,6 +41543,114 @@
       "canon": "unclassified",
       "dreamable": true,
       "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "activity-world-pulse-000577",
+      "created_at": "2026-12-28T01:14:12.708231+00:00",
+      "source": "tractus-world-engine",
+      "kind": "activity-event",
+      "title": "ATHLETIC COMMONS",
+      "content": "SETH: The Athletic Commons is a broad brick-and-glass complex with high timber trusses, bright training floors, a swimming pool, indoor track and recovery rooms. Adult male students train in small groups or alone, greeting familiar faces between sets.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "lineage": {
+        "event_id": "world-pulse-000577",
+        "event": {
+          "id": "world-pulse-000577",
+          "pulse": 577,
+          "time": "2026-12-28T01:14:12.708231+00:00",
+          "actor": "LUKE",
+          "world": "ATHLETIC COMMONS",
+          "region_id": "athletic-commons",
+          "previous_region_id": "athletic-commons",
+          "phase": "ATMOSPHERE",
+          "breath": {
+            "cycle": 145,
+            "pulse": 577,
+            "phase": "INHALE",
+            "world_phase": "ATMOSPHERE",
+            "target_interval_minutes": 15,
+            "cycle_minutes": 60,
+            "meaning": "take in the current place and its conditions"
+          },
+          "source": "worlds/athletic-commons/README.md",
+          "desire_state": "attention",
+          "action": "SETH: The Athletic Commons is a broad brick-and-glass complex with high timber trusses, bright training floors, a swimming pool, indoor track and recovery rooms. Adult male students train in small groups or alone, greeting familiar faces between sets.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+          "narrative_rule": "approach extends geography",
+          "relation": null,
+          "next_region": null,
+          "pressure": 0.98,
+          "memory": 1.0,
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-28T01:14:12.708231+00:00",
+          "inscription": "same-event",
+          "inscription_source": "tractus-world-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "world-production-000577",
+      "created_at": "2026-12-28T01:14:12.708231+00:00",
+      "source": "GEEHUB autonomous world engine",
+      "kind": "world-production",
+      "title": "ATMOSPHERE / ATHLETIC COMMONS / worlds/athletic-commons/README.md",
+      "content": "SETH: The Athletic Commons is a broad brick-and-glass complex with high timber trusses, bright training floors, a swimming pool, indoor track and recovery rooms. Adult male students train in small groups or alone, greeting familiar faces between sets.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "production_note": "The world resolved its atmosphere rule and retained the earlier state. Breath inhale / cycle 145.",
+      "lineage": {
+        "pulse": 577,
+        "actor": "LUKE",
+        "world": "ATHLETIC COMMONS",
+        "region_id": "athletic-commons",
+        "source": "worlds/athletic-commons/README.md",
+        "phase": "ATMOSPHERE",
+        "breath": {
+          "cycle": 145,
+          "pulse": 577,
+          "phase": "INHALE",
+          "world_phase": "ATMOSPHERE",
+          "target_interval_minutes": 15,
+          "cycle_minutes": 60,
+          "meaning": "take in the current place and its conditions"
+        },
+        "relation": null
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue the retained world state"
+    },
+    {
+      "id": "activity-northgate-campus-00408",
+      "created_at": "2026-12-28T01:14:12.884612+00:00",
+      "source": "northgate-campus-engine",
+      "kind": "activity-event",
+      "title": "THE BODY CULTURE CONVERSATION",
+      "content": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
+      "lineage": {
+        "event_id": "northgate-campus-00408",
+        "event": {
+          "id": "northgate-campus-00408",
+          "cycle": 408,
+          "world_pulse": 577,
+          "at": "2026-12-28T01:14:12.884612+00:00",
+          "region": "athletic-commons",
+          "title": "THE BODY CULTURE CONVERSATION",
+          "kind": "body-culture",
+          "participants": [
+            "Dan Roman",
+            "Noah Bell",
+            "Adrian Varga"
+          ],
+          "description": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2026-12-28T01:14:12.884612+00:00",
+          "inscription": "same-event",
+          "inscription_source": "northgate-campus-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
     }
   ]
 }

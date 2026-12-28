@@ -1,5 +1,5 @@
 {
-  "pulse": 576,
+  "pulse": 577,
   "events": [
     {
       "pulse": 1,
@@ -12868,6 +12868,37 @@
       "occurred_at": "2026-12-27T21:05:48.258330+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000577",
+      "pulse": 577,
+      "time": "2026-12-28T01:14:12.708231+00:00",
+      "actor": "LUKE",
+      "world": "ATHLETIC COMMONS",
+      "region_id": "athletic-commons",
+      "previous_region_id": "athletic-commons",
+      "phase": "ATMOSPHERE",
+      "breath": {
+        "cycle": 145,
+        "pulse": 577,
+        "phase": "INHALE",
+        "world_phase": "ATMOSPHERE",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "take in the current place and its conditions"
+      },
+      "source": "worlds/athletic-commons/README.md",
+      "desire_state": "attention",
+      "action": "SETH: The Athletic Commons is a broad brick-and-glass complex with high timber trusses, bright training floors, a swimming pool, indoor track and recovery rooms. Adult male students train in small groups or alone, greeting familiar faces between sets.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "narrative_rule": "approach extends geography",
+      "relation": null,
+      "next_region": null,
+      "pressure": 0.98,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-28T01:14:12.708231+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -12918,7 +12949,7 @@
     "northgate-library": 574,
     "athletic-commons": 576.5
   },
-  "pressure": 0.96,
+  "pressure": 0.98,
   "memory": 1,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 17,
@@ -12940,13 +12971,13 @@
     "worlds/bluewater-quay/README.md": 22,
     "worlds/lantern-market/README.md": 18,
     "worlds/northgate-library/README.md": 45,
-    "worlds/athletic-commons/README.md": 20,
+    "worlds/athletic-commons/README.md": 21,
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 0,
+  "phase": 1,
   "active_region": "athletic-commons",
-  "current_phase": "LONG_PLAY_CROSSING",
+  "current_phase": "ATMOSPHERE",
   "current_desire_state": "attention",
   "current_question": "What does this place do while nobody intervenes?",
   "current_narrative_rule": "approach extends geography",
@@ -14270,8 +14301,8 @@
   ],
   "last_action": "write-the-unentered-place",
   "breath": {
-    "cycle": 144,
-    "pulse": 576,
+    "cycle": 145,
+    "pulse": 577,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

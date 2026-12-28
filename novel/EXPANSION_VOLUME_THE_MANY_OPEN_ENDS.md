@@ -1706,6 +1706,8 @@ The sphere had grown until it occupied most of the gym. It rested against the pa
 
 &emsp;&emsp;The gym had been cleaned after the previous session. Towels were folded on the shelf, the water cooler had been refilled, and the padded wall showed the faint marks of the sphere's earlier movement. The men could look at the new scale without forgetting that the room still needed to be kept.
 
+The men gave the room a scale of its own. They were exceptionally muscular, with broad shoulder lines, deep chests, thick backs, heavy arms and legs, and the unmistakable density of adult bodies built far beyond ordinary proportions. Their size registered differently from one man to the next: one stood square and still, another carried his breadth with easy polish, another seemed always half a movement ahead of the conversation. Even at rest, their posture and bearing made them formidable. None needed to flex to establish it. The gym's benches, doorways, towels and equipment remained part of the composition, giving the viewer a measure of their size without turning the men into a row of interchangeable physiques.
+
 Tyler stood with his hands on his hips. His shirt was expensive, his trainers spotless, and his expression suggested the room had personally failed to meet his standards.
 
 "Who ordered the planet?"

@@ -38,6 +38,8 @@ Days later, they reached a house standing alone in a field. Forest stretched beh
 
 Luke, Tyler, Kirk, and Joseph would later remember the journey differently. Luke remembered three days. Tyler remembered one afternoon. Kirk remembered sleeping beneath a tree that nobody else could recall. Joseph remembered little except that they had walked together. Their accounts did not match, but each man was certain of his own version.
 
+They were not slight figures on the road. All four carried the unmistakable mass of heavily developed adult men: broad shoulders, thick chests, powerful arms, substantial legs, and the dense physical presence of bodies accustomed to effort. Their size did not make them alike. Luke moved with direct, unhesitating purpose; Tyler carried himself with a deliberate neatness that made even a pause look chosen; Kirk's strength sat easily beneath a watchful, open manner; Joseph could make stillness feel like a decision. Their faces, voices, and habits mattered as much as their scale. Even at a distance, they were four particular men, not variations of one imposing shape.
+
 **NICK:** Same road, same company, four accounts of the voyage. No need to force them into one logbook yet. A good crew can disagree about the weather and still know they crossed the same water.
 
 Inside the house, four chairs stood around a wooden table. A fifth appeared while the men were looking elsewhere. Luke moved toward it, but Tyler stopped him. “Don't.” “Why?” Tyler kept his eyes on the chair. “Because somebody was sitting there.”

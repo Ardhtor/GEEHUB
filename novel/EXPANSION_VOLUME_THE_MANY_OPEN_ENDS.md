@@ -23,7 +23,7 @@ In the library, the scribe who kept the university's quiet records added a line:
 
 The cats had become part of the city's civic rhythm. They appeared on warm ledges above the bakeries, beneath the carts at the market, and in the stone recesses of the old tram stations. People left water where the summer heat gathered. Shopkeepers knew which cats preferred the back door and which would tolerate a hand near the ear. The city did not claim to own them. It learned to live alongside them.
 
-&emsp;&emsp;The bakers knew which cats liked the warm ledges and which preferred the shade beneath the carts. Market sellers left shallow bowls near the tram steps, and the cats moved through the city with the confidence of long-term residents. Their presence made the streets feel inhabited even before the shops opened.
+&emsp;&emsp;One young baker came outside carrying a bowl with a chipped rim. A gray cat approached, sniffed the water, and drank. The baker waited until it had finished before returning inside. By the time the shutters went up along the street, three more bowls had appeared.
 
 A new custom emerged at the Lantern Market. When a trader opened a stall for the first time, he placed a small dish of water near the entrance. It was not a superstition exactly. The cats did not guarantee prosperity. They simply made a new business feel as though it had entered a neighborhood rather than occupied a patch of pavement.
 

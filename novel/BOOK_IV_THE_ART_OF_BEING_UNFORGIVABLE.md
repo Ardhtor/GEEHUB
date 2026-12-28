@@ -14,23 +14,55 @@ The first was legal. The second was practical. The third was the one he intended
 
 He laid the papers on the table in that order and watched the others read them.
 
-Kirk picked up the first page. “This is a proposal to reorganise the entire department.”
+Kirk picked up the first page. The paper looked unusually small between his broad hands. His shoulders crowded the chair back, and his chest pulled the fabric of his shirt into a firm, heavy line whenever he leaned over the table. Tyler, seated beside him, was no less substantial, though he held himself with a tidier, more deliberate economy. Andrew stood behind them, his great frame making the doorway seem narrower than it was.
 
-“Very good.”
+“This is a proposal to reorganise the entire department,” Kirk said.
+
+“Very good,” Joseph replied.
 
 “Under your control.”
 
 “Your powers of inference remain formidable.”
 
-Tyler reached for the second version. “This one gives you control without calling it control.”
+“Don't encourage him,” Tyler said. “This one gives you control without calling it control.”
 
 “That's why it's the practical version.”
 
-“And the third?”
+“And the third?” Andrew asked.
 
-Joseph smiled. “The honest one.”
+“The honest one.”
 
-Andrew read it. He got halfway down the first page and looked up. “You want to make everyone dependent on a system only you understand.”
+“That's not what honest means,” Kirk said.
+
+“It's what it means when I'm the one writing the proposal.”
+
+Tyler had already turned the page. “You want everyone dependent on a system only you understand.”
+
+“Not everyone,” Joseph said. “That would be inefficient.”
+
+“Joseph.”
+
+“What? I'm revising.”
+
+“You're dodging,” Andrew said.
+
+“I'm doing both,” Joseph replied. “It's a demanding afternoon.”
+
+Kirk tapped the first page. “You haven't answered the actual objection.”
+
+“I heard it.”
+
+“Then answer it.”
+
+“I want the department to work. I also want to be the person who decides how it works.”
+
+“Those are two different things,” Tyler said, cutting across him.
+
+“They can be,” Joseph said. “That's why I put them in separate paragraphs.”
+
+Andrew pulled the third copy toward himself. “And you thought we'd miss that?”
+
+“I thought you'd enjoy finding it.”
 
 “Not everyone. That would be inefficient.”
 

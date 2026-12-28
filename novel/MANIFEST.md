@@ -732,3 +732,15 @@ Robert joins the travelling company at the western survey station and establishe
 ## Muscle Corps — Episode 01, “The Station at the End of the Road” — 28 December 2026
 
 The first animated-series screenplay adapts Book V, Chapter LXXVI, into a scene-led episode centred on the travelling company’s arrival at the western survey station and their bounded observation of the two-path anomaly. It preserves the chapter’s independent accounts, Robert’s observation protocol, the unresolved status of the second route, and the group’s ordinary practical and social interactions. The production direction establishes emphatically masculine, exceptionally muscular adult male designs while requiring each character’s identity, proportions, face, bearing and movement signature to remain distinct. Screenplay and animation continuity requirements: `animation/series/EPISODE_01_THE_STATION_AT_THE_END_OF_THE_ROAD.md`.
+
+
+## Retrospective visual revision — Books I–IV — 28 December 2026
+
+A first prose-level integration of the expanded masculine visual direction has been applied to the principal manuscripts of Books I–IV. The revisions establish substantially larger, exceptionally muscular adult male physiques as the shared visual baseline while keeping character identity legible through individual bearing, movement, expression, and established differences. Book I's Luke, Tyler, Kirk, and Joseph are distinguished by manner rather than collapsed into one silhouette; Book II's Italian working party retains Enzo's breadth and Luca's comparatively leaner practical build; Book III's gym ensemble is framed through scale, room geography, and varied presence rather than repeated flexing; Book IV's Joseph, Kirk, Tyler, and Andrew retain distinct composure and authority. These are targeted opening-scene revisions, not a claim that every chapter has completed a full line-by-line visual pass.
+
+- Book I: `novel/REWRITTEN_OPENING.md`
+- Book II: `lore/MUSCLE_MYTH_GENTLE_KING_LION.md`
+- Book III: `novel/EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md`
+- Book IV: `novel/BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md`
+
+The canonical physique and embodied-appeal authority remains `characters/PHYSIQUE_REFERENCE_ATLAS.md`. Greater size is a creative preference, not permission to erase face, frame, proportions, movement signature, or personality. Further revisions should deepen this through scenes and action rather than repeat the same descriptive paragraph.

@@ -6,6 +6,8 @@
 
 Joseph had prepared three versions of the plan.
 
+&emsp;&emsp;The men around the table were imposing in the unforced way of men who had grown accustomed to their own strength. Their frames were heavily developed: broad through the shoulders and chest, thick through the arms and back, with powerful legs planted beneath the table. The room seemed to have been furnished for smaller bodies. Joseph's physical presence was particularly difficult to ignore, though he rarely needed to use it; his composure and precise movements made his size feel deliberate. Kirk's attention was quieter, Tyler's bearing more polished, and Andrew's stillness carried its own authority. Their masculinity was unmistakable, but it did not erase the differences in face, temperament, or manner that made each man recognisable.
+
 &emsp;&emsp;The papers lay beside Joseph's coffee, and the kitchen sounds carried faintly through the open door. Someone was rinsing a plate; another man had come in to ask whether the meeting would finish before lunch. The ordinary day did not make Joseph's plan less serious, but it did remind everyone what the plan was supposed to serve.
 
 The first was legal. The second was practical. The third was the one he intended to use.

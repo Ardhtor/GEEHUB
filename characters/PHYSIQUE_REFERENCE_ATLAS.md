@@ -19,6 +19,7 @@ For each character, distinguish:
 - **Shoulders and arms:** deltoid caps and side/rear development, biceps and triceps volume, forearm thickness, and limb proportions.
 - **Back:** lat width and flare, upper-back and trapezius density, rear deltoids, spinal erectors, and back-to-waist relationship.
 - **Abdomen and waist:** abdominal structure, oblique development, waist thickness, and transitions into chest and pelvis.
+- **Pelvis and genital anatomy:** pelvic proportions, the relationship between lower abdomen and pelvis, and any established genital-anatomy baseline or transformation state. Record this neutrally and proportionally; do not invent measurements, expose private detail, or treat anatomy as spectacle.
 - **Lower body:** glute, quadriceps sweep and depth, adductors, hamstrings, knee structure, calves, and foot proportions.
 - **Presentation:** muscle fullness, density, conditioning, symmetry, posture, stance, bearing, and characteristic movement.
 
@@ -81,6 +82,18 @@ Use the existing character record and production project as the source of truth.
 ## Current state
 
 The Derek Lunsford benchmark has an initial visual reference sheet. The ensemble-wide transfer standard is established here; individual character mappings remain to be populated and reviewed from their own records and source material.
+
+## Transformation continuity: muscular and genital growth
+
+For adult male characters whose transformation includes bodily growth, the transformation has two explicit, concurrent anatomical dimensions: progressive muscular development and progressive genital growth. Neither dimension is optional background decoration or a euphemism for the other. A scene may foreground one while the other advances more quietly, but the continuity record must account for both whenever the transformation is active.
+
+Muscular progression should be legible across the whole physique: frame and shoulder breadth, chest projection, back depth, arms, forearms, abdomen, glutes, thighs and calves. Growth changes the man's silhouette, balance, clothing fit, movement, use of space and interaction with ordinary objects. Escalate the scale substantially while preserving his face, identity, individual proportions, bearing and characteristic movement.
+
+Genital growth is an equally real part of the adult transformation. Track it as anatomical change in the character's continuity state, in relation to the pelvis and overall proportions. Prose should remain non-graphic and character-led: acknowledge the change plainly where relevant, without explicit sexual description, voyeurism or reducing the man to anatomy. Do not invent dimensions. Clothing fit, a changed stance, the character's awareness, and a matter-of-fact adjustment to the measurement protocol can make the progression perceptible without making it explicit.
+
+The two dimensions should develop over time rather than appear as a single unexplained jump. Establish a baseline, show successive changes, preserve what remains recognisably the same, and allow each character a distinct pace and response. The character's consent and agency govern observation, measurement, clothing changes and any examination. Researchers or companions who initially omit one dimension must recognise that the omission makes their record incomplete and correct their method.
+
+This standard applies only where the relevant character's canon establishes or adopts this transformation. It does not mean every adult man in every branch is automatically undergoing growth. Keep branch continuity, character records and scene evidence authoritative.
 
 ## Image-generation quality standard
 

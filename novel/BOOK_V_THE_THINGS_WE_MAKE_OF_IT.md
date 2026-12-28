@@ -10744,3 +10744,167 @@ The schedule went up beside the loading board. It was not elegant. It had correc
 &emsp;&emsp;“It isn't one yet.”
 
 &emsp;&emsp;Outside, the western path remained a single path. The station kept its records, the kettle cooled, and the men began to decide where they would sleep. Robert would submit the request for another observation. Until permission came, the boundary would hold. No one mistook the restraint for an answer.
+
+## Chapter LXXVII — The Man in the Window
+
+&emsp;&emsp;They had almost finished supper when the station window showed them a man who was not in the room.
+
+&emsp;&emsp;It was not a face at first. It was the shape of a person standing behind the table, where the wall held a row of hooks and a faded notice about fire procedure. The glass had gone dark with evening; inside, the lamps and the men were reflected over the black outline of the hills. Kirk saw the figure while Michael was asking Robert whether the station had always been wired to the same supply. He looked away to answer Chase, looked back, and found the figure still there.
+
+&emsp;&emsp;“Robert.”
+
+&emsp;&emsp;“What?”
+
+&emsp;&emsp;“Don't turn around yet.”
+
+&emsp;&emsp;That, naturally, made everybody turn around. There was no one behind them. The hooks were empty except for Robert's coat. The fire notice curled at one corner. A cable ran down the wall to the old heater, which had begun making a ticking noise.
+
+&emsp;&emsp;“What did you see?” Robert asked.
+
+&emsp;&emsp;Kirk pointed to the window. “A man. There.”
+
+&emsp;&emsp;“In the room?”
+
+&emsp;&emsp;“In the reflection.”
+
+&emsp;&emsp;Chase got up. “That's a useful distinction.”
+
+&emsp;&emsp;“It is if we're going to write it down.”
+
+&emsp;&emsp;They moved back from the glass, leaving the table and its papers untouched. The figure had gone. In its place were their own reflections, layered over the dark landscape: Michael's broad shoulders, Dusty's bent head, Joseph standing with one hand around a mug, Luke half turned toward the door. The ordinary room returned so completely that Chase gave a small, irritated laugh.
+
+&emsp;&emsp;“I saw something,” Kirk said. “I'm not withdrawing that because it stopped.”
+
+&emsp;&emsp;“Nobody asked you to,” Robert replied. He took the observation sheet and wrote the time. “Describe it.”
+
+&emsp;&emsp;“Adult man. Standing upright. Behind the table. Dark clothing, I think. I couldn't see his face.”
+
+&emsp;&emsp;“How tall?”
+
+&emsp;&emsp;“I don't know.”
+
+&emsp;&emsp;“Build?”
+
+&emsp;&emsp;Kirk hesitated. “Broad. Not as broad as Michael.”
+
+&emsp;&emsp;“A low bar,” Michael said.
+
+&emsp;&emsp;“You make it sound as though I was trying to flatter you.”
+
+&emsp;&emsp;“You usually are.”
+
+&emsp;&emsp;Robert asked the others to record what they had seen before discussing it. Joseph had noticed a person-shaped dark area, but had not been certain it was a person. Luke had seen only a vertical distortion, and thought at first that it was Robert's coat doubled in the glass. Dusty had seen nothing until Kirk pointed; afterward he could make out a shape, but could not say whether he was seeing it or supplying it. Chase had seen a man, though he insisted the figure was standing outside, not inside the room.
+
+&emsp;&emsp;“Outside where?” Gabe asked.
+
+&emsp;&emsp;“In the reflection. Behind us. Which would make him outside the room, unless the window has developed a private sense of geography.”
+
+&emsp;&emsp;“Don't put that in the report,” Robert said.
+
+&emsp;&emsp;“I wasn't going to.”
+
+&emsp;&emsp;“You were.”
+
+&emsp;&emsp;“I was considering it.”
+
+&emsp;&emsp;They compared the sheets. Nobody had seen a face. Nobody had seen the figure move. Kirk's description was the most definite, but even he could not say whether the man had been facing them or looking toward the door. Robert checked the room, then the exterior wall, and found no entrance or recess that could account for a person standing there. The window was old double-glazed glass, slightly uneven at the edges. Its imperfections could explain a distortion. They could not, by themselves, explain why the distortion had looked like a man to some of them and not to others.
+
+&emsp;&emsp;“We can test the glass tomorrow,” Robert said. “Different lighting, fixed camera, one observer at a time. Tonight we stop.”
+
+&emsp;&emsp;“What if it comes back?” Chase asked.
+
+&emsp;&emsp;“Then we write down that it came back.”
+
+&emsp;&emsp;“And if it comes through?”
+
+&emsp;&emsp;“It won't.”
+
+&emsp;&emsp;Chase looked at him. “You don't know that.”
+
+&emsp;&emsp;“No. I don't. Which is why nobody opens the door because they think they saw somebody.”
+
+&emsp;&emsp;Michael set the kettle down with more force than necessary. “Nobody was going to open the door.”
+
+&emsp;&emsp;“I know. I'm making the rule before anyone gets clever.”
+
+&emsp;&emsp;“You mean Chase.”
+
+&emsp;&emsp;“I mean everybody.”
+
+&emsp;&emsp;The argument might have continued, but a vehicle came up the access road, its headlights sliding across the window and bleaching the room white. All of them turned. The light moved over the wall, the hooks, the notice, and the empty patch behind the table. An engine stopped outside. A door opened. Someone called Robert's name.
+
+&emsp;&emsp;Robert went to the entrance and looked through the narrow pane before unlocking it. The man outside was a local facilities officer named Ellis, carrying a clipboard and wearing a rain jacket. He had come to check the heater before the forecast drop in temperature. Robert let him in, explained that they were finishing for the night, and asked him to keep clear of the observation papers.
+
+&emsp;&emsp;Ellis glanced at the table. “You had a visitor?”
+
+&emsp;&emsp;The room went quiet.
+
+&emsp;&emsp;Robert looked at him. “What makes you ask?”
+
+&emsp;&emsp;“There's a coat on the hook. Thought someone had come in from the cold.”
+
+&emsp;&emsp;“That's mine.”
+
+&emsp;&emsp;Ellis nodded and crouched beside the heater. He was a lean, middle-aged man with a narrow face and a careful way of moving around other people's equipment. He checked the cable, listened to the ticking, and asked whether the thermostat had been replaced. Nothing about him suggested that he had seen anything unusual. When he stood, he looked at the window and frowned.
+
+&emsp;&emsp;“You ought to get that pane looked at.”
+
+&emsp;&emsp;“Why?” Kirk asked.
+
+&emsp;&emsp;“It catches the old office.”
+
+&emsp;&emsp;“What old office?”
+
+&emsp;&emsp;Ellis pointed beyond the dark glass, toward the hills. “There used to be another building over there. Before they moved the station. You can get it in the reflection at certain angles. Not tonight, though. Too dark.”
+
+&emsp;&emsp;Robert asked when the building had been removed. Ellis gave him a year, then corrected himself by two years, then said he would check the maintenance records. He had worked on the property for a long time, but not continuously. The old office had been a portable structure, he thought, with a narrow window and a door facing the access track. He could not remember what colour it had been.
+
+&emsp;&emsp;“Was anyone ever in it?” Joseph asked.
+
+&emsp;&emsp;Ellis gave him a puzzled look. “It was an office.”
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;“People worked in it. Surveyors. A caretaker, for a while. Nothing exciting.”
+
+&emsp;&emsp;“Do you remember any of their names?”
+
+&emsp;&emsp;“Not offhand.”
+
+&emsp;&emsp;He finished with the heater, wrote a note on his clipboard, and left them with a promise to find the old site plan. At the door he turned back. “If the glass is bothering you, put a sheet over it. We used to do that when the office was occupied. People kept thinking they saw someone moving in the old building.”
+
+&emsp;&emsp;“Did they?” Kirk asked.
+
+&emsp;&emsp;Ellis shrugged. “They saw the reflection. That's what I was told.”
+
+&emsp;&emsp;He went out into the cold. Robert locked the door.
+
+&emsp;&emsp;Chase was the first to speak. “Well. That's either an explanation or a much better problem.”
+
+&emsp;&emsp;“It's a lead,” Dusty said. “Not an explanation.”
+
+&emsp;&emsp;Robert wrote down Ellis's account, marking it as a second-hand recollection pending records. Then he drew the curtain across the window. The room became smaller, warmer, and ordinary again. Nobody suggested checking the glass once more.
+
+&emsp;&emsp;Kirk looked at the covered window. He had seen a man there. Ellis had described a building that no longer stood. Those facts did not join up just because they had arrived on the same evening. He was beginning to understand that the difficult part of the work was not deciding what to believe. It was allowing two things to remain beside one another without forcing either to become the other.
+
+&emsp;&emsp;“Tomorrow,” Michael said, “we test the glass. Then we get breakfast somewhere that serves actual food.”
+
+&emsp;&emsp;“This is actual food,” Gabe said, indicating the remains of supper.
+
+&emsp;&emsp;“This is what happens when nobody takes responsibility for the shopping.”
+
+&emsp;&emsp;“You were there.”
+
+&emsp;&emsp;“I was carrying the cases.”
+
+&emsp;&emsp;“So was Luke.”
+
+&emsp;&emsp;“Luke has the sense not to buy six packets of crackers and call it a meal.”
+
+&emsp;&emsp;Luke looked up. “I bought the coffee.”
+
+&emsp;&emsp;“Exactly. The one useful thing.”
+
+&emsp;&emsp;The room loosened around the familiar dispute. Joseph began stacking the mugs. Chase offered to make breakfast if nobody objected to an experimental approach to eggs. Dusty objected immediately. Robert gathered the observation sheets and placed them in the locked cabinet, keeping Kirk's original description separate from the later accounts.
+
+&emsp;&emsp;Behind the curtain, the window held only darkness. The old office had not returned. The man had not come through. For the moment, the station contained the people who had arrived in it, and that was enough to let them go to bed.

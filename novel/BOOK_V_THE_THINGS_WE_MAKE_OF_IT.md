@@ -6533,6 +6533,32 @@
 
 &emsp;&emsp;The schedule went up beside the loading board. It was not elegant. It had corrections in three different hands and one coffee stain. It belonged to the men who would use it. Kirk stood back and felt the small relief of a responsibility becoming properly shared. He could be present without being the mechanism that made every part of the place move.
 
+&emsp;&emsp;The first test came before the next shift had finished its tea. A delivery vehicle arrived outside its window, its driver carrying a docket that listed two different bay numbers. The load was not dangerous by appearance, but the paperwork did not identify which project had authorised the transfer. The driver had been told that the goods were urgent. He had also been told, apparently, that the yard could sort out the details when he arrived.
+
+&emsp;&emsp;Chad looked at the schedule, then at the driver. “We can get you unloaded once the receiving bay is confirmed. Until then, we're not putting it in a space someone else is expecting to use.”
+
+&emsp;&emsp;The driver glanced toward the open bay. “They said you'd make room.”
+
+&emsp;&emsp;“They may have meant to ask us,” Chad said. “They haven't given us the information to do it.”
+
+&emsp;&emsp;A forklift operator had already begun to turn toward the vehicle. Michael raised a hand—not sharply, not as a performance of command, but clearly enough to stop the movement. “Hold there. We don't know where this is going.” The operator stopped, lowered the forks, and waited. Nobody treated the pause as insubordination. It was exactly the kind of interruption the new column was meant to make visible.
+
+&emsp;&emsp;The shift lead recorded the arrival time, the conflicting bay references, and the person who had requested the unscheduled delivery. He called the project contact rather than asking the driver to negotiate between departments. The contact confirmed the intended destination but could not explain the second bay number. For several minutes the office was quiet except for the radio and the scratch of the marker as Chad wrote “awaiting corrected docket” beside the interruption.
+
+&emsp;&emsp;The driver was impatient, though not unreasonable. He had a route to finish and had not created the discrepancy. Dusty offered him a place to wait and a fresh copy of the receiving instructions once they arrived. Michael made sure the vehicle remained clear of the pedestrian route. The crew did not unload the goods, and they did not send the driver away merely to prove that the schedule had authority. They kept the load where it could be safely held and waited for the information that would let them proceed.
+
+&emsp;&emsp;When the corrected docket came through, the destination was the secondary store, not the loading bay. The crew checked the available space, moved one outgoing cart through its agreed window, and then brought the delivery in. The delay was shorter than the argument that might have followed an improvised unload. More importantly, the record showed why the schedule had changed: a late arrival, a document conflict, a stop called by a worker, and a revised sequence accepted by the shift lead.
+
+&emsp;&emsp;Afterward, Chad drew a line beneath the entry. “The schedule worked,” he said, “but the form didn't tell us who had to correct the docket.”
+
+&emsp;&emsp;“That's not a reason to give the correction to the driver,” Dusty said. “He didn't issue it.”
+
+&emsp;&emsp;They added a field for the originating project contact and a separate field for the person responsible for confirming the receiving location. Michael asked that the stop authority remain unchanged. A worker could still halt a movement; the lead would still record it and coordinate the restart. They did not add a rule that every delay required a meeting. The point was to make the next action clear while the work was still moving.
+
+&emsp;&emsp;Kirk had watched from the office doorway. He had felt the old impulse to step in when the driver appealed to the word “urgent,” but the crew had not needed him to translate their own procedure. When Chad asked whether he had anything to add, Kirk shook his head. “You found the missing field. Put it in because you need it, not because I approve it.”
+
+&emsp;&emsp;Chad considered that, then wrote the revision into the trial copy. The schedule was still provisional. At the end of the two weeks the crew would compare the entries, see whether the extra field helped, and remove it if it merely made the paperwork heavier. For now, the yard had absorbed an interruption without disguising it as ordinary work, and the men who had stopped the movement had been able to start it again on evidence rather than pressure.
+
 ## Chapter XXXVIII — The Things That Hold
 
 &emsp;&emsp;The first week of the shipping crew's new schedule did not go smoothly. It went better than the old one, which was not the same thing. Two deliveries arrived outside their windows, a cart wheel began to wobble under a routine load, and a project lead tried to move a shipment forward by asking three different men until he found one who had not yet seen the schedule. By Friday, the crew had enough evidence to show that the plan was being tested by the habits it was meant to replace.

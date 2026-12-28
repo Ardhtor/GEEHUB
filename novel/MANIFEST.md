@@ -755,3 +755,12 @@ A second, scene-level revision has moved the expanded direction into active exch
 - Book IV: `novel/BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md`
 
 The dialogue standard is active ensemble conversation: interruption, sentence completion, correction, overlap, and redirection should arise from each character's particular relationship and temperament. The physique standard continues to escalate muscular size and masculine presence while preserving individual identity, proportion, movement, and agency.
+
+## Transformation premise — Book I and shared physique standard — 28 December 2026
+
+The Book I research-room passage now depicts the transformation as actual, progressive bodily change rather than a room that merely adapts around an already-large man. Muscular growth is shown across the shoulders, chest, back, arms and thighs; genital growth is explicitly acknowledged as a concurrent anatomical dimension in non-graphic language. The subject challenges the researchers' incomplete measurement practice, and they correct course by recognising his agency and asking before further examination.
+
+The shared physique atlas now defines both muscular and genital growth as explicit dimensions when a character's canon establishes this transformation. It requires progressive continuity, individual proportions, non-graphic presentation, no invented measurements, and consent for observation. This does not make every man in every branch a transforming character.
+
+- Book I scene: `novel/REWRITTEN_OPENING.md`
+- Shared anatomy and transformation standard: `characters/PHYSIQUE_REFERENCE_ATLAS.md`

@@ -802,6 +802,24 @@ test("composes actual batch-renderer files after FFmpeg source revalidation", { 
     cameraRegistration: camera,
     outputDirectory: path.join(input.root, "partial-scene-plate")
   });
+  const sceneReceiptBytes = await readFile(sceneArtifact.receiptPath);
+  assert.equal(sha256(sceneReceiptBytes), sceneArtifact.receiptSha256);
+  const persistedSceneReceipt = JSON.parse(sceneReceiptBytes.toString("utf8"));
+  for (const [key, record] of Object.entries(persistedSceneReceipt.files)) {
+    const payload = await readFile(path.join(sceneArtifact.outputDirectory, record.file));
+    assert.equal(payload.length, record.byteLength, key + " byte length");
+    assert.equal(sha256(payload), record.sha256, key + " digest");
+  }
+  assert.deepEqual(
+    (await readdir(sceneArtifact.outputDirectory)).sort(),
+    [
+      "coverage-mask.png",
+      "donor-provenance.bin",
+      "scene-plate.png",
+      "scene-plate.receipt.json",
+      "unresolved-mask.png"
+    ]
+  );
   const composed = await composeGrowthFrameSequenceFiles({
     batchReceiptPath: batch.receiptPath,
     sourceFrameIndexPath: extraction.indexPath,

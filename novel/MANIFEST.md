@@ -744,3 +744,14 @@ A first prose-level integration of the expanded masculine visual direction has b
 - Book IV: `novel/BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md`
 
 The canonical physique and embodied-appeal authority remains `characters/PHYSIQUE_REFERENCE_ATLAS.md`. Greater size is a creative preference, not permission to erase face, frame, proportions, movement signature, or personality. Further revisions should deepen this through scenes and action rather than repeat the same descriptive paragraph.
+
+
+## Ensemble dialogue and expanded physical scale — Books I, III, and IV — 28 December 2026
+
+A second, scene-level revision has moved the expanded direction into active exchanges rather than relying on introductory description. Book I's research-room encounter now lets the subject challenge the measurement process directly while the researchers interrupt one another; his exceptional breadth and mass are staged against the doorway and measuring frame. Book III's Archive meeting now has overlapping contributions, comic interruption, and disagreement that develops the group's shared method. Book IV's department proposal scene gives Kirk, Tyler, Andrew, and Joseph a more physically imposing shared presence and a faster, more interruptive exchange that exposes Joseph's competing motives without resolving them for the reader. These are substantive revisions to selected scenes, not a claim that every chapter has been exhaustively revised.
+
+- Book I: `novel/REWRITTEN_OPENING.md`
+- Book III: `novel/EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md`
+- Book IV: `novel/BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md`
+
+The dialogue standard is active ensemble conversation: interruption, sentence completion, correction, overlap, and redirection should arise from each character's particular relationship and temperament. The physique standard continues to escalate muscular size and masculine presence while preserving individual identity, proportion, movement, and agency.

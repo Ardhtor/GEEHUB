@@ -120,9 +120,29 @@ A man appeared on the screen. He was broad through the shoulders, heavy in the c
 
 The men were not identical. They had different tempers, different ways of standing, different voices and preferences. Some watched the archivists with curiosity; others looked wary or mildly annoyed. One moved from screen to screen as if every interface were a door that had taken too long to open. Another was patient and solid, smiling whenever he understood something before the rest of the room. Another preferred to sit and watch. One seemed to enjoy being seen; another appeared to resent the attention. They were related in the way travelers become related after sharing a long road, not because they had become the same person, but because they had learned to occupy the same world.
 
-The archive gradually understood that a world was more than the bodies inside it. It was also the pressure created when different bodies shared limited space. The largest man made that pressure impossible to ignore. Each time the researchers measured his room, the room seemed to change. His shoulders widened in relation to the doorway; the ceiling rose; the floor appeared to extend farther than it had the day before. His face remained his own. His hands were unchanged, and the familiar way he held himself persisted through every alteration. Nothing had been replaced. The relationship between the man and the room had expanded.
+The archive gradually understood that a world was more than the bodies inside it. It was also the pressure created when different bodies shared limited space. The largest man made that pressure impossible to ignore, but the researchers had mistaken the direction of change. The room was not enlarging around a fixed subject. The subject was growing, and the room was being made to accommodate him. Between one observation and the next, his shoulders had spread, his chest projected farther, his back thickened, and his arms and thighs had gained a weight that altered the way he stood. The changes came in stages, not as a single transformation. His face remained his own; his expression, his hands, and the familiar economy of his movements were still recognisable. Yet the frame that had fitted him the previous day no longer described him.
 
-A researcher asked whether he understood what was happening. The man glanced around at the doorway, the ceiling, and the high window with the wet landscape beyond it. His shoulders nearly filled the opening; the breadth of his chest and the heavy sweep of his back made the measuring frame look like a child's construction. His arms hung at his sides, thick and relaxed, his hands large enough to make the clipboard in the researcher's grip seem slight. Nothing about his stance was strained. The room was the thing struggling to keep its proportions.
+The next examination made the pattern harder to evade. The researchers recorded the widening shoulder line, the deeper chest, the increasing density through his arms and back, and the expansion of his lower body. Then the man shifted his stance and looked down at the altered fit of his clothes. The growth was not confined to muscle. His genital anatomy had changed too: a distinct, continuing part of the same bodily progression, registered in the fit of his clothing and in the measurements the researchers had previously left out. No one needed to make a spectacle of it. Leaving it unrecorded would have made their account false.
+
+A researcher asked whether he understood what was happening. The man glanced at the doorway, the ceiling, and the high window with the wet landscape beyond it. His shoulders nearly filled the opening; the breadth of his chest and the heavy sweep of his back made the measuring frame look like a child's construction. His arms hung at his sides, thick and relaxed, while the increased mass through his thighs changed the set of his stance. He was not straining. The room was the thing struggling to keep its proportions.
+
+“You keep making the room smaller,” he said.
+
+“We're measuring you,” the researcher replied.
+
+“Only the parts you know how to name.”
+
+The second researcher looked up. “We can record the other change.”
+
+“Then record it,” the man said. “Don't turn away and call that accuracy.”
+
+“We need a consistent method,” the first researcher began.
+
+“You need to start with the whole person,” the second interrupted. “He's right.”
+
+The man looked from one to the other. “And ask before you measure.”
+
+The first researcher lowered the clipboard. “Yes. We should have asked.”
 
 “You keep making the room smaller,” he said.
 

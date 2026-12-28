@@ -426,11 +426,31 @@ The Archive's new book lay on the long table beneath a square of window light. I
 
 The director opened the book. “What do we need to know when we find one of these things again?”
 
-Dan answered first. “Where it began.”
+“Where it began,” Dan said.
 
-The quay maker placed a finger on the hinge. “And where it has been since.”
+“And where it has been since,” the quay maker cut in, laying a finger on the hinge.
 
-The Hrothgar scribe said that the name of the man who carried it mattered too, provided the man wanted his name kept. The copyist added that a drawing should remain beside the thing it described when possible, but that the drawing must not be allowed to pretend it was the thing itself. They spoke for some time. No one wanted a book that would turn every object into a list of measurements, but no one wanted a pleasant story that could not be checked either.
+“Who carried it,” said the Hrothgar scribe. “If he wants his name kept.”
+
+“And a drawing beside it,” the copyist added. “Not instead of it. Don't let the drawing pretend it's the thing.”
+
+“No one's suggesting that,” the director said.
+
+“You were about to,” Dan replied.
+
+“I was about to suggest a contents page.”
+
+“Which is how it starts,” the quay maker said. “First a contents page, then a column for every nail, then some clerk decides the chair is only what the columns can describe.”
+
+“The chair is still a chair,” the scribe said.
+
+“Until somebody sits on the register,” Dan said.
+
+The director looked up. “Can we get through one meeting without turning furniture into a constitutional crisis?”
+
+“No,” said the copyist.
+
+The men laughed, and the argument kept moving. No one wanted a book that reduced every object to measurements; no one wanted a pleasant story that could not be checked either. The director let them interrupt until the distinctions were clear enough to write down.
 
 At last the director wrote the first heading: WHERE IT CAME FROM. Beneath it he left room for a place, a maker, and the name of the man who had first brought it to the Archive. On the next page he wrote: WHERE IT HAS BEEN. The third page was headed: WHAT HAS CHANGED. The last heading was longer: WHAT WE STILL DO NOT KNOW. Dan suggested one more line beneath it, not as a demand but as an invitation: WHAT A MAN NOTICED AFTER USING IT.
 

@@ -4549,3 +4549,11 @@ SETH: A line becomes visible between NORTHGATE UNIVERSITY and ATHLETIC COMMONS. 
 NICK: The athletic grounds welcome students for training, swimming, recovery and companionship; physical culture is part of a balanced campus life. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Rule: arrival activates aftermath
+
+### Pulse 581 — CROSSING / ATHLETIC COMMONS / 2026-12-28T17:08:22.584915+00:00
+
+NICK: The world crosses the route from NORTHGATE UNIVERSITY into ATHLETIC COMMONS. The earlier place remains in the history; this is a crossing, not a replacement.
+
+SETH: A university gymnasium, pool, indoor track, weight rooms, recovery suites and outdoor training lawns. Relation carried forward: STRENGTH WITHOUT CONFLICT.
+
+Rule: meaningful change becomes an outward-facing signal

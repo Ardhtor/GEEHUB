@@ -122,13 +122,31 @@ The men were not identical. They had different tempers, different ways of standi
 
 The archive gradually understood that a world was more than the bodies inside it. It was also the pressure created when different bodies shared limited space. The largest man made that pressure impossible to ignore. Each time the researchers measured his room, the room seemed to change. His shoulders widened in relation to the doorway; the ceiling rose; the floor appeared to extend farther than it had the day before. His face remained his own. His hands were unchanged, and the familiar way he held himself persisted through every alteration. Nothing had been replaced. The relationship between the man and the room had expanded.
 
-A researcher asked whether he understood what was happening. The man glanced around at the doorway, the ceiling, and the high window with the wet landscape beyond it. “You keep making the room smaller,” he said. The researcher replied that they were measuring it. “Same thing,” the man said, looking out toward the hills.
+A researcher asked whether he understood what was happening. The man glanced around at the doorway, the ceiling, and the high window with the wet landscape beyond it. His shoulders nearly filled the opening; the breadth of his chest and the heavy sweep of his back made the measuring frame look like a child's construction. His arms hung at his sides, thick and relaxed, his hands large enough to make the clipboard in the researcher's grip seem slight. Nothing about his stance was strained. The room was the thing struggling to keep its proportions.
+
+“You keep making the room smaller,” he said.
+
+“We're measuring it,” the researcher replied.
+
+“Same thing,” the man said, looking out toward the hills.
 
 “You think that land is large because you can see the horizon,” he told the researcher.
 
-The researcher followed his gaze through the window. “Isn't it?”
+“Isn't it?”
 
 “No. It is large because you haven't reached the other side.”
+
+“That's not an answer,” the researcher said.
+
+“It is. You just wanted a measurement.”
+
+“And you keep refusing to give me one.”
+
+“Because you keep asking the room.” The man turned back. “Ask me.”
+
+The researcher opened his mouth. A second researcher, who had been silent by the door, cut in: “How much larger do you intend to become?”
+
+The man looked from one to the other. “You first. How much room have you got?”
 
 **SETH:** Outside, the weather kept moving across the fields. Inside, the room adjusted around the man. Neither event needed to cancel the other. The monitor's low electrical hum continued under the conversation, and somewhere in the archive a fan clicked each time it turned.
 

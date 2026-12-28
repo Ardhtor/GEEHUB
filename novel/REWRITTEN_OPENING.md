@@ -2,11 +2,9 @@
 
 ## Chapter I: The Road of Seven Wells
 
-**SETH:** North of the last city, the road goes quiet in the way a sea does before weather turns. Buildings fall behind, fields open wide, and the hills take command of the horizon. On an ordinary map, it looks like a short run into the country. A map is a promise made by someone who has not yet paid the distance; out here, a short line can cost a party several days on foot.
+**SETH:** North of the last city, the road ran into open country and seemed to lose interest in being a road. The party had been walking since dawn. Rain gathered over the amber forest, and the old survey marks disappeared one by one behind them. On the map the distance looked modest; under their boots it had already become a day's work.
 
-**SETH:** The travelers still had the small habits of a party on the road. A strap was loosened, a horse was watered, and the physician checked that the apprentice had eaten. Beyond the camp the country remained wide and indifferent; beside the fire, the men could speak in ordinary voices.
-
-**NICK:** Rain is coming across the open ground. The amber forest sits on the horizon like a wall, and the old survey marks are losing their nerve. The northern works are somewhere astern now, out of sight though the party has not traveled far. That's the trick of this country: it can take a landmark from you without bothering to move.
+**NICK:** They stopped beside a broken milestone to water the horse and tighten a slipping pack. The physician checked the apprentice's food, then checked it again when the boy claimed he had eaten. No one was in a hurry to resume the march. The northern works had vanished behind the weather, and the hills ahead gave no useful estimate of how far remained.
 
 Seventeen people left the works: soldiers, porters, two scribes, an old chief physician, and an apprentice carrying a glass vessel beneath his coat. He had been told the vessel was empty. It was warm against his ribs, and its weight seemed to change whenever he paid attention to it. The physician walked at the front with the settled manner of someone whose instructions had been followed for so long that people no longer asked why.
 

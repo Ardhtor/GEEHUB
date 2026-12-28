@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 986,
-  "updated_at": "2026-12-28T01:14:12.884612+00:00",
+  "event_count": 988,
+  "updated_at": "2026-12-28T08:20:23.612314+00:00",
   "current_location": {
     "id": "male-harem",
     "name": "MALE HAREM",
@@ -19,9 +19,9 @@
   "focus": null,
   "actors": {
     "LUKE": {
-      "last_event_id": "world-pulse-000577",
+      "last_event_id": "world-pulse-000578",
       "type": "EVENT",
-      "at": "2026-12-28T01:14:12.708231+00:00"
+      "at": "2026-12-28T08:20:23.423452+00:00"
     },
     "TYLER": {
       "last_event_id": "world-pulse-000572",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00408",
+    "id": "northgate-campus-00409",
     "type": "EVENT",
-    "title": "THE BODY CULTURE CONVERSATION",
-    "body": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
-    "at": "2026-12-28T01:14:12.884612+00:00",
+    "title": "THE MUSIC SOCIETY REHEARSAL",
+    "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
+    "at": "2026-12-28T08:20:23.612314+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "world-pulse-000528",
-      "type": "EVENT",
-      "title": "world-pulse-000528",
-      "body": "SETH: A line becomes visible between BODYLOUNGER and MALE HAREM. The archive names the relation \"THE ARCHIVE OPENS A ROOM\".\n\nNICK: A visual record stops being a record and becomes a place you can enter. The current place remains visible; the route is open, but nobody has crossed it yet.",
-      "at": "2026-12-23T20:04:28.805037+00:00",
-      "source": "tractus-world-engine"
-    },
-    {
-      "id": "northgate-campus-00359",
-      "type": "EVENT",
-      "title": "OPEN GYM AND RECOVERY",
-      "body": "The Commons holds an open session for anyone who wants to train. Experienced students help newcomers set up safely, and the recovery wing stays busy with stretching and quiet conversation. The strongest presence in the room is not a contest; it is the ease of people who know one another.",
-      "at": "2026-12-23T20:04:28.939428+00:00",
-      "source": "northgate-campus-engine"
-    },
     {
       "id": "world-pulse-000529",
       "type": "EVENT",
@@ -857,11 +841,27 @@
       "body": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
       "at": "2026-12-28T01:14:12.884612+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000578",
+      "type": "EVENT",
+      "title": "world-pulse-000578",
+      "body": "SETH: Northgate University rises above the reservoir beneath old trees and open sky. The central quad is green and broad, enclosed by pale stone lecture halls, brick laboratories, timber galleries and workshops whose windows reveal models, instruments and small machines.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-12-28T08:20:23.423452+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00409",
+      "type": "EVENT",
+      "title": "THE MUSIC SOCIETY REHEARSAL",
+      "body": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
+      "at": "2026-12-28T08:20:23.612314+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
     "cycle": 145,
-    "pulse": 577,
+    "pulse": 578,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

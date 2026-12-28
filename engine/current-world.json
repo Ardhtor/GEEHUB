@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 998,
-  "updated_at": "2026-12-28T17:30:09.844249+00:00",
+  "event_count": 1000,
+  "updated_at": "2026-12-28T17:32:25.662893+00:00",
   "current_location": {
     "id": "male-harem",
     "name": "MALE HAREM",
@@ -29,9 +29,9 @@
       "at": "2026-12-28T17:30:09.739520+00:00"
     },
     "KIRK": {
-      "last_event_id": "world-pulse-000580",
+      "last_event_id": "world-pulse-000584",
       "type": "EVENT",
-      "at": "2026-12-28T17:04:39.784074+00:00"
+      "at": "2026-12-28T17:32:25.550885+00:00"
     },
     "JOSEPH": {
       "last_event_id": "world-pulse-000581",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00414",
+    "id": "northgate-campus-00415",
     "type": "EVENT",
-    "title": "A ROOM FULL OF PROJECTS",
-    "body": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
-    "at": "2026-12-28T17:30:09.844249+00:00",
+    "title": "THE NORTHGATE MATCH",
+    "body": "Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.",
+    "at": "2026-12-28T17:32:25.662893+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "world-pulse-000534",
-      "type": "EVENT",
-      "title": "world-pulse-000534",
-      "body": "SETH: Luke stands in familiar bar-gym light, mirrors clouded at their edges and chalk pressed into the rubber floor. His shoulders fill more of the tank top, while his face remains his own.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
-      "at": "2026-12-25T03:27:21.915202+00:00",
-      "source": "tractus-world-engine"
-    },
-    {
-      "id": "northgate-campus-00365",
-      "type": "EVENT",
-      "title": "THE QUAD BETWEEN LECTURES",
-      "body": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
-      "at": "2026-12-25T03:27:22.030755+00:00",
-      "source": "northgate-campus-engine"
-    },
     {
       "id": "world-pulse-000535",
       "type": "EVENT",
@@ -857,15 +841,31 @@
       "body": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
       "at": "2026-12-28T17:30:09.844249+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000584",
+      "type": "EVENT",
+      "title": "world-pulse-000584",
+      "body": "SETH: A line becomes visible between ATHLETIC COMMONS and NORTHGATE UNIVERSITY. The archive names the relation \"STRENGTH WITHOUT CONFLICT\".\n\nNICK: The athletic grounds welcome students for training, swimming, recovery and companionship; physical culture is part of a balanced campus life. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "at": "2026-12-28T17:32:25.550885+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00415",
+      "type": "EVENT",
+      "title": "THE NORTHGATE MATCH",
+      "body": "Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.",
+      "at": "2026-12-28T17:32:25.662893+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
     "cycle": 146,
-    "pulse": 583,
-    "phase": "HOLD",
-    "world_phase": "MEMORY",
+    "pulse": 584,
+    "phase": "EXHALE",
+    "world_phase": "ROUTE_OPEN",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "retain a detail without forcing change"
+    "meaning": "open a route supported by an existing relation"
   }
 }

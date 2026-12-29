@@ -225,7 +225,7 @@ def main():
         "bones": len(rig.data.bones),
         "attached_meshes": len(attached),
         "skipped_meshes": skipped,
-        "growth_controls": [key for key in rig.data.keys() if key in ("overall_growth", "shoulder_breadth", "chest_mass", "arm_mass", "leg_mass", "back_mass")],
+        "growth_controls": [key for key in rig.data.keys() if key in ("overall_growth", "shoulder_breadth", "chest_mass", "arm_mass", "leg_mass", "back_mass", "core_mass", "neck_mass", "glute_mass")],
         "output": str(destination),
     }))
 

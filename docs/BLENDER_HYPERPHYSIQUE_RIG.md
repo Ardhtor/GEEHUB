@@ -14,7 +14,7 @@ blender --background --python engine/blender_hyperphysique_rig.py -- \
 
 Replace `JOB` with the actual generated job directory. The source scene is opened without modification; the rigged scene is written to the separate output path.
 
-The armature exposes `overall_growth`, `shoulder_breadth`, `chest_mass`, `arm_mass`, `leg_mass`, and `back_mass` custom properties. The overall control scales the rig and its attached parts together. Regional controls multiply the parts' authored neutral dimensions; shoulder breadth changes horizontal span without inflating deltoid depth or height.
+The armature data block exposes `overall_growth`, `shoulder_breadth`, `chest_mass`, `arm_mass`, `leg_mass`, and `back_mass` custom properties in Blender's Armature Data properties. Keeping driver inputs on the data block avoids a parent/child dependency cycle. The overall control scales the rig and its attached parts together. Regional controls multiply the parts' authored neutral dimensions; shoulder breadth changes horizontal span without inflating deltoid depth or height.
 
 ## Verification
 

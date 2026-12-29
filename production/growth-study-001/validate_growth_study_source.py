@@ -56,6 +56,50 @@ missing_tokens = [token for token in required_source_tokens if token not in sour
 if missing_tokens:
     raise SystemExit(f"Missing required rig/action tokens: {missing_tokens}")
 
+# Growth must cover the major connected silhouette transitions, not only the
+# long limb bones. This checks declared driver coverage, not the resulting
+# deformation; Blender pose/render review remains a separate validation gate.
+gain_assignment = next(
+    node for node in tree.body
+    if isinstance(node, ast.Assign)
+    and any(isinstance(target, ast.Name) and target.id == "GROWTH_GAINS"
+            for target in node.targets)
+)
+growth_gains = ast.literal_eval(gain_assignment.value)
+required_growth_bones = {
+    "spine", "pelvis", "neck",
+    "clavicle.L", "clavicle.R",
+    "upper_arm.L", "upper_arm.R",
+    "forearm.L", "forearm.R",
+    "thigh.L", "thigh.R",
+    "calf.L", "calf.R",
+}
+missing_growth_bones = sorted(required_growth_bones - growth_gains.keys())
+if missing_growth_bones:
+    raise SystemExit(
+        f"Growth driver coverage is missing bones: {missing_growth_bones}"
+    )
+invalid_gains = {
+    name: gain for name, gain in growth_gains.items()
+    if not isinstance(gain, (int, float)) or not 0.0 < gain <= 0.5
+}
+if invalid_gains:
+    raise SystemExit(f"Growth gains must be numeric and within (0, 0.5]: {invalid_gains}")
+
+growth_loop = next(
+    (node for node in ast.walk(tree)
+     if isinstance(node, ast.For)
+     and isinstance(node.target, ast.Tuple)
+     and len(node.target.elts) == 2
+     and isinstance(node.target.elts[0], ast.Name)
+     and node.target.elts[0].id == "bone_name"
+     and isinstance(node.target.elts[1], ast.Name)
+     and node.target.elts[1].id == "gain"),
+    None,
+)
+if growth_loop is None:
+    raise SystemExit("Growth gains are not iterated as bone drivers.")
+
 main = next(
     node for node in tree.body
     if isinstance(node, ast.FunctionDef) and node.name == "main"
@@ -77,5 +121,5 @@ if not required_calls.issubset(main_calls):
         f"main() does not call all build stages: {sorted(required_calls - main_calls)}"
     )
 
-print(f"PASS: {SCRIPT.name} compiles and contains the expected V2.4 rig/action stages.")
+print(f"PASS: {SCRIPT.name} compiles; rig/action stages and growth-driver coverage are present.")
 print("NOTE: Blender evaluation, pole angles, joint deformation, and render checks are separate.")

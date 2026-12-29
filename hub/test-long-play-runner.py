@@ -215,7 +215,7 @@ def main() -> int:
         reverse_chronicle = (root / "hub" / "chronicles" / "scheduled-recording-00029.md").read_text(encoding="utf-8")
         assert reverse_state["currentRegion"] == "beefythiq"
         assert "From the growth studio, the route returns to Beefythiq" in reverse_chronicle
-        assert "A transformation studio with a long north window" not in reverse_chronicle
+        assert "The old baseline remains visible beneath the new one." not in reverse_chronicle
 
     print("Long Play checks passed: graph routing, cumulative scale, identity continuity, shared state, and reactions")
     return 0

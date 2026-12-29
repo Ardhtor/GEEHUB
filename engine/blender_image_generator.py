@@ -167,8 +167,16 @@ def setup_scene(cfg, out):
     scene=bpy.context.scene
     width=int(clamp(cfg.get("width",1024),512,2048))
     height=int(clamp(cfg.get("height",1536),512,2048))
-    scene.render.engine="BLENDER_EEVEE_NEXT"
-    scene.eevee.taa_render_samples=48
+    # Blender renamed the Eevee engine identifier between major releases.
+    available_engines = {item.identifier for item in scene.render.bl_rna.properties["engine"].enum_items}
+    if "BLENDER_EEVEE_NEXT" in available_engines:
+        scene.render.engine = "BLENDER_EEVEE_NEXT"
+    elif "BLENDER_EEVEE" in available_engines:
+        scene.render.engine = "BLENDER_EEVEE"
+    else:
+        scene.render.engine = "CYCLES"
+    if hasattr(scene, "eevee") and hasattr(scene.eevee, "taa_render_samples"):
+        scene.eevee.taa_render_samples = 48
     scene.render.resolution_x=width;scene.render.resolution_y=height;scene.render.resolution_percentage=100
     scene.render.image_settings.file_format="PNG";scene.render.film_transparent=False
     scene.view_settings.view_transform="AgX"

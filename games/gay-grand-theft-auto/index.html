@@ -19,6 +19,7 @@
 <section class="card"><h2>Current objective</h2><div class="mission" id="mission">Find your way to The Yard.</div><small id="missionText" style="color:var(--muted)">The city is open. Start by checking in at the gym.</small><div class="bar"><i id="progress"></i></div></section>
 <section class="card"><h2>City directory</h2><div class="people" id="directory"></div></section>
 <section class="card"><h2>People around town</h2><div class="people" id="people"></div></section>
+<section class="card"><h2>Living city</h2><div class="person"><b id="worldclock">Monday · 08:00</b><span id="cityweather">Morning</span></div><div class="people" id="residentlife"></div></section>
 <section class="card"><h2>Recent activity</h2><div class="feed" id="feed"></div></section>
 <section class="card"><h2>Save your session</h2><div class="actions"><button id="save">Save game</button><button id="export">Export activity</button><button id="reset">New game</button></div><small style="display:block;color:var(--muted);margin-top:8px">Progress stays in this browser. Export creates a portable activity log.</small></section>
 <div class="footer">FICTIONAL CITY / FICTIONAL CAST<br>Public account handles are research references only, not in-game character identities.</div>
@@ -41,13 +42,40 @@ const people=[
 {name:'Drew',x:420,y:930,color:'#b9a1ed',role:'mechanic',line:'That car outside? It needs a little attention.'},
 {name:'Rafael',x:1480,y:850,color:'#a5d5a1',role:'neighbor',line:'The city gets smaller once you start saying hello.'}
 ];
-const state={x:180,y:450,car:false,cash:240,rep:1,day:1,visited:[],met:[],log:[],mission:0,keys:{}};
+const state={x:180,y:450,car:false,cash:240,rep:1,day:1,visited:[],met:[],log:[],mission:0,keys:{},relationships:{},simMinute:480,worldEvents:[]};
 let cam={x:0,y:0},last=0,toastTimer;
 const missions=[['Find your way to The Yard.','Check in at the neighborhood gym.'],['Meet someone at The Commons.','The street noticeboard has the latest plans.'],['Stop by the Velvet Room.','A night out can change the shape of a city.'],['Make Northline feel like home.','Your next chapter needs a place to begin.']];
 function log(s){state.log.unshift({t:new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'}),s});state.log=state.log.slice(0,8);renderFeed()}
 function say(s){let el=document.getElementById('toast');el.textContent=s;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2600)}
 function renderFeed(){document.getElementById('feed').innerHTML=state.log.map(e=>'<div class="event"><time>'+e.t+'</time>'+e.s+'</div>').join('')||'<span class="sub">Your story starts here.</span>'}
-function updateUI(){document.getElementById('cash').textContent='$'+state.cash;document.getElementById('rep').textContent=String(state.rep).padStart(2,'0');document.getElementById('day').textContent=String(state.day).padStart(2,'0');document.getElementById('mode').textContent=state.car?'DRIVING':'ON FOOT';document.getElementById('mission').textContent=missions[Math.min(state.mission,3)][0];document.getElementById('missionText').textContent=missions[Math.min(state.mission,3)][1];document.getElementById('progress').style.width=(state.mission/4*100)+'%';document.getElementById('people').innerHTML=people.map(p=>'<div class="person"><b>'+p.name+'</b><span>'+p.role+(state.met.includes(p.name)?' · met':'')+'</span></div>').join('');document.getElementById('directory').innerHTML=places.map(p=>'<div class="person"><b>'+p.name+'</b><span>'+(state.visited.includes(p.id)?'visited':p.type)+'</span></div>').join('');renderFeed()}
+function updateUI(){document.getElementById('cash').textContent='$'+state.cash;document.getElementById('rep').textContent=String(state.rep).padStart(2,'0');document.getElementById('day').textContent=String(state.day).padStart(2,'0');document.getElementById('mode').textContent=state.car?'DRIVING':'ON FOOT';document.getElementById('mission').textContent=missions[Math.min(state.mission,3)][0];document.getElementById('missionText').textContent=missions[Math.min(state.mission,3)][1];document.getElementById('progress').style.width=(state.mission/4*100)+'%';document.getElementById('people').innerHTML=people.map(p=>'<div class="person"><b>'+p.name+'</b><span>'+p.role+(state.met.includes(p.name)?' · connection '+(state.relationships[p.name]||1):'')+'</span></div>').join('');document.getElementById('directory').innerHTML=places.map(p=>'<div class="person"><b>'+p.name+'</b><span>'+(state.visited.includes(p.id)?'visited':p.type)+'</span></div>').join('');renderFeed()}
+
+// The city runs independently of the player. Residents follow daily routines,
+// build relationships through encounters, and generate persistent public events.
+const routines={
+Ty:[{at:360,x:300,y:260,activity:'opening The Yard'},{at:540,x:520,y:330,activity:'coaching the morning crew'},{at:840,x:760,y:720,activity:'getting lunch at The Commons'},{at:1080,x:1120,y:250,activity:'meeting friends after work'},{at:1320,x:300,y:260,activity:'closing the gym'}],
+Andrew:[{at:420,x:760,y:720,activity:'setting up the community board'},{at:600,x:870,y:680,activity:'organizing the street meet'},{at:900,x:300,y:850,activity:'checking in with the garage'},{at:1140,x:1120,y:250,activity:'hosting the evening meetup'},{at:1380,x:760,y:720,activity:'walking the plaza'}],
+Milo:[{at:600,x:1190,y:450,activity:'soundchecking the Velvet Room'},{at:900,x:760,y:720,activity:'finding food before the shift'},{at:1140,x:1120,y:250,activity:'DJing at the Velvet Room'},{at:1440,x:1370,y:780,activity:'heading home'}],
+Drew:[{at:420,x:300,y:850,activity:'opening Motor Social'},{at:720,x:420,y:930,activity:'working on a neighbor’s car'},{at:1020,x:760,y:720,activity:'taking a late lunch'},{at:1260,x:300,y:850,activity:'finishing the day at the garage'}],
+Rafael:[{at:480,x:1480,y:850,activity:'starting the day at home'},{at:720,x:760,y:720,activity:'playing street chess'},{at:960,x:300,y:260,activity:'visiting The Yard'},{at:1200,x:1370,y:780,activity:'checking on the neighbors'},{at:1380,x:1480,y:850,activity:'settling in for the night'}]
+};
+const weekday=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+function minuteLabel(n){let h=Math.floor(n/60)%24,m=n%60;return String(h).padStart(2,'0')+':'+String(m).padStart(2,'0')}
+function routineFor(p){let list=routines[p.name]||[];let chosen=list[0];for(const r of list)if(r.at<=state.simMinute)chosen=r;return chosen}
+function cityTick(){
+ state.simMinute=(state.simMinute+15)%1440;
+ if(state.simMinute<15){state.day++;log('A new day begins across the city. Residents return to their routines.')}
+ for(const p of people){const r=routineFor(p);p.activity=r.activity;p.targetX=r.x;p.targetY=r.y;
+  const dx=p.targetX-p.x,dy=p.targetY-p.y,d=Math.hypot(dx,dy);if(d>5){p.x+=dx/d*Math.min(13,d);p.y+=dy/d*Math.min(13,d)}
+ }
+ const daypart=state.simMinute<600?'Morning':state.simMinute<1020?'Afternoon':state.simMinute<1260?'Evening':'Late night';
+ document.getElementById('worldclock').textContent=weekday[state.day%7]+' · '+minuteLabel(state.simMinute);
+ document.getElementById('cityweather').textContent=daypart+' · '+(state.simMinute>1080?'nightlife':'city life');
+ document.getElementById('residentlife').innerHTML=people.map(p=>'<div class="person"><b>'+p.name+'</b><span>'+p.activity+'</span></div>').join('');
+ if(state.simMinute===720||state.simMinute===1140){const e=state.simMinute===720?'The Commons has turned into an informal lunch gathering.':'The Velvet Room is filling up for the evening.';state.worldEvents.unshift({day:state.day,minute:state.simMinute,text:e});state.worldEvents=state.worldEvents.slice(0,12);log(e)}
+ draw();
+}
+setInterval(cityTick,4500);
 function rect(x,y,w,h,col){ctx.fillStyle=col;ctx.fillRect(x-cam.x,y-cam.y,w,h)}
 function draw(){
 ctx.clearRect(0,0,W,H);cam.x=Math.max(0,Math.min(map.w-W,state.x-W/2));cam.y=Math.max(0,Math.min(map.h-H,state.y-H/2));
@@ -61,7 +89,7 @@ ctx.fillStyle=state.car?'#c7f36b':'#f1eadc';ctx.beginPath();ctx.arc(state.x-cam.
 ctx.fillStyle='#dce5df';ctx.font='12px system-ui';ctx.fillText('N',W-28,22);ctx.fillRect(W-28,30,2,22);
 }
 function near(a,b,dist=65){return Math.hypot(a.x-b.x,a.y-b.y)<dist}
-function interact(){let p=people.find(q=>near(state,q));if(p){if(!state.met.includes(p.name)){state.met.push(p.name);state.rep++;state.cash+=35;log('Met '+p.name+' — '+p.role+'. +$35, +1 REP.');say(p.name+': “'+p.line+'”')}else say(p.name+': “'+p.line+'”');updateUI();return}
+function interact(){let p=people.find(q=>near(state,q));if(p){if(!state.met.includes(p.name)){state.met.push(p.name);state.rep++;state.cash+=35;state.relationships[p.name]=1;log('Met '+p.name+' — '+p.role+'. +$35, +1 REP.')}else{state.relationships[p.name]=(state.relationships[p.name]||1)+1;state.rep++;log('Spent time with '+p.name+'. Your connection is now '+state.relationships[p.name]+'.')}say(p.name+': “'+(p.activity?('I’m '+p.activity+'. '):'')+p.line+'”');updateUI();return}
 let place=places.find(q=>state.x>q.x-35&&state.x<q.x+q.w+35&&state.y>q.y-35&&state.y<q.y+q.h+35);if(place){if(!state.visited.includes(place.id)){state.visited.push(place.id);state.rep++;state.cash+=50;log('Checked in at '+place.name+'. +$50, +1 REP.');say(place.name+' — '+place.desc);if(place.id==='yard'&&state.mission===0)state.mission=1;if(place.id==='commons'&&state.mission===1)state.mission=2;if(place.id==='velvet'&&state.mission===2)state.mission=3;if(place.id==='lofts'&&state.mission===3){state.day++;state.mission=0;log('A new day begins. The city keeps moving.')}updateUI()}else say(place.name+' — '+place.desc);return}
 say('Nothing close enough to interact with. Walk up to a person or place.')}
 function move(dx,dy){let speed=state.car?4.3:2.8;if(keys.Shift&&!state.car)speed=4.3;state.x=Math.max(24,Math.min(map.w-24,state.x+dx*speed));state.y=Math.max(24,Math.min(map.h-24,state.y+dy*speed))}
@@ -72,6 +100,6 @@ document.getElementById('save').onclick=()=>{localStorage.setItem('ggta-save',JS
 document.getElementById('export').onclick=()=>{let blob=new Blob([JSON.stringify({game:'GAY GRAND THEFT AUTO',version:1,exported_at:new Date().toISOString(),state},null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='ggta-activity.json';a.click();URL.revokeObjectURL(a.href);say('Activity log exported.')};
 document.getElementById('reset').onclick=()=>{if(confirm('Start a new game? This replaces the current local session.')){localStorage.removeItem('ggta-save');location.reload()}};
 try{let s=JSON.parse(localStorage.getItem('ggta-save'));if(s&&s.x){Object.assign(state,s);log('Previous session restored.')}}catch(e){}
-log('You arrived in the city.');updateUI();requestAnimationFrame(frame);
+log('You arrived in the city. Residents are already moving through their day.');updateUI();cityTick();requestAnimationFrame(frame);
 })();
 </script></body></html>

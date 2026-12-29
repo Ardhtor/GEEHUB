@@ -43,6 +43,7 @@ The Tractus is the continuity model underneath that work. It connects events, pl
 ## Continuity and storage
 
 - [Tractus Continuity Contract](docs/TRACTUS_CONTINUITY_CONTRACT.md) — how events, state, narrative, and artifacts inherit from one another.
+- [Future-Form Protocol](docs/FUTURE_FORM_PROTOCOL.md) — build backward from the complete creative world, using verified vertical slices rather than inert feature lists.
 - [Protection Architecture](docs/TRACTUS_PROTECTION_ARCHITECTURE.md) — canon, identity, source, integrity, permissions, publication, backup, and recovery safeguards.
 - [Dropbox Corpus Map](docs/DROPBOX_CORPUS_MAP.md) — verified Dropbox/GitHub boundaries and production snapshots.
 - [Repository Navigation](docs/REPOSITORY_NAVIGATION.md) — generated directory map for the current repository tree.

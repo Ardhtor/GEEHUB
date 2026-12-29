@@ -143,6 +143,70 @@ Every consequential player or resident action should eventually become an event 
 
 Do not fabricate real-world relationships from social-media co-listings or handles. The existing X accounts are research references only. Any real-person-inspired character requires explicit permission and a clear provenance record; otherwise create original fictional residents.
 
+
+## Free-flowing play is a core requirement
+
+The game should feel like stepping into a city and deciding what kind of day to have. It must not feel like moving through a campaign checklist. The player is free to wander, stop, change their mind, follow a conversation, get in a car, spend an afternoon at the gym, go home, or do absolutely nothing for a while.
+
+There is no required route through the city and no single correct order for its activities. The introductory objectives are invitations that teach the controls and point out a few interesting places; they are never gates. A player can ignore them, complete them in any order, or return to them much later. New locations, residents, and activities should be discoverable through the world itself rather than unlocked only by completing a chain of missions.
+
+### No mission treadmill
+
+Avoid the familiar structure of one marker, one task, one reward, then the next marker. Instead:
+
+- Activities are available because the place, people, time, and circumstances make them available.
+- Conversations can lead naturally into plans, but the player is never forced to accept.
+- A plan can be left unfinished without a failure state. It may remain available, change naturally, or be forgotten without punishing the player.
+- Rewards are varied and often experiential: a new familiar face, a shared memory, a useful skill, a favorite table, a new route, a photo, a room decoration, or an invitation.
+- The player can begin something, wander away, and return later. Where continuity matters, the game remembers the unfinished state.
+- There should be no mandatory tutorial after the opening orientation. Controls and possibilities can be learned in context.
+
+### Emergent invitations, not quest assignments
+
+Residents should initiate activity in ways that feel like ordinary social life. Someone might mention that he is heading to the gym, ask whether the player wants to join a drive, invite him to dinner, or say that a few friends are meeting at the club later. These are opportunities, not obligations.
+
+Invitations should be contextual and specific. They can appear in dialogue, a phone message, a calendar note, a public flyer, or a familiar person's spontaneous greeting. The player should be able to accept, decline, suggest another time, or simply leave the conversation. Declining should not reduce affection or close off future opportunities.
+
+Residents should also make plans with each other. If the player does not attend, the event still happens when practical. The world must not freeze until the player arrives.
+
+### Continuous time, flexible routines
+
+Time should flow smoothly during ordinary play, with a clear and unobtrusive way to pause or adjust simulation speed. Residents should not snap from one coordinate to another when a schedule changes. They travel, linger, get distracted by conversations, and adapt when a venue is busy or an acquaintance joins them.
+
+Schedules are tendencies, not appointments enforced by a clock. A resident who usually trains after work might stay for a conversation, stop for food, or take a different route home. A missed meeting is not a failed mission; the characters can reconnect later.
+
+The simulation should avoid making the player wait in real time for routine activities. Long spans can be summarized while the player is elsewhere, sleeping, or choosing to advance the day. Nearby life can run in detail; distant life can be simulated economically and catch up coherently when observed.
+
+### Multiple ways to spend any moment
+
+At almost every point, the player should have several natural possibilities without being presented with a wall of UI prompts. In the gym, that might mean training alone, joining a familiar group, asking for advice, or heading out with someone afterward. At home, it might mean cooking, changing the room, inviting a friend, resting, or leaving. At the Commons, it might mean getting food, sitting and watching the activity, joining a public event, or following someone into a conversation.
+
+These possibilities should be discovered through objects, animation, ambient dialogue, social context, and environmental cues. Use a small number of relevant prompts only when the player approaches something actionable. Do not turn every person and object into a glowing task marker.
+
+### A world that never nags
+
+No countdowns for ordinary social plans. No streak loss for missing a day. No energy meter that blocks the player from enjoying the city. No daily chores disguised as progression. No constant phone notifications demanding attention. No map covered in mandatory icons.
+
+The phone, calendar, map, and activity journal are tools the player checks when useful. They should clarify what is happening, not dictate what to do. The world can offer gentle reminders for plans the player explicitly accepted, with quiet controls to dismiss or reschedule them.
+
+### Open-ended personal arcs
+
+Long-term goals should emerge from interests and choices. A player who spends time training may naturally develop a gym circle and pursue a physique milestone. Someone who keeps helping at the garage may become part of its community and eventually take on a restoration project. Someone who loves hosting may turn an apartment into a gathering place. None of these paths should exclude the others.
+
+There is no final completion state that closes the city. Milestones add possibilities and change the player's place in the community, while the ordinary life of the world continues. The player can change interests at any time.
+
+### Camera, movement, and interaction should support flow
+
+Movement between activities should be pleasant and low-friction. Keep transitions short, let the player walk into spaces rather than repeatedly selecting menus, and make vehicles useful without making them mandatory. Doors, seating, counters, gym equipment, and social spaces should have clear, consistent interaction behavior.
+
+Conversations should not trap the player in long dialogue trees. Let the player leave politely, resume later, or continue walking with someone. Where appropriate, dialogue can happen while walking, driving as a passenger, eating, or training. Ambient conversation should make spaces feel active even when the player does not intervene.
+
+### The practical test
+
+A successful play session should be possible without completing a single objective. The player might wake up, make breakfast, walk to the gym, run into two familiar residents, train with one, get invited to lunch, take a scenic drive, browse a shop, and return home. That is a complete and satisfying day even if no mission was accepted.
+
+The design question is not “what task should the player do next?” It is “what is happening around the player, and what might they feel like joining?”
+
 ## Development order
 
 1. Replace the current handful of schedule markers with data-driven residents, homes, workplaces, and flexible daily routines.

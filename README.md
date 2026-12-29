@@ -14,6 +14,8 @@ The Tractus is the continuity model underneath that work. It connects events, pl
 
 ## Play
 
+- [GAY GRAND THEFT AUTO](games/gay-grand-theft-auto/) — a playable open-city social sandbox prototype.
+
 - [FORM — Character Playground](play.html) — shape an original adult character's proportions, discover growth tiers, and export the current build as an SVG artifact.
 
 ## Make and research

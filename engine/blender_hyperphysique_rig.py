@@ -68,7 +68,7 @@ def derive_bones(scene):
     def point(name, prefixes=None, side=None, fallback=None):
         anchor_name = (name + (" " + side if side else "")).lower()
         if anchor_name in anchors:
-            return anchors[anchor_name].matrix_world.translation.copy()
+            return anchors[anchor_name].location.copy()
         if prefixes is not None:
             prefixes = (prefixes,) if isinstance(prefixes, str) else prefixes
             matches = [
@@ -292,7 +292,8 @@ def main():
         "status": "RIGGED_REVIEW_REQUIRED",
         "rig": rig.name,
         "bones": len(rig.data.bones),
-        "bone_fit": "MESH_BOUNDING_BOX_LANDMARKS",
+        "bone_fit": "EXPLICIT_ANATOMICAL_ANCHORS_WITH_FALLBACKS",
+        "anatomical_anchors": sum(1 for obj in bpy.context.scene.objects if obj.name.startswith("HP_ANCHOR ")),
         "attached_meshes": len(attached),
         "skipped_meshes": skipped,
         "growth_controls": [key for key in rig.data.keys() if key in ("overall_growth", "shoulder_breadth", "chest_mass", "arm_mass", "leg_mass", "back_mass", "core_mass", "neck_mass", "glute_mass")],

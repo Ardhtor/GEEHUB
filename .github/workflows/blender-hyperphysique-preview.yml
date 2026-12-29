@@ -22,8 +22,10 @@ jobs:
       - name: Install Blender
         run: |
           sudo apt-get update
-          sudo apt-get install -y blender
+          sudo apt-get install -y blender libegl1 libegl-mesa0 libgl1-mesa-dri
       - name: Generate full-body character preview
+        env:
+          LIBGL_ALWAYS_SOFTWARE: '1'
         run: |
           blender --background --python engine/blender_image_generator.py -- --config production/blender-preview.json
           test -s production/generated/blender/hyperphysique-preview/render.png

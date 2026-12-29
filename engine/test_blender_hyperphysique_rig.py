@@ -107,6 +107,10 @@ def main():
                  "Elbow joint must use the explicit elbow anchor")
     close_vector(layout["forearm.L"][1], (-.86, 0, 1.05),
                  "Wrist joint must use the explicit wrist anchor")
+    close_vector(layout["thigh.L"][0], (-.22, 0, .72),
+                 "Hip joint must use the explicit hip anchor")
+    close_vector(layout["shin.L"][1], (-.22, 0, .18),
+                 "Ankle joint must use the explicit ankle anchor")
     assert layout["head"][1][2] > 2.72
     rig = rig_module.make_armature(layout)
     close_vector(tuple(rig.data.bones["root"].head), layout["root"][0],

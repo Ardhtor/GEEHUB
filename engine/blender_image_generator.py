@@ -230,9 +230,15 @@ def main():
     out=Path(cfg.get("output_dir", config_path.parent/"output")).resolve()
     out.mkdir(parents=True,exist_ok=True)
     subject,width,height=setup_scene(cfg,out)
+    stage = cfg.get("development_stage", {
+        "stage_id": "unclassified",
+        "base_stage_id": "unclassified",
+        "parent_stage_id": None,
+        "stage_kind": "unclassified",
+    })
     meta={"engine":"Blender","engine_version":bpy.app.version_string,"status":"RENDERED_REVIEW_REQUIRED",
           "render":"render.png","project":"scene.blend","width":width,"height":height,
-          "subject":subject,"prompt":str(cfg.get("prompt",""))[:2000],
+          "subject":subject,"development_stage":stage,"prompt":str(cfg.get("prompt",""))[:2000],
           "created_at":__import__("datetime").datetime.now().astimezone().isoformat()}
     (out/"render.json").write_text(json.dumps(meta,indent=2),encoding="utf-8")
     print(json.dumps(meta))

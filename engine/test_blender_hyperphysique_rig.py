@@ -85,7 +85,11 @@ def main():
     close_vector(layout["upper_arm.L"][0], (-.62, 0, 2.02),
                  "Shoulder joint must follow generated deltoid")
     assert layout["head"][1][2] > 2.72
-    rig = rig_module.make_armature()
+    rig = rig_module.make_armature(layout)
+    close_vector(tuple(rig.data.bones["root"].head), layout["root"][0],
+                 "Armature root head must use the fitted pelvis")
+    close_vector(tuple(rig.data.bones["root"].tail), layout["root"][1],
+                 "Armature root tail must use the fitted torso")
     for side in ("L", "R"):
         assert "hand_ik." + side in rig.data.bones
         assert "foot_ik." + side in rig.data.bones

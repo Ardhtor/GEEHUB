@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Test research retry and evidence-preservation behavior
-        run: python -m unittest production.growth-study-001.test_research_anatomy -v
+        run: python production/growth-study-001/test_research_anatomy.py -v
       - name: Discover current literature
         run: python production/growth-study-001/research_anatomy.py --output-dir production/growth-study-001/research --page-size 40
       - name: Commit refreshed evidence bundle

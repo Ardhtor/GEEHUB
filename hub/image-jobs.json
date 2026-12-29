@@ -2,6 +2,23 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-image-00339",
+      "status": "QUEUED",
+      "type": "IMAGE",
+      "sourceRecording": "./recordings/scheduled-recording-00339.json",
+      "map": "./spatial-world.json",
+      "target": "visual-synthesis",
+      "title": "NORTHGATE UNIVERSITY → ATHLETIC COMMONS / JOSEPH",
+      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00339. Travel from NORTHGATE UNIVERSITY into ATHLETIC COMMONS through the relation \"STRENGTH WITHOUT CONFLICT\". Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 24.10× to 24.22× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
+      "created": "2026-12-29T02:30:36.574Z",
+      "lineage": {
+        "from": "northgate-university",
+        "to": "athletic-commons",
+        "relation": "STRENGTH WITHOUT CONFLICT",
+        "cycle": 339
+      }
+    },
+    {
       "id": "scheduled-image-00338",
       "status": "QUEUED",
       "type": "IMAGE",
@@ -3382,23 +3399,6 @@
         "to": "complex",
         "relation": "KISS = CONTINUITY",
         "cycle": 140
-      }
-    },
-    {
-      "id": "scheduled-image-00139",
-      "status": "QUEUED",
-      "type": "IMAGE",
-      "sourceRecording": "./recordings/scheduled-recording-00139.json",
-      "map": "./spatial-world.json",
-      "target": "visual-synthesis",
-      "title": "LUKE // BWOMPH → GROWTH CANVAS / JOSEPH",
-      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00139. Travel from LUKE // BWOMPH into GROWTH CANVAS through the relation \"HYPEER BASELINE\". Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 11.30× to 11.42× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
-      "created": "2026-10-31T05:47:10.901Z",
-      "lineage": {
-        "from": "luke-bwomph",
-        "to": "growth",
-        "relation": "HYPEER BASELINE",
-        "cycle": 139
       }
     }
   ]

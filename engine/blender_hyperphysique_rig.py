@@ -58,27 +58,35 @@ def object_center(obj):
 
 
 def derive_bones(scene):
-    """Fit the skeleton to the actual generated anatomical mesh positions."""
+    """Fit the skeleton to explicit generator anchors, with mesh-center fallback."""
     meshes = [obj for obj in scene.objects if obj.type == "MESH"]
+    anchors = {
+        obj.name[len("HP_ANCHOR "):].lower(): obj
+        for obj in scene.objects if obj.name.startswith("HP_ANCHOR ")
+    }
 
-    def center(prefixes, side=None, fallback=None):
-        prefixes = (prefixes,) if isinstance(prefixes, str) else prefixes
-        matches = [
-            obj for obj in meshes
-            if obj.name.lower().startswith(tuple(p.lower() for p in prefixes))
-            and (side is None or side_suffix(obj.name) == side)
-        ]
-        if not matches:
-            if fallback is None:
-                raise ValueError("Cannot derive rig landmark: %s (%s)" % (prefixes, side))
-            return Vector(fallback)
-        return sum((object_center(obj) for obj in matches), Vector()) / len(matches)
+    def point(name, prefixes=None, side=None, fallback=None):
+        anchor_name = (name + (" " + side if side else "")).lower()
+        if anchor_name in anchors:
+            return anchors[anchor_name].matrix_world.translation.copy()
+        if prefixes is not None:
+            prefixes = (prefixes,) if isinstance(prefixes, str) else prefixes
+            matches = [
+                obj for obj in meshes
+                if obj.name.lower().startswith(tuple(p.lower() for p in prefixes))
+                and (side is None or side_suffix(obj.name) == side)
+            ]
+            if matches:
+                return sum((object_center(obj) for obj in matches), Vector()) / len(matches)
+        if fallback is None:
+            raise ValueError("Cannot derive rig landmark: %s (%s)" % (name, side))
+        return Vector(fallback)
 
-    pelvis = center("Glute", fallback=(0, 0, .53))
-    torso = center("Torso /", fallback=(0, 0, 1.12))
-    upper_chest = center("Upper chest", fallback=(0, 0, 1.49))
-    neck = center("Neck", fallback=(0, 0, 1.76))
-    head = center("Head /", fallback=(0, 0, 2.04))
+    pelvis = point("pelvis", "Glute", fallback=(0, 0, .53))
+    torso = point("torso", "Torso /", fallback=(0, 0, 1.12))
+    upper_chest = point("chest", "Upper chest", fallback=(0, 0, 1.49))
+    neck = point("neck", "Neck", fallback=(0, 0, 1.76))
+    head = point("head", "Head /", fallback=(0, 0, 2.04))
     head_obj = next((o for o in meshes if o.name.lower().startswith("head /")), None)
     head_radius = max((head_obj.dimensions.z * .5) if head_obj else .20, .08)
     layout = {
@@ -89,26 +97,25 @@ def derive_bones(scene):
         "head": (tuple(head), tuple(head + Vector((0, 0, head_radius * 1.8))), "neck"),
     }
     for side, sign in (("L", -1), ("R", 1)):
-        shoulder = center("Deltoid", side, (sign * .43, 0, 1.47))
-        upper_arm = center("Upper arm", side, (sign * .52, 0, 1.15))
-        forearm = center("Forearm", side, (sign * .59, 0, .70))
-        hand = center("Hand", side, (sign * .60, 0, .39))
-        hip = center("Glute", side, (sign * .15, 0, .53))
-        thigh = center("Thigh", side, (sign * .18, 0, .38))
-        calf = center("Calf", side, (sign * .18, 0, .15))
-        foot = center("Foot", side, (sign * .18, -.10, .035))
+        shoulder = point("shoulder", "Deltoid", side, (sign * .43, 0, 1.47))
+        elbow = point("elbow", "Upper arm", side, (sign * .56, 0, .91))
+        wrist = point("wrist", "Forearm", side, (sign * .59, 0, .47))
+        hand = point("hand", "Hand", side, (sign * .60, 0, .39))
+        hip = point("hip", "Glute", side, (sign * .15, 0, .53))
+        knee = point("knee", "Thigh", side, (sign * .18, 0, .24))
+        ankle = point("ankle", "Calf", side, (sign * .18, 0, .055))
+        foot = point("foot", "Foot", side, (sign * .18, -.10, .035))
         layout.update({
-            "upper_arm." + side: (tuple(shoulder), tuple(upper_arm), "chest"),
-            "forearm." + side: (tuple(upper_arm), tuple(forearm), "upper_arm." + side),
-            "hand." + side: (tuple(forearm), tuple(hand), "forearm." + side),
-            "thigh." + side: (tuple(hip), tuple(thigh), "root"),
-            "shin." + side: (tuple(thigh), tuple(calf), "thigh." + side),
-            "foot." + side: (tuple(calf), tuple(foot), "shin." + side),
+            "upper_arm." + side: (tuple(shoulder), tuple(elbow), "chest"),
+            "forearm." + side: (tuple(elbow), tuple(wrist), "upper_arm." + side),
+            "hand." + side: (tuple(wrist), tuple(hand), "forearm." + side),
+            "thigh." + side: (tuple(hip), tuple(knee), "root"),
+            "shin." + side: (tuple(knee), tuple(ankle), "thigh." + side),
+            "foot." + side: (tuple(ankle), tuple(foot), "shin." + side),
             "hand_ik." + side: (tuple(hand), tuple(hand + Vector((0, 0, .18))), "root"),
             "foot_ik." + side: (tuple(foot), tuple(foot + Vector((0, 0, .18))), "root"),
         })
     return layout
-
 
 def make_armature(bone_layout=None):
     bone_layout = bone_layout or BONES
@@ -203,8 +210,8 @@ def add_growth_controls(rig):
         rig.data[key] = default
         rig.data.id_properties_ui(key).update(
             default=default, min=low, max=high, description=description)
-    rig.data["rig_version"] = "1.4"
-    rig.data["rig_notes"] = "Growth controls live on the armature data block. Move hand_ik and foot_ik pose bones to pose limbs. Version 1.3 adds core, neck, and glute controls. Version 1.4 derives bone landmarks from generated mesh bounds."
+    rig.data["rig_version"] = "1.5"
+    rig.data["rig_notes"] = "Growth controls live on the armature data block. Move hand_ik and foot_ik pose bones to pose limbs. Version 1.3 adds core, neck, and glute controls. Version 1.4 derived landmarks from mesh bounds; version 1.5 prefers explicit anatomical anchors emitted by the generator."
     return controls
 
 def drive_growth(obj, rig, control, axes=(0, 1, 2)):

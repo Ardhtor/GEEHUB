@@ -90,10 +90,19 @@ def build_subject(cfg):
     anchor("pelvis", (0, 0, .51))
     ellipsoid("Head / identity anchor", (0, 0, 2.14), (.16, .18, .215), skin)
     ellipsoid("Hair", (0, .015, 2.29), (.165, .175, .095), shade)
+    features = material("Face / eyes and brows", (.055, .035, .028), .3)
+    ellipsoid("Eye L", (-.058, -.166, 2.17), (.018, .012, .012), features, 24, 16)
+    ellipsoid("Eye R", (.058, -.166, 2.17), (.018, .012, .012), features, 24, 16)
+    ellipsoid("Nose", (0, -.177, 2.105), (.026, .028, .045), skin, 24, 16)
+    ellipsoid("Mouth", (0, -.167, 2.055), (.036, .012, .009), features, 24, 12)
+    ellipsoid("Brow L", (-.058, -.163, 2.195), (.034, .012, .009), shade, 24, 12)
+    ellipsoid("Brow R", (.058, -.163, 2.195), (.034, .012, .009), shade, 24, 12)
+    ellipsoid("Ear L", (-.16, 0, 2.14), (.028, .045, .065), skin, 24, 16)
+    ellipsoid("Ear R", (.16, 0, 2.14), (.028, .045, .065), skin, 24, 16)
     ellipsoid("Neck", (0, 0, 1.84), (.105, .11, .18), skin)
     torso_w = .31 * scale
     ellipsoid("Torso / continuous base", (0, 0, 1.12), (torso_w, .18*chest, .48*scale), skin)
-    ellipsoid("Upper chest", (0, -.012, 1.49), (.39*shoulder*scale, .245*chest*scale, .29*scale), skin)
+    ellipsoid("Upper chest", (0, -.012, 1.49), (.34*shoulder*scale, .19*chest*scale, .22*scale), skin)
     pose = cfg.get("pose", "relaxed")
     for side in (-1, 1):
         x = side * .205 * shoulder * scale

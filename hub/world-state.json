@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00339.json",
+  "activeRecording": "./recordings/scheduled-recording-00340.json",
   "activeEncounter": {
-    "regionId": "athletic-commons",
-    "regionName": "ATHLETIC COMMONS",
+    "regionId": "northgate-university",
+    "regionName": "NORTHGATE UNIVERSITY",
     "subject": {
-      "agent": "joseph",
-      "scale": 24.22,
+      "agent": "chase",
+      "scale": 24.26,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / NORTHGATE UNIVERSITY → ATHLETIC COMMONS / JOSEPH",
+    "intent": "LONG PLAY / ATHLETIC COMMONS → NORTHGATE UNIVERSITY / CHASE",
     "continuity": [
       "face",
       "identity",
@@ -21,13 +21,13 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 24.10× → 24.22×",
-      "NORTHGATE UNIVERSITY → ATHLETIC COMMONS",
+      "scale 24.22× → 24.26×",
+      "ATHLETIC COMMONS → NORTHGATE UNIVERSITY",
       "relation: STRENGTH WITHOUT CONFLICT",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
-    "previousRegionId": "northgate-university"
+    "previousRegionId": "athletic-commons"
   },
   "rendererContract": "./renderer-contract.json",
   "rendererQueues": {
@@ -37,18 +37,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-12-29T02:30:36.574Z",
+  "snapshot": "2026-12-29T10:03:15.421Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 339,
-    "agent": "joseph",
-    "previousRegionId": "northgate-university",
-    "regionId": "athletic-commons",
+    "cycle": 340,
+    "agent": "chase",
+    "previousRegionId": "athletic-commons",
+    "regionId": "northgate-university",
     "relation": "STRENGTH WITHOUT CONFLICT",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 24.1,
-    "scale": 24.22,
-    "recording": "scheduled-recording-00339",
-    "at": "2026-12-29T02:30:36.574Z"
+    "previousScale": 24.22,
+    "scale": 24.26,
+    "recording": "scheduled-recording-00340",
+    "at": "2026-12-29T10:03:15.421Z"
   }
 }

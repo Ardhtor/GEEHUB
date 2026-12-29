@@ -1,0 +1,79 @@
+{
+  "id": "scheduled-recording-00340",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "northgate-university",
+  "position": {
+    "x": 49,
+    "y": 92,
+    "z": 0
+  },
+  "camera": {
+    "x": 49,
+    "y": 92,
+    "z": 1.7,
+    "heading": 260,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "chase",
+    "scale": 24.26,
+    "priorScale": 24.22,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 24.26,
+    "clearance": 0.0412,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 1,
+    "relation": "STRENGTH WITHOUT CONFLICT"
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "athletic-commons",
+      "name": "ATHLETIC COMMONS"
+    },
+    {
+      "type": "region",
+      "id": "northgate-university",
+      "name": "NORTHGATE UNIVERSITY"
+    },
+    {
+      "type": "relation",
+      "title": "STRENGTH WITHOUT CONFLICT"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 24.22,
+      "to": 24.26
+    },
+    {
+      "property": "location.regionId",
+      "from": "athletic-commons",
+      "to": "northgate-university",
+      "relation": "STRENGTH WITHOUT CONFLICT"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0413,
+      "to": 0.0412
+    }
+  ],
+  "intent": "LONG PLAY / ATHLETIC COMMONS → NORTHGATE UNIVERSITY / CHASE",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 340,
+    "previousRegionId": "athletic-commons",
+    "regionId": "northgate-university",
+    "relation": "STRENGTH WITHOUT CONFLICT",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 24.22,
+    "scaleBaselineTo": 24.26
+  },
+  "timestamp": "2026-12-29T10:03:15.421Z"
+}

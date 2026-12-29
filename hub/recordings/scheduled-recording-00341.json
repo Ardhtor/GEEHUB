@@ -1,0 +1,79 @@
+{
+  "id": "scheduled-recording-00341",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "bluewater-quay",
+  "position": {
+    "x": 91,
+    "y": 72,
+    "z": 0
+  },
+  "camera": {
+    "x": 91,
+    "y": 72,
+    "z": 1.7,
+    "heading": 283,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "luke",
+    "scale": 24.29,
+    "priorScale": 24.26,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 24.29,
+    "clearance": 0.0412,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 1,
+    "relation": "NORTHGATE OPENS ITS QUAD"
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "northgate-university",
+      "name": "NORTHGATE UNIVERSITY"
+    },
+    {
+      "type": "region",
+      "id": "bluewater-quay",
+      "name": "BLUEWATER QUAY"
+    },
+    {
+      "type": "relation",
+      "title": "NORTHGATE OPENS ITS QUAD"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 24.26,
+      "to": 24.29
+    },
+    {
+      "property": "location.regionId",
+      "from": "northgate-university",
+      "to": "bluewater-quay",
+      "relation": "NORTHGATE OPENS ITS QUAD"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0412,
+      "to": 0.0412
+    }
+  ],
+  "intent": "LONG PLAY / NORTHGATE UNIVERSITY → BLUEWATER QUAY / LUKE",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 341,
+    "previousRegionId": "northgate-university",
+    "regionId": "bluewater-quay",
+    "relation": "NORTHGATE OPENS ITS QUAD",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 24.26,
+    "scaleBaselineTo": 24.29
+  },
+  "timestamp": "2026-12-29T18:04:12.961Z"
+}

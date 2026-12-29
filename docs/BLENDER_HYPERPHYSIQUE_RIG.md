@@ -29,3 +29,17 @@ The GitHub Actions workflow `Blender HyperPhysique Rig` runs this test when the 
 ## Current boundary
 
 This is a first-pass articulated-part rig. Meshes are parented to bones as separate rigid pieces; this is not yet a weighted continuous deformation rig. Hand and foot inverse-kinematics targets are present, but the rig does not yet provide a facial rig, corrective shape keys, or an in-browser rigging control. The test verifies control behavior and bone mapping, not the visual quality of every pose. Treat generated rigged scenes as review-required until a pose/render inspection has been performed.
+
+
+## Doll-stage development lineage
+
+The render configured by `production/blender-preview.json` is the canonical **doll-stage base** (`doll-stage-01`). It is the visual and structural starting point for all future HyperPhysique builds, not a disposable mockup.
+
+Every subsequent stage must:
+- identify this canonical base with `base_stage_id: doll-stage-01`;
+- identify the immediately preceding build with `parent_stage_id` and use a new, ordered `stage_id`;
+- refine the existing character cumulatively rather than substitute a new design;
+- preserve the character's identity, face, established silhouette, and proportion relationships while adding detail and improving anatomy, surface quality, rigging, posing, and presentation;
+- retain the previous stage as a reproducible checkpoint and compare the new render against it.
+
+A stage is not considered a valid continuation if it resets the character, changes its identity, or jumps to a different design. The doll stage remains the canonical reference even as later refinements become more sophisticated.

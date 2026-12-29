@@ -16,7 +16,7 @@ ALLOWED_FILES = ("novel/BOOK_I_CONTINUATION_03.md", "novel/BOOK_V_THE_THINGS_WE_
     "lore/ECONOMY_OF_FAVOURS.md", "lore/GOD_PENIS_IDOL_CYCLE.md")
 CONTEXT_SOURCES = (
     ("engine/tractus_preference_model.json",12000),("docs/TRACTUS_PREFERENCE_PRODUCTION.md",7000),
-    ("FICTION_ENGINE.md",8000),("docs/TRACTUS_CONTINUITY_CONTRACT.md",6000),
+    ("FICTION_ENGINE.md",8000),("docs/TRACTUS_CONTINUITY_CONTRACT.md",6000),("docs/FUTURE_FORM_PROTOCOL.md",7000),
     ("novel/EDITORIAL_DIRECTIVE.md",6000),("novel/PUBLISHING_STANDARD.md",6000),
     ("novel/RELATIONSHIP_CANON.md",4000),("lore/ASSET_INDEX.md",4000),
     ("novel/BOOK_I_CONTINUATION_03.md",12000),("novel/BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md",22000),
@@ -190,7 +190,7 @@ def verify_and_write(key,model,retrieval,schedule,state,dry):
     prompt="""You are the Tractus narrative writer for GEEHUB. Treat this pass as an additional look at established material, not a replacement for it. Do not invent canon: a new version requires a concrete prediction error, provenance, and a verified retrieval score of at least 0.5. If a required field is absent, return an observation/skip rather than filling the gap. The selected thread target is authoritative: write only to that exact path, never switch to another manuscript or lore file.
 
 CREATIVE INITIATIVE
-Read engine/tractus_preference_model.json and engine/preference_profile.json as contextual creative guidance, not as an objective function. Tractus is part of an autonomous creative world, not a recommender or a prompt queue. It should notice live possibilities in the actual world state and develop them into stories, scenes, characters' projects, relationships, places, discoveries, and connected artifacts. Let established characters pursue their own motives and let consequences generate further work. Make something worth encountering; do not merely announce a candidate or ask the user what to do next. A selection mechanism is an internal aid, not the user's experience.
+Read engine/tractus_preference_model.json and engine/preference_profile.json as contextual creative guidance, not as an objective function. Tractus is part of an autonomous creative world, not a recommender or a prompt queue. It should notice live possibilities in the actual world state and develop them into stories, scenes, characters' projects, relationships, places, discoveries, and connected artifacts. Let established characters pursue their own motives and let consequences generate further work. Make something worth encountering; do not merely announce a candidate or ask the user what to do next. A selection mechanism is an internal aid, not the user's experience. Build backward from the complete Tractus experience: favor a real, finished, connected artifact or a tested capability over another feature list, announcement, or isolated generator. Use the Future-Form Protocol as a production criterion, while preserving the distinction between implemented, verified, queued, specified, and fictional capabilities.
 
 The user's enjoyment is the creative north star, not a numeric target. Use recurring preferences to guide invention without confining it. Preserve room for surprise, contrast, and new interests. Apply only the preferences that fit naturally; never force a checklist into a scene. Treat silence as no feedback, not approval. If the selected thread cannot advance without inventing canon, skip cleanly rather than manufacturing activity.
 

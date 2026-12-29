@@ -43,3 +43,7 @@ Every subsequent stage must:
 - retain the previous stage as a reproducible checkpoint and compare the new render against it.
 
 A stage is not considered a valid continuation if it resets the character, changes its identity, or jumps to a different design. The doll stage remains the canonical reference even as later refinements become more sophisticated.
+
+The generator validates this contract through `engine/hyperphysique_stage.py` before creating a Blender scene. Canonical builds must use `stage_kind: canonical_base`, with both identifiers set to `doll-stage-01` and no parent. Later builds use `stage_kind: refinement`, retain `base_stage_id: doll-stage-01`, and name the immediately preceding stage in `parent_stage_id`. Invalid lineage is rejected before rendering. The preview workflow tests both an accepted refinement and a rejected broken lineage, then checks that the generated `render.json` carries validated stage metadata.
+
+The canonical configuration explicitly sets `preserve_identity`, `preserve_face`, `preserve_silhouette`, `preserve_proportions`, and `refinement_only`. These are production constraints, not render controls: they do not alter the approved Doll Stage 01 image. They govern the direction and review of subsequent builds.

@@ -45,6 +45,11 @@ def main():
     assert rig_module.bone_for_object("Quadriceps -1") == "thigh.L"
 
     rig = rig_module.make_armature()
+    for side in ("L", "R"):
+        assert "hand_ik." + side in rig.data.bones
+        assert "foot_ik." + side in rig.data.bones
+        assert rig.pose.bones["forearm." + side].constraints.get("Arm IK " + side)
+        assert rig.pose.bones["shin." + side].constraints.get("Leg IK " + side)
     controls = rig_module.add_growth_controls(rig)
     assert set(controls) == {"overall_growth", "shoulder_breadth", "chest_mass", "arm_mass", "leg_mass", "back_mass"}
     assert all(key in rig.data for key in controls)

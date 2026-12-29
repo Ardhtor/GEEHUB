@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00341.json",
+  "activeRecording": "./recordings/scheduled-recording-00342.json",
   "activeEncounter": {
-    "regionId": "bluewater-quay",
-    "regionName": "BLUEWATER QUAY",
+    "regionId": "lantern-market",
+    "regionName": "LANTERN MARKET",
     "subject": {
-      "agent": "luke",
-      "scale": 24.29,
+      "agent": "tyler",
+      "scale": 24.34,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / NORTHGATE UNIVERSITY → BLUEWATER QUAY / LUKE",
+    "intent": "LONG PLAY / BLUEWATER QUAY → LANTERN MARKET / TYLER",
     "continuity": [
       "face",
       "identity",
@@ -21,13 +21,20 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 24.26× → 24.29×",
-      "NORTHGATE UNIVERSITY → BLUEWATER QUAY",
-      "relation: NORTHGATE OPENS ITS QUAD",
+      "scale 24.29× → 24.34×",
+      "BLUEWATER QUAY → LANTERN MARKET",
+      "relation: THE WATER OPENS THE VIEW",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
-    "previousRegionId": "northgate-university"
+    "previousRegionId": "bluewater-quay",
+    "environment": {
+      "regionId": "lantern-market",
+      "description": "A covered timber-and-glass arcade of food stalls, books, flowers, records, small makers, a fountain, and lantern-lit places to meet.",
+      "previousRegionId": "bluewater-quay",
+      "previousDescription": "A calm reservoir promenade with a boathouse, tea room, wooden landings, reeds, long benches, and an open horizon.",
+      "clearance": 0.0411
+    }
   },
   "rendererContract": "./renderer-contract.json",
   "rendererQueues": {
@@ -37,18 +44,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-12-29T18:04:12.961Z",
+  "snapshot": "2026-12-29T19:06:34.818Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 341,
-    "agent": "luke",
-    "previousRegionId": "northgate-university",
-    "regionId": "bluewater-quay",
-    "relation": "NORTHGATE OPENS ITS QUAD",
+    "cycle": 342,
+    "agent": "tyler",
+    "previousRegionId": "bluewater-quay",
+    "regionId": "lantern-market",
+    "relation": "THE WATER OPENS THE VIEW",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 24.26,
-    "scale": 24.29,
-    "recording": "scheduled-recording-00341",
-    "at": "2026-12-29T18:04:12.961Z"
+    "previousScale": 24.29,
+    "scale": 24.34,
+    "recording": "scheduled-recording-00342",
+    "at": "2026-12-29T19:06:34.818Z"
   }
 }

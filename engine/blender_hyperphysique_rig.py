@@ -43,6 +43,11 @@ BONES = {
     "thigh.R": ((.16, 0, .62), (.18, 0, .25), "root"),
     "shin.R": ((.18, 0, .25), (.18, 0, .06), "thigh.R"),
     "foot.R": ((.18, 0, .06), (.18, -.20, .04), "shin.R"),
+    # Non-deforming end controls make limb posing accessible through IK.
+    "hand_ik.L": ((-.60, 0, .52), (-.60, 0, .72), "root"),
+    "hand_ik.R": ((.60, 0, .52), (.60, 0, .72), "root"),
+    "foot_ik.L": ((-.18, -.20, .04), (-.18, -.20, .24), "root"),
+    "foot_ik.R": ((.18, -.20, .04), (.18, -.20, .24), "root"),
 }
 
 def make_armature():
@@ -62,9 +67,27 @@ def make_armature():
         if parent:
             bone.parent = rig.data.edit_bones[parent]
             bone.use_connect = False
+        if name.endswith("_ik"):
+            bone.use_deform = False
     bpy.ops.object.mode_set(mode="OBJECT")
     rig.show_in_front = True
     rig.data.display_type = "OCTAHEDRAL"
+
+    # Hand and foot targets let users pose the limbs by moving one control.
+    for side in ("L", "R"):
+        arm_ik = rig.pose.bones["forearm." + side].constraints.new("IK")
+        arm_ik.name = "Arm IK " + side
+        arm_ik.target = rig
+        arm_ik.subtarget = "hand_ik." + side
+        arm_ik.chain_count = 2
+        arm_ik.use_stretch = False
+
+        leg_ik = rig.pose.bones["shin." + side].constraints.new("IK")
+        leg_ik.name = "Leg IK " + side
+        leg_ik.target = rig
+        leg_ik.subtarget = "foot_ik." + side
+        leg_ik.chain_count = 2
+        leg_ik.use_stretch = False
     return rig
 
 def side_suffix(name):
@@ -116,8 +139,8 @@ def add_growth_controls(rig):
         rig.data[key] = default
         rig.data.id_properties_ui(key).update(
             default=default, min=low, max=high, description=description)
-    rig.data["rig_version"] = "1.1"
-    rig.data["rig_notes"] = "Growth controls live on the armature data block to avoid parent/child driver dependency cycles."
+    rig.data["rig_version"] = "1.2"
+    rig.data["rig_notes"] = "Growth controls live on the armature data block. Move hand_ik and foot_ik pose bones to pose limbs."
     return controls
 
 def drive_growth(obj, rig, control, axes=(0, 1, 2)):

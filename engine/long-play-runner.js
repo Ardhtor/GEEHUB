@@ -117,7 +117,7 @@ if(!chosen){
 const region=chosen?.region||previousRegion;
 const relation=chosen?.edge||null;
 const relationTitle=relation?.title||'LEAST-VISITED FALLBACK';
-const relationText=relation?.text||'No direct edge was available; the world chose the least-visited remaining place and recorded the gap honestly.';
+const relationText=relation?(relation.from===previousRegion.id?relation.text:(relation.reverseText||'The existing world connection is followed in reverse from '+previousRegion.name+' to '+region.name+'.')):'No direct edge was available; the world chose the least-visited remaining place and recorded the gap honestly.';
 const routeMode=relation?'WORLD GRAPH / CONNECTED ROUTE':'WORLD GRAPH / UNLINKED FALLBACK';
 
 const reactionTemplates={

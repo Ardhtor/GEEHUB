@@ -107,11 +107,11 @@ def add_growth_controls(rig):
         "back_mass": (1.0, .75, 2.3, "Lat and upper-back mass"),
     }
     for key, (default, low, high, description) in controls.items():
-        rig[key] = default
-        rig.id_properties_ui(key).update(
+        rig.data[key] = default
+        rig.data.id_properties_ui(key).update(
             default=default, min=low, max=high, description=description)
-    rig["rig_version"] = "1.0"
-    rig["rig_notes"] = "Growth sliders scale articulated body parts; pose with the named armature bones."
+    rig.data["rig_version"] = "1.1"
+    rig.data["rig_notes"] = "Growth controls live on the armature data block to avoid parent/child driver dependency cycles."
     return controls
 
 def drive_growth(obj, rig, control, axes=(0, 1, 2)):
@@ -125,7 +125,7 @@ def drive_growth(obj, rig, control, axes=(0, 1, 2)):
         var = driver.variables.new()
         var.name = "growth"
         var.type = "SINGLE_PROP"
-        var.targets[0].id = rig
+        var.targets[0].id = rig.data
         var.targets[0].data_path = '["%s"]' % control
         driver.expression = "(%.9g) * growth" % base_scale
 
@@ -172,7 +172,7 @@ def main():
         v = d.variables.new()
         v.name = "growth"
         v.type = "SINGLE_PROP"
-        v.targets[0].id = rig
+        v.targets[0].id = rig.data
         v.targets[0].data_path='["overall_growth"]'
         d.expression = "growth"
 

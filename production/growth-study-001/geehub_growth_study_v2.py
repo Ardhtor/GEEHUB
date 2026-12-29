@@ -28,7 +28,8 @@ PREVIEW_RESOLUTION = 100
 BODY_VOXEL_SIZE = 0.022
 GROWTH_KEYS = ((1, 0.0), (36, 0.28), (72, 0.62), (108, 1.0))
 GROWTH_GAINS = {
-    "spine": 0.16, "pelvis": 0.10,
+    "spine": 0.16, "pelvis": 0.10, "neck": 0.10,
+    "clavicle.L": 0.22, "clavicle.R": 0.22,
     "upper_arm.L": 0.34, "upper_arm.R": 0.34,
     "forearm.L": 0.20, "forearm.R": 0.20,
     "thigh.L": 0.23, "thigh.R": 0.23,

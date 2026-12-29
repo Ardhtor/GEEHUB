@@ -6,6 +6,7 @@ on:
     paths:
       - 'engine/long-play-runner.js'
       - 'engine/check_performance.py'
+      - 'hub/test-long-play-runner.py'
       - '.github/workflows/geehub-long-play.yml'
   workflow_dispatch:
   schedule:
@@ -30,6 +31,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+
+      - name: Test the world crossing in an isolated fixture
+        run: python hub/test-long-play-runner.py
 
       - name: Commit world memory with conflict recovery
         run: |

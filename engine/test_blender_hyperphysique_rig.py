@@ -59,10 +59,16 @@ def main():
     rig_module.drive_growth(biceps, rig, "arm_mass")
     rig["arm_mass"] = 1.8
 
+    bpy.context.scene.frame_set(bpy.context.scene.frame_current)
     bpy.context.view_layer.update()
     depsgraph = bpy.context.evaluated_depsgraph_get()
-    shoulder_actual = tuple(deltoid.evaluated_get(depsgraph).scale)
-    arm_actual = tuple(biceps.evaluated_get(depsgraph).scale)
+    shoulder_eval = deltoid.evaluated_get(depsgraph)
+    arm_eval = biceps.evaluated_get(depsgraph)
+    shoulder_actual = tuple(shoulder_eval.matrix_basis.to_scale())
+    arm_actual = tuple(arm_eval.matrix_basis.to_scale())
+    for obj in (deltoid, biceps):
+        for curve in obj.animation_data.drivers:
+            assert curve.driver.is_valid, f"Invalid growth driver on {obj.name}"
 
     close_vector(
         shoulder_actual,

@@ -77,5 +77,8 @@
     "scaleBaselineFrom": 24.42,
     "scaleBaselineTo": 24.54
   },
-  "timestamp": "2026-12-29T19:07:23.947Z"
+  "timestamp": "2026-12-29T19:07:23.947Z",
+  "narrativeArtifact": "./chronicles/scheduled-recording-00344-scene.md",
+  "narrativeStatus": "AUTHORED / REVIEWABLE",
+  "narrativeNote": "A continuous lived scene has been authored from this recording's route, place descriptions, scale lineage, and ensemble reaction history. It is separate from the generated field chronicle."
 }

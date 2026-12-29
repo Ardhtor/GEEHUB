@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'engine/blender_image_generator.py'
+      - 'engine/hyperphysique_stage.py'
       - 'engine/blender_hyperphysique_rig.py'
       - 'production/blender-preview.json'
       - '.github/workflows/blender-hyperphysique-preview.yml'
@@ -23,6 +24,30 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y blender libegl1 libegl-mesa0 libgl1-mesa-dri
+      - name: Validate cumulative doll-stage contract
+        run: |
+          python3 - <<'PY'
+          import sys
+          sys.path.insert(0, "engine")
+          from hyperphysique_stage import validate_development_stage
+          import json
+          from pathlib import Path
+          stage = json.loads(Path("production/blender-preview.json").read_text())["development_stage"]
+          checked = validate_development_stage(stage)
+          assert checked["stage_id"] == "doll-stage-01"
+          assert checked["base_stage_id"] == "doll-stage-01"
+          assert checked["lineage_validated"] is True
+          assert all(checked[key] is True for key in ("preserve_identity", "preserve_face", "preserve_silhouette", "preserve_proportions", "refinement_only"))
+          refinement = validate_development_stage({"stage_id":"doll-stage-02","base_stage_id":"doll-stage-01","parent_stage_id":"doll-stage-01","stage_kind":"refinement"})
+          assert refinement["lineage_validated"] is True
+          try:
+              validate_development_stage({"stage_id":"doll-stage-02","base_stage_id":"other","parent_stage_id":"doll-stage-01","stage_kind":"refinement"})
+          except ValueError:
+              pass
+          else:
+              raise AssertionError("invalid base lineage was accepted")
+          print("DOLL_STAGE_LINEAGE=PASS")
+          PY
       - name: Generate full-body character preview
         env:
           LIBGL_ALWAYS_SOFTWARE: '1'
@@ -46,6 +71,10 @@ jobs:
           assert (width, height) == (1024, 1536), (width, height)
           assert meta["status"] == "RENDERED_REVIEW_REQUIRED"
           assert meta["render"] == "render.png"
+          stage = meta["development_stage"]
+          assert stage["stage_id"] == "doll-stage-01"
+          assert stage["base_stage_id"] == "doll-stage-01"
+          assert stage["lineage_validated"] is True
           print(f"Verified {png}: {width}x{height}, {png.stat().st_size} bytes")
           PY
       - name: Package the editable scene and preview

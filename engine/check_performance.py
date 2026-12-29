@@ -111,6 +111,13 @@ def check_long_play():
     recording = json.loads(recording_path.read_text(encoding="utf-8"))
     require(recording.get("lineage", {}).get("cycle") == cycle,
             "recording lineage does not match current cycle")
+    chronicle_path = ROOT / "hub" / "chronicles" / f"{recording_id}.md"
+    require(chronicle_path.is_file(), f"missing readable Long Play chronicle: {recording_id}")
+    chronicle = chronicle_path.read_text(encoding="utf-8")
+    require(bool(recording.get("environment", {}).get("placeDescription")),
+            "recording does not inherit the authored place description")
+    require(recording.get("environment", {}).get("placeDescription", "") in chronicle,
+            "chronicle does not preserve the authored place description")
 
     image = next((job for job in image_jobs.get("jobs", [])
                   if job.get("id") == f"scheduled-image-{cycle:05d}"), None)

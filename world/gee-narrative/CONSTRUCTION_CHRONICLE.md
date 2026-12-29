@@ -703,3 +703,12 @@ I added one more examination to that joined path. Once the scene-plate writer cl
 The change is committed as [ea3511cd8030e9ca21ac92b5fda878b5edd3ba85](https://github.com/Ardhtor/GEEHUB/commit/ea3511cd8030e9ca21ac92b5fda878b5edd3ba85). The construction state records the distinction uncovered during inspection: the production batch-to-camera-to-plate-to-compositor test path exists, but its camera registration and plate construction are still the in-memory variants, not the separate file-backed camera-registration route. The new read-back assertion has not yet run locally or in CI.
 
 The plate remains partial. Its unresolved pixels stay visible in the evidence rather than being painted over by a claim of completion. The synthetic masks do not establish anatomy, the source is not personal footage, and no local Resolve session or export has been exercised. The next fitting of the workshop is to bring the file-backed camera and plate builders into this already source-bound batch test without replacing the worker's persisted receipt or weakening any provenance gate.
+
+
+## 2026-12-29 — The source leaves the plate room unchanged
+
+The file-backed plate room now has a stricter witness at its door. Before the camera registration and temporal plate are built, the integration test takes fingerprints of every indexed source frame and of both masks paired with each frame. When the plate and its receipt have been written, the test opens those same files again and compares their digests. The source frames and segmentation masks must be exactly as they were before the work began.
+
+This is a regression added to the existing synthetic camera-registration fixture, not a new renderer capability. It protects the rule that scene construction reads evidence and writes separate artifacts; it must not quietly alter the material from which it was made. The test change is committed as [03374b0de27cb2eb2a148a86ef1311bb0efe31db](https://github.com/Ardhtor/GEEHUB/commit/03374b0de27cb2eb2a148a86ef1311bb0efe31db). The test has not yet been executed locally or by CI, so its runtime result remains pending.
+
+The room still works with synthetic frames and masks. Their bytes can be protected without proving that the masks describe the correct anatomy. No new growth pixels, real-footage processing, Resolve session, or export are claimed. The next construction is to carry the production batch worker's genuine FFmpeg-derived receipt through the file-backed camera and scene-plate path, keeping this input immutability check in place.

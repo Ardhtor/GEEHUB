@@ -1,0 +1,55 @@
+name: Blender HyperPhysique Visual Preview
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'engine/blender_image_generator.py'
+      - 'engine/blender_hyperphysique_rig.py'
+      - 'production/blender-preview.json'
+      - '.github/workflows/blender-hyperphysique-preview.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render-preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Blender
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y blender
+      - name: Generate full-body character preview
+        run: |
+          blender --background --python engine/blender_image_generator.py -- --config production/blender-preview.json
+          test -s production/generated/blender/hyperphysique-preview/render.png
+          test -s production/generated/blender/hyperphysique-preview/scene.blend
+          test -s production/generated/blender/hyperphysique-preview/render.json
+      - name: Verify PNG dimensions and metadata
+        run: |
+          python3 - <<'PY'
+          import json, struct
+          from pathlib import Path
+          root = Path("production/generated/blender/hyperphysique-preview")
+          png = root / "render.png"
+          with png.open("rb") as f:
+              header = f.read(24)
+          assert header[:8] == b"\x89PNG\r\n\x1a\n", "render is not a PNG"
+          width, height = struct.unpack(">II", header[16:24])
+          meta = json.loads((root / "render.json").read_text())
+          assert (width, height) == (1024, 1536), (width, height)
+          assert meta["status"] == "RENDERED_REVIEW_REQUIRED"
+          assert meta["render"] == "render.png"
+          print(f"Verified {png}: {width}x{height}, {png.stat().st_size} bytes")
+          PY
+      - name: Package the editable scene and preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: hyperphysique-visual-preview
+          path: production/generated/blender/hyperphysique-preview/
+          if-no-files-found: error
+          retention-days: 14

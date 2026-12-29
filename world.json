@@ -440,7 +440,8 @@
       "title": "THE WATER OPENS THE VIEW",
       "text": "A quieter path leads from the market to the reservoir, where the city can be seen without being crowded.",
       "from": "lantern-market",
-      "to": "bluewater-quay"
+      "to": "bluewater-quay",
+      "reverseText": "From the reservoir, the path climbs gently toward the market, with the glass arcade appearing between the trees."
     },
     {
       "title": "THE CAT KNOWS THE WAY HOME",

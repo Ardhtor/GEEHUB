@@ -426,6 +426,15 @@ test("rejects a source-index timestamp that differs from its registered segmenta
  
 test("rebuilds and persists a scene plate from the exact camera-registered source and mask files", async () => {
   await withFixture(async fixture => {
+    const protectedInputs = await Promise.all(fixture.index.frames.flatMap((indexed, offset) => {
+      const segmented = fixture.sidecar.frames[offset];
+      const files = [
+        path.join(fixture.frameDirectory, indexed.file),
+        path.join(fixture.mediaDirectory, path.basename(segmented.bodyMask.uri)),
+        path.join(fixture.mediaDirectory, path.basename(segmented.faceMask.uri))
+      ];
+      return files.map(async file => ({ file, sha256: digest(await readFile(file)) }));
+    }));
     const camera = await runRegistration(fixture);
     const result = await buildTemporalScenePlateFromFiles({
       manifestPath: fixture.manifestPath,
@@ -461,6 +470,10 @@ test("rebuilds and persists a scene plate from the exact camera-registered sourc
       ["coverage-mask.png", "donor-provenance.bin", "scene-plate.png",
         "scene-plate.receipt.json", "unresolved-mask.png"].sort()
     );
+    for (const input of protectedInputs) {
+      assert.equal(digest(await readFile(input.file)), input.sha256,
+        "scene-plate construction must not modify source or mask input: " + path.basename(input.file));
+    }
   });
 });
 

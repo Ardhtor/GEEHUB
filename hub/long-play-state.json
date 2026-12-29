@@ -4,12 +4,24 @@
   "status": "ACTIVE",
   "rule": "Each scheduled cycle advances the inherited world one step. Nothing is reset; each cycle appends memory and queues concrete renderer work.",
   "cadence": "15 minutes",
-  "cycle": 345,
-  "currentAgent": "chase",
-  "currentRegion": "bluewater-quay",
-  "scale": 24.58,
-  "lastRun": "2026-12-29T19:26:33.640Z",
+  "cycle": 346,
+  "currentAgent": "luke",
+  "currentRegion": "lantern-market",
+  "scale": 24.61,
+  "lastRun": "2026-12-29T19:27:02.924Z",
   "history": [
+    {
+      "cycle": 346,
+      "agent": "luke",
+      "previousRegion": "bluewater-quay",
+      "region": "lantern-market",
+      "relation": "THE WATER OPENS THE VIEW",
+      "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+      "priorScale": 24.58,
+      "scale": 24.61,
+      "recording": "scheduled-recording-00346",
+      "at": "2026-12-29T19:27:02.924Z"
+    },
     {
       "cycle": 345,
       "agent": "chase",
@@ -1201,21 +1213,9 @@
       "scale": 18.26,
       "recording": "scheduled-recording-00247",
       "at": "2026-11-28T01:37:24.421Z"
-    },
-    {
-      "cycle": 246,
-      "agent": "luke",
-      "previousRegion": "beefythiq",
-      "region": "facility",
-      "relation": "THE ROOM GETS SMALLER",
-      "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-      "priorScale": 18.18,
-      "scale": 18.21,
-      "recording": "scheduled-recording-00246",
-      "at": "2026-11-27T18:28:34.006Z"
     }
   ],
-  "previousRegion": "lantern-market",
+  "previousRegion": "bluewater-quay",
   "relation": "THE WATER OPENS THE VIEW",
   "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
   "regionVisits": {
@@ -1239,7 +1239,7 @@
     "founders-dormitory": 15,
     "northgate-university": 24,
     "bluewater-quay": 17,
-    "lantern-market": 17,
+    "lantern-market": 18,
     "northgate-library": 15,
     "athletic-commons": 14
   },
@@ -1269,7 +1269,7 @@
     "founders-dormitory": "2026-12-19T16:52:19.867479+00:00",
     "northgate-university": "2026-12-29T10:04:33.664007+00:00",
     "bluewater-quay": "2026-12-29T19:26:33.640Z",
-    "lantern-market": "2026-12-29T19:07:23.947Z",
+    "lantern-market": "2026-12-29T19:27:02.924Z",
     "northgate-library": "2026-12-27T19:49:26.456598+00:00",
     "athletic-commons": "2026-12-29T02:34:45.027176+00:00"
   }

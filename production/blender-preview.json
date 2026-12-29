@@ -16,6 +16,11 @@
     "base_stage_id": "doll-stage-01",
     "parent_stage_id": null,
     "stage_kind": "canonical_base",
-    "rule": "Every subsequent build must be a cumulative refinement of this doll-stage design. Preserve identity, face, silhouette, proportions, and established features; improve detail, anatomy, materials, rigging, and presentation incrementally. Never replace the base with an unrelated design or skip developmental stages."
+    "rule": "Every subsequent build must be a cumulative refinement of this doll-stage design. Preserve identity, face, silhouette, proportions, and established features; improve detail, anatomy, materials, rigging, and presentation incrementally. Never replace the base with an unrelated design or skip developmental stages.",
+    "preserve_identity": true,
+    "preserve_face": true,
+    "preserve_silhouette": true,
+    "preserve_proportions": true,
+    "refinement_only": true
   }
 }

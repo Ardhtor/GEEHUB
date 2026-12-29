@@ -223,7 +223,7 @@ const chronicle=[
   'The next action remains open: '+cycleResponses.map(item=>item.agent.toUpperCase()+': '+item.next).join(' '),
   '',
   'Record: '+recording.id+' · Relation: '+relationTitle+' · Route: '+routeMode+' · Timestamp: '+now
-].join('\\n')+'\\n';
+].join('\n')+'\n';
 fs.mkdirSync('hub/recordings',{recursive:true});
 fs.mkdirSync('hub/chronicles',{recursive:true});
 write('hub/recordings/'+recording.id+'.json',recording);

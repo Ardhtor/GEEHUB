@@ -41,7 +41,7 @@ jobs:
             git reset --hard origin/main
             node engine/long-play-runner.js
             python engine/check_performance.py long-play
-            git add hub/long-play-state.json hub/agent-reaction-history.json hub/recordings hub/image-jobs.json hub/render-jobs.json hub/exchange.json hub/world-state.json engine/state.json
+            git add hub/long-play-state.json hub/agent-reaction-history.json hub/recordings hub/chronicles hub/image-jobs.json hub/render-jobs.json hub/exchange.json hub/world-state.json engine/state.json
             git diff --cached --quiet || git commit -m "GEEHUB long play cycle"
             if git push origin HEAD:main; then
               echo "Long Play state persisted."

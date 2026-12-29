@@ -123,6 +123,21 @@ animate_growth_source = ast.get_source_segment(source, animate_growth) or ""
 for token in ("HYPERWAVE_TIMING", "AUTO_CLAMPED", "HYPERWAVE —"):
     if token not in animate_growth_source:
         raise SystemExit(f"Hyperwave animation is missing {token!r}.")
+
+builder_source = source
+required_driver_tokens = (
+    'channel = HYPERWAVE_CHANNELS[bone_name]',
+    'target.data_path = f\'["wave_{channel}"]\'',
+    'master_target.data_path = \'["growth"]\'',
+    'growth * wave',
+)
+missing_driver_tokens = [
+    token for token in required_driver_tokens if token not in builder_source
+]
+if missing_driver_tokens:
+    raise SystemExit(
+        f"Hyperwave drivers do not combine regional and master controls: {missing_driver_tokens}"
+    )
 growth_loop = next(
     (node for node in ast.walk(tree)
      if isinstance(node, ast.For)

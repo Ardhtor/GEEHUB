@@ -36,6 +36,22 @@ GROWTH_GAINS = {
     "calf.L": 0.15, "calf.R": 0.15,
 }
 
+# Hyperwave assigns each anatomical driver to a coordinated regional envelope.
+# Onset frames stagger the wave from the core through the girdles and limbs.
+HYPERWAVE_CHANNELS = {
+    "spine": "axial", "neck": "axial",
+    "pelvis": "core",
+    "clavicle.L": "girdle", "clavicle.R": "girdle",
+    "upper_arm.L": "arms", "upper_arm.R": "arms",
+    "forearm.L": "arms", "forearm.R": "arms",
+    "thigh.L": "legs", "thigh.R": "legs",
+    "calf.L": "legs", "calf.R": "legs",
+}
+HYPERWAVE_TIMING = {
+    "core": (12, 54), "axial": (18, 60),
+    "girdle": (24, 66), "arms": (30, 72), "legs": (36, 78),
+}
+
 
 def clear_scene():
     bpy.ops.object.select_all(action='SELECT')
@@ -320,25 +336,35 @@ def build_rig():
     rig.show_in_front = True
     rig.data.display_type = 'OCTAHEDRAL'
     rig["growth"] = 0.0
-    rig["study"] = "001 V2.4 — IK/FK controls, articulated appendages, and Video6 pose match"
+    rig["study"] = "001 V2.5 — Hyperwave regional growth, IK/FK controls, and Video6 pose match"
     rig.id_properties_ui("growth").update(
         min=0.0, max=1.0, soft_min=0.0, soft_max=1.0,
         description="Master growth control: 0 = rest, 1 = full study stage")
+    rig["hyperwave_enabled"] = True
+    rig["hyperwave_version"] = "1.0"
+    rig["hyperwave_channels"] = ", ".join(sorted(set(HYPERWAVE_CHANNELS.values())))
+    for channel in sorted(set(HYPERWAVE_CHANNELS.values())):
+        property_name = f"wave_{channel}"
+        rig[property_name] = 0.0
+        rig.id_properties_ui(property_name).update(
+            min=0.0, max=1.0, soft_min=0.0, soft_max=1.0,
+            description=f"Hyperwave regional envelope: {channel}")
     for bone_name, gain in GROWTH_GAINS.items():
         pose_bone = rig.pose.bones.get(bone_name)
         if pose_bone is None:
             continue
+        channel = HYPERWAVE_CHANNELS[bone_name]
         for axis in (0, 2):
             curve = pose_bone.driver_add("scale", axis)
             driver = curve.driver
             driver.type = 'SCRIPTED'
             variable = driver.variables.new()
-            variable.name = "growth"
+            variable.name = "wave"
             variable.type = 'SINGLE_PROP'
             target = variable.targets[0]
             target.id = rig
-            target.data_path = '["growth"]'
-            driver.expression = f"1.0 + ({gain:.4f} * growth)"
+            target.data_path = f'["wave_{channel}"]'
+            driver.expression = f"1.0 + ({gain:.4f} * wave)"
     # Independent IK switches. FK is available by setting a channel to zero.
     rig["arm_ik"] = 0.0
     rig["leg_ik"] = 0.0
@@ -350,8 +376,9 @@ def build_rig():
     add_limb_ik_constraints(rig)
 
     rig["instructions"] = (
-        "Adjust growth 0–1. Use CTRL_Hand_IK and CTRL_Foot_IK targets. "
-        "arm_ik and leg_ik switch between IK and FK."
+        "Adjust growth 0–1 for the master stage. Hyperwave regional envelopes "
+        "are wave_core, wave_axial, wave_girdle, wave_arms, and wave_legs. "
+        "Use CTRL_Hand_IK and CTRL_Foot_IK targets; arm_ik and leg_ik switch IK/FK."
     )
     return rig
 
@@ -660,7 +687,7 @@ def build_character(rig):
     trim = make_principled("MAT_Seam — muted steel", (0.10, 0.20, 0.21, 1), 0.48, 0.22)
     add_uv_form("CLOTH_Waistband", (0, -0.018, 0.995),
                 (0.348, 0.235, 0.035), trim, "pelvis", rig)
-    rig["study"] = "001 V2.4 — continuous surface, IK/FK rig, and Video6 pose match"
+    rig["study"] = "001 V2.5 — continuous surface, Hyperwave growth, IK/FK rig, and Video6 pose match"
     rig["appendage_controls"] = "deforming two-segment finger and toe chains weighted to individual digit meshes"
     rig["geometry_mode"] = "voxel_fused_body_with_hidden_source_modules_and_separate_digit_meshes"
     rig["body_object"] = body.name
@@ -797,17 +824,34 @@ def build_environment():
 
 
 def animate_growth(rig):
+    """Animate the master stage and staggered Hyperwave regional envelopes."""
     scene = bpy.context.scene
     scene.frame_start, scene.frame_end = GROWTH_KEYS[0][0], GROWTH_KEYS[-1][0]
     for frame, value in GROWTH_KEYS:
         rig["growth"] = value
         rig.keyframe_insert(data_path='["growth"]', frame=frame, group="Growth Stages")
+    for channel, (onset, crest) in HYPERWAVE_TIMING.items():
+        property_name = f"wave_{channel}"
+        for frame, value in ((1, 0.0), (onset, 0.0), (crest, 1.0),
+                             (GROWTH_KEYS[-1][0], 1.0)):
+            rig[property_name] = value
+            rig.keyframe_insert(
+                data_path=f'["{property_name}"]', frame=frame,
+                group=f"HYPERWAVE — {channel.upper()}")
     if rig.animation_data and rig.animation_data.action:
         for fcurve in rig.animation_data.action.fcurves:
             for key in fcurve.keyframe_points:
                 key.interpolation = 'BEZIER'
-    for frame, label in ((1, "REST"), (36, "STAGE_01 — activation"),
-                         (72, "STAGE_02 — expansion"), (108, "STAGE_03 — full study")):
+                key.handle_left_type = 'AUTO_CLAMPED'
+                key.handle_right_type = 'AUTO_CLAMPED'
+    for frame, label in (
+        (1, "REST — HYPERWAVE idle"),
+        (12, "HYPERWAVE — core onset"),
+        (24, "HYPERWAVE — axial and girdle"),
+        (36, "HYPERWAVE — appendage propagation"),
+        (72, "HYPERWAVE — full expansion"),
+        (108, "HYPERWAVE — settled stage"),
+    ):
         scene.timeline_markers.new(label, frame=frame)
 
 

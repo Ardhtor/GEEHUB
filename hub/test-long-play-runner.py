@@ -23,7 +23,21 @@ def write_json(path: Path, value: object) -> None:
     path.write_text(json.dumps(value, indent=2) + "\n", encoding="utf-8")
 
 
+def test_hub_passage_fallback() -> None:
+    """A missing generated chronicle must not hide an otherwise valid recording."""
+    html = (ROOT / "hub" / "index.html").read_text(encoding="utf-8")
+    start = html.index("async function loadLongPlayChronicle(){")
+    end = html.index("\nloadLongPlayChronicle();", start)
+    loader = html[start:end]
+    assert "chronicleResponse.ok?chronicleResponse.text():Promise.resolve('')" in loader
+    assert "sceneResponse.ok?sceneResponse.text():Promise.resolve('')" in loader
+    assert "const passage=scene||chronicle||JSON.stringify(packet,null,2);" in loader
+    assert "const passageKind=scene?'authored scene':chronicle?'field chronicle':'recording packet';" in loader
+    assert "if(!chronicleResponse.ok)throw" not in loader
+
+
 def main() -> int:
+    test_hub_passage_fallback()
     with tempfile.TemporaryDirectory(prefix="geehub-long-play-test-") as folder:
         root = Path(folder)
         (root / "engine").mkdir()

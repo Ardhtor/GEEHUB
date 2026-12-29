@@ -16,6 +16,7 @@ import argparse
 from pathlib import Path
 import sys
 import bpy
+from mathutils import Vector
 
 def arguments():
     argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
@@ -50,7 +51,67 @@ BONES = {
     "foot_ik.R": ((.18, -.20, .04), (.18, -.20, .24), "root"),
 }
 
-def make_armature():
+def object_center(obj):
+    """Return an object's world-space bounding-box center."""
+    corners = [obj.matrix_world @ Vector(corner) for corner in obj.bound_box]
+    return sum(corners, Vector()) / len(corners)
+
+
+def derive_bones(scene):
+    """Fit the skeleton to the actual generated anatomical mesh positions."""
+    meshes = [obj for obj in scene.objects if obj.type == "MESH"]
+
+    def center(prefixes, side=None, fallback=None):
+        prefixes = (prefixes,) if isinstance(prefixes, str) else prefixes
+        matches = [
+            obj for obj in meshes
+            if obj.name.lower().startswith(tuple(p.lower() for p in prefixes))
+            and (side is None or side_suffix(obj.name) == side)
+        ]
+        if not matches:
+            if fallback is None:
+                raise ValueError("Cannot derive rig landmark: %s (%s)" % (prefixes, side))
+            return Vector(fallback)
+        return sum((object_center(obj) for obj in matches), Vector()) / len(matches)
+
+    pelvis = center("Glute", fallback=(0, 0, .53))
+    torso = center("Torso /", fallback=(0, 0, 1.12))
+    upper_chest = center("Upper chest", fallback=(0, 0, 1.49))
+    neck = center("Neck", fallback=(0, 0, 1.76))
+    head = center("Head /", fallback=(0, 0, 2.04))
+    head_obj = next((o for o in meshes if o.name.lower().startswith("head /")), None)
+    head_radius = max((head_obj.dimensions.z * .5) if head_obj else .20, .08)
+    layout = {
+        "root": (tuple(pelvis), tuple(torso), None),
+        "spine": (tuple(pelvis), tuple(upper_chest), "root"),
+        "chest": (tuple(upper_chest), tuple(neck), "spine"),
+        "neck": (tuple(neck), tuple(head), "chest"),
+        "head": (tuple(head), tuple(head + Vector((0, 0, head_radius * 1.8))), "neck"),
+    }
+    for side, sign in (("L", -1), ("R", 1)):
+        shoulder = center("Deltoid", side, (sign * .43, 0, 1.47))
+        upper_arm = center("Upper arm", side, (sign * .52, 0, 1.15))
+        forearm = center("Forearm", side, (sign * .59, 0, .70))
+        hand = center("Hand", side, (sign * .60, 0, .39))
+        hip = center("Glute", side, (sign * .15, 0, .53))
+        thigh = center("Thigh", side, (sign * .18, 0, .38))
+        calf = center("Calf", side, (sign * .18, 0, .15))
+        foot = center("Foot", side, (sign * .18, -.10, .035))
+        layout.update({
+            "upper_arm." + side: (tuple(shoulder), tuple(upper_arm), "chest"),
+            "forearm." + side: (tuple(upper_arm), tuple(forearm), "upper_arm." + side),
+            "hand." + side: (tuple(forearm), tuple(hand), "forearm." + side),
+            "thigh." + side: (tuple(hip), tuple(thigh), "root"),
+            "shin." + side: (tuple(thigh), tuple(calf), "thigh." + side),
+            "foot." + side: (tuple(calf), tuple(foot), "shin." + side),
+            "hand_ik." + side: (tuple(hand), tuple(hand + Vector((0, 0, .18))), "root"),
+            "foot_ik." + side: (tuple(foot), tuple(foot + Vector((0, 0, .18))), "root"),
+        })
+    return layout
+
+
+def make_armature(bone_layout=None):
+    bone_layout = bone_layout or BONES
     bpy.ops.object.select_all(action="DESELECT")
     bpy.ops.object.armature_add(enter_editmode=True, location=(0, 0, 0))
     rig = bpy.context.object
@@ -58,8 +119,8 @@ def make_armature():
     rig.data.name = "HyperPhysique_Skeleton"
     root = rig.data.edit_bones[0]
     root.name = "root"
-    root.head, root.tail = BONES["root"][0], BONES["root"][1]
-    for name, (head, tail, parent) in BONES.items():
+    root.head, root.tail = bone_layout["root"][0], bone_layout["root"][1]
+    for name, (head, tail, parent) in bone_layout.items():
         if name == "root":
             continue
         bone = rig.data.edit_bones.new(name)
@@ -142,8 +203,8 @@ def add_growth_controls(rig):
         rig.data[key] = default
         rig.data.id_properties_ui(key).update(
             default=default, min=low, max=high, description=description)
-    rig.data["rig_version"] = "1.3"
-    rig.data["rig_notes"] = "Growth controls live on the armature data block. Move hand_ik and foot_ik pose bones to pose limbs. Version 1.3 adds core, neck, and glute controls."
+    rig.data["rig_version"] = "1.4"
+    rig.data["rig_notes"] = "Growth controls live on the armature data block. Move hand_ik and foot_ik pose bones to pose limbs. Version 1.3 adds core, neck, and glute controls. Version 1.4 derives bone landmarks from generated mesh bounds."
     return controls
 
 def drive_growth(obj, rig, control, axes=(0, 1, 2)):
@@ -181,7 +242,8 @@ def main():
     if not source.is_file():
         raise FileNotFoundError("Input .blend not found: %s" % source)
     bpy.ops.wm.open_mainfile(filepath=str(source))
-    rig = make_armature()
+    bone_layout = derive_bones(bpy.context.scene)
+    rig = make_armature(bone_layout)
     add_growth_controls(rig)
 
     attached = []
@@ -223,6 +285,7 @@ def main():
         "status": "RIGGED_REVIEW_REQUIRED",
         "rig": rig.name,
         "bones": len(rig.data.bones),
+        "bone_fit": "MESH_BOUNDING_BOX_LANDMARKS",
         "attached_meshes": len(attached),
         "skipped_meshes": skipped,
         "growth_controls": [key for key in rig.data.keys() if key in ("overall_growth", "shoulder_breadth", "chest_mass", "arm_mass", "leg_mass", "back_mass", "core_mass", "neck_mass", "glute_mass")],

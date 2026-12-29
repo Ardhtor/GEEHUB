@@ -1,0 +1,26 @@
+name: Blender HyperPhysique Rig
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'engine/blender_hyperphysique_rig.py'
+      - 'engine/test_blender_hyperphysique_rig.py'
+      - '.github/workflows/blender-hyperphysique.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  rig-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Blender
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y blender
+      - name: Run rig behavior tests
+        run: blender --background --factory-startup --python engine/test_blender_hyperphysique_rig.py

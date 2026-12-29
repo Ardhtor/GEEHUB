@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-29T19:06:34.818Z",
+  "generated": "2026-12-29T19:06:58.091Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00343",
+      "at": "2026-12-29T19:06:58.091Z",
+      "from": "geehub-long-play",
+      "to": "andrew",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / LANTERN MARKET → BLUEWATER QUAY / ANDREW",
+      "body": "The world crossed the existing relation \"THE WATER OPENS THE VIEW\" from LANTERN MARKET into BLUEWATER QUAY. Scale increased from 24.34× to 24.42×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00343",
+      "live": true,
+      "regionId": "bluewater-quay",
+      "previousRegionId": "lantern-market",
+      "relation": "THE WATER OPENS THE VIEW"
+    },
     {
       "id": "scheduled-long-play-00342",
       "at": "2026-12-29T19:06:34.818Z",
@@ -1488,21 +1503,6 @@
       "regionId": "facility",
       "previousRegionId": "beefythiq",
       "relation": "THE ROOM GETS SMALLER"
-    },
-    {
-      "id": "scheduled-long-play-00243",
-      "at": "2026-11-26T15:38:44.425Z",
-      "from": "geehub-long-play",
-      "to": "andrew",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / THE COMPLEX → BEEFYTHIQ / ANDREW",
-      "body": "The world crossed the existing relation \"MASS BECOMES WEATHER\" from THE COMPLEX into BEEFYTHIQ. Scale increased from 17.94× to 18.02×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00243",
-      "live": true,
-      "regionId": "beefythiq",
-      "previousRegionId": "complex",
-      "relation": "MASS BECOMES WEATHER"
     }
   ]
 }

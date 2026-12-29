@@ -2,6 +2,48 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-sound-00343",
+      "type": "SOUND",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00343.json",
+      "route": {
+        "from": "lantern-market",
+        "to": "bluewater-quay",
+        "relation": "THE WATER OPENS THE VIEW"
+      },
+      "target": "sound",
+      "output": "inherited world sound state",
+      "created": "2026-12-29T19:06:58.091Z"
+    },
+    {
+      "id": "scheduled-video-00343",
+      "type": "VIDEO",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00343.json",
+      "route": {
+        "from": "lantern-market",
+        "to": "bluewater-quay",
+        "relation": "THE WATER OPENS THE VIEW"
+      },
+      "target": "video",
+      "output": "inherited world video state",
+      "created": "2026-12-29T19:06:58.091Z"
+    },
+    {
+      "id": "scheduled-space-00343",
+      "type": "SPACE",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00343.json",
+      "route": {
+        "from": "lantern-market",
+        "to": "bluewater-quay",
+        "relation": "THE WATER OPENS THE VIEW"
+      },
+      "target": "spatial-perception",
+      "output": "inherited world space state",
+      "created": "2026-12-29T19:06:58.091Z"
+    },
+    {
       "id": "scheduled-sound-00342",
       "type": "SOUND",
       "status": "QUEUED",
@@ -4158,48 +4200,6 @@
       "target": "spatial-perception",
       "output": "inherited world space state",
       "created": "2026-11-27T00:01:52.289Z"
-    },
-    {
-      "id": "scheduled-sound-00243",
-      "type": "SOUND",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00243.json",
-      "route": {
-        "from": "complex",
-        "to": "beefythiq",
-        "relation": "MASS BECOMES WEATHER"
-      },
-      "target": "sound",
-      "output": "inherited world sound state",
-      "created": "2026-11-26T15:38:44.425Z"
-    },
-    {
-      "id": "scheduled-video-00243",
-      "type": "VIDEO",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00243.json",
-      "route": {
-        "from": "complex",
-        "to": "beefythiq",
-        "relation": "MASS BECOMES WEATHER"
-      },
-      "target": "video",
-      "output": "inherited world video state",
-      "created": "2026-11-26T15:38:44.425Z"
-    },
-    {
-      "id": "scheduled-space-00243",
-      "type": "SPACE",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00243.json",
-      "route": {
-        "from": "complex",
-        "to": "beefythiq",
-        "relation": "MASS BECOMES WEATHER"
-      },
-      "target": "spatial-perception",
-      "output": "inherited world space state",
-      "created": "2026-11-26T15:38:44.425Z"
     }
   ]
 }

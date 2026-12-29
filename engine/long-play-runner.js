@@ -300,7 +300,9 @@ state.history.unshift({
   priorScale:prior,
   scale:next,
   recording:recording.id,
-  at:now
+  at:now,
+  sceneArtifact:'./chronicles/'+recording.id+'.md',
+  sceneStatus:'GENERATED FIELD CHRONICLE'
 });
 state.history=state.history.slice(0,100);
 
@@ -327,6 +329,8 @@ worldState.activeEncounter.environment={
   previousDescription:previousRegion.description||'No authored description is available for the previous place.',
   clearance:recording.environment.clearance
 };
+worldState.activeEncounter.narrativeArtifact='./chronicles/'+recording.id+'.md';
+worldState.activeEncounter.narrativeStatus='GENERATED FIELD CHRONICLE';
 worldState.activeEncounter.delta=[
   'scale '+prior.toFixed(2)+'× → '+next.toFixed(2)+'×',
   previousRegion.name+' → '+region.name,

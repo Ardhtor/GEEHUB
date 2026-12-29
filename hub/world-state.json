@@ -35,8 +35,8 @@
       "previousDescription": "A calm reservoir promenade with a boathouse, tea room, wooden landings, reeds, long benches, and an open horizon.",
       "clearance": 0.0402
     },
-    "narrativeArtifact": "./chronicles/scheduled-recording-00350.md",
-    "narrativeStatus": "GENERATED FIELD CHRONICLE"
+    "narrativeArtifact": "./chronicles/scheduled-recording-00350-scene.md",
+    "narrativeStatus": "AUTHORED / REVIEWABLE"
   },
   "rendererContract": "./renderer-contract.json",
   "rendererQueues": {

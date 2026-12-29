@@ -2,6 +2,23 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-image-00349",
+      "status": "QUEUED",
+      "type": "IMAGE",
+      "sourceRecording": "./recordings/scheduled-recording-00349.json",
+      "map": "./spatial-world.json",
+      "target": "visual-synthesis",
+      "title": "LANTERN MARKET → BLUEWATER QUAY / JOSEPH",
+      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00349. Travel from LANTERN MARKET (A covered timber-and-glass arcade of food stalls, books, flowers, records, small makers, a fountain, and lantern-lit places to meet.) into BLUEWATER QUAY (A calm reservoir promenade with a boathouse, tea room, wooden landings, reeds, long benches, and an open horizon.) through the relation \"THE WATER OPENS THE VIEW\": A quieter path leads from the market to the reservoir, where the city can be seen without being crowded. Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 24.74× to 24.86× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
+      "created": "2026-12-29T19:28:29.493Z",
+      "lineage": {
+        "from": "lantern-market",
+        "to": "bluewater-quay",
+        "relation": "THE WATER OPENS THE VIEW",
+        "cycle": 349
+      }
+    },
+    {
       "id": "scheduled-image-00348",
       "status": "QUEUED",
       "type": "IMAGE",
@@ -3382,23 +3399,6 @@
         "to": "growth",
         "relation": "HYPEER BASELINE",
         "cycle": 150
-      }
-    },
-    {
-      "id": "scheduled-image-00149",
-      "status": "QUEUED",
-      "type": "IMAGE",
-      "sourceRecording": "./recordings/scheduled-recording-00149.json",
-      "map": "./spatial-world.json",
-      "target": "visual-synthesis",
-      "title": "DEEP LORE → LUKE // BWOMPH / JOSEPH",
-      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00149. Travel from DEEP LORE into LUKE // BWOMPH through the relation \"THE FACE REMAINS\". Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 11.94× to 12.06× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
-      "created": "2026-11-02T06:42:06.477Z",
-      "lineage": {
-        "from": "deep-lore",
-        "to": "luke-bwomph",
-        "relation": "THE FACE REMAINS",
-        "cycle": 149
       }
     }
   ]

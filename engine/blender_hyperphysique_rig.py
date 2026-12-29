@@ -9,7 +9,7 @@ Run:
 This first-pass rig is designed for the articulated-part character produced by
 blender_image_generator.py. It creates a pose armature, bone-parents the
 corresponding body parts while preserving their world transforms, and adds
-animatable growth controls to the armature object.
+animatable growth controls to the armature data block.
 """
 from __future__ import annotations
 import argparse
@@ -193,7 +193,7 @@ def main():
         "bones": len(rig.data.bones),
         "attached_meshes": len(attached),
         "skipped_meshes": skipped,
-        "growth_controls": list(rig.keys()),
+        "growth_controls": [key for key in rig.data.keys() if key in ("overall_growth", "shoulder_breadth", "chest_mass", "arm_mass", "leg_mass", "back_mass")],
         "output": str(destination),
     }))
 

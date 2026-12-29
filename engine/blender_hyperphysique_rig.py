@@ -67,24 +67,32 @@ def make_armature():
     rig.data.display_type = "OCTAHEDRAL"
     return rig
 
+def side_suffix(name):
+    lower = name.lower().strip()
+    if lower.endswith("-1"): return "L"
+    if lower.endswith("1"): return "R"
+    return None
+
 def bone_for_object(name):
     n = name.lower()
+    side = side_suffix(name)
     if n.startswith(("head", "hair")): return "head"
     if n.startswith("neck"): return "neck"
     if n.startswith(("upper arm", "biceps", "triceps", "deltoid")):
-        return "upper_arm.L" if n.endswith("-1") or n.endswith(" -1") else ("upper_arm.R" if n.endswith("1") else "chest")
+        return ("upper_arm." + side) if side else "chest"
     if n.startswith("hand"):
-        return "hand.L" if n.endswith("-1") or n.endswith(" -1") else "hand.R"
+        return ("hand." + side) if side else "chest"
     if n.startswith("forearm"):
-        return "forearm.L" if n.endswith("-1") or n.endswith(" -1") else "forearm.R"
+        return ("forearm." + side) if side else "chest"
     if n.startswith("foot"):
-        return "foot.L" if n.endswith("-1") or n.endswith(" -1") else "foot.R"
+        return ("foot." + side) if side else "root"
     if n.startswith(("calf", "shin")):
-        return "shin.L" if n.endswith("-1") or n.endswith(" -1") else "shin.R"
+        return ("shin." + side) if side else "root"
     if n.startswith(("thigh", "quadriceps")):
-        return "thigh.L" if n.endswith("-1") or n.endswith(" -1") else "thigh.R"
-    if n.startswith(("pectoral", "upper chest", "lat", "abdominal", "abdominal definition", "torso")):
-        return "chest" if not n.startswith("torso") else "spine"
+        return ("thigh." + side) if side else "root"
+    if n.startswith(("pectoral", "upper chest", "lat", "abdominal", "abdominal definition")):
+        return "chest"
+    if n.startswith("torso"): return "spine"
     if n.startswith(("glute", "shorts", "waistband")): return "root"
     return None
 
@@ -93,8 +101,6 @@ def attach_to_bone(obj, rig, bone_name):
     obj.parent = rig
     obj.parent_type = "BONE"
     obj.parent_bone = bone_name
-    bone = rig.data.bones[bone_name]
-    obj.matrix_parent_inverse = (rig.matrix_world @ bone.matrix_local).inverted()
     obj.matrix_world = world
 
 def add_growth_controls(rig):

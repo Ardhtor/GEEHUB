@@ -6,7 +6,7 @@ on:
     paths:
       - 'engine/long-play-runner.js'
       - 'engine/check_performance.py'
-      - 'hub/test-long-play-runner.py'
+      - 'hub/test-long-play-runner.py'\n      - 'hub/index.html'
       - '.github/workflows/geehub-long-play.yml'
   workflow_dispatch:
   schedule:

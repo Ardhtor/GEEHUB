@@ -6,6 +6,10 @@ This is the local navigation page for `research/relationships/`. The lists below
 
 ## Files
 
+### MD (1)
+
+- [`CUMPASSIONATELY_INTERACTION_PREFACE_2026-12-29.md`](./CUMPASSIONATELY_INTERACTION_PREFACE_2026-12-29.md)
+
 ### JSON (1)
 
 - [`TEAL_TITAN_LINEAGE.json`](./TEAL_TITAN_LINEAGE.json)

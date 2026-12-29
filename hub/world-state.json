@@ -34,7 +34,9 @@
       "previousRegionId": "bluewater-quay",
       "previousDescription": "A calm reservoir promenade with a boathouse, tea room, wooden landings, reeds, long benches, and an open horizon.",
       "clearance": 0.0407
-    }
+    },
+    "narrativeArtifact": "./chronicles/scheduled-recording-00344-scene.md",
+    "narrativeStatus": "AUTHORED / REVIEWABLE"
   },
   "rendererContract": "./renderer-contract.json",
   "rendererQueues": {

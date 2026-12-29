@@ -364,17 +364,22 @@ async function loadLongPlayChronicle(){
     const latest=(state.history||[])[0];
     if(!latest?.recording)throw new Error('No recorded crossing is available.');
     const recording=latest.recording;
-    const [chronicleResponse,recordingResponse]=await Promise.all([
+    const [chronicleResponse,sceneResponse,recordingResponse]=await Promise.all([
       fetch('./chronicles/'+encodeURIComponent(recording)+'.md',{cache:'no-store'}),
+      fetch('./chronicles/'+encodeURIComponent(recording)+'-scene.md',{cache:'no-store'}),
       fetch('./recordings/'+encodeURIComponent(recording)+'.json',{cache:'no-store'})
     ]);
     if(!chronicleResponse.ok)throw new Error('The latest chronicle is not available yet.');
     if(!recordingResponse.ok)throw new Error('The latest recording is not available yet.');
-    const [chronicle,packet]=await Promise.all([chronicleResponse.text(),recordingResponse.json()]);
-    meta.textContent='Cycle '+latest.cycle+' · '+packet.intent+' · '+(latest.at||packet.timestamp||'time unavailable');
-    body.textContent=chronicle;
-    link.href='./recordings/'+encodeURIComponent(recording)+'.json';
-    link.textContent='Open the complete recording packet';
+    const [chronicle,scene,packet]=await Promise.all([
+      chronicleResponse.text(),
+      sceneResponse.ok?sceneResponse.text():Promise.resolve(''),
+      recordingResponse.json()
+    ]);
+    meta.textContent='Cycle '+latest.cycle+' · '+packet.intent+' · '+(latest.at||packet.timestamp||'time unavailable')+(scene?' · authored scene':' · field chronicle');
+    body.textContent=scene||chronicle;
+    link.href=scene?'./chronicles/'+encodeURIComponent(recording)+'-scene.md':'./recordings/'+encodeURIComponent(recording)+'.json';
+    link.textContent=scene?'Open the complete scene artifact':'Open the complete recording packet';
   }catch(error){
     meta.textContent='The latest world passage could not be loaded.';
     body.textContent=String(error.message||error);

@@ -10,7 +10,13 @@ import math
 import sys
 from pathlib import Path
 
-import bpy
+try:
+    import bpy
+except ModuleNotFoundError:
+    # This suite is discovered by the repository's plain-Python tests too;
+    # Blender itself runs the same file in the dedicated rig workflow.
+    import unittest
+    raise unittest.SkipTest("Requires Blender's bundled Python runtime.")
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))

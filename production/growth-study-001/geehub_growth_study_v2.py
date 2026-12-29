@@ -364,7 +364,13 @@ def build_rig():
             target = variable.targets[0]
             target.id = rig
             target.data_path = f'["wave_{channel}"]'
-            driver.expression = f"1.0 + ({gain:.4f} * wave)"
+            master = driver.variables.new()
+            master.name = "growth"
+            master.type = 'SINGLE_PROP'
+            master_target = master.targets[0]
+            master_target.id = rig
+            master_target.data_path = '["growth"]'
+            driver.expression = f"1.0 + ({gain:.4f} * growth * wave)"
     # Independent IK switches. FK is available by setting a channel to zero.
     rig["arm_ik"] = 0.0
     rig["leg_ik"] = 0.0

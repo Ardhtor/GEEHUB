@@ -134,13 +134,16 @@ def add_growth_controls(rig):
         "arm_mass": (1.0, .75, 2.5, "Upper-arm and forearm mass"),
         "leg_mass": (1.0, .75, 2.2, "Thigh and calf mass"),
         "back_mass": (1.0, .75, 2.3, "Lat and upper-back mass"),
+        "core_mass": (1.0, .75, 2.2, "Torso and abdominal mass"),
+        "neck_mass": (1.0, .75, 2.0, "Neck thickness"),
+        "glute_mass": (1.0, .75, 2.2, "Glute mass"),
     }
     for key, (default, low, high, description) in controls.items():
         rig.data[key] = default
         rig.data.id_properties_ui(key).update(
             default=default, min=low, max=high, description=description)
-    rig.data["rig_version"] = "1.2"
-    rig.data["rig_notes"] = "Growth controls live on the armature data block. Move hand_ik and foot_ik pose bones to pose limbs."
+    rig.data["rig_version"] = "1.3"
+    rig.data["rig_notes"] = "Growth controls live on the armature data block. Move hand_ik and foot_ik pose bones to pose limbs. Version 1.3 adds core, neck, and glute controls."
     return controls
 
 def drive_growth(obj, rig, control, axes=(0, 1, 2)):
@@ -200,6 +203,9 @@ def main():
         "arm_mass": (("upper arm", "biceps", "triceps", "forearm"), (0, 1, 2)),
         "leg_mass": (("thigh", "quadriceps", "calf"), (0, 1, 2)),
         "back_mass": (("lat",), (0, 1, 2)),
+        "core_mass": (("torso", "abdominal"), (0, 1, 2)),
+        "neck_mass": (("neck",), (0, 1, 2)),
+        "glute_mass": (("glute",), (0, 1, 2)),
     }
     for control, (prefixes, axes) in groups.items():
         for obj in bpy.context.scene.objects:

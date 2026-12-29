@@ -1,0 +1,25 @@
+name: Anatomy research regression tests
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "production/growth-study-001/research_anatomy.py"
+      - "production/growth-study-001/test_research_anatomy.py"
+      - ".github/workflows/anatomy-research-tests.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  research-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run retry and evidence-preservation tests
+        run: python production/growth-study-001/test_research_anatomy.py -v

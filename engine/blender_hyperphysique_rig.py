@@ -16,7 +16,6 @@ import argparse
 from pathlib import Path
 import sys
 import bpy
-from mathutils import Matrix
 
 def arguments():
     argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
@@ -74,10 +73,16 @@ def bone_for_object(name):
     if n.startswith("neck"): return "neck"
     if n.startswith(("upper arm", "biceps", "triceps", "deltoid")):
         return "upper_arm.L" if n.endswith("-1") or n.endswith(" -1") else ("upper_arm.R" if n.endswith("1") else "chest")
-    if n.startswith(("forearm", "hand")):
-        return "forearm.L" if n.endswith("-1") else "forearm.R"
-    if n.startswith(("thigh", "quadriceps", "calf", "foot")):
-        return "thigh.L" if n.endswith("-1") else "thigh.R"
+    if n.startswith("hand"):
+        return "hand.L" if n.endswith("-1") or n.endswith(" -1") else "hand.R"
+    if n.startswith("forearm"):
+        return "forearm.L" if n.endswith("-1") or n.endswith(" -1") else "forearm.R"
+    if n.startswith("foot"):
+        return "foot.L" if n.endswith("-1") or n.endswith(" -1") else "foot.R"
+    if n.startswith(("calf", "shin")):
+        return "shin.L" if n.endswith("-1") or n.endswith(" -1") else "shin.R"
+    if n.startswith(("thigh", "quadriceps")):
+        return "thigh.L" if n.endswith("-1") or n.endswith(" -1") else "thigh.R"
     if n.startswith(("pectoral", "upper chest", "lat", "abdominal", "abdominal definition", "torso")):
         return "chest" if not n.startswith("torso") else "spine"
     if n.startswith(("glute", "shorts", "waistband")): return "root"
@@ -109,9 +114,11 @@ def add_growth_controls(rig):
     rig["rig_notes"] = "Growth sliders scale articulated body parts; pose with the named armature bones."
     return controls
 
-def drive_growth(obj, rig, control):
-    # Keep the object's existing proportions as the neutral reference.
-    for axis in range(3):
+def drive_growth(obj, rig, control, axes=(0, 1, 2)):
+    # Drivers replace scale values, so multiply the authored neutral scale
+    # rather than overwriting it with the slider value.
+    for axis in axes:
+        base_scale = float(obj.scale[axis])
         curve = obj.driver_add("scale", axis)
         driver = curve.driver
         driver.type = "SCRIPTED"
@@ -120,7 +127,7 @@ def drive_growth(obj, rig, control):
         var.type = "SINGLE_PROP"
         var.targets[0].id = rig
         var.targets[0].data_path = '["%s"]' % control
-        driver.expression = "growth"
+        driver.expression = "(%.9g) * growth" % base_scale
 
 def main():
     args = arguments()
@@ -146,16 +153,16 @@ def main():
 
     # Growth groups are intentionally explicit and inspectable.
     groups = {
-        "shoulder_breadth": ("deltoid",),
-        "chest_mass": ("pectoral", "upper chest"),
-        "arm_mass": ("upper arm", "biceps", "triceps", "forearm"),
-        "leg_mass": ("thigh", "quadriceps", "calf"),
-        "back_mass": ("lat",),
+        "shoulder_breadth": (("deltoid",), (0,)),
+        "chest_mass": (("pectoral", "upper chest"), (0, 1, 2)),
+        "arm_mass": (("upper arm", "biceps", "triceps", "forearm"), (0, 1, 2)),
+        "leg_mass": (("thigh", "quadriceps", "calf"), (0, 1, 2)),
+        "back_mass": (("lat",), (0, 1, 2)),
     }
-    for control, prefixes in groups.items():
+    for control, (prefixes, axes) in groups.items():
         for obj in bpy.context.scene.objects:
             if obj.type == "MESH" and obj.name.lower().startswith(prefixes):
-                drive_growth(obj, rig, control)
+                drive_growth(obj, rig, control, axes=axes)
 
     # Global control scales the skeleton and all attached body parts together.
     for axis in range(3):

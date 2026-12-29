@@ -45,7 +45,13 @@ def main():
     assert rig_module.bone_for_object("Quadriceps -1") == "thigh.L"
 
     rig = rig_module.make_armature()
-    rig_module.add_growth_controls(rig)
+    controls = rig_module.add_growth_controls(rig)
+    assert set(controls) == {"overall_growth", "shoulder_breadth", "chest_mass", "arm_mass", "leg_mass", "back_mass"}
+    assert all(key in rig.data for key in controls)
+    assert not any(key in rig for key in controls)
+
+    rig_module.drive_overall_growth(rig)
+    rig.data["overall_growth"] = 1.25
 
     deltoid = make_mesh("Deltoid -1", (0.19, 0.17, 0.205))
     rig_module.attach_to_bone(deltoid, rig, "upper_arm.L")
@@ -70,6 +76,9 @@ def main():
         for curve in obj.animation_data.drivers:
             assert curve.driver.is_valid, f"Invalid growth driver on {obj.name}"
 
+    rig_eval = rig.evaluated_get(depsgraph)
+    close_vector(tuple(rig_eval.scale), (1.25, 1.25, 1.25),
+                 "Overall growth must scale the armature")
     close_vector(
         shoulder_actual,
         (shoulder_base[0] * 1.5, shoulder_base[1], shoulder_base[2]),
@@ -83,6 +92,7 @@ def main():
 
     print("HYPERPHYSIQUE_RIG_TESTS=PASS")
     print("BONES=%d" % len(rig.data.bones))
+    print("CONTROLS=%s" % sorted(controls))
     print("SHOULDER_BASE=%s" % (shoulder_base,))
     print("ARM_BASE=%s" % (arm_base,))
 

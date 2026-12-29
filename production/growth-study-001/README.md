@@ -10,6 +10,8 @@ The first procedural character-and-environment prototype. This pass is a reusabl
 Run the Python file from Blender's Scripting workspace or with `blender --background --python geehub_growth_study.py`. It creates a Blender project and two preview renders. Target environment is Blender 4.x. The source script has been Python syntax-checked; Blender execution and render output remain unverified in this environment because Blender is not installed here.
 
 ## Rig and progression
+
+This study follows the repository-wide [Phased Physique Growth standard](../../docs/GROWTH.md#phased-physique-growth): each stage inherits the previous state, and the full silhouette develops as one connected anatomical system. The current four-key timeline is an early blockout (rest plus three growth states), not yet the complete multi-phase progression standard. Its driven sections omit several important regions, including direct shoulder/trap and glute controls, and its deformation remains a volume prototype; do not treat it as a validated 5× growth rig.
 The adult male study figure is assembled from named, replaceable anatomy volumes. Each volume uses a one-bone vertex group and an armature modifier. A master custom property, `growth`, drives cross-section scaling on the torso, arms, forearms, thighs, and calves. Four timeline keys mark rest, activation, expansion, and the full study stage. This is a blockout approach, not a final deformation rig; joint continuity and corrective shapes are explicit next-pass work.
 
 ## Lighting and materials

@@ -51,13 +51,13 @@ def main():
     rig_module.attach_to_bone(deltoid, rig, "upper_arm.L")
     shoulder_base = tuple(deltoid.scale)
     rig_module.drive_growth(deltoid, rig, "shoulder_breadth", axes=(0,))
-    rig["shoulder_breadth"] = 1.5
+    rig.data["shoulder_breadth"] = 1.5
 
     biceps = make_mesh("Biceps -1", (0.135, 0.13, 0.245))
     rig_module.attach_to_bone(biceps, rig, "upper_arm.L")
     arm_base = tuple(biceps.scale)
     rig_module.drive_growth(biceps, rig, "arm_mass")
-    rig["arm_mass"] = 1.8
+    rig.data["arm_mass"] = 1.8
 
     bpy.context.scene.frame_set(bpy.context.scene.frame_current)
     bpy.context.view_layer.update()

@@ -4613,3 +4613,11 @@ SETH: The reservoir holds a wide silver reflection beneath the cloud. Reeds move
 NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
 
 Rule: approach extends geography
+
+### Pulse 589 — ATMOSPHERE / BLUEWATER QUAY / 2026-12-29T19:28:47.472934+00:00
+
+SETH: The reservoir holds a wide silver reflection beneath the cloud. Reeds move at the edge of the promenade, and the tea room windows glow beside the old wooden landing.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Rule: approach extends geography

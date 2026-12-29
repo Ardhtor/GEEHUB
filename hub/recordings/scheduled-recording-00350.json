@@ -77,5 +77,8 @@
     "scaleBaselineFrom": 24.86,
     "scaleBaselineTo": 24.9
   },
-  "timestamp": "2026-12-29T19:29:08.650Z"
+  "timestamp": "2026-12-29T19:29:08.650Z",
+  "narrativeArtifact": "./chronicles/scheduled-recording-00350-scene.md",
+  "narrativeStatus": "AUTHORED / REVIEWABLE",
+  "narrativeNote": "An authored lived scene interprets this crossing while preserving the generated field chronicle as its separate world record."
 }

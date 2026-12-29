@@ -16,7 +16,7 @@
 <div class="controls"><span>MOVE WASD / ARROWS · INTERACT E · ENTER / EXIT CAR F · RUN SHIFT</span><span>Explore, meet people, build your circle. No fixed route.</span></div>
 <div class="mapkey"><span><i class="dot" style="background:#c7f36b"></i>you</span><span><i class="dot" style="background:#f18bc1"></i>people</span><span><i class="dot" style="background:#8dd9ed"></i>places</span><span><i class="dot" style="background:#e4b66e"></i>events</span></div>
 </main><aside class="side">
-<section class="card"><h2>Current objective</h2><div class="mission" id="mission">Find your way to The Yard.</div><small id="missionText" style="color:var(--muted)">The city is open. Start by checking in at the gym.</small><div class="bar"><i id="progress"></i></div></section>
+<section class="card"><h2>Optional city idea</h2><div class="mission" id="mission">Find your way to The Yard.</div><small id="missionText" style="color:var(--muted)">A suggestion, not an objective. Ignore it whenever you like.</small><div class="bar"><i id="progress"></i></div></section>
 <section class="card"><h2>City directory</h2><div class="people" id="directory"></div></section>
 <section class="card"><h2>People around town</h2><div class="people" id="people"></div></section>
 <section class="card"><h2>Living city</h2><div class="person"><b id="worldclock">Monday · 08:00</b><span id="cityweather">Morning</span></div><div class="people" id="residentlife"></div></section>
@@ -29,6 +29,7 @@
 const c=document.getElementById('game'),ctx=c.getContext('2d'),W=960,H=600;
 const map={w:1800,h:1200};
 const places=[
+{id:'grinder',name:'GIANT GRINDER',x:700,y:260,w:250,h:170,type:'grinder',desc:'A monumental clockwork puppet installation. Flywheels turn, articulated arms rearrange the stage, and a central drum showers harmless props into streamers. The crew is tuning a new performance.'},
 {id:'yard',name:'THE YARD',x:300,y:260,w:210,h:150,type:'gym',desc:'A neighborhood strength club. The front desk knows everybody.'},
 {id:'velvet',name:'VELVET ROOM',x:1120,y:250,w:230,h:150,type:'club',desc:'A late-night dance floor and a place to meet.'},
 {id:'commons',name:'THE COMMONS',x:760,y:720,w:230,h:160,type:'plaza',desc:'Food trucks, benches, street chess, and the city noticeboard.'},
@@ -83,7 +84,7 @@ rect(0,0,map.w,map.h,'#263735');
 for(let x=0;x<map.w;x+=240){rect(x,0,72,map.h,'#344342');for(let y=0;y<map.h;y+=240)rect(x+32,y+32,8,8,'#87958a')}
 for(let y=0;y<map.h;y+=240){rect(0,y,map.w,72,'#344342');}
 for(let x=0;x<map.w;x+=240)for(let y=0;y<map.h;y+=240){rect(x+82,y+82,130,120,'#2c403b');rect(x+94,y+94,106,96,'#314a42')}
-places.forEach(p=>{rect(p.x,p.y,p.w,p.h,p.type==='gym'?'#52644b':p.type==='club'?'#63465d':p.type==='plaza'?'#4d6259':p.type==='home'?'#475d69':'#665b46');rect(p.x+8,p.y+8,p.w-16,p.h-16,'#182b2a');ctx.fillStyle='#e5ece5';ctx.font='bold 15px system-ui';ctx.fillText(p.name,p.x-cam.x+14,p.y-cam.y+28);ctx.fillStyle='#8dd9ed';ctx.beginPath();ctx.arc(p.x-cam.x+p.w/2,p.y-cam.y+p.h/2,5,0,Math.PI*2);ctx.fill()});
+places.forEach(p=>{rect(p.x,p.y,p.w,p.h,p.type==='gym'?'#52644b':p.type==='club'?'#63465d':p.type==='plaza'?'#4d6259':p.type==='home'?'#475d69':p.type==='grinder'?'#75634b':'#665b46');rect(p.x+8,p.y+8,p.w-16,p.h-16,'#182b2a');ctx.fillStyle='#e5ece5';ctx.font='bold 15px system-ui';ctx.fillText(p.name,p.x-cam.x+14,p.y-cam.y+28);ctx.fillStyle='#8dd9ed';ctx.beginPath();ctx.arc(p.x-cam.x+p.w/2,p.y-cam.y+p.h/2,5,0,Math.PI*2);ctx.fill()});
 people.forEach(p=>{ctx.fillStyle=p.color;ctx.beginPath();ctx.arc(p.x-cam.x,p.y-cam.y,11,0,Math.PI*2);ctx.fill();ctx.fillStyle='#f2f0e8';ctx.font='12px system-ui';ctx.fillText(p.name,p.x-cam.x+14,p.y-cam.y+4)});
 ctx.fillStyle=state.car?'#c7f36b':'#f1eadc';ctx.beginPath();ctx.arc(state.x-cam.x,state.y-cam.y,state.car?15:10,0,Math.PI*2);ctx.fill();ctx.strokeStyle='#081011';ctx.lineWidth=3;ctx.stroke();
 ctx.fillStyle='#dce5df';ctx.font='12px system-ui';ctx.fillText('N',W-28,22);ctx.fillRect(W-28,30,2,22);

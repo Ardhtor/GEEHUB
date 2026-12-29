@@ -86,6 +86,43 @@ invalid_gains = {
 if invalid_gains:
     raise SystemExit(f"Growth gains must be numeric and within (0, 0.5]: {invalid_gains}")
 
+# Hyperwave must give every driven bone exactly one valid regional envelope.
+channel_assignment = next(
+    node for node in tree.body
+    if isinstance(node, ast.Assign)
+    and any(isinstance(target, ast.Name) and target.id == "HYPERWAVE_CHANNELS"
+            for target in node.targets)
+)
+hyperwave_channels = ast.literal_eval(channel_assignment.value)
+if set(hyperwave_channels) != set(growth_gains):
+    raise SystemExit("Hyperwave channels and growth driver bones must match exactly.")
+valid_channels = {"core", "axial", "girdle", "arms", "legs"}
+unknown_channels = sorted(set(hyperwave_channels.values()) - valid_channels)
+if unknown_channels:
+    raise SystemExit(f"Unknown Hyperwave channels: {unknown_channels}")
+
+timing_assignment = next(
+    node for node in tree.body
+    if isinstance(node, ast.Assign)
+    and any(isinstance(target, ast.Name) and target.id == "HYPERWAVE_TIMING"
+            for target in node.targets)
+)
+hyperwave_timing = ast.literal_eval(timing_assignment.value)
+if set(hyperwave_timing) != valid_channels:
+    raise SystemExit("Hyperwave timing must define core, axial, girdle, arms, and legs.")
+for channel, timing in hyperwave_timing.items():
+    onset, crest = timing
+    if not (1 < onset < crest < 108):
+        raise SystemExit(f"Invalid Hyperwave onset/crest for {channel}: {timing}")
+
+animate_growth = next(
+    node for node in tree.body
+    if isinstance(node, ast.FunctionDef) and node.name == "animate_growth"
+)
+animate_growth_source = ast.get_source_segment(source, animate_growth) or ""
+for token in ("HYPERWAVE_TIMING", "AUTO_CLAMPED", "HYPERWAVE —"):
+    if token not in animate_growth_source:
+        raise SystemExit(f"Hyperwave animation is missing {token!r}.")
 growth_loop = next(
     (node for node in ast.walk(tree)
      if isinstance(node, ast.For)
@@ -121,5 +158,5 @@ if not required_calls.issubset(main_calls):
         f"main() does not call all build stages: {sorted(required_calls - main_calls)}"
     )
 
-print(f"PASS: {SCRIPT.name} compiles; rig/action stages and growth-driver coverage are present.")
-print("NOTE: Blender evaluation, pole angles, joint deformation, and render checks are separate.")
+print(f"PASS: {SCRIPT.name} compiles; rig/action stages, growth-driver coverage, and Hyperwave channels are present.")
+print("NOTE: Blender evaluation, wave timing in-scene, pole angles, joint deformation, and render checks are separate.")

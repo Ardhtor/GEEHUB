@@ -19,3 +19,15 @@ Open the resulting file in Blender. Select `HyperPhysique_RIG`. Pose the named a
 The current Blender image generator builds a character from separate anatomical meshes. This rig preserves that construction and bone-parents the parts, rather than pretending the parts are one deformation-ready skin. Growth sliders drive the scale of their assigned mesh groups; the overall slider scales the complete rig. This is useful for posing and staged proportion studies, but it is not yet a production skinning rig: joint-volume preservation, continuous skin deformation, facial controls, fingers, IK/FK switching, and corrective shape keys remain future work. Inspect the output in Blender before using it as a final animation asset.
 
 The mapping is deliberately explicit and easy to revise as the procedural character's anatomy improves.
+
+
+## Validate
+
+Run the Blender-runtime regression check against the saved rig:
+
+```bash
+blender --background --python engine/test_blender_hyperphysique_rig.py -- \
+  --blend production/generated/blender/JOB/rigged_character.blend
+```
+
+The check verifies the armature, required bones, growth properties, anatomical mesh parenting and driver targets.

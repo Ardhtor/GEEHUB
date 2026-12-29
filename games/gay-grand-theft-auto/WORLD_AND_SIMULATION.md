@@ -219,3 +219,21 @@ The design question is not “what task should the player do next?” It is “w
 8. Connect all consequential actions to Tractus event inscription and persistent world state.
 
 The test for every feature is simple: does it make the city feel more inhabited, make a character more distinct, or give the player a meaningful way to participate in a welcoming community? If it needs an enemy to be interesting, it does not belong in this game.
+
+
+## Landmark attraction: the Giant Grinder
+
+The Giant Grinder is a monumental mechanical puppet installation: part carnival automaton, part industrial sculpture, part public performance. Its visual language takes the theatrical scale and absurd machinery of a giant clockwork puppet as inspiration, while its silhouette, mechanisms, animation, and identity remain original to this game.
+
+It is not a weapon and it does not attack residents. It is a civic spectacle built around rotating flywheels, interlocking gear trains, articulated arms, suspended stage pieces, counterweights, and a huge central grinding drum that processes harmless theatrical props into confetti, colored streamers, and sculptural souvenirs. The machine is loud, funny, imposing, and strangely beautiful.
+
+Place it in a repurposed fairground or industrial exhibition hall connected to the Motor Social district. Residents visit to watch demonstrations, help maintain mechanisms, sketch the moving structure, bring dates, and meet friends. Its operating cycle changes the soundscape and lighting of the surrounding district. Players can inspect the machine, learn how its subsystems work, help with maintenance, choose a performance sequence, or simply watch.
+
+The attraction creates play through machinery rather than combat:
+- Mechanical systems are readable and physically grounded: belts transfer motion, gears change speed, counterweights balance moving arms, and safety interlocks prevent unsafe operation.
+- Repair and tuning are collaborative activities with mechanics, fabricators, artists, and event staff.
+- Performance sequences are expressive set pieces, not attack animations. The machine can fold, rotate, stamp, drum, and rearrange its stage into different compositions.
+- Its public schedule is flexible. Residents may gather spontaneously when a test run begins, but no one is punished for missing it.
+- The machine becomes a recognizable landmark and a source of neighborhood stories, photographs, souvenirs, and recurring events.
+
+The Giant Grinder should feel like an enormous Gimmick Puppet brought into a welcoming city and repurposed as public engineering theatre: uncanny, mechanical, playful, and entirely non-hostile.

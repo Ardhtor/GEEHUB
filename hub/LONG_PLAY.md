@@ -13,3 +13,7 @@ The runner does not pretend that a renderer completed a job. A renderer job rema
 Manual starts are available through GitHub Actions workflow dispatch.
 
 This is the persistent world clock.
+
+## Narrative realization — cycle 344
+
+The cycle 344 world record has a separate authored scene at [The Lanterns Had Come On](chronicles/scheduled-recording-00344-scene.md). The scene follows Joseph and the ensemble from Bluewater Quay into Lantern Market, carrying forward the route, place descriptions, progressive scale baseline, and recorded character reactions. The live Hub prefers this scene when it exists for the latest recording and otherwise falls back to the generated field chronicle. The distinction is deliberate: a persisted simulation record is evidence of a world update; a narrative scene is an authored interpretation of that update. Neither implies that queued media has been rendered.

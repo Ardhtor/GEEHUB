@@ -12,7 +12,7 @@ blender --background --python engine/blender_hyperphysique_rig.py -- \
   --output production/generated/blender/JOB/rigged_character.blend
 ```
 
-Open the resulting file in Blender. Select `HyperPhysique_RIG`. Pose the named armature bones in Pose Mode. The armature data block's custom properties expose `overall_growth`, `shoulder_breadth`, `chest_mass`, `arm_mass`, `leg_mass`, and `back_mass`.
+Open the resulting file in Blender. Select `HyperPhysique_RIG`. Pose the named armature bones in Pose Mode. Move `hand_ik.L/R` and `foot_ik.L/R` to pose the arms and legs with two-bone IK. The armature data block's custom properties expose `overall_growth`, `shoulder_breadth`, `chest_mass`, `arm_mass`, `leg_mass`, and `back_mass`.
 
 ## Scope and limitations
 
@@ -29,4 +29,4 @@ Run the isolated Blender-runtime regression check:
 blender --background --python engine/test_blender_hyperphysique_rig.py
 ```
 
-It constructs a small test rig and verifies left/right bone mapping, bone parenting, and that growth drivers multiply authored dimensions without changing unrelated axes. The current environment has no Blender executable, so this test is committed but has not been run here.
+It constructs a small test rig and verifies left/right bone mapping, arm and leg IK constraints, bone parenting, and that growth drivers multiply authored dimensions without changing unrelated axes. The current environment has no Blender executable, so this test is committed but has not been run here.

@@ -369,17 +369,18 @@ async function loadLongPlayChronicle(){
       fetch('./chronicles/'+encodeURIComponent(recording)+'-scene.md',{cache:'no-store'}),
       fetch('./recordings/'+encodeURIComponent(recording)+'.json',{cache:'no-store'})
     ]);
-    if(!chronicleResponse.ok)throw new Error('The latest chronicle is not available yet.');
     if(!recordingResponse.ok)throw new Error('The latest recording is not available yet.');
     const [chronicle,scene,packet]=await Promise.all([
-      chronicleResponse.text(),
+      chronicleResponse.ok?chronicleResponse.text():Promise.resolve(''),
       sceneResponse.ok?sceneResponse.text():Promise.resolve(''),
       recordingResponse.json()
     ]);
-    meta.textContent='Cycle '+latest.cycle+' · '+packet.intent+' · '+(latest.at||packet.timestamp||'time unavailable')+(scene?' · authored scene':' · field chronicle');
-    body.textContent=scene||chronicle;
-    link.href=scene?'./chronicles/'+encodeURIComponent(recording)+'-scene.md':'./recordings/'+encodeURIComponent(recording)+'.json';
-    link.textContent=scene?'Open the complete scene artifact':'Open the complete recording packet';
+    const passage=scene||chronicle||JSON.stringify(packet,null,2);
+    const passageKind=scene?'authored scene':chronicle?'field chronicle':'recording packet';
+    meta.textContent='Cycle '+latest.cycle+' · '+packet.intent+' · '+(latest.at||packet.timestamp||'time unavailable')+' · '+passageKind;
+    body.textContent=passage;
+    link.href=scene?'./chronicles/'+encodeURIComponent(recording)+'-scene.md':chronicle?'./chronicles/'+encodeURIComponent(recording)+'.md':'./recordings/'+encodeURIComponent(recording)+'.json';
+    link.textContent=scene?'Open the complete scene artifact':chronicle?'Open the complete field chronicle':'Open the complete recording packet';
   }catch(error){
     meta.textContent='The latest world passage could not be loaded.';
     body.textContent=String(error.message||error);

@@ -13,12 +13,16 @@ Open [the game](./index.html) in a browser, or serve the repository root locally
 - Interact with residents and locations using E.
 - Enter or exit the car with F.
 - Meet residents with daily routines; the in-world clock advances while the city continues around you.
-- Build familiarity through repeat encounters, earn cash, advance the introductory objective chain, and revisit locations.
+- Build familiarity through repeat encounters, earn cash, and revisit locations.
 - Save a local browser session or export a JSON activity log.
 
 ## World direction
 
-Read [World and Simulation Direction](./WORLD_AND_SIMULATION.md) for the game’s conflict-free design invariant, city life, relationships, training, homes, work, events, progression, and development order.
+Read [World and Simulation Direction](./WORLD_AND_SIMULATION.md) for the conflict-free design invariant, city life, relationships, training, homes, work, events, progression, and free-flowing play.
+
+## Windows desktop release
+
+The final target is a Windows x64 desktop game with a proper installer EXE, portable test build, offline play, and durable local saves. The browser version is the current development preview, not the final product. Read [Windows Executable Plan](./BUILD_AND_PACKAGING.md) for the Tauri 2 desktop architecture, persistence model, build pipeline, and release criteria. No EXE has been built or tested yet.
 
 ## Design boundary
 

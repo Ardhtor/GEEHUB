@@ -124,11 +124,11 @@ def main():
         assert rig.pose.bones["shin." + side].constraints.get("Leg IK " + side)
     controls = rig_module.add_growth_controls(rig)
     assert set(controls) == {"overall_growth", "shoulder_breadth", "chest_mass", "arm_mass", "leg_mass", "back_mass", "core_mass", "neck_mass", "glute_mass"}
-    assert all(key in rig.data for key in controls)
-    assert not any(key in rig for key in controls)
+    assert all(key in rig for key in controls)
+    assert not any(key in rig.data for key in controls)
 
     rig_module.drive_overall_growth(rig)
-    rig.data["overall_growth"] = 1.25
+    rig["overall_growth"] = 1.25
 
     deltoid = make_mesh("Deltoid -1", (0.19, 0.17, 0.205))
     rig_module.attach_to_bone(deltoid, rig, "upper_arm.L")
@@ -136,13 +136,13 @@ def main():
     assert deltoid.parent_bone == "upper_arm.L"
     shoulder_base = tuple(deltoid.scale)
     rig_module.drive_growth(deltoid, rig, "shoulder_breadth", axes=(0,))
-    rig.data["shoulder_breadth"] = 1.5
+    rig["shoulder_breadth"] = 1.5
 
     biceps = make_mesh("Biceps -1", (0.135, 0.13, 0.245))
     rig_module.attach_to_bone(biceps, rig, "upper_arm.L")
     arm_base = tuple(biceps.scale)
     rig_module.drive_growth(biceps, rig, "arm_mass")
-    rig.data["arm_mass"] = 1.8
+    rig["arm_mass"] = 1.8
 
     bpy.context.scene.frame_set(bpy.context.scene.frame_current)
     bpy.context.view_layer.update()

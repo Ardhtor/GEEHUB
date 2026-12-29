@@ -181,6 +181,10 @@ def main() -> int:
         assert current["activeRecording"] == "./recordings/scheduled-recording-00028.json"
         assert current["activeEncounter"]["regionId"] == "growth"
         assert current["activeEncounter"]["subject"]["scale"] == 4.26
+        assert current["activeEncounter"]["narrativeArtifact"] == "./chronicles/scheduled-recording-00028.md"
+        assert current["activeEncounter"]["narrativeStatus"] == "GENERATED FIELD CHRONICLE"
+        assert state["history"][0]["sceneArtifact"] == "./chronicles/scheduled-recording-00028.md"
+        assert state["history"][0]["sceneStatus"] == "GENERATED FIELD CHRONICLE"
         assert engine["active_region"] == "growth", "browser world state was not synchronized"
         assert engine["long_play"]["region_id"] == "growth"
         assert engine["external_events"][0]["relation"] == "THE SCALE HAS HISTORY"

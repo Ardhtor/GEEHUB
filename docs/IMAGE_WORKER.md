@@ -42,6 +42,8 @@ The studio currently uses the existing Automatic1111-compatible API. It is a ded
 
 ## Progressive growth chains
 
+All new or revised growth chains should follow the [Phased Physique Growth standard](GROWTH.md#phased-physique-growth): distinct cumulative stages, consistent whole-body development, and preserved identity, pose, camera and source lineage. The existing four-stage percentages below describe the current worker operation only; they are artistic prompt targets relative to the master, not a universal phase schedule or a claim of a measured 5× physical scale. Where a request specifies a larger endpoint, define enough intermediate passes to make that change legible and inspect every returned stage before continuing.
+
 **PROGRESSIVE GROWTH SERIES** creates four cumulative image-to-image stages from a selected master reference. Each successful stage is inscribed before the next begins, and the next stage uses the immediately preceding returned image as its source. The original master is never overwritten. The stage targets are labeled +12%, +28%, +48%, and +70% relative to the master baseline as artistic prompt targets, not measured physical claims.
 
 The prompt keeps identity, face, hair, expression, camera, framing, lighting and setting stable while directing staggered development across shoulder breadth, chest depth, deltoids, arms, torso, hips and legs. It explicitly guards against head shrinkage, torso compression, shortened legs, disproportionate feet and uniform ballooning. These are prompt constraints, not an automatic visual-quality guarantee.

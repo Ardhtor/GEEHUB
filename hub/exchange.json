@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-29T19:27:02.924Z",
+  "generated": "2026-12-29T19:27:44.116Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00347",
+      "at": "2026-12-29T19:27:44.116Z",
+      "from": "geehub-long-play",
+      "to": "tyler",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / LANTERN MARKET → BLUEWATER QUAY / TYLER",
+      "body": "The world crossed the existing relation \"THE WATER OPENS THE VIEW\" from LANTERN MARKET into BLUEWATER QUAY. Scale increased from 24.61× to 24.66×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00347",
+      "live": true,
+      "regionId": "bluewater-quay",
+      "previousRegionId": "lantern-market",
+      "relation": "THE WATER OPENS THE VIEW"
+    },
     {
       "id": "scheduled-long-play-00346",
       "at": "2026-12-29T19:27:02.924Z",
@@ -1488,21 +1503,6 @@
       "regionId": "colossal-escalation",
       "previousRegionId": "embodied-scale",
       "relation": "THE OLD WORLD FITS NO MORE"
-    },
-    {
-      "id": "scheduled-long-play-00247",
-      "at": "2026-11-28T01:37:24.421Z",
-      "from": "geehub-long-play",
-      "to": "tyler",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / THE FACILITY → EMBODIED SCALE / TYLER",
-      "body": "The world crossed the existing relation \"THE FLOOR REPLIES\" from THE FACILITY into EMBODIED SCALE. Scale increased from 18.21× to 18.26×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00247",
-      "live": true,
-      "regionId": "embodied-scale",
-      "previousRegionId": "facility",
-      "relation": "THE FLOOR REPLIES"
     }
   ]
 }

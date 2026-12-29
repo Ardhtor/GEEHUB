@@ -2414,5 +2414,30 @@
       "character-continuity",
       "gym"
     ]
+  },
+  {
+    "id": "gay-grand-theft-auto",
+    "name": "GAY GRAND THEFT AUTO",
+    "status": "prototype",
+    "kind": "game",
+    "group": "game",
+    "repo": "Ardhtor/GEEHUB",
+    "path": "/games/gay-grand-theft-auto/index.html",
+    "description": "Top-down open-city social sandbox set in a fictional adult gay social scene. Explore districts on foot or by car, meet fictional residents, visit venues, build reputation, earn cash, and record a portable activity log. Early playable vertical slice; no real people are represented as characters.",
+    "related": [
+      "tractus-continuity",
+      "adult-gay-visual-loop",
+      "character-records",
+      "beefythiq"
+    ],
+    "tags": [
+      "game",
+      "open-world",
+      "social-sandbox",
+      "adult-gay",
+      "city",
+      "prototype",
+      "fiction"
+    ]
   }
 ]

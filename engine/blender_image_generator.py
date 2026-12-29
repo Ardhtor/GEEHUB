@@ -11,6 +11,7 @@ import argparse, json, math, os, sys
 from pathlib import Path
 import bpy
 from mathutils import Vector
+from hyperphysique_stage import validate_development_stage
 
 def args_after_separator():
     argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
@@ -230,12 +231,9 @@ def main():
     out=Path(cfg.get("output_dir", config_path.parent/"output")).resolve()
     out.mkdir(parents=True,exist_ok=True)
     subject,width,height=setup_scene(cfg,out)
-    stage = cfg.get("development_stage", {
-        "stage_id": "unclassified",
-        "base_stage_id": "unclassified",
-        "parent_stage_id": None,
-        "stage_kind": "unclassified",
-    })
+    # Validate lineage before recording it; legacy jobs without stage metadata
+    # remain renderable but are explicitly marked unclassified.
+    stage = validate_development_stage(cfg.get("development_stage"))
     meta={"engine":"Blender","engine_version":bpy.app.version_string,"status":"RENDERED_REVIEW_REQUIRED",
           "render":"render.png","project":"scene.blend","width":width,"height":height,
           "subject":subject,"development_stage":stage,"prompt":str(cfg.get("prompt",""))[:2000],

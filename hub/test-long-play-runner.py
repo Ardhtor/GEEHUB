@@ -65,6 +65,7 @@ def main() -> int:
                     "to": "growth",
                     "title": "THE SCALE HAS HISTORY",
                     "text": "The old baseline remains visible beneath the new one.",
+                    "reverseText": "From the growth studio, the route returns to Beefythiq with the earlier baseline still visible.",
                 },
                 {
                     "from": "complex",
@@ -198,6 +199,23 @@ def main() -> int:
         ledger = json.loads((root / "artifacts" / "index.json").read_text(encoding="utf-8"))
         assert any(item["id"] == f"activity-{occurrence_id}" for item in ledger["artifacts"]), "Long Play artifact missing from ledger"
         assert (root / "dropbox_outbox" / f"{occurrence_id}.json").is_file(), "Long Play artifact missing from outbox"
+
+        # Travel back across the same graph edge and ensure its prose reverses too.
+        reverse = subprocess.run(
+            ["node", str(root / "engine" / "long-play-runner.js")],
+            cwd=root,
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        assert reverse.returncode == 0, (
+            f"Reverse Long Play runner failed\\nstdout:\\n{reverse.stdout}\\nstderr:\\n{reverse.stderr}"
+        )
+        reverse_state = json.loads((root / "hub" / "long-play-state.json").read_text(encoding="utf-8"))
+        reverse_chronicle = (root / "hub" / "chronicles" / "scheduled-recording-00029.md").read_text(encoding="utf-8")
+        assert reverse_state["currentRegion"] == "beefythiq"
+        assert "From the growth studio, the route returns to Beefythiq" in reverse_chronicle
+        assert "A transformation studio with a long north window" not in reverse_chronicle
 
     print("Long Play checks passed: graph routing, cumulative scale, identity continuity, shared state, and reactions")
     return 0

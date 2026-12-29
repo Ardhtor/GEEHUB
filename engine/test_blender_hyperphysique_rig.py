@@ -61,9 +61,20 @@ def main():
     assert rig_module.bone_for_object("Neck") == "neck"
     assert rig_module.bone_for_object("Shorts hem 1") == "root"
 
-    # A translated, taller synthetic character proves the layout follows mesh
-    # landmarks instead of retaining the old fixed 2.2-unit coordinates.
+    # Explicit anchors must override segment-mesh centers, which are not joints.
+    def make_anchor(name, location):
+        obj = bpy.data.objects.new("HP_ANCHOR " + name, None)
+        bpy.context.scene.collection.objects.link(obj)
+        obj.location = location
+        return obj
+
+    # A translated, taller synthetic character exercises anchor-driven fitting.
     make_landmark("Torso / test", (0, 0, 1.45))
+    make_anchor("torso", (0, 0, 1.45))
+    make_anchor("pelvis", (0, 0, .72))
+    make_anchor("chest", (0, 0, 2.05))
+    make_anchor("neck", (0, 0, 2.42))
+    make_anchor("head", (0, 0, 2.72))
     make_landmark("Upper chest", (0, 0, 2.05))
     make_landmark("Neck", (0, 0, 2.42))
     make_landmark("Head / test", (0, 0, 2.72))
@@ -71,6 +82,14 @@ def main():
         suffix = " -1" if side == "L" else " 1"
         make_landmark("Glute" + suffix, (sign * .22, 0, .72))
         make_landmark("Deltoid" + suffix, (sign * .62, 0, 2.02))
+        make_anchor("shoulder " + side, (sign * .62, 0, 2.02))
+        make_anchor("elbow " + side, (sign * .80, 0, 1.60))
+        make_anchor("wrist " + side, (sign * .86, 0, 1.05))
+        make_anchor("hand " + side, (sign * .86, 0, .78))
+        make_anchor("hip " + side, (sign * .22, 0, .72))
+        make_anchor("knee " + side, (sign * .22, 0, .48))
+        make_anchor("ankle " + side, (sign * .22, 0, .18))
+        make_anchor("foot " + side, (sign * .22, -.12, .06))
         make_landmark("Upper arm" + suffix, (sign * .78, 0, 1.62))
         make_landmark("Forearm" + suffix, (sign * .83, 0, 1.08))
         make_landmark("Hand" + suffix, (sign * .83, 0, .78))
@@ -83,7 +102,11 @@ def main():
     close_vector(layout["root"][1], (0, 0, 1.45),
                  "Root tail must follow the generated torso")
     close_vector(layout["upper_arm.L"][0], (-.62, 0, 2.02),
-                 "Shoulder joint must follow generated deltoid")
+                 "Shoulder joint must follow explicit generator anchor")
+    close_vector(layout["upper_arm.L"][1], (-.80, 0, 1.60),
+                 "Elbow joint must use the explicit elbow anchor")
+    close_vector(layout["forearm.L"][1], (-.86, 0, 1.05),
+                 "Wrist joint must use the explicit wrist anchor")
     assert layout["head"][1][2] > 2.72
     rig = rig_module.make_armature(layout)
     close_vector(tuple(rig.data.bones["root"].head), layout["root"][0],

@@ -33,6 +33,16 @@ def material(name, color, roughness=.42, metallic=0.0, subsurface=0.0):
         bs.inputs["Subsurface Weight"].default_value = subsurface
     return mat
 
+def anchor(name, location):
+    """Create a non-rendering anatomical joint landmark for downstream rigging."""
+    obj = bpy.data.objects.new("HP_ANCHOR " + name, None)
+    bpy.context.scene.collection.objects.link(obj)
+    obj.location = location
+    obj.empty_display_type = "SPHERE"
+    obj.empty_display_size = .035
+    obj.hide_render = True
+    return obj
+
 def ellipsoid(name, loc, scale, mat, segments=48, rings=32):
     bpy.ops.mesh.primitive_uv_sphere_add(segments=segments, ring_count=rings, location=loc)
     obj = bpy.context.object
@@ -73,6 +83,11 @@ def build_subject(cfg):
     fabric = material("Wardrobe / graphite", (.025, .04, .05), .62)
     accent = material("Wardrobe / seam", (.11, .32, .34), .5, .15)
     # Stable head scale is intentionally independent from physique controls.
+    anchor("head", (0, 0, 2.04))
+    anchor("neck", (0, 0, 1.76))
+    anchor("chest", (0, 0, 1.49))
+    anchor("torso", (0, 0, 1.12))
+    anchor("pelvis", (0, 0, .51))
     ellipsoid("Head / identity anchor", (0, 0, 2.04), (.145, .18, .205), skin)
     ellipsoid("Hair", (0, .015, 2.19), (.15, .17, .105), shade)
     ellipsoid("Neck", (0, 0, 1.76), (.105, .11, .22), skin)
@@ -87,12 +102,16 @@ def build_subject(cfg):
         ellipsoid("Deltoid " + str(side), (side*.43*shoulder*scale, 0, 1.47),
                   (.19*shoulder*scale, .19*scale, .205*scale), skin)
         shoulder_pt = (side*.48*shoulder*scale, 0, 1.42)
+        suffix = "L" if side < 0 else "R"
+        anchor("shoulder " + suffix, shoulder_pt)
         if pose == "front_double_biceps":
             elbow = (side*.69*shoulder*scale, -.015, 1.77)
             wrist = (side*.47*shoulder*scale, -.035, 2.02)
         else:
             elbow = (side*.56*shoulder*scale, -.015, .91)
             wrist = (side*.59*shoulder*scale, -.035, .47)
+        anchor("elbow " + suffix, elbow)
+        anchor("wrist " + suffix, wrist)
         limb("Upper arm " + str(side), shoulder_pt, elbow, .145*arms*scale, .105*arms*scale, skin)
         muscle_z = 1.61 if pose == "front_double_biceps" else 1.12
         ellipsoid("Biceps " + str(side), (side*.62*shoulder*scale, -.095, muscle_z),
@@ -101,17 +120,23 @@ def build_subject(cfg):
                   (.12*arms*scale, .12*arms*scale, .23*arms*scale), shade)
         limb("Forearm " + str(side), elbow, wrist, .105*arms*scale, .072*arms*scale, skin)
         hand_loc = (side*.47*shoulder*scale, -.04, 2.10) if pose == "front_double_biceps" else (side*.60*shoulder*scale, -.04, .39)
+        anchor("hand " + suffix, hand_loc)
         ellipsoid("Hand " + str(side), hand_loc, (.075, .055, .12), skin)
         ellipsoid("Lat " + str(side), (side*.23*scale, .105, 1.12), (.16*scale, .10, .42*scale), shade)
         ellipsoid("Glute " + str(side), (side*.15*scale, .025, .53), (.17*scale, .17, .22*scale), skin)
         hip = (side*.16*scale, 0, .51)
         knee = (side*.18*scale, 0, .24)
         ankle = (side*.18*scale, -.005, .055)
+        anchor("hip " + suffix, hip)
+        anchor("knee " + suffix, knee)
+        anchor("ankle " + suffix, ankle)
         limb("Thigh " + str(side), hip, knee, .18*legs*scale, .125*legs*scale, skin)
         ellipsoid("Quadriceps " + str(side), (side*.18*scale, -.115, .37),
                   (.15*legs*scale, .12, .22*legs*scale), skin)
         limb("Calf " + str(side), knee, ankle, .12*legs*scale, .075*legs*scale, skin)
-        ellipsoid("Foot " + str(side), (side*.18*scale, -.10, .035), (.085, .19, .055), skin)
+        foot_loc = (side*.18*scale, -.10, .035)
+        anchor("foot " + suffix, foot_loc)
+        ellipsoid("Foot " + str(side), foot_loc, (.085, .19, .055), skin)
     ellipsoid("Abdominal region", (0, -.145, 1.02), (.235*scale, .055, .34*scale), skin)
     for row, z in enumerate((1.24, 1.10, .96)):
         for side in (-1, 1):

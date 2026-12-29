@@ -43,6 +43,10 @@ def main():
     assert rig_module.bone_for_object("Foot -1") == "foot.L"
     assert rig_module.bone_for_object("Calf 1") == "shin.R"
     assert rig_module.bone_for_object("Quadriceps -1") == "thigh.L"
+    assert rig_module.bone_for_object("Abdominal definition 0 -1") == "chest"
+    assert rig_module.bone_for_object("Glute -1") == "root"
+    assert rig_module.bone_for_object("Neck") == "neck"
+    assert rig_module.bone_for_object("Shorts hem 1") == "root"
 
     rig = rig_module.make_armature()
     for side in ("L", "R"):
@@ -51,7 +55,7 @@ def main():
         assert rig.pose.bones["forearm." + side].constraints.get("Arm IK " + side)
         assert rig.pose.bones["shin." + side].constraints.get("Leg IK " + side)
     controls = rig_module.add_growth_controls(rig)
-    assert set(controls) == {"overall_growth", "shoulder_breadth", "chest_mass", "arm_mass", "leg_mass", "back_mass"}
+    assert set(controls) == {"overall_growth", "shoulder_breadth", "chest_mass", "arm_mass", "leg_mass", "back_mass", "core_mass", "neck_mass", "glute_mass"}
     assert all(key in rig.data for key in controls)
     assert not any(key in rig for key in controls)
 

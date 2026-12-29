@@ -6469,6 +6469,30 @@
 
 &emsp;&emsp;Robert agreed. He had no interest in turning a pleasant weekend into a property dispute. The steward would look for the original plan, compare the stone with the other markers, and report back. Until then, the current estate boundary record would remain in place. The group had used a permitted route and a permitted clearing. Nothing about their weekend gave them authority to redraw the land.
 
+&emsp;&emsp;The steward's message included a request that Robert confirm which photographs could be attached to the maintenance note. Dusty turned the phone so the others could see the two images in question. One showed the washed shoulder from the path; the other caught the boundary stone in the background, with enough of the group visible to identify who had been there.
+
+&emsp;&emsp;“Use the first one,” Robert said. “The second doesn't help with the repair, and I don't want people included just because they happened to be standing nearby.”
+
+&emsp;&emsp;Dusty checked the file names. “I can send the path image with the date and the direction we were facing. I'll keep the original in the trip folder, but the maintenance note only needs the relevant crop.”
+
+&emsp;&emsp;“Don't crop out the surrounding ground,” Michael said. “The edge is part of the problem. If you make it look like a neat strip of gravel, someone might think a few buckets will fix it.”
+
+&emsp;&emsp;Dusty enlarged the image. The gravel had spread onto the walking surface, but the shoulder beneath it was uneven. A shallow channel ran along the lower edge, partly hidden by leaves. It was not enough to diagnose the cause. It was enough to show why a repair should begin with an inspection rather than a delivery of loose material.
+
+&emsp;&emsp;Robert asked the steward whether the path could remain open until the inspection. The answer came back a few minutes later: the main walking line was passable, but the steward would place a temporary marker at the washed shoulder and ask visitors not to step onto it. If the next rain enlarged the channel, the route would be closed until assessed.
+
+&emsp;&emsp;“That's sensible,” Michael said. “A marker doesn't repair anything. It just stops the next person making the damage worse.”
+
+&emsp;&emsp;“And it doesn't mean the whole path is closed,” Ryan said. “People need to know exactly what they're being asked to avoid.”
+
+&emsp;&emsp;Dusty added the steward's wording to the note, preserving the distinction between the open walking line and the shoulder awaiting inspection. Robert read it once before approving the message. The record now said what had been observed, what temporary measure had been agreed, and what remained unknown. It did not name a contractor, promise a repair date, or turn Michael's professional opinion into an instruction to work.
+
+&emsp;&emsp;“If they want me to look at it, they can contact me separately,” Michael said. “I'll tell them whether I have time. I won't be on the hook because I happened to notice the slope.”
+
+&emsp;&emsp;“You won't,” Robert said. “I'll make that clear.”
+
+&emsp;&emsp;Dusty sent the approved image and note. Then he put the phone away and returned to the boundary sketch. The two matters had touched in the same photograph, but they were not the same question: one concerned a maintenance response within the estate's existing authority; the other required the original survey evidence before anyone could say where the boundary lay.
+
 &emsp;&emsp;Michael looked at the photograph of the washed gravel. “The trail itself is an easier question. That shoulder needs material and a proper edge. Not a pile of loose stone tipped over it.”
 
 &emsp;&emsp;The steward asked whether Michael would be willing to look at it with him. Michael said he could, provided they arranged it around his construction job and treated it as a separate piece of work. He was not offering to become the estate's maintenance crew. Robert accepted the distinction without bargaining.

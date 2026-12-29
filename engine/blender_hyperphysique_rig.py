@@ -1,0 +1,188 @@
+#!/usr/bin/env python3
+"""Add a reusable pose-and-growth control rig to a GEEHUB Blender character.
+
+Run:
+  blender --background --python engine/blender_hyperphysique_rig.py -- \
+    --blend production/generated/blender/JOB/scene.blend \
+    --output production/generated/blender/JOB/rigged_character.blend
+
+This first-pass rig is designed for the articulated-part character produced by
+blender_image_generator.py. It creates a pose armature, bone-parents the
+corresponding body parts while preserving their world transforms, and adds
+animatable growth controls to the armature object.
+"""
+from __future__ import annotations
+import argparse
+from pathlib import Path
+import sys
+import bpy
+from mathutils import Matrix
+
+def arguments():
+    argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
+    p = argparse.ArgumentParser()
+    p.add_argument("--blend", required=True, help="Existing character .blend file")
+    p.add_argument("--output", required=True, help="Destination rigged .blend file")
+    return p.parse_args(argv)
+
+# Bone endpoints use the generator's approximately 2.2-unit standing figure.
+BONES = {
+    "root": ((0, 0, .60), (0, 0, 1.05), None),
+    "spine": ((0, 0, .78), (0, 0, 1.48), "root"),
+    "chest": ((0, 0, 1.35), (0, 0, 1.68), "spine"),
+    "neck": ((0, 0, 1.66), (0, 0, 1.84), "chest"),
+    "head": ((0, 0, 1.84), (0, 0, 2.20), "neck"),
+    "upper_arm.L": ((-.36, 0, 1.48), (-.62, 0, 1.12), "chest"),
+    "forearm.L": ((-.62, 0, 1.12), (-.60, 0, .52), "upper_arm.L"),
+    "hand.L": ((-.60, 0, .52), (-.60, 0, .34), "forearm.L"),
+    "upper_arm.R": ((.36, 0, 1.48), (.62, 0, 1.12), "chest"),
+    "forearm.R": ((.62, 0, 1.12), (.60, 0, .52), "upper_arm.R"),
+    "hand.R": ((.60, 0, .52), (.60, 0, .34), "forearm.R"),
+    "thigh.L": ((-.16, 0, .62), (-.18, 0, .25), "root"),
+    "shin.L": ((-.18, 0, .25), (-.18, 0, .06), "thigh.L"),
+    "foot.L": ((-.18, 0, .06), (-.18, -.20, .04), "shin.L"),
+    "thigh.R": ((.16, 0, .62), (.18, 0, .25), "root"),
+    "shin.R": ((.18, 0, .25), (.18, 0, .06), "thigh.R"),
+    "foot.R": ((.18, 0, .06), (.18, -.20, .04), "shin.R"),
+}
+
+def make_armature():
+    bpy.ops.object.select_all(action="DESELECT")
+    bpy.ops.object.armature_add(enter_editmode=True, location=(0, 0, 0))
+    rig = bpy.context.object
+    rig.name = "HyperPhysique_RIG"
+    rig.data.name = "HyperPhysique_Skeleton"
+    root = rig.data.edit_bones[0]
+    root.name = "root"
+    root.head, root.tail = BONES["root"][0], BONES["root"][1]
+    for name, (head, tail, parent) in BONES.items():
+        if name == "root":
+            continue
+        bone = rig.data.edit_bones.new(name)
+        bone.head, bone.tail = head, tail
+        if parent:
+            bone.parent = rig.data.edit_bones[parent]
+            bone.use_connect = False
+    bpy.ops.object.mode_set(mode="OBJECT")
+    rig.show_in_front = True
+    rig.data.display_type = "OCTAHEDRAL"
+    return rig
+
+def bone_for_object(name):
+    n = name.lower()
+    if n.startswith(("head", "hair")): return "head"
+    if n.startswith("neck"): return "neck"
+    if n.startswith(("upper arm", "biceps", "triceps", "deltoid")):
+        return "upper_arm.L" if n.endswith("-1") or n.endswith(" -1") else ("upper_arm.R" if n.endswith("1") else "chest")
+    if n.startswith(("forearm", "hand")):
+        return "forearm.L" if n.endswith("-1") else "forearm.R"
+    if n.startswith(("thigh", "quadriceps", "calf", "foot")):
+        return "thigh.L" if n.endswith("-1") else "thigh.R"
+    if n.startswith(("pectoral", "upper chest", "lat", "abdominal", "abdominal definition", "torso")):
+        return "chest" if not n.startswith("torso") else "spine"
+    if n.startswith(("glute", "shorts", "waistband")): return "root"
+    return None
+
+def attach_to_bone(obj, rig, bone_name):
+    world = obj.matrix_world.copy()
+    obj.parent = rig
+    obj.parent_type = "BONE"
+    obj.parent_bone = bone_name
+    bone = rig.data.bones[bone_name]
+    obj.matrix_parent_inverse = (rig.matrix_world @ bone.matrix_local).inverted()
+    obj.matrix_world = world
+
+def add_growth_controls(rig):
+    controls = {
+        "overall_growth": (1.0, .8, 2.6, "Global physique scale"),
+        "shoulder_breadth": (1.0, .75, 2.2, "Shoulder and deltoid breadth"),
+        "chest_mass": (1.0, .75, 2.4, "Pectoral and upper-chest mass"),
+        "arm_mass": (1.0, .75, 2.5, "Upper-arm and forearm mass"),
+        "leg_mass": (1.0, .75, 2.2, "Thigh and calf mass"),
+        "back_mass": (1.0, .75, 2.3, "Lat and upper-back mass"),
+    }
+    for key, (default, low, high, description) in controls.items():
+        rig[key] = default
+        rig.id_properties_ui(key).update(
+            default=default, min=low, max=high, description=description)
+    rig["rig_version"] = "1.0"
+    rig["rig_notes"] = "Growth sliders scale articulated body parts; pose with the named armature bones."
+    return controls
+
+def drive_growth(obj, rig, control):
+    # Keep the object's existing proportions as the neutral reference.
+    for axis in range(3):
+        curve = obj.driver_add("scale", axis)
+        driver = curve.driver
+        driver.type = "SCRIPTED"
+        var = driver.variables.new()
+        var.name = "growth"
+        var.type = "SINGLE_PROP"
+        var.targets[0].id = rig
+        var.targets[0].data_path = '["%s"]' % control
+        driver.expression = "growth"
+
+def main():
+    args = arguments()
+    source = Path(args.blend).resolve()
+    destination = Path(args.output).resolve()
+    if not source.is_file():
+        raise FileNotFoundError("Input .blend not found: %s" % source)
+    bpy.ops.wm.open_mainfile(filepath=str(source))
+    rig = make_armature()
+    add_growth_controls(rig)
+
+    attached = []
+    skipped = []
+    for obj in list(bpy.context.scene.objects):
+        if obj == rig or obj.type != "MESH":
+            continue
+        bone_name = bone_for_object(obj.name)
+        if bone_name and bone_name in rig.data.bones:
+            attach_to_bone(obj, rig, bone_name)
+            attached.append(obj.name)
+        else:
+            skipped.append(obj.name)
+
+    # Growth groups are intentionally explicit and inspectable.
+    groups = {
+        "shoulder_breadth": ("deltoid",),
+        "chest_mass": ("pectoral", "upper chest"),
+        "arm_mass": ("upper arm", "biceps", "triceps", "forearm"),
+        "leg_mass": ("thigh", "quadriceps", "calf"),
+        "back_mass": ("lat",),
+    }
+    for control, prefixes in groups.items():
+        for obj in bpy.context.scene.objects:
+            if obj.type == "MESH" and obj.name.lower().startswith(prefixes):
+                drive_growth(obj, rig, control)
+
+    # Global control scales the skeleton and all attached body parts together.
+    for axis in range(3):
+        curve = rig.driver_add("scale", axis)
+        d = curve.driver
+        d.type = "SCRIPTED"
+        v = d.variables.new()
+        v.name = "growth"
+        v.type = "SINGLE_PROP"
+        v.targets[0].id = rig
+        v.targets[0].data_path='["overall_growth"]'
+        d.expression = "growth"
+
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    bpy.ops.object.select_all(action="DESELECT")
+    rig.select_set(True)
+    bpy.context.view_layer.objects.active = rig
+    bpy.ops.wm.save_as_mainfile(filepath=str(destination))
+    print("HYPERPHYSIQUE_RIG_RESULT=" + str({
+        "status": "RIGGED_REVIEW_REQUIRED",
+        "rig": rig.name,
+        "bones": len(rig.data.bones),
+        "attached_meshes": len(attached),
+        "skipped_meshes": skipped,
+        "growth_controls": list(rig.keys()),
+        "output": str(destination),
+    }))
+
+if __name__ == "__main__":
+    main()

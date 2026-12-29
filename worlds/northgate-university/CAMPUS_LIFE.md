@@ -2494,3 +2494,9 @@ Participants: Noah Bell, Adrian Varga, Dan Roman. Location: northgate-university
 A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.
 
 Participants: Marek Ionescu, Elliot Ward, Dan Roman. Location: northgate-library. Recorded: 2026-12-28T19:22:16.795368+00:00.
+
+## THE QUAD BETWEEN LECTURES — cycle 00417
+
+A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.
+
+Participants: Dan Roman, Marek Ionescu, Elliot Ward. Location: northgate-university. Recorded: 2026-12-29T02:34:45.215697+00:00.

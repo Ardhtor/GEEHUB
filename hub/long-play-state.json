@@ -4,12 +4,26 @@
   "status": "ACTIVE",
   "rule": "Each scheduled cycle advances the inherited world one step. Nothing is reset; each cycle appends memory and queues concrete renderer work.",
   "cadence": "15 minutes",
-  "cycle": 347,
-  "currentAgent": "tyler",
-  "currentRegion": "bluewater-quay",
-  "scale": 24.66,
-  "lastRun": "2026-12-29T19:27:44.116Z",
+  "cycle": 348,
+  "currentAgent": "andrew",
+  "currentRegion": "lantern-market",
+  "scale": 24.74,
+  "lastRun": "2026-12-29T19:28:05.103Z",
   "history": [
+    {
+      "cycle": 348,
+      "agent": "andrew",
+      "previousRegion": "bluewater-quay",
+      "region": "lantern-market",
+      "relation": "THE WATER OPENS THE VIEW",
+      "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+      "priorScale": 24.66,
+      "scale": 24.74,
+      "recording": "scheduled-recording-00348",
+      "at": "2026-12-29T19:28:05.103Z",
+      "sceneArtifact": "./chronicles/scheduled-recording-00348.md",
+      "sceneStatus": "GENERATED FIELD CHRONICLE"
+    },
     {
       "cycle": 347,
       "agent": "tyler",
@@ -1203,21 +1217,9 @@
       "scale": 18.46,
       "recording": "scheduled-recording-00249",
       "at": "2026-11-28T17:45:43.205Z"
-    },
-    {
-      "cycle": 248,
-      "agent": "andrew",
-      "previousRegion": "embodied-scale",
-      "region": "colossal-escalation",
-      "relation": "THE OLD WORLD FITS NO MORE",
-      "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-      "priorScale": 18.26,
-      "scale": 18.34,
-      "recording": "scheduled-recording-00248",
-      "at": "2026-11-28T09:28:33.148Z"
     }
   ],
-  "previousRegion": "lantern-market",
+  "previousRegion": "bluewater-quay",
   "relation": "THE WATER OPENS THE VIEW",
   "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
   "regionVisits": {
@@ -1241,7 +1243,7 @@
     "founders-dormitory": 15,
     "northgate-university": 24,
     "bluewater-quay": 18,
-    "lantern-market": 18,
+    "lantern-market": 19,
     "northgate-library": 15,
     "athletic-commons": 14
   },
@@ -1271,7 +1273,7 @@
     "founders-dormitory": "2026-12-19T16:52:19.867479+00:00",
     "northgate-university": "2026-12-29T10:04:33.664007+00:00",
     "bluewater-quay": "2026-12-29T19:27:44.116Z",
-    "lantern-market": "2026-12-29T19:27:02.924Z",
+    "lantern-market": "2026-12-29T19:28:05.103Z",
     "northgate-library": "2026-12-27T19:49:26.456598+00:00",
     "athletic-commons": "2026-12-29T02:34:45.027176+00:00"
   }

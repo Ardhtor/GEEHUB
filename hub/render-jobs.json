@@ -2,6 +2,48 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-sound-00348",
+      "type": "SOUND",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00348.json",
+      "route": {
+        "from": "bluewater-quay",
+        "to": "lantern-market",
+        "relation": "THE WATER OPENS THE VIEW"
+      },
+      "target": "sound",
+      "output": "inherited world sound state",
+      "created": "2026-12-29T19:28:05.103Z"
+    },
+    {
+      "id": "scheduled-video-00348",
+      "type": "VIDEO",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00348.json",
+      "route": {
+        "from": "bluewater-quay",
+        "to": "lantern-market",
+        "relation": "THE WATER OPENS THE VIEW"
+      },
+      "target": "video",
+      "output": "inherited world video state",
+      "created": "2026-12-29T19:28:05.103Z"
+    },
+    {
+      "id": "scheduled-space-00348",
+      "type": "SPACE",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00348.json",
+      "route": {
+        "from": "bluewater-quay",
+        "to": "lantern-market",
+        "relation": "THE WATER OPENS THE VIEW"
+      },
+      "target": "spatial-perception",
+      "output": "inherited world space state",
+      "created": "2026-12-29T19:28:05.103Z"
+    },
+    {
       "id": "scheduled-sound-00347",
       "type": "SOUND",
       "status": "QUEUED",
@@ -4158,48 +4200,6 @@
       "target": "spatial-perception",
       "output": "inherited world space state",
       "created": "2026-11-28T17:45:43.205Z"
-    },
-    {
-      "id": "scheduled-sound-00248",
-      "type": "SOUND",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00248.json",
-      "route": {
-        "from": "embodied-scale",
-        "to": "colossal-escalation",
-        "relation": "THE OLD WORLD FITS NO MORE"
-      },
-      "target": "sound",
-      "output": "inherited world sound state",
-      "created": "2026-11-28T09:28:33.148Z"
-    },
-    {
-      "id": "scheduled-video-00248",
-      "type": "VIDEO",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00248.json",
-      "route": {
-        "from": "embodied-scale",
-        "to": "colossal-escalation",
-        "relation": "THE OLD WORLD FITS NO MORE"
-      },
-      "target": "video",
-      "output": "inherited world video state",
-      "created": "2026-11-28T09:28:33.148Z"
-    },
-    {
-      "id": "scheduled-space-00248",
-      "type": "SPACE",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00248.json",
-      "route": {
-        "from": "embodied-scale",
-        "to": "colossal-escalation",
-        "relation": "THE OLD WORLD FITS NO MORE"
-      },
-      "target": "spatial-perception",
-      "output": "inherited world space state",
-      "created": "2026-11-28T09:28:33.148Z"
     }
   ]
 }

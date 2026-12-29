@@ -207,11 +207,11 @@ def add_growth_controls(rig):
         "glute_mass": (1.0, .75, 2.2, "Glute mass"),
     }
     for key, (default, low, high, description) in controls.items():
-        rig.data[key] = default
-        rig.data.id_properties_ui(key).update(
+        rig[key] = default
+        rig.id_properties_ui(key).update(
             default=default, min=low, max=high, description=description)
     rig.data["rig_version"] = "1.5"
-    rig.data["rig_notes"] = "Growth controls live on the armature data block. Move hand_ik and foot_ik pose bones to pose limbs. Version 1.3 adds core, neck, and glute controls. Version 1.4 derived landmarks from mesh bounds; version 1.5 prefers explicit anatomical anchors emitted by the generator."
+    rig.data["rig_notes"] = "Growth controls live on the armature object so Blender drivers can target them. Move hand_ik and foot_ik pose bones to pose limbs. Version 1.3 adds core, neck, and glute controls. Version 1.4 derived landmarks from mesh bounds; version 1.5 prefers explicit anatomical anchors emitted by the generator."
     return controls
 
 def drive_growth(obj, rig, control, axes=(0, 1, 2)):
@@ -225,7 +225,7 @@ def drive_growth(obj, rig, control, axes=(0, 1, 2)):
         var = driver.variables.new()
         var.name = "growth"
         var.type = "SINGLE_PROP"
-        var.targets[0].id = rig.data
+        var.targets[0].id = rig
         var.targets[0].data_path = '["%s"]' % control
         driver.expression = "(%.9g) * growth" % base_scale
 
@@ -238,7 +238,7 @@ def drive_overall_growth(rig):
         variable = driver.variables.new()
         variable.name = "growth"
         variable.type = "SINGLE_PROP"
-        variable.targets[0].id = rig.data
+        variable.targets[0].id = rig
         variable.targets[0].data_path = '["overall_growth"]'
         driver.expression = "growth"
 
@@ -296,7 +296,7 @@ def main():
         "anatomical_anchors": sum(1 for obj in bpy.context.scene.objects if obj.name.startswith("HP_ANCHOR ")),
         "attached_meshes": len(attached),
         "skipped_meshes": skipped,
-        "growth_controls": [key for key in rig.data.keys() if key in ("overall_growth", "shoulder_breadth", "chest_mass", "arm_mass", "leg_mass", "back_mass", "core_mass", "neck_mass", "glute_mass")],
+        "growth_controls": [key for key in rig.keys() if key in ("overall_growth", "shoulder_breadth", "chest_mass", "arm_mass", "leg_mass", "back_mass", "core_mass", "neck_mass", "glute_mass")],
         "output": str(destination),
     }))
 

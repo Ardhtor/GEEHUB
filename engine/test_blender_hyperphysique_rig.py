@@ -64,6 +64,8 @@ def main():
 
     deltoid = make_mesh("Deltoid -1", (0.19, 0.17, 0.205))
     rig_module.attach_to_bone(deltoid, rig, "upper_arm.L")
+    assert deltoid.parent == rig and deltoid.parent_type == "BONE"
+    assert deltoid.parent_bone == "upper_arm.L"
     shoulder_base = tuple(deltoid.scale)
     rig_module.drive_growth(deltoid, rig, "shoulder_breadth", axes=(0,))
     rig.data["shoulder_breadth"] = 1.5

@@ -135,6 +135,19 @@ def drive_growth(obj, rig, control, axes=(0, 1, 2)):
         var.targets[0].data_path = '["%s"]' % control
         driver.expression = "(%.9g) * growth" % base_scale
 
+def drive_overall_growth(rig):
+    # The global control scales the armature and its bone-parented parts once.
+    for axis in range(3):
+        curve = rig.driver_add("scale", axis)
+        driver = curve.driver
+        driver.type = "SCRIPTED"
+        variable = driver.variables.new()
+        variable.name = "growth"
+        variable.type = "SINGLE_PROP"
+        variable.targets[0].id = rig.data
+        variable.targets[0].data_path = '["overall_growth"]'
+        driver.expression = "growth"
+
 def main():
     args = arguments()
     source = Path(args.blend).resolve()
@@ -170,17 +183,7 @@ def main():
             if obj.type == "MESH" and obj.name.lower().startswith(prefixes):
                 drive_growth(obj, rig, control, axes=axes)
 
-    # Global control scales the skeleton and all attached body parts together.
-    for axis in range(3):
-        curve = rig.driver_add("scale", axis)
-        d = curve.driver
-        d.type = "SCRIPTED"
-        v = d.variables.new()
-        v.name = "growth"
-        v.type = "SINGLE_PROP"
-        v.targets[0].id = rig.data
-        v.targets[0].data_path='["overall_growth"]'
-        d.expression = "growth"
+    drive_overall_growth(rig)
 
     destination.parent.mkdir(parents=True, exist_ok=True)
     bpy.ops.object.select_all(action="DESELECT")

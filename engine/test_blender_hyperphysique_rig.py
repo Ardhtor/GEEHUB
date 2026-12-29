@@ -40,6 +40,13 @@ def make_mesh(name, scale):
     return obj
 
 
+def make_landmark(name, location):
+    bpy.ops.mesh.primitive_cube_add(size=.08, location=location)
+    obj = bpy.context.object
+    obj.name = name
+    return obj
+
+
 def main():
     bpy.ops.object.select_all(action="SELECT")
     bpy.ops.object.delete(use_global=False)
@@ -54,6 +61,30 @@ def main():
     assert rig_module.bone_for_object("Neck") == "neck"
     assert rig_module.bone_for_object("Shorts hem 1") == "root"
 
+    # A translated, taller synthetic character proves the layout follows mesh
+    # landmarks instead of retaining the old fixed 2.2-unit coordinates.
+    make_landmark("Torso / test", (0, 0, 1.45))
+    make_landmark("Upper chest", (0, 0, 2.05))
+    make_landmark("Neck", (0, 0, 2.42))
+    make_landmark("Head / test", (0, 0, 2.72))
+    for side, sign in (("L", -1), ("R", 1)):
+        suffix = " -1" if side == "L" else " 1"
+        make_landmark("Glute" + suffix, (sign * .22, 0, .72))
+        make_landmark("Deltoid" + suffix, (sign * .62, 0, 2.02))
+        make_landmark("Upper arm" + suffix, (sign * .78, 0, 1.62))
+        make_landmark("Forearm" + suffix, (sign * .83, 0, 1.08))
+        make_landmark("Hand" + suffix, (sign * .83, 0, .78))
+        make_landmark("Thigh" + suffix, (sign * .22, 0, .48))
+        make_landmark("Calf" + suffix, (sign * .22, 0, .18))
+        make_landmark("Foot" + suffix, (sign * .22, -.12, .06))
+    layout = rig_module.derive_bones(bpy.context.scene)
+    close_vector(layout["root"][0], (0, 0, .72),
+                 "Root must use the generated pelvis landmark")
+    close_vector(layout["root"][1], (0, 0, 1.45),
+                 "Root tail must follow the generated torso")
+    close_vector(layout["upper_arm.L"][0], (-.62, 0, 2.02),
+                 "Shoulder joint must follow generated deltoid")
+    assert layout["head"][1][2] > 2.72
     rig = rig_module.make_armature()
     for side in ("L", "R"):
         assert "hand_ik." + side in rig.data.bones
@@ -110,6 +141,7 @@ def main():
     print("HYPERPHYSIQUE_RIG_TESTS=PASS")
     print("BONES=%d" % len(rig.data.bones))
     print("IK_CONTROLS=4")
+    print("DYNAMIC_LANDMARK_FIT=PASS")
     print("CONTROLS=%s" % sorted(controls))
     print("SHOULDER_BASE=%s" % (shoulder_base,))
     print("ARM_BASE=%s" % (arm_base,))

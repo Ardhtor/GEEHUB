@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Discover human muscle/anatomy literature through Europe PMC. Stdlib only."""
-import argparse, datetime as dt, json, pathlib, re, sys, time, urllib.parse, urllib.request
+import argparse, datetime as dt, json, pathlib, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 API="https://www.ebi.ac.uk/europepmc/webservices/rest/search"
 QUERIES={
@@ -11,9 +11,30 @@ QUERIES={
 "muscle_shape_and_morphometry":'(TITLE_ABS:"muscle morphometry" OR TITLE_ABS:"muscle shape" OR TITLE_ABS:"muscle volume") AND (TITLE_ABS:human OR TITLE_ABS:anatomy)',
 }
 def clean(v): return re.sub(r"\s+"," ",str(v or "")).strip()
-def get_json(url):
-    req=urllib.request.Request(url,headers={"User-Agent":"GEEHUB-Anatomy-Research/1.0"})
-    with urllib.request.urlopen(req,timeout=35) as r: return json.loads(r.read().decode("utf-8"))
+def get_json(url, retries=3, opener=None, sleeper=None):
+    """Fetch JSON with bounded retries for transient provider/network failures."""
+    opener = opener or urllib.request.urlopen
+    sleeper = sleeper or time.sleep
+    req = urllib.request.Request(url, headers={"User-Agent": "GEEHUB-Anatomy-Research/1.0"})
+    retryable = {408, 429, 500, 502, 503, 504}
+    for attempt in range(retries + 1):
+        try:
+            with opener(req, timeout=35) as response:
+                return json.loads(response.read().decode("utf-8"))
+        except urllib.error.HTTPError as error:
+            if error.code not in retryable or attempt >= retries:
+                raise
+            retry_after = error.headers.get("Retry-After", "")
+            try:
+                delay = min(30.0, max(0.0, float(retry_after)))
+            except (TypeError, ValueError):
+                delay = min(8.0, 0.75 * (2 ** attempt))
+            sleeper(delay)
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if attempt >= retries:
+                raise
+            sleeper(min(8.0, 0.75 * (2 ** attempt)))
+    raise RuntimeError("Europe PMC request exhausted retries")
 def search(query,n):
     params=urllib.parse.urlencode({"query":query,"format":"json","pageSize":n,"resultType":"core","sort":"RELEVANCE"})
     return get_json(API+"?"+params).get("resultList",{}).get("result",[])
@@ -46,6 +67,11 @@ def main():
     ordered=sorted(records.values(),key=lambda r:(-len(r["topics"]),-(int(r["cited_by_count"]) if str(r["cited_by_count"] or "").isdigit() else 0),-(int(r["year"]) if r["year"].isdigit() else 0),r["title"].lower()))
     now=dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
     bundle={"schema_version":1,"generated_at_utc":now,"provider":"Europe PMC REST API","provider_url":API,"method":"five topic searches; DOI/PMID deduplication; relevance ordering","limitations":["Discovery is not a systematic review.","Abstracts may be absent or truncated.","Citation counts and indexing can lag publication.","Do not generalize beyond each study's sample and methods.","No measurements are inferred from photographs."],"queries":logs,"record_count":len(ordered),"records":ordered}
+    if not ordered:
+        print(json.dumps({"generated_at_utc": now, "record_count": 0,
+                          "query_errors": sum(q["status"] != "ok" for q in logs),
+                          "queries": logs}, indent=2), file=sys.stderr)
+        sys.exit("No records retrieved; existing evidence files were left unchanged.")
     (out/"ANATOMY_EVIDENCE.json").write_text(json.dumps(bundle,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     lines=["# Independently Retrieved Anatomy Evidence","",f"Generated: {now}","","Provider: [Europe PMC REST API]("+API+")","",f"Records discovered: **{len(ordered)}**","","Discovery dossier, not a systematic review. Ranking is not a quality assessment.","","## Search execution",""]
     for q in logs: lines.append(f"- {q['topic']}: {q['status']} ({q.get('result_count',0)} records)")
@@ -54,5 +80,5 @@ def main():
         lines += [f"### {i}. {r['title'] or 'Untitled'}","",f"- Authors: {r['authors'] or 'Not supplied'}",f"- Journal/year: {r['journal'] or 'Not supplied'} ({r['year'] or 'unknown'})",f"- DOI/PMID: {r['doi'] or 'none'} / {r['pmid'] or 'none'}",f"- Topics: {', '.join(r['topics'])}",f"- Source: {r['source_url']}","",r["abstract"][:3500] if r["abstract"] else "_No abstract supplied._",""]
     (out/"ANATOMY_EVIDENCE.md").write_text("\n".join(lines).rstrip()+"\n",encoding="utf-8")
     print(json.dumps({"generated_at_utc":now,"record_count":len(ordered),"query_errors":sum(q["status"]!="ok" for q in logs)},indent=2))
-    if not ordered: sys.exit("No records retrieved; refusing an empty evidence set.")
+
 if __name__=="__main__": main()

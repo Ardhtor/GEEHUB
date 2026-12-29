@@ -5,7 +5,7 @@ on:
     branches: [main]
     paths:
       - 'engine/blender_hyperphysique_rig.py'
-      - 'engine/test_blender_hyperphysique_rig.py'
+      - 'engine/test_blender_hyperphysique_rig.py'\n      - 'docs/BLENDER_HYPERPHYSIQUE_RIG.md'
       - '.github/workflows/blender-hyperphysique.yml'
   workflow_dispatch:
 

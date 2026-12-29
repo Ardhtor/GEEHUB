@@ -83,56 +83,56 @@ def build_subject(cfg):
     fabric = material("Wardrobe / graphite", (.025, .04, .05), .62)
     accent = material("Wardrobe / seam", (.11, .32, .34), .5, .15)
     # Stable head scale is intentionally independent from physique controls.
-    anchor("head", (0, 0, 2.04))
-    anchor("neck", (0, 0, 1.76))
+    anchor("head", (0, 0, 2.14))
+    anchor("neck", (0, 0, 1.86))
     anchor("chest", (0, 0, 1.49))
     anchor("torso", (0, 0, 1.12))
     anchor("pelvis", (0, 0, .51))
-    ellipsoid("Head / identity anchor", (0, 0, 2.04), (.145, .18, .205), skin)
-    ellipsoid("Hair", (0, .015, 2.19), (.15, .17, .105), shade)
-    ellipsoid("Neck", (0, 0, 1.76), (.105, .11, .22), skin)
+    ellipsoid("Head / identity anchor", (0, 0, 2.14), (.16, .18, .215), skin)
+    ellipsoid("Hair", (0, .015, 2.29), (.165, .175, .095), shade)
+    ellipsoid("Neck", (0, 0, 1.84), (.105, .11, .18), skin)
     torso_w = .31 * scale
-    ellipsoid("Torso / continuous base", (0, 0, 1.12), (torso_w, .19*chest, .60*scale), skin)
+    ellipsoid("Torso / continuous base", (0, 0, 1.12), (torso_w, .18*chest, .48*scale), skin)
     ellipsoid("Upper chest", (0, -.012, 1.49), (.39*shoulder*scale, .245*chest*scale, .29*scale), skin)
     pose = cfg.get("pose", "relaxed")
     for side in (-1, 1):
         x = side * .205 * shoulder * scale
         ellipsoid("Pectoral " + str(side), (x, -.185*chest*scale, 1.49),
-                  (.235*shoulder*scale, .125*chest*scale, .205*scale), skin)
+                  (.20*shoulder*scale, .105*chest*scale, .16*scale), skin)
         ellipsoid("Deltoid " + str(side), (side*.43*shoulder*scale, 0, 1.47),
                   (.19*shoulder*scale, .19*scale, .205*scale), skin)
-        shoulder_pt = (side*.48*shoulder*scale, 0, 1.42)
+        shoulder_pt = (side*.43*shoulder*scale, 0, 1.43)
         suffix = "L" if side < 0 else "R"
         anchor("shoulder " + suffix, shoulder_pt)
         if pose == "front_double_biceps":
-            elbow = (side*.69*shoulder*scale, -.015, 1.77)
-            wrist = (side*.47*shoulder*scale, -.035, 2.02)
+            elbow = (side*.65*shoulder*scale, -.015, 1.75)
+            wrist = (side*.46*shoulder*scale, -.035, 1.98)
         else:
-            elbow = (side*.56*shoulder*scale, -.015, .91)
-            wrist = (side*.59*shoulder*scale, -.035, .47)
+            elbow = (side*.53*shoulder*scale, -.015, .99)
+            wrist = (side*.55*shoulder*scale, -.035, .43)
         anchor("elbow " + suffix, elbow)
         anchor("wrist " + suffix, wrist)
-        limb("Upper arm " + str(side), shoulder_pt, elbow, .145*arms*scale, .105*arms*scale, skin)
+        limb("Upper arm " + str(side), shoulder_pt, elbow, .115*arms*scale, .085*arms*scale, skin)
         muscle_z = 1.61 if pose == "front_double_biceps" else 1.12
         ellipsoid("Biceps " + str(side), (side*.62*shoulder*scale, -.095, muscle_z),
-                  (.135*arms*scale, .13*arms*scale, .245*arms*scale), skin)
+                  (.105*arms*scale, .105*arms*scale, .19*arms*scale), skin)
         ellipsoid("Triceps " + str(side), (side*.64*shoulder*scale, .085, muscle_z),
-                  (.12*arms*scale, .12*arms*scale, .23*arms*scale), shade)
-        limb("Forearm " + str(side), elbow, wrist, .105*arms*scale, .072*arms*scale, skin)
-        hand_loc = (side*.47*shoulder*scale, -.04, 2.10) if pose == "front_double_biceps" else (side*.60*shoulder*scale, -.04, .39)
+                  (.095*arms*scale, .095*arms*scale, .18*arms*scale), shade)
+        limb("Forearm " + str(side), elbow, wrist, .085*arms*scale, .06*arms*scale, skin)
+        hand_loc = (side*.46*shoulder*scale, -.04, 2.06) if pose == "front_double_biceps" else (side*.55*shoulder*scale, -.04, .34)
         anchor("hand " + suffix, hand_loc)
         ellipsoid("Hand " + str(side), hand_loc, (.075, .055, .12), skin)
         ellipsoid("Lat " + str(side), (side*.23*scale, .105, 1.12), (.16*scale, .10, .42*scale), shade)
         ellipsoid("Glute " + str(side), (side*.15*scale, .025, .53), (.17*scale, .17, .22*scale), skin)
-        hip = (side*.16*scale, 0, .51)
-        knee = (side*.18*scale, 0, .24)
-        ankle = (side*.18*scale, -.005, .055)
+        hip = (side*.16*scale, 0, .66)
+        knee = (side*.18*scale, 0, .34)
+        ankle = (side*.18*scale, -.005, .065)
         anchor("hip " + suffix, hip)
         anchor("knee " + suffix, knee)
         anchor("ankle " + suffix, ankle)
         limb("Thigh " + str(side), hip, knee, .18*legs*scale, .125*legs*scale, skin)
         ellipsoid("Quadriceps " + str(side), (side*.18*scale, -.115, .37),
-                  (.15*legs*scale, .12, .22*legs*scale), skin)
+                  (.13*legs*scale, .105, .19*legs*scale), skin)
         limb("Calf " + str(side), knee, ankle, .12*legs*scale, .075*legs*scale, skin)
         foot_loc = (side*.18*scale, -.10, .035)
         anchor("foot " + suffix, foot_loc)
@@ -170,16 +170,16 @@ def setup_scene(cfg, out):
             bpy.ops.mesh.primitive_cube_add(size=1, location=(x, .9, 1.0))
             obj=bpy.context.object; obj.name="Gym architectural block"; obj.scale=(.12,.12,1.0)
             obj.data.materials.append(material("Gym steel",(.10,.13,.16),.35,.7))
-    bpy.ops.object.camera_add(location=(3.25, -7.2, 1.25))
+    bpy.ops.object.camera_add(location=(2.0, -8.2, 1.45))
     camera=bpy.context.object; camera.name="Portrait camera"
     target=Vector((0,0,1.06))
     camera.rotation_euler=(target- camera.location).to_track_quat("-Z","Y").to_euler()
-    camera.data.lens=55
+    camera.data.lens=48
     angle=cfg.get("camera", "three_quarter")
     if angle == "front":
-        camera.location=(0,-8.0,1.25)
+        camera.location=(0,-8.5,1.45)
     elif angle == "side":
-        camera.location=(7.8,-.2,1.25)
+        camera.location=(8.2,-.2,1.45)
     camera.rotation_euler=(target-camera.location).to_track_quat("-Z","Y").to_euler()
     bpy.context.scene.camera=camera
     def area(name, loc, power, size, color):

@@ -1,0 +1,85 @@
+#!/usr/bin/env python3
+"""Blender-runtime regression tests for the HyperPhysique rig.
+
+Run:
+  blender --background --python engine/test_blender_hyperphysique_rig.py
+"""
+from __future__ import annotations
+
+import math
+import sys
+from pathlib import Path
+
+import bpy
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+from engine import blender_hyperphysique_rig as rig_module  # noqa: E402
+
+
+def close_vector(actual, expected, label):
+    for axis, (got, want) in enumerate(zip(actual, expected)):
+        assert math.isclose(got, want, rel_tol=1e-5, abs_tol=1e-6), (
+            f"{label} axis {axis}: expected {want}, got {got}"
+        )
+
+
+def make_mesh(name, scale):
+    bpy.ops.mesh.primitive_cube_add(size=1, location=(0, 0, 0))
+    obj = bpy.context.object
+    obj.name = name
+    obj.scale = scale
+    bpy.context.view_layer.update()
+    return obj
+
+
+def main():
+    bpy.ops.object.select_all(action="SELECT")
+    bpy.ops.object.delete(use_global=False)
+
+    assert rig_module.bone_for_object("Hand -1") == "hand.L"
+    assert rig_module.bone_for_object("Hand 1") == "hand.R"
+    assert rig_module.bone_for_object("Foot -1") == "foot.L"
+    assert rig_module.bone_for_object("Calf 1") == "shin.R"
+    assert rig_module.bone_for_object("Quadriceps -1") == "thigh.L"
+
+    rig = rig_module.make_armature()
+    rig_module.add_growth_controls(rig)
+
+    deltoid = make_mesh("Deltoid -1", (0.19, 0.17, 0.205))
+    rig_module.attach_to_bone(deltoid, rig, "upper_arm.L")
+    shoulder_base = tuple(deltoid.scale)
+    rig_module.drive_growth(deltoid, rig, "shoulder_breadth", axes=(0,))
+    rig["shoulder_breadth"] = 1.5
+
+    biceps = make_mesh("Biceps -1", (0.135, 0.13, 0.245))
+    rig_module.attach_to_bone(biceps, rig, "upper_arm.L")
+    arm_base = tuple(biceps.scale)
+    rig_module.drive_growth(biceps, rig, "arm_mass")
+    rig["arm_mass"] = 1.8
+
+    bpy.context.view_layer.update()
+    depsgraph = bpy.context.evaluated_depsgraph_get()
+    shoulder_actual = tuple(deltoid.evaluated_get(depsgraph).scale)
+    arm_actual = tuple(biceps.evaluated_get(depsgraph).scale)
+
+    close_vector(
+        shoulder_actual,
+        (shoulder_base[0] * 1.5, shoulder_base[1], shoulder_base[2]),
+        "Shoulder breadth must preserve depth and height",
+    )
+    close_vector(
+        arm_actual,
+        tuple(value * 1.8 for value in arm_base),
+        "Arm growth must multiply, not replace, authored dimensions",
+    )
+
+    print("HYPERPHYSIQUE_RIG_TESTS=PASS")
+    print("BONES=%d" % len(rig.data.bones))
+    print("SHOULDER_BASE=%s" % (shoulder_base,))
+    print("ARM_BASE=%s" % (arm_base,))
+
+
+if __name__ == "__main__":
+    main()

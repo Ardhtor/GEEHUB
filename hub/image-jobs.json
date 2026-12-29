@@ -2,6 +2,23 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-image-00351",
+      "status": "QUEUED",
+      "type": "IMAGE",
+      "sourceRecording": "./recordings/scheduled-recording-00351.json",
+      "map": "./spatial-world.json",
+      "target": "visual-synthesis",
+      "title": "LANTERN MARKET → BLUEWATER QUAY / LUKE",
+      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00351. Travel from LANTERN MARKET (A covered timber-and-glass arcade of food stalls, books, flowers, records, small makers, a fountain, and lantern-lit places to meet.) into BLUEWATER QUAY (A calm reservoir promenade with a boathouse, tea room, wooden landings, reeds, long benches, and an open horizon.) through the relation \"THE WATER OPENS THE VIEW\": A quieter path leads from the market to the reservoir, where the city can be seen without being crowded. Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 24.90× to 24.93× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
+      "created": "2026-12-29T23:42:02.876Z",
+      "lineage": {
+        "from": "lantern-market",
+        "to": "bluewater-quay",
+        "relation": "THE WATER OPENS THE VIEW",
+        "cycle": 351
+      }
+    },
+    {
       "id": "scheduled-image-00350",
       "status": "QUEUED",
       "type": "IMAGE",
@@ -3382,23 +3399,6 @@
         "to": "beefythiq",
         "relation": "MASS BECOMES WEATHER",
         "cycle": 152
-      }
-    },
-    {
-      "id": "scheduled-image-00151",
-      "status": "QUEUED",
-      "type": "IMAGE",
-      "sourceRecording": "./recordings/scheduled-recording-00151.json",
-      "map": "./spatial-world.json",
-      "target": "visual-synthesis",
-      "title": "GROWTH CANVAS → THE COMPLEX / LUKE",
-      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00151. Travel from GROWTH CANVAS into THE COMPLEX through the relation \"KISS = CONTINUITY\". Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 12.10× to 12.13× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
-      "created": "2026-11-02T23:42:13.127Z",
-      "lineage": {
-        "from": "growth",
-        "to": "complex",
-        "relation": "KISS = CONTINUITY",
-        "cycle": 151
       }
     }
   ]

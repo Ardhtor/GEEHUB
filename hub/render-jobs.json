@@ -2,6 +2,48 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-sound-00351",
+      "type": "SOUND",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00351.json",
+      "route": {
+        "from": "lantern-market",
+        "to": "bluewater-quay",
+        "relation": "THE WATER OPENS THE VIEW"
+      },
+      "target": "sound",
+      "output": "inherited world sound state",
+      "created": "2026-12-29T23:42:02.876Z"
+    },
+    {
+      "id": "scheduled-video-00351",
+      "type": "VIDEO",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00351.json",
+      "route": {
+        "from": "lantern-market",
+        "to": "bluewater-quay",
+        "relation": "THE WATER OPENS THE VIEW"
+      },
+      "target": "video",
+      "output": "inherited world video state",
+      "created": "2026-12-29T23:42:02.876Z"
+    },
+    {
+      "id": "scheduled-space-00351",
+      "type": "SPACE",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00351.json",
+      "route": {
+        "from": "lantern-market",
+        "to": "bluewater-quay",
+        "relation": "THE WATER OPENS THE VIEW"
+      },
+      "target": "spatial-perception",
+      "output": "inherited world space state",
+      "created": "2026-12-29T23:42:02.876Z"
+    },
+    {
       "id": "scheduled-sound-00350",
       "type": "SOUND",
       "status": "QUEUED",
@@ -4158,48 +4200,6 @@
       "target": "spatial-perception",
       "output": "inherited world space state",
       "created": "2026-11-29T13:06:04.042Z"
-    },
-    {
-      "id": "scheduled-sound-00251",
-      "type": "SOUND",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00251.json",
-      "route": {
-        "from": "colossal-escalation",
-        "to": "muscle-myth",
-        "relation": "THE CITY LEARNS HIS NAME"
-      },
-      "target": "sound",
-      "output": "inherited world sound state",
-      "created": "2026-11-29T03:54:15.748Z"
-    },
-    {
-      "id": "scheduled-video-00251",
-      "type": "VIDEO",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00251.json",
-      "route": {
-        "from": "colossal-escalation",
-        "to": "muscle-myth",
-        "relation": "THE CITY LEARNS HIS NAME"
-      },
-      "target": "video",
-      "output": "inherited world video state",
-      "created": "2026-11-29T03:54:15.748Z"
-    },
-    {
-      "id": "scheduled-space-00251",
-      "type": "SPACE",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00251.json",
-      "route": {
-        "from": "colossal-escalation",
-        "to": "muscle-myth",
-        "relation": "THE CITY LEARNS HIS NAME"
-      },
-      "target": "spatial-perception",
-      "output": "inherited world space state",
-      "created": "2026-11-29T03:54:15.748Z"
     }
   ]
 }

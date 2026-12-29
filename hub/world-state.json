@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00349.json",
+  "activeRecording": "./recordings/scheduled-recording-00350.json",
   "activeEncounter": {
-    "regionId": "bluewater-quay",
-    "regionName": "BLUEWATER QUAY",
+    "regionId": "lantern-market",
+    "regionName": "LANTERN MARKET",
     "subject": {
-      "agent": "joseph",
-      "scale": 24.86,
+      "agent": "chase",
+      "scale": 24.9,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / LANTERN MARKET → BLUEWATER QUAY / JOSEPH",
+    "intent": "LONG PLAY / BLUEWATER QUAY → LANTERN MARKET / CHASE",
     "continuity": [
       "face",
       "identity",
@@ -21,21 +21,21 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 24.74× → 24.86×",
-      "LANTERN MARKET → BLUEWATER QUAY",
+      "scale 24.86× → 24.90×",
+      "BLUEWATER QUAY → LANTERN MARKET",
       "relation: THE WATER OPENS THE VIEW",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
-    "previousRegionId": "lantern-market",
+    "previousRegionId": "bluewater-quay",
     "environment": {
-      "regionId": "bluewater-quay",
-      "description": "A calm reservoir promenade with a boathouse, tea room, wooden landings, reeds, long benches, and an open horizon.",
-      "previousRegionId": "lantern-market",
-      "previousDescription": "A covered timber-and-glass arcade of food stalls, books, flowers, records, small makers, a fountain, and lantern-lit places to meet.",
+      "regionId": "lantern-market",
+      "description": "A covered timber-and-glass arcade of food stalls, books, flowers, records, small makers, a fountain, and lantern-lit places to meet.",
+      "previousRegionId": "bluewater-quay",
+      "previousDescription": "A calm reservoir promenade with a boathouse, tea room, wooden landings, reeds, long benches, and an open horizon.",
       "clearance": 0.0402
     },
-    "narrativeArtifact": "./chronicles/scheduled-recording-00349.md",
+    "narrativeArtifact": "./chronicles/scheduled-recording-00350.md",
     "narrativeStatus": "GENERATED FIELD CHRONICLE"
   },
   "rendererContract": "./renderer-contract.json",
@@ -46,18 +46,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-12-29T19:28:29.493Z",
+  "snapshot": "2026-12-29T19:29:08.650Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 349,
-    "agent": "joseph",
-    "previousRegionId": "lantern-market",
-    "regionId": "bluewater-quay",
+    "cycle": 350,
+    "agent": "chase",
+    "previousRegionId": "bluewater-quay",
+    "regionId": "lantern-market",
     "relation": "THE WATER OPENS THE VIEW",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 24.74,
-    "scale": 24.86,
-    "recording": "scheduled-recording-00349",
-    "at": "2026-12-29T19:28:29.493Z"
+    "previousScale": 24.86,
+    "scale": 24.9,
+    "recording": "scheduled-recording-00350",
+    "at": "2026-12-29T19:29:08.650Z"
   }
 }

@@ -4,12 +4,26 @@
   "status": "ACTIVE",
   "rule": "Each scheduled cycle advances the inherited world one step. Nothing is reset; each cycle appends memory and queues concrete renderer work.",
   "cadence": "15 minutes",
-  "cycle": 349,
-  "currentAgent": "joseph",
-  "currentRegion": "bluewater-quay",
-  "scale": 24.86,
-  "lastRun": "2026-12-29T19:28:29.493Z",
+  "cycle": 350,
+  "currentAgent": "chase",
+  "currentRegion": "lantern-market",
+  "scale": 24.9,
+  "lastRun": "2026-12-29T19:29:08.650Z",
   "history": [
+    {
+      "cycle": 350,
+      "agent": "chase",
+      "previousRegion": "bluewater-quay",
+      "region": "lantern-market",
+      "relation": "THE WATER OPENS THE VIEW",
+      "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+      "priorScale": 24.86,
+      "scale": 24.9,
+      "recording": "scheduled-recording-00350",
+      "at": "2026-12-29T19:29:08.650Z",
+      "sceneArtifact": "./chronicles/scheduled-recording-00350.md",
+      "sceneStatus": "GENERATED FIELD CHRONICLE"
+    },
     {
       "cycle": 349,
       "agent": "joseph",
@@ -1207,21 +1221,9 @@
       "scale": 18.53,
       "recording": "scheduled-recording-00251",
       "at": "2026-11-29T03:54:15.748Z"
-    },
-    {
-      "cycle": 250,
-      "agent": "chase",
-      "previousRegion": "muscle-myth",
-      "region": "colossal-escalation",
-      "relation": "THE CITY LEARNS HIS NAME",
-      "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-      "priorScale": 18.46,
-      "scale": 18.5,
-      "recording": "scheduled-recording-00250",
-      "at": "2026-11-28T23:29:33.816Z"
     }
   ],
-  "previousRegion": "lantern-market",
+  "previousRegion": "bluewater-quay",
   "relation": "THE WATER OPENS THE VIEW",
   "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
   "regionVisits": {
@@ -1245,7 +1247,7 @@
     "founders-dormitory": 15,
     "northgate-university": 24,
     "bluewater-quay": 19,
-    "lantern-market": 19,
+    "lantern-market": 20,
     "northgate-library": 15,
     "athletic-commons": 14
   },
@@ -1274,8 +1276,8 @@
     "cat-gardens": "2026-12-19T20:10:27.513789+00:00",
     "founders-dormitory": "2026-12-19T16:52:19.867479+00:00",
     "northgate-university": "2026-12-29T10:04:33.664007+00:00",
-    "bluewater-quay": "2026-12-29T19:28:29.493Z",
-    "lantern-market": "2026-12-29T19:28:05.103Z",
+    "bluewater-quay": "2026-12-29T19:28:47.472934+00:00",
+    "lantern-market": "2026-12-29T19:29:08.650Z",
     "northgate-library": "2026-12-27T19:49:26.456598+00:00",
     "athletic-commons": "2026-12-29T02:34:45.027176+00:00"
   }

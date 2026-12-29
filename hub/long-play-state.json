@@ -20,7 +20,9 @@
       "priorScale": 24.42,
       "scale": 24.54,
       "recording": "scheduled-recording-00344",
-      "at": "2026-12-29T19:07:23.947Z"
+      "at": "2026-12-29T19:07:23.947Z",
+      "sceneArtifact": "./chronicles/scheduled-recording-00344-scene.md",
+      "sceneStatus": "AUTHORED / REVIEWABLE"
     },
     {
       "cycle": 343,

@@ -10,5 +10,12 @@
   "environment": "studio",
   "camera": "three_quarter",
   "width": 1024,
-  "height": 1536
+  "height": 1536,
+  "development_stage": {
+    "stage_id": "doll-stage-01",
+    "base_stage_id": "doll-stage-01",
+    "parent_stage_id": null,
+    "stage_kind": "canonical_base",
+    "rule": "Every subsequent build must be a cumulative refinement of this doll-stage design. Preserve identity, face, silhouette, proportions, and established features; improve detail, anatomy, materials, rigging, and presentation incrementally. Never replace the base with an unrelated design or skip developmental stages."
+  }
 }

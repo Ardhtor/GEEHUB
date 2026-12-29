@@ -1,5 +1,5 @@
 {
-  "pulse": 587,
+  "pulse": 588,
   "events": [
     {
       "pulse": 1,
@@ -13209,6 +13209,37 @@
       "occurred_at": "2026-12-29T10:04:33.664007+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000588",
+      "pulse": 588,
+      "time": "2026-12-29T18:05:44.679379+00:00",
+      "actor": "LUKE",
+      "world": "BLUEWATER QUAY",
+      "region_id": "bluewater-quay",
+      "previous_region_id": "bluewater-quay",
+      "phase": "ATMOSPHERE",
+      "breath": {
+        "cycle": 147,
+        "pulse": 588,
+        "phase": "INHALE",
+        "world_phase": "ATMOSPHERE",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "take in the current place and its conditions"
+      },
+      "source": "worlds/bluewater-quay/README.md",
+      "desire_state": "attention",
+      "action": "SETH: The reservoir holds a wide silver reflection beneath the cloud. Reeds move at the edge of the promenade, and the tea room windows glow beside the old wooden landing.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "narrative_rule": "approach extends geography",
+      "relation": null,
+      "next_region": null,
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-29T18:05:44.679379+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -13259,7 +13290,7 @@
     "northgate-library": 574,
     "athletic-commons": 585.5
   },
-  "pressure": 1,
+  "pressure": 1.0,
   "memory": 1,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 17,
@@ -13278,16 +13309,16 @@
     "worlds/cat-gardens/README.md": 36,
     "worlds/founders-dormitory/README.md": 30,
     "worlds/northgate-university/README.md": 40,
-    "worlds/bluewater-quay/README.md": 22,
+    "worlds/bluewater-quay/README.md": 23,
     "worlds/lantern-market/README.md": 18,
     "worlds/northgate-library/README.md": 45,
     "worlds/athletic-commons/README.md": 26,
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 0,
+  "phase": 1,
   "active_region": "bluewater-quay",
-  "current_phase": "LONG_PLAY_CROSSING",
+  "current_phase": "ATMOSPHERE",
   "current_desire_state": "attention",
   "current_question": "What does this place do while nobody intervenes?",
   "current_narrative_rule": "approach extends geography",
@@ -14612,7 +14643,7 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 147,
-    "pulse": 587,
+    "pulse": 588,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

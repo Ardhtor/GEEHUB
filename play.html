@@ -31,6 +31,7 @@ main{width:min(1440px,100%);margin:auto;padding:18px;display:grid;grid-template-
 .presets{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.preset{background:#20232d;border:1px solid var(--line);border-radius:9px;padding:9px 6px;text-align:center;font-size:9px;color:#c7c7d0}.preset.active{border-color:var(--acid);color:var(--acid);background:#293020}
 .sliders{display:grid;gap:13px}.slider-row{display:grid;gap:5px}.slider-label{display:flex;justify-content:space-between;align-items:center;font-size:11px}.slider-label span{color:var(--muted)}.slider-label output{font-variant-numeric:tabular-nums;color:var(--acid)}input[type=range]{width:100%;accent-color:var(--acid);cursor:ew-resize}
 .divider{height:1px;background:var(--line)}.actions{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:auto}.action{border:1px solid var(--line);border-radius:10px;background:#242731;padding:12px 10px;font-size:10px;letter-spacing:.1em}.action.primary{background:var(--acid);border-color:var(--acid);color:#1b2111;font-weight:850}.action.wide{grid-column:1/-1}
+.phase-control{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:11px;background:#20232d}.phase-control small{color:var(--muted);font-size:9px;letter-spacing:.12em}.phase-action{border:1px solid #687747;background:#303b24;color:var(--acid);border-radius:8px;padding:8px 11px;font-size:9px;font-weight:800;letter-spacing:.1em}.phase-action:hover{background:#3b492a}
 .progress{display:grid;gap:6px}.progress-top{display:flex;justify-content:space-between;color:var(--muted);font-size:9px;letter-spacing:.12em}.progress-track{height:6px;border-radius:99px;background:#353844;overflow:hidden}.progress-fill{height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--acid));transition:width .25s}
 .toast{min-height:16px;color:var(--muted);font-size:10px}
 @media(max-width:900px){main{grid-template-columns:1fr}.stage{grid-template-rows:auto minmax(460px,1fr) auto}.controls{min-height:0}.sliders{grid-template-columns:1fr 1fr;column-gap:18px}}
@@ -83,6 +84,7 @@ main{width:min(1440px,100%);margin:auto;padding:18px;display:grid;grid-template-
   <label class="slider-row"><span class="slider-label">Leg development <output id="legsOut">100%</output></span><input id="legs" type="range" min="70" max="230" value="100"></label>
   <label class="slider-row"><span class="slider-label">Height <output id="heightOut">100%</output></span><input id="height" type="range" min="90" max="145" value="100"></label>
  </div>
+ <div class="phase-control"><div><small>SEQUENTIAL TRANSFORMATION</small><div id="phaseLabel">PHASE 0 / BASELINE</div></div><button class="phase-action" id="growPhase">ADVANCE GROWTH PHASE</button></div>
  <div class="divider"></div>
  <div class="progress"><div class="progress-top"><span>NEXT FORM TIER</span><span id="tierText">0 / 4</span></div><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div></div>
  <div class="actions"><button class="action" id="reset">RESET FORM</button><button class="action" id="random">SURPRISE ME</button><button class="action primary wide" id="export">SAVE THIS FORM ↗</button></div>
@@ -93,6 +95,7 @@ main{width:min(1440px,100%);margin:auto;padding:18px;display:grid;grid-template-
 <script>
 (()=>{
  const ids=['pecs','shoulders','arms','torso','legs','height'],$=id=>document.getElementById(id),base=Object.fromEntries(ids.map(id=>[id,100]));
+ let growthPhase=0;
  const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),values=()=>Object.fromEntries(ids.map(id=>[id,Number($(id).value)]));
  const set=(v)=>ids.forEach(id=>$(id).value=clamp(v[id]??100,Number($(id).min),Number($(id).max)));
  const pct=v=>Math.round(v)+'%';
@@ -115,7 +118,8 @@ main{width:min(1440px,100%);margin:auto;padding:18px;display:grid;grid-template-
  ids.forEach(id=>$(id).addEventListener('input',()=>{document.querySelectorAll('.preset').forEach(b=>b.classList.remove('active'));draw();}));
  const presets={balanced:{pecs:100,shoulders:100,arms:100,torso:100,legs:100,height:100},chest:{pecs:190,shoulders:165,arms:145,torso:150,legs:120,height:105},tower:{pecs:155,shoulders:190,arms:170,torso:160,legs:180,height:135}};
  document.querySelectorAll('.preset').forEach(b=>b.addEventListener('click',()=>{set(presets[b.dataset.preset]);document.querySelectorAll('.preset').forEach(x=>x.classList.toggle('active',x===b));draw();}));
- $('reset').addEventListener('click',()=>{set(base);draw();document.querySelectorAll('.preset').forEach(b=>b.classList.toggle('active',b.dataset.preset==='balanced'));});
+ $('reset').addEventListener('click',()=>{growthPhase=0;set(base);draw();$('phaseLabel').textContent='PHASE 0 / BASELINE';document.querySelectorAll('.preset').forEach(b=>b.classList.toggle('active',b.dataset.preset==='balanced'));});
+ $('growPhase').addEventListener('click',()=>{const v=values(),factor={pecs:1.25,shoulders:1.22,arms:1.24,torso:1.18,legs:1.24,height:1.015};growthPhase++;set(Object.fromEntries(ids.map(id=>[id,v[id]*factor[id]])));document.querySelectorAll('.preset').forEach(b=>b.classList.remove('active'));draw();const tier=growthPhase===1?'BUILT':growthPhase===2?'HEAVYWEIGHT':growthPhase===3?'COLOSSAL':growthPhase===4?'MYTHIC':'MYTHIC / '+(growthPhase-4);$('phaseLabel').textContent='PHASE '+growthPhase+' / '+tier;$('toast').textContent='Growth phase '+growthPhase+' applied cumulatively across the full physique.';});
  $('random').addEventListener('click',()=>{set({pecs:115+Math.random()*95,shoulders:110+Math.random()*75,arms:105+Math.random()*75,torso:100+Math.random()*65,legs:105+Math.random()*80,height:98+Math.random()*35});document.querySelectorAll('.preset').forEach(b=>b.classList.remove('active'));draw();$('toast').textContent='A new build, generated from the full proportion range.';});
  $('export').addEventListener('click',()=>{
   const svg=$('figure').cloneNode(true);svg.setAttribute('xmlns','http://www.w3.org/2000/svg');svg.setAttribute('width','720');svg.setAttribute('height','1120');

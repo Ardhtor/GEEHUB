@@ -229,11 +229,11 @@ def main():
     config_path=Path(args.config).resolve()
     cfg=json.loads(config_path.read_text(encoding="utf-8"))
     out=Path(cfg.get("output_dir", config_path.parent/"output")).resolve()
+    # Reject invalid lineage before spending time building or rendering a scene.
+    # Legacy jobs without stage metadata remain renderable as unclassified.
+    stage = validate_development_stage(cfg.get("development_stage"))
     out.mkdir(parents=True,exist_ok=True)
     subject,width,height=setup_scene(cfg,out)
-    # Validate lineage before recording it; legacy jobs without stage metadata
-    # remain renderable but are explicitly marked unclassified.
-    stage = validate_development_stage(cfg.get("development_stage"))
     meta={"engine":"Blender","engine_version":bpy.app.version_string,"status":"RENDERED_REVIEW_REQUIRED",
           "render":"render.png","project":"scene.blend","width":width,"height":height,
           "subject":subject,"development_stage":stage,"prompt":str(cfg.get("prompt",""))[:2000],

@@ -592,3 +592,11 @@ Each item changes status only when evidence exists.
 - The source is synthetic, segmentation masks are synthetic, and `pixelSemanticsVerified=false` remains required. The scene plate remains partial with unresolved pixels. This test does not establish anatomical correctness, production footage behavior, Resolve execution, or export readiness.
 - Next: run the package suite in CI, then replace the remaining in-memory camera/plate segment of this batch integration with the file-backed camera-registration and scene-plate builders while retaining the production worker's persisted batch receipt.
 - `readyForExport=false` and `pixelSemanticsVerified=false` remain unchanged.
+
+
+## Scene-plate input immutability regression added — 2026-12-29
+- Extended the successful file-backed scene-plate integration test to snapshot SHA-256 digests for every indexed source PNG and each corresponding body/face mask before camera registration and scene-plate construction.
+- After the scene plate and its receipt are persisted, the test rereads every original input and requires its digest to remain unchanged. This protects the source footage derivatives and segmentation evidence from accidental in-place writes across both file-backed stages.
+- Test implementation commit: [03374b0de27cb2eb2a148a86ef1311bb0efe31db](https://github.com/Ardhtor/GEEHUB/commit/03374b0de27cb2eb2a148a86ef1311bb0efe31db). The change was written to the specified branch and read-back verification is pending. No Node test or CI run is claimed in this pass.
+- This is a fixture-level immutability assertion using synthetic PNGs. It does not establish anatomical mask semantics, successful physique-growth deformation, production-footage behavior, Resolve execution, or export readiness. `pixelSemanticsVerified=false` and `readyForExport=false` remain unchanged.
+- Next: replace the remaining in-memory camera/plate portion of the production batch integration with the file-backed camera-registration and scene-plate builders, while retaining the actual FFmpeg-derived batch receipt and preserving all input digests.

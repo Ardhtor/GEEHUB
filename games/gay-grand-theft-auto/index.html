@@ -63,7 +63,7 @@ const weekday=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Satu
 function minuteLabel(n){let h=Math.floor(n/60)%24,m=n%60;return String(h).padStart(2,'0')+':'+String(m).padStart(2,'0')}
 function routineFor(p){let list=routines[p.name]||[];let chosen=list[0];for(const r of list)if(r.at<=state.simMinute)chosen=r;return chosen}
 function cityTick(){
- state.simMinute=(state.simMinute+15)%1440;
+ state.simMinute=(state.simMinute+5)%1440;
  if(state.simMinute<15){state.day++;log('A new day begins across the city. Residents return to their routines.')}
  for(const p of people){const r=routineFor(p);p.activity=r.activity;p.targetX=r.x;p.targetY=r.y;
   const dx=p.targetX-p.x,dy=p.targetY-p.y,d=Math.hypot(dx,dy);if(d>5){p.x+=dx/d*Math.min(13,d);p.y+=dy/d*Math.min(13,d)}

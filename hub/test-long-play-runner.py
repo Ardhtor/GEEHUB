@@ -34,10 +34,10 @@ def main() -> int:
 
         world = {
             "regions": [
-                {"id": "beefythiq", "name": "BEEFYTHIQ", "x": 25, "y": 45},
-                {"id": "growth", "name": "GROWTH CANVAS", "x": 57, "y": 31},
-                {"id": "complex", "name": "THE COMPLEX", "x": 75, "y": 58},
-                {"id": "discovery", "name": "DISCOVERY", "x": 12, "y": 78},
+                {"id": "beefythiq", "name": "BEEFYTHIQ", "x": 25, "y": 45, "description": "A living accumulation engine."},
+                {"id": "growth", "name": "GROWTH CANVAS", "x": 57, "y": 31, "description": "A transformation studio with a long north window."},
+                {"id": "complex", "name": "THE COMPLEX", "x": 75, "y": 58, "description": "A persistent environment where creations leave traces."},
+                {"id": "discovery", "name": "DISCOVERY", "x": 12, "y": 78, "description": "A quiet observatory of connections."},
             ],
             "pleasureBits": [
                 {
@@ -155,6 +155,14 @@ def main() -> int:
         assert recording["lineage"]["previousRegionId"] == "beefythiq"
         assert recording["lineage"]["regionId"] == "growth"
         assert recording["subject"]["scale"] == 4.26
+        assert recording["environment"]["placeDescription"] == "A transformation studio with a long north window."
+        chronicle_path = root / "hub" / "chronicles" / "scheduled-recording-00028.md"
+        assert chronicle_path.is_file(), "current cycle did not produce a readable chronicle"
+        chronicle = chronicle_path.read_text(encoding="utf-8")
+        assert "A transformation studio with a long north window." in chronicle
+        assert "THE SCALE HAS HISTORY" in chronicle
+        current_reactions = [item for item in reactions["events"] if item["eventId"] == "scheduled-long-play-00028"]
+        assert len(current_reactions) == 5 and all(item["response"] in chronicle for item in current_reactions), "chronicle omitted one or more member perspectives"
         assert current["canonicalRecording"] == "./recordings/LUKE_BASELINE.json", "old canonical recording was discarded"
         assert current["activeRecording"] == "./recordings/scheduled-recording-00028.json"
         assert current["activeEncounter"]["regionId"] == "growth"

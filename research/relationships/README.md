@@ -9,6 +9,7 @@ This is the local navigation page for `research/relationships/`. The lists below
 ### MD (1)
 
 - [`CUMPASSIONATELY_INTERACTION_PREFACE_2026-12-29.md`](./CUMPASSIONATELY_INTERACTION_PREFACE_2026-12-29.md)
+- [`CUMPASSIONATELY_SOURCE_REGISTER_2026-12-29.md`](./CUMPASSIONATELY_SOURCE_REGISTER_2026-12-29.md)
 
 ### JSON (1)
 

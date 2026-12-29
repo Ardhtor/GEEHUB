@@ -92,6 +92,7 @@ def main():
 
     print("HYPERPHYSIQUE_RIG_TESTS=PASS")
     print("BONES=%d" % len(rig.data.bones))
+    print("IK_CONTROLS=4")
     print("CONTROLS=%s" % sorted(controls))
     print("SHOULDER_BASE=%s" % (shoulder_base,))
     print("ARM_BASE=%s" % (arm_base,))

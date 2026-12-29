@@ -178,7 +178,9 @@ const recording={
     lighting:'inherited',
     sound:'inherited',
     pressure:Number(engineState.pressure||0.18),
-    relation:relationTitle
+    relation:relationTitle,
+    placeDescription:region.description||'No authored place description is available.',
+    previousPlaceDescription:previousRegion.description||'No authored description is available for the previous place.'
   },
   anchors:[
     {type:'region',id:previousRegion.id,name:previousRegion.name},
@@ -204,8 +206,28 @@ const recording={
   timestamp:now
 };
 
+const cycleResponses=reactionHistory.events
+  .filter(item=>item.eventId==='scheduled-long-play-'+String(cycle).padStart(5,'0'))
+  .sort((a,b)=>agents.indexOf(a.agent)-agents.indexOf(b.agent));
+const chronicle=[
+  '# '+recording.intent,
+  '',
+  'A Long Play field chronicle for cycle '+cycle+'. This account is generated from the current world graph, authored place descriptions, inherited measurements, and the five recorded member responses.',
+  '',
+  'The crossing began at '+previousRegion.name+'. '+(previousRegion.description||'The prior place has no authored description in the world registry.')+' The route into '+region.name+' follows '+relationTitle+': '+relationText,
+  '',
+  'The destination is described in the world registry as follows: '+(region.description||'No authored place description is available.').trim()+' The recording places '+agent.toUpperCase()+' here at '+scaleLabel+'×, carrying forward the earlier '+prior.toFixed(2)+'× baseline. The new clearance is '+recording.environment.clearance+' relative units; the earlier recording and location remain part of the route rather than being overwritten.',
+  '',
+  'The crossing is not experienced in one uniform way. '+cycleResponses.map(item=>item.response).join(' '),
+  '',
+  'The next action remains open: '+cycleResponses.map(item=>item.agent.toUpperCase()+': '+item.next).join(' '),
+  '',
+  'Record: '+recording.id+' · Relation: '+relationTitle+' · Route: '+routeMode+' · Timestamp: '+now
+].join('\\n')+'\\n';
 fs.mkdirSync('hub/recordings',{recursive:true});
+fs.mkdirSync('hub/chronicles',{recursive:true});
 write('hub/recordings/'+recording.id+'.json',recording);
+fs.writeFileSync('hub/chronicles/'+recording.id+'.md',chronicle,'utf8');
 
 const imageJob={
   id:'scheduled-image-'+String(cycle).padStart(5,'0'),
@@ -215,7 +237,7 @@ const imageJob={
   map:'./spatial-world.json',
   target:'visual-synthesis',
   title:previousRegion.name+' → '+region.name+' / '+agent.toUpperCase(),
-  prompt:'Continue the canonical GEEHUB world from recording '+recording.id+'. Travel from '+previousRegion.name+' into '+region.name+' through the relation "'+relationTitle+'". Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from '+prior.toFixed(2)+'× to '+next.toFixed(2)+'× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.',
+  prompt:'Continue the canonical GEEHUB world from recording '+recording.id+'. Travel from '+previousRegion.name+' ('+(previousRegion.description||'no authored description')+') into '+region.name+' ('+(region.description||'no authored description')+') through the relation "'+relationTitle+'": '+relationText+' Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from '+prior.toFixed(2)+'× to '+next.toFixed(2)+'× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.',
   created:now,
   lineage:{from:previousRegion.id,to:region.id,relation:relationTitle,cycle}
 };
@@ -298,6 +320,13 @@ worldState.activeEncounter.intent=recording.intent;
 worldState.activeEncounter.continuity=Array.isArray(worldState.activeEncounter.continuity)
   ?worldState.activeEncounter.continuity
   :['face','identity','name','setting','previous baselines'];
+worldState.activeEncounter.environment={
+  regionId:region.id,
+  description:region.description||'No authored place description is available.',
+  previousRegionId:previousRegion.id,
+  previousDescription:previousRegion.description||'No authored description is available for the previous place.',
+  clearance:recording.environment.clearance
+};
 worldState.activeEncounter.delta=[
   'scale '+prior.toFixed(2)+'× → '+next.toFixed(2)+'×',
   previousRegion.name+' → '+region.name,

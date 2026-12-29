@@ -34,14 +34,12 @@ if missing:
     raise SystemExit(f"Missing required builders: {missing}")
 
 required_source_tokens = (
-    "CTRL_Hand_IK.L",
-    "CTRL_Hand_IK.R",
-    "CTRL_Elbow_Pole.L",
-    "CTRL_Elbow_Pole.R",
-    "CTRL_Foot_IK.L",
-    "CTRL_Foot_IK.R",
-    "CTRL_Knee_Pole.L",
-    "CTRL_Knee_Pole.R",
+    'f"CTRL_{label}.{side}",
+    '("Hand_IK", f"hand_{side}",
+    '("Elbow_Pole", f"pole_{side}",
+    'f"CTRL_Foot_IK.{side}",
+    'f"CTRL_Knee_Pole.{side}",
+
     "arm_ik",
     "leg_ik",
     "VIDEO6_POSE — reference matched hand targets",

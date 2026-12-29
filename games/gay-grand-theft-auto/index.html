@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GAY GRAND THEFT AUTO — Open City</title>
+<style>
+:root{color-scheme:dark;--ink:#edf0ee;--muted:#9aa7a2;--panel:#101a1b;--line:#304345;--lime:#c7f36b;--pink:#f18bc1;--blue:#8dd9ed}
+*{box-sizing:border-box}body{margin:0;background:#081011;color:var(--ink);font:14px/1.45 Inter,ui-sans-serif,system-ui,sans-serif}button{font:inherit;color:inherit;background:#1a292a;border:1px solid var(--line);padding:9px 12px;border-radius:8px;cursor:pointer}button:hover{border-color:var(--lime)}.shell{display:grid;grid-template-columns:minmax(0,1fr) 310px;min-height:100vh}.main{padding:18px;min-width:0}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:14px}.brand{font-weight:900;letter-spacing:.12em;font-size:13px}.brand span{color:var(--pink)}.sub{color:var(--muted);font-size:12px}.stats{display:flex;gap:8px;flex-wrap:wrap}.pill{border:1px solid var(--line);border-radius:99px;padding:5px 9px;color:var(--muted);font-size:12px}.pill b{color:var(--lime);font-weight:700}.stage{position:relative;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#172326;box-shadow:0 20px 70px #0008}.stage canvas{display:block;width:100%;height:auto;aspect-ratio:16/10;image-rendering:pixelated}.overlay{position:absolute;left:14px;top:12px;display:flex;gap:7px;flex-wrap:wrap;pointer-events:none}.toast{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);background:#071011eF;border:1px solid #60716d;border-radius:9px;padding:9px 14px;max-width:90%;text-align:center;opacity:0;transition:opacity .2s;pointer-events:none}.toast.show{opacity:1}.controls{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-top:12px;color:var(--muted);font-size:12px}.side{background:#0d1718;border-left:1px solid var(--line);padding:18px;display:flex;flex-direction:column;gap:14px}.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px}.card h2{font-size:11px;text-transform:uppercase;letter-spacing:.13em;color:var(--muted);margin:0 0 10px}.mission{font-size:14px;font-weight:700}.mission small{display:block;color:var(--muted);font-weight:400;margin-top:5px}.bar{height:6px;background:#263637;border-radius:9px;overflow:hidden;margin-top:9px}.bar i{display:block;height:100%;background:var(--lime);width:20%}.feed{display:flex;flex-direction:column;gap:9px}.event{border-left:2px solid #58716d;padding-left:9px;color:#c6d1cc;font-size:12px}.event time{display:block;color:#81908b;font-size:10px}.people{display:grid;gap:8px}.person{display:flex;justify-content:space-between;gap:8px;font-size:12px}.person span{color:var(--muted)}.actions{display:flex;gap:7px;flex-wrap:wrap}.footer{margin-top:auto;color:#75827e;font-size:10px}.mapkey{display:flex;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:11px}.dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:4px}.mobile{display:none}
+@media(max-width:850px){.shell{grid-template-columns:1fr}.side{border-left:0;border-top:1px solid var(--line)}.main{padding:12px}.top{align-items:flex-start;flex-direction:column}.controls{align-items:flex-start;flex-direction:column}.mobile{display:block}}
+</style>
+</head>
+<body>
+<div class="shell"><main class="main">
+<header class="top"><div><div class="brand">GAY <span>GRAND THEFT AUTO</span></div><div class="sub">OPEN CITY // a social sandbox by GEEHUB</div></div><div class="stats"><div class="pill">CASH <b id="cash">$240</b></div><div class="pill">REP <b id="rep">01</b></div><div class="pill">DAY <b id="day">01</b></div><div class="pill" id="weather">CLEAR · 78°F</div></div></header>
+<section class="stage"><canvas id="game" width="960" height="600" aria-label="Top-down playable city"></canvas><div class="overlay"><span class="pill" id="district">DOWNTOWN</span><span class="pill" id="mode">ON FOOT</span></div><div class="toast" id="toast"></div></section>
+<div class="controls"><span>MOVE WASD / ARROWS · INTERACT E · ENTER / EXIT CAR F · RUN SHIFT</span><span>Explore, meet people, build your circle. No fixed route.</span></div>
+<div class="mapkey"><span><i class="dot" style="background:#c7f36b"></i>you</span><span><i class="dot" style="background:#f18bc1"></i>people</span><span><i class="dot" style="background:#8dd9ed"></i>places</span><span><i class="dot" style="background:#e4b66e"></i>events</span></div>
+</main><aside class="side">
+<section class="card"><h2>Current objective</h2><div class="mission" id="mission">Find your way to The Yard.</div><small id="missionText" style="color:var(--muted)">The city is open. Start by checking in at the gym.</small><div class="bar"><i id="progress"></i></div></section>
+<section class="card"><h2>City directory</h2><div class="people" id="directory"></div></section>
+<section class="card"><h2>People around town</h2><div class="people" id="people"></div></section>
+<section class="card"><h2>Recent activity</h2><div class="feed" id="feed"></div></section>
+<section class="card"><h2>Save your session</h2><div class="actions"><button id="save">Save game</button><button id="export">Export activity</button><button id="reset">New game</button></div><small style="display:block;color:var(--muted);margin-top:8px">Progress stays in this browser. Export creates a portable activity log.</small></section>
+<div class="footer">FICTIONAL CITY / FICTIONAL CAST<br>Public account handles are research references only, not in-game character identities.</div>
+</aside></div>
+<script>
+(()=>{
+const c=document.getElementById('game'),ctx=c.getContext('2d'),W=960,H=600;
+const map={w:1800,h:1200};
+const places=[
+{id:'yard',name:'THE YARD',x:300,y:260,w:210,h:150,type:'gym',desc:'A neighborhood strength club. The front desk knows everybody.'},
+{id:'velvet',name:'VELVET ROOM',x:1120,y:250,w:230,h:150,type:'club',desc:'A late-night dance floor and a place to meet.'},
+{id:'commons',name:'THE COMMONS',x:760,y:720,w:230,h:160,type:'plaza',desc:'Food trucks, benches, street chess, and the city noticeboard.'},
+{id:'lofts',name:'NORTHLINE LOFTS',x:1370,y:780,w:210,h:150,type:'home',desc:'Your temporary place to land.'},
+{id:'garage',name:'MOTOR SOCIAL',x:300,y:850,w:210,h:140,type:'garage',desc:'A garage, car meet, and unofficial neighborhood help desk.'}
+];
+const people=[
+{name:'Ty',x:520,y:330,color:'#f18bc1',role:'trainer',line:'You new around here? The Yard is a good place to start.'},
+{name:'Andrew',x:870,y:680,color:'#8dd9ed',role:'organizer',line:'There is a street meet later. People are bringing food.'},
+{name:'Milo',x:1190,y:450,color:'#e4b66e',role:'DJ',line:'Come by tonight. No guest list, just good music.'},
+{name:'Drew',x:420,y:930,color:'#b9a1ed',role:'mechanic',line:'That car outside? It needs a little attention.'},
+{name:'Rafael',x:1480,y:850,color:'#a5d5a1',role:'neighbor',line:'The city gets smaller once you start saying hello.'}
+];
+const state={x:180,y:450,car:false,cash:240,rep:1,day:1,visited:[],met:[],log:[],mission:0,keys:{}};
+let cam={x:0,y:0},last=0,toastTimer;
+const missions=[['Find your way to The Yard.','Check in at the neighborhood gym.'],['Meet someone at The Commons.','The street noticeboard has the latest plans.'],['Stop by the Velvet Room.','A night out can change the shape of a city.'],['Make Northline feel like home.','Your next chapter needs a place to begin.']];
+function log(s){state.log.unshift({t:new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'}),s});state.log=state.log.slice(0,8);renderFeed()}
+function say(s){let el=document.getElementById('toast');el.textContent=s;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2600)}
+function renderFeed(){document.getElementById('feed').innerHTML=state.log.map(e=>'<div class="event"><time>'+e.t+'</time>'+e.s+'</div>').join('')||'<span class="sub">Your story starts here.</span>'}
+function updateUI(){document.getElementById('cash').textContent='$'+state.cash;document.getElementById('rep').textContent=String(state.rep).padStart(2,'0');document.getElementById('day').textContent=String(state.day).padStart(2,'0');document.getElementById('mode').textContent=state.car?'DRIVING':'ON FOOT';document.getElementById('mission').textContent=missions[Math.min(state.mission,3)][0];document.getElementById('missionText').textContent=missions[Math.min(state.mission,3)][1];document.getElementById('progress').style.width=(state.mission/4*100)+'%';document.getElementById('people').innerHTML=people.map(p=>'<div class="person"><b>'+p.name+'</b><span>'+p.role+(state.met.includes(p.name)?' · met':'')+'</span></div>').join('');document.getElementById('directory').innerHTML=places.map(p=>'<div class="person"><b>'+p.name+'</b><span>'+(state.visited.includes(p.id)?'visited':p.type)+'</span></div>').join('');renderFeed()}
+function rect(x,y,w,h,col){ctx.fillStyle=col;ctx.fillRect(x-cam.x,y-cam.y,w,h)}
+function draw(){
+ctx.clearRect(0,0,W,H);cam.x=Math.max(0,Math.min(map.w-W,state.x-W/2));cam.y=Math.max(0,Math.min(map.h-H,state.y-H/2));
+rect(0,0,map.w,map.h,'#263735');
+for(let x=0;x<map.w;x+=240){rect(x,0,72,map.h,'#344342');for(let y=0;y<map.h;y+=240)rect(x+32,y+32,8,8,'#87958a')}
+for(let y=0;y<map.h;y+=240){rect(0,y,map.w,72,'#344342');}
+for(let x=0;x<map.w;x+=240)for(let y=0;y<map.h;y+=240){rect(x+82,y+82,130,120,'#2c403b');rect(x+94,y+94,106,96,'#314a42')}
+places.forEach(p=>{rect(p.x,p.y,p.w,p.h,p.type==='gym'?'#52644b':p.type==='club'?'#63465d':p.type==='plaza'?'#4d6259':p.type==='home'?'#475d69':'#665b46');rect(p.x+8,p.y+8,p.w-16,p.h-16,'#182b2a');ctx.fillStyle='#e5ece5';ctx.font='bold 15px system-ui';ctx.fillText(p.name,p.x-cam.x+14,p.y-cam.y+28);ctx.fillStyle='#8dd9ed';ctx.beginPath();ctx.arc(p.x-cam.x+p.w/2,p.y-cam.y+p.h/2,5,0,Math.PI*2);ctx.fill()});
+people.forEach(p=>{ctx.fillStyle=p.color;ctx.beginPath();ctx.arc(p.x-cam.x,p.y-cam.y,11,0,Math.PI*2);ctx.fill();ctx.fillStyle='#f2f0e8';ctx.font='12px system-ui';ctx.fillText(p.name,p.x-cam.x+14,p.y-cam.y+4)});
+ctx.fillStyle=state.car?'#c7f36b':'#f1eadc';ctx.beginPath();ctx.arc(state.x-cam.x,state.y-cam.y,state.car?15:10,0,Math.PI*2);ctx.fill();ctx.strokeStyle='#081011';ctx.lineWidth=3;ctx.stroke();
+ctx.fillStyle='#dce5df';ctx.font='12px system-ui';ctx.fillText('N',W-28,22);ctx.fillRect(W-28,30,2,22);
+}
+function near(a,b,dist=65){return Math.hypot(a.x-b.x,a.y-b.y)<dist}
+function interact(){let p=people.find(q=>near(state,q));if(p){if(!state.met.includes(p.name)){state.met.push(p.name);state.rep++;state.cash+=35;log('Met '+p.name+' — '+p.role+'. +$35, +1 REP.');say(p.name+': “'+p.line+'”')}else say(p.name+': “'+p.line+'”');updateUI();return}
+let place=places.find(q=>state.x>q.x-35&&state.x<q.x+q.w+35&&state.y>q.y-35&&state.y<q.y+q.h+35);if(place){if(!state.visited.includes(place.id)){state.visited.push(place.id);state.rep++;state.cash+=50;log('Checked in at '+place.name+'. +$50, +1 REP.');say(place.name+' — '+place.desc);if(place.id==='yard'&&state.mission===0)state.mission=1;if(place.id==='commons'&&state.mission===1)state.mission=2;if(place.id==='velvet'&&state.mission===2)state.mission=3;if(place.id==='lofts'&&state.mission===3){state.day++;state.mission=0;log('A new day begins. The city keeps moving.')}updateUI()}else say(place.name+' — '+place.desc);return}
+say('Nothing close enough to interact with. Walk up to a person or place.')}
+function move(dx,dy){let speed=state.car?4.3:2.8;if(keys.Shift&&!state.car)speed=4.3;state.x=Math.max(24,Math.min(map.w-24,state.x+dx*speed));state.y=Math.max(24,Math.min(map.h-24,state.y+dy*speed))}
+const keys={};window.addEventListener('keydown',e=>{let k=e.key.toLowerCase();if(['arrowup','arrowdown','arrowleft','arrowright',' '].includes(k))e.preventDefault();keys[e.key==='Shift'?'Shift':k]=true;if(k==='e')interact();if(k==='f'){state.car=!state.car;say(state.car?'You got into the car.':'Back on foot.');updateUI()}});
+window.addEventListener('keyup',e=>{keys[e.key==='Shift'?'Shift':e.key.toLowerCase()]=false});
+function frame(t){let dx=(keys.d||keys.arrowright?1:0)-(keys.a||keys.arrowleft?1:0),dy=(keys.s||keys.arrowdown?1:0)-(keys.w||keys.arrowup?1:0);if(dx||dy){let n=Math.hypot(dx,dy);move(dx/n,dy/n)}draw();requestAnimationFrame(frame)}
+document.getElementById('save').onclick=()=>{localStorage.setItem('ggta-save',JSON.stringify(state));say('Session saved in this browser.');};
+document.getElementById('export').onclick=()=>{let blob=new Blob([JSON.stringify({game:'GAY GRAND THEFT AUTO',version:1,exported_at:new Date().toISOString(),state},null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='ggta-activity.json';a.click();URL.revokeObjectURL(a.href);say('Activity log exported.')};
+document.getElementById('reset').onclick=()=>{if(confirm('Start a new game? This replaces the current local session.')){localStorage.removeItem('ggta-save');location.reload()}};
+try{let s=JSON.parse(localStorage.getItem('ggta-save'));if(s&&s.x){Object.assign(state,s);log('Previous session restored.')}}catch(e){}
+log('You arrived in the city.');updateUI();requestAnimationFrame(frame);
+})();
+</script></body></html>

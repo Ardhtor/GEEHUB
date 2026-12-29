@@ -77,5 +77,8 @@
     "scaleBaselineFrom": 24.34,
     "scaleBaselineTo": 24.42
   },
-  "timestamp": "2026-12-29T19:06:58.091Z"
+  "timestamp": "2026-12-29T19:06:58.091Z",
+  "narrativeArtifact": "./chronicles/scheduled-recording-00343-scene.md",
+  "narrativeStatus": "AUTHORED / REVIEWABLE",
+  "narrativeNote": "An authored scene grounds this crossing in ordinary life at the Bluewater Quay; it remains distinct from queued media work."
 }

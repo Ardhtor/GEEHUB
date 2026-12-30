@@ -802,3 +802,20 @@ The league invites a broader, voluntary practice study after the Martin review. 
 ## Book IV — Chapter LIV, “The Receipt That Came Back” — 30 December 2026
 
 The two-week staffed document-handoff trial is reviewed with an evening member, the receiving worker, Andrew, and maintenance staff. The service met the immediate delivery need without extending shifts or granting after-hours room access, but the register did not clearly distinguish receipt, secure storage, and next-day transfer. A duplicate receipt stub and a three-step custody record are adopted for a further limited test. Delivery is explicitly not acceptance or action. The corridor light passes its extended observation after repair; the door closer and alarm sequence still fail, so no key or broader access is approved. The old stair reference remains a historical lead pending the contractor report and physical inspection.
+
+
+## Book V — Chapter LXXX, “The Box in the Records Room” — 30 December 2026
+
+Robert obtains supervised access to an estate archive box. The missing station photograph is not among the first materials inspected; the box contains a room schedule, maintenance notes, and a partial contact sheet with two views of the western office but no image of the figure Kirk remembers. The estate permits a further supervised document inspection subject to a written list. A separate request for another station observation remains pending and is not covered by archive access. The men do not return with equipment before approval. Gilford continues as a companion through ordinary invitation and shared time, without directing the group or resolving the station anomaly.
+
+## Book II — Chapter LI, “The Water That Took Its Time” — 30 December 2026
+
+A post-rain reading shows that the upper channel drains slowly without overtopping. The recovered foundation drawing agrees with the visible curb dimensions but records an eastern retaining course absent from the first inspection, with an undated note about later alteration. The stonewright revises the survey boundary and requests a closer inspection before pricing any frame. The hatch remains closed; no excavation, lifting, or load test is authorised.
+
+## Book III — Section LXXVI, “The Session Without a Verdict” — 30 December 2026
+
+A second voluntary practice session produces further examples of the original threshold flagging ordinary sequences. The contextual view improves description but does not establish a reliable boundary between ordinary play and automation. The sample remains small and varied; the group agrees to one further invitation round without changing consent or analysis terms. If the sample remains insufficient, the study closes as inconclusive. No result is used for enforcement.
+
+## Book IV — Chapter LV, “The Second Copy” — 30 December 2026
+
+The revised receipt is tested with a sealed envelope. The duplicate provides custody evidence without exposing document contents, but a wording error remains on the master form and must be corrected before further use. The door closer is adjusted and remains under observation; the alarm contact still fails and requires replacement and retesting. No broader access is approved. The old stair reference still awaits the contractor report and physical inspection.

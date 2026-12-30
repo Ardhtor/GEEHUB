@@ -460,6 +460,65 @@
 
 &emsp;&emsp;Andrew watched Joseph return the notebook to the table. He had expected curiosity to make him reach for it again; instead Joseph respected the boundary without demanding credit. Andrew was not ready to call that trust. Trust was built through repetition, especially when nobody was watching. He made a private note: *Joseph can be told something without having to become its interpreter.* He kept it to himself and waited to see whether it remained true after their next disagreement.
 
+
+&emsp;&emsp;The following morning, Joseph found Andrew standing in front of the board with the pencil held against the word *Completed*. The table had been moved, the passage was clear, and the tool-box carrier had told the late crew where to leave their equipment. Joseph had already decided that the item could be closed.
+
+&emsp;&emsp;“I was going to cross that off,” he said.
+
+&emsp;&emsp;Andrew did not move the pencil. “Which part?”
+
+&emsp;&emsp;“The table move. It's done.”
+
+&emsp;&emsp;“The table is moved.”
+
+&emsp;&emsp;Joseph looked at the line. “Isn't that what it says?”
+
+&emsp;&emsp;“Not quite. We moved it on a trial basis. The delivery route hasn't been checked with a full load.”
+
+&emsp;&emsp;Joseph felt the small irritation of being corrected over a distinction that seemed, at first, too fine to matter. The table was no longer blocking the passage. Nobody had complained. The room was easier to use. He could feel the argument assembling itself: a record should not become so cautious that it refused to acknowledge anything finished.
+
+&emsp;&emsp;“If we leave everything open until every possible condition has been tested,” he said, “the board will become a list of permanent anxieties.”
+
+&emsp;&emsp;Andrew nodded. “That's fair. But this one has a condition we already know about.”
+
+&emsp;&emsp;He turned the sheet so Joseph could see the note beneath the entry. The late delivery was expected to use the passage, and the crew had not yet tried the turn with the larger trolley. The table's new position might work perfectly. It might also leave the operator with too little room to correct the trolley once its rear wheels reached the corner.
+
+&emsp;&emsp;“So what would you write?” Joseph asked.
+
+&emsp;&emsp;“Moved. Trial arrangement. Check with loaded trolley before closing.”
+
+&emsp;&emsp;“That's longer.”
+
+&emsp;&emsp;“It's also what happened.”
+
+&emsp;&emsp;Joseph looked at him. Andrew was not defending a system or trying to win the argument. He was protecting the difference between an action completed and a result established. Joseph had seen the distinction yesterday and had already begun to smooth it away because a neat board pleased him.
+
+&emsp;&emsp;“All right,” he said. “I'll change it.”
+
+&emsp;&emsp;Andrew handed him the pencil. “You don't have to agree just because I'm leaving.”
+
+&emsp;&emsp;“I don't.” Joseph wrote the revised entry, then stepped back. “I agree because the next crew would otherwise inherit a conclusion we haven't earned.”
+
+&emsp;&emsp;Andrew read the wording. “That's better.”
+
+&emsp;&emsp;“You could say it more warmly.”
+
+&emsp;&emsp;“I could. But then you'd start expecting it.”
+
+&emsp;&emsp;Joseph laughed, and the irritation left him. They stood together while a man came through the doorway carrying a narrow parcel. He glanced at the board, checked the passage, and asked whether the table would stay where it was. Andrew told him it would remain there for the trial, and that the trolley check would decide whether the arrangement became permanent. The man accepted the answer and carried the parcel through without needing either of them to move anything.
+
+&emsp;&emsp;Joseph watched him go. The board had not removed uncertainty; it had made the uncertainty useful to the next person. He had wanted the satisfaction of closing a task. Andrew had insisted on leaving the right question open.
+
+&emsp;&emsp;“I'll miss having you here to argue about the wording,” Joseph said.
+
+&emsp;&emsp;“You can argue with the next person.”
+
+&emsp;&emsp;“They may not be as patient.”
+
+&emsp;&emsp;“Then you'll have to make your point more clearly.”
+
+&emsp;&emsp;Andrew picked up his folded sheet. He did not say that he would stay, and Joseph did not ask him to. The board held its revised note in the centre of the frame, where the next person could read it. For once, Joseph was content to leave a sentence unfinished in the practical sense: not neglected, not forgotten, simply waiting for the evidence that would let somebody complete it.
+
 ## Chapter III — The Space He Left
 
 &emsp;&emsp;Andrew woke before the others and nearly changed his mind.

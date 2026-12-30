@@ -1,5 +1,5 @@
 {
-  "pulse": 595,
+  "pulse": 596,
   "events": [
     {
       "pulse": 1,
@@ -13457,6 +13457,37 @@
       "occurred_at": "2026-12-30T17:17:16.781927+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000596",
+      "pulse": 596,
+      "time": "2026-12-30T17:21:59.393103+00:00",
+      "actor": "JOSEPH",
+      "world": "THE COMMON TABLE",
+      "region_id": "common-table",
+      "previous_region_id": "northgate-library",
+      "phase": "CROSSING",
+      "breath": {
+        "cycle": 149,
+        "pulse": 596,
+        "phase": "SETTLE",
+        "world_phase": "CROSSING",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "cross the route and carry the prior state forward"
+      },
+      "source": "worlds/common-table/README.md",
+      "desire_state": "continuity",
+      "action": "NICK: The world crosses the route from NORTHGATE LIBRARY into THE COMMON TABLE. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: A generous oak dining hall with seasonal food, fresh bread, a courtyard, and room for newcomers to settle in at their own pace. Relation carried forward: CAMPUS AFTER HOURS.",
+      "narrative_rule": "meaningful change becomes an outward-facing signal",
+      "relation": "CAMPUS AFTER HOURS",
+      "next_region": null,
+      "pressure": 0.88,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-30T17:21:59.393103+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -13473,7 +13504,7 @@
     "discovery": 18,
     "veyrthalis": 18,
     "bodylounger": 17,
-    "common-table": 21,
+    "common-table": 22,
     "cedar-house": 17,
     "cat-gardens": 20,
     "founders-dormitory": 15,
@@ -13497,7 +13528,7 @@
     "discovery": 539.5,
     "veyrthalis": 543,
     "bodylounger": 529.5,
-    "common-table": 591.5,
+    "common-table": 596,
     "cedar-house": 558,
     "cat-gardens": 503.5,
     "founders-dormitory": 502.5,
@@ -13507,7 +13538,7 @@
     "northgate-library": 592.5,
     "athletic-commons": 585.5
   },
-  "pressure": 1.0,
+  "pressure": 0.88,
   "memory": 1.0,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 17,
@@ -13521,7 +13552,7 @@
     "README.md": 17,
     "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md": 19,
     "index.html": 19,
-    "worlds/common-table/README.md": 50,
+    "worlds/common-table/README.md": 51,
     "worlds/cedar-house/README.md": 35,
     "worlds/cat-gardens/README.md": 36,
     "worlds/founders-dormitory/README.md": 30,
@@ -13532,19 +13563,14 @@
     "worlds/athletic-commons/README.md": 26,
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
-  "next_region": "common-table",
-  "phase": 3,
-  "active_region": "northgate-library",
-  "current_phase": "ROUTE_OPEN",
-  "current_desire_state": "tension",
-  "current_question": "Which existing relation now becomes traversable?",
-  "current_narrative_rule": "arrival activates aftermath",
-  "next_relation": {
-    "title": "CAMPUS AFTER HOURS",
-    "text": "Students drift from the library to the Common Table for supper, carrying conversations from the reading rooms into the evening.",
-    "from": "northgate-library",
-    "to": "common-table"
-  },
+  "next_region": null,
+  "phase": 0,
+  "active_region": "common-table",
+  "current_phase": "CROSSING",
+  "current_desire_state": "continuity",
+  "current_question": "What can change without erasing where it came from?",
+  "current_narrative_rule": "meaningful change becomes an outward-facing signal",
+  "next_relation": null,
   "long_play": {
     "cycle": 354,
     "agent": "joseph",
@@ -14865,11 +14891,11 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 149,
-    "pulse": 595,
-    "phase": "EXHALE",
-    "world_phase": "ROUTE_OPEN",
+    "pulse": 596,
+    "phase": "SETTLE",
+    "world_phase": "CROSSING",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "open a route supported by an existing relation"
+    "meaning": "cross the route and carry the prior state forward"
   }
 }

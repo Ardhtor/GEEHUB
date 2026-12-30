@@ -78,7 +78,7 @@
     "related": [
       "vision-workspace",
       "tractus-continuity",
-      "the-complex"
+      "complex"
     ],
     "character_record": "characters/records/ARTHUR.md",
     "description": "Arthur is the first hero of the Fingerlands and the GEEHUB metascript: a detailed character record preserving his embodied identity, world, transformation continuity, and the felt method for repository development."
@@ -220,16 +220,15 @@
     "repo": null,
     "description": "Mutation-engine game concept built around repeated push, mutate, and rest cycles.",
     "related": [
-      "beefythiq",
-      "bruteforce"
+      "beefythiq"
     ],
     "group": "game",
     "summary": "Mutation-engine game concept built around repeated push, mutate, and rest cycles.",
     "path": null,
     "tags": [
       "game",
-      "game",
-      "prototype"
+      "prototype",
+      "mutation"
     ]
   },
   {
@@ -258,22 +257,6 @@
       "archive",
       "research",
       "provenance"
-    ]
-  },
-  {
-    "id": "bruteforce",
-    "name": "BIG BRUTEFORCE",
-    "group": "game",
-    "status": "incubating",
-    "summary": "Compact mutation-engine prototype with push, mutate, rest, and runaway progression.",
-    "path": null,
-    "tags": [
-      "game",
-      "mutation",
-      "prototype"
-    ],
-    "related": [
-      "big-bruteforce"
     ]
   },
   {
@@ -391,12 +374,18 @@
     "tags": [
       "world",
       "continuity",
-      "canon"
+      "canon",
+      "concept"
     ],
     "related": [
       "atlas",
-      "the-complex"
-    ]
+      "beefythiq",
+      "muscle-myth",
+      "facility",
+      "vision-workspace",
+      "arthur-and-fingerlands"
+    ],
+    "description": "Persistent creative environment where encounters become creations and creations transform."
   },
   {
     "id": "confluence-body-without-guesswork-2026-11-20",
@@ -1288,7 +1277,7 @@
       "arboreal-audio",
       "male-stud",
       "sacred-corridor",
-      "the-complex",
+      "complex",
       "beefythiq",
       "mass1v1ng",
       "muscle-myth"
@@ -1507,7 +1496,7 @@
     "related": [
       "beefythiq",
       "growth-canvas",
-      "the-complex"
+      "complex"
     ],
     "group": "system",
     "summary": "An explicitly imaginative transformation framework organized around accumulation, thresholds, scale, altered baselines, presence, and mutation.",
@@ -1850,31 +1839,6 @@
     ]
   },
   {
-    "id": "the-complex",
-    "name": "The Complex",
-    "status": "incubating",
-    "kind": "world",
-    "repo": null,
-    "description": "Persistent creative environment where encounters become creations and creations transform.",
-    "related": [
-      "beefythiq",
-      "muscle-myth",
-      "facility",
-      "vision-workspace",
-      "arthur-and-fingerlands",
-      "atlas",
-      "complex"
-    ],
-    "group": "world",
-    "summary": "Persistent creative environment where encounters become creations and creations transform.",
-    "path": null,
-    "tags": [
-      "world",
-      "world",
-      "concept"
-    ]
-  },
-  {
     "id": "tractus-continuity",
     "name": "Tractus Continuity Contract",
     "group": "engine",
@@ -2180,7 +2144,7 @@
     "repo": null,
     "description": "Academic and long-form work spanning dialogue, impressionability, media, religion, philosophy, and creative research.",
     "related": [
-      "the-complex",
+      "complex",
       "vision-workspace"
     ],
     "group": "research",

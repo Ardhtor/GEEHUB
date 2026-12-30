@@ -13,7 +13,7 @@ These are the latest source endpoints verified on 30 December 2026. They are not
 | I — *The Road of Seven Wells* | [Rewritten Opening](./REWRITTEN_OPENING.md) | Chapter LXXII; principal candidate, still under source reconciliation |
 | II — *The Golden Lion and the Seven Great Houses* | [Golden Lion manuscript](../lore/MUSCLE_MYTH_GENTLE_KING_LION.md) | Chapter L — “The Stonewright's Visit” |
 | III — *The Many Open Ends* | [Manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) | Section LXXV — “The Players Who Were Asked” |
-| IV — *Knowing What to Do in the Situation* | [Manuscript](./BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md) | Chapter LIII — “The Room They Shared” |
+| IV — *Knowing What to Do in the Situation* | [Manuscript](./BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md) | Chapter LIV — “The Receipt That Came Back” |
 | V — *The Things We Make of It* | [Manuscript](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) | Chapter LXXIX — “The Errand That Took Its Time” |
 
 ## Novel manifest

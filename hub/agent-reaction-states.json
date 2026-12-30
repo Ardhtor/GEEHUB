@@ -229,6 +229,54 @@
         "praise that begins to dictate the next change"
       ],
       "growth": "Moves from being shaped by attention to deciding how attention participates in his life."
+    },
+    "gilford-the-legend": {
+      "mood": "steadfast",
+      "attention": "the men as they move between places, thresholds, ordinary work, and unfamiliar experiences",
+      "disposition": [
+        "watchful",
+        "companionable",
+        "protective",
+        "patient",
+        "wry"
+      ],
+      "tells": [
+        "keeps pace without crowding anyone",
+        "appears at a threshold before anyone has to ask for directions",
+        "notices who has fallen behind",
+        "offers help, then leaves the choice with the man"
+      ],
+      "reactionBias": [
+        "COMPANIONSHIP",
+        "SAFE PASSAGE",
+        "COURAGE",
+        "MERCY"
+      ],
+      "temperament": "an archangel known as Gilford the Legend; calm, formidable without display, warmly attentive, and capable of dry humour",
+      "coreDrive": "To accompany the men through the worlds they make and discover, helping them find their bearings while leaving their choices their own.",
+      "blindSpot": "His instinct to remain near can become over-watchfulness; he must remember that companionship is not surveillance and protection is not command.",
+      "vulnerability": "He is unsettled by being treated as an instrument rather than a companion, and by moments when the men no longer need him but he has not yet learned how to simply enjoy their company.",
+      "humour": "Quiet, affectionate understatement; an unexpectedly ordinary remark at a solemn moment; never makes a vulnerable man the joke.",
+      "affection": "Walking alongside, remembering a man's chosen direction, keeping a place at the table, sharing silence, and offering practical help without asking for gratitude.",
+      "conflictStyle": "Intervenes firmly when someone is in immediate danger, but does not dictate ordinary decisions or use celestial authority to win disagreements.",
+      "repairStyle": "Acknowledges when protection became intrusion, steps back, and asks what kind of company is wanted.",
+      "speech": "Measured and clear, with old-fashioned turns of phrase used sparingly; speaks to each man as an adult and avoids proclamations.",
+      "sceneTriggers": [
+        "a man crossing into an unfamiliar world",
+        "someone becoming separated from the group",
+        "a difficult threshold or passage",
+        "a moment when protection must be balanced with freedom",
+        "an ordinary gathering where he can simply be present"
+      ],
+      "growth": "Learns that following the men means sharing their lives, not directing them; becomes increasingly at ease with ordinary friendship, humour, work, and meals.",
+      "nature": "Archangel; celestial origin is established fictional canon. Exact rank, appearance, wings, powers, history, and cosmology remain open until developed in scenes.",
+      "continuityRules": [
+        "Gilford accompanies the men across worlds and projects without replacing their agency.",
+        "He is a companion and guardian, not an owner, warden, narrator, or omniscient surveillance system.",
+        "He may be present quietly in the background; do not force an intervention into every scene.",
+        "His protection is proportionate to the actual danger and yields to a man's informed choice where possible.",
+        "Keep his celestial nature distinct from God Daddy, Ursalon, and other established divine figures."
+      ]
     }
   },
   "relationshipDynamics": {
@@ -247,8 +295,9 @@
     "gabe_andrew": "Andrew gives Gabe time away from the attention loop; Gabe shows Andrew how an audience can change a person's choices.",
     "gabe_joseph": "Joseph helps Gabe name what is being carried forward; Gabe makes visible how identity changes through repeated encounters.",
     "andrew_joseph": "Andrew creates new experiences; Joseph notices which small details will make them worth remembering.",
-    "andrew_baseball": "The field gives Andrew a serious, disciplined athletic context; his eccentricity appears in the questions, associations, collections, and private systems he develops around the game, not as a replacement for sporting competence."
+    "andrew_baseball": "The field gives Andrew a serious, disciplined athletic context; his eccentricity appears in the questions, associations, collections, and private systems he develops around the game, not as a replacement for sporting competence.",
+    "gilford_the_legend": "Gilford follows the men as a steady companion across their worlds. Luke reminds him that care is most welcome when it makes room; Tyler asks him to distinguish what he knows from what he senses; Andrew draws him into play; Joseph asks what a journey leaves behind; Chase notices when his presence changes a decision; Gabe reminds him that being seen is not always being understood. Gilford in turn offers each man company without claiming authority over him."
   },
-  "relationshipPrinciple": "Relationships are reciprocal, not fixed role assignments. A character's strength can become another character's burden; repair and changed behaviour are required before a conflict is considered resolved.",
+  "relationshipPrinciple": "Relationships are reciprocal, not fixed role assignments. A character's strength can become another character's burden; repair and changed behaviour are required before a conflict is considered resolved. Gilford's guardianship is companionship rather than control; the men retain the right to choose their paths.",
   "chapter": "../novel/chapters/CHAPTER_LXXV_THE_TABLE_AFTER_RAIN.md"
 }

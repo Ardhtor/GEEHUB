@@ -327,6 +327,23 @@
         "Multiple Video Update's page text explicitly identifies works #84, #85 and #86. The sitemap places the update on 2026-10-26.",
         "The sitemap also links #82 and #83 to dedicated creator posts; #82's title is Retro Locker Room Growth and #83 is Camping Growth Final."
       ]
+    },
+    {
+      "id": "post-multiple-video-update-2026-10-26",
+      "title": "Multiple Video Update — works #84–86",
+      "date": "2026-10-26",
+      "role": "creator-process-and-work-index",
+      "url": "https://www.patreon.com/hulumscave/posts/multiple-video-173400472",
+      "evidence": "public-creator-post-text",
+      "retrieved": "2026-12-30",
+      "extracts": [
+        "Creator identifies #86 Cock Growth Training: an LTX LoRA was made for cock growth and used in multiple videos; MiniMax experiments were made but the idea was put on hold because the creator felt good results were possible without it.",
+        "Creator identifies #85 After Glow Growth MM: the original After Glow Growth was made with LTX; the follow-up tests MiniMax and different methods focused on good reference images to keep the result fluid. Creator says the work was not finished but they were moving on.",
+        "Creator identifies #84 Camping Growth WIP1: a camping man is zapped by aliens and begins growing out of control. Creator describes a slight nod to an older forest growth video and explicitly says it is not a reboot.",
+        "The page's attached media and download link are locked; no video, training data, reference images, prompts, frames or audio were inspected."
+      ],
+      "access_limitations": "Public text is visible; attached media and member link are locked. This record does not establish the contents or quality of the videos beyond creator description.",
+      "confidence": "high for the creator's visible statements and the 2026-10-26 publication date; no direct-media confidence"
     }
   ],
   "source_priority": {

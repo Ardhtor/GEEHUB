@@ -7,6 +7,7 @@ The Tractus is the continuity model underneath that work. It connects events, pl
 ## Enter
 
 - [Open the Hub](hub/index.html) — the interactive workspace and project constellation.
+- [Your Orbit](hub/your-orbit.html) — a personal entry point into the active project constellation.
 - [Open the geographic Atlas](worldspace/maps.html) — territories, places, routes, and mapped story geography.
 - [Open the Casebook](casebook.html) — a branching world experience with locally saved browser state.
 - [Project Workbench](docs/PROJECT_WORKBENCH.md) — resume active projects from their actual working files.

@@ -24,6 +24,14 @@ Derek Lunsford is the initial shared comparison benchmark, not a universal templ
 
 The adapter returns a positive prompt, a negative prompt, and provenance metadata. The image worker now loads the profile list, exposes a character-profile selector, assembles the selected profile with the current scene instruction, passes both prompt fields to the configured engine, and retains the profile metadata with the image job and inscribed artifact. Leaving the selector at “general image” preserves the existing generic workflow. A generated image remains `REVIEW_REQUIRED` until a human checks identity, silhouette, anatomy, scene coherence, and growth-state fidelity against the record and source reference.
 
+## Chest-dominant growth direction
+
+A user-approved source-conditioned edit establishes an additional visual direction for explicit chest-growth requests: very large, deep, broad, heavily rounded pectorals that become the dominant upper-body feature, while remaining anatomically integrated with the sternum, ribcage and anterior deltoids. The effect is not a pair of detached spheres. Preserve the source subject's face, head scale, expression, hair, skin and body-hair character, accessories, pose, camera and environment unless the brief changes them. In close selfie framing, the chest may occupy much of the foreground without changing the man's identity or making the rest of the body collapse.
+
+This is an opt-in growth emphasis, not a new default physique for every character. `buildPhysiquePrompt` activates it when the growth state explicitly names pecs, pectorals, chest focus or chest hypertrophy, or sets `pectorals: true`. The prompt metadata records `pectoralGrowthEmphasis` so the requested direction can be traced during review. Existing character-specific anatomy and confidence limits still apply; this direction does not authorize invented measurements or overwrite a character's established proportions.
+
+Review the chest for bilateral volume, projection, natural central separation, upper/lower continuity, shoulder integration, and believable attachment. Review identity and scene continuity independently. The approved visual result is a direction reference, not a universal anatomical template.
+
 ## Scene-specific art direction
 
 Physique profiles do not define every image's visual language. Scene-specific art direction must also reach the renderer prompt. The [Woodland Colossus illustrated scene direction](visual-continuity/woodland-colossus-scene.md) records a user-supplied target for hand-drawn, ink-outlined muscle-fantasy scenes: exaggerated but connected anatomy, directional body-hair linework, warm skin, deep evergreen surroundings, turquoise water, ordinary environmental objects, and scale established through the relationship between adult figures and their setting.

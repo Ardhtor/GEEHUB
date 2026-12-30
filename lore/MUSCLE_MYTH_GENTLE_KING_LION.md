@@ -3135,3 +3135,34 @@ Status: active canon and continuing novel. The source artwork, its interpretatio
 &emsp;&emsp;The instructions were copied into the works record. The quarry man who had wanted to lift the cover read them twice. Then he asked Halven to show him the boundary of the inspection area so he would not cross it by mistake.
 
 &emsp;&emsp;When the visitors departed, the hatch remained closed. The crack had not been repaired, the far support had not been seen, and the frame existed only as a question on a sheet of paper. Yet the next work had become more exact. There was a craftsperson responsible for the inspection, a list of missing evidence, a limited estimate to come, and a clear boundary around what the men were not to do. The Master entered the date and closed the ledger for the evening.
+
+
+## Chapter LI — The Water That Took Its Time
+
+&emsp;&emsp;The rain came during the night, steady rather than violent. By morning the upper channel was carrying more water than Halven had seen in the previous week, but it did not overtop its stone lip. He marked the level at the agreed points and returned at intervals with the same measuring rod. The flow slowed after the rain stopped. It did not stop entirely.
+
+&emsp;&emsp;The Master joined him for the second reading. “Is that what she wanted to know?”
+
+&emsp;&emsp;“Part of it. She asked for the level and the time it took to fall.”
+
+&emsp;&emsp;“And what does it tell us?”
+
+&emsp;&emsp;“That the channel drains. Not whether the buried support is sound.”
+
+&emsp;&emsp;The foundation drawing arrived from the old works office that afternoon. Its lower edge had been folded and repaired with linen tape. The dimensions around the hatch agreed with the visible curb, but the drawing showed a retaining course on the eastern side that could not be found in the stonewright's first inspection. A note in a different hand referred to a later alteration without giving its date.
+
+&emsp;&emsp;Halven laid the drawing beside the water readings. “We have more than we had.”
+
+&emsp;&emsp;“And enough to lift the cover?” the quarry man asked.
+
+&emsp;&emsp;“No,” said the Master.
+
+&emsp;&emsp;The stonewright was sent copies of both records, along with the measurements from her visit. She replied that the drawing changed the proposed survey boundary. Before pricing any frame, she wanted to inspect the eastern retaining course and establish whether the later alteration had been built over the original support. She could attend the following week, but asked that the ground remain undisturbed until then.
+
+&emsp;&emsp;The quarry man read the message and sighed. “Another week.”
+
+&emsp;&emsp;“A week with the cover where it is,” Halven said. “We know how to manage that.”
+
+&emsp;&emsp;Rinaldo brought lunch to the western table: lentils with herbs, warm bread, sliced tomatoes, and a dish of baked apples. The Master put the drawing away before they ate. For once, no one tried to settle the question between mouthfuls.
+
+&emsp;&emsp;Afterward, the new readings were copied into the works ledger, the original drawing was returned to its sleeve, and the inspection boundary was checked. The channel was clear. The hatch remained closed. The water had given them a useful observation, not a verdict, and the missing retaining course had made the next inspection more important rather than less.

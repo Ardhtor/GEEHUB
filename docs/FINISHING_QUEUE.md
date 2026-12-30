@@ -50,11 +50,11 @@ The repository contains more work than can be finished in one pass. The aim is t
 
 ## Immediate working order
 
-1. Continue Book V from Chapter LXXIX: retrieve the missing station photograph, obtain approval for the next observation session, and develop Gilford's place in the ensemble through chosen companionship.
-2. Continue Book II from the stonewright's conditional inspection; the foundation drawing and post-rain reading now determine the next safe decision.
-3. Continue Book III's consented practice study without promoting a small or inconclusive sample into enforcement evidence.
-4. Resume Book IV's unresolved Office thread from its actual operational record, while preserving the separate Kirk/Santa/God Daddy relationship movement.
-5. Continue Book I's selective LXVII–LXXII comparison; do not promote alternate chapters wholesale.
-6. Execute the next feasible production and Tractus acceptance gates when their required local tools and source assets are available.
+1. Book V: inspect the remaining estate archive materials under the supervised appointment; keep the separate station-observation request pending until written approval arrives. The missing photograph and window anomaly remain unresolved.
+2. Book II: have the stonewright inspect the eastern retaining course shown on the recovered drawing; preserve the closed hatch and do not specify a lifting frame before the buried support is assessed.
+3. Book III: complete one further invitation round under unchanged consent terms; close the study as inconclusive if the sample remains insufficient, and keep all results outside enforcement.
+4. Book IV: correct the master receipt wording and repeat the custody test; replace and retest the alarm contact independently of the adjusted door closer. Obtain the contractor report and physical inspection for the old stair reference.
+5. Book I: continue selective LXVII–LXXII comparison and later chapter-title/sequence reconciliation; do not promote alternate chapters wholesale.
+6. Production/Tractus: execute the browser portability test against a known artifact, then inspect the current event-projection and Blender acceptance tests. Record only actual workflow results; a source edit or syntax check is not a rendered/persistence pass.
 
 The queue is deliberately open. Its purpose is to make the remaining work visible and finishable, not to imply that a large repository can be completed by writing another index.

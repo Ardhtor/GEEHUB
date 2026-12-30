@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 1024,
-  "updated_at": "2026-12-30T17:21:59.543563+00:00",
+  "event_count": 1026,
+  "updated_at": "2026-12-30T17:22:15.097606+00:00",
   "current_location": {
     "id": "male-harem",
     "name": "MALE HAREM",
@@ -19,9 +19,9 @@
   "focus": null,
   "actors": {
     "LUKE": {
-      "last_event_id": "world-pulse-000593",
+      "last_event_id": "world-pulse-000597",
       "type": "EVENT",
-      "at": "2026-12-30T17:13:07.501068+00:00"
+      "at": "2026-12-30T17:22:14.844306+00:00"
     },
     "TYLER": {
       "last_event_id": "world-pulse-000594",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00427",
+    "id": "northgate-campus-00428",
     "type": "EVENT",
-    "title": "A ROOM FULL OF PROJECTS",
-    "body": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
-    "at": "2026-12-30T17:21:59.543563+00:00",
+    "title": "THE NORTHGATE MATCH",
+    "body": "Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.",
+    "at": "2026-12-30T17:22:15.097606+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "world-pulse-000547",
-      "type": "EVENT",
-      "title": "world-pulse-000547",
-      "body": "NICK: The world crosses the route from DEEP LORE into EMBODIED SCALE. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: Body-relative perception, affordances, proximity, architectural response, and remembered scale. Relation carried forward: THE OLD WORLD BECOMES EVIDENCE.",
-      "at": "2026-12-26T22:41:58.268079+00:00",
-      "source": "tractus-world-engine"
-    },
-    {
-      "id": "northgate-campus-00378",
-      "type": "EVENT",
-      "title": "THE QUAD BETWEEN LECTURES",
-      "body": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
-      "at": "2026-12-26T22:41:58.423746+00:00",
-      "source": "northgate-campus-engine"
-    },
     {
       "id": "world-pulse-000548",
       "type": "EVENT",
@@ -857,15 +841,31 @@
       "body": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
       "at": "2026-12-30T17:21:59.543563+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000597",
+      "type": "EVENT",
+      "title": "world-pulse-000597",
+      "body": "SETH: Fresh bread is cooling at the end of the oak table. Soup, roasted vegetables, fruit, and water are set out beneath the high windows, with the courtyard doors open to the evening air.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "at": "2026-12-30T17:22:14.844306+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00428",
+      "type": "EVENT",
+      "title": "THE NORTHGATE MATCH",
+      "body": "Students gather along the edge of the playing field for a friendly match. The teams are mixed by whoever arrived, the rules are agreed on the spot, and the best moment is a pass that nobody expected. Afterwards, both sides head toward the dining hall together.",
+      "at": "2026-12-30T17:22:15.097606+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
-    "cycle": 149,
-    "pulse": 596,
-    "phase": "SETTLE",
-    "world_phase": "CROSSING",
+    "cycle": 150,
+    "pulse": 597,
+    "phase": "INHALE",
+    "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "cross the route and carry the prior state forward"
+    "meaning": "take in the current place and its conditions"
   }
 }

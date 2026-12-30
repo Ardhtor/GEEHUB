@@ -8058,3 +8058,117 @@
 &emsp;&emsp;Santa kissed God Daddy, then turned back to Kirk and kissed his forehead. The gestures belonged to different relationships. Neither was diminished by the other. Kirk understood that more clearly now than he had when he first entered the house.
 
 &emsp;&emsp;He walked home with the sound of their conversation still in his ears. What frightened him was not the possibility that they would ask him to stay. They had never asked. It was the possibility that he might begin to want the ordinary repetition of this: the meal, the remembered detail, the two of them moving around one another, the hand offered without a claim. Their closeness was not a door that shut behind him. It was a room whose light remained on after he left.
+
+## Chapter LIV — The Receipt That Came Back
+
+&emsp;&emsp;The handoff register had acquired a small crease down the middle where people kept folding it to carry it between the front desk and the Office. Andrew noticed it before he noticed the figures. He smoothed the paper against the table and read the entries again.
+
+&emsp;&emsp;Two weeks had passed. The trial had not been busy, but it had been used often enough to show where the procedure worked and where it depended on someone remembering an unwritten step. Each envelope had a name, a date, and a receipt time. Most had been collected by the Office worker on duty. One had arrived near the end of a shift, when the receiving worker was already helping someone at the front desk.
+
+&emsp;&emsp;“Who took this one?” Peter asked.
+
+&emsp;&emsp;Andrew checked the entry. “Mara signed for it. The time is here. The filing mark is the next morning.”
+
+&emsp;&emsp;“So it was safe overnight?”
+
+&emsp;&emsp;“The register says it was placed in the locked intake drawer. We should ask Mara to confirm the handover, not assume the mark tells us everything.”
+
+&emsp;&emsp;Peter nodded. He had used the service twice. The first time, he had been given a receipt before leaving. The second time, the worker had been interrupted and written the time on the envelope before entering it in the register. Nothing had gone missing, but the two records were not equally clear.
+
+&emsp;&emsp;“I don't want to make a complaint about the person,” he said. “I want to know what happens if the desk is busy.”
+
+&emsp;&emsp;“That's the right question,” Andrew replied.
+
+&emsp;&emsp;Joseph came in carrying a folder from the historical maintenance file. He had found the contractor's name from the old stair reference, but the Office had not yet received the repair report. He put the folder on the far end of the table and looked at the register.
+
+&emsp;&emsp;“Is this the review?”
+
+&emsp;&emsp;“The first one,” Andrew said. “We need the people who used it and the people who staffed it.”
+
+&emsp;&emsp;“Then I should listen.”
+
+&emsp;&emsp;He took a chair near the wall. Kirk had not arrived. Joseph was aware of the small disappointment and let it remain his own. The Office had work to do whether Kirk came or not.
+
+&emsp;&emsp;Mara arrived with the shift book. She confirmed that the envelope had been placed in the locked intake drawer and that she had entered the receipt time on the outside while the desk was occupied. The next morning, the opening worker had transferred it to the ordinary file and added the filing mark. The process had worked, but the register did not show the intermediate step clearly enough for someone who had not been there.
+
+&emsp;&emsp;“I can add a second line,” Andrew said. “Received by, secured at, transferred by. Three separate entries.”
+
+&emsp;&emsp;“That sounds like more writing,” Mara said.
+
+&emsp;&emsp;“It is. But only when the envelope changes hands.”
+
+&emsp;&emsp;Peter looked at the register. “Could the person leaving it get a receipt with the same number?”
+
+&emsp;&emsp;“Yes,” Andrew said. “A duplicate stub. The person gets one; the register keeps the other.”
+
+&emsp;&emsp;Mara considered the proposal. “If the number is already on the envelope, that would be quick enough. I don't want a second form to fill out while someone is waiting.”
+
+&emsp;&emsp;They tried it on a blank sheet. Andrew wrote a short receipt with a number, date, time, and receiving initials. Peter checked that it did not disclose anything about the contents. Mara checked that the duplicate could be detached without tearing the register. Joseph watched the process and asked whether the receipt would imply that the document had been reviewed.
+
+&emsp;&emsp;“No,” Andrew said. “It proves delivery to the intake service. Nothing more.”
+
+&emsp;&emsp;“Then put that on it.”
+
+&emsp;&emsp;Andrew added the sentence. The receipt did not promise that anyone had read the document, agreed with it, or acted on it. It recorded that the Office had taken custody.
+
+&emsp;&emsp;The maintenance lead arrived after the first review. He had brought the latest check on the corridor light. The replacement terminal had held through the extended observation, but the door closer still failed to catch the latch consistently. The alarm panel continued to report the rear door as secure before the latch had fully engaged. He placed the report beside the register.
+
+&emsp;&emsp;“The handoff service can continue,” he said. “The building access request cannot.”
+
+&emsp;&emsp;Peter looked at the door report. “So we have a way to get documents in, but not a way to use the room after hours.”
+
+&emsp;&emsp;“Correct.”
+
+&emsp;&emsp;“I can live with that for now.”
+
+&emsp;&emsp;Andrew glanced at him. “You shouldn't have to live with a bad process indefinitely.”
+
+&emsp;&emsp;“I'm not. I'm saying this part works well enough to keep while the other part gets fixed.”
+
+&emsp;&emsp;The distinction settled the meeting. The two-week trial had shown that the staffed handoff met a real need without extending shifts or granting access to closed rooms. Its recordkeeping needed a clearer chain of custody and a duplicate receipt. The service could continue under those revised conditions. The door and alarm remained separate failures, and no key or wider access would be approved until they passed their own tests.
+
+&emsp;&emsp;God Daddy came in carrying a tray of coffee and a plate of small cheese rolls. “I see the paperwork has survived another meeting.”
+
+&emsp;&emsp;“It has acquired a receipt,” Andrew said.
+
+&emsp;&emsp;“A receipt for the paperwork?”
+
+&emsp;&emsp;“For the documents.”
+
+&emsp;&emsp;“Good. I was worried we'd need a receipt for the receipt.”
+
+&emsp;&emsp;Mara took a cheese roll. “Don't give him ideas.”
+
+&emsp;&emsp;God Daddy looked pleased. “At last, someone understands my potential.”
+
+&emsp;&emsp;They drank coffee while Andrew rewrote the procedure. The revised form separated delivery from review, receipt from filing, and custody from action. Mara would test the duplicate stub during the next staffed shift. Peter would use it once and tell them whether it gave him enough proof without exposing the contents of his document. The maintenance lead would continue the door and alarm work independently.
+
+&emsp;&emsp;Kirk arrived near the end. He came in quietly, saw Joseph at the table, and gave him a small nod. Joseph returned it, then looked back at the register. He was pleased Kirk had come. He did not move the chair beside him or make the meeting wait.
+
+&emsp;&emsp;“Have I missed it?” Kirk asked.
+
+&emsp;&emsp;“The decision?” Andrew said. “No. The coffee, perhaps.”
+
+&emsp;&emsp;God Daddy pushed the tray toward him. “There is always coffee.”
+
+&emsp;&emsp;Kirk read the new receipt. “This says the Office has custody, not that it has accepted the request.”
+
+&emsp;&emsp;“Exactly,” Andrew said.
+
+&emsp;&emsp;“That's important.”
+
+&emsp;&emsp;Joseph looked at him. “Because delivery isn't a decision.”
+
+&emsp;&emsp;“And a decision isn't the same as doing the work.”
+
+&emsp;&emsp;Andrew pointed at the three lines on the form. “Received, secured, transferred. Then the ordinary review starts.”
+
+&emsp;&emsp;Kirk nodded. “That is much harder to misunderstand.”
+
+&emsp;&emsp;Joseph felt the old impulse to turn the agreement into something personal, to take the small exchange as proof that he and Kirk were moving toward a place he wanted. He did not deny the feeling. He simply let it remain beside the work. Kirk was here because he had chosen to come, and the Office was still an institution whose records had to be correct whether either of them was happy.
+
+&emsp;&emsp;The revised handoff service would continue. The door would remain under repair. The alarm would not be treated as reliable until its sequence matched the physical latch. The old stair reference still needed a proper inspection, and the contractor's report had not arrived. Andrew entered each item on its own line. No single success was allowed to stand in for the others.
+
+&emsp;&emsp;When the meeting ended, Peter took the sample receipt with him. Mara returned the shift book. The maintenance lead carried the failed door report back to the workshop. God Daddy collected the empty cups, and Santa came in to ask whether anyone wanted another plate of rolls.
+
+&emsp;&emsp;Kirk stayed to help. Joseph stayed too. They worked at the same table without needing to decide what that meant. Outside, the corridor light held steady. The door still needed work. The Office had learned how to receive a document more honestly, and it had not mistaken that improvement for permission to do anything else.

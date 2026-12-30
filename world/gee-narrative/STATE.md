@@ -600,3 +600,11 @@ Each item changes status only when evidence exists.
 - Test implementation commit: [03374b0de27cb2eb2a148a86ef1311bb0efe31db](https://github.com/Ardhtor/GEEHUB/commit/03374b0de27cb2eb2a148a86ef1311bb0efe31db). The change was written to the specified branch and read-back verification is pending. No Node test or CI run is claimed in this pass.
 - This is a fixture-level immutability assertion using synthetic PNGs. It does not establish anatomical mask semantics, successful physique-growth deformation, production-footage behavior, Resolve execution, or export readiness. `pixelSemanticsVerified=false` and `readyForExport=false` remain unchanged.
 - Next: replace the remaining in-memory camera/plate portion of the production batch integration with the file-backed camera-registration and scene-plate builders, while retaining the actual FFmpeg-derived batch receipt and preserving all input digests.
+
+
+## Scene-plate construction preserves the complete registered evidence set — 2026-12-30
+- Extended the successful file-backed scene-plate test to fingerprint not only every source PNG and body/face mask, but also the bridge manifest, source-frame index, segmentation sidecar, persisted camera-registration artifact, and its receipt after camera registration has completed.
+- After scene-plate construction, the test rereads every fingerprinted input and requires its SHA-256 to remain unchanged. This checks that the plate builder treats all registered evidence as read-only, including the camera measurement and the records that bind it to the source sequence.
+- Test change: [570af0c2a20da7ba14175b482acb334e03d85c79](https://github.com/Ardhtor/GEEHUB/commit/570af0c2a20da7ba14175b482acb334e03d85c79). The test has been committed but has not yet been executed in a new workflow; no new runtime pass is claimed.
+- The fixture remains synthetic. This verifies byte preservation, not anatomical mask semantics, real-footage extraction, successful physique-growth pixels, Resolve execution, or export. pixelSemanticsVerified=false and readyForExport=false remain unchanged.
+- Next: carry the production batch worker's persisted FFmpeg-derived receipt through the file-backed camera-registration and scene-plate path, without weakening source lineage or treating synthetic masks as anatomical truth.

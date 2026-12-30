@@ -114,3 +114,8 @@ The three-man gym-animation cohort has individual provisional records for [Matt]
 ## Physique reference and visual continuity
 
 The [Tractus Physique Reference Atlas](PHYSIQUE_REFERENCE_ATLAS.md) establishes the ensemble-wide method for mapping real bodybuilding proportions onto individual characters while preserving their identity, frame, movement, and source provenance. Derek Lunsford is the initial shared benchmark; individual mappings remain character-specific and must be grounded in each record and its visual references. The machine-readable [physique image profiles](PHYSIQUE_IMAGE_PROFILES.json) feed the [image-worker prompt adapter](../engine/physique-prompt-adapter.js); only source-supported details are passed into generation, with unresolved anatomy kept explicit.
+
+
+## Archangel companion
+
+- [Gilford the Legend](records/GILFORD_THE_LEGEND.md) — archangel who follows the men across their worlds as a companion and guardian without taking away their agency.

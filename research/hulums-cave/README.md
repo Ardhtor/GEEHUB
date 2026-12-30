@@ -59,3 +59,8 @@ New creator statements establish pinning/locking body parts as a reusable motion
 ## 2026-12-23 research update
 
 The creator-controlled Patreon sitemap and individual #82 Retro Locker Room Growth post were rechecked. Added the 2026-12-07 publication record and creator-stated Seedream V5.5 image-editing / #81 Glory Hole Growth Test remaster lead to post-index.json, works.json, and TECHNICAL_EVIDENCE.json. The creator describes retexturizing and smoothing an older animation and expresses interest in applying the technique to original Hairy Grower; this remains statement-level evidence only. The #82 media and #81 test were locked, so no video/frame/audio inspection or media recovery is claimed. See the 2026-12-23 section in HISTORICAL_VIDEO_CORPUS.md.
+
+
+## 2026-12-30 production-method update
+
+The 2026-10-26 creator post *Multiple Video Update* now has a cumulative record for #84–86. New creator statements document an LTX LoRA used for the growth effect, paused MiniMax experiments, an LTX-to-MiniMax comparison for After Glow Growth using reference-image methods intended to improve fluidity, and #84 Camping Growth's explicit “nod, not reboot” relationship to the older Forest Growth. These remain creator-statement evidence; attached media and training artifacts were not inspected. See HISTORICAL_VIDEO_CORPUS.md, post-index.json, works.json, and TECHNICAL_EVIDENCE.json.

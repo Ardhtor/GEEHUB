@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00352.json",
+  "activeRecording": "./recordings/scheduled-recording-00353.json",
   "activeEncounter": {
-    "regionId": "lantern-market",
-    "regionName": "LANTERN MARKET",
+    "regionId": "common-table",
+    "regionName": "THE COMMON TABLE",
     "subject": {
-      "agent": "tyler",
-      "scale": 24.98,
+      "agent": "andrew",
+      "scale": 25.06,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / BLUEWATER QUAY → LANTERN MARKET / TYLER",
+    "intent": "LONG PLAY / LANTERN MARKET → THE COMMON TABLE / ANDREW",
     "continuity": [
       "face",
       "identity",
@@ -21,21 +21,21 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 24.93× → 24.98×",
-      "BLUEWATER QUAY → LANTERN MARKET",
-      "relation: THE WATER OPENS THE VIEW",
+      "scale 24.98× → 25.06×",
+      "LANTERN MARKET → THE COMMON TABLE",
+      "relation: THE LANTERNS COME ON",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
-    "previousRegionId": "bluewater-quay",
+    "previousRegionId": "lantern-market",
     "environment": {
-      "regionId": "lantern-market",
-      "description": "A covered timber-and-glass arcade of food stalls, books, flowers, records, small makers, a fountain, and lantern-lit places to meet.",
-      "previousRegionId": "bluewater-quay",
-      "previousDescription": "A calm reservoir promenade with a boathouse, tea room, wooden landings, reeds, long benches, and an open horizon.",
-      "clearance": 0.04
+      "regionId": "common-table",
+      "description": "A generous oak dining hall with seasonal food, fresh bread, a courtyard, and room for newcomers to settle in at their own pace.",
+      "previousRegionId": "lantern-market",
+      "previousDescription": "A covered timber-and-glass arcade of food stalls, books, flowers, records, small makers, a fountain, and lantern-lit places to meet.",
+      "clearance": 0.0399
     },
-    "narrativeArtifact": "./chronicles/scheduled-recording-00352.md",
+    "narrativeArtifact": "./chronicles/scheduled-recording-00353.md",
     "narrativeStatus": "GENERATED FIELD CHRONICLE"
   },
   "rendererContract": "./renderer-contract.json",
@@ -46,18 +46,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-12-30T03:46:26.832Z",
+  "snapshot": "2026-12-30T11:40:07.117Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 352,
-    "agent": "tyler",
-    "previousRegionId": "bluewater-quay",
-    "regionId": "lantern-market",
-    "relation": "THE WATER OPENS THE VIEW",
+    "cycle": 353,
+    "agent": "andrew",
+    "previousRegionId": "lantern-market",
+    "regionId": "common-table",
+    "relation": "THE LANTERNS COME ON",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 24.93,
-    "scale": 24.98,
-    "recording": "scheduled-recording-00352",
-    "at": "2026-12-30T03:46:26.832Z"
+    "previousScale": 24.98,
+    "scale": 25.06,
+    "recording": "scheduled-recording-00353",
+    "at": "2026-12-30T11:40:07.117Z"
   }
 }

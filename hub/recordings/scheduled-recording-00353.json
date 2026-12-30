@@ -1,0 +1,81 @@
+{
+  "id": "scheduled-recording-00353",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "common-table",
+  "position": {
+    "x": 50,
+    "y": 8,
+    "z": 0
+  },
+  "camera": {
+    "x": 50,
+    "y": 8,
+    "z": 1.7,
+    "heading": 199,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "andrew",
+    "scale": 25.06,
+    "priorScale": 24.98,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 25.06,
+    "clearance": 0.0399,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 1,
+    "relation": "THE LANTERNS COME ON",
+    "placeDescription": "A generous oak dining hall with seasonal food, fresh bread, a courtyard, and room for newcomers to settle in at their own pace.",
+    "previousPlaceDescription": "A covered timber-and-glass arcade of food stalls, books, flowers, records, small makers, a fountain, and lantern-lit places to meet."
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "lantern-market",
+      "name": "LANTERN MARKET"
+    },
+    {
+      "type": "region",
+      "id": "common-table",
+      "name": "THE COMMON TABLE"
+    },
+    {
+      "type": "relation",
+      "title": "THE LANTERNS COME ON"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 24.98,
+      "to": 25.06
+    },
+    {
+      "property": "location.regionId",
+      "from": "lantern-market",
+      "to": "common-table",
+      "relation": "THE LANTERNS COME ON"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.04,
+      "to": 0.0399
+    }
+  ],
+  "intent": "LONG PLAY / LANTERN MARKET → THE COMMON TABLE / ANDREW",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 353,
+    "previousRegionId": "lantern-market",
+    "regionId": "common-table",
+    "relation": "THE LANTERNS COME ON",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 24.98,
+    "scaleBaselineTo": 25.06
+  },
+  "timestamp": "2026-12-30T11:40:07.117Z"
+}

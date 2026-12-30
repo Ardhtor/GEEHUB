@@ -3077,3 +3077,61 @@ Status: active canon and continuing novel. The source artwork, its interpretatio
 &emsp;&emsp;“That is better than having one large kind that nobody can explain,” Rinaldo replied.
 
 &emsp;&emsp;The Master smiled, but he did not close the book. He gave Paolo the workshop's address and asked him to send the request before the end of the day. The stonewright might come tomorrow, or might not be available for a week. The men would not shorten the inspection because they disliked waiting. The cover remained where it was, carrying its own weight on supports they had not yet proved. For the first time, the next step belonged to someone with the right craft to examine it, and the record was clear enough for that person to begin without inheriting anyone else's guess.
+
+## Chapter L — The Stonewright's Visit
+
+&emsp;&emsp;The stonewright came three days later, carrying a narrow leather case and a folded sheet of heavy paper. She was younger than the Master had expected and older than Paolo had imagined. Her hair was tied back beneath a plain wool cap, and the hands she laid on the table were broad, pale at the knuckles, and marked by old cuts that had healed cleanly.
+
+&emsp;&emsp;“My father sent the first record,” she said. “I have the workshop now. These are the two men who know the older work.”
+
+&emsp;&emsp;The Master greeted them and offered wine. She asked for water instead. Rinaldo brought bread, olives, and a plate of sliced pears. The visitors ate without hurry, then unfolded the site drawing. The crack in the curb had been marked in two places, once by Halven and once by the younger quarry worker. Their measurements differed by less than the width of a finger.
+
+&emsp;&emsp;“You have done the right thing by leaving it alone,” the stonewright said.
+
+&emsp;&emsp;The impatient quarry man shifted on the bench. “We have left it alone for a long time.”
+
+&emsp;&emsp;“That is not the same as having examined it.” She turned the drawing toward him. “If you had lifted the cover, you might have loaded this edge before knowing what carries it.”
+
+&emsp;&emsp;“And now?”
+
+&emsp;&emsp;“Now I look.”
+
+&emsp;&emsp;They went up to the hatch without tools for lifting. The stonewright walked around the curb, first at a distance, then close enough to inspect the joints. One of her companions held a shaded lamp while the other recorded her observations. She did not scrape the moss away. She used a thin wooden probe only where the mortar was already missing, and stopped when the material resisted. The crack did not run in a straight line. It followed an older joint for a short distance, then crossed the outer face of a later repair.
+
+&emsp;&emsp;“Two periods of work,” she said. “The newer mortar is harder than the stone beside it. That is not automatically wrong, but it changes where the strain goes.”
+
+&emsp;&emsp;Halven showed her the measurements. She checked them, repeated one, and asked the younger worker to confirm the distance from the corner. Their figures held. The iron shoes were visible on the near side, but the far support remained hidden beneath packed earth. She would not infer its condition from the exposed end.
+
+&emsp;&emsp;The quarry man pointed to the cover. “Could a frame stand beyond the curb?”
+
+&emsp;&emsp;“Possibly. I need the ground profile and the depth of the old foundation before I can say where its feet could go. A frame that stands clear of the stone may still push against the wrong ground.”
+
+&emsp;&emsp;“How long?”
+
+&emsp;&emsp;“For the inspection? A day, if the records are accurate. For a design? Longer. I will not give you a number before I know what I am pricing.”
+
+&emsp;&emsp;The Master asked whether the curb required repair before any lifting arrangement could be considered. The stonewright looked again at the joint, then at the drainage channel above it. “I cannot certify it today. The water has not yet been observed after a substantial rain, and I want the older foundation drawing. The crack may be stable. It may also be showing us where the later repair has forced the load.”
+
+&emsp;&emsp;“So we wait,” the quarry man said.
+
+&emsp;&emsp;“You record what changes while you wait.”
+
+&emsp;&emsp;He looked away, but did not argue. Halven entered the inspection notes in the ledger. The stonewright signed beside her observations and added the limits of her assessment: no proof of the far support, no load test, no certification of the curb, no permission to lift or enter. She gave the Master a list of the additional records she needed and asked for a copy of the next water reading.
+
+&emsp;&emsp;At the western table, Rinaldo served baked onions, white beans with sage, grilled river fish, and a loaf whose crust cracked loudly when he cut it. The stonewright ate with the others. She asked Halven how the drainage channel had behaved in the last rain, and listened while he described where the water had slowed. She asked the quarry men which tools they had used on the earlier repair. One remembered the mason's name; the other remembered only the shape of the iron chisel. Both details went into her notes.
+
+&emsp;&emsp;“You make a meal sound like another inspection,” Paolo said.
+
+&emsp;&emsp;“No,” Rinaldo replied. “The meal is the meal. The inspection can wait until we have eaten.”
+
+&emsp;&emsp;The stonewright smiled. “That is a sensible arrangement.”
+
+&emsp;&emsp;Afterward, she laid out the work she could price now and the work she could not. A survey of the surrounding ground could be estimated. Retrieval and comparison of the foundation drawing could be included. A lifting frame could not yet be specified, and the curb repair remained conditional on the water reading and a closer assessment of the buried support. She would send a written estimate with those distinctions intact.
+
+&emsp;&emsp;The Master asked whether the quarry men could begin clearing the upper path.
+
+&emsp;&emsp;“Only the loose vegetation beyond the marked inspection area,” she said. “No digging beside the curb. No levering against the cover. Keep the drain open and leave the stones where they are.”
+
+&emsp;&emsp;The instructions were copied into the works record. The quarry man who had wanted to lift the cover read them twice. Then he asked Halven to show him the boundary of the inspection area so he would not cross it by mistake.
+
+&emsp;&emsp;When the visitors departed, the hatch remained closed. The crack had not been repaired, the far support had not been seen, and the frame existed only as a question on a sheet of paper. Yet the next work had become more exact. There was a craftsperson responsible for the inspection, a list of missing evidence, a limited estimate to come, and a clear boundary around what the men were not to do. The Master entered the date and closed the ledger for the evening.

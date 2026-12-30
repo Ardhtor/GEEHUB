@@ -181,12 +181,16 @@
     },
     {
       "id": "hc-after-glow",
-      "title": "After Glow Growth; After Glow Growth MM",
+      "title": "After Glow Growth; After Glow Growth MM (#85)",
       "period": "generative/hybrid archive sequence",
       "kind": "comparison-pair",
-      "status": "metadata-indexed-video-inspection-needed",
+      "status": "creator-statement-indexed-comparison-media-inspection-needed",
       "evidence": "creator-statement",
-      "notes": "Creator says original used LTX and later version tested MiniMax, with reference images used to improve fluidity."
+      "notes": "Creator states the original After Glow Growth was made with LTX; #85 After Glow Growth MM is a later MiniMax comparison. The creator tested different methods focused on good reference images to keep results fluid, reported some good results, but said the work was unfinished and they were moving on. No source or output media, prompts, reference images, or settings were inspected. The creator's comparison supports a model/workflow relationship, not a remake claim.",
+      "source": "https://www.patreon.com/hulumscave/posts/multiple-video-173400472",
+      "publication_date": "2026-10-26",
+      "retrieved": "2026-12-30",
+      "production_date": null
     },
     {
       "id": "hc-neighborhood-growth",
@@ -246,7 +250,11 @@
       "related": [
         "hc-after-glow"
       ],
-      "notes": "Creator says an LTX LoRA was trained for this growth effect and used in several videos; MiniMax experiments were explored then paused. The full media and training material remain access-limited and uninspected."
+      "notes": "Creator states an LTX LoRA was made for the cock-growth effect and used in multiple videos. They also made several MiniMax experiments but put that idea on hold for the moment, saying they could get good results without it; the creator says they were particularly pleased with the last two videos in the batch. Training material, LoRA weights, prompts, videos and outputs remain locked/uninspected. Do not infer model architecture, dataset composition, or specific use in any named finished video.",
+      "source": "https://www.patreon.com/hulumscave/posts/multiple-video-173400472",
+      "publication_date": "2026-10-26",
+      "retrieved": "2026-12-30",
+      "production_date": null
     },
     {
       "id": "hc-retro-locker-room-growth",
@@ -260,6 +268,22 @@
       "evidence": "creator-statement-and-creator-controlled-sitemap",
       "retrieved": "2026-12-23",
       "production_date": null
+    },
+    {
+      "id": "hc-camping-growth-wip1",
+      "title": "84 Camping Growth WIP1",
+      "period": "2026 generative/hybrid archive sequence",
+      "kind": "growth-video-project",
+      "status": "creator-statement-indexed-wip-media-inspection-needed",
+      "evidence": "creator-statement",
+      "related": [
+        "hc-forest"
+      ],
+      "source": "https://www.patreon.com/hulumscave/posts/multiple-video-173400472",
+      "publication_date": "2026-10-26",
+      "retrieved": "2026-12-30",
+      "production_date": null,
+      "notes": "Creator describes a camper who is zapped by aliens and begins growing out of control. The creator calls it a slight nod to the older Forest Growth video but explicitly rejects calling it a reboot. This is a creator-described thematic echo, not a remake relationship. #83 Camping Growth Final was published later on 2026-11-19; that establishes post-publication sequence, not production chronology. No WIP or final media was inspected."
     }
   ],
   "inspected_clips": [],

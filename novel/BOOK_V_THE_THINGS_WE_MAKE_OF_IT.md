@@ -11328,3 +11328,42 @@
 &emsp;&emsp;Kirk looked at the postcard, then at the men unpacking the food. Michael had already begun explaining why the new tool would be useful. Dusty was unconvinced. Chase opened the bakery bag. Joseph asked whether anyone wanted tea. Luke set the copied notice beside the station notes, careful not to mix the two records.
 
 &emsp;&emsp;Gilford had not changed the shape of their day. He had walked with them, bought a postcard, and found a place at the table. The men had done the rest themselves.
+
+
+## Chapter LXXX — The Box in the Records Room
+
+&emsp;&emsp;Robert went to the estate office after breakfast. Kirk offered to come, but Robert said the first visit would be easier alone. He wanted to ask for the photograph without turning the request into an expedition. The others stayed at the inn. Michael had promised to repair the loose handle on the pantry door, Dusty had found a local map with a better-marked footpath, and Chase was trying to persuade Luke that breakfast counted as a proper meal only if it included something hot.
+
+&emsp;&emsp;Gilford sat near the window with his postcard propped against a glass. He had not joined the argument. When Kirk asked whether he wanted to walk into the village later, he said he did, provided Kirk meant it as an invitation and not an obligation.
+
+&emsp;&emsp;“I meant it as an invitation,” Kirk said.
+
+&emsp;&emsp;“Then yes.”
+
+&emsp;&emsp;Robert returned before noon with a narrow archival box and a temporary access slip. The photograph had not been found. The box contained a duplicate of the station's old room schedule, two maintenance notes, and a contact sheet whose labels had partly detached. One image showed the western window from outside. Another showed the office wall before the later shelving had been installed. Neither included the figure Kirk remembered.
+
+&emsp;&emsp;“They've let us inspect the rest of the box tomorrow,” Robert said. “Not remove it. We can photograph the documents under supervision, but the estate wants a written list of what we intend to examine.”
+
+&emsp;&emsp;Luke looked at the access slip. “That's reasonable. We should give them the list before we go back.”
+
+&emsp;&emsp;“And we still need approval for another station observation,” Robert said. “The archive permission doesn't cover that.”
+
+&emsp;&emsp;Chase leaned over the contact sheet. “So we found a box, not the picture.”
+
+&emsp;&emsp;“We found records that tell us what is in the box,” Robert replied. “That's a start.”
+
+&emsp;&emsp;Kirk examined the two photographs without touching their sleeves. The room looked smaller without the shelves. The window was ordinary in both images. He could not tell whether that comforted him or made the memory more difficult to place.
+
+&emsp;&emsp;“Do you want to go back?” Gilford asked.
+
+&emsp;&emsp;“Yes. Not today.”
+
+&emsp;&emsp;“Then we have time.”
+
+&emsp;&emsp;Kirk glanced at him. “You say that as if time belongs to us.”
+
+&emsp;&emsp;“This afternoon does.”
+
+&emsp;&emsp;They went out after lunch. The others joined them as they pleased, and the walk took them past the river and the low allotments behind the old mill. No one tried to make the archive box into a revelation. It remained in Robert's room, its contents listed, its next inspection agreed in principle but still subject to the estate's written conditions.
+
+&emsp;&emsp;That evening Luke sent the proposed document list. Robert asked the estate to confirm the supervised appointment and separately requested the station owner's decision on a further observation session. Until both replies arrived, the men would not return to the window with equipment. The photograph was still missing. The afternoon, at least, had been theirs.

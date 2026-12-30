@@ -139,3 +139,9 @@ This resolves the previously identified **location transition** without reintrod
 
 
 **Superseding status:** the location gap identified above is no longer an open drafting blocker. The 8 December bridge now connects the first-stop chamber to the abandoned building's dining room in the principal branch. The remaining gate is editorial: read the revised LXVI–LXVII transition as one continuous passage, then assess whether the very short rewritten LXVII should selectively absorb the expanded draft's distinct observations. The alternate chapter remains unpromoted.
+
+### Continuous LXVI–LXVII seam review — 30 December 2026
+
+Read the current principal-branch Chapter LXVI from the first-stop chamber through the abandoned building and dining-room arrival, then read the opening of LXVII. The sequence is now spatially continuous: the marked entrance and visible exits established in LXVI lead directly into the dining-room warning and the view beneath the floor in LXVII. The expanded Continuation 03 opening contains useful parallel observations, but the principal branch already carries the essential entry, chalk mark, dust track, structural caution, blue line, host, and sixth chair. No alternate text is required to repair the seam. The immediate issue found in the principal passage was presentation: its eight prose paragraphs lacked the manuscript's established paragraph indentation. Those paragraphs have now been normalized without changing their wording. The expanded LXVII–LXXII material remains an unpromoted comparison source; the next review should focus on distinct observations or consequences that are genuinely absent, not on importing length or repeating the arrival.
+
+**Status:** LXVI–LXVII location and presentation seam reviewed; no chapter replacement or alternate promotion. Remaining work is selective comparison of LXVII–LXXII and the later chapter-title/sequence reconciliation.

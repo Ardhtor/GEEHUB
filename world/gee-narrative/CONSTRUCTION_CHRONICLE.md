@@ -712,3 +712,14 @@ The file-backed plate room now has a stricter witness at its door. Before the ca
 This is a regression added to the existing synthetic camera-registration fixture, not a new renderer capability. It protects the rule that scene construction reads evidence and writes separate artifacts; it must not quietly alter the material from which it was made. The test change is committed as [03374b0de27cb2eb2a148a86ef1311bb0efe31db](https://github.com/Ardhtor/GEEHUB/commit/03374b0de27cb2eb2a148a86ef1311bb0efe31db). The test has not yet been executed locally or by CI, so its runtime result remains pending.
 
 The room still works with synthetic frames and masks. Their bytes can be protected without proving that the masks describe the correct anatomy. No new growth pixels, real-footage processing, Resolve session, or export are claimed. The next construction is to carry the production batch worker's genuine FFmpeg-derived receipt through the file-backed camera and scene-plate path, keeping this input immutability check in place.
+
+
+## 2026-12-30 — The plate room leaves every witness in its place
+
+The plate room already kept the source frames and their two masks intact. This pass widened the witness line. Once the camera has been measured and its artifact sealed, the test now takes fingerprints of the bridge manifest, the source-frame index, the segmentation sidecar, the camera-registration artifact, and the camera receipt as well. The plate builder is then allowed to work from those records. When it finishes, each is opened again and compared with its earlier digest.
+
+The distinction is small but consequential: the room may produce a new surface, coverage, unresolved regions, and donor history, but it may not rewrite the evidence that explains where those objects came from. The check now covers the records that bind the measurements, not only the pixels and masks themselves.
+
+The regression is committed as [570af0c2a20da7ba14175b482acb334e03d85c79](https://github.com/Ardhtor/GEEHUB/commit/570af0c2a20da7ba14175b482acb334e03d85c79). The construction state records its scope. The test has not yet run in a new package workflow, so this is a committed assertion rather than a claimed runtime result. The synthetic masks still do not prove anatomy; no growth render, local Resolve operation, or export is claimed.
+
+The next passage remains the production receipt: the camera and plate route must receive the persisted receipt from the FFmpeg-backed batch worker, not a hand-built substitute. The workshop keeps its source evidence untouched while that join is made.

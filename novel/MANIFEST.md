@@ -782,3 +782,7 @@ This is the beginning of a full-book editorial pass, not a claim that all chapte
 ## Publisher's Edition — manuscript formatting pass — 28 December 2026
 
 Standardized the paragraph presentation across Books I–V: narrative paragraphs now use the same two-em-space first-line indent, with consistent blank-line separation. Existing heading levels, dialogue, list structure, tables, and explicit metadata lines were retained rather than flattened into prose. This is a presentation pass; it does not certify the full line edit as complete.
+
+## Book V — Chapter LXXVIII, “The Man Who Kept Pace” — 30 December 2026
+
+At the western survey station, the company completes a controlled photographic test of the window and reviews the former office site plan. The images and geometry offer a possible source for the earlier figure but do not resolve Kirk's observation; the anomaly remains open. Outside the station, Kirk meets Gilford the Legend, who identifies himself as an archangel and says he has been following the men. Gilford does not claim to explain the window, interfere with the station's procedure, or demand belief. He asks to accompany the men and makes clear that his company can be declined. Kirk invites him to lunch and then to walk with the group toward the village. Gilford's first Book V appearance establishes him as a companion and guardian who keeps pace without directing the men's choices; his appearance, powers, history, and wider celestial relationships remain open.

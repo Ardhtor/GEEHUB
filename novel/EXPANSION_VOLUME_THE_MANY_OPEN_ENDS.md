@@ -5329,3 +5329,32 @@ LAST READ-BACK: VERIFIED
 &emsp;&emsp;The next session would go ahead with fewer players and a revised display. It would not settle the question of automation. It might not even produce enough material to support a useful comparison. But the people who had agreed to take part knew what was being recorded, the people who had withdrawn were no longer in the analysis, and the league had committed itself to treating an inconclusive result as inconclusive.
 
 &emsp;&emsp;The work had become slower. For the first time, that seemed like evidence that it was being done at the right speed.
+
+
+## Section LXXVI — The Session Without a Verdict
+
+&emsp;&emsp;The second practice session began with fewer players than the first. Priya read the revised information sheet aloud, including the withdrawal procedure, and asked each participant to confirm that the display showed the same events the study would retain. One player chose to leave before starting. Ellis closed the session record without asking why.
+
+&emsp;&emsp;The remaining runs were less uniform than the first set. A repeated interval appeared once during a deliberate pause and once after a player reached for a misplaced card. A sequence that had looked unusual in the summary view became ordinary when the surrounding actions were displayed. Another run remained difficult to interpret because the player had stopped to ask a rules question while the recording continued.
+
+&emsp;&emsp;“Can we classify that one?” Tyler asked.
+
+&emsp;&emsp;“We can classify the interruption,” Priya said. “We cannot classify the player's intention.”
+
+&emsp;&emsp;Ellis added a context note and left the result unlabelled. Martin watched the cursor hover over the old threshold. “If you put it through the original score, it flags.”
+
+&emsp;&emsp;“Then the original score flags it,” Ellis said. “That is all we know.”
+
+&emsp;&emsp;They compared the original and contextual views after the session. The contextual display made several sequences easier to describe, but it did not produce a reliable boundary between ordinary play and automation. The sample was still too small, the participants had chosen different practice styles, and the interruptions were not controlled. Priya wrote those limitations into the results before anyone could draft a conclusion.
+
+&emsp;&emsp;“Could we recruit more?” Tyler asked.
+
+&emsp;&emsp;“We can invite more,” Priya said. “We cannot make the people who declined into missing data that we are entitled to recover.”
+
+&emsp;&emsp;Martin nodded. “And we shouldn't keep changing the question until it gives us the answer we want.”
+
+&emsp;&emsp;The group agreed to one further invitation round, with no change to the consent terms or the analysis plan. If the sample remained too small, the study would close as inconclusive. The original configuration and its checksum stayed archived. The contextual branch remained exploratory and separate from any enforcement process.
+
+&emsp;&emsp;At the end of the evening, the players put the cards away and argued about a completely different game. Ellis was accused of counting too slowly. Priya said he was counting correctly, which was worse. Tyler offered to demonstrate a faster method and immediately lost track of his own score.
+
+&emsp;&emsp;The report remained unfinished. No player had been cleared or accused by the study. What they had learned was narrower: the threshold could flag ordinary sequences, context mattered, and the available sample did not justify a stronger claim. They left the room with the question still open and the people who had volunteered still in control of whether they returned.

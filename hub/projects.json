@@ -2298,5 +2298,41 @@
       "fiction"
     ],
     "summary": "Top-down open-city social sandbox set in a fictional adult gay social scene. Explore districts on foot or by car, meet fictional residents, visit venues, build reputation, earn cash, and record a portable activity log. Early playable vertical slice; no real people are represented as characters."
+  },
+  {
+    "id": "bruteforce",
+    "name": "BIG BRUTEFORCE",
+    "group": "game",
+    "status": "incubating",
+    "summary": "Compact mutation-engine prototype with push, mutate, rest, and runaway progression.",
+    "path": null,
+    "tags": [
+      "game",
+      "mutation",
+      "prototype"
+    ],
+    "related": [
+      "big-bruteforce"
+    ]
+  },
+  {
+    "id": "the-complex",
+    "name": "The Complex",
+    "group": "world",
+    "status": "incubating",
+    "summary": "Persistent creative environment where encounters become creations and creations transform.",
+    "path": null,
+    "tags": [
+      "world"
+    ],
+    "related": [
+      "beefythiq",
+      "muscle-myth",
+      "facility",
+      "vision-workspace",
+      "arthur-and-fingerlands",
+      "atlas",
+      "complex"
+    ]
   }
 ]

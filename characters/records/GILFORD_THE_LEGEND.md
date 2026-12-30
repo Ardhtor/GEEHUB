@@ -2,7 +2,7 @@
 
 ## Identity and status
 
-***Name:** Gilford the Legend  
+**Name:** Gilford the Legend  
 **Nature:** Archangel  
 **Status:** User-established fictional character; initial continuity record  
 **Role:** A celestial companion who follows the men across their worlds.

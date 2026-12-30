@@ -4693,3 +4693,11 @@ NICK: A detail returns in THE COMMON TABLE: A late arrival finds a place without
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was worlds/common-table/README.md.
 
 Rule: comparison can become differentiation
+
+### Pulse 599 — ATMOSPHERE / NORTHGATE LIBRARY / 2026-12-30T18:44:53.737471+00:00
+
+SETH: Northgate Library opens into an old reading hall of oak galleries, green-shaded lamps and deep window seats. Long tables are marked by generations of study, and the lower floor holds editing suites, scanning stations and a sound library.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Rule: approach extends geography

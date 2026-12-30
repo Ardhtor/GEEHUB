@@ -326,3 +326,16 @@ Reopened the creator-controlled Patreon sitemap and followed the December 7 entr
 ## 2026-12-23 — Public-source retrieval boundary
 
 Patreon sitemap opened successfully and the #82 post text was readable. The post's media and referenced #81 test remained locked. The X profile/media timeline and old Blogspot/MEGA payloads were not recovered or inspected during this pass. Evolution Forum page 7 was not newly expanded in this pass. Next recoverable step is authorized access to the #81/#82 media pair and an original-versus-remaster comparison; separately continue creator-post permalink enumeration and historical Blogspot/Flash payload recovery. Do not infer any media content from locked previews.
+
+
+## 2026-12-30 — Creator process evidence: #84–86
+
+- Re-inspected the existing repository corpus before editing. The October 26 Multiple Video Update was already indexed indirectly through #84–86 references, so enriched those records and added one dated post record rather than duplicating the post.
+- Followed the creator-controlled sitemap entry to the public text of Multiple Video Update. It identifies #86 Cock Growth Training, #85 After Glow Growth MM, and #84 Camping Growth WIP1.
+- Added creator-statement evidence that an LTX LoRA was made for the growth effect and used in multiple videos; MiniMax experiments were made and then paused. The creator says the last two videos in the batch were especially pleasing, without identifying those clips in the visible text.
+- Added the LTX-original / MiniMax-follow-up comparison for After Glow Growth. The creator describes reference-image methods intended to keep results fluid, says the experiment had good results, and states it was unfinished when they moved on.
+- Added #84 Camping Growth WIP1 and preserved the creator's explicit distinction: a slight nod to the older Forest Growth, not a reboot. The later #83 final post publication date remains 2026-11-19; publication order is not treated as production order.
+- Added technical questions for reference-image roles, continuity evaluation, LoRA application and training provenance. No model architecture, training set, prompts, settings, or exact clip-level LoRA usage is inferred.
+
+### Verification boundary
+The public creator text and sitemap chronology were inspected. Attached video/media and the member access link remain locked. No frame, audio, LoRA, training asset, reference image, or video payload was retrieved or inspected.

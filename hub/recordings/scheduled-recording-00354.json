@@ -1,0 +1,81 @@
+{
+  "id": "scheduled-recording-00354",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "northgate-library",
+  "position": {
+    "x": 48,
+    "y": 76,
+    "z": 0
+  },
+  "camera": {
+    "x": 48,
+    "y": 76,
+    "z": 1.7,
+    "heading": 222,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "joseph",
+    "scale": 25.18,
+    "priorScale": 25.06,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 25.18,
+    "clearance": 0.0397,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 1,
+    "relation": "CAMPUS AFTER HOURS",
+    "placeDescription": "An oak-galleried university library with reading rooms, archives, editing suites, sound collections and late-night study.",
+    "previousPlaceDescription": "A generous oak dining hall with seasonal food, fresh bread, a courtyard, and room for newcomers to settle in at their own pace."
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "common-table",
+      "name": "THE COMMON TABLE"
+    },
+    {
+      "type": "region",
+      "id": "northgate-library",
+      "name": "NORTHGATE LIBRARY"
+    },
+    {
+      "type": "relation",
+      "title": "CAMPUS AFTER HOURS"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 25.06,
+      "to": 25.18
+    },
+    {
+      "property": "location.regionId",
+      "from": "common-table",
+      "to": "northgate-library",
+      "relation": "CAMPUS AFTER HOURS"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0399,
+      "to": 0.0397
+    }
+  ],
+  "intent": "LONG PLAY / THE COMMON TABLE → NORTHGATE LIBRARY / JOSEPH",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 354,
+    "previousRegionId": "common-table",
+    "regionId": "northgate-library",
+    "relation": "CAMPUS AFTER HOURS",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 25.06,
+    "scaleBaselineTo": 25.18
+  },
+  "timestamp": "2026-12-30T15:40:01.684Z"
+}

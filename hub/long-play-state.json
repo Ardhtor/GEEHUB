@@ -4,12 +4,26 @@
   "status": "ACTIVE",
   "rule": "Each scheduled cycle advances the inherited world one step. Nothing is reset; each cycle appends memory and queues concrete renderer work.",
   "cadence": "15 minutes",
-  "cycle": 353,
-  "currentAgent": "andrew",
-  "currentRegion": "common-table",
-  "scale": 25.06,
-  "lastRun": "2026-12-30T11:40:07.117Z",
+  "cycle": 354,
+  "currentAgent": "joseph",
+  "currentRegion": "northgate-library",
+  "scale": 25.18,
+  "lastRun": "2026-12-30T15:40:01.684Z",
   "history": [
+    {
+      "cycle": 354,
+      "agent": "joseph",
+      "previousRegion": "common-table",
+      "region": "northgate-library",
+      "relation": "CAMPUS AFTER HOURS",
+      "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+      "priorScale": 25.06,
+      "scale": 25.18,
+      "recording": "scheduled-recording-00354",
+      "at": "2026-12-30T15:40:01.684Z",
+      "sceneArtifact": "./chronicles/scheduled-recording-00354.md",
+      "sceneStatus": "GENERATED FIELD CHRONICLE"
+    },
     {
       "cycle": 353,
       "agent": "andrew",
@@ -1215,22 +1229,10 @@
       "scale": 18.82,
       "recording": "scheduled-recording-00255",
       "at": "2026-11-30T13:13:49.900Z"
-    },
-    {
-      "cycle": 254,
-      "agent": "joseph",
-      "previousRegion": "colossal-escalation",
-      "region": "muscle-myth",
-      "relation": "THE CITY LEARNS HIS NAME",
-      "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-      "priorScale": 18.66,
-      "scale": 18.78,
-      "recording": "scheduled-recording-00254",
-      "at": "2026-11-30T02:52:57.253Z"
     }
   ],
-  "previousRegion": "lantern-market",
-  "relation": "THE LANTERNS COME ON",
+  "previousRegion": "common-table",
+  "relation": "CAMPUS AFTER HOURS",
   "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
   "regionVisits": {
     "deep-lore": 19,
@@ -1254,7 +1256,7 @@
     "northgate-university": 24,
     "bluewater-quay": 20,
     "lantern-market": 21,
-    "northgate-library": 15,
+    "northgate-library": 16,
     "athletic-commons": 14
   },
   "lastRegionAt": {
@@ -1277,14 +1279,14 @@
     "asset-intake-2026-11-03": "2026-11-03T23:58:00+01:00",
     "procession-of-two-accounts": "2026-11-04T12:02:15+01:00",
     "the-unentered-place": "2026-11-04T18:08:00+01:00",
-    "common-table": "2026-12-30T11:40:07.117Z",
+    "common-table": "2026-12-30T11:42:34.127166+00:00",
     "cedar-house": "2026-12-27T17:28:06.096193+00:00",
     "cat-gardens": "2026-12-19T20:10:27.513789+00:00",
     "founders-dormitory": "2026-12-19T16:52:19.867479+00:00",
     "northgate-university": "2026-12-29T10:04:33.664007+00:00",
     "bluewater-quay": "2026-12-29T23:43:21.330109+00:00",
     "lantern-market": "2026-12-30T03:47:57.978902+00:00",
-    "northgate-library": "2026-12-27T19:49:26.456598+00:00",
+    "northgate-library": "2026-12-30T15:40:01.684Z",
     "athletic-commons": "2026-12-29T02:34:45.027176+00:00"
   }
 }

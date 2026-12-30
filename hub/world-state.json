@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00353.json",
+  "activeRecording": "./recordings/scheduled-recording-00354.json",
   "activeEncounter": {
-    "regionId": "common-table",
-    "regionName": "THE COMMON TABLE",
+    "regionId": "northgate-library",
+    "regionName": "NORTHGATE LIBRARY",
     "subject": {
-      "agent": "andrew",
-      "scale": 25.06,
+      "agent": "joseph",
+      "scale": 25.18,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / LANTERN MARKET → THE COMMON TABLE / ANDREW",
+    "intent": "LONG PLAY / THE COMMON TABLE → NORTHGATE LIBRARY / JOSEPH",
     "continuity": [
       "face",
       "identity",
@@ -21,21 +21,21 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 24.98× → 25.06×",
-      "LANTERN MARKET → THE COMMON TABLE",
-      "relation: THE LANTERNS COME ON",
+      "scale 25.06× → 25.18×",
+      "THE COMMON TABLE → NORTHGATE LIBRARY",
+      "relation: CAMPUS AFTER HOURS",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
-    "previousRegionId": "lantern-market",
+    "previousRegionId": "common-table",
     "environment": {
-      "regionId": "common-table",
-      "description": "A generous oak dining hall with seasonal food, fresh bread, a courtyard, and room for newcomers to settle in at their own pace.",
-      "previousRegionId": "lantern-market",
-      "previousDescription": "A covered timber-and-glass arcade of food stalls, books, flowers, records, small makers, a fountain, and lantern-lit places to meet.",
-      "clearance": 0.0399
+      "regionId": "northgate-library",
+      "description": "An oak-galleried university library with reading rooms, archives, editing suites, sound collections and late-night study.",
+      "previousRegionId": "common-table",
+      "previousDescription": "A generous oak dining hall with seasonal food, fresh bread, a courtyard, and room for newcomers to settle in at their own pace.",
+      "clearance": 0.0397
     },
-    "narrativeArtifact": "./chronicles/scheduled-recording-00353.md",
+    "narrativeArtifact": "./chronicles/scheduled-recording-00354.md",
     "narrativeStatus": "GENERATED FIELD CHRONICLE"
   },
   "rendererContract": "./renderer-contract.json",
@@ -46,18 +46,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-12-30T11:40:07.117Z",
+  "snapshot": "2026-12-30T15:40:01.684Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 353,
-    "agent": "andrew",
-    "previousRegionId": "lantern-market",
-    "regionId": "common-table",
-    "relation": "THE LANTERNS COME ON",
+    "cycle": 354,
+    "agent": "joseph",
+    "previousRegionId": "common-table",
+    "regionId": "northgate-library",
+    "relation": "CAMPUS AFTER HOURS",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 24.98,
-    "scale": 25.06,
-    "recording": "scheduled-recording-00353",
-    "at": "2026-12-30T11:40:07.117Z"
+    "previousScale": 25.06,
+    "scale": 25.18,
+    "recording": "scheduled-recording-00354",
+    "at": "2026-12-30T15:40:01.684Z"
   }
 }

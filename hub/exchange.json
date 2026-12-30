@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-30T11:40:07.117Z",
+  "generated": "2026-12-30T15:40:01.684Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00354",
+      "at": "2026-12-30T15:40:01.684Z",
+      "from": "geehub-long-play",
+      "to": "joseph",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / THE COMMON TABLE → NORTHGATE LIBRARY / JOSEPH",
+      "body": "The world crossed the existing relation \"CAMPUS AFTER HOURS\" from THE COMMON TABLE into NORTHGATE LIBRARY. Scale increased from 25.06× to 25.18×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00354",
+      "live": true,
+      "regionId": "northgate-library",
+      "previousRegionId": "common-table",
+      "relation": "CAMPUS AFTER HOURS"
+    },
     {
       "id": "scheduled-long-play-00353",
       "at": "2026-12-30T11:40:07.117Z",
@@ -1487,21 +1502,6 @@
       "live": true,
       "regionId": "colossal-escalation",
       "previousRegionId": "muscle-myth",
-      "relation": "THE CITY LEARNS HIS NAME"
-    },
-    {
-      "id": "scheduled-long-play-00254",
-      "at": "2026-11-30T02:52:57.253Z",
-      "from": "geehub-long-play",
-      "to": "joseph",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / COLOSSAL ESCALATION → MUSCLE MYTH / JOSEPH",
-      "body": "The world crossed the existing relation \"THE CITY LEARNS HIS NAME\" from COLOSSAL ESCALATION into MUSCLE MYTH. Scale increased from 18.66× to 18.78×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00254",
-      "live": true,
-      "regionId": "muscle-myth",
-      "previousRegionId": "colossal-escalation",
       "relation": "THE CITY LEARNS HIS NAME"
     }
   ]

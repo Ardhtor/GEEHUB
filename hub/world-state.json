@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00354.json",
+  "activeRecording": "./recordings/scheduled-recording-00355.json",
   "activeEncounter": {
     "regionId": "northgate-library",
     "regionName": "NORTHGATE LIBRARY",
     "subject": {
-      "agent": "joseph",
-      "scale": 25.18,
+      "agent": "chase",
+      "scale": 25.22,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / THE COMMON TABLE → NORTHGATE LIBRARY / JOSEPH",
+    "intent": "LONG PLAY / THE COMMON TABLE → NORTHGATE LIBRARY / CHASE",
     "continuity": [
       "face",
       "identity",
@@ -21,7 +21,7 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 25.06× → 25.18×",
+      "scale 25.18× → 25.22×",
       "THE COMMON TABLE → NORTHGATE LIBRARY",
       "relation: CAMPUS AFTER HOURS",
       "room clearance recalibrated",
@@ -35,7 +35,7 @@
       "previousDescription": "A generous oak dining hall with seasonal food, fresh bread, a courtyard, and room for newcomers to settle in at their own pace.",
       "clearance": 0.0397
     },
-    "narrativeArtifact": "./chronicles/scheduled-recording-00354.md",
+    "narrativeArtifact": "./chronicles/scheduled-recording-00355.md",
     "narrativeStatus": "GENERATED FIELD CHRONICLE"
   },
   "rendererContract": "./renderer-contract.json",
@@ -46,18 +46,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-12-30T15:40:01.684Z",
+  "snapshot": "2026-12-30T18:43:56.605Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 354,
-    "agent": "joseph",
+    "cycle": 355,
+    "agent": "chase",
     "previousRegionId": "common-table",
     "regionId": "northgate-library",
     "relation": "CAMPUS AFTER HOURS",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 25.06,
-    "scale": 25.18,
-    "recording": "scheduled-recording-00354",
-    "at": "2026-12-30T15:40:01.684Z"
+    "previousScale": 25.18,
+    "scale": 25.22,
+    "recording": "scheduled-recording-00355",
+    "at": "2026-12-30T18:43:56.605Z"
   }
 }

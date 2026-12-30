@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-30T15:40:01.684Z",
+  "generated": "2026-12-30T18:43:56.605Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00355",
+      "at": "2026-12-30T18:43:56.605Z",
+      "from": "geehub-long-play",
+      "to": "chase",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / THE COMMON TABLE → NORTHGATE LIBRARY / CHASE",
+      "body": "The world crossed the existing relation \"CAMPUS AFTER HOURS\" from THE COMMON TABLE into NORTHGATE LIBRARY. Scale increased from 25.18× to 25.22×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00355",
+      "live": true,
+      "regionId": "northgate-library",
+      "previousRegionId": "common-table",
+      "relation": "CAMPUS AFTER HOURS"
+    },
     {
       "id": "scheduled-long-play-00354",
       "at": "2026-12-30T15:40:01.684Z",
@@ -1488,21 +1503,6 @@
       "regionId": "luke-bwomph",
       "previousRegionId": "deep-lore",
       "relation": "THE FACE REMAINS"
-    },
-    {
-      "id": "scheduled-long-play-00255",
-      "at": "2026-11-30T13:13:49.900Z",
-      "from": "geehub-long-play",
-      "to": "chase",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / MUSCLE MYTH → COLOSSAL ESCALATION / CHASE",
-      "body": "The world crossed the existing relation \"THE CITY LEARNS HIS NAME\" from MUSCLE MYTH into COLOSSAL ESCALATION. Scale increased from 18.78× to 18.82×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00255",
-      "live": true,
-      "regionId": "colossal-escalation",
-      "previousRegionId": "muscle-myth",
-      "relation": "THE CITY LEARNS HIS NAME"
     }
   ]
 }

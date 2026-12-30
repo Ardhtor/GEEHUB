@@ -1,0 +1,81 @@
+{
+  "id": "scheduled-recording-00355",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "northgate-library",
+  "position": {
+    "x": 48,
+    "y": 76,
+    "z": 0
+  },
+  "camera": {
+    "x": 48,
+    "y": 76,
+    "z": 1.7,
+    "heading": 245,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "chase",
+    "scale": 25.22,
+    "priorScale": 25.18,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 25.22,
+    "clearance": 0.0397,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 0.9400000000000001,
+    "relation": "CAMPUS AFTER HOURS",
+    "placeDescription": "An oak-galleried university library with reading rooms, archives, editing suites, sound collections and late-night study.",
+    "previousPlaceDescription": "A generous oak dining hall with seasonal food, fresh bread, a courtyard, and room for newcomers to settle in at their own pace."
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "common-table",
+      "name": "THE COMMON TABLE"
+    },
+    {
+      "type": "region",
+      "id": "northgate-library",
+      "name": "NORTHGATE LIBRARY"
+    },
+    {
+      "type": "relation",
+      "title": "CAMPUS AFTER HOURS"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 25.18,
+      "to": 25.22
+    },
+    {
+      "property": "location.regionId",
+      "from": "common-table",
+      "to": "northgate-library",
+      "relation": "CAMPUS AFTER HOURS"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0397,
+      "to": 0.0397
+    }
+  ],
+  "intent": "LONG PLAY / THE COMMON TABLE → NORTHGATE LIBRARY / CHASE",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 355,
+    "previousRegionId": "common-table",
+    "regionId": "northgate-library",
+    "relation": "CAMPUS AFTER HOURS",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 25.18,
+    "scaleBaselineTo": 25.22
+  },
+  "timestamp": "2026-12-30T18:43:56.605Z"
+}

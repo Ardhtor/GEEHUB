@@ -123,7 +123,8 @@ jobs:
           if (!agents.agents.some(agent=>agent.id==='gabe') || !reactions.agents.gabe || !reactionEngine.includes("id==='gabe'")) {
             throw new Error('Gabe must be represented in the named-agent and reaction systems.');
           }
-          if (agents.agents.length !== 6) throw new Error('Expected six named agents after adding Gabe.');
+          if (agents.agents.length !== 7) throw new Error('Expected seven named agents after adding Gilford.');
+          if (!agents.agents.some(agent => agent.id === 'gilford-the-legend' && agent.characterRecord === './characters/records/GILFORD_THE_LEGEND.md') || !reactions.agents['gilford-the-legend']) throw new Error('Gilford the Legend must be registered as an archangel companion.');
           const expanded = ['luke','tyler','chase','gabe','andrew'];
           for (const id of expanded) {
             const p = reactions.agents[id];

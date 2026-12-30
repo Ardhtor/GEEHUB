@@ -1,6 +1,25 @@
 {
-  "cycle": 421,
+  "cycle": 422,
   "events": [
+    {
+      "id": "northgate-campus-00422",
+      "cycle": 422,
+      "world_pulse": 591,
+      "at": "2026-12-30T03:47:58.162011+00:00",
+      "region": "northgate-university",
+      "title": "THE MUSIC SOCIETY REHEARSAL",
+      "kind": "music",
+      "participants": [
+        "Adrian Varga",
+        "Elliot Ward",
+        "Dan Roman"
+      ],
+      "description": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-30T03:47:58.162011+00:00",
+      "inscription": "same-event",
+      "inscription_source": "northgate-campus-engine"
+    },
     {
       "id": "northgate-campus-00421",
       "cycle": 421,
@@ -4578,50 +4597,31 @@
       "occurred_at": "2026-11-24T15:13:42.217811+00:00",
       "inscription": "same-event",
       "inscription_source": "northgate-campus-engine"
-    },
-    {
-      "id": "northgate-campus-00182",
-      "cycle": 182,
-      "world_pulse": 351,
-      "at": "2026-11-24T15:11:52.546328+00:00",
-      "region": "northgate-library",
-      "title": "THE ARCHIVE IS OPEN",
-      "kind": "archive",
-      "participants": [
-        "Marek Ionescu",
-        "Elliot Ward",
-        "Dan Roman"
-      ],
-      "description": "A student brings an old campus photograph into the archive room. The group identifies the building in the background and discovers that the covered passage once connected to a workshop that has since become the media suite. The university gains another small piece of its own memory.",
-      "status": "OCCURRED_AND_INSCRIBED",
-      "occurred_at": "2026-11-24T15:11:52.546328+00:00",
-      "inscription": "same-event",
-      "inscription_source": "northgate-campus-engine"
     }
   ],
   "attendance": {
-    "Dan Roman": 324,
+    "Dan Roman": 325,
     "Marek Ionescu": 227,
-    "Elliot Ward": 259,
+    "Elliot Ward": 260,
     "Noah Bell": 260,
-    "Adrian Varga": 258
+    "Adrian Varga": 259
   },
   "last_event": {
-    "id": "northgate-campus-00421",
-    "cycle": 421,
-    "world_pulse": 590,
-    "at": "2026-12-29T23:43:21.524524+00:00",
-    "region": "athletic-commons",
-    "title": "THE BODY CULTURE CONVERSATION",
-    "kind": "body-culture",
+    "id": "northgate-campus-00422",
+    "cycle": 422,
+    "world_pulse": 591,
+    "at": "2026-12-30T03:47:58.162011+00:00",
+    "region": "northgate-university",
+    "title": "THE MUSIC SOCIETY REHEARSAL",
+    "kind": "music",
     "participants": [
-      "Dan Roman",
-      "Noah Bell",
-      "Adrian Varga"
+      "Adrian Varga",
+      "Elliot Ward",
+      "Dan Roman"
     ],
-    "description": "After training, a few adult students stay in the recovery lounge, where the conversation turns to physiques, proportions, confidence and the strange importance people attach to measurements. Dan Roman takes the teasing in good humour, while Noah admits that he has spent too much time comparing himself with other men. The group is frank without turning anyone into a public score; each man decides what he is comfortable sharing. By the time they leave, the talk has become less about numbers and more about knowing one's own body.",
+    "description": "A rehearsal room door is left ajar. A small group works through a piece, stops, laughs at a missed entrance, and starts again. People passing along the gallery pause to listen before continuing across the quad.",
     "status": "OCCURRED_AND_INSCRIBED",
-    "occurred_at": "2026-12-29T23:43:21.524524+00:00",
+    "occurred_at": "2026-12-30T03:47:58.162011+00:00",
     "inscription": "same-event",
     "inscription_source": "northgate-campus-engine"
   },

@@ -198,7 +198,7 @@ The Kirk Expedition is an independent, unnumbered narrative. It follows the chan
 
 ## Book IV — The Office
 
-- [Book IV — Knowing What to Do in the Situation](./BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md) — Chapter XLVIII, “The Trial That Stayed Small,” keeps the Office's after-hours request bounded: door and alarm tests fail, no key or extended access is approved, and a two-week staffed document-handoff trial proceeds within existing shifts. Joseph's historical stair reference remains a lead, not a current building assessment.
+- [Book IV — Knowing What to Do in the Situation](./BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md) — now through Chapter LV, “The Second Copy.” The duplicate receipt demonstrates custody without exposing document contents, but the master wording still needs correction; the adjusted closer remains under observation, the alarm contact still fails, and the old stair reference awaits contractor evidence and inspection.
 
 
 ## Book V — The Things We Make of It

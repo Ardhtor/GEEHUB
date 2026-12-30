@@ -247,6 +247,42 @@
         "Does Seedream V5.5 edit individual frames before a separate video model, or participate in another pipeline?",
         "Can a matched original/remaster pair be obtained through authorized access to test detail, flicker, deformation, and shot continuity?"
       ]
+    },
+    {
+      "id": "minimax-after-glow-reference-fluidity-2026",
+      "date": "2026-10-26",
+      "subject": "After Glow Growth MM (#85)",
+      "evidence_type": "creator-statement",
+      "source": "https://www.patreon.com/hulumscave/posts/multiple-video-173400472",
+      "retrieved": "2026-12-30",
+      "claim": "Creator states the original After Glow Growth was made with LTX and #85 tested MiniMax. The creator describes testing different methods focused on good reference images to keep results fluid, reports some good results, and says the work remained unfinished when they moved on.",
+      "confidence": "high for visible creator statement; no direct-media confidence",
+      "media_inspected": false,
+      "limitations": "The post and media are member-gated beyond the visible text. No reference images, prompts, model settings, output video, frames, or motion continuity were inspected. 'Fluid' is the creator's qualitative description, not a measured result.",
+      "engineering_questions": [
+        "What roles did the reference images serve: identity, pose, scene, appearance, or motion?",
+        "How were reference images selected and ordered across a growth sequence?",
+        "What continuity failures did the creator seek to reduce, and how were they judged?",
+        "Can an authorized original LTX / MiniMax comparison be inspected at matched shots?"
+      ]
+    },
+    {
+      "id": "ltx-growth-lora-and-minimax-experiments-2026",
+      "date": "2026-10-26",
+      "subject": "Cock Growth Training (#86)",
+      "evidence_type": "creator-statement",
+      "source": "https://www.patreon.com/hulumscave/posts/multiple-video-173400472",
+      "retrieved": "2026-12-30",
+      "claim": "Creator says they made an LTX LoRA for the growth effect and used it in multiple videos. They also made several MiniMax experiments for the effect, then put that idea on hold because they felt good results were achievable without it; creator says the last two videos in the batch were particularly pleasing.",
+      "confidence": "high for visible creator statement; no direct-media or training-artifact confidence",
+      "media_inspected": false,
+      "limitations": "Training material and video attachments are locked. No LoRA file, dataset, captions, prompts, model version, training parameters, output clip, or comparative result was inspected. Do not infer the training corpus or assign the LoRA to particular named videos.",
+      "engineering_questions": [
+        "What was the training material previously posted, and can its public description be indexed without accessing restricted files?",
+        "Was the LoRA used as a persistent effect adapter or selectively per shot?",
+        "What evaluation led the creator to pause MiniMax experiments?",
+        "Do the creator's 'last two' refer to two clips within the batch or two separately posted outputs?"
+      ]
     }
   ],
   "material_inspection_fields": [

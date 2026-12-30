@@ -4,7 +4,7 @@ This is the navigation page for the individual character records. These files pr
 
 **Up:** [parent directory](../README.md) · [repository root](../../README.md) · [full directory map](../../docs/REPOSITORY_NAVIGATION.md)
 
-## Character records (33)
+## Character records (34)
 
 - [`ANDREW.md`](./ANDREW.md)
 - [`ARTHUR.md`](./ARTHUR.md)
@@ -19,6 +19,7 @@ This is the navigation page for the individual character records. These files pr
 - [`DORIAN_VALE.md`](./DORIAN_VALE.md)
 - [`DUSTY_BAKER.md`](./DUSTY_BAKER.md)
 - [`GABE.md`](./GABE.md)
+- [`GILFORD_THE_LEGEND.md`](./GILFORD_THE_LEGEND.md) — archangel companion who follows the men across their worlds.
 - [`GOD_DADDY_BOOK_III.md`](./GOD_DADDY_BOOK_III.md)
 - [`IAN_KISTNER.md`](./IAN_KISTNER.md)
 - [`JOEY.md`](./JOEY.md)

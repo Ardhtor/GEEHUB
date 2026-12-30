@@ -11,10 +11,10 @@ These are the latest source endpoints verified on 30 December 2026. They are not
 | Book | Current source | Latest verified endpoint |
 |---|---|---|
 | I — *The Road of Seven Wells* | [Rewritten Opening](./REWRITTEN_OPENING.md) | Chapter LXXII; principal candidate, still under source reconciliation |
-| II — *The Golden Lion and the Seven Great Houses* | [Golden Lion manuscript](../lore/MUSCLE_MYTH_GENTLE_KING_LION.md) | Chapter L — “The Stonewright's Visit” |
-| III — *The Many Open Ends* | [Manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) | Section LXXV — “The Players Who Were Asked” |
-| IV — *Knowing What to Do in the Situation* | [Manuscript](./BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md) | Chapter LIV — “The Receipt That Came Back” |
-| V — *The Things We Make of It* | [Manuscript](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) | Chapter LXXIX — “The Errand That Took Its Time” |
+| II — *The Golden Lion and the Seven Great Houses* | [Golden Lion manuscript](../lore/MUSCLE_MYTH_GENTLE_KING_LION.md) | Chapter LI — “The Water That Took Its Time” |
+| III — *The Many Open Ends* | [Manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) | Section LXXVI — “The Session Without a Verdict” |
+| IV — *Knowing What to Do in the Situation* | [Manuscript](./BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md) | Chapter LV — “The Second Copy” |
+| V — *The Things We Make of It* | [Manuscript](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) | Chapter LXXX — “The Box in the Records Room” |
 
 ## Novel manifest
 
@@ -203,4 +203,4 @@ The Kirk Expedition is an independent, unnumbered narrative. It follows the chan
 
 ## Book V — The Things We Make of It
 
-- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter XL, “The Work That Could Be Signed.” The two-week shipping schedule trial concludes with the schedule retained, a dispatch-update control, revised storage plan, stop-work authority, and a one-month review. The cart remains out pending a correct part and loaded inspection. Robert's contractor estimate remains unsigned pending corrected quantities and qualified drainage review.
+- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter LXXX, “The Box in the Records Room.” Robert has supervised access to an estate archive box, but the missing station photograph has not been found. Further document inspection requires a written list; a separate station-observation request remains pending. Gilford continues as a companion by invitation, and the window anomaly remains unresolved.

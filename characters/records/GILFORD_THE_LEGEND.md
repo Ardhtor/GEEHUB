@@ -2,7 +2,7 @@
 
 ## Identity and status
 
-**Name:** Gilford the Legend  
+***Name:** Gilford the Legend  
 **Nature:** Archangel  
 **Status:** User-established fictional character; initial continuity record  
 **Role:** A celestial companion who follows the men across their worlds.
@@ -50,6 +50,15 @@ Gilford may accompany the men through unfamiliar places, remain nearby during di
 When immediate danger arises, he may act decisively. Outside such moments, he offers rather than commands. He respects refusal, privacy, independent relationships, and the right to take a path he would not have chosen.
 
 Do not use him as an omniscient surveillance system, a universal solution, a substitute for the men's own skills, or an excuse to remove consequences. His companionship should deepen the world rather than make it frictionless.
+
+
+
+## First narrative appearances
+
+- [Book V, Chapter LXXVIII — “The Man Who Kept Pace”](../../novel/BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md): Gilford meets Kirk and the group outside the western survey station. He identifies himself as an archangel who has been following the men, distinguishes companionship from surveillance, and asks permission to walk with them. He does not claim to explain the station's unresolved window observation.
+- [Book V, Chapter LXXIX — “The Errand That Took Its Time”](../../novel/BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md): Gilford shares an ordinary village afternoon, accepts a postcard from Kirk, walks with him by the stream, and joins the others again. The scenes establish that Gilford has ordinary preferences and fatigue, can choose rest, and does not need to dominate the group's activities.
+
+These appearances establish conduct and immediate relationships, not a complete origin story or a final account of his celestial abilities.
 
 ## Canon facts, provisional material, and open questions
 

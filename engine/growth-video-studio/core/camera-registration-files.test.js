@@ -436,6 +436,16 @@ test("rebuilds and persists a scene plate from the exact camera-registered sourc
       return files.map(async file => ({ file, sha256: digest(await readFile(file)) }));
     }));
     const camera = await runRegistration(fixture);
+    const persistedEvidence = [
+      fixture.manifestPath,
+      fixture.indexPath,
+      fixture.sidecarPath,
+      fixture.outputPath,
+      camera.receiptPath
+    ];
+    for (const file of persistedEvidence) {
+      protectedInputs.push({ file, sha256: digest(await readFile(file)) });
+    }
     const result = await buildTemporalScenePlateFromFiles({
       manifestPath: fixture.manifestPath,
       segmentationFrameSetId: "segmentation-camera-file-test",

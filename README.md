@@ -11,6 +11,7 @@ The Tractus is the continuity model underneath that work. It connects events, pl
 - [Open the geographic Atlas](worldspace/maps.html) — territories, places, routes, and mapped story geography.
 - [Open the Casebook](casebook.html) — a branching world experience with locally saved browser state.
 - [Project Workbench](docs/PROJECT_WORKBENCH.md) — resume active projects from their actual working files.
+- [Finishing Queue](docs/FINISHING_QUEUE.md) — concrete unfinished work, next operations, and acceptance tests.
 - [Project Atlas](PROJECT_ATLAS.md) — browse the wider project constellation.
 
 ## Play
@@ -24,7 +25,8 @@ The Tractus is the continuity model underneath that work. It connects events, pl
 - [Universal Growth Engine](docs/GROWTH.md) — the shared process for encounter, observation, research, interpretation, experiment, growth, review, and integration.
 - [Unified Tool Layer](docs/UNIFIED_TOOL_LAYER.md) — task-level tools that compose the home page's existing executable engines.
 - [Image Worker](docs/IMAGE_WORKER.md) — create images or edit a selected source image through the local visual engine.
-- [Blender Image Studio](engine/blender-image-studio.html) — build editable 3D character images and retain the Blender scene alongside each render.\n- [HyperPhysique Rig](docs/BLENDER_HYPERPHYSIQUE_RIG.md) — add a reusable pose armature and proportion-preserving growth controls to a generated character scene.
+- [Blender Image Studio](engine/blender-image-studio.html) — build editable 3D character images and retain the Blender scene alongside each render.
+- [HyperPhysique Rig](docs/BLENDER_HYPERPHYSIQUE_RIG.md) — add a reusable pose armature and proportion-preserving growth controls to a generated character scene.
 - [HyperPhysique Blender Rig](engine/BLENDER_HYPERPHYSIQUE_RIG.md) — add a reusable pose armature and staged muscle-growth controls to a generated character.
 - [Anticipatory Presence](docs/ANTICIPATORY_PRESENCE.md) — how the hub prepares relevant possibilities before an explicit touch, and how user and assistant contributions change the environment.
 - [Tractus Preference Engine](docs/TRACTUS_PREFERENCE_ENGINE.md) — how creative work is selected, shaped, self-reviewed, and calibrated from explicit feedback.

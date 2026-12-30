@@ -8172,3 +8172,38 @@
 &emsp;&emsp;When the meeting ended, Peter took the sample receipt with him. Mara returned the shift book. The maintenance lead carried the failed door report back to the workshop. God Daddy collected the empty cups, and Santa came in to ask whether anyone wanted another plate of rolls.
 
 &emsp;&emsp;Kirk stayed to help. Joseph stayed too. They worked at the same table without needing to decide what that meant. Outside, the corridor light held steady. The door still needed work. The Office had learned how to receive a document more honestly, and it had not mistaken that improvement for permission to do anything else.
+
+
+## Chapter LV — The Second Copy
+
+&emsp;&emsp;Mara used the revised receipt during the next staffed shift. Peter brought a sealed envelope, asked for proof of delivery, and waited while she entered the three custody stages. The first copy went with him. The duplicate stayed in the shift book, its number visible but the envelope's contents absent from the record.
+
+&emsp;&emsp;“That is enough,” Peter said after reading it. “I can show that it arrived and who took responsibility for it. I don't need the Office to tell anyone what is inside.”
+
+&emsp;&emsp;Mara asked him to check the time and the spelling of his name. He corrected one letter. The correction was initialled on both copies, and the duplicate was secured in the ordinary file. The handoff had worked without extending the shift or giving Peter access to the room beyond the desk.
+
+&emsp;&emsp;Andrew reviewed the record the following morning. The sequence was legible, but one line still used the word “accepted” where the procedure required “secured.” He returned the form to Mara for correction and asked that the wording be changed on the blank master before another trial. No one treated the completed delivery as proof that the Office had accepted the request itself.
+
+&emsp;&emsp;The maintenance lead arrived with a separate report. The door closer now returned the door to its frame, but the alarm contact did not register consistently when the latch settled. The closer could remain in service under observation; the alarm could not. The lead proposed replacing the contact and repeating the full open-close sequence under ordinary use.
+
+&emsp;&emsp;“Can we call the door fixed?” God Daddy asked.
+
+&emsp;&emsp;“We can call the closer adjusted,” the lead replied. “The alarm is still a failure.”
+
+&emsp;&emsp;“A precise answer. I approve.”
+
+&emsp;&emsp;Santa set down a bowl of oranges and a plate of toast. “Then eat before you start another argument with the door.”
+
+&emsp;&emsp;Kirk came in while Andrew was marking the corrected form. Joseph moved a chair out from the table, leaving Kirk to decide whether to take it. He did, and asked what had changed.
+
+&emsp;&emsp;“The receipt now proves custody without exposing the document,” Andrew said. “One word on the master form still needs correcting.”
+
+&emsp;&emsp;“And the door?”
+
+&emsp;&emsp;“Closer adjusted. Alarm not reliable.”
+
+&emsp;&emsp;Kirk looked at the maintenance report. “So the Office has two different answers.”
+
+&emsp;&emsp;“It has the answers the tests support,” Joseph said.
+
+&emsp;&emsp;They stayed at the table while the others finished breakfast. The handoff trial could continue after the master form was corrected. The door remained under observation, the alarm awaited replacement, and the old stair reference still lacked its contractor report and physical inspection. Andrew entered each condition separately. The Office had improved one small service without making the improvement stand in for the rest.

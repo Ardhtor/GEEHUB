@@ -91,6 +91,25 @@ export function buildPhysiquePrompt({ character, profile, scene, growthState, re
       ].filter(Boolean).join(". ")
     : "";
 
+  // Pectoral escalation is opt-in, never a global default for every character.
+  const growthFocus = [
+    growthState?.focus,
+    growthState?.emphasis,
+    growthState?.dimensions,
+    growthState?.changes
+  ].flat(Infinity).filter(value => typeof value === "string").join(" ").toLowerCase();
+  const pectoralFocus = growthState?.pectorals === true
+    || /pecs?|pectorals?|chest[- ]focused|chest hypertrophy/.test(growthFocus);
+  const pectoralGrowthDirective = pectoralFocus
+    ? [
+        "PECTORAL EMPHASIS — EXTREME CHEST GROWTH IS THE REQUESTED CHANGE.",
+        "Make both pectorals extraordinarily large, thick, broad and deeply projecting, with massive rounded fullness that visibly dominates the upper torso and foreground when the camera is close.",
+        "Build the chest as two enormous, anatomically connected muscle masses: clear natural separation at the sternum, continuous upper and lower pectoral volume, broad outer sweep into the anterior deltoids, and believable attachment to the ribcage and shoulder girdle.",
+        "Increase chest depth and width substantially while keeping the neck, shoulders, arms, ribcage and remaining torso structurally connected and proportionally coherent. The pecs may be the unmistakable focal point; do not turn them into detached spheres or disconnected implants.",
+        "Preserve the source man's face, head size, expression, hair, skin character, body hair, identifying accessories, pose and scene unless the request explicitly changes them."
+      ].join(" ")
+    : "";
+
   const appealDirective = buildMasculineAppealDirective(appealModel);
   const prompt = [
     appealDirective,
@@ -104,13 +123,14 @@ export function buildPhysiquePrompt({ character, profile, scene, growthState, re
     section("Reference transfer policy", profile.transferPolicy),
     section("Scene", sceneText),
     section("Growth state", growthText),
+    pectoralGrowthDirective,
     section("Confidence boundary — do not invent unresolved details", profile.unresolved)
   ].filter(Boolean).join("\n\n");
 
   const negativePrompt = [
     "generic bodybuilder substitute",
     "identity drift, changed face, changed head proportions",
-    "disconnected muscle lumps, single spherical pec balloons, flat slab chest, floating pectoral halves, exaggerated cleavage trench, impossible pectoral insertions, broken joints",
+    "disconnected muscle lumps, detached spherical pectoral masses, flat slab chest, floating pectoral halves, exaggerated cleavage trench, impossible pectoral insertions, broken joints",
     "plastic skin, waxy skin, triangular lattice, crosshatch surface artifacts",
     "flattened chest in side view, shrinking legs when seated, inconsistent back",
     "unearned extreme conditioning, arbitrary proportions, fabricated anatomical detail",
@@ -131,6 +151,7 @@ export function buildPhysiquePrompt({ character, profile, scene, growthState, re
       masculineAppealModel: appealModel.schema || null,
       appealPriority: appealModel.priority || "centerpiece",
       pectoralAnatomy: appealModel.dimensions?.find(item => item.id === "physique")?.pectorals || null,
+      pectoralGrowthEmphasis: pectoralFocus,
       transferPolicy: profile.transferPolicy,
       reviewRequired: true
     }

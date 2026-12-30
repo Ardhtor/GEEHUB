@@ -11144,3 +11144,187 @@
 &emsp;&emsp;Gilford fell into step beside him. The others joined them in their own time. No one asked him to prove what he was. No one agreed that he had explained the window. The station still had an unresolved observation, the old office still had a missing photograph, and the road remained an ordinary road beneath their feet.
 
 &emsp;&emsp;But there was another man walking with them now, and he had asked to be allowed to keep pace.
+
+## Chapter LXXIX — The Errand That Took Its Time
+
+&emsp;&emsp;The village shop was halfway down the high street, between a pharmacy with a faded green sign and a narrow doorway that led to the upstairs rooms of a solicitor. Chase reached it first and held the door open with his shoulder. A bell rang above them. Warm air, coffee, and the smell of oranges came out into the afternoon.
+
+&emsp;&emsp;“Right,” he said. “We need something for later.”
+
+&emsp;&emsp;“We need several things for later,” Michael replied. “Some of us are capable of planning beyond the next pastry.”
+
+&emsp;&emsp;“I planned breakfast.”
+
+&emsp;&emsp;“You bought six crackers.”
+
+&emsp;&emsp;“And they were excellent crackers.”
+
+&emsp;&emsp;The shopkeeper looked up from a box of apples. He was a compact older man with a pencil behind one ear. His gaze moved across the group and paused at Gilford, not with alarm but with the mild curiosity reserved for a face one did not recognise.
+
+&emsp;&emsp;“You staying at the inn?” he asked.
+
+&emsp;&emsp;“For a little while,” Kirk said.
+
+&emsp;&emsp;“Then you'll have found the kettle. Takes its time.”
+
+&emsp;&emsp;“We have,” Robert said. “It has character.”
+
+&emsp;&emsp;“That's what people say when they can't replace it.”
+
+&emsp;&emsp;Chase had already found the shelves of biscuits. Dusty took the basket from him before he could fill it with whatever happened to have the most colourful wrapper. Michael went to look for proper bread. Joseph stopped at the counter to ask whether the shop still sold the local paper. Luke was reading a handwritten notice about a footpath closure. Kirk remained near the door with Gilford, letting the others spread through the narrow aisles.
+
+&emsp;&emsp;“You don't seem surprised by us,” Kirk said.
+
+&emsp;&emsp;The shopkeeper shrugged. “People come through. Some are in a hurry, some aren't. You look like you haven't decided which.”
+
+&emsp;&emsp;“That's accurate.”
+
+&emsp;&emsp;“Good. There's no prize for deciding quickly.”
+
+&emsp;&emsp;Gilford was studying a small rack of postcards. The images showed the village church, the old bridge, a hill with a line of trees, and a view of the station road taken in summer. He picked up the last one, then put it back without turning it over.
+
+&emsp;&emsp;“Anything you like?” Kirk asked.
+
+&emsp;&emsp;“The hill.”
+
+&emsp;&emsp;“Why?”
+
+&emsp;&emsp;“It looks different from here.”
+
+&emsp;&emsp;Kirk took the postcard down. The hill in the picture was the same one they had passed on the way from the station, but the photograph had been taken from the other side. The trees made a dark seam along its ridge. There was a footpath, barely visible, that crossed the lower slope.
+
+&emsp;&emsp;“We came past that,” Kirk said.
+
+&emsp;&emsp;“Yes.”
+
+&emsp;&emsp;“You knew it was there?”
+
+&emsp;&emsp;“I knew the hill. I didn't know the path had been kept open.”
+
+&emsp;&emsp;Kirk turned the card over. The caption named the route and gave a short note about a public right of way. A small printed line said the path was temporarily diverted near a farm entrance. He handed it to Gilford.
+
+&emsp;&emsp;“You can have it.”
+
+&emsp;&emsp;Gilford looked at him. “Are you sure?”
+
+&emsp;&emsp;“It's a postcard.”
+
+&emsp;&emsp;“That doesn't make it yours to give.”
+
+&emsp;&emsp;Kirk smiled faintly. “I was going to pay for it.”
+
+&emsp;&emsp;“Then I accept.”
+
+&emsp;&emsp;He carried it to the counter with the others. The shopkeeper rang up bread, cheese, apples, coffee, tea, a jar of mustard, two packets of biscuits, and the postcard. Chase tried to add a tin of sweets. Dusty removed it. Chase put it back. Michael removed it again.
+
+&emsp;&emsp;“You're all making this very difficult,” Chase said.
+
+&emsp;&emsp;“We're making it affordable,” Dusty replied.
+
+&emsp;&emsp;The shopkeeper watched them with quiet amusement. “You could take the sweets and eat them on the walk.”
+
+&emsp;&emsp;“Thank you,” Chase said.
+
+&emsp;&emsp;“I didn't say I'd pay for them.”
+
+&emsp;&emsp;Joseph laughed. “He's learning.”
+
+&emsp;&emsp;They settled the bill. Gilford reached for his own coins, but Kirk had already paid for the postcard. He did not make a ceremony of it. Gilford thanked him, folded the card into the inside pocket of his coat, and waited while the bags were divided. Michael took the heavier one. Luke carried the bread. Joseph had the paper. Chase had somehow ended up with the sweets after all, and Dusty had decided it was not worth another argument.
+
+&emsp;&emsp;Outside, the afternoon had turned bright. The high street sloped toward a small square where a stone trough stood beneath a plane tree. A few people sat on the bench. A delivery van was parked with its rear doors open, and a woman in a blue coat was trying to persuade a terrier to move away from the wheel.
+
+&emsp;&emsp;The men stopped without deciding to stop. Robert needed to check a message from the estate office. Michael wanted to find the hardware shop. Chase had seen a bakery sign and was considering whether the group needed another meal. Luke was still thinking about the footpath notice. Joseph asked the others what they wanted to do.
+
+&emsp;&emsp;“I'm going to look at the hardware shop,” Michael said. “Anyone coming?”
+
+&emsp;&emsp;Dusty went with him. Luke wanted to read the diversion notice at the parish board. Robert said he would walk back to the inn after sending his message. Chase announced that he was going to investigate the bakery, though nobody had asked him to conduct an investigation. Joseph stayed by the trough, watching the water run into the drain.
+
+&emsp;&emsp;Gilford remained beside Kirk.
+
+&emsp;&emsp;“You can go with them,” Kirk said.
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;“You don't have to stay with me just because I was the first one you spoke to.”
+
+&emsp;&emsp;“I am not assigning myself to you.” Gilford looked toward the square. “I am here because I would like to spend some time with you. If you would rather be alone, say so.”
+
+&emsp;&emsp;Kirk considered the answer. It did not ask him to reassure Gilford or to make the decision easier. “Walk with me, then. I want to see where that path goes.”
+
+&emsp;&emsp;They crossed the square and followed the lane behind the church. The path notice had been accurate: a temporary diversion took them around a farm entrance, then returned them to the old route beside a low stone wall. The ground was firm underfoot. A pair of walkers came the other way, carrying small daypacks. They greeted Kirk and Gilford and continued without slowing.
+
+&emsp;&emsp;“Do you ever get tired of following?” Kirk asked.
+
+&emsp;&emsp;“Yes.”
+
+&emsp;&emsp;Kirk glanced at him. “I expected a more impressive answer.”
+
+&emsp;&emsp;“I can give you one, but it would be less true.”
+
+&emsp;&emsp;“What do you do when you're tired?”
+
+&emsp;&emsp;“Stop. Rest. Find somewhere quiet. Sometimes I go where no one is asking anything of me.”
+
+&emsp;&emsp;“And then you come back?”
+
+&emsp;&emsp;“If I still want to.”
+
+&emsp;&emsp;Kirk looked ahead. The path ran along the wall and then dipped toward a shallow stream. Beyond it, the hill rose toward the line of trees on the postcard. The route was not difficult, but it had enough turns that the village disappeared behind them sooner than he expected.
+
+&emsp;&emsp;“I think I understand why you chose this one,” he said.
+
+&emsp;&emsp;“Because it goes somewhere?”
+
+&emsp;&emsp;“Because it doesn't insist on getting there.”
+
+&emsp;&emsp;Gilford looked at the stream. “That is a good quality in a path.”
+
+&emsp;&emsp;They stopped on the little bridge. Water moved over stones, carrying a few leaves beneath the boards. Kirk rested his hands on the rail. Gilford stood beside him, not touching him, not watching the road behind them. He looked at the water as though he had nowhere else he needed to be.
+
+&emsp;&emsp;“You said you were an archangel,” Kirk said. “What does that mean when you're not introducing yourself?”
+
+&emsp;&emsp;“It means I have responsibilities that are larger than this afternoon.”
+
+&emsp;&emsp;“And smaller?”
+
+&emsp;&emsp;“It means I still have to decide what to do with an afternoon.”
+
+&emsp;&emsp;Kirk nodded. “That's better.”
+
+&emsp;&emsp;“You wanted a definition?”
+
+&emsp;&emsp;“I wanted to know whether the title leaves room for a person.”
+
+&emsp;&emsp;Gilford turned toward him. “It has to.”
+
+&emsp;&emsp;They stayed until the walkers returned along the path and passed them again. Then they turned toward the village. By the time they reached the square, the others had begun to gather near the trough. Michael had bought a small tool he insisted the inn would need. Dusty said the inn did not need it. Chase had a paper bag from the bakery and the expression of a man who had won a private argument. Luke had copied the footpath notice into his notebook. Joseph had found a dry place to sit and had been talking to the woman with the terrier.
+
+&emsp;&emsp;“There you are,” Chase said. “We were about to send out a search party.”
+
+&emsp;&emsp;“You would have got lost,” Kirk said.
+
+&emsp;&emsp;“Not with Gilford.”
+
+&emsp;&emsp;Gilford looked at him. “I don't know the village as well as you think.”
+
+&emsp;&emsp;“You're an archangel. Surely there's a map.”
+
+&emsp;&emsp;“There are maps. They are not always helpful.”
+
+&emsp;&emsp;“That's the most reassuring thing you've said.”
+
+&emsp;&emsp;They walked back to the inn together. The bags had grown heavier, the afternoon had shortened, and the station's unresolved questions remained where they had left them. Robert had received a reply: the missing photograph might be in a storage box at the estate office, but no one could promise it would be found that day. He would check in the morning. The men agreed to return to the station only after the next observation session had been approved.
+
+&emsp;&emsp;At the inn, Gilford put the postcard on the table beside Kirk's notebook. He had not written on it. The image of the hill faced upward, its path barely visible beneath the trees.
+
+&emsp;&emsp;“You can keep it,” Kirk said.
+
+&emsp;&emsp;“I intend to.”
+
+&emsp;&emsp;“You don't have to make it important.”
+
+&emsp;&emsp;“I don't think I am.” Gilford touched the edge of the card. “I like having something that reminds me where I spent an afternoon.”
+
+&emsp;&emsp;Kirk looked at the postcard, then at the men unpacking the food. Michael had already begun explaining why the new tool would be useful. Dusty was unconvinced. Chase opened the bakery bag. Joseph asked whether anyone wanted tea. Luke set the copied notice beside the station notes, careful not to mix the two records.
+
+&emsp;&emsp;Gilford had not changed the shape of their day. He had walked with them, bought a postcard, and found a place at the table. The men had done the rest themselves.

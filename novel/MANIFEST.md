@@ -790,3 +790,11 @@ At the western survey station, the company completes a controlled photographic t
 ## Book V — Chapter LXXIX, “The Errand That Took Its Time” — 30 December 2026
 
 Gilford spends his first ordinary afternoon with the men in the village. A shop errand, a postcard of the nearby hill, and a walk with Kirk establish his companionship through small choices rather than supernatural display. The group divides naturally to pursue separate errands and regathers at the square. Gilford's archangel title does not erase his ordinary preferences, fatigue, or need to choose how he spends his time. The station's window observation remains unresolved; the missing photograph may be in estate storage, and another visit awaits approval. The men return to the inn with their own work and plans intact.
+
+## Book II — Chapter L, “The Stonewright's Visit” — 30 December 2026
+
+The workshop's current stonewright visits the upper hatch with two experienced masons. Her inspection confirms the visible measurements and identifies two periods of masonry, with a harder later mortar that may redirect strain. She cannot certify the curb or infer the buried far support; the foundation drawing and a post-rain water reading remain necessary. No lifting frame is specified, no excavation or lifting is authorised, and the hatch remains closed. The stonewright will provide a limited written estimate for survey and records work, with any repair or lifting design conditional on further evidence.
+
+## Book III — Section LXXV, “The Players Who Were Asked” — 30 December 2026
+
+The league invites a broader, voluntary practice study after the Martin review. Participants receive clear information about captured data, retention, anonymity, and withdrawal; withdrawals are honoured even when they reduce the sample. The first session shows that similar timing intervals arise in varied ordinary play, while the existing summary score hides surrounding context. Ellis preserves the original configuration and creates a separate analysis branch with a contextual display. The sample remains small and cannot support enforcement. An inconclusive result is explicitly barred from being treated as permission to proceed.

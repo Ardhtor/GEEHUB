@@ -10834,3 +10834,313 @@
 &emsp;&emsp;The room loosened around the familiar dispute. Joseph began stacking the mugs. Chase offered to make breakfast if nobody objected to an experimental approach to eggs. Dusty objected immediately. Robert gathered the observation sheets and placed them in the locked cabinet, keeping Kirk's original description separate from the later accounts.
 
 &emsp;&emsp;Behind the curtain, the window held only darkness. The old office had not returned. The man had not come through. For the moment, the station contained the people who had arrived in it, and that was enough to let them go to bed.
+
+## Chapter LXXVIII — The Man Who Kept Pace
+
+&emsp;&emsp;The next morning, the station window showed them only the room.
+
+&emsp;&emsp;Robert had arrived before the others with a roll of opaque film, a camera stand, and the maintenance folder Ellis had promised to find. He had not slept particularly well. The old office had occupied his thoughts in the way an unfinished measurement did: not frightening, exactly, but unwilling to stay in the place where he had put it. He had checked the folder twice on the drive over, although he knew perfectly well what it contained.
+
+&emsp;&emsp;“You brought the whole office,” Michael said when he came in.
+
+&emsp;&emsp;“Only the parts that fit in the vehicle.”
+
+&emsp;&emsp;“That's reassuring.”
+
+&emsp;&emsp;Chase set a paper bag on the table. “Breakfast. Before anyone starts looking at glass and forgetting that he's a mammal.”
+
+&emsp;&emsp;“What's in it?” Dusty asked.
+
+&emsp;&emsp;“Food.”
+
+&emsp;&emsp;“That's not an answer.”
+
+&emsp;&emsp;“It is if you're hungry.”
+
+&emsp;&emsp;There were bacon rolls, two cheese pastries, a packet of apples, and a paper cup of coffee that had already begun to leak. Luke rescued the cup before it reached the observation sheets. Chase said he had planned for that possibility. Nobody believed him.
+
+&emsp;&emsp;They ate first. Robert let them. The window could wait until the room had become a place where people had breakfast again. When the bags were folded and the cups cleared, he explained the test: they would photograph the glass from a fixed position, change the lighting inside and outside, and compare the result with the old site plan. The curtain would remain open only while the camera was running. Nobody would stand close enough to mistake a reflection for a person at the other side.
+
+&emsp;&emsp;“And if we see him?” Chase asked.
+
+&emsp;&emsp;“We record what appears.”
+
+&emsp;&emsp;“You make that sound very dull.”
+
+&emsp;&emsp;“Dull is underrated.”
+
+&emsp;&emsp;Kirk stood beside the table, looking at the covered camera lens. He had slept, but the image from the night before had not entirely left him. It was not the shape itself that bothered him. He had seen odd reflections before. It was the certainty that had come with the first sight of it, followed by the uncertainty everyone else had brought into the room. He could not make their accounts agree, and he did not want to.
+
+&emsp;&emsp;“I'll take the first observation,” he said.
+
+&emsp;&emsp;Robert nodded. “From the marker. Don't move closer to the glass.”
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;“I'm saying it to everyone.”
+
+&emsp;&emsp;“You say that a lot.”
+
+&emsp;&emsp;“It keeps being necessary.”
+
+&emsp;&emsp;They set the camera, checked the frame, and switched off the overhead lights. The window became a dark rectangle. Beyond it, the old office site was difficult to distinguish from the slope and the trees. Kirk stood at the marked position with his hands loose at his sides. He did not search for a person. He looked at the glass, then at the space beyond it, then back again.
+
+&emsp;&emsp;Nothing appeared.
+
+&emsp;&emsp;The camera ran for five minutes. Robert changed the angle of the exterior lamp by a small amount and ran it again. The glass returned the room in layers: the table, the hooks, the pale notice, the men waiting behind the marker. In one frame, the coat on the hook seemed to have a shoulder. In another, the heater cable made a narrow vertical line that could be mistaken for a leg if someone wanted it badly enough. They saved both images and labelled them without interpretation.
+
+&emsp;&emsp;“That's it?” Chase said.
+
+&emsp;&emsp;“That's what happened,” Robert replied.
+
+&emsp;&emsp;“I was hoping for a little more.”
+
+&emsp;&emsp;“You can hope. The record doesn't have to.”
+
+&emsp;&emsp;Ellis's folder contained a site plan, two maintenance notes, and a photograph of the former office. The building had stood farther down the slope than Kirk had imagined. Its window faced the station at an angle that made a reflection possible, though not quite in the place where Kirk had seen the figure. The photograph showed no person. A narrow door stood open, and a chair had been left just inside. Someone had written a date on the back, but the handwriting was too faint to read.
+
+&emsp;&emsp;“There,” Robert said, placing the photograph beside the plan. “A plausible source for the reflection. Not proof that it accounts for last night.”
+
+&emsp;&emsp;Kirk leaned over the table. “The window in the photograph is on the other side.”
+
+&emsp;&emsp;“Yes.”
+
+&emsp;&emsp;“So if it reflected, we'd be seeing the room from the wrong angle.”
+
+&emsp;&emsp;Dusty moved the photograph. “Unless the old plan is oriented differently.”
+
+&emsp;&emsp;Robert checked the north arrow. It was not. They looked again. The photograph could explain why the old office had been remembered, but it did not settle the geometry. Robert wrote that down and asked Ellis to see whether a second photograph existed.
+
+&emsp;&emsp;“We have an ordinary explanation that doesn't quite fit,” Joseph said.
+
+&emsp;&emsp;“We have a possible source and an incomplete comparison,” Robert corrected.
+
+&emsp;&emsp;“That's what I meant.”
+
+&emsp;&emsp;“I know. I'm trying to keep the nouns honest.”
+
+&emsp;&emsp;Chase leaned back. “The nouns are doing very well. It's the rest of us who are hungry.”
+
+&emsp;&emsp;They packed the equipment and carried the cases outside. The morning had cleared. The air smelled of wet grass and the faint mineral cold that lingered around the station's stone wall. Robert locked the office and checked the handle twice. He was about to ask who had the vehicle keys when Kirk noticed a man standing near the gate.
+
+&emsp;&emsp;The man had not been there when they came out. He was not close to the equipment or the marked boundary. He stood with the unhurried ease of someone who had arrived on foot and had no objection to waiting. There was nothing in his posture that suggested he had been watching the test. He looked instead at the company as a whole, as though recognising the fact that they had come together.
+
+&emsp;&emsp;Kirk glanced at Robert. “Are you expecting someone?”
+
+&emsp;&emsp;“No.”
+
+&emsp;&emsp;The man approached only when Kirk stepped away from the cases. He stopped at a comfortable distance.
+
+&emsp;&emsp;“Kirk,” he said.
+
+&emsp;&emsp;Kirk did not answer immediately. “Do I know you?”
+
+&emsp;&emsp;“Not yet.”
+
+&emsp;&emsp;Chase came up beside him. “That's an ambitious opening.”
+
+&emsp;&emsp;“I can start again.” The man looked at Kirk. “My name is Gilford.”
+
+&emsp;&emsp;“Just Gilford?”
+
+&emsp;&emsp;“Gilford the Legend, if you need the full version.”
+
+&emsp;&emsp;Chase gave a short laugh. “You do realise that's a difficult name to introduce yourself with.”
+
+&emsp;&emsp;“I didn't choose the whole of it.”
+
+&emsp;&emsp;“Only the Gilford part?”
+
+&emsp;&emsp;“That part was mine.”
+
+&emsp;&emsp;Michael had come around the vehicle. He looked from Gilford to Kirk, then at the empty road behind him. “Are you here for Robert?”
+
+&emsp;&emsp;“No.”
+
+&emsp;&emsp;“The station?”
+
+&emsp;&emsp;“No.”
+
+&emsp;&emsp;“Then who?”
+
+&emsp;&emsp;Gilford looked at the men. “You.”
+
+&emsp;&emsp;Nobody moved. It was not a threatening answer, but it was large enough to make the morning feel briefly smaller.
+
+&emsp;&emsp;Kirk kept his voice level. “Why?”
+
+&emsp;&emsp;“Because you have been travelling, and I have been following.”
+
+&emsp;&emsp;“For how long?”
+
+&emsp;&emsp;“Long enough to know that you prefer a straight answer and dislike being made into a story before you've had a chance to speak.”
+
+&emsp;&emsp;“That's a fairly good guess.”
+
+&emsp;&emsp;“It wasn't a guess.”
+
+&emsp;&emsp;Joseph watched Gilford with an expression Kirk knew well: interest held carefully apart from belief. “What are you?”
+
+&emsp;&emsp;“An archangel.”
+
+&emsp;&emsp;Chase looked at the sky. “Well, that's one way to make the morning less dull.”
+
+&emsp;&emsp;“You don't have to believe me,” Gilford said.
+
+&emsp;&emsp;“Good,” Robert replied. “Because we don't have a procedure for that.”
+
+&emsp;&emsp;Gilford inclined his head. “You have a procedure for the station. Keep it. I have nothing to add to your measurements.”
+
+&emsp;&emsp;Kirk studied him. “You knew what we were doing?”
+
+&emsp;&emsp;“I knew you were here. I did not know what the glass would show.”
+
+&emsp;&emsp;“And you didn't come in last night?”
+
+&emsp;&emsp;“No.”
+
+&emsp;&emsp;“Were you the figure?”
+
+&emsp;&emsp;“No.”
+
+&emsp;&emsp;The answer came without offence. Gilford did not seem disappointed by the question, nor did he try to make it sound foolish. He let the distinction stand.
+
+&emsp;&emsp;“Then what do you want from us?” Michael asked.
+
+&emsp;&emsp;“Nothing you have not chosen to give.”
+
+&emsp;&emsp;“That's a very polished answer.”
+
+&emsp;&emsp;“I have had time to consider it.”
+
+&emsp;&emsp;“How much time?”
+
+&emsp;&emsp;Gilford's expression changed, just slightly. “More than I can explain in a sentence.”
+
+&emsp;&emsp;Kirk felt the others waiting for him to decide what the encounter meant. He disliked the familiar pressure. Gilford had said he was following them. That was the fact available to them, if it was a fact. The rest could wait.
+
+&emsp;&emsp;“Are you planning to keep following us?” Kirk asked.
+
+&emsp;&emsp;“If you will have me.”
+
+&emsp;&emsp;“And if we don't?”
+
+&emsp;&emsp;“Then I will leave you in peace.”
+
+&emsp;&emsp;“You won't take offence?”
+
+&emsp;&emsp;“No. Company is only company when it can be declined.”
+
+&emsp;&emsp;Chase looked at Kirk. “I like that answer.”
+
+&emsp;&emsp;“You like anyone who doesn't confiscate your map,” Dusty said.
+
+&emsp;&emsp;“That's not true.”
+
+&emsp;&emsp;“It's been true twice.”
+
+&emsp;&emsp;Gilford glanced at the cases. “You have finished here?”
+
+&emsp;&emsp;“For today,” Robert said. “We have a follow-up request to make and a site plan to check. That is not the same as being finished.”
+
+&emsp;&emsp;“Then I can walk with you as far as the road.”
+
+&emsp;&emsp;Robert considered him. “You can walk on the public road. The station itself remains a controlled site.”
+
+&emsp;&emsp;“Of course.”
+
+&emsp;&emsp;They loaded the cases. Gilford did not offer to carry one, and nobody asked him to. He walked beside the group when they set off, keeping pace without taking the front or drifting behind. Kirk found himself listening for footsteps and then realised he could hear them plainly: boots on gravel, a loose buckle tapping against a case, Chase talking about breakfast, Michael telling him that the first meal had already happened.
+
+&emsp;&emsp;At the gate, Gilford slowed to let a grounds vehicle pass. He did not step into the road until the driver had seen him and waved them through. The gesture was ordinary enough that Kirk almost missed it. An archangel, if that was what he was, had waited for a vehicle like anybody else.
+
+&emsp;&emsp;“You don't have to walk with us,” Kirk said when they reached the verge.
+
+&emsp;&emsp;“I know.”
+
+&emsp;&emsp;“You keep saying things like that.”
+
+&emsp;&emsp;“Because you keep checking.”
+
+&emsp;&emsp;Kirk gave him a sideways look. “Fair.”
+
+&emsp;&emsp;They walked toward the inn. The road curved through low fields, with the station disappearing behind a stand of trees. Robert and Dusty discussed the old office plan. Joseph asked Gilford whether an archangel had a name for every road. Gilford said he hoped not; it would make travelling exhausting. Chase wanted to know whether he could fly. Gilford said that was not the first question he had expected. Chase said it was the first one he had thought of.
+
+&emsp;&emsp;“Can you?”
+
+&emsp;&emsp;“Yes.”
+
+&emsp;&emsp;“Will you?”
+
+&emsp;&emsp;“Not while we're walking.”
+
+&emsp;&emsp;“That's disappointing.”
+
+&emsp;&emsp;“You have a road. Use it.”
+
+&emsp;&emsp;Michael laughed. “I think you'll get along.”
+
+&emsp;&emsp;At the inn, the others went inside to order lunch. Kirk remained on the path while Gilford stopped beside the low stone wall. The fields beyond it were wet and bright. For a moment neither spoke.
+
+&emsp;&emsp;“You said you were following us,” Kirk said. “Not guarding us.”
+
+&emsp;&emsp;“I am not here to make your choices for you.”
+
+&emsp;&emsp;“But you are a guardian.”
+
+&emsp;&emsp;“Sometimes the two things are confused. I would rather not confuse them.”
+
+&emsp;&emsp;Kirk looked back toward the inn. Through the window he could see Chase arguing with the menu, Michael pointing at something, and Joseph holding the door for Robert. Their lives were continuing around the new arrival without waiting for a verdict.
+
+&emsp;&emsp;“You can come in,” Kirk said. “Have lunch with us. After that we'll see.”
+
+&emsp;&emsp;Gilford nodded, accepting the terms as they were. “Thank you.”
+
+&emsp;&emsp;“Don't make it ceremonial.”
+
+&emsp;&emsp;“I won't.”
+
+&emsp;&emsp;They went inside. There was a spare chair at the end of the table, though nobody had put it there for him. Gilford took it after asking whether anyone minded. Chase moved the menu across. Michael ordered another plate of chips. Joseph asked whether Gilford ate. Gilford said he did, when there was food worth sharing.
+
+&emsp;&emsp;“That's a very human answer,” Joseph said.
+
+&emsp;&emsp;“I have been learning from humans.”
+
+&emsp;&emsp;“How's that going?”
+
+&emsp;&emsp;“Unevenly.”
+
+&emsp;&emsp;The food arrived. The conversation moved on to the station, then the road, then the question of whether the inn's apple pie was worth ordering. Gilford listened more than he spoke. When Chase asked whether he had followed them all the way from the redwoods, Gilford said that he had not followed every step. There were times when the men had been elsewhere, and times when he had been elsewhere too. He had not been inside their rooms or listening to their private conversations. He had kept to the paths they made public, and to the moments when one of them had wanted company.
+
+&emsp;&emsp;“You can tell when someone wants company?” Kirk asked.
+
+&emsp;&emsp;“Sometimes. I can also be wrong.”
+
+&emsp;&emsp;“Good,” Kirk said. “That makes you easier to talk to.”
+
+&emsp;&emsp;Gilford looked at him. “I will try to remain easy to talk to.”
+
+&emsp;&emsp;“Don't try too hard.”
+
+&emsp;&emsp;Chase raised his glass. “To Gilford the Legend. May he survive lunch with us.”
+
+&emsp;&emsp;“And may you survive your own stories,” Dusty said.
+
+&emsp;&emsp;The glasses met. Gilford lifted his with the others, not as a blessing and not as a declaration. He was simply at the table.
+
+&emsp;&emsp;After lunch, Robert had to return to the estate office and make the request for the missing photograph. Michael and Dusty planned to look at the old site plan again. Chase wanted to visit the village shop. Joseph had a page of notes he meant to sort. Kirk had not decided what he would do next.
+
+&emsp;&emsp;Gilford stood with them outside the inn.
+
+&emsp;&emsp;“Where are you going?” Kirk asked.
+
+&emsp;&emsp;“Wherever you go, if you still want me there.”
+
+&emsp;&emsp;“We're not going anywhere together just now.”
+
+&emsp;&emsp;“Then I will wait here, or walk on. You needn't arrange your afternoon around me.”
+
+&emsp;&emsp;Kirk considered that. “Walk with us to the village. After that, we'll decide.”
+
+&emsp;&emsp;Gilford fell into step beside him. The others joined them in their own time. No one asked him to prove what he was. No one agreed that he had explained the window. The station still had an unresolved observation, the old office still had a missing photograph, and the road remained an ordinary road beneath their feet.
+
+&emsp;&emsp;But there was another man walking with them now, and he had asked to be allowed to keep pace.

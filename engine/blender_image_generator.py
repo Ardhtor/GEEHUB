@@ -329,7 +329,8 @@ def main():
     subject,width,height=setup_scene(cfg,out)
     meta={"engine":"Blender","engine_version":bpy.app.version_string,"status":"RENDERED_REVIEW_REQUIRED",
           "render":"render.png","project":"scene.blend","width":width,"height":height,
-          "subject":subject,"development_stage":stage,"prompt":str(cfg.get("prompt",""))[:2000],
+          "subject":subject,"development_stage":stage,"sculpt_strategy":sculpt_strategy,
+          "prompt":str(cfg.get("prompt",""))[:2000],
           "created_at":__import__("datetime").datetime.now().astimezone().isoformat()}
     (out/"render.json").write_text(json.dumps(meta,indent=2),encoding="utf-8")
     print(json.dumps(meta))

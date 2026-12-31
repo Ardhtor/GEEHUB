@@ -1,5 +1,5 @@
 {
-  "pulse": 604,
+  "pulse": 605,
   "events": [
     {
       "pulse": 1,
@@ -13736,6 +13736,37 @@
       "occurred_at": "2026-12-31T06:38:41.793480+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000605",
+      "pulse": 605,
+      "time": "2026-12-31T14:56:18.186692+00:00",
+      "actor": "LUKE",
+      "world": "GROWTH CANVAS",
+      "region_id": "growth",
+      "previous_region_id": "growth",
+      "phase": "ATMOSPHERE",
+      "breath": {
+        "cycle": 152,
+        "pulse": 605,
+        "phase": "INHALE",
+        "world_phase": "ATMOSPHERE",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "take in the current place and its conditions"
+      },
+      "source": "research/embodied-scale/README.md",
+      "desire_state": "attention",
+      "action": "SETH: Cool blue light moves along the wall and catches the shoulder line of a familiar silhouette. The bench and floor markings remain still while the body occupies more of the frame.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "narrative_rule": "approach extends geography",
+      "relation": null,
+      "next_region": null,
+      "pressure": 0.98,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-31T14:56:18.186692+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -13786,14 +13817,14 @@
     "northgate-library": 598.5,
     "athletic-commons": 585.5
   },
-  "pressure": 0.96,
+  "pressure": 0.98,
   "memory": 1,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 17,
     "creative/luke-bwomph.json": 31,
     "lore/DEEP_LORE.md": 30,
     "world.json": 28,
-    "research/embodied-scale/README.md": 27,
+    "research/embodied-scale/README.md": 28,
     "archive/male-harem/README.md": 27,
     "research/embodied-scale/colossal-escalation.json": 31,
     "projects.json": 17,
@@ -13812,9 +13843,9 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 0,
+  "phase": 1,
   "active_region": "growth",
-  "current_phase": "LONG_PLAY_CROSSING",
+  "current_phase": "ATMOSPHERE",
   "current_desire_state": "attention",
   "current_question": "What does this place do while nobody intervenes?",
   "current_narrative_rule": "approach extends geography",
@@ -15138,8 +15169,8 @@
   ],
   "last_action": "write-the-unentered-place",
   "breath": {
-    "cycle": 151,
-    "pulse": 604,
+    "cycle": 152,
+    "pulse": 605,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

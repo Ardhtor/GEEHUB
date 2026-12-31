@@ -21,6 +21,12 @@ class SculptStrategyTests(unittest.TestCase):
         self.assertTrue(p["source_observations_are_not_measurements"])
         self.assertEqual(len(p["brushes"]),len(ANATOMICAL_BRUSHES))
         self.assertEqual({r["geometry_weight"] for r in p["reference_lenses"]},{0.0})
+        self.assertTrue(all(b["strength"] > 0 for b in p["brushes"]))
+        self.assertEqual(p["sculpt_basis"],"existing comparative preference data; unreviewed reference assets have zero geometry influence")
+        strengths={b["id"]:b["strength"] for b in p["brushes"]}
+        self.assertGreater(strengths["pec_sternocostal"],strengths["lat_sweep"])
+        self.assertGreater(strengths["pec_costal"],strengths["deltoid_cap"])
+        self.assertTrue(all(0 <= v <= 1 for b in p["brushes"] for v in b["center"]))
         derek=next(r for r in p["reference_lenses"] if r["reference_id"]=="derek-lunsford")
         self.assertTrue(derek["assets"])
         self.assertTrue(all(a["url"] and a["review_status"]!="reviewed" for a in derek["assets"]))

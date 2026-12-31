@@ -68,8 +68,9 @@ jobs:
           assert header[:8] == b"\x89PNG\r\n\x1a\n", "render is not a PNG"
           width, height = struct.unpack(">II", header[16:24])
           meta = json.loads((root / "render.json").read_text())
-          assert (width, height) == (1024, 1536), (width, height)
+          assert (width, height) == (1536, 1024), (width, height)
           assert meta["status"] == "RENDERED_REVIEW_REQUIRED"
+          assert meta["subject"]["surface"] == "unified_voxel_remesh"
           assert meta["render"] == "render.png"
           stage = meta["development_stage"]
           assert stage["stage_id"] == "doll-stage-01"

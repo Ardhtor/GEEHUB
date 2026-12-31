@@ -1053,9 +1053,9 @@
     },
     {
       "id": "user-uploaded-heavyweight-physique-2026-12-31",
-      "name": "User-uploaded heavyweight physique reference",
+      "name": "A Tale in My Life",
       "aliases": [],
-      "status": "user-supplied-visual-reference",
+      "status": "personal-life-archive-and-secondary-visual-reference",
       "publicIdentity": "Unidentified adult male shown in a user-supplied photograph; do not infer identity.",
       "sourceLinks": [],
       "modellingFocus": [
@@ -1082,20 +1082,18 @@
         {
           "assetId": "user-uploaded-heavyweight-physique-2026-12-31-image",
           "mediaType": "image",
-          "title": "User-uploaded heavyweight physique reference",
+          "title": "A Tale in My Life",
           "url": "https://raw.githubusercontent.com/Ardhtor/GEEHUB/main/characters/records/assets/user-uploaded-heavyweight-physique-2026-12-31.jpg",
           "publisher": "User-supplied",
           "publishedAt": null,
           "access": "Conversation attachment supplied by the user",
           "usefulViews": [
-            "front three-quarter upper body",
-            "pectoral volume and projection",
-            "deltoid-to-biceps transition",
-            "abdominal length and definition",
-            "relaxed arm and torso relationship"
+            "the whole domestic moment and its setting",
+            "the subject's relaxed presence",
+            "upper-body shape as a secondary visual observation"
           ],
           "frameAnnotations": [],
-          "rightsNote": "User-supplied image stored in the repository as a compact JPEG derivative for reference continuity; original conversation upload remains the higher-resolution source.",
+          "rightsNote": "User-supplied image stored in the repository as a compact JPEG derivative. Its personal narrative significance takes priority over technical physique analysis.",
           "reviewStatus": "visually-inspected-single-view",
           "indexedAt": "2026-12-31",
           "retrievedAt": "2026-12-31",
@@ -1108,13 +1106,21 @@
       "reviewStatus": "visually-inspected-single-view",
       "discoveryCheckedAt": "2026-12-31",
       "appealProfile": {
-        "visualSignature": "extreme upper-body mass, broad projecting chest, rounded shoulders and thick arms balanced by a long defined abdomen",
-        "presenceLens": "casual, grounded physical scale in an ordinary domestic setting",
-        "sourceUse": "Use as a proportional and surface-form reference for chest, shoulder, arm and abdominal relationships; do not copy identity, pose, wardrobe or product branding.",
-        "classification": "user-supplied-single-image-observation",
+        "visualSignature": "A person in an ordinary domestic moment, with a distinctive physique that is part of the photograph's visual memory rather than its whole meaning.",
+        "presenceLens": "Human, casual, situated in everyday life; retain the sense of a moment rather than turning it into a monument to physique.",
+        "sourceUse": "Keep the photograph in the personal life archive first. If used for modelling, treat anatomy as a secondary visual reference only; do not copy identity, pose, wardrobe or product branding.",
+        "classification": "personal-life-artifact-with-secondary-visual-observation",
         "visualReviewRequired": true
       },
-      "repositoryAssetPath": "characters/records/assets/user-uploaded-heavyweight-physique-2026-12-31.jpg"
+      "repositoryAssetPath": "characters/records/assets/user-uploaded-heavyweight-physique-2026-12-31.jpg",
+      "personalArchive": {
+        "title": "A Tale in My Life",
+        "framing": "A personal life artifact first; a physique reference second.",
+        "userContext": "The user identifies this photograph as a tale in their life and prefers a narrative, human framing over fanaticism.",
+        "narrativePrinciple": "Preserve the image as a marker of lived experience. Do not reduce its meaning to measurements, idealization, worship, obsession, or technical study.",
+        "biographicalDetails": "Not yet supplied. Do not invent the circumstances, people, dates, feelings, or events connected to the photograph.",
+        "storyStatus": "Awaiting the user's account of the memory."
+      }
     }
   ],
   "futureReferenceQueue": [

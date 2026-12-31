@@ -7,6 +7,11 @@ on:
       - 'engine/blender_image_generator.py'
       - 'engine/hyperphysique_stage.py'
       - 'engine/blender_hyperphysique_rig.py'
+      - 'engine/hyperphysique_sculpt_strategy.py'
+      - 'engine/physique_reference_library.py'
+      - 'engine/test_hyperphysique_sculpt_strategy.py'
+      - 'characters/MASCULINE_APPEAL_MODEL.json'
+      - 'characters/PHYSIQUE_REFERENCE_SOURCES.json'
       - 'production/blender-preview.json'
       - '.github/workflows/blender-hyperphysique-preview.yml'
   workflow_dispatch:
@@ -24,6 +29,8 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y blender libegl1 libegl-mesa0 libgl1-mesa-dri
+      - name: Test evidence-aware sculpt strategy
+        run: python3 -m unittest engine.test_hyperphysique_sculpt_strategy -v
       - name: Validate cumulative doll-stage contract
         run: |
           python3 - <<'PY'
@@ -71,6 +78,10 @@ jobs:
           assert (width, height) == (1536, 1024), (width, height)
           assert meta["status"] == "RENDERED_REVIEW_REQUIRED"
           assert meta["subject"]["surface"] == "unified_voxel_remesh"
+          strategy = meta["sculpt_strategy"]
+          assert strategy["schema"] == "geehub.hyperphysique-sculpt-strategy/1"
+          assert strategy["source_observations_are_not_measurements"] is True
+          assert strategy["brushes"] and all(b["strength"] == 0 for b in strategy["brushes"])
           assert meta["render"] == "render.png"
           stage = meta["development_stage"]
           assert stage["stage_id"] == "doll-stage-01"

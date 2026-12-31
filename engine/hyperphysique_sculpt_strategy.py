@@ -17,7 +17,7 @@ ANATOMICAL_BRUSHES = {
     "pec_lateral_insertion": {"region":"outer_chest","center":(.75,.22,.74),"radius":(.075,.09,.075),"direction":(.45,-.65,0),"bilateral":True,"intent":"paired lateral sweep into anterior deltoids","avoid":"floating outer pec"},
     "pec_width": {"region":"outer_chest","center":(.75,.22,.74),"radius":(.10,.11,.085),"direction":(.8,-.18,0),"bilateral":True,"intent":"expand both pectoral outer borders laterally while retaining a broad fused chest","avoid":"isolated side lobes"},
     "shoulder_span": {"region":"deltoid_outer_contour","center":(.80,.46,.73),"radius":(.085,.12,.10),"direction":(.75,0,.02),"bilateral":True,"intent":"widen shoulder silhouette through the lateral deltoid into upper arm","avoid":"detached shoulder caps"},
-    "abdomen_length": {"region":"abdominal_wall","center":(.50,.31,.49),"radius":(.13,.12,.20),"direction":(0,0,-.65),"intent":"lengthen the abdominal wall downward into the waist with continuous rib-to-pelvis transition","avoid":"short stacked six-pack" },
+    "abdomen_length": {"region":"abdominal_wall","center":(.50,.31,.49),"radius":(.13,.12,.20),"direction":(0,0,1),"deformation":"axial_stretch_z","intent":"lengthen the abdominal wall in both directions with a continuous rib-to-pelvis transition","avoid":"short stacked six-pack" },
     "lat_sweep": {"region":"upper_back","center":(.68,.78,.55),"radius":(.11,.11,.14),"direction":(.45,.45,0),"bilateral":True,"intent":"paired lateral and posterior lat sweep","avoid":"uniform torso inflation"},
     "deltoid_cap": {"region":"shoulder","center":(.79,.48,.73),"radius":(.075,.10,.085),"direction":(.5,0,.04),"bilateral":True,"intent":"paired shoulder contours continuous with chest and arms","avoid":"detached ball"},
     "quadriceps_sweep": {"region":"front_thigh","center":(.62,.27,.18),"radius":(.07,.08,.10),"direction":(.12,-.25,0),"bilateral":True,"intent":"paired continuous thigh mass and lateral sweep","avoid":"isolated muscle lumps"},
@@ -161,6 +161,12 @@ def apply_normalized_brush_stack(
                 normalized, brush["center"], brush["radius"],
                 brush["direction"], brush["strength"]
             )
+            if brush.get("deformation") == "axial_stretch_z":
+                displacement = (
+                    displacement[0],
+                    displacement[1],
+                    displacement[2] * (normalized[2] - brush["center"][2]),
+                )
             for axis in range(3):
                 delta[axis] += displacement[axis] * extent[axis]
         result.append(tuple(world[i] + delta[i] for i in range(3)))

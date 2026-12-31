@@ -14,7 +14,7 @@ ANATOMICAL_BRUSHES = {
     "pec_clavicular": {"region":"upper_chest","center":(.50,.20,.78),"radius":(.115,.105,.055),"direction":(0,-1,.10),"intent":"broad upper chest beneath clavicles","avoid":"detached shelf"},
     "pec_sternocostal": {"region":"mid_chest","center":(.50,.19,.74),"radius":(.145,.105,.075),"direction":(0,-1,0),"intent":"dominant integrated forward chest depth","avoid":"paired spherical balloons"},
     "pec_costal": {"region":"lower_chest","center":(.50,.20,.68),"radius":(.13,.09,.045),"direction":(0,-.8,-.12),"intent":"lower-pec fullness blending into rib cage","avoid":"detached lower lobes"},
-    "pec_lateral_insertion": {"region":"outer_chest","center":(.66,.22,.74),"radius":(.065,.09,.075),"direction":(.45,-.65,0),"bilateral":True,"intent":"paired lateral sweep into anterior deltoids","avoid":"floating outer pec"},
+    "pec_lateral_insertion": {"region":"outer_chest","center":(.75,.22,.74),"radius":(.075,.09,.075),"direction":(.45,-.65,0),"bilateral":True,"intent":"paired lateral sweep into anterior deltoids","avoid":"floating outer pec"},
     "lat_sweep": {"region":"upper_back","center":(.68,.78,.55),"radius":(.11,.11,.14),"direction":(.45,.45,0),"bilateral":True,"intent":"paired lateral and posterior lat sweep","avoid":"uniform torso inflation"},
     "deltoid_cap": {"region":"shoulder","center":(.79,.48,.73),"radius":(.075,.10,.085),"direction":(.5,0,.04),"bilateral":True,"intent":"paired shoulder contours continuous with chest and arms","avoid":"detached ball"},
     "quadriceps_sweep": {"region":"front_thigh","center":(.62,.27,.18),"radius":(.07,.08,.10),"direction":(.12,-.25,0),"bilateral":True,"intent":"paired continuous thigh mass and lateral sweep","avoid":"isolated muscle lumps"},

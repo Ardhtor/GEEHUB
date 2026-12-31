@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00358.json",
+  "activeRecording": "./recordings/scheduled-recording-00359.json",
   "activeEncounter": {
-    "regionId": "growth",
-    "regionName": "GROWTH CANVAS",
+    "regionId": "deep-lore",
+    "regionName": "DEEP LORE",
     "subject": {
-      "agent": "andrew",
-      "scale": 25.38,
+      "agent": "joseph",
+      "scale": 25.5,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / THE COMPLEX → GROWTH CANVAS / ANDREW",
+    "intent": "LONG PLAY / VEYRTHALIS → DEEP LORE / JOSEPH",
     "continuity": [
       "face",
       "identity",
@@ -21,21 +21,21 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 25.30× → 25.38×",
-      "THE COMPLEX → GROWTH CANVAS",
-      "relation: KISS = CONTINUITY",
+      "scale 25.38× → 25.50×",
+      "VEYRTHALIS → DEEP LORE",
+      "relation: DEPARTURE LEAVES A SHAPE",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
-    "previousRegionId": "complex",
+    "previousRegionId": "veyrthalis",
     "environment": {
-      "regionId": "growth",
-      "description": "Visual transformation as the primary substrate.",
-      "previousRegionId": "complex",
-      "previousDescription": "Persistent environment where creations leave traces and cross-pollinate.",
-      "clearance": 0.0394
+      "regionId": "deep-lore",
+      "description": "The world speaking through residue: recurring laws, poetic traces, returns, witnesses, thresholds, names, and things the archive cannot say directly.",
+      "previousRegionId": "veyrthalis",
+      "previousDescription": "Fog, amber woods, Digitorium, Procession, Binding, Temple of Moon.",
+      "clearance": 0.0392
     },
-    "narrativeArtifact": "./chronicles/scheduled-recording-00358.md",
+    "narrativeArtifact": "./chronicles/scheduled-recording-00359.md",
     "narrativeStatus": "GENERATED FIELD CHRONICLE"
   },
   "rendererContract": "./renderer-contract.json",
@@ -46,18 +46,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-12-31T14:51:27.956Z",
+  "snapshot": "2026-12-31T21:15:47.044Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 358,
-    "agent": "andrew",
-    "previousRegionId": "complex",
-    "regionId": "growth",
-    "relation": "KISS = CONTINUITY",
+    "cycle": 359,
+    "agent": "joseph",
+    "previousRegionId": "veyrthalis",
+    "regionId": "deep-lore",
+    "relation": "DEPARTURE LEAVES A SHAPE",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 25.3,
-    "scale": 25.38,
-    "recording": "scheduled-recording-00358",
-    "at": "2026-12-31T14:51:27.956Z"
+    "previousScale": 25.38,
+    "scale": 25.5,
+    "recording": "scheduled-recording-00359",
+    "at": "2026-12-31T21:15:47.044Z"
   }
 }

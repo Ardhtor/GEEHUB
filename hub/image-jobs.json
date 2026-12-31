@@ -2,6 +2,23 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-image-00359",
+      "status": "QUEUED",
+      "type": "IMAGE",
+      "sourceRecording": "./recordings/scheduled-recording-00359.json",
+      "map": "./spatial-world.json",
+      "target": "visual-synthesis",
+      "title": "VEYRTHALIS → DEEP LORE / JOSEPH",
+      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00359. Travel from VEYRTHALIS (Fog, amber woods, Digitorium, Procession, Binding, Temple of Moon.) into DEEP LORE (The world speaking through residue: recurring laws, poetic traces, returns, witnesses, thresholds, names, and things the archive cannot say directly.) through the relation \"DEPARTURE LEAVES A SHAPE\": The existing world connection is followed in reverse from VEYRTHALIS to DEEP LORE. Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 25.38× to 25.50× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
+      "created": "2026-12-31T21:15:47.044Z",
+      "lineage": {
+        "from": "veyrthalis",
+        "to": "deep-lore",
+        "relation": "DEPARTURE LEAVES A SHAPE",
+        "cycle": 359
+      }
+    },
+    {
       "id": "scheduled-image-00358",
       "status": "QUEUED",
       "type": "IMAGE",
@@ -3382,23 +3399,6 @@
         "to": "luke-bwomph",
         "relation": "HYPEER BASELINE",
         "cycle": 160
-      }
-    },
-    {
-      "id": "scheduled-image-00159",
-      "status": "QUEUED",
-      "type": "IMAGE",
-      "sourceRecording": "./recordings/scheduled-recording-00159.json",
-      "map": "./spatial-world.json",
-      "target": "visual-synthesis",
-      "title": "THE COMPLEX → GROWTH CANVAS / JOSEPH",
-      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00159. Travel from THE COMPLEX into GROWTH CANVAS through the relation \"KISS = CONTINUITY\". Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 12.58× to 12.70× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
-      "created": "2026-11-05T01:28:44.883Z",
-      "lineage": {
-        "from": "complex",
-        "to": "growth",
-        "relation": "KISS = CONTINUITY",
-        "cycle": 159
       }
     }
   ]

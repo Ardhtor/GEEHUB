@@ -1,0 +1,81 @@
+{
+  "id": "scheduled-recording-00359",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "deep-lore",
+  "position": {
+    "x": 35,
+    "y": 69,
+    "z": 0
+  },
+  "camera": {
+    "x": 35,
+    "y": 69,
+    "z": 1.7,
+    "heading": 337,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "joseph",
+    "scale": 25.5,
+    "priorScale": 25.38,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 25.5,
+    "clearance": 0.0392,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 0.88,
+    "relation": "DEPARTURE LEAVES A SHAPE",
+    "placeDescription": "The world speaking through residue: recurring laws, poetic traces, returns, witnesses, thresholds, names, and things the archive cannot say directly.",
+    "previousPlaceDescription": "Fog, amber woods, Digitorium, Procession, Binding, Temple of Moon."
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "veyrthalis",
+      "name": "VEYRTHALIS"
+    },
+    {
+      "type": "region",
+      "id": "deep-lore",
+      "name": "DEEP LORE"
+    },
+    {
+      "type": "relation",
+      "title": "DEPARTURE LEAVES A SHAPE"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 25.38,
+      "to": 25.5
+    },
+    {
+      "property": "location.regionId",
+      "from": "veyrthalis",
+      "to": "deep-lore",
+      "relation": "DEPARTURE LEAVES A SHAPE"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0394,
+      "to": 0.0392
+    }
+  ],
+  "intent": "LONG PLAY / VEYRTHALIS → DEEP LORE / JOSEPH",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 359,
+    "previousRegionId": "veyrthalis",
+    "regionId": "deep-lore",
+    "relation": "DEPARTURE LEAVES A SHAPE",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 25.38,
+    "scaleBaselineTo": 25.5
+  },
+  "timestamp": "2026-12-31T21:15:47.044Z"
+}

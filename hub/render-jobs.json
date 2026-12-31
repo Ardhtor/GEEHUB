@@ -2,6 +2,48 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-sound-00359",
+      "type": "SOUND",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00359.json",
+      "route": {
+        "from": "veyrthalis",
+        "to": "deep-lore",
+        "relation": "DEPARTURE LEAVES A SHAPE"
+      },
+      "target": "sound",
+      "output": "inherited world sound state",
+      "created": "2026-12-31T21:15:47.044Z"
+    },
+    {
+      "id": "scheduled-video-00359",
+      "type": "VIDEO",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00359.json",
+      "route": {
+        "from": "veyrthalis",
+        "to": "deep-lore",
+        "relation": "DEPARTURE LEAVES A SHAPE"
+      },
+      "target": "video",
+      "output": "inherited world video state",
+      "created": "2026-12-31T21:15:47.044Z"
+    },
+    {
+      "id": "scheduled-space-00359",
+      "type": "SPACE",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00359.json",
+      "route": {
+        "from": "veyrthalis",
+        "to": "deep-lore",
+        "relation": "DEPARTURE LEAVES A SHAPE"
+      },
+      "target": "spatial-perception",
+      "output": "inherited world space state",
+      "created": "2026-12-31T21:15:47.044Z"
+    },
+    {
       "id": "scheduled-sound-00358",
       "type": "SOUND",
       "status": "QUEUED",
@@ -4158,48 +4200,6 @@
       "target": "spatial-perception",
       "output": "inherited world space state",
       "created": "2026-12-04T09:58:06.955Z"
-    },
-    {
-      "id": "scheduled-sound-00259",
-      "type": "SOUND",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00259.json",
-      "route": {
-        "from": "complex",
-        "to": "cedar-house",
-        "relation": "THE HOUSE KEEPS A LIGHT ON"
-      },
-      "target": "sound",
-      "output": "inherited world sound state",
-      "created": "2026-12-03T19:24:51.588Z"
-    },
-    {
-      "id": "scheduled-video-00259",
-      "type": "VIDEO",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00259.json",
-      "route": {
-        "from": "complex",
-        "to": "cedar-house",
-        "relation": "THE HOUSE KEEPS A LIGHT ON"
-      },
-      "target": "video",
-      "output": "inherited world video state",
-      "created": "2026-12-03T19:24:51.588Z"
-    },
-    {
-      "id": "scheduled-space-00259",
-      "type": "SPACE",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00259.json",
-      "route": {
-        "from": "complex",
-        "to": "cedar-house",
-        "relation": "THE HOUSE KEEPS A LIGHT ON"
-      },
-      "target": "spatial-perception",
-      "output": "inherited world space state",
-      "created": "2026-12-03T19:24:51.588Z"
     }
   ]
 }

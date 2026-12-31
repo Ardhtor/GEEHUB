@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-31T06:28:55.046Z",
+  "generated": "2026-12-31T14:51:27.956Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00358",
+      "at": "2026-12-31T14:51:27.956Z",
+      "from": "geehub-long-play",
+      "to": "andrew",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / THE COMPLEX → GROWTH CANVAS / ANDREW",
+      "body": "The world crossed the existing relation \"KISS = CONTINUITY\" from THE COMPLEX into GROWTH CANVAS. Scale increased from 25.30× to 25.38×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00358",
+      "live": true,
+      "regionId": "growth",
+      "previousRegionId": "complex",
+      "relation": "KISS = CONTINUITY"
+    },
     {
       "id": "scheduled-long-play-00357",
       "at": "2026-12-31T06:28:55.046Z",
@@ -1488,21 +1503,6 @@
       "regionId": "cedar-house",
       "previousRegionId": "complex",
       "relation": "THE HOUSE KEEPS A LIGHT ON"
-    },
-    {
-      "id": "scheduled-long-play-00258",
-      "at": "2026-12-02T17:47:57.873Z",
-      "from": "geehub-long-play",
-      "to": "andrew",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / GROWTH CANVAS → LUKE // BWOMPH / ANDREW",
-      "body": "The world crossed the existing relation \"HYPEER BASELINE\" from GROWTH CANVAS into LUKE // BWOMPH. Scale increased from 18.90× to 18.98×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00258",
-      "live": true,
-      "regionId": "luke-bwomph",
-      "previousRegionId": "growth",
-      "relation": "HYPEER BASELINE"
     }
   ]
 }

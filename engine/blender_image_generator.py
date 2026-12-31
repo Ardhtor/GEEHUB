@@ -17,7 +17,7 @@ if ENGINE_DIR not in sys.path:
 import bpy
 from mathutils import Vector
 from hyperphysique_stage import validate_development_stage
-from hyperphysique_sculpt_strategy import build_sculpt_strategy
+from hyperphysique_sculpt_strategy import build_sculpt_strategy, apply_normalized_brush_stack
 from physique_reference_library import load_masculine_appeal_model, load_physique_reference_library
 
 def args_after_separator():
@@ -248,7 +248,30 @@ def build_subject(cfg):
             "arm_size": arms, "leg_size": legs, "pose": pose,
             "surface": "unified_voxel_remesh", "voxel_size": 0.024}
 
-def setup_scene(cfg, out):
+def apply_sculpt_strategy(body, strategy):
+    """Apply calibrated strategy brushes to the unified body in world space.
+
+    Unreviewed design brushes remain zero-strength until visual calibration.
+    """
+    if body.type != "MESH" or not body.data.vertices:
+        raise ValueError("sculpt target must be a non-empty mesh")
+    world_vertices = [body.matrix_world @ vertex.co for vertex in body.data.vertices]
+    bounds_min = tuple(min(v[i] for v in world_vertices) for i in range(3))
+    bounds_max = tuple(max(v[i] for v in world_vertices) for i in range(3))
+    brushes = strategy.get("brushes", [])
+    deformed = apply_normalized_brush_stack(
+        [tuple(v) for v in world_vertices], brushes, bounds_min, bounds_max
+    )
+    inverse = body.matrix_world.inverted()
+    for vertex, world_position in zip(body.data.vertices, deformed):
+        vertex.co = inverse @ Vector(world_position)
+    active = sum(abs(float(brush.get("strength", 0.0))) > 0 for brush in brushes)
+    return {"brush_count": len(brushes), "active_brush_count": active,
+            "deformed_vertex_count": len(body.data.vertices),
+            "coordinate_space": "world-space-normalized-to-mesh-bounds"}
+
+
+def setup_scene(cfg, out, sculpt_strategy=None):
     bpy.ops.object.select_all(action="SELECT")
     bpy.ops.object.delete(use_global=False)
     for block in bpy.data.materials:
@@ -264,6 +287,7 @@ def setup_scene(cfg, out):
     bpy.context.object.name = "Ground"
     bpy.context.object.data.materials.append(floor_mat)
     subject = build_subject(cfg)
+    sculpt_result = apply_sculpt_strategy(bpy.data.objects["BODY / unified anatomical surface"], sculpt_strategy or {"brushes": []})
     if background == "gym":
         for x in (-2.8, 2.8):
             bpy.ops.mesh.primitive_cube_add(size=1, location=(x, .9, 1.0))
@@ -311,7 +335,7 @@ def setup_scene(cfg, out):
     scene.camera.data.dof.use_dof=False
     bpy.ops.wm.save_as_mainfile(filepath=str(out/"scene.blend"))
     bpy.ops.render.render(write_still=True)
-    return subject, width, height
+    return subject, width, height, sculpt_result
 
 def main():
     args=args_after_separator()
@@ -326,10 +350,11 @@ def main():
         cfg.get("reference_ids")
     )
     out.mkdir(parents=True,exist_ok=True)
-    subject,width,height=setup_scene(cfg,out)
+    subject,width,height,sculpt_result=setup_scene(cfg,out,sculpt_strategy)
     meta={"engine":"Blender","engine_version":bpy.app.version_string,"status":"RENDERED_REVIEW_REQUIRED",
           "render":"render.png","project":"scene.blend","width":width,"height":height,
           "subject":subject,"development_stage":stage,"sculpt_strategy":sculpt_strategy,
+          "sculpt_application":sculpt_result,
           "prompt":str(cfg.get("prompt",""))[:2000],
           "created_at":__import__("datetime").datetime.now().astimezone().isoformat()}
     (out/"render.json").write_text(json.dumps(meta,indent=2),encoding="utf-8")

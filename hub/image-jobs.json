@@ -2,6 +2,23 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-image-00357",
+      "status": "QUEUED",
+      "type": "IMAGE",
+      "sourceRecording": "./recordings/scheduled-recording-00357.json",
+      "map": "./spatial-world.json",
+      "target": "visual-synthesis",
+      "title": "CEDAR HOUSE → THE COMPLEX / TYLER",
+      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00357. Travel from CEDAR HOUSE (A warm cedar home with a generous kitchen, deep sitting room, sheltered porch, reading alcove, and an open door for unhurried visits.) into THE COMPLEX (Persistent environment where creations leave traces and cross-pollinate.) through the relation \"THE HOUSE KEEPS A LIGHT ON\": The existing world connection is followed in reverse from CEDAR HOUSE to THE COMPLEX. Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 25.25× to 25.30× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
+      "created": "2026-12-31T06:28:55.046Z",
+      "lineage": {
+        "from": "cedar-house",
+        "to": "complex",
+        "relation": "THE HOUSE KEEPS A LIGHT ON",
+        "cycle": 357
+      }
+    },
+    {
       "id": "scheduled-image-00356",
       "status": "QUEUED",
       "type": "IMAGE",
@@ -3382,23 +3399,6 @@
         "to": "complex",
         "relation": "THE WORLD LEAVES A TRACE",
         "cycle": 158
-      }
-    },
-    {
-      "id": "scheduled-image-00157",
-      "status": "QUEUED",
-      "type": "IMAGE",
-      "sourceRecording": "./recordings/scheduled-recording-00157.json",
-      "map": "./spatial-world.json",
-      "target": "visual-synthesis",
-      "title": "VEYRTHALIS → DEEP LORE / TYLER",
-      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00157. Travel from VEYRTHALIS into DEEP LORE through the relation \"DEPARTURE LEAVES A SHAPE\". Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 12.45× to 12.50× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
-      "created": "2026-11-04T14:49:56.382Z",
-      "lineage": {
-        "from": "veyrthalis",
-        "to": "deep-lore",
-        "relation": "DEPARTURE LEAVES A SHAPE",
-        "cycle": 157
       }
     }
   ]

@@ -1,0 +1,81 @@
+{
+  "id": "scheduled-recording-00357",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "complex",
+  "position": {
+    "x": 55,
+    "y": 51,
+    "z": 0
+  },
+  "camera": {
+    "x": 55,
+    "y": 51,
+    "z": 1.7,
+    "heading": 291,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "tyler",
+    "scale": 25.3,
+    "priorScale": 25.25,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 25.3,
+    "clearance": 0.0395,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 0.88,
+    "relation": "THE HOUSE KEEPS A LIGHT ON",
+    "placeDescription": "Persistent environment where creations leave traces and cross-pollinate.",
+    "previousPlaceDescription": "A warm cedar home with a generous kitchen, deep sitting room, sheltered porch, reading alcove, and an open door for unhurried visits."
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "cedar-house",
+      "name": "CEDAR HOUSE"
+    },
+    {
+      "type": "region",
+      "id": "complex",
+      "name": "THE COMPLEX"
+    },
+    {
+      "type": "relation",
+      "title": "THE HOUSE KEEPS A LIGHT ON"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 25.25,
+      "to": 25.3
+    },
+    {
+      "property": "location.regionId",
+      "from": "cedar-house",
+      "to": "complex",
+      "relation": "THE HOUSE KEEPS A LIGHT ON"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0396,
+      "to": 0.0395
+    }
+  ],
+  "intent": "LONG PLAY / CEDAR HOUSE → THE COMPLEX / TYLER",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 357,
+    "previousRegionId": "cedar-house",
+    "regionId": "complex",
+    "relation": "THE HOUSE KEEPS A LIGHT ON",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 25.25,
+    "scaleBaselineTo": 25.3
+  },
+  "timestamp": "2026-12-31T06:28:55.046Z"
+}

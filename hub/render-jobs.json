@@ -2,6 +2,48 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-sound-00357",
+      "type": "SOUND",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00357.json",
+      "route": {
+        "from": "cedar-house",
+        "to": "complex",
+        "relation": "THE HOUSE KEEPS A LIGHT ON"
+      },
+      "target": "sound",
+      "output": "inherited world sound state",
+      "created": "2026-12-31T06:28:55.046Z"
+    },
+    {
+      "id": "scheduled-video-00357",
+      "type": "VIDEO",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00357.json",
+      "route": {
+        "from": "cedar-house",
+        "to": "complex",
+        "relation": "THE HOUSE KEEPS A LIGHT ON"
+      },
+      "target": "video",
+      "output": "inherited world video state",
+      "created": "2026-12-31T06:28:55.046Z"
+    },
+    {
+      "id": "scheduled-space-00357",
+      "type": "SPACE",
+      "status": "QUEUED",
+      "recording": "./recordings/scheduled-recording-00357.json",
+      "route": {
+        "from": "cedar-house",
+        "to": "complex",
+        "relation": "THE HOUSE KEEPS A LIGHT ON"
+      },
+      "target": "spatial-perception",
+      "output": "inherited world space state",
+      "created": "2026-12-31T06:28:55.046Z"
+    },
+    {
       "id": "scheduled-sound-00356",
       "type": "SOUND",
       "status": "QUEUED",
@@ -4158,48 +4200,6 @@
       "target": "spatial-perception",
       "output": "inherited world space state",
       "created": "2026-12-02T17:47:57.873Z"
-    },
-    {
-      "id": "scheduled-sound-00257",
-      "type": "SOUND",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00257.json",
-      "route": {
-        "from": "luke-bwomph",
-        "to": "growth",
-        "relation": "HYPEER BASELINE"
-      },
-      "target": "sound",
-      "output": "inherited world sound state",
-      "created": "2026-12-01T22:28:25.577Z"
-    },
-    {
-      "id": "scheduled-video-00257",
-      "type": "VIDEO",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00257.json",
-      "route": {
-        "from": "luke-bwomph",
-        "to": "growth",
-        "relation": "HYPEER BASELINE"
-      },
-      "target": "video",
-      "output": "inherited world video state",
-      "created": "2026-12-01T22:28:25.577Z"
-    },
-    {
-      "id": "scheduled-space-00257",
-      "type": "SPACE",
-      "status": "QUEUED",
-      "recording": "./recordings/scheduled-recording-00257.json",
-      "route": {
-        "from": "luke-bwomph",
-        "to": "growth",
-        "relation": "HYPEER BASELINE"
-      },
-      "target": "spatial-perception",
-      "output": "inherited world space state",
-      "created": "2026-12-01T22:28:25.577Z"
     }
   ]
 }

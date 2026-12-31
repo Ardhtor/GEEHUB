@@ -1,7 +1,7 @@
 # Chase — Character Record
 
 **Record ID:** `character-chase`  
-**Canon status:** active GEEHUB character; age, personality foundation, and visual reference established; account-derived voice refinement provisional  
+**Canon status:** active GEEHUB character; age, personality foundation, and visual direction established  
 **Age:** 28 (fictional character canon)  
 **Role:** observation, decision, narrative consequence, source discipline  
 **User-designated public voice reference:** [@c.w.sachs on Instagram](https://www.instagram.com/c.w.sachs/)
@@ -20,11 +20,11 @@ The established foundation is watchful, observant, decisive, dry, and attentive 
 
 **Provisional sample cadence:** “Keep that version. We don't know enough to replace it yet.” This is an authored GEEHUB line, not a quotation from the reference account.
 
-## User-designated reference
+## Visual and presentation direction
 
-The user identifies [@c.w.sachs](https://www.instagram.com/c.w.sachs/) as the real-world reference for Chase. Treat the account as the primary visual and presentation reference, alongside the user-supplied physique image. The physique direction is exceptionally massive and proportionate: very large quadriceps and hamstrings, thick glutes, and a heavily developed upper body, with coherent whole-body scale and density. Do not invent measurements from an image.
+Chase's visual direction is maintained through private project reference material. In the character record and public-facing descriptions, refer to this only as the established visual reference; do not reproduce source-account identifiers, links, or identifying provenance. The physique direction is exceptionally massive and proportionate: very large quadriceps and hamstrings, thick glutes, and a heavily developed upper body, with coherent whole-body scale and density. Do not invent measurements from an image.
 
-The account is also the user's designated personality/voice reference, but account-specific mannerisms, interests, beliefs, and biography must not be invented or attributed to its real-world owner without reviewing public material. The fictional character's age and biography remain independent. The account holder is not asserted to be 28, to share Chase's fictional traits, or to endorse the character.
+Keep visual reference separate from fictional biography. No real person's age, identity, habits, beliefs, or personal history are implied by the character, and no endorsement is implied.
 
 ## Scene behaviour
 
@@ -32,11 +32,11 @@ Chase is suited to scenes in which an archive, social exchange, transformation, 
 
 ## Canon and boundaries
 
-**Established:** fictional age 28; observant, decisive, socially perceptive, grounded, confident, dryly funny, competitive without cruelty, and affectionate through practical attention; role in observation and consequence; visual reference @c.w.sachs plus user-supplied physique image.  
-**Provisional:** exact account-derived cadence, humour, topics, and expression pending review of public posts.  
+**Established:** fictional age 28; observant, decisive, socially perceptive, grounded, confident, dryly funny, competitive without cruelty, and affectionate through practical attention; role in observation and consequence; established private visual reference.  
+**Provisional:** finer cadence and expressive details remain subject to deliberate character development.  
 **Unresolved:** specific biography, accent, habits, and personal history not yet supplied by canon.
 
-The public account is a creative reference for the fictional Chase, not evidence that the real account holder has Chase's fictional biography or endorses the character.
+Keep source provenance out of public-facing character copy. Do not imply that any real person is Chase or endorses the character.
 
 
 ## Personality growth — the responsibility of noticing

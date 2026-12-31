@@ -1,6 +1,25 @@
 {
-  "cycle": 445,
+  "cycle": 446,
   "events": [
+    {
+      "id": "northgate-campus-00446",
+      "cycle": 446,
+      "world_pulse": 615,
+      "at": "2026-12-31T19:42:34.015455+00:00",
+      "region": "northgate-library",
+      "title": "THE LATE READING ROOM",
+      "kind": "research",
+      "participants": [
+        "Marek Ionescu",
+        "Elliot Ward",
+        "Noah Bell"
+      ],
+      "description": "The oak reading hall settles into its evening rhythm. A student edits a short film in the lower media suite while two others compare notes at a green-shaded lamp. Someone finds a reference that had eluded the group all week and quietly sends the page number around.",
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-31T19:42:34.015455+00:00",
+      "inscription": "same-event",
+      "inscription_source": "northgate-campus-engine"
+    },
     {
       "id": "northgate-campus-00445",
       "cycle": 445,
@@ -4578,51 +4597,31 @@
       "occurred_at": "2026-11-25T02:58:40.807886+00:00",
       "inscription": "same-event",
       "inscription_source": "northgate-campus-engine"
-    },
-    {
-      "id": "northgate-campus-00206",
-      "cycle": 206,
-      "world_pulse": 375,
-      "at": "2026-11-25T01:26:15.587172+00:00",
-      "region": "founders-dormitory",
-      "title": "A ROOM FULL OF PROJECTS",
-      "kind": "making",
-      "participants": [
-        "Dan Roman",
-        "Marek Ionescu",
-        "Adrian Varga",
-        "Elliot Ward"
-      ],
-      "description": "The common room becomes a temporary studio. A half-built model occupies the long table, a laptop plays back a rough edit, and someone is sketching a set of stairs on the back of an envelope. Each person contributes a different skill; by midnight the project has a direction.",
-      "status": "OCCURRED_AND_INSCRIBED",
-      "occurred_at": "2026-11-25T01:26:15.587172+00:00",
-      "inscription": "same-event",
-      "inscription_source": "northgate-campus-engine"
     }
   ],
   "attendance": {
     "Dan Roman": 343,
-    "Marek Ionescu": 240,
-    "Elliot Ward": 274,
-    "Noah Bell": 274,
+    "Marek Ionescu": 241,
+    "Elliot Ward": 275,
+    "Noah Bell": 275,
     "Adrian Varga": 273
   },
   "last_event": {
-    "id": "northgate-campus-00445",
-    "cycle": 445,
-    "world_pulse": 614,
-    "at": "2026-12-31T19:42:13.473910+00:00",
-    "region": "athletic-commons",
-    "title": "THE EVENING TRAINING GROUP",
-    "kind": "training",
+    "id": "northgate-campus-00446",
+    "cycle": 446,
+    "world_pulse": 615,
+    "at": "2026-12-31T19:42:34.015455+00:00",
+    "region": "northgate-library",
+    "title": "THE LATE READING ROOM",
+    "kind": "research",
     "participants": [
-      "Dan Roman",
-      "Noah Bell",
-      "Adrian Varga"
+      "Marek Ionescu",
+      "Elliot Ward",
+      "Noah Bell"
     ],
-    "description": "The training group gathers beneath the high timber roof. They move through warm-ups, careful sets and recovery work, trading observations about technique. Afterward they linger by the pool windows, making plans to walk back to the dormitory together.",
+    "description": "The oak reading hall settles into its evening rhythm. A student edits a short film in the lower media suite while two others compare notes at a green-shaded lamp. Someone finds a reference that had eluded the group all week and quietly sends the page number around.",
     "status": "OCCURRED_AND_INSCRIBED",
-    "occurred_at": "2026-12-31T19:42:13.473910+00:00",
+    "occurred_at": "2026-12-31T19:42:34.015455+00:00",
     "inscription": "same-event",
     "inscription_source": "northgate-campus-engine"
   },

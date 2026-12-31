@@ -2303,3 +2303,11 @@ NICK: A detail returns in EMBODIED SCALE: The chair scrapes when it is pulled fr
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was research/embodied-scale/README.md.
 
 Source retained: research/embodied-scale/README.md. Pressure 0.94; memory 1.00.
+
+## EMBODIED SCALE / pulse 615 / ROUTE_OPEN
+
+SETH: A line becomes visible between EMBODIED SCALE and DISCOVERY. The archive names the relation "SCALE HAS HISTORY".
+
+NICK: A new baseline does not erase the old one; rooms and routes retain evidence of what they used to fit. The current place remains visible; the route is open, but nobody has crossed it yet.
+
+Source retained: research/embodied-scale/README.md. Pressure 1.00; memory 1.00.

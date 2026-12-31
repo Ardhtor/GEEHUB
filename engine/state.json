@@ -1,5 +1,5 @@
 {
-  "pulse": 614,
+  "pulse": 615,
   "events": [
     {
       "pulse": 1,
@@ -14046,6 +14046,37 @@
       "occurred_at": "2026-12-31T19:42:13.319411+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000615",
+      "pulse": 615,
+      "time": "2026-12-31T19:42:33.825984+00:00",
+      "actor": "KIRK",
+      "world": "EMBODIED SCALE",
+      "region_id": "embodied-scale",
+      "previous_region_id": "embodied-scale",
+      "phase": "ROUTE_OPEN",
+      "breath": {
+        "cycle": 154,
+        "pulse": 615,
+        "phase": "EXHALE",
+        "world_phase": "ROUTE_OPEN",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "open a route supported by an existing relation"
+      },
+      "source": "research/embodied-scale/README.md",
+      "desire_state": "tension",
+      "action": "SETH: A line becomes visible between EMBODIED SCALE and DISCOVERY. The archive names the relation \"SCALE HAS HISTORY\".\n\nNICK: A new baseline does not erase the old one; rooms and routes retain evidence of what they used to fit. The current place remains visible; the route is open, but nobody has crossed it yet.",
+      "narrative_rule": "arrival activates aftermath",
+      "relation": "SCALE HAS HISTORY",
+      "next_region": "discovery",
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-31T19:42:33.825984+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -14096,14 +14127,14 @@
     "northgate-library": 598.5,
     "athletic-commons": 585.5
   },
-  "pressure": 0.9400000000000001,
+  "pressure": 1.0,
   "memory": 1.0,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 17,
     "creative/luke-bwomph.json": 35,
     "lore/DEEP_LORE.md": 30,
     "world.json": 29,
-    "research/embodied-scale/README.md": 32,
+    "research/embodied-scale/README.md": 33,
     "archive/male-harem/README.md": 27,
     "research/embodied-scale/colossal-escalation.json": 31,
     "projects.json": 17,
@@ -14121,14 +14152,19 @@
     "worlds/athletic-commons/README.md": 26,
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
-  "next_region": null,
-  "phase": 2,
+  "next_region": "discovery",
+  "phase": 3,
   "active_region": "embodied-scale",
-  "current_phase": "MEMORY",
-  "current_desire_state": "recognition",
-  "current_question": "Which detail remains from the prior state?",
-  "current_narrative_rule": "comparison can become differentiation",
-  "next_relation": null,
+  "current_phase": "ROUTE_OPEN",
+  "current_desire_state": "tension",
+  "current_question": "Which existing relation now becomes traversable?",
+  "current_narrative_rule": "arrival activates aftermath",
+  "next_relation": {
+    "title": "SCALE HAS HISTORY",
+    "text": "A new baseline does not erase the old one; rooms and routes retain evidence of what they used to fit.",
+    "from": "embodied-scale",
+    "to": "discovery"
+  },
   "long_play": {
     "cycle": 358,
     "agent": "andrew",
@@ -15449,11 +15485,11 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 154,
-    "pulse": 614,
-    "phase": "HOLD",
-    "world_phase": "MEMORY",
+    "pulse": 615,
+    "phase": "EXHALE",
+    "world_phase": "ROUTE_OPEN",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "retain a detail without forcing change"
+    "meaning": "open a route supported by an existing relation"
   }
 }

@@ -1,0 +1,30 @@
+{
+  "id": "world-production-000615",
+  "created_at": "2026-12-31T19:42:33.825984+00:00",
+  "source": "GEEHUB autonomous world engine",
+  "kind": "world-production",
+  "title": "ROUTE_OPEN / EMBODIED SCALE / research/embodied-scale/README.md",
+  "content": "SETH: A line becomes visible between EMBODIED SCALE and DISCOVERY. The archive names the relation \"SCALE HAS HISTORY\".\n\nNICK: A new baseline does not erase the old one; rooms and routes retain evidence of what they used to fit. The current place remains visible; the route is open, but nobody has crossed it yet.",
+  "production_note": "The world resolved its route_open rule and retained the earlier state. Breath exhale / cycle 154.",
+  "lineage": {
+    "pulse": 615,
+    "actor": "KIRK",
+    "world": "EMBODIED SCALE",
+    "region_id": "embodied-scale",
+    "source": "research/embodied-scale/README.md",
+    "phase": "ROUTE_OPEN",
+    "breath": {
+      "cycle": 154,
+      "pulse": 615,
+      "phase": "EXHALE",
+      "world_phase": "ROUTE_OPEN",
+      "target_interval_minutes": 15,
+      "cycle_minutes": 60,
+      "meaning": "open a route supported by an existing relation"
+    },
+    "relation": "SCALE HAS HISTORY"
+  },
+  "canon": "unclassified",
+  "dreamable": true,
+  "next_action": "continue the retained world state"
+}

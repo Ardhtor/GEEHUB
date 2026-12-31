@@ -4821,3 +4821,11 @@ NICK: A detail returns in EMBODIED SCALE: The chair scrapes when it is pulled fr
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was research/embodied-scale/README.md.
 
 Rule: comparison can become differentiation
+
+### Pulse 615 — ROUTE_OPEN / EMBODIED SCALE / 2026-12-31T19:42:33.825984+00:00
+
+SETH: A line becomes visible between EMBODIED SCALE and DISCOVERY. The archive names the relation "SCALE HAS HISTORY".
+
+NICK: A new baseline does not erase the old one; rooms and routes retain evidence of what they used to fit. The current place remains visible; the route is open, but nobody has crossed it yet.
+
+Rule: arrival activates aftermath

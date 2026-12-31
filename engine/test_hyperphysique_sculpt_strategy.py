@@ -54,6 +54,10 @@ class SculptStrategyTests(unittest.TestCase):
         self.assertAlmostEqual(ANATOMICAL_BRUSHES["pec_lateral_insertion"]["center"][2],chest_z,delta=.03)
         shoulder_x=(.43-(-.755))/(.755-(-.755))
         self.assertAlmostEqual(ANATOMICAL_BRUSHES["deltoid_cap"]["center"][0],shoulder_x,delta=.03)
+        # The lateral pec field belongs at the outer pec / anterior-deltoid
+        # junction, not halfway across the pectoral belly.
+        insertion_x=(.43-(-.755))/(.755-(-.755))
+        self.assertAlmostEqual(ANATOMICAL_BRUSHES["pec_lateral_insertion"]["center"][0],insertion_x,delta=.04)
         thigh_x=(.18-(-.755))/(.755-(-.755))
         self.assertAlmostEqual(ANATOMICAL_BRUSHES["quadriceps_sweep"]["center"][0],thigh_x,delta=.03)
         shoulder_z=(1.47-(-.02))/(2.02-(-.02))

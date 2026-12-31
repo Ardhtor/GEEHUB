@@ -36,7 +36,8 @@ class SculptStrategyTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             apply_normalized_brush_stack(
                 [(0,0,0)], [], (0,0,0), (1,0,1))
-\n    def test_unknown_reference_rejected(self):
+
+    def test_unknown_reference_rejected(self):
         with self.assertRaises(KeyError):
             build_sculpt_strategy(load_masculine_appeal_model(),load_physique_reference_library(),["unknown"])
     def test_nonpositive_radius_rejected(self):

@@ -156,6 +156,11 @@ def build_subject(cfg):
         x = side * .205 * shoulder * scale
         pec_front = .185*chest*scale + .075*(pectoral_projection-1.0)*scale
         pec_depth = .125*chest*scale*pectoral_projection
+        suffix = "L" if side < 0 else "R"
+        # Feed the sculpt pass the actual outer-pec / anterior-deltoid
+        # landmark for this generated frame, rather than assuming default bounds.
+        anchor("pectoral insertion " + suffix,
+               (side*.43*shoulder*scale, -pec_front, 1.49))
         ellipsoid("Pectoral " + str(side), (x, -pec_front, 1.49),
                   (.225*shoulder*scale, pec_depth, .175*scale), skin)
         ellipsoid("Deltoid " + str(side), (side*.43*shoulder*scale, 0, 1.47),
@@ -168,7 +173,6 @@ def build_subject(cfg):
         ellipsoid("Posterior deltoid " + str(side), (side*.425*shoulder*scale, .105, 1.48),
                   (.12*shoulder*scale, .10*scale, .15*scale), skin)
         shoulder_pt = (side*.43*shoulder*scale, 0, 1.43)
-        suffix = "L" if side < 0 else "R"
         anchor("shoulder " + suffix, shoulder_pt)
         if pose == "front_double_biceps":
             elbow = (side*.65*shoulder*scale, -.015, 1.75)
@@ -262,7 +266,21 @@ def apply_sculpt_strategy(body, strategy):
     world_vertices = [body.matrix_world @ vertex.co for vertex in body.data.vertices]
     bounds_min = tuple(min(v[i] for v in world_vertices) for i in range(3))
     bounds_max = tuple(max(v[i] for v in world_vertices) for i in range(3))
-    brushes = strategy.get("brushes", [])
+    # The lateral insertion is a generated anatomical landmark. Resolve it
+    # against this subject's actual bounds so extreme shoulder-width and body-
+    # scale settings do not leave the brush stranded at default-body coordinates.
+    brushes = [dict(brush) for brush in strategy.get("brushes", [])]
+    extent = tuple(bounds_max[i] - bounds_min[i] for i in range(3))
+    for side in ("L", "R"):
+        landmark = bpy.data.objects.get("HP_ANCHOR pectoral insertion " + side)
+        if landmark is None:
+            continue  # Older scenes retain the strategy's authored fallback.
+        center = tuple((landmark.location[i] - bounds_min[i]) / extent[i]
+                       for i in range(3))
+        brush_id = "pec_lateral_insertion_" + side
+        for brush in brushes:
+            if brush.get("id") == brush_id:
+                brush["center"] = center
     deformed = apply_normalized_brush_stack(
         [tuple(v) for v in world_vertices], brushes, bounds_min, bounds_max
     )

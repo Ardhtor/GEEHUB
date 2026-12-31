@@ -4797,3 +4797,11 @@ SETH: A line becomes visible between LUKE // BWOMPH and EMBODIED SCALE. The arch
 NICK: The room stays fixed while Luke's established baseline becomes visibly larger; equipment, mirrors, and clearances become witnesses. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Rule: arrival activates aftermath
+
+### Pulse 612 — CROSSING / EMBODIED SCALE / 2026-12-31T19:40:14.209113+00:00
+
+NICK: The world crosses the route from LUKE // BWOMPH into EMBODIED SCALE. The earlier place remains in the history; this is a crossing, not a replacement.
+
+SETH: Body-relative perception, affordances, proximity, architectural response, and remembered scale. Relation carried forward: THE BAR GYM REMEMBERS.
+
+Rule: meaningful change becomes an outward-facing signal

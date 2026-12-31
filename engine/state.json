@@ -1,5 +1,5 @@
 {
-  "pulse": 611,
+  "pulse": 612,
   "events": [
     {
       "pulse": 1,
@@ -13953,13 +13953,44 @@
       "occurred_at": "2026-12-31T19:39:57.873191+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000612",
+      "pulse": 612,
+      "time": "2026-12-31T19:40:14.209113+00:00",
+      "actor": "JOSEPH",
+      "world": "EMBODIED SCALE",
+      "region_id": "embodied-scale",
+      "previous_region_id": "luke-bwomph",
+      "phase": "CROSSING",
+      "breath": {
+        "cycle": 153,
+        "pulse": 612,
+        "phase": "SETTLE",
+        "world_phase": "CROSSING",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "cross the route and carry the prior state forward"
+      },
+      "source": "research/embodied-scale/README.md",
+      "desire_state": "continuity",
+      "action": "NICK: The world crosses the route from LUKE // BWOMPH into EMBODIED SCALE. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: Body-relative perception, affordances, proximity, architectural response, and remembered scale. Relation carried forward: THE BAR GYM REMEMBERS.",
+      "narrative_rule": "meaningful change becomes an outward-facing signal",
+      "relation": "THE BAR GYM REMEMBERS",
+      "next_region": null,
+      "pressure": 0.88,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-31T19:40:14.209113+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
     "complex": 20,
     "beefythiq": 18,
     "facility": 19,
-    "embodied-scale": 19,
+    "embodied-scale": 20,
     "luke-bwomph": 19,
     "growth": 19,
     "deep-lore": 19,
@@ -13983,7 +14014,7 @@
     "complex": 603.5,
     "beefythiq": 550.5,
     "facility": 549.5,
-    "embodied-scale": 547,
+    "embodied-scale": 612,
     "luke-bwomph": 608,
     "growth": 604.5,
     "deep-lore": 543.5,
@@ -14003,14 +14034,14 @@
     "northgate-library": 598.5,
     "athletic-commons": 585.5
   },
-  "pressure": 1.0,
+  "pressure": 0.88,
   "memory": 1.0,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 17,
     "creative/luke-bwomph.json": 35,
     "lore/DEEP_LORE.md": 30,
     "world.json": 29,
-    "research/embodied-scale/README.md": 29,
+    "research/embodied-scale/README.md": 30,
     "archive/male-harem/README.md": 27,
     "research/embodied-scale/colossal-escalation.json": 31,
     "projects.json": 17,
@@ -14028,19 +14059,14 @@
     "worlds/athletic-commons/README.md": 26,
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
-  "next_region": "embodied-scale",
-  "phase": 3,
-  "active_region": "luke-bwomph",
-  "current_phase": "ROUTE_OPEN",
-  "current_desire_state": "tension",
-  "current_question": "Which existing relation now becomes traversable?",
-  "current_narrative_rule": "arrival activates aftermath",
-  "next_relation": {
-    "title": "THE BAR GYM REMEMBERS",
-    "text": "The room stays fixed while Luke's established baseline becomes visibly larger; equipment, mirrors, and clearances become witnesses.",
-    "from": "luke-bwomph",
-    "to": "embodied-scale"
-  },
+  "next_region": null,
+  "phase": 0,
+  "active_region": "embodied-scale",
+  "current_phase": "CROSSING",
+  "current_desire_state": "continuity",
+  "current_question": "What can change without erasing where it came from?",
+  "current_narrative_rule": "meaningful change becomes an outward-facing signal",
+  "next_relation": null,
   "long_play": {
     "cycle": 358,
     "agent": "andrew",
@@ -15361,11 +15387,11 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 153,
-    "pulse": 611,
-    "phase": "EXHALE",
-    "world_phase": "ROUTE_OPEN",
+    "pulse": 612,
+    "phase": "SETTLE",
+    "world_phase": "CROSSING",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "open a route supported by an existing relation"
+    "meaning": "cross the route and carry the prior state forward"
   }
 }

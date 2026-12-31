@@ -5,15 +5,33 @@ from typing import Any, Iterable, Mapping, Sequence
 
 V3 = tuple[float, float, float]
 
-# Normalized neutral-body coordinates. These are design hypotheses, not measurements.
+# Landmark-normalized body coordinates: x/y/z are 0..1 over the complete
+# mesh bounds. The camera-facing chest is toward low y. Strengths are
+# conservative fractional-bounds displacements, not inferred measurements.
+# Distribution is driven by the existing preferred-form and appeal records:
+# chest is the focal system; shoulders/back support it; legs remain complete.
 ANATOMICAL_BRUSHES = {
-    "pec_clavicular": {"region":"upper_chest","center":(0,-.08,.64),"radius":(.23,.16,.11),"direction":(0,-1,.12),"intent":"broad upper chest beneath clavicles","avoid":"detached shelf"},
-    "pec_sternocostal": {"region":"mid_chest","center":(0,-.10,.55),"radius":(.30,.19,.17),"direction":(0,-1,0),"intent":"integrated forward chest depth","avoid":"paired spherical balloons"},
-    "pec_costal": {"region":"lower_chest","center":(0,-.07,.44),"radius":(.26,.16,.10),"direction":(0,-.7,-.1),"intent":"lower-pec fullness blending into rib cage","avoid":"detached lower lobes"},
-    "pec_lateral_insertion": {"region":"outer_chest","center":(.28,-.02,.55),"radius":(.12,.13,.17),"direction":(.7,-.25,0),"intent":"lateral sweep into anterior deltoid","avoid":"floating outer pec"},
-    "lat_sweep": {"region":"upper_back","center":(0,.09,.52),"radius":(.36,.17,.29),"direction":(0,.55,0),"intent":"three-dimensional back width and thickness","avoid":"uniform torso inflation"},
-    "deltoid_cap": {"region":"shoulder","center":(.39,0,.62),"radius":(.15,.15,.16),"direction":(.5,0,.05),"intent":"shoulder contour continuous with chest and arm","avoid":"detached ball"},
-    "quadriceps_sweep": {"region":"front_thigh","center":(.16,-.04,.22),"radius":(.14,.12,.25),"direction":(.15,-.3,0),"intent":"continuous thigh mass and lateral sweep","avoid":"isolated muscle lumps"},
+    "pec_clavicular": {"region":"upper_chest","center":(.50,.20,.62),"radius":(.115,.105,.055),"direction":(0,-1,.10),"intent":"broad upper chest beneath clavicles","avoid":"detached shelf"},
+    "pec_sternocostal": {"region":"mid_chest","center":(.50,.19,.57),"radius":(.145,.105,.075),"direction":(0,-1,0),"intent":"dominant integrated forward chest depth","avoid":"paired spherical balloons"},
+    "pec_costal": {"region":"lower_chest","center":(.50,.20,.51),"radius":(.13,.09,.045),"direction":(0,-.8,-.12),"intent":"lower-pec fullness blending into rib cage","avoid":"detached lower lobes"},
+    "pec_lateral_insertion": {"region":"outer_chest","center":(.66,.22,.57),"radius":(.065,.09,.075),"direction":(.45,-.65,0),"intent":"lateral sweep into anterior deltoid","avoid":"floating outer pec"},
+    "lat_sweep": {"region":"upper_back","center":(.50,.78,.55),"radius":(.18,.11,.14),"direction":(0,.45,0),"intent":"three-dimensional back width and thickness","avoid":"uniform torso inflation"},
+    "deltoid_cap": {"region":"shoulder","center":(.70,.48,.59),"radius":(.075,.10,.085),"direction":(.5,0,.04),"intent":"shoulder contour continuous with chest and arm","avoid":"detached ball"},
+    "quadriceps_sweep": {"region":"front_thigh","center":(.57,.27,.18),"radius":(.07,.08,.10),"direction":(.12,-.25,0),"intent":"continuous thigh mass and lateral sweep","avoid":"isolated muscle lumps"},
+}
+
+# Comparative emphasis is deliberately asymmetric: the selected chest direction
+# leads; the Derek Lunsford leg benchmark informs completeness and sweep; the
+# broader preferred-form profile keeps back and shoulders supportive. Indexed
+# real-person references remain retrieval cues only until visually reviewed.
+PREFERRED_SCULPT_STRENGTHS = {
+    "pec_clavicular": .018,
+    "pec_sternocostal": .034,
+    "pec_costal": .024,
+    "pec_lateral_insertion": .018,
+    "lat_sweep": .010,
+    "deltoid_cap": .012,
+    "quadriceps_sweep": .012,
 }
 
 def _vec(v: Sequence[float]) -> V3:
@@ -56,15 +74,21 @@ def build_sculpt_strategy(appeal_model: Mapping[str,Any], registry: Mapping[str,
                         "review_status":a.get("reviewStatus","unreviewed")}
                        for a in r.get("assetRecords",[])],
              "geometry_weight":0.0} for r in selected]
-    brushes=[{"id":key,**spec,"strength":0.0,
-              "status":"design-defined-awaiting-calibration",
-              "provenance":"characters/MASCULINE_APPEAL_MODEL.json"}
+    # These are user-authored comparative design weights, not measurements
+    # extracted from unreviewed public-reference media.
+    brushes=[{"id":key,**spec,"strength":PREFERRED_SCULPT_STRENGTHS[key],
+              "status":"preference-calibrated-provisional",
+              "provenance":["characters/MASCULINE_APPEAL_MODEL.json",
+                            "docs/PREFERRED_FORM_REGISTRY.md",
+                            "docs/GROWTH.md"]}
              for key,spec in ANATOMICAL_BRUSHES.items()]
     physique=next((d for d in appeal_model["dimensions"] if d.get("id")=="physique"),{})
     pec=physique.get("pectorals",{})
     return {"schema":"geehub.hyperphysique-sculpt-strategy/1",
             "method":"landmark-normalized-anisotropic-gaussian-brush-stack",
             "source_observations_are_not_measurements":True,
+            "sculpt_basis":"existing comparative preference data; unreviewed reference assets have zero geometry influence",
+            "brush_coordinate_space":"normalized complete-mesh bounds; camera-facing chest is low-y",
             "design_dimensions":[{"id":d.get("id"),"label":d.get("label"),
                                  "priority":d.get("priority"),"controls":list(d.get("controls",[])),
                                  "guardrail":d.get("guardrail","")}

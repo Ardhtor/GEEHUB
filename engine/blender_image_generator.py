@@ -49,7 +49,7 @@ def anchor(name, location):
     obj.hide_render = True
     return obj
 
-def ellipsoid(name, loc, scale, mat, segments=48, rings=32):
+def ellipsoid(name, loc, scale, mat, segments=32, rings=24):
     bpy.ops.mesh.primitive_uv_sphere_add(segments=segments, ring_count=rings, location=loc)
     obj = bpy.context.object
     obj.name = name
@@ -62,7 +62,7 @@ def ellipsoid(name, loc, scale, mat, segments=48, rings=32):
 def limb(name, a, b, radius_a, radius_b, mat):
     va, vb = Vector(a), Vector(b)
     delta = vb - va
-    bpy.ops.mesh.primitive_cone_add(vertices=48, radius1=radius_a, radius2=radius_b,
+    bpy.ops.mesh.primitive_cone_add(vertices=32, radius1=radius_a, radius2=radius_b,
                                     depth=delta.length, location=(va + vb) / 2)
     obj = bpy.context.object
     obj.name = name
@@ -198,21 +198,17 @@ def build_subject(cfg):
     body.name = "BODY / unified anatomical surface"
     remesh = body.modifiers.new("Anatomical union / voxel surface", "REMESH")
     remesh.mode = "VOXEL"
-    remesh.voxel_size = 0.018
+    remesh.voxel_size = 0.03
     remesh.use_smooth_shade = True
     bpy.ops.object.modifier_apply(modifier=remesh.name)
     smooth = body.modifiers.new("Anatomical transitions / relax", "SMOOTH")
-    smooth.factor = 0.72
-    smooth.iterations = 3
+    smooth.factor = 0.55
+    smooth.iterations = 2
     bpy.ops.object.modifier_apply(modifier=smooth.name)
-    subdiv = body.modifiers.new("Surface refinement", "SUBSURF")
-    subdiv.levels = 1
-    subdiv.render_levels = 1
-    bpy.ops.object.modifier_apply(modifier=subdiv.name)
     for face in body.data.polygons: face.use_smooth = True
     return {"body_scale": scale, "shoulder_width": shoulder, "chest_depth": chest,
             "arm_size": arms, "leg_size": legs, "pose": pose,
-            "surface": "unified_voxel_remesh", "voxel_size": 0.018}
+            "surface": "unified_voxel_remesh", "voxel_size": 0.03}
 
 def setup_scene(cfg, out):
     bpy.ops.object.select_all(action="SELECT")
@@ -266,7 +262,7 @@ def setup_scene(cfg, out):
     else:
         scene.render.engine = "CYCLES"
     if hasattr(scene, "eevee") and hasattr(scene.eevee, "taa_render_samples"):
-        scene.eevee.taa_render_samples = 48
+        scene.eevee.taa_render_samples = 16
     scene.render.resolution_x=width;scene.render.resolution_y=height;scene.render.resolution_percentage=100
     scene.render.image_settings.file_format="PNG";scene.render.film_transparent=False
     scene.view_settings.view_transform="AgX"

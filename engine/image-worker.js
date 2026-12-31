@@ -320,7 +320,9 @@
     let physiqueMetadata = null;
     try {
       await loadPhysiqueProfiles();
-      if (state.selectedProfileId) {
+      if (detail?.storybookMode) {
+        physiqueMetadata = {mode:'STORYBOOK', profileApplied:false, note:'Narrative scene generation; no generic physique transformation directive.'};
+      } else if (state.selectedProfileId) {
         const profile = state.profiles.find(item => item.characterId === state.selectedProfileId);
         if (!profile) throw new Error('SELECTED_PHYSIQUE_PROFILE_NOT_FOUND');
         const assembled = state.buildPhysiquePrompt({
@@ -666,11 +668,11 @@
         'Maintain the same people, faces, physiques, clothing, props, inn geography and garden geography from the immediately preceding inscribed scene. This is the next beat in the same story, not a reset or a collection of unrelated illustrations.',
         'Let the scene read clearly without written captions, labels or poster layout. Use natural human-height camera placement, believable perspective and enough environment to understand what is happening.',
         'The squirrel remains a small, frightened wild animal, never a pet or comic prop. Its eventual death is outside this sequence and must not be shown or foreshadowed.',
-        basePrompt
       ].filter(Boolean).join(' ');
       const result = await build({
         title:'BOOK V / ' + beat.title,
         prompt,
+        storybookMode:true,
         sourceDataUrl:parentDataUrl,
         seriesId:storybookId,
         seriesMode:'BOOK_IV_V_STORYBOOK_CHAIN',

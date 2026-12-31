@@ -4837,3 +4837,11 @@ NICK: The world crosses the route from EMBODIED SCALE into DISCOVERY. The earlie
 SETH: The quiet observer: encounters become connections instead of a narrowing feed. Relation carried forward: SCALE HAS HISTORY.
 
 Rule: meaningful change becomes an outward-facing signal
+
+### Pulse 617 — ATMOSPHERE / DISCOVERY / 2026-12-31T19:45:45.052163+00:00
+
+SETH: Rain shifts across the northern road. A loose sign turns twice against its post, and water gathers in the wagon ruts while the amber tree line stays distant.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Rule: approach extends geography

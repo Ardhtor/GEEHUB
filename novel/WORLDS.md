@@ -2319,3 +2319,11 @@ NICK: The world crosses the route from EMBODIED SCALE into DISCOVERY. The earlie
 SETH: The quiet observer: encounters become connections instead of a narrowing feed. Relation carried forward: SCALE HAS HISTORY.
 
 Source retained: README.md. Pressure 0.88; memory 1.00.
+
+## DISCOVERY / pulse 617 / ATMOSPHERE
+
+SETH: Rain shifts across the northern road. A loose sign turns twice against its post, and water gathers in the wagon ruts while the amber tree line stays distant.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Source retained: novel/REWRITTEN_OPENING.md. Pressure 0.90; memory 1.00.

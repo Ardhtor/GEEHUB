@@ -17,6 +17,8 @@ if ENGINE_DIR not in sys.path:
 import bpy
 from mathutils import Vector
 from hyperphysique_stage import validate_development_stage
+from hyperphysique_sculpt_strategy import build_sculpt_strategy
+from physique_reference_library import load_masculine_appeal_model, load_physique_reference_library
 
 def args_after_separator():
     argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
@@ -319,6 +321,10 @@ def main():
     # Reject invalid lineage before spending time building or rendering a scene.
     # Legacy jobs without stage metadata remain renderable as unclassified.
     stage = validate_development_stage(cfg.get("development_stage"))
+    sculpt_strategy = build_sculpt_strategy(
+        load_masculine_appeal_model(), load_physique_reference_library(),
+        cfg.get("reference_ids")
+    )
     out.mkdir(parents=True,exist_ok=True)
     subject,width,height=setup_scene(cfg,out)
     meta={"engine":"Blender","engine_version":bpy.app.version_string,"status":"RENDERED_REVIEW_REQUIRED",

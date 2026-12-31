@@ -243,10 +243,11 @@ The procedural Blender body now builds each side from connected clavicular, ster
 This is an anatomical blockout, not a visually validated final sculpt. Review it from relaxed front, flexed front, three-quarter, true side, arms-forward and arms-raised views. Tune the connected forms against reviewed references and the existing prototype; do not invent measurements or allow the pecs to become detached spherical balloons.
 
 
-## User-supplied heavyweight physique reference — 2026-12-31
+## A Tale in My Life — 2026-12-31
 
-A user-supplied photograph has been added to the reference registry as `user-uploaded-heavyweight-physique-2026-12-31`. The visible view is a front three-quarter upper-body view of an adult man in a relaxed domestic setting. It provides a useful target for very broad, deeply projecting pectorals; rounded deltoids flowing into exceptionally thick upper arms; a strong chest-to-arm transition; and a long, segmented abdominal wall with a clear rib-to-waist transition. The overall impression is substantial upper-body mass carried naturally rather than a posed, isolated collection of muscle groups.
+This photograph is part of the user's personal history. The user describes it as “a tale in my life” and asks that it be treated as more tale than fanaticism. Its first meaning in GEEHUB is therefore narrative: a remembered moment, situated in an ordinary domestic setting, with a human subject and a life beyond the image. Do not turn it into an idol, a bodybuilding manifesto, a spectacle, or a claim about the user's identity or circumstances. The specific story behind it has not yet been supplied; preserve that open space rather than inventing a backstory.
 
-Use this as a comparative shape reference for chest width and projection, shoulder breadth, upper-arm volume, and abdominal length. Preserve the distinction between observed appearance and inferred anatomy: this is one image, with no reliable measurements and no side or rear evidence. Do not copy the man's identity, exact pose, clothing, room, shaker or supplement branding. The record is marked `visually-inspected-single-view`; multi-view anatomical review remains pending.
+The photograph may also serve as a secondary visual reference for broad pectorals, rounded shoulders, thick arms and a long abdominal wall. Those observations should remain subordinate to the image's place in the life archive. No measurements, identity, or unseen views are inferred from this single photograph.
 
-The image is now stored in the repository at `characters/records/assets/user-uploaded-heavyweight-physique-2026-12-31.jpg`. The repository copy is a compact JPEG derivative for continuity; the original conversation upload remains the higher-resolution source.
+Repository asset: `characters/records/assets/user-uploaded-heavyweight-physique-2026-12-31.jpg`.
+Reference ID: `user-uploaded-heavyweight-physique-2026-12-31`.

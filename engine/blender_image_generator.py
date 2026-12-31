@@ -175,33 +175,33 @@ def build_subject(cfg):
         shoulder_pt = (side*.43*shoulder*scale, 0, 1.43)
         anchor("shoulder " + suffix, shoulder_pt)
         if pose == "front_double_biceps":
-            elbow = (side*.65*shoulder*scale, -.015, 1.75)
-            wrist = (side*.46*shoulder*scale, -.035, 1.98)
+            elbow = (side*.65*shoulder*scale, -.015*scale, 1.75)
+            wrist = (side*.46*shoulder*scale, -.035*scale, 1.98)
         else:
-            elbow = (side*.53*shoulder*scale, -.015, .99)
-            wrist = (side*.55*shoulder*scale, -.035, .43)
+            elbow = (side*.53*shoulder*scale, -.015*scale, .99)
+            wrist = (side*.55*shoulder*scale, -.035*scale, .43)
         anchor("elbow " + suffix, elbow)
         anchor("wrist " + suffix, wrist)
         limb("Upper arm " + str(side), shoulder_pt, elbow, .115*arms*scale, .085*arms*scale, skin)
         muscle_z = 1.61 if pose == "front_double_biceps" else 1.12
-        ellipsoid("Biceps " + str(side), (side*.62*shoulder*scale, -.095, muscle_z),
+        ellipsoid("Biceps " + str(side), (side*.62*shoulder*scale, -.095*scale, muscle_z),
                   (.105*arms*scale, .105*arms*scale, .19*arms*scale), skin)
-        ellipsoid("Triceps " + str(side), (side*.64*shoulder*scale, .085, muscle_z),
+        ellipsoid("Triceps " + str(side), (side*.64*shoulder*scale, .085*scale, muscle_z),
                   (.095*arms*scale, .095*arms*scale, .18*arms*scale), skin)
-        ellipsoid("Brachialis " + str(side), (side*.68*shoulder*scale, -.055, muscle_z-.035),
+        ellipsoid("Brachialis " + str(side), (side*.68*shoulder*scale, -.055*scale, muscle_z-.035),
                   (.075*arms*scale, .082*arms*scale, .105*arms*scale), skin)
-        ellipsoid("Forearm flexor mass " + str(side), (side*.56*shoulder*scale, -.045, (elbow[2]+wrist[2])*.5),
+        ellipsoid("Forearm flexor mass " + str(side), (side*.56*shoulder*scale, -.045*scale, (elbow[2]+wrist[2])*.5),
                   (.078*arms*scale, .075*arms*scale, abs(elbow[2]-wrist[2])*.31), skin)
         limb("Forearm " + str(side), elbow, wrist, .085*arms*scale, .06*arms*scale, skin)
-        hand_loc = (side*.46*shoulder*scale, -.04, 2.06) if pose == "front_double_biceps" else (side*.55*shoulder*scale, -.04, .34)
+        hand_loc = (side*.46*shoulder*scale, -.04*scale, 2.06) if pose == "front_double_biceps" else (side*.55*shoulder*scale, -.04, .34)
         anchor("hand " + suffix, hand_loc)
-        ellipsoid("Hand " + str(side), hand_loc, (.075, .055, .12), skin)
-        ellipsoid("Lat " + str(side), (side*.23*scale, .105, 1.12), (.16*scale, .10, .42*scale), skin)
+        ellipsoid("Hand " + str(side), hand_loc, (.075*scale, .055*scale, .12*scale), skin)
+        ellipsoid("Lat " + str(side), (side*.23*scale, .105*scale, 1.12), (.16*scale, .10*scale, .42*scale), skin)
         ellipsoid("Serratus " + str(side), (side*.205*scale, -.145, 1.20),
                   (.075*scale, .045, .19*scale), skin)
         ellipsoid("External oblique " + str(side), (side*.225*scale, -.125, .91),
                   (.095*scale, .065, .245*scale), skin)
-        ellipsoid("Glute " + str(side), (side*.15*scale, .025, .53), (.17*scale, .17, .22*scale), skin)
+        ellipsoid("Glute " + str(side), (side*.15*scale, .025*scale, .53), (.17*scale, .17*scale, .22*scale), skin)
         hip = (side*.16*scale, 0, .66)
         knee = (side*.18*scale, 0, .34)
         ankle = (side*.18*scale, -.005, .065)
@@ -218,18 +218,18 @@ def build_subject(cfg):
         ellipsoid("Gastrocnemius " + str(side), (side*.18*scale, -.045, .19),
                   (.095*legs*scale, .09, .115*legs*scale), skin)
         limb("Calf " + str(side), knee, ankle, .12*legs*scale, .075*legs*scale, skin)
-        foot_loc = (side*.18*scale, -.10, .035)
+        foot_loc = (side*.18*scale, -.10*scale, .035)
         anchor("foot " + suffix, foot_loc)
-        ellipsoid("Foot " + str(side), foot_loc, (.085, .19, .055), skin)
-    ellipsoid("Abdominal region", (0, -.145, 1.02), (.235*scale, .055, .34*scale), skin)
+        ellipsoid("Foot " + str(side), foot_loc, (.085*scale, .19*scale, .055*scale), skin)
+    ellipsoid("Abdominal region", (0, -.145*scale, 1.02), (.235*scale, .055*scale, .34*scale), skin)
     for row, z in enumerate((1.24, 1.10, .96)):
         for side in (-1, 1):
             ellipsoid("Abdominal definition %s %s" % (row, side),
-                      (side*.105*scale, -.198, z), (.092*scale, .026, .065*scale), skin, 32, 20)
-    ellipsoid("Waistband", (0, 0, .66), (.30*scale, .20, .14), fabric)
-    ellipsoid("Shorts front", (0, -.09, .57), (.30*scale, .13, .20), fabric)
+                      (side*.105*scale, -.198*scale, z), (.092*scale, .026*scale, .065*scale), skin, 32, 20)
+    ellipsoid("Waistband", (0, 0, .66), (.30*scale, .20*scale, .14), fabric)
+    ellipsoid("Shorts front", (0, -.09, .57), (.30*scale, .13*scale, .20), fabric)
     for side in (-1, 1):
-        ellipsoid("Shorts hem " + str(side), (side*.17*scale, -.04, .43), (.14*scale, .14, .06), accent)
+        ellipsoid("Shorts hem " + str(side), (side*.17*scale, -.04*scale, .43), (.14*scale, .14*scale, .06), accent)
     # Fuse anatomical masses into one continuous skin surface.
     excluded = ("Head /", "Hair", "Eye ", "Nose", "Mouth", "Brow ", "Ear ")
     skin_parts = [obj for obj in bpy.context.scene.objects if obj.type == "MESH"

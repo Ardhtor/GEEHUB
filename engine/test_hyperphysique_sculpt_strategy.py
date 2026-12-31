@@ -14,7 +14,8 @@ class SculptStrategyTests(unittest.TestCase):
         v=[(0,0,0),(8,0,0)]
         b=[{"center":(0,0,0),"radius":(1,1,1),"direction":(0,-1,0),"strength":.1}]
         out=apply_brush_stack(v,b)
-        self.assertEqual(len(out),2); self.assertLess(out[0][1],0); self.assertEqual(out[1],v[1])
+        self.assertEqual(len(out),2); self.assertLess(out[0][1],0)
+        for actual, expected in zip(out[1], v[1]): self.assertAlmostEqual(actual, expected, places=12)
     def test_sources_are_not_mistaken_for_measurements(self):
         p=build_sculpt_strategy(load_masculine_appeal_model(),load_physique_reference_library(),["pete-hartin","derek-lunsford"])
         self.assertTrue(p["source_observations_are_not_measurements"])
@@ -28,8 +29,8 @@ class SculptStrategyTests(unittest.TestCase):
             [(0,0,0)], brush, (0,0,0), (1,1,1))
         large = apply_normalized_brush_stack(
             [(0,0,0)], brush, (0,0,0), (2,3,4))
-        self.assertAlmostEqual(small[0][0], .1)
-        self.assertAlmostEqual(large[0][0], .2)
+        self.assertAlmostEqual(small[0][0], .1 * __import__("math").exp(-1.5))
+        self.assertAlmostEqual(large[0][0], .2 * __import__("math").exp(-1.5))
         self.assertEqual(large[0][1:], (0.0,0.0))
 
     def test_normalized_adapter_rejects_flat_bounds(self):

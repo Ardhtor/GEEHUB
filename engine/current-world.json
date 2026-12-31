@@ -2,8 +2,8 @@
   "version": 1,
   "id": "tractus-current-world",
   "description": "Derived live view; engine/activity.jsonl remains the canonical event history.",
-  "event_count": 1042,
-  "updated_at": "2026-12-31T14:56:18.377675+00:00",
+  "event_count": 1044,
+  "updated_at": "2026-12-31T17:30:34.338201+00:00",
   "current_location": {
     "id": "male-harem",
     "name": "MALE HAREM",
@@ -24,9 +24,9 @@
       "at": "2026-12-31T14:56:18.186692+00:00"
     },
     "TYLER": {
-      "last_event_id": "world-pulse-000601",
+      "last_event_id": "world-pulse-000606",
       "type": "EVENT",
-      "at": "2026-12-31T01:39:01.093510+00:00"
+      "at": "2026-12-31T17:30:34.219326+00:00"
     },
     "KIRK": {
       "last_event_id": "world-pulse-000602",
@@ -50,30 +50,14 @@
     }
   },
   "latest_event": {
-    "id": "northgate-campus-00436",
+    "id": "northgate-campus-00437",
     "type": "EVENT",
-    "title": "THE COURTYARD AFTER RAIN",
-    "body": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
-    "at": "2026-12-31T14:56:18.377675+00:00",
+    "title": "OPEN GYM AND RECOVERY",
+    "body": "The Commons holds an open session for anyone who wants to train. Experienced students help newcomers set up safely, and the recovery wing stays busy with stretching and quiet conversation. The strongest presence in the room is not a contest; it is the ease of people who know one another.",
+    "at": "2026-12-31T17:30:34.338201+00:00",
     "source": "northgate-campus-engine"
   },
   "history": [
-    {
-      "id": "world-pulse-000556",
-      "type": "EVENT",
-      "title": "world-pulse-000556",
-      "body": "NICK: A detail returns in THE COMPLEX: A passage has appeared beyond the turning. Its ordinary lamp lights the older hall too; the Complex extends the route without removing the first room.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was projects.json.",
-      "at": "2026-12-27T17:23:03.037907+00:00",
-      "source": "tractus-world-engine"
-    },
-    {
-      "id": "northgate-campus-00387",
-      "type": "EVENT",
-      "title": "THE CLUBS AND SOCIETIES FAIR",
-      "body": "Tables appear beneath the arcade: architecture, music, rowing, film, natural history, computing and the old debating society. New students drift between them while returning members explain what they actually do, rather than reciting polished pitches.",
-      "at": "2026-12-27T17:23:03.199522+00:00",
-      "source": "northgate-campus-engine"
-    },
     {
       "id": "world-pulse-000557",
       "type": "EVENT",
@@ -857,15 +841,31 @@
       "body": "Rain has cleared from the brick quadrangle. Residents bring chairs outside and let the last light reach them. A conversation about summer plans grows into a list of places to visit, with the greenhouse door propped open behind them.",
       "at": "2026-12-31T14:56:18.377675+00:00",
       "source": "northgate-campus-engine"
+    },
+    {
+      "id": "world-pulse-000606",
+      "type": "EVENT",
+      "title": "world-pulse-000606",
+      "body": "NICK: A detail returns in GROWTH CANVAS: Fabric settles across a broader back when the man rolls his shoulders. The former outline remains visible on the floor, and the new stance rests beyond it without erasing it.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was research/embodied-scale/README.md.",
+      "at": "2026-12-31T17:30:34.219326+00:00",
+      "source": "tractus-world-engine"
+    },
+    {
+      "id": "northgate-campus-00437",
+      "type": "EVENT",
+      "title": "OPEN GYM AND RECOVERY",
+      "body": "The Commons holds an open session for anyone who wants to train. Experienced students help newcomers set up safely, and the recovery wing stays busy with stretching and quiet conversation. The strongest presence in the room is not a contest; it is the ease of people who know one another.",
+      "at": "2026-12-31T17:30:34.338201+00:00",
+      "source": "northgate-campus-engine"
     }
   ],
   "breath": {
     "cycle": 152,
-    "pulse": 605,
-    "phase": "INHALE",
-    "world_phase": "ATMOSPHERE",
+    "pulse": 606,
+    "phase": "HOLD",
+    "world_phase": "MEMORY",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "take in the current place and its conditions"
+    "meaning": "retain a detail without forcing change"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "pulse": 605,
+  "pulse": 606,
   "events": [
     {
       "pulse": 1,
@@ -13767,6 +13767,37 @@
       "occurred_at": "2026-12-31T14:56:18.186692+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000606",
+      "pulse": 606,
+      "time": "2026-12-31T17:30:34.219326+00:00",
+      "actor": "TYLER",
+      "world": "GROWTH CANVAS",
+      "region_id": "growth",
+      "previous_region_id": "growth",
+      "phase": "MEMORY",
+      "breath": {
+        "cycle": 152,
+        "pulse": 606,
+        "phase": "HOLD",
+        "world_phase": "MEMORY",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "retain a detail without forcing change"
+      },
+      "source": "research/embodied-scale/README.md",
+      "desire_state": "recognition",
+      "action": "NICK: A detail returns in GROWTH CANVAS: Fabric settles across a broader back when the man rolls his shoulders. The former outline remains visible on the floor, and the new stance rests beyond it without erasing it.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was research/embodied-scale/README.md.",
+      "narrative_rule": "comparison can become differentiation",
+      "relation": null,
+      "next_region": null,
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-31T17:30:34.219326+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -13817,14 +13848,14 @@
     "northgate-library": 598.5,
     "athletic-commons": 585.5
   },
-  "pressure": 0.98,
-  "memory": 1,
+  "pressure": 1.0,
+  "memory": 1.0,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 17,
     "creative/luke-bwomph.json": 31,
     "lore/DEEP_LORE.md": 30,
     "world.json": 28,
-    "research/embodied-scale/README.md": 28,
+    "research/embodied-scale/README.md": 29,
     "archive/male-harem/README.md": 27,
     "research/embodied-scale/colossal-escalation.json": 31,
     "projects.json": 17,
@@ -13843,12 +13874,12 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 1,
+  "phase": 2,
   "active_region": "growth",
-  "current_phase": "ATMOSPHERE",
-  "current_desire_state": "attention",
-  "current_question": "What does this place do while nobody intervenes?",
-  "current_narrative_rule": "approach extends geography",
+  "current_phase": "MEMORY",
+  "current_desire_state": "recognition",
+  "current_question": "Which detail remains from the prior state?",
+  "current_narrative_rule": "comparison can become differentiation",
   "next_relation": null,
   "long_play": {
     "cycle": 358,
@@ -15170,11 +15201,11 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 152,
-    "pulse": 605,
-    "phase": "INHALE",
-    "world_phase": "ATMOSPHERE",
+    "pulse": 606,
+    "phase": "HOLD",
+    "world_phase": "MEMORY",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "take in the current place and its conditions"
+    "meaning": "retain a detail without forcing change"
   }
 }

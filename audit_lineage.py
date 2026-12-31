@@ -25,7 +25,7 @@ ID_KEYS = {
     "reactionId", "reaction_id", "uid", "uuid",
 }
 # "event" is deliberately excluded: in this log it is often descriptive text.
-TYPE_KEYS = ("type", "kind", "action", "eventType", "event_type")
+TYPE_KEYS = ("type", "kind", "eventType", "event_type")
 
 
 def walk(node, path="", keys=None, scalars=None, ids=None):

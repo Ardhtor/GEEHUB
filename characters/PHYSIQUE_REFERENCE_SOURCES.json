@@ -1083,7 +1083,7 @@
           "assetId": "user-uploaded-heavyweight-physique-2026-12-31-image",
           "mediaType": "image",
           "title": "User-uploaded heavyweight physique reference",
-          "url": "chatgpt-attachment:file_000000001a6091f58cfb4b9652b30e26",
+          "url": "https://raw.githubusercontent.com/Ardhtor/GEEHUB/main/characters/records/assets/user-uploaded-heavyweight-physique-2026-12-31.jpg",
           "publisher": "User-supplied",
           "publishedAt": null,
           "access": "Conversation attachment supplied by the user",
@@ -1095,12 +1095,14 @@
             "relaxed arm and torso relationship"
           ],
           "frameAnnotations": [],
-          "rightsNote": "User-supplied reference. Original image bytes have not yet been copied into the repository; this attachment pointer is conversation-scoped.",
+          "rightsNote": "User-supplied image stored in the repository as a compact JPEG derivative for reference continuity; original conversation upload remains the higher-resolution source.",
           "reviewStatus": "visually-inspected-single-view",
           "indexedAt": "2026-12-31",
           "retrievedAt": "2026-12-31",
           "visualReviewAt": "2026-12-31",
-          "rightsStatus": "user-supplied; repository media copy pending"
+          "rightsStatus": "user-supplied; repository copy committed",
+          "repositoryPath": "characters/records/assets/user-uploaded-heavyweight-physique-2026-12-31.jpg",
+          "repositoryCommit": "94e5d9376689112366225001dbaa3fbf4f452763"
         }
       ],
       "reviewStatus": "visually-inspected-single-view",
@@ -1111,7 +1113,8 @@
         "sourceUse": "Use as a proportional and surface-form reference for chest, shoulder, arm and abdominal relationships; do not copy identity, pose, wardrobe or product branding.",
         "classification": "user-supplied-single-image-observation",
         "visualReviewRequired": true
-      }
+      },
+      "repositoryAssetPath": "characters/records/assets/user-uploaded-heavyweight-physique-2026-12-31.jpg"
     }
   ],
   "futureReferenceQueue": [

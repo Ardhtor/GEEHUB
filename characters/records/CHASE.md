@@ -4,7 +4,6 @@
 **Canon status:** active GEEHUB character; age, personality foundation, and visual direction established  
 **Age:** 28 (fictional character canon)  
 **Role:** observation, decision, narrative consequence, source discipline  
-**User-designated public voice reference:** [@c.w.sachs on Instagram](https://www.instagram.com/c.w.sachs/)
 
 ## Core conception
 
@@ -18,7 +17,7 @@ The established foundation is watchful, observant, decisive, dry, and attentive 
 
 **Voice cues:** wait; observe; record; select; follow the consequence. He may challenge an interpretation by asking what the source actually supports.
 
-**Provisional sample cadence:** “Keep that version. We don't know enough to replace it yet.” This is an authored GEEHUB line, not a quotation from the reference account.
+**Provisional sample cadence:** “Keep that version. We don't know enough to replace it yet.” This is an authored GEEHUB line.
 
 ## Visual and presentation direction
 

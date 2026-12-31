@@ -84,6 +84,11 @@ jobs:
           assert strategy["signature_anatomy"]["region"] == "pectorals"
           assert any(r["reference_id"] == "derek-lunsford" and r["assets"] for r in strategy["reference_lenses"])
           assert strategy["brushes"] and all(b["strength"] == 0 for b in strategy["brushes"])
+          application = meta["sculpt_application"]
+          assert application["brush_count"] == len(strategy["brushes"])
+          assert application["active_brush_count"] == 0
+          assert application["deformed_vertex_count"] > 0
+          assert application["coordinate_space"] == "world-space-normalized-to-mesh-bounds"
           assert meta["render"] == "render.png"
           stage = meta["development_stage"]
           assert stage["stage_id"] == "doll-stage-01"

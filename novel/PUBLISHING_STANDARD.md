@@ -29,7 +29,7 @@ A full chapter should normally include several developed scenes or one sustained
 4. A change in knowledge, relationship, material conditions, or intention.
 5. A transition that arises from the environment or consequence rather than an arbitrary cut.
 
-Vary paragraph length with the scene. Keep related action together; do not force long paragraphs or split every beat into its own line.
+Use substantial, connected narrative paragraphs of at least five complete sentences throughout every manuscript. Do not use one-sentence prose paragraphs or place every dialogue turn on its own line; combine related action, observation, thought, and dialogue while keeping speaker attribution clear. Break only at genuine changes of scene, place, time, or narrative focus. Apply this standard to existing manuscripts as well as new writing; keep headings, lists, code, tables, and other non-prose structures separate.
 
 ## Character and continuity
 

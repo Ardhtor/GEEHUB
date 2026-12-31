@@ -13,9 +13,10 @@ export async function readJsonlTailWhere(filePath, limit = 40, predicate = () =>
     let position = size;
     const chunks = [];
     let buffer = Buffer.alloc(0);
+    let dropFirstLine = false;
     const matchingEvents = () => {
       let lines = buffer.toString('utf8').split(/\\r?\\n/).filter(Boolean);
-      if (position > 0) lines = lines.slice(1);
+      if (dropFirstLine) lines = lines.slice(1);
       return lines.flatMap((line) => {
         try {
           const event = JSON.parse(line);
@@ -35,17 +36,18 @@ export async function readJsonlTailWhere(filePath, limit = 40, predicate = () =>
         offset += bytesRead;
       }
       chunks.push(offset === length ? chunk : chunk.subarray(0, offset));
+      if (position > 0) {
+        const boundary = Buffer.alloc(1);
+        await handle.read(boundary, 0, 1, position - 1);
+        dropFirstLine = boundary[0] !== 10;
+      } else dropFirstLine = false;
       buffer = Buffer.concat(chunks.slice().reverse());
       matches = matchingEvents();
       if (offset !== length) break;
     }
-    if (position > 0) {
-      const boundary = Buffer.alloc(1);
-      await handle.read(boundary, 0, 1, position - 1);
-      if (boundary[0] !== 10) {
-        const firstNewline = buffer.indexOf(10);
-        buffer = firstNewline < 0 ? Buffer.alloc(0) : buffer.subarray(firstNewline + 1);
-      }
+    if (dropFirstLine) {
+      const firstNewline = buffer.indexOf(10);
+      buffer = firstNewline < 0 ? Buffer.alloc(0) : buffer.subarray(firstNewline + 1);
     }
     return buffer.toString('utf8').split(/\\r?\\n/).filter(Boolean).flatMap((line) => {
       try {

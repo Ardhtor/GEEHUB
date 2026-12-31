@@ -3,6 +3,29 @@
    Original video bytes are not embedded here; these notes preserve reviewed context
    until the source clips are attached to a runtime that can inspect video directly.
 */
+export const sourceCorpus = [
+  {
+    file: 'The_Song_of_the_Sword_Collected_Books.docx',
+    role: 'book-boundary and editorial source register',
+    use: 'Preserve Book IV and Book V as distinct active manuscripts; keep The Song of the Sword separate; retain manuscript voice, point of view, chapter order and source provenance.'
+  },
+  {
+    file: 'GEEHUB_THE_ROOM_THAT_HAD_TO_MAKE_SPACE.md',
+    role: 'visual-storytelling and character-scale source',
+    use: 'Joey, Kirk and Joseph share an architectural problem; scale is expressed through room design, movement, access, and the retained first configuration rather than a hero portrait.'
+  },
+  {
+    file: 'GEEHUB_TRACTUS_REFINEMENT_AND_PROJECTION.md',
+    role: 'production and memory architecture source',
+    use: 'Separate durable knowledge from temporary attention; preserve original references; link every transformation to its source, constraints, decisions and resulting artifact.'
+  },
+  {
+    file: 'Pasted text(2).txt',
+    role: 'narrative and canon-integrity instruction source',
+    use: 'Connected paragraphs; environmental information at transitions; test what happened, what is seen, what changed and what remains; experiments remain distinct from canon.'
+  }
+];
+
 export const videoMemories = [
   {
     id: 'mog2.mp4',
@@ -61,7 +84,7 @@ export const bookMemories = {
         'a walnut appears on the sill the following morning and becomes a dry running joke',
         'Michael repairs the window with a small stop that preserves ventilation while preventing another entry',
         'the squirrel becomes a familiar wild presence in the garden over time',
-        'its eventual absence belongs to a much later chapter and must be earned through familiarity; do not foreshadow or depict its death in this sequence'
+        'the squirrel eventually dies in a later part of the larger story; let familiarity accumulate first, and allow its mortality to remain a quiet future truth rather than a premature dramatic event'
       ]
     },
     sceneLogic: [

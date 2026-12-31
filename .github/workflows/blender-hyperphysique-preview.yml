@@ -83,10 +83,10 @@ jobs:
           assert strategy["source_observations_are_not_measurements"] is True
           assert strategy["signature_anatomy"]["region"] == "pectorals"
           assert any(r["reference_id"] == "derek-lunsford" and r["assets"] for r in strategy["reference_lenses"])
-          assert strategy["brushes"] and all(b["strength"] == 0 for b in strategy["brushes"])
+          assert strategy["brushes"] and all(0 < b["strength"] <= 0.05 for b in strategy["brushes"])
           application = meta["sculpt_application"]
           assert application["brush_count"] == len(strategy["brushes"])
-          assert application["active_brush_count"] == 0
+          assert application["active_brush_count"] == len(strategy["brushes"])
           assert application["deformed_vertex_count"] > 0
           assert application["coordinate_space"] == "world-space-normalized-to-mesh-bounds"
           assert meta["render"] == "render.png"

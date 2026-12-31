@@ -2,7 +2,7 @@
 import sys, unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from hyperphysique_sculpt_strategy import gaussian_brush,apply_brush_stack,build_sculpt_strategy,ANATOMICAL_BRUSHES
+from hyperphysique_sculpt_strategy import gaussian_brush,apply_brush_stack,apply_normalized_brush_stack,build_sculpt_strategy,ANATOMICAL_BRUSHES
 from physique_reference_library import load_masculine_appeal_model,load_physique_reference_library
 
 class SculptStrategyTests(unittest.TestCase):
@@ -20,7 +20,23 @@ class SculptStrategyTests(unittest.TestCase):
         self.assertTrue(p["source_observations_are_not_measurements"])
         self.assertEqual(len(p["brushes"]),len(ANATOMICAL_BRUSHES))
         self.assertEqual({r["geometry_weight"] for r in p["reference_lenses"]},{0.0})
-    def test_unknown_reference_rejected(self):
+
+    def test_normalized_adapter_scales_with_mesh_bounds(self):
+        brush = [{"center":(.5,.5,.5),"radius":(.5,.5,.5),
+                  "direction":(1,0,0),"strength":.1}]
+        small = apply_normalized_brush_stack(
+            [(0,0,0)], brush, (0,0,0), (1,1,1))
+        large = apply_normalized_brush_stack(
+            [(0,0,0)], brush, (0,0,0), (2,3,4))
+        self.assertAlmostEqual(small[0][0], .1)
+        self.assertAlmostEqual(large[0][0], .2)
+        self.assertEqual(large[0][1:], (0.0,0.0))
+
+    def test_normalized_adapter_rejects_flat_bounds(self):
+        with self.assertRaises(ValueError):
+            apply_normalized_brush_stack(
+                [(0,0,0)], [], (0,0,0), (1,0,1))
+\n    def test_unknown_reference_rejected(self):
         with self.assertRaises(KeyError):
             build_sculpt_strategy(load_masculine_appeal_model(),load_physique_reference_library(),["unknown"])
     def test_nonpositive_radius_rejected(self):

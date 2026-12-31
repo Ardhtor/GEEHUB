@@ -2295,3 +2295,11 @@ SETH: A hand slides along the doorframe as the man turns sideways to pass. His f
 NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
 
 Source retained: research/embodied-scale/README.md. Pressure 0.90; memory 1.00.
+
+## EMBODIED SCALE / pulse 614 / MEMORY
+
+NICK: A detail returns in EMBODIED SCALE: The chair scrapes when it is pulled from the wall. The movement needs a different reach and a wider turn; the room keeps these small negotiations alongside its measurements.
+
+SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was research/embodied-scale/README.md.
+
+Source retained: research/embodied-scale/README.md. Pressure 0.94; memory 1.00.

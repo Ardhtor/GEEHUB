@@ -1,6 +1,6 @@
 (() => {
   const $=id=>document.getElementById(id);
-  const ranges=["body","shoulders","chest","arms","legs"];
+  const ranges=["body","shoulders","chest","pecProjection","arms","legs"];
   ranges.forEach(id=>$(id).addEventListener("input",()=>$(id+"V").textContent=Number($(id).value).toFixed(2)+"×"));
   $("render").addEventListener("click",async()=>{
     const button=$("render"),status=$("status"),result=$("result"),links=$("links");

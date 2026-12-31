@@ -241,3 +241,12 @@ The chest is not a generic oversized region. Its defining form is a thick, deepl
 The procedural Blender body now builds each side from connected clavicular, sternocostal, lower-costal and lateral-insertion metaball forms, then fuses them into the same continuous skin surface. Dedicated left/right pectoral bones and a semantic `pectorals` growth region make the chest independently addressable. The general `chest` region also includes those controls.
 
 This is an anatomical blockout, not a visually validated final sculpt. Review it from relaxed front, flexed front, three-quarter, true side, arms-forward and arms-raised views. Tune the connected forms against reviewed references and the existing prototype; do not invent measurements or allow the pecs to become detached spherical balloons.
+
+
+## User-supplied heavyweight physique reference — 2026-12-31
+
+A user-supplied photograph has been added to the reference registry as `user-uploaded-heavyweight-physique-2026-12-31`. The visible view is a front three-quarter upper-body view of an adult man in a relaxed domestic setting. It provides a useful target for very broad, deeply projecting pectorals; rounded deltoids flowing into exceptionally thick upper arms; a strong chest-to-arm transition; and a long, segmented abdominal wall with a clear rib-to-waist transition. The overall impression is substantial upper-body mass carried naturally rather than a posed, isolated collection of muscle groups.
+
+Use this as a comparative shape reference for chest width and projection, shoulder breadth, upper-arm volume, and abdominal length. Preserve the distinction between observed appearance and inferred anatomy: this is one image, with no reliable measurements and no side or rear evidence. Do not copy the man's identity, exact pose, clothing, room, shaker or supplement branding. The record is marked `visually-inspected-single-view`; multi-view anatomical review remains pending.
+
+The image itself is currently retained as a conversation attachment pointer in the registry. Its binary has not yet been copied into the Git repository, so the reference is indexed but not yet a self-contained repository asset.

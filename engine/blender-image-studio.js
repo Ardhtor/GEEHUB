@@ -10,6 +10,7 @@
       body_scale:Number($("body").value),
       shoulder_width:Number($("shoulders").value),
       chest_depth:Number($("chest").value),
+      pectoral_projection:Number($("pecProjection").value),
       arm_size:Number($("arms").value),
       leg_size:Number($("legs").value),
       pose:$("pose").value,camera:$("camera").value,environment:$("environment").value,

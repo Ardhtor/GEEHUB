@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import { gzipSync } from 'node:zlib';
 import path from 'node:path';
 
-export async function readJsonlTail(filePath, limit = 40, chunkSize = 65536) {
+export async function readJsonlTailWhere(filePath, limit = 40, predicate = () => true, chunkSize = 65536) {
   const count = Math.max(1, Math.floor(Number(limit) || 40));
   const chunkBytes = Math.max(1024, Math.floor(Number(chunkSize) || 65536));
   const handle = await fs.open(filePath, 'r');
@@ -11,9 +11,20 @@ export async function readJsonlTail(filePath, limit = 40, chunkSize = 65536) {
     const { size } = await handle.stat();
     if (size === 0) return [];
     let position = size;
-    let newlineCount = 0;
     const chunks = [];
-    while (position > 0 && newlineCount <= count) {
+    let buffer = Buffer.alloc(0);
+    const matchingEvents = () => {
+      let lines = buffer.toString('utf8').split(/\\r?\\n/).filter(Boolean);
+      if (position > 0) lines = lines.slice(1);
+      return lines.flatMap((line) => {
+        try {
+          const event = JSON.parse(line);
+          return predicate(event) ? [event] : [];
+        } catch { return []; }
+      });
+    };
+    let matches = [];
+    while (position > 0 && matches.length < count) {
       const length = Math.min(chunkBytes, position);
       position -= length;
       const chunk = Buffer.alloc(length);
@@ -23,12 +34,11 @@ export async function readJsonlTail(filePath, limit = 40, chunkSize = 65536) {
         if (!bytesRead) break;
         offset += bytesRead;
       }
-      const actual = offset === length ? chunk : chunk.subarray(0, offset);
-      chunks.push(actual);
-      for (const byte of actual) if (byte === 10) newlineCount++;
+      chunks.push(offset === length ? chunk : chunk.subarray(0, offset));
+      buffer = Buffer.concat(chunks.slice().reverse());
+      matches = matchingEvents();
       if (offset !== length) break;
     }
-    let buffer = Buffer.concat(chunks.reverse());
     if (position > 0) {
       const boundary = Buffer.alloc(1);
       await handle.read(boundary, 0, 1, position - 1);
@@ -37,12 +47,19 @@ export async function readJsonlTail(filePath, limit = 40, chunkSize = 65536) {
         buffer = firstNewline < 0 ? Buffer.alloc(0) : buffer.subarray(firstNewline + 1);
       }
     }
-    return buffer.toString('utf8').split(/\r?\n/).filter(Boolean).slice(-count).flatMap((line) => {
-      try { return [JSON.parse(line)]; } catch { return []; }
-    });
+    return buffer.toString('utf8').split(/\\r?\\n/).filter(Boolean).flatMap((line) => {
+      try {
+        const event = JSON.parse(line);
+        return predicate(event) ? [event] : [];
+      } catch { return []; }
+    }).slice(-count);
   } finally {
     await handle.close();
   }
+}
+
+export async function readJsonlTail(filePath, limit = 40, chunkSize = 65536) {
+  return readJsonlTailWhere(filePath, limit, () => true, chunkSize);
 }
 
 const jsonCache = new Map();

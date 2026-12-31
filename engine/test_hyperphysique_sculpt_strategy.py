@@ -40,6 +40,10 @@ class SculptStrategyTests(unittest.TestCase):
         self.assertTrue(derek["assets"])
         self.assertTrue(all(a["url"] and a["review_status"]!="reviewed" for a in derek["assets"]))
         self.assertEqual(p["signature_anatomy"]["region"],"pectorals")
+        anatomy=p["anatomical_basis"]
+        self.assertIn("fan-shaped",anatomy["pectoralis_major"])
+        self.assertIn("fused surface",anatomy["sculpt_interpretation"])
+        self.assertTrue(all(url.startswith("https://") for url in anatomy["sources"]))
         self.assertIn("movement", {d["id"] for d in p["design_dimensions"]})
 
     def test_chest_brushes_align_with_generator_anatomy(self):

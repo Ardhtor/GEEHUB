@@ -834,3 +834,7 @@ A squirrel enters the inn pantry and is safely guided back outside. Gilford hand
 ## Book V — Chapter LXXXIV, “The Wall's Loose Stone” — 31 December 2026
 
 The squirrel's familiar route through the inn garden brings Gilford's attention to a loose coping stone, but Michael independently confirms the wall is unsafe. The men close the affected path, move deliveries to another entrance, and inspect the adjoining masonry rather than applying a superficial patch. The repair takes longer when a second weakness is found; the squirrel adapts by using the pear tree and fence. The chapter develops the animal's recurring presence and Gilford's quiet interest without taming it or making it responsible for the household's decisions. The wall remains under repair, and the garden relationship continues without a forced resolution.
+
+## Book V — Chapter LXXXV, “A Place in the Picture” — 31 December 2026
+
+The garden wall is safely reopened after Michael's careful repair. Mrs. Vale gathers the men for a photograph, and Gilford is invited into the group rather than left observing from the edge. The final image catches the whole household in an unguarded moment, with the recurring squirrel visible in the background. Gilford asks for his own copy; the photograph becomes a modest record of belonging and shared pleasure, not a supernatural event or a declaration. The squirrel remains wild, and its eventual death remains a distant possibility that must be earned through further ordinary recurrence.

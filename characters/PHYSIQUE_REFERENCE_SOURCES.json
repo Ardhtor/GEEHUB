@@ -1059,24 +1059,22 @@
       "publicIdentity": "Unidentified adult male shown in a user-supplied photograph; do not infer identity.",
       "sourceLinks": [],
       "modellingFocus": [
-        "very broad, full pectorals with pronounced forward projection",
-        "large rounded deltoids blending into exceptionally thick upper arms",
-        "substantial chest-to-arm transition and broad upper torso",
-        "long, clearly segmented abdominal wall with visible oblique transition",
-        "heavy but integrated upper-body mass and natural relaxed posture"
+        "a broad chest with a naturally rounded, forward-set shape",
+        "full shoulders that flow into the upper arms",
+        "the easy visual relationship between chest, arms and torso",
+        "a long abdomen with clear, natural definition",
+        "the way substantial size sits within an ordinary, unposed moment"
       ],
-      "focusProvenance": "Directly supplied by the user as a GEEHUB physique reference on 2026-12-31. Descriptions are visual observations from the supplied single image, not measurements.",
+      "focusProvenance": "Secondary visual notes from a single photograph supplied by the user. These describe what is visible, not measurements or a prescription for an ideal body.",
       "retrievalTargets": [
-        "front three-quarter torso",
-        "chest and shoulder transition",
-        "upper-arm mass",
-        "abdomen length and rib-to-waist transition"
+        "the setting and atmosphere of the moment",
+        "the subject's expression and relaxed presence",
+        "the relationship between chest, shoulders and arms",
+        "the line of the abdomen and torso"
       ],
       "unresolved": [
-        "side and rear views",
-        "neutral relaxed full-body view",
-        "source identity and original publication context",
-        "multi-view anatomical review"
+        "the memory and circumstances the user wishes to associate with the photograph",
+        "additional views, if ever relevant to a separate modelling task"
       ],
       "assetRecords": [
         {
@@ -1106,18 +1104,18 @@
       "reviewStatus": "visually-inspected-single-view",
       "discoveryCheckedAt": "2026-12-31",
       "appealProfile": {
-        "visualSignature": "A person in an ordinary domestic moment, with a distinctive physique that is part of the photograph's visual memory rather than its whole meaning.",
-        "presenceLens": "Human, casual, situated in everyday life; retain the sense of a moment rather than turning it into a monument to physique.",
-        "sourceUse": "Keep the photograph in the personal life archive first. If used for modelling, treat anatomy as a secondary visual reference only; do not copy identity, pose, wardrobe or product branding.",
+        "visualSignature": "An everyday moment remembered partly for the man's striking build, but also for its setting, gesture and lived-in quality.",
+        "presenceLens": "Approachable and unforced. Let the image feel like a moment from a life, not a posed ideal.",
+        "sourceUse": "Keep the photograph in the personal archive. Any later anatomical use should remain quiet and secondary to its story.",
         "classification": "personal-life-artifact-with-secondary-visual-observation",
         "visualReviewRequired": true
       },
       "repositoryAssetPath": "characters/records/assets/user-uploaded-heavyweight-physique-2026-12-31.jpg",
       "personalArchive": {
         "title": "A Tale in My Life",
-        "framing": "A personal life artifact first; a physique reference second.",
+        "framing": "A remembered moment from the user's life, with visual details preserved without making physique the whole story.",
         "userContext": "The user identifies this photograph as a tale in their life and prefers a narrative, human framing over fanaticism.",
-        "narrativePrinciple": "Preserve the image as a marker of lived experience. Do not reduce its meaning to measurements, idealization, worship, obsession, or technical study.",
+        "narrativePrinciple": "Let the image retain its ordinary details and human presence. Build the story only from memories the user chooses to share.",
         "biographicalDetails": "Not yet supplied. Do not invent the circumstances, people, dates, feelings, or events connected to the photograph.",
         "storyStatus": "Awaiting the user's account of the memory."
       }

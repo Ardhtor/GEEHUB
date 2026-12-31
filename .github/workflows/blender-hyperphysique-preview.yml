@@ -81,6 +81,8 @@ jobs:
           strategy = meta["sculpt_strategy"]
           assert strategy["schema"] == "geehub.hyperphysique-sculpt-strategy/1"
           assert strategy["source_observations_are_not_measurements"] is True
+          assert strategy["signature_anatomy"]["region"] == "pectorals"
+          assert any(r["reference_id"] == "derek-lunsford" and r["assets"] for r in strategy["reference_lenses"])
           assert strategy["brushes"] and all(b["strength"] == 0 for b in strategy["brushes"])
           assert meta["render"] == "render.png"
           stage = meta["development_stage"]

@@ -19,7 +19,7 @@ class SculptStrategyTests(unittest.TestCase):
     def test_sources_are_not_mistaken_for_measurements(self):
         p=build_sculpt_strategy(load_masculine_appeal_model(),load_physique_reference_library(),["pete-hartin","derek-lunsford"])
         self.assertTrue(p["source_observations_are_not_measurements"])
-        self.assertEqual(len(p["brushes"]),len(ANATOMICAL_BRUSHES))
+        self.assertEqual(len(p["brushes"]),len(ANATOMICAL_BRUSHES)+4)
         self.assertEqual({r["geometry_weight"] for r in p["reference_lenses"]},{0.0})
         self.assertTrue(all(b["strength"] > 0 for b in p["brushes"]))
         self.assertEqual(p["sculpt_basis"],"existing comparative preference data; unreviewed reference assets have zero geometry influence")
@@ -27,6 +27,15 @@ class SculptStrategyTests(unittest.TestCase):
         self.assertGreater(strengths["pec_sternocostal"],strengths["lat_sweep"])
         self.assertGreater(strengths["pec_costal"],strengths["deltoid_cap"])
         self.assertTrue(all(0 <= v <= 1 for b in p["brushes"] for v in b["center"]))
+        by_id={b["id"]:b for b in p["brushes"]}
+        for region in ("pec_lateral_insertion","lat_sweep","deltoid_cap","quadriceps_sweep"):
+            left,right=by_id[region+"_L"],by_id[region+"_R"]
+            self.assertAlmostEqual(left["center"][0]+right["center"][0],1.0)
+            self.assertAlmostEqual(left["direction"][0],-right["direction"][0])
+            self.assertEqual(left["center"][1:],right["center"][1:])
+            self.assertEqual(left["direction"][1:],right["direction"][1:])
+        self.assertGreater(by_id["lat_sweep_R"]["direction"][0],0)
+        self.assertGreater(by_id["lat_sweep_R"]["direction"][1],0)
         derek=next(r for r in p["reference_lenses"] if r["reference_id"]=="derek-lunsford")
         self.assertTrue(derek["assets"])
         self.assertTrue(all(a["url"] and a["review_status"]!="reviewed" for a in derek["assets"]))

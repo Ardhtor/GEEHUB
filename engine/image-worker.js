@@ -587,7 +587,7 @@
     }
     state.last = {
       title:'PROGRESSIVE GROWTH / ' + completed.length + ' OF ' + stages.length,
-      html:'<div class="image-worker-return">' + (completed.length === stages.length ? 'FOUR CUMULATIVE STAGES RETURNED AND INSCRIBED.' : 'SERIES PAUSED / ' + completed.length + ' OF ' + stages.length + ' STAGES RETURNED.') + ' Each stage used the preceding generated image as its source. The original master remains unchanged.</div>'
+      html:'<div class="image-worker-return">' + (completed.length === stages.length ? '24 CUMULATIVE FRAMES RETURNED AND INSCRIBED.' : 'SERIES PAUSED / ' + completed.length + ' OF ' + stages.length + ' FRAMES RETURNED.') + ' Each frame used the preceding generated image as its source. The original master remains unchanged.</div>'
     };
     render();
   }

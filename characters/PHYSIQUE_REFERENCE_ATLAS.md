@@ -249,4 +249,4 @@ A user-supplied photograph has been added to the reference registry as `user-upl
 
 Use this as a comparative shape reference for chest width and projection, shoulder breadth, upper-arm volume, and abdominal length. Preserve the distinction between observed appearance and inferred anatomy: this is one image, with no reliable measurements and no side or rear evidence. Do not copy the man's identity, exact pose, clothing, room, shaker or supplement branding. The record is marked `visually-inspected-single-view`; multi-view anatomical review remains pending.
 
-The image itself is currently retained as a conversation attachment pointer in the registry. Its binary has not yet been copied into the Git repository, so the reference is indexed but not yet a self-contained repository asset.
+The image is now stored in the repository at `characters/records/assets/user-uploaded-heavyweight-physique-2026-12-31.jpg`. The repository copy is a compact JPEG derivative for continuity; the original conversation upload remains the higher-resolution source.

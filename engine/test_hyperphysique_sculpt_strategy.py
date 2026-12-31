@@ -1,0 +1,29 @@
+"""Tests for evidence-aware sculpt brush fields."""
+import sys, unittest
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from hyperphysique_sculpt_strategy import gaussian_brush,apply_brush_stack,build_sculpt_strategy,ANATOMICAL_BRUSHES
+from physique_reference_library import load_masculine_appeal_model,load_physique_reference_library
+
+class SculptStrategyTests(unittest.TestCase):
+    def test_local_directional_brush(self):
+        near=gaussian_brush((0,0,0),(0,0,0),(1,1,1),(0,-1,0),.2)
+        far=gaussian_brush((8,8,8),(0,0,0),(1,1,1),(0,-1,0),.2)
+        self.assertAlmostEqual(near[1],-.2); self.assertAlmostEqual(far[1],0)
+    def test_stack_keeps_vertex_order(self):
+        v=[(0,0,0),(8,0,0)]
+        b=[{"center":(0,0,0),"radius":(1,1,1),"direction":(0,-1,0),"strength":.1}]
+        out=apply_brush_stack(v,b)
+        self.assertEqual(len(out),2); self.assertLess(out[0][1],0); self.assertEqual(out[1],v[1])
+    def test_sources_are_not_mistaken_for_measurements(self):
+        p=build_sculpt_strategy(load_masculine_appeal_model(),load_physique_reference_library(),["pete-hartin","derek-lunsford"])
+        self.assertTrue(p["source_observations_are_not_measurements"])
+        self.assertEqual(len(p["brushes"]),len(ANATOMICAL_BRUSHES))
+        self.assertEqual({r["geometry_weight"] for r in p["reference_lenses"]},{0.0})
+    def test_unknown_reference_rejected(self):
+        with self.assertRaises(KeyError):
+            build_sculpt_strategy(load_masculine_appeal_model(),load_physique_reference_library(),["unknown"])
+    def test_nonpositive_radius_rejected(self):
+        with self.assertRaises(ValueError): gaussian_brush((0,0,0),(0,0,0),(1,0,1),(1,0,0),1)
+
+if __name__=="__main__": unittest.main()

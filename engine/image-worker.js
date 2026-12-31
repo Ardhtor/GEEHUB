@@ -48,6 +48,7 @@
   const MAX_SOURCE_BYTES = 15 * 1024 * 1024;
   const state = {
     running: false,
+    continuousGrowth: false,
     last: null,
     lastDataUrl: '',
     sourceDataUrl: '',
@@ -238,6 +239,14 @@
 
     host.querySelector('#buildSceneSeries').addEventListener('click', () => buildSceneSeries());
     host.querySelector('#buildGrowthSeries').addEventListener('click', () => buildProgressiveGrowthSeries());
+    host.querySelector('#buildContinuousGrowth').addEventListener('click', () => {
+      if (state.continuousGrowth) {
+        state.continuousGrowth = false;
+        render();
+      } else {
+        buildContinuousGrowth();
+      }
+    });
 
     host.querySelector('#imagePhysiqueProfile').addEventListener('change', event => {
       state.selectedProfileId = event.target.value;
@@ -344,6 +353,7 @@
     const mode = sourceDataUrl ? 'IMAGE_TO_IMAGE' : 'TEXT_TO_IMAGE';
     let generatedDataUrl = null;
 
+    state.lastDataUrl = '';
     state.running = true;
     setEndpoint(endpoint);
     render();
@@ -523,7 +533,7 @@
   }
 
   async function buildProgressiveGrowthSeries() {
-    if (state.running) return;
+    if (state.running || state.continuousGrowth) return;
     if (!state.sourceDataUrl) {
       state.last = {title:'PROGRESSIVE GROWTH', html:'<span>SELECT A MASTER IMAGE FIRST. Each stage will inherit the preceding returned image.</span>'};
       render();
@@ -539,19 +549,10 @@
       ['chest projection','shoulder span','arm-to-torso transitions'],
       ['overall muscular scale','full-body proportion','coherent support and reach']
     ];
-    const stages = Array.from({length:24}, (_, index) => {
-      const stageNumber = index + 1;
-      const growth = stageNumber * 6;
-      return {
-        label:'FRAME ' + String(stageNumber).padStart(2, '0') + ' / 24',
-        growthState:{
-          stage:stageNumber,
-          totalStages:24,
-          relativeGrowth:growth,
-          focus:growthFocus[index % growthFocus.length]
-        }
-      };
-    });
+    const stages = Array.from({length:24}, (_, index) => ({
+      label:'FRAME ' + String(index + 1).padStart(2, '0') + ' / 24',
+      growthState:{stage:index + 1,totalStages:24,relativeGrowth:(index + 1) * 6,focus:growthFocus[index % growthFocus.length]}
+    }));
     const seriesId = 'growth-series-' + Date.now();
     let parentDataUrl = state.sourceDataUrl;
     let parentArtifactId = null;
@@ -564,31 +565,69 @@
         'Continue the same adult man from the immediately preceding image. This is a cumulative next stage, not a fresh interpretation of the original.',
         'Preserve face, hair, expression, age, identity, pose, camera height, lens perspective, framing, lighting and setting unless a tiny anatomical adjustment is required for believable growth.',
         'Develop the physique by ' + stage.growthState.relativeGrowth + ' percent relative to the master baseline as an artistic stage target, not a measured real-world claim. Focus: ' + stage.growthState.focus.join(', ') + '.',
-        'Growth is distributed and anatomically connected: shoulders, pectorals, deltoids, arms, torso, hips, thighs and calves remain coherent. Do not shrink the head, compress the torso, shorten the legs, enlarge the feet disproportionately, or inflate every region uniformly.',
-        'Keep natural skin pores and fine body hair, realistic soft tissue and believable contact with clothing and surroundings. No reptilian, tiled, mesh or triangular-lattice skin artifacts.',
-        'The camera remains at natural human eye height with a level horizon. Full-body framing and feet remain visible when the source composition permits.'
+        'Growth is distributed and anatomically connected. Keep the head, torso, legs, feet and surroundings in coherent proportion; do not compress or shorten the body.',
+        'Keep natural skin texture and believable contact with clothing and surroundings. No mesh, tiled or triangular-lattice artifacts.',
+        'The camera remains at natural human eye height with a level horizon.'
       ].join(' ');
-      const result = await build({
-        title: stage.label,
-        prompt,
-        sourceDataUrl: parentDataUrl,
-        seriesId,
-        seriesMode:'PROGRESSIVE_GROWTH_CHAIN',
-        seriesIndex:index + 1,
-        seriesCount:stages.length,
-        growthState:stage.growthState,
-        parentArtifactId,
-        denoisingStrength:strength
-      });
+      const result = await build({title:stage.label,prompt,sourceDataUrl:parentDataUrl,seriesId,seriesMode:'PROGRESSIVE_GROWTH_CHAIN',seriesIndex:index + 1,seriesCount:stages.length,growthState:stage.growthState,parentArtifactId,denoisingStrength:strength});
       if (result?.status !== 'RETURNED_AND_INSCRIBED' || !state.lastDataUrl) break;
       completed.push(stage.label);
       parentDataUrl = state.lastDataUrl;
       parentArtifactId = 'image-artifact-' + result.id;
     }
-    state.last = {
-      title:'PROGRESSIVE GROWTH / ' + completed.length + ' OF ' + stages.length,
-      html:'<div class="image-worker-return">' + (completed.length === stages.length ? '24 CUMULATIVE FRAMES RETURNED AND INSCRIBED.' : 'SERIES PAUSED / ' + completed.length + ' OF ' + stages.length + ' FRAMES RETURNED.') + ' Each frame used the preceding generated image as its source. The original master remains unchanged.</div>'
-    };
+    state.last = {title:'PROGRESSIVE GROWTH / ' + completed.length + ' OF ' + stages.length,html:'<div class="image-worker-return">' + (completed.length === stages.length ? '24 CUMULATIVE FRAMES RETURNED AND INSCRIBED.' : 'SERIES PAUSED / ' + completed.length + ' OF ' + stages.length + ' FRAMES RETURNED.') + ' Each frame inherited the preceding generated image. The original master remains unchanged.</div>'};
+    render();
+  }
+
+  async function buildContinuousGrowth() {
+    if (state.running || state.continuousGrowth) return;
+    if (!state.sourceDataUrl) {
+      state.last = {title:'CONTINUOUS GROWTH',html:'<span>SELECT A MASTER IMAGE FIRST.</span>'};
+      render();
+      return;
+    }
+    state.continuousGrowth = true;
+    const basePrompt = host.querySelector('#imagePrompt')?.value || state.prompt;
+    const strength = Number(host.querySelector('#imageStrength')?.value || 0.62);
+    const seriesId = 'living-growth-' + Date.now();
+    const focus = [
+      ['shoulder breadth','chest depth','arm fullness'],
+      ['rounded pectoral volume','deltoid width','upper-arm mass'],
+      ['upper-back thickness','trap development','torso depth'],
+      ['thigh volume','calf fullness','balanced lower-body support'],
+      ['chest projection','shoulder span','arm-to-torso transitions'],
+      ['overall muscular scale','full-body proportion','coherent support and reach']
+    ];
+    let parentDataUrl = state.sourceDataUrl;
+    let parentArtifactId = null;
+    let stage = 0;
+    let lastStatus = 'STOPPED BY USER';
+    render();
+    while (state.continuousGrowth) {
+      stage += 1;
+      const growthState = {stage,totalStages:null,relativeGrowth:stage * 3,focus:focus[(stage - 1) % focus.length]};
+      const prompt = [
+        basePrompt,
+        'LIVING CONTINUOUS GROWTH / STAGE ' + stage + '.',
+        'This is the next moment in one ongoing visual life, not a requested pose variation or a new character design.',
+        'Continue directly from the immediately preceding inscribed image. Preserve the same adult man, face, expression, age, identity, camera, setting, lighting and spatial relationships.',
+        'Allow a small but unmistakable cumulative physical development at this stage, guided by ' + growthState.focus.join(', ') + '. Artistic progression target: ' + growthState.relativeGrowth + ' percent from the master image; this is not a real-world measurement.',
+        'Let the change feel like a process already underway rather than a deliberate flex or a newly posed presentation. Keep the man recognizably himself, with coherent anatomy, natural skin and unchanged human proportions.',
+        'The surrounding world remains present and provides continuity and scale. Do not turn the image into a poster, diagram or isolated physique study.'
+      ].join(' ');
+      const result = await build({title:'LIVING GROWTH / ' + String(stage).padStart(3,'0'),prompt,sourceDataUrl:parentDataUrl,seriesId,seriesMode:'CONTINUOUS_GROWTH',seriesIndex:stage,seriesCount:null,growthState,parentArtifactId,denoisingStrength:strength});
+      if (result?.status !== 'RETURNED_AND_INSCRIBED' || !state.lastDataUrl) {
+        lastStatus = 'PAUSED / ENGINE OR INSCRIPTION DID NOT COMPLETE';
+        break;
+      }
+      parentDataUrl = state.lastDataUrl;
+      parentArtifactId = 'image-artifact-' + result.id;
+      state.last = {title:'LIVING GROWTH / STAGE ' + stage,html:'<div class="image-worker-return">STAGE ' + stage + ' INSCRIBED. The next stage will continue from this image. Use STOP CONTINUOUS GROWTH to end the sequence.</div>'};
+      render();
+      await new Promise(resolve => setTimeout(resolve, 1200));
+    }
+    state.continuousGrowth = false;
+    state.last = {title:'LIVING GROWTH / ' + stage + ' STAGES',html:'<div class="image-worker-return">' + lastStatus + ' / ' + stage + ' CUMULATIVE STAGES INSCRIBED. The master image remains unchanged.</div>'};
     render();
   }
 
@@ -644,7 +683,7 @@
   }
 
   window.GEEHUB_IMAGE_WORKER = {
-    build, buildSceneSeries, queueJob, promptFor, syncCanonicalQueue, config:CONFIG,
+    build, buildSceneSeries, buildProgressiveGrowthSeries, buildContinuousGrowth, queueJob, promptFor, syncCanonicalQueue, config:CONFIG,
     getReferenceSources: () => state.referenceSources.slice(),
     getSelectedReferenceSources: () => state.referenceLibraryApi?.resolvePhysiqueReferences(state.referenceLibrary, state.selectedReferenceIds) || [],
     getReferenceAssets: id => state.referenceLibraryApi?.listPhysiqueReferenceAssets(state.referenceLibrary, id) || [],

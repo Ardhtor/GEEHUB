@@ -166,11 +166,11 @@ def build_subject(cfg):
         ellipsoid("Deltoid " + str(side), (side*.43*shoulder*scale, 0, 1.47),
                   (.19*shoulder*scale, .19*scale, .205*scale), skin)
         # Three deltoid heads establish a fuller, anatomically layered shoulder.
-        ellipsoid("Anterior deltoid " + str(side), (side*.405*shoulder*scale, -.115, 1.50),
+        ellipsoid("Anterior deltoid " + str(side), (side*.405*shoulder*scale, -.115*scale, 1.50),
                   (.125*shoulder*scale, .105*scale, .155*scale), skin)
-        ellipsoid("Lateral deltoid " + str(side), (side*.49*shoulder*scale, -.005, 1.49),
+        ellipsoid("Lateral deltoid " + str(side), (side*.49*shoulder*scale, -.005*scale, 1.49),
                   (.115*shoulder*scale, .13*scale, .16*scale), skin)
-        ellipsoid("Posterior deltoid " + str(side), (side*.425*shoulder*scale, .105, 1.48),
+        ellipsoid("Posterior deltoid " + str(side), (side*.425*shoulder*scale, .105*scale, 1.48),
                   (.12*shoulder*scale, .10*scale, .15*scale), skin)
         shoulder_pt = (side*.43*shoulder*scale, 0, 1.43)
         anchor("shoulder " + suffix, shoulder_pt)

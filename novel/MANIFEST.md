@@ -821,3 +821,8 @@ A second voluntary practice session produces further examples of the original th
 ## Book IV — Chapter LV, “The Second Copy” — 30 December 2026
 
 The revised receipt is tested with a sealed envelope. The duplicate provides custody evidence without exposing document contents, but a wording error remains on the master form and must be corrected before further use. The door closer is adjusted and remains under observation; the alarm contact still fails and requires replacement and retesting. No broader access is approved. The old stair reference still awaits the contractor report and physical inspection.
+
+
+## Book V — Chapter LXXXI, “The Shape Given Back” — 31 December 2026
+
+Kirk and Joseph discover reciprocal chakra moulding through a mutually chosen intimate exchange. Both men undergo substantial, integrated muscular development, with their individual proportions preserved rather than made identical. Gilford names the phenomenon and clarifies its governing law: neither man is solely the sculptor or recipient; each gives and receives, and the transformation depends on mutual willingness. The encounter establishes chakra moulding as a distinct male-on-male transformation mechanism, not a universal explanation for the series' other forms of growth. It creates no debt, ownership, or obligation to repeat the exchange.

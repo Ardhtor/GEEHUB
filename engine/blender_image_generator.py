@@ -108,12 +108,12 @@ def build_subject(cfg):
     ellipsoid("Neck", (0, 0, 1.84), (.105, .11, .18), skin)
     torso_w = .31 * scale
     ellipsoid("Torso / continuous base", (0, 0, 1.12), (torso_w, .18*chest, .48*scale), skin)
-    ellipsoid("Upper chest", (0, -.012, 1.49), (.34*shoulder*scale, .19*chest*scale, .22*scale), skin)
+    ellipsoid("Upper chest", (0, -.012, 1.49), (.37*shoulder*scale, .205*chest*scale, .235*scale), skin)
     pose = cfg.get("pose", "relaxed")
     for side in (-1, 1):
         x = side * .205 * shoulder * scale
         ellipsoid("Pectoral " + str(side), (x, -.185*chest*scale, 1.49),
-                  (.20*shoulder*scale, .105*chest*scale, .16*scale), skin)
+                  (.225*shoulder*scale, .125*chest*scale, .175*scale), skin)
         ellipsoid("Deltoid " + str(side), (side*.43*shoulder*scale, 0, 1.47),
                   (.19*shoulder*scale, .19*scale, .205*scale), skin)
         shoulder_pt = (side*.43*shoulder*scale, 0, 1.43)
@@ -161,8 +161,34 @@ def build_subject(cfg):
     ellipsoid("Shorts front", (0, -.09, .57), (.30*scale, .13, .20), fabric)
     for side in (-1, 1):
         ellipsoid("Shorts hem " + str(side), (side*.17*scale, -.04, .43), (.14*scale, .14, .06), accent)
+    # Fuse anatomical masses into one continuous skin surface.
+    excluded = ("Head /", "Hair", "Eye ", "Nose", "Mouth", "Brow ", "Ear ")
+    skin_parts = [obj for obj in bpy.context.scene.objects if obj.type == "MESH"
+                  and any(slot.material and slot.material.name.startswith("Skin / warm natural") for slot in obj.material_slots)
+                  and not obj.name.startswith(excluded)]
+    bpy.ops.object.select_all(action="DESELECT")
+    for obj in skin_parts: obj.select_set(True)
+    bpy.context.view_layer.objects.active = skin_parts[0]
+    bpy.ops.object.join()
+    body = bpy.context.object
+    body.name = "BODY / unified anatomical surface"
+    remesh = body.modifiers.new("Anatomical union / voxel surface", "REMESH")
+    remesh.mode = "VOXEL"
+    remesh.voxel_size = 0.018
+    remesh.use_smooth_shade = True
+    bpy.ops.object.modifier_apply(modifier=remesh.name)
+    smooth = body.modifiers.new("Anatomical transitions / relax", "SMOOTH")
+    smooth.factor = 1.15
+    smooth.iterations = 5
+    bpy.ops.object.modifier_apply(modifier=smooth.name)
+    subdiv = body.modifiers.new("Surface refinement", "SUBSURF")
+    subdiv.levels = 1
+    subdiv.render_levels = 1
+    bpy.ops.object.modifier_apply(modifier=subdiv.name)
+    for face in body.data.polygons: face.use_smooth = True
     return {"body_scale": scale, "shoulder_width": shoulder, "chest_depth": chest,
-            "arm_size": arms, "leg_size": legs, "pose": pose}
+            "arm_size": arms, "leg_size": legs, "pose": pose,
+            "surface": "unified_voxel_remesh", "voxel_size": 0.018}
 
 def setup_scene(cfg, out):
     bpy.ops.object.select_all(action="SELECT")
@@ -185,16 +211,16 @@ def setup_scene(cfg, out):
             bpy.ops.mesh.primitive_cube_add(size=1, location=(x, .9, 1.0))
             obj=bpy.context.object; obj.name="Gym architectural block"; obj.scale=(.12,.12,1.0)
             obj.data.materials.append(material("Gym steel",(.10,.13,.16),.35,.7))
-    bpy.ops.object.camera_add(location=(2.0, -8.2, 1.45))
-    camera=bpy.context.object; camera.name="Portrait camera"
-    target=Vector((0,0,1.06))
+    bpy.ops.object.camera_add(location=(0.0, -8.4, 1.55))
+    camera=bpy.context.object; camera.name="Full-body anatomical camera"
+    target=Vector((0,0,1.12))
     camera.rotation_euler=(target- camera.location).to_track_quat("-Z","Y").to_euler()
-    camera.data.lens=48
+    camera.data.lens=70
     angle=cfg.get("camera", "three_quarter")
     if angle == "front":
-        camera.location=(0,-8.5,1.45)
+        camera.location=(0,-8.4,1.55)
     elif angle == "side":
-        camera.location=(8.2,-.2,1.45)
+        camera.location=(8.4,-.2,1.55)
     camera.rotation_euler=(target-camera.location).to_track_quat("-Z","Y").to_euler()
     bpy.context.scene.camera=camera
     def area(name, loc, power, size, color):

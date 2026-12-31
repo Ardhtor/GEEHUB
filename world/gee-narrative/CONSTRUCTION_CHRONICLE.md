@@ -723,3 +723,12 @@ The distinction is small but consequential: the room may produce a new surface, 
 The regression is committed as [570af0c2a20da7ba14175b482acb334e03d85c79](https://github.com/Ardhtor/GEEHUB/commit/570af0c2a20da7ba14175b482acb334e03d85c79). The construction state records its scope. The test has not yet run in a new package workflow, so this is a committed assertion rather than a claimed runtime result. The synthetic masks still do not prove anatomy; no growth render, local Resolve operation, or export is claimed.
 
 The next passage remains the production receipt: the camera and plate route must receive the persisted receipt from the FFmpeg-backed batch worker, not a hand-built substitute. The workshop keeps its source evidence untouched while that join is made.
+
+
+## 2026-12-31 — The frame door refuses a borrowed path
+
+At the camera room's intake, a frame index names a particular PNG and its digest. The reader already opens only bounded regular files and refuses symbolic links; this pass gives that refusal a direct regression. The test moves an otherwise valid frame behind a link that points outside the extracted-frame directory, then asks the file-backed camera worker to measure the sequence. Intake must stop at the link, and no camera artifact may be written.
+
+The instrument has not gained a new rendering power. It has gained a tested defense against a path being substituted after the index was prepared. The test is committed; its CI execution is pending. The source-frame index, masks, and camera evidence remain synthetic in this fixture, and the production FFmpeg batch receipt is still not joined to this file-backed camera/plate route.
+
+No anatomical segmentation, physique-growth pixels, local Resolve operation, or export is claimed. The next operation is to carry the production batch worker's persisted receipt through the file-backed camera and scene-plate builders without relaxing any source or mask evidence checks.

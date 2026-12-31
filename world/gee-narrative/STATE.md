@@ -1,3 +1,10 @@
+## Source-frame intake refuses symbolic-link substitution — 2026-12-31
+- Added a file-backed camera-registration regression that replaces an indexed source PNG with a symlink to an otherwise valid PNG outside the extracted-frame directory.
+- The test requires intake to reject the link as an invalid input and verifies that no camera-registration artifact is written. This exercises the existing no-follow regular-file boundary against path substitution, rather than only testing a changed file's checksum.
+- The production reader already uses `lstat` and `O_NOFOLLOW` where available; this increment adds direct regression coverage. The new test has been committed but has not yet run in CI at the time of this entry. No local Node run is claimed.
+- Source-video derivation, anatomical mask semantics, personal-footage processing, local Resolve execution, and export remain unverified. `pixelSemanticsVerified=false` and `readyForExport=false` remain unchanged.
+- Next: replace the camera fixture's hand-built synthetic batch receipt with the persisted receipt from `renderGrowthFrameBatchFiles()` while retaining file-backed camera and plate evidence.
+ 
 # GEEHUB construction state
 
 ## Scene-plate artifact payloads receive full read-back verification — 2026-12-27

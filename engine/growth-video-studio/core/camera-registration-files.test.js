@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { deflateSync } from "node:zlib";
 import {
-  mkdir, mkdtemp, readFile, readdir, rm, writeFile
+  mkdir, mkdtemp, readFile, readdir, rm, symlink, writeFile
 } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
@@ -366,6 +366,22 @@ test("rejects a source PNG changed after its frame index was written", async () 
     await assert.rejects(runRegistration(fixture), {
       code: "camera-registration-source-frame-checksum-mismatch"
     });
+  });
+});
+
+test("refuses a symlinked source frame without following it or writing a camera artifact", async () => {
+  await withFixture(async fixture => {
+    const indexed = fixture.index.frames[0];
+    const sourcePath = path.join(fixture.frameDirectory, indexed.file);
+    const externalPath = path.join(fixture.directory, "external-source-frame.png");
+    const original = await readFile(sourcePath);
+    await writeFile(externalPath, original);
+    await rm(sourcePath);
+    await symlink(externalPath, sourcePath);
+    await assert.rejects(runRegistration(fixture), {
+      code: "camera-registration-input-invalid"
+    });
+    await assert.rejects(readFile(fixture.outputPath), { code: "ENOENT" });
   });
 });
 

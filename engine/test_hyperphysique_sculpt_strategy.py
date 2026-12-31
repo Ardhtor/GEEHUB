@@ -72,6 +72,21 @@ class SculptStrategyTests(unittest.TestCase):
         self.assertAlmostEqual(large[0][0], .2 * __import__("math").exp(-1.5))
         self.assertEqual(large[0][1:], (0.0,0.0))
 
+    def test_preference_calibrated_brushes_are_bilateral_and_conservative(self):
+        strategy=build_sculpt_strategy(
+            load_masculine_appeal_model(),load_physique_reference_library(),
+            ["derek-lunsford"])
+        brushes=strategy["brushes"]
+        self.assertTrue(all(0 < b["strength"] <= .05 for b in brushes))
+        left,right=apply_brush_stack(
+            [(.34,.22,.74),(.66,.22,.74)],brushes)
+        left_delta=tuple(left[i]-(.34,.22,.74)[i] for i in range(3))
+        right_delta=tuple(right[i]-(.66,.22,.74)[i] for i in range(3))
+        self.assertAlmostEqual(left_delta[0],-right_delta[0],places=10)
+        self.assertAlmostEqual(left_delta[1],right_delta[1],places=10)
+        self.assertAlmostEqual(left_delta[2],right_delta[2],places=10)
+        self.assertLess(left_delta[1],0)
+
     def test_normalized_adapter_rejects_flat_bounds(self):
         with self.assertRaises(ValueError):
             apply_normalized_brush_stack(

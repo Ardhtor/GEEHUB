@@ -8,6 +8,7 @@ import http from "node:http";
 import { spawn } from "node:child_process";
 import { readFile, stat, mkdir, writeFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
+import { readJsonlTail, sendJson, cacheControlFor } from "./geehub-expedite.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -132,11 +133,8 @@ const server=http.createServer(async(req,res)=>{
   if(req.method==="GET" && url.pathname==="/api/geehub/activity"){
     try{
       const limit=Math.min(100,Math.max(1,Number(url.searchParams.get("limit")||40)));
-      const raw=await readFull("engine/activity.jsonl");
-      const events=raw.split(/\r?\n/).filter(Boolean).slice(-limit).reverse().flatMap(line=>{
-        try{return [JSON.parse(line)]}catch{return []}
-      });
-      return send(res,200,{events});
+      const events=(await readJsonlTail(path.join(ROOT,"engine/activity.jsonl"),limit)).reverse();
+      return sendJson(req,res,200,{events},{cacheControl:"no-cache"});
     }catch(error){return send(res,500,{error:error.message||"Activity log unavailable"});}
   }
   if(req.method==="POST" && url.pathname==="/api/geehub/inscribe"){
@@ -348,7 +346,7 @@ const server=http.createServer(async(req,res)=>{
   if(target!==ROOT && !target.startsWith(ROOT+path.sep)) return send(res,403,{error:"Forbidden"});
   try{
     const info=await stat(target);if(!info.isFile())return send(res,404,{error:"Not found"});
-    const data=await readFile(target);res.writeHead(200,{"content-type":MIME[path.extname(target)]||"application/octet-stream","cache-control":"no-cache","x-content-type-options":"nosniff"});
+    const data=await readFile(target);res.writeHead(200,{"content-type":MIME[path.extname(target)]||"application/octet-stream","cache-control":cacheControlFor(path.relative(ROOT,target)),"x-content-type-options":"nosniff"});
     if(req.method==="HEAD")return res.end();res.end(data);
   }catch{return send(res,404,{error:"Not found"});}
 });

@@ -50,14 +50,32 @@ def build_sculpt_strategy(appeal_model: Mapping[str,Any], registry: Mapping[str,
     lenses=[{"reference_id":r["id"],"name":r.get("name",""),
              "modelling_focus":list(r.get("modellingFocus",[])),
              "evidence_status":r.get("reviewStatus",r.get("status","unreviewed")),
+             "assets":[{"id":a.get("assetId",""),"type":a.get("mediaType",""),
+                        "title":a.get("title",""),"url":a.get("url",""),
+                        "views":list(a.get("usefulViews",[])),
+                        "review_status":a.get("reviewStatus","unreviewed")}
+                       for a in r.get("assetRecords",[])],
              "geometry_weight":0.0} for r in selected]
     brushes=[{"id":key,**spec,"strength":0.0,
               "status":"design-defined-awaiting-calibration",
               "provenance":"characters/MASCULINE_APPEAL_MODEL.json"}
              for key,spec in ANATOMICAL_BRUSHES.items()]
+    physique=next((d for d in appeal_model["dimensions"] if d.get("id")=="physique"),{})
+    pec=physique.get("pectorals",{})
     return {"schema":"geehub.hyperphysique-sculpt-strategy/1",
             "method":"landmark-normalized-anisotropic-gaussian-brush-stack",
             "source_observations_are_not_measurements":True,
+            "design_dimensions":[{"id":d.get("id"),"label":d.get("label"),
+                                 "priority":d.get("priority"),"controls":list(d.get("controls",[])),
+                                 "guardrail":d.get("guardrail","")}
+                                for d in appeal_model["dimensions"]],
+            "signature_anatomy":{"region":"pectorals","intent":pec.get("designIntent",""),
+                                 "structures":[{"id":s.get("id"),"name":s.get("name"),
+                                               "role":s.get("visualRole","")}
+                                              for s in pec.get("anatomicalStructure",[])],
+                                 "integration":list(pec.get("integration",[])),
+                                 "avoid":list(pec.get("avoid",[])),
+                                 "review_views":list(pec.get("reviewViews",[]))},
             "reference_lenses":lenses,"brushes":brushes,
             "calibration_order":["neutral silhouette and joint landmarks","rib cage and pelvis",
              "chest and shoulder transition","back depth and lat sweep",

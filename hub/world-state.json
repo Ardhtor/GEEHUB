@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00355.json",
+  "activeRecording": "./recordings/scheduled-recording-00356.json",
   "activeEncounter": {
-    "regionId": "northgate-library",
-    "regionName": "NORTHGATE LIBRARY",
+    "regionId": "common-table",
+    "regionName": "THE COMMON TABLE",
     "subject": {
-      "agent": "chase",
-      "scale": 25.22,
+      "agent": "luke",
+      "scale": 25.25,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / THE COMMON TABLE → NORTHGATE LIBRARY / CHASE",
+    "intent": "LONG PLAY / NORTHGATE LIBRARY → THE COMMON TABLE / LUKE",
     "continuity": [
       "face",
       "identity",
@@ -21,21 +21,21 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 25.18× → 25.22×",
-      "THE COMMON TABLE → NORTHGATE LIBRARY",
+      "scale 25.22× → 25.25×",
+      "NORTHGATE LIBRARY → THE COMMON TABLE",
       "relation: CAMPUS AFTER HOURS",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
-    "previousRegionId": "common-table",
+    "previousRegionId": "northgate-library",
     "environment": {
-      "regionId": "northgate-library",
-      "description": "An oak-galleried university library with reading rooms, archives, editing suites, sound collections and late-night study.",
-      "previousRegionId": "common-table",
-      "previousDescription": "A generous oak dining hall with seasonal food, fresh bread, a courtyard, and room for newcomers to settle in at their own pace.",
-      "clearance": 0.0397
+      "regionId": "common-table",
+      "description": "A generous oak dining hall with seasonal food, fresh bread, a courtyard, and room for newcomers to settle in at their own pace.",
+      "previousRegionId": "northgate-library",
+      "previousDescription": "An oak-galleried university library with reading rooms, archives, editing suites, sound collections and late-night study.",
+      "clearance": 0.0396
     },
-    "narrativeArtifact": "./chronicles/scheduled-recording-00355.md",
+    "narrativeArtifact": "./chronicles/scheduled-recording-00356.md",
     "narrativeStatus": "GENERATED FIELD CHRONICLE"
   },
   "rendererContract": "./renderer-contract.json",
@@ -46,18 +46,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-12-30T18:43:56.605Z",
+  "snapshot": "2026-12-31T00:09:42.767Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 355,
-    "agent": "chase",
-    "previousRegionId": "common-table",
-    "regionId": "northgate-library",
+    "cycle": 356,
+    "agent": "luke",
+    "previousRegionId": "northgate-library",
+    "regionId": "common-table",
     "relation": "CAMPUS AFTER HOURS",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 25.18,
-    "scale": 25.22,
-    "recording": "scheduled-recording-00355",
-    "at": "2026-12-30T18:43:56.605Z"
+    "previousScale": 25.22,
+    "scale": 25.25,
+    "recording": "scheduled-recording-00356",
+    "at": "2026-12-31T00:09:42.767Z"
   }
 }

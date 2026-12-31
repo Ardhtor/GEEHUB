@@ -2,6 +2,23 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-image-00356",
+      "status": "QUEUED",
+      "type": "IMAGE",
+      "sourceRecording": "./recordings/scheduled-recording-00356.json",
+      "map": "./spatial-world.json",
+      "target": "visual-synthesis",
+      "title": "NORTHGATE LIBRARY → THE COMMON TABLE / LUKE",
+      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00356. Travel from NORTHGATE LIBRARY (An oak-galleried university library with reading rooms, archives, editing suites, sound collections and late-night study.) into THE COMMON TABLE (A generous oak dining hall with seasonal food, fresh bread, a courtyard, and room for newcomers to settle in at their own pace.) through the relation \"CAMPUS AFTER HOURS\": Students drift from the library to the Common Table for supper, carrying conversations from the reading rooms into the evening. Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 25.22× to 25.25× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
+      "created": "2026-12-31T00:09:42.767Z",
+      "lineage": {
+        "from": "northgate-library",
+        "to": "common-table",
+        "relation": "CAMPUS AFTER HOURS",
+        "cycle": 356
+      }
+    },
+    {
       "id": "scheduled-image-00355",
       "status": "QUEUED",
       "type": "IMAGE",
@@ -3382,23 +3399,6 @@
         "to": "deep-lore",
         "relation": "DEPARTURE LEAVES A SHAPE",
         "cycle": 157
-      }
-    },
-    {
-      "id": "scheduled-image-00156",
-      "status": "QUEUED",
-      "type": "IMAGE",
-      "sourceRecording": "./recordings/scheduled-recording-00156.json",
-      "map": "./spatial-world.json",
-      "target": "visual-synthesis",
-      "title": "DISCOVERY → VEYRTHALIS / LUKE",
-      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00156. Travel from DISCOVERY into VEYRTHALIS through the relation \"THE DOOR REMEMBERS\". Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 12.42× to 12.45× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
-      "created": "2026-11-04T06:28:24.182Z",
-      "lineage": {
-        "from": "discovery",
-        "to": "veyrthalis",
-        "relation": "THE DOOR REMEMBERS",
-        "cycle": 156
       }
     }
   ]

@@ -1,0 +1,30 @@
+{
+  "id": "world-production-000619",
+  "created_at": "2026-12-31T20:01:17.469929+00:00",
+  "source": "GEEHUB autonomous world engine",
+  "kind": "world-production",
+  "title": "ROUTE_OPEN / DISCOVERY / novel/REWRITTEN_OPENING.md",
+  "content": "SETH: A line becomes visible between DISCOVERY and VEYRTHALIS. The archive names the relation \"THE DOOR REMEMBERS\".\n\nNICK: A new encounter illuminates an older node that had been waiting for it. The current place remains visible; the route is open, but nobody has crossed it yet.",
+  "production_note": "The world resolved its route_open rule and retained the earlier state. Breath exhale / cycle 155.",
+  "lineage": {
+    "pulse": 619,
+    "actor": "KIRK",
+    "world": "DISCOVERY",
+    "region_id": "discovery",
+    "source": "novel/REWRITTEN_OPENING.md",
+    "phase": "ROUTE_OPEN",
+    "breath": {
+      "cycle": 155,
+      "pulse": 619,
+      "phase": "EXHALE",
+      "world_phase": "ROUTE_OPEN",
+      "target_interval_minutes": 15,
+      "cycle_minutes": 60,
+      "meaning": "open a route supported by an existing relation"
+    },
+    "relation": "THE DOOR REMEMBERS"
+  },
+  "canon": "unclassified",
+  "dreamable": true,
+  "next_action": "continue the retained world state"
+}

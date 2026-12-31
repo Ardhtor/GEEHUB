@@ -2335,3 +2335,11 @@ NICK: A detail returns in DISCOVERY: The fog comes closer to the road and reveal
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was novel/REWRITTEN_OPENING.md.
 
 Source retained: README.md. Pressure 0.94; memory 1.00.
+
+## DISCOVERY / pulse 619 / ROUTE_OPEN
+
+SETH: A line becomes visible between DISCOVERY and VEYRTHALIS. The archive names the relation "THE DOOR REMEMBERS".
+
+NICK: A new encounter illuminates an older node that had been waiting for it. The current place remains visible; the route is open, but nobody has crossed it yet.
+
+Source retained: novel/REWRITTEN_OPENING.md. Pressure 1.00; memory 1.00.

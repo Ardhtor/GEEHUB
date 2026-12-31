@@ -47,7 +47,8 @@ class SculptStrategyTests(unittest.TestCase):
         # spans approximately -0.02..2.02 after excluding the identity head.
         chest_z=(1.49-(-.02))/(2.02-(-.02))
         self.assertAlmostEqual(ANATOMICAL_BRUSHES["pec_sternocostal"]["center"][2],chest_z,places=2)
-        self.assertAlmostEqual(ANATOMICAL_BRUSHES["deltoid_cap"]["center"][2],chest_z,places=2)
+        shoulder_z=(1.47-(-.02))/(2.02-(-.02))
+        self.assertAlmostEqual(ANATOMICAL_BRUSHES["deltoid_cap"]["center"][2],shoulder_z,places=2)
         abdomen_z=(1.12-(-.02))/(2.02-(-.02))
         self.assertGreater(chest_z-abdomen_z,.15)
 

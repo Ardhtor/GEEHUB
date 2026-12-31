@@ -4829,3 +4829,11 @@ SETH: A line becomes visible between EMBODIED SCALE and DISCOVERY. The archive n
 NICK: A new baseline does not erase the old one; rooms and routes retain evidence of what they used to fit. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Rule: arrival activates aftermath
+
+### Pulse 616 — CROSSING / DISCOVERY / 2026-12-31T19:42:48.659948+00:00
+
+NICK: The world crosses the route from EMBODIED SCALE into DISCOVERY. The earlier place remains in the history; this is a crossing, not a replacement.
+
+SETH: The quiet observer: encounters become connections instead of a narrowing feed. Relation carried forward: SCALE HAS HISTORY.
+
+Rule: meaningful change becomes an outward-facing signal

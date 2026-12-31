@@ -116,6 +116,7 @@ def build_subject(cfg):
     scale = clamp(cfg.get("body_scale", 1.0), .8, 2.6)
     shoulder = clamp(cfg.get("shoulder_width", 1.0), .75, 1.9)
     chest = clamp(cfg.get("chest_depth", 1.0), .75, 2.0)
+    pectoral_projection = clamp(cfg.get("pectoral_projection", 1.0), .75, 2.4)
     arms = clamp(cfg.get("arm_size", 1.0), .75, 2.1)
     legs = clamp(cfg.get("leg_size", 1.0), .75, 1.8)
     skin_rgb = cfg.get("skin_color", [0.48, 0.27, 0.19])
@@ -153,8 +154,10 @@ def build_subject(cfg):
     pose = cfg.get("pose", "relaxed")
     for side in (-1, 1):
         x = side * .205 * shoulder * scale
-        ellipsoid("Pectoral " + str(side), (x, -.185*chest*scale, 1.49),
-                  (.225*shoulder*scale, .125*chest*scale, .175*scale), skin)
+        pec_front = .185*chest*scale + .075*(pectoral_projection-1.0)*scale
+        pec_depth = .125*chest*scale*pectoral_projection
+        ellipsoid("Pectoral " + str(side), (x, -pec_front, 1.49),
+                  (.225*shoulder*scale, pec_depth, .175*scale), skin)
         ellipsoid("Deltoid " + str(side), (side*.43*shoulder*scale, 0, 1.47),
                   (.19*shoulder*scale, .19*scale, .205*scale), skin)
         # Three deltoid heads establish a fuller, anatomically layered shoulder.
@@ -245,6 +248,7 @@ def build_subject(cfg):
     bpy.ops.object.modifier_apply(modifier=smooth.name)
     for face in body.data.polygons: face.use_smooth = True
     return {"body_scale": scale, "shoulder_width": shoulder, "chest_depth": chest,
+            "pectoral_projection": pectoral_projection,
             "arm_size": arms, "leg_size": legs, "pose": pose,
             "surface": "unified_voxel_remesh", "voxel_size": 0.024}
 

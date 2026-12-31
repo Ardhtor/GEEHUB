@@ -531,12 +531,27 @@
     }
     const basePrompt = host.querySelector('#imagePrompt')?.value || state.prompt;
     const strength = Number(host.querySelector('#imageStrength')?.value || 0.62);
-    const stages = [
-      {label:'SETTLING / +12%', growthState:{stage:1,relativeGrowth:12,focus:['shoulder breadth','chest depth','arm fullness']}},
-      {label:'EXPANSION / +28%', growthState:{stage:2,relativeGrowth:28,focus:['rounded pectoral volume','deltoid width','upper-arm mass','thigh support']}},
-      {label:'NEW BASELINE / +48%', growthState:{stage:3,relativeGrowth:48,focus:['integrated torso thickness','chest projection','shoulder span','arms and legs in balance']}},
-      {label:'HYPER BASELINE / +70%', growthState:{stage:4,relativeGrowth:70,focus:['overall muscular scale','full-body proportion','coherent support and reach']}}
+    const growthFocus = [
+      ['shoulder breadth','chest depth','arm fullness'],
+      ['rounded pectoral volume','deltoid width','upper-arm mass'],
+      ['upper-back thickness','trap development','torso depth'],
+      ['thigh volume','calf fullness','balanced lower-body support'],
+      ['chest projection','shoulder span','arm-to-torso transitions'],
+      ['overall muscular scale','full-body proportion','coherent support and reach']
     ];
+    const stages = Array.from({length:24}, (_, index) => {
+      const stageNumber = index + 1;
+      const growth = stageNumber * 6;
+      return {
+        label:'FRAME ' + String(stageNumber).padStart(2, '0') + ' / 24',
+        growthState:{
+          stage:stageNumber,
+          totalStages:24,
+          relativeGrowth:growth,
+          focus:growthFocus[index % growthFocus.length]
+        }
+      };
+    });
     const seriesId = 'growth-series-' + Date.now();
     let parentDataUrl = state.sourceDataUrl;
     let parentArtifactId = null;

@@ -1,0 +1,30 @@
+{
+  "id": "world-production-000611",
+  "created_at": "2026-12-31T19:39:57.873191+00:00",
+  "source": "GEEHUB autonomous world engine",
+  "kind": "world-production",
+  "title": "ROUTE_OPEN / LUKE // BWOMPH / creative/luke-bwomph.json",
+  "content": "SETH: A line becomes visible between LUKE // BWOMPH and EMBODIED SCALE. The archive names the relation \"THE BAR GYM REMEMBERS\".\n\nNICK: The room stays fixed while Luke's established baseline becomes visibly larger; equipment, mirrors, and clearances become witnesses. The current place remains visible; the route is open, but nobody has crossed it yet.",
+  "production_note": "The world resolved its route_open rule and retained the earlier state. Breath exhale / cycle 153.",
+  "lineage": {
+    "pulse": 611,
+    "actor": "KIRK",
+    "world": "LUKE // BWOMPH",
+    "region_id": "luke-bwomph",
+    "source": "creative/luke-bwomph.json",
+    "phase": "ROUTE_OPEN",
+    "breath": {
+      "cycle": 153,
+      "pulse": 611,
+      "phase": "EXHALE",
+      "world_phase": "ROUTE_OPEN",
+      "target_interval_minutes": 15,
+      "cycle_minutes": 60,
+      "meaning": "open a route supported by an existing relation"
+    },
+    "relation": "THE BAR GYM REMEMBERS"
+  },
+  "canon": "unclassified",
+  "dreamable": true,
+  "next_action": "continue the retained world state"
+}

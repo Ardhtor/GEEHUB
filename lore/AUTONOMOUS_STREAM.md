@@ -4789,3 +4789,11 @@ NICK: A detail returns in LUKE // BWOMPH: He rolls his arms loose, tests the tur
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was creative/luke-bwomph.json.
 
 Rule: comparison can become differentiation
+
+### Pulse 611 — ROUTE_OPEN / LUKE // BWOMPH / 2026-12-31T19:39:57.873191+00:00
+
+SETH: A line becomes visible between LUKE // BWOMPH and EMBODIED SCALE. The archive names the relation "THE BAR GYM REMEMBERS".
+
+NICK: The room stays fixed while Luke's established baseline becomes visibly larger; equipment, mirrors, and clearances become witnesses. The current place remains visible; the route is open, but nobody has crossed it yet.
+
+Rule: arrival activates aftermath

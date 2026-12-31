@@ -2271,3 +2271,11 @@ NICK: A detail returns in LUKE // BWOMPH: He rolls his arms loose, tests the tur
 SETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was creative/luke-bwomph.json.
 
 Source retained: creative/luke-bwomph.json. Pressure 0.94; memory 1.00.
+
+## LUKE // BWOMPH / pulse 611 / ROUTE_OPEN
+
+SETH: A line becomes visible between LUKE // BWOMPH and EMBODIED SCALE. The archive names the relation "THE BAR GYM REMEMBERS".
+
+NICK: The room stays fixed while Luke's established baseline becomes visibly larger; equipment, mirrors, and clearances become witnesses. The current place remains visible; the route is open, but nobody has crossed it yet.
+
+Source retained: creative/luke-bwomph.json. Pressure 1.00; memory 1.00.

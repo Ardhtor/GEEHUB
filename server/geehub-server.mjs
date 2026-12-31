@@ -28,15 +28,10 @@ const readOptional = async relative => {
   try { return (await readFile(path.join(ROOT, relative), "utf8")).slice(-12_000); }
   catch { return ""; }
 };
-const readFull = async relative => {
-  try { return await readFile(path.join(ROOT, relative), "utf8"); }
-  catch { return ""; }
-};
 const readJsonOptionalCached = async relative => {
   try { return await readJsonCached(path.join(ROOT, relative)); }
   catch { return {}; }
 };
-const parseJson = (value, fallback={}) => { try { return JSON.parse(value || ""); } catch { return fallback; } };
 const send = (res, status, data, type="application/json; charset=utf-8") => {
   res.writeHead(status, {"content-type":type,"cache-control":"no-store","x-content-type-options":"nosniff"});
   res.end(type.startsWith("application/json") ? JSON.stringify(data) : data);
@@ -58,7 +53,7 @@ const bodyOf = (req,maxBytes=MAX_BODY) => new Promise((resolve,reject)=>{
 });
 async function generateTurn(input) {
   if(!API_KEY || !MODEL) throw new Error("Configure OPENAI_API_KEY and GEEHUB_MODEL on the server.");
-  const [canon,fictionMemory,relationshipCanon,profiles,worldState,agents,reactionHistory,history,socialSpace,tealTitanLineage,exchangeData,map] = await Promise.all([
+  const [canon,fictionMemory,relationshipCanon,profiles,worldState,agents,reactionHistory,recentActivity,socialSpace,tealTitanLineage,exchangeData,map] = await Promise.all([
     readOptional("CANON.md"),
     readOptional("docs/FICTION_MEMORY.md"),
     readOptional("novel/RELATIONSHIP_CANON.md"),
@@ -66,7 +61,7 @@ async function generateTurn(input) {
     readJsonOptionalCached("hub/world-state.json"),
     readOptional("hub/agents.json"),
     readOptional("hub/agent-reaction-history.json"),
-    readOptional("engine/activity.jsonl"),
+    readJsonlTail(path.join(ROOT,"engine/activity.jsonl"),40),
     readOptional("hub/social-cyberspace.json"),
     readOptional("research/relationships/TEAL_TITAN_LINEAGE.json"),
     readJsonOptionalCached("hub/exchange.json"),
@@ -88,7 +83,7 @@ async function generateTurn(input) {
     "RECENT AGENT REACTION HISTORY\n"+reactionHistory,
     "SOCIAL CYBERSPACE / CONNECTION STATUS\n"+socialSpace,
     "TEAL TITAN LINEAGE / CREATIVE BOUNDARIES\n"+tealTitanLineage,
-    "RECENT INSCRIBED ACTIVITY\n"+history,
+    "RECENT INSCRIBED ACTIVITY\n"+recentActivity.map(event=>JSON.stringify(event)).join("\n").slice(-12_000),
     "SHARED EXCHANGE LEDGER (newest entries)\n"+recentExchange,
     "LIVE SCENE\n"+JSON.stringify(input.scene),
     "RECENT GENERATED DIALOGUE\n"+JSON.stringify(input.history)

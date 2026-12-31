@@ -17,7 +17,7 @@ Then open `http://127.0.0.1:8788` for the main hub, or `http://127.0.0.1:8788/hu
 
 ## Verification
 
-Run the durable inscription regression tests with `python -m unittest engine.test_inscription engine.test_inscription_io engine.test_institute_events`. Run the server performance and HTTP contract tests with `node --test server/geehub-expedite.test.mjs`, and check server syntax with `node --check server/geehub-server.mjs && node --check server/geehub-expedite.mjs`. The activity test compares the tail reader against the previous newest-first response on a synthetic log larger than 1.1 MB. The repository validation workflow also checks the live browser scripts, server syntax, data indexes, and Tractus continuity tests on commits.
+Run the durable inscription regression tests with `python -m unittest engine.test_inscription engine.test_inscription_io engine.test_institute_events`. Run the server performance and HTTP contract tests with `node --test server/geehub-expedite.test.mjs`, and check server syntax with `node --check server/geehub-server.mjs && node --check server/geehub-expedite.mjs`. The activity tests compare the tail reader against the previous newest-first response on a synthetic log larger than 1.1 MB and verify that filtered reads preserve the latest visible events when legacy backfill rows are appended. The repository validation workflow also checks the live browser scripts, server syntax, data indexes, and Tractus continuity tests on commits.
 
 ## Boundaries
 

@@ -161,6 +161,8 @@ def build_subject(cfg):
         # landmark for this generated frame, rather than assuming default bounds.
         anchor("pectoral insertion " + suffix,
                (side*.43*shoulder*scale, -pec_front, 1.49))
+        anchor("shoulder " + suffix,
+               (side*.43*shoulder*scale, 0, 1.47))
         ellipsoid("Pectoral " + str(side), (x, -pec_front, 1.49),
                   (.225*shoulder*scale, pec_depth, .175*scale), skin)
         ellipsoid("Deltoid " + str(side), (side*.43*shoulder*scale, 0, 1.47),
@@ -277,10 +279,17 @@ def apply_sculpt_strategy(body, strategy):
             continue  # Older scenes retain the strategy's authored fallback.
         center = tuple((landmark.location[i] - bounds_min[i]) / extent[i]
                        for i in range(3))
-        brush_id = "pec_lateral_insertion_" + side
-        for brush in brushes:
-            if brush.get("id") == brush_id:
-                brush["center"] = center
+        for brush_id in ("pec_lateral_insertion_", "pec_width_"):
+            for brush in brushes:
+                if brush.get("id") == brush_id + side:
+                    brush["center"] = center
+        shoulder = bpy.data.objects.get("HP_ANCHOR shoulder " + side)
+        if shoulder is not None:
+            shoulder_center = tuple((shoulder.location[i] - bounds_min[i]) / extent[i]
+                                    for i in range(3))
+            for brush in brushes:
+                if brush.get("id") == "shoulder_span_" + side:
+                    brush["center"] = shoulder_center
     deformed = apply_normalized_brush_stack(
         [tuple(v) for v in world_vertices], brushes, bounds_min, bounds_max
     )

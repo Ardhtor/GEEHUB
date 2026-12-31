@@ -2287,3 +2287,11 @@ NICK: The world crosses the route from LUKE // BWOMPH into EMBODIED SCALE. The e
 SETH: Body-relative perception, affordances, proximity, architectural response, and remembered scale. Relation carried forward: THE BAR GYM REMEMBERS.
 
 Source retained: research/embodied-scale/README.md. Pressure 0.88; memory 1.00.
+
+## EMBODIED SCALE / pulse 613 / ATMOSPHERE
+
+SETH: A hand slides along the doorframe as the man turns sideways to pass. His face is familiar, but the shoulder now comes close enough to the jamb to catch a line of reflected light.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Source retained: research/embodied-scale/README.md. Pressure 0.90; memory 1.00.

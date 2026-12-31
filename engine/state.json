@@ -1,5 +1,5 @@
 {
-  "pulse": 609,
+  "pulse": 610,
   "events": [
     {
       "pulse": 1,
@@ -13891,6 +13891,37 @@
       "occurred_at": "2026-12-31T19:38:09.349765+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000610",
+      "pulse": 610,
+      "time": "2026-12-31T19:38:39.810209+00:00",
+      "actor": "TYLER",
+      "world": "LUKE // BWOMPH",
+      "region_id": "luke-bwomph",
+      "previous_region_id": "luke-bwomph",
+      "phase": "MEMORY",
+      "breath": {
+        "cycle": 153,
+        "pulse": 610,
+        "phase": "HOLD",
+        "world_phase": "MEMORY",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "retain a detail without forcing change"
+      },
+      "source": "creative/luke-bwomph.json",
+      "desire_state": "recognition",
+      "action": "NICK: A detail returns in LUKE // BWOMPH: He rolls his arms loose, tests the turn between bench and rack, and gives the reflection the same small nod. The new baseline appears through movement, not replacement.\n\nSETH: The earlier state is not removed. The new observation is kept beside the previous record, whose source was creative/luke-bwomph.json.",
+      "narrative_rule": "comparison can become differentiation",
+      "relation": null,
+      "next_region": null,
+      "pressure": 0.94,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-31T19:38:39.810209+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -13941,11 +13972,11 @@
     "northgate-library": 598.5,
     "athletic-commons": 585.5
   },
-  "pressure": 0.9,
+  "pressure": 0.9400000000000001,
   "memory": 1.0,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 17,
-    "creative/luke-bwomph.json": 33,
+    "creative/luke-bwomph.json": 34,
     "lore/DEEP_LORE.md": 30,
     "world.json": 29,
     "research/embodied-scale/README.md": 29,
@@ -13967,12 +13998,12 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 1,
+  "phase": 2,
   "active_region": "luke-bwomph",
-  "current_phase": "ATMOSPHERE",
-  "current_desire_state": "attention",
-  "current_question": "What does this place do while nobody intervenes?",
-  "current_narrative_rule": "approach extends geography",
+  "current_phase": "MEMORY",
+  "current_desire_state": "recognition",
+  "current_question": "Which detail remains from the prior state?",
+  "current_narrative_rule": "comparison can become differentiation",
   "next_relation": null,
   "long_play": {
     "cycle": 358,
@@ -15294,11 +15325,11 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 153,
-    "pulse": 609,
-    "phase": "INHALE",
-    "world_phase": "ATMOSPHERE",
+    "pulse": 610,
+    "phase": "HOLD",
+    "world_phase": "MEMORY",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "take in the current place and its conditions"
+    "meaning": "retain a detail without forcing change"
   }
 }

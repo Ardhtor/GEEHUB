@@ -8,7 +8,7 @@ import http from "node:http";
 import { spawn } from "node:child_process";
 import { readFile, stat, mkdir, writeFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
-import { readJsonlTail, readJsonCached, sendJson, cacheControlFor } from "./geehub-expedite.mjs";
+import { readJsonlTailWhere, readJsonCached, sendJson, cacheControlFor } from "./geehub-expedite.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -61,7 +61,7 @@ async function generateTurn(input) {
     readJsonOptionalCached("hub/world-state.json"),
     readOptional("hub/agents.json"),
     readOptional("hub/agent-reaction-history.json"),
-    readJsonlTail(path.join(ROOT,"engine/activity.jsonl"),40),
+    readJsonlTailWhere(path.join(ROOT,"engine/activity.jsonl"),40,event=>!event.type?.startsWith("legacy.")),
     readOptional("hub/social-cyberspace.json"),
     readOptional("research/relationships/TEAL_TITAN_LINEAGE.json"),
     readJsonOptionalCached("hub/exchange.json"),
@@ -129,7 +129,7 @@ const server=http.createServer(async(req,res)=>{
   if(req.method==="GET" && url.pathname==="/api/geehub/activity"){
     try{
       const limit=Math.min(100,Math.max(1,Number(url.searchParams.get("limit")||40)));
-      const events=(await readJsonlTail(path.join(ROOT,"engine/activity.jsonl"),limit)).reverse();
+      const events=(await readJsonlTailWhere(path.join(ROOT,"engine/activity.jsonl"),limit,event=>!event.type?.startsWith("legacy."))).reverse();
       return sendJson(req,res,200,{events},{cacheControl:"no-cache"});
     }catch(error){return send(res,500,{error:error.message||"Activity log unavailable"});}
   }

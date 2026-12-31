@@ -14,7 +14,7 @@ These are the latest source endpoints verified on 30 December 2026. They are not
 | II — *The Golden Lion and the Seven Great Houses* | [Golden Lion manuscript](../lore/MUSCLE_MYTH_GENTLE_KING_LION.md) | Chapter LI — “The Water That Took Its Time” |
 | III — *The Many Open Ends* | [Manuscript](./EXPANSION_VOLUME_THE_MANY_OPEN_ENDS.md) | Section LXXVI — “The Session Without a Verdict” |
 | IV — *Knowing What to Do in the Situation* | [Manuscript](./BOOK_IV_THE_ART_OF_BEING_UNFORGIVABLE.md) | Chapter LV — “The Second Copy” |
-| V — *The Things We Make of It* | [Manuscript](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) | Chapter LXXXIII — “Terms of Departure” |
+| V — *The Things We Make of It* | [Manuscript](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) | Chapter LXXXV — “A Place in the Picture” |
 
 ## Novel manifest
 
@@ -203,4 +203,4 @@ The Kirk Expedition is an independent, unnumbered narrative. It follows the chan
 
 ## Book V — The Things We Make of It
 
-- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter LXXXIII, “Terms of Departure.” Robert’s supervised archive access and the separate station-observation request remain pending. At the inn, Gilford and the men resolve a recurring squirrel intrusion with a simple window repair; the animal remains wild, and Gilford’s dry, self-possessed humour becomes more distinctly established.
+- [Book V — The Things We Make of It](./BOOK_V_THE_THINGS_WE_MAKE_OF_IT.md) — now through Chapter LXXXV, “A Place in the Picture.” Robert’s supervised archive access and the separate station-observation request remain pending. At the inn, the garden wall is repaired, the recurring squirrel remains wild, and Mrs. Vale’s photograph captures Gilford among the men in an unguarded moment of belonging.

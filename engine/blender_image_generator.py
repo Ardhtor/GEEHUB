@@ -60,18 +60,54 @@ def ellipsoid(name, loc, scale, mat, segments=32, rings=24):
     return obj
 
 def limb(name, a, b, radius_a, radius_b, mat):
+    """Create a tapered anatomical tube with a continuous quad surface.
+
+    Unlike a beveled cone, the profile has rounded ends, a broad muscle belly,
+    and controlled joint transitions. Local rings follow the limb axis.
+    """
     va, vb = Vector(a), Vector(b)
-    delta = vb - va
-    bpy.ops.mesh.primitive_cone_add(vertices=32, radius1=radius_a, radius2=radius_b,
-                                    depth=delta.length, location=(va + vb) / 2)
-    obj = bpy.context.object
-    obj.name = name
-    obj.rotation_euler = delta.to_track_quat("Z", "Y").to_euler()
-    obj.data.materials.append(mat)
-    bevel = obj.modifiers.new("Soft anatomical transitions", "BEVEL")
-    bevel.width = .055
-    bevel.segments = 3
-    obj.modifiers.new("Weighted corner normals", "WEIGHTED_NORMAL")
+    axis = (vb - va).normalized()
+    ref = Vector((0, 1, 0))
+    if abs(axis.dot(ref)) > .92:
+        ref = Vector((1, 0, 0))
+    u = axis.cross(ref).normalized()
+    v = axis.cross(u).normalized()
+    length = (vb - va).length
+    # Rounded caps + proximal/distal transitions + natural mid-belly.
+    profile = [
+        (.015, .58), (.055, .82), (.14, .96), (.28, 1.02),
+        (.50, 1.08), (.70, 1.02), (.86, .94), (.95, .78), (.99, .50)
+    ]
+    sides = 32
+    verts = []
+    faces = []
+    for t, fullness in profile:
+        center = va.lerp(vb, t)
+        radius = (radius_a * (1-t) + radius_b * t) * fullness
+        depth_radius = radius * .82
+        for i in range(sides):
+            angle = 2 * math.pi * i / sides
+            p = center + u * (math.cos(angle) * radius) + v * (math.sin(angle) * depth_radius)
+            verts.append(tuple(p))
+    for ring in range(len(profile)-1):
+        for i in range(sides):
+            a0 = ring*sides+i
+            a1 = ring*sides+(i+1)%sides
+            b1 = (ring+1)*sides+(i+1)%sides
+            b0 = (ring+1)*sides+i
+            faces.append((a0,a1,b1,b0))
+    faces.append(tuple(range(sides-1,-1,-1)))
+    faces.append(tuple((len(profile)-1)*sides+i for i in range(sides)))
+    mesh=bpy.data.meshes.new(name+" / quad profile")
+    mesh.from_pydata(verts, [], faces)
+    mesh.materials.append(mat)
+    mesh.update()
+    obj=bpy.data.objects.new(name,mesh)
+    bpy.context.collection.objects.link(obj)
+    for poly in mesh.polygons: poly.use_smooth=True
+    bevel=obj.modifiers.new("Soft end transitions","SUBSURF")
+    bevel.levels=1
+    bevel.render_levels=1
     return obj
 
 def build_subject(cfg):

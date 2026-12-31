@@ -9,6 +9,11 @@ This is a real Blender scene generator, not a diffusion-model wrapper.
 from __future__ import annotations
 import argparse, json, math, os, sys
 from pathlib import Path
+# Blender launches scripts with the script directory inconsistently represented
+# in sys.path across packaged builds. Resolve sibling engine modules explicitly.
+ENGINE_DIR = str(Path(__file__).resolve().parent)
+if ENGINE_DIR not in sys.path:
+    sys.path.insert(0, ENGINE_DIR)
 import bpy
 from mathutils import Vector
 from hyperphysique_stage import validate_development_stage

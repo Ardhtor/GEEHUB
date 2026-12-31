@@ -109,6 +109,9 @@ def build_subject(cfg):
     torso_w = .31 * scale
     ellipsoid("Torso / continuous base", (0, 0, 1.12), (torso_w, .18*chest, .48*scale), skin)
     ellipsoid("Upper chest", (0, -.012, 1.49), (.37*shoulder*scale, .205*chest*scale, .235*scale), skin)
+    # Integrated trapezius and sternal transition masses.
+    ellipsoid("Trapezius", (0, .055, 1.70), (.255*shoulder*scale, .135*scale, .205*scale), skin)
+    ellipsoid("Sternal bridge", (0, -.185*chest*scale, 1.52), (.055*scale, .035*chest*scale, .145*scale), skin)
     pose = cfg.get("pose", "relaxed")
     for side in (-1, 1):
         x = side * .205 * shoulder * scale
@@ -116,6 +119,13 @@ def build_subject(cfg):
                   (.225*shoulder*scale, .125*chest*scale, .175*scale), skin)
         ellipsoid("Deltoid " + str(side), (side*.43*shoulder*scale, 0, 1.47),
                   (.19*shoulder*scale, .19*scale, .205*scale), skin)
+        # Three deltoid heads establish a fuller, anatomically layered shoulder.
+        ellipsoid("Anterior deltoid " + str(side), (side*.405*shoulder*scale, -.115, 1.50),
+                  (.125*shoulder*scale, .105*scale, .155*scale), skin)
+        ellipsoid("Lateral deltoid " + str(side), (side*.49*shoulder*scale, -.005, 1.49),
+                  (.115*shoulder*scale, .13*scale, .16*scale), skin)
+        ellipsoid("Posterior deltoid " + str(side), (side*.425*shoulder*scale, .105, 1.48),
+                  (.12*shoulder*scale, .10*scale, .15*scale), skin)
         shoulder_pt = (side*.43*shoulder*scale, 0, 1.43)
         suffix = "L" if side < 0 else "R"
         anchor("shoulder " + suffix, shoulder_pt)
@@ -132,12 +142,20 @@ def build_subject(cfg):
         ellipsoid("Biceps " + str(side), (side*.62*shoulder*scale, -.095, muscle_z),
                   (.105*arms*scale, .105*arms*scale, .19*arms*scale), skin)
         ellipsoid("Triceps " + str(side), (side*.64*shoulder*scale, .085, muscle_z),
-                  (.095*arms*scale, .095*arms*scale, .18*arms*scale), shade)
+                  (.095*arms*scale, .095*arms*scale, .18*arms*scale), skin)
+        ellipsoid("Brachialis " + str(side), (side*.68*shoulder*scale, -.055, muscle_z-.035),
+                  (.075*arms*scale, .082*arms*scale, .105*arms*scale), skin)
+        ellipsoid("Forearm flexor mass " + str(side), (side*.56*shoulder*scale, -.045, (elbow[2]+wrist[2])*.5),
+                  (.078*arms*scale, .075*arms*scale, abs(elbow[2]-wrist[2])*.31), skin)
         limb("Forearm " + str(side), elbow, wrist, .085*arms*scale, .06*arms*scale, skin)
         hand_loc = (side*.46*shoulder*scale, -.04, 2.06) if pose == "front_double_biceps" else (side*.55*shoulder*scale, -.04, .34)
         anchor("hand " + suffix, hand_loc)
         ellipsoid("Hand " + str(side), hand_loc, (.075, .055, .12), skin)
-        ellipsoid("Lat " + str(side), (side*.23*scale, .105, 1.12), (.16*scale, .10, .42*scale), shade)
+        ellipsoid("Lat " + str(side), (side*.23*scale, .105, 1.12), (.16*scale, .10, .42*scale), skin)
+        ellipsoid("Serratus " + str(side), (side*.205*scale, -.145, 1.20),
+                  (.075*scale, .045, .19*scale), skin)
+        ellipsoid("External oblique " + str(side), (side*.225*scale, -.125, .91),
+                  (.095*scale, .065, .245*scale), skin)
         ellipsoid("Glute " + str(side), (side*.15*scale, .025, .53), (.17*scale, .17, .22*scale), skin)
         hip = (side*.16*scale, 0, .66)
         knee = (side*.18*scale, 0, .34)
@@ -148,6 +166,12 @@ def build_subject(cfg):
         limb("Thigh " + str(side), hip, knee, .18*legs*scale, .125*legs*scale, skin)
         ellipsoid("Quadriceps " + str(side), (side*.18*scale, -.115, .37),
                   (.13*legs*scale, .105, .19*legs*scale), skin)
+        ellipsoid("Vastus lateralis " + str(side), (side*.255*scale, -.075, .39),
+                  (.075*legs*scale, .075, .17*legs*scale), skin)
+        ellipsoid("Hamstring " + str(side), (side*.18*scale, .105, .39),
+                  (.105*legs*scale, .085, .18*legs*scale), skin)
+        ellipsoid("Gastrocnemius " + str(side), (side*.18*scale, -.045, .19),
+                  (.095*legs*scale, .09, .115*legs*scale), skin)
         limb("Calf " + str(side), knee, ankle, .12*legs*scale, .075*legs*scale, skin)
         foot_loc = (side*.18*scale, -.10, .035)
         anchor("foot " + suffix, foot_loc)
@@ -178,8 +202,8 @@ def build_subject(cfg):
     remesh.use_smooth_shade = True
     bpy.ops.object.modifier_apply(modifier=remesh.name)
     smooth = body.modifiers.new("Anatomical transitions / relax", "SMOOTH")
-    smooth.factor = 1.15
-    smooth.iterations = 5
+    smooth.factor = 0.72
+    smooth.iterations = 3
     bpy.ops.object.modifier_apply(modifier=smooth.name)
     subdiv = body.modifiers.new("Surface refinement", "SUBSURF")
     subdiv.levels = 1
@@ -247,10 +271,8 @@ def setup_scene(cfg, out):
     scene.render.image_settings.file_format="PNG";scene.render.film_transparent=False
     scene.view_settings.view_transform="AgX"
     scene.render.filepath=str(out/"render.png")
-    scene.camera.data.dof.use_dof=True
-    scene.camera.data.dof.focus_object=None
-    scene.camera.data.dof.focus_distance=7.2
-    scene.camera.data.dof.aperture_fstop=8.0
+    # Anatomical reference renders must remain sharp from face to feet.
+    scene.camera.data.dof.use_dof=False
     bpy.ops.wm.save_as_mainfile(filepath=str(out/"scene.blend"))
     bpy.ops.render.render(write_still=True)
     return subject, width, height

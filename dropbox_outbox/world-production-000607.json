@@ -1,0 +1,30 @@
+{
+  "id": "world-production-000607",
+  "created_at": "2026-12-31T17:30:52.800875+00:00",
+  "source": "GEEHUB autonomous world engine",
+  "kind": "world-production",
+  "title": "ROUTE_OPEN / GROWTH CANVAS / world.json",
+  "content": "SETH: A line becomes visible between GROWTH CANVAS and LUKE // BWOMPH. The archive names the relation \"HYPEER BASELINE\".\n\nNICK: A completed Bwomph is not a reset. The newly stabilized Luke becomes the starting point for the next cycle. The current place remains visible; the route is open, but nobody has crossed it yet.",
+  "production_note": "The world resolved its route_open rule and retained the earlier state. Breath exhale / cycle 152.",
+  "lineage": {
+    "pulse": 607,
+    "actor": "KIRK",
+    "world": "GROWTH CANVAS",
+    "region_id": "growth",
+    "source": "world.json",
+    "phase": "ROUTE_OPEN",
+    "breath": {
+      "cycle": 152,
+      "pulse": 607,
+      "phase": "EXHALE",
+      "world_phase": "ROUTE_OPEN",
+      "target_interval_minutes": 15,
+      "cycle_minutes": 60,
+      "meaning": "open a route supported by an existing relation"
+    },
+    "relation": "HYPEER BASELINE"
+  },
+  "canon": "unclassified",
+  "dreamable": true,
+  "next_action": "continue the retained world state"
+}

@@ -1,6 +1,25 @@
 {
-  "cycle": 437,
+  "cycle": 438,
   "events": [
+    {
+      "id": "northgate-campus-00438",
+      "cycle": 438,
+      "world_pulse": 607,
+      "at": "2026-12-31T17:30:52.978236+00:00",
+      "region": "northgate-library",
+      "title": "THE FILM ARCHIVE CLUB",
+      "kind": "film",
+      "participants": [
+        "Elliot Ward",
+        "Marek Ionescu",
+        "Adrian Varga"
+      ],
+      "description": "The media room screens a short sequence from the university archive. The group pauses on a camera move, rewinds it, and talks about light, scale and continuity. One student makes a note to try the same movement in the campus workshop.",
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-31T17:30:52.978236+00:00",
+      "inscription": "same-event",
+      "inscription_source": "northgate-campus-engine"
+    },
     {
       "id": "northgate-campus-00437",
       "cycle": 437,
@@ -4577,50 +4596,31 @@
       "occurred_at": "2026-11-24T18:04:49.241012+00:00",
       "inscription": "same-event",
       "inscription_source": "northgate-campus-engine"
-    },
-    {
-      "id": "northgate-campus-00198",
-      "cycle": 198,
-      "world_pulse": 367,
-      "at": "2026-11-24T17:52:40.058649+00:00",
-      "region": "athletic-commons",
-      "title": "THE EVENING TRAINING GROUP",
-      "kind": "training",
-      "participants": [
-        "Dan Roman",
-        "Noah Bell",
-        "Adrian Varga"
-      ],
-      "description": "The training group gathers beneath the high timber roof. They move through warm-ups, careful sets and recovery work, trading observations about technique. Afterward they linger by the pool windows, making plans to walk back to the dormitory together.",
-      "status": "OCCURRED_AND_INSCRIBED",
-      "occurred_at": "2026-11-24T17:52:40.058649+00:00",
-      "inscription": "same-event",
-      "inscription_source": "northgate-campus-engine"
     }
   ],
   "attendance": {
     "Dan Roman": 336,
-    "Marek Ionescu": 235,
-    "Elliot Ward": 268,
+    "Marek Ionescu": 236,
+    "Elliot Ward": 269,
     "Noah Bell": 270,
-    "Adrian Varga": 269
+    "Adrian Varga": 270
   },
   "last_event": {
-    "id": "northgate-campus-00437",
-    "cycle": 437,
-    "world_pulse": 606,
-    "at": "2026-12-31T17:30:34.338201+00:00",
-    "region": "athletic-commons",
-    "title": "OPEN GYM AND RECOVERY",
-    "kind": "training",
+    "id": "northgate-campus-00438",
+    "cycle": 438,
+    "world_pulse": 607,
+    "at": "2026-12-31T17:30:52.978236+00:00",
+    "region": "northgate-library",
+    "title": "THE FILM ARCHIVE CLUB",
+    "kind": "film",
     "participants": [
-      "Dan Roman",
-      "Adrian Varga",
-      "Noah Bell"
+      "Elliot Ward",
+      "Marek Ionescu",
+      "Adrian Varga"
     ],
-    "description": "The Commons holds an open session for anyone who wants to train. Experienced students help newcomers set up safely, and the recovery wing stays busy with stretching and quiet conversation. The strongest presence in the room is not a contest; it is the ease of people who know one another.",
+    "description": "The media room screens a short sequence from the university archive. The group pauses on a camera move, rewinds it, and talks about light, scale and continuity. One student makes a note to try the same movement in the campus workshop.",
     "status": "OCCURRED_AND_INSCRIBED",
-    "occurred_at": "2026-12-31T17:30:34.338201+00:00",
+    "occurred_at": "2026-12-31T17:30:52.978236+00:00",
     "inscription": "same-event",
     "inscription_source": "northgate-campus-engine"
   },

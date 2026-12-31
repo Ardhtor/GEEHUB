@@ -114,6 +114,13 @@ def build_sculpt_strategy(appeal_model: Mapping[str,Any], registry: Mapping[str,
                                  "integration":list(pec.get("integration",[])),
                                  "avoid":list(pec.get("avoid",[])),
                                  "review_views":list(pec.get("reviewViews",[]))},
+            "anatomical_basis":{
+                "pectoralis_major":"fan-shaped muscle with clavicular and sternocostal heads and a variable abdominal part; fibers converge laterally into a common humeral tendon",
+                "sculpt_interpretation":"regional brushes shape one fused surface; they do not represent separate muscle objects or simulate fiber/tendon mechanics",
+                "sources":[
+                    "https://www.ncbi.nlm.nih.gov/books/NBK525991/",
+                    "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-upper-limb/pectoralis-major-muscle/18194"
+                ]},
             "reference_lenses":lenses,"brushes":brushes,
             "calibration_order":["neutral silhouette and joint landmarks","rib cage and pelvis",
              "chest and shoulder transition","back depth and lat sweep",

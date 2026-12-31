@@ -14,10 +14,10 @@ ANATOMICAL_BRUSHES = {
     "pec_clavicular": {"region":"upper_chest","center":(.50,.20,.62),"radius":(.115,.105,.055),"direction":(0,-1,.10),"intent":"broad upper chest beneath clavicles","avoid":"detached shelf"},
     "pec_sternocostal": {"region":"mid_chest","center":(.50,.19,.57),"radius":(.145,.105,.075),"direction":(0,-1,0),"intent":"dominant integrated forward chest depth","avoid":"paired spherical balloons"},
     "pec_costal": {"region":"lower_chest","center":(.50,.20,.51),"radius":(.13,.09,.045),"direction":(0,-.8,-.12),"intent":"lower-pec fullness blending into rib cage","avoid":"detached lower lobes"},
-    "pec_lateral_insertion": {"region":"outer_chest","center":(.66,.22,.57),"radius":(.065,.09,.075),"direction":(.45,-.65,0),"intent":"lateral sweep into anterior deltoid","avoid":"floating outer pec"},
-    "lat_sweep": {"region":"upper_back","center":(.50,.78,.55),"radius":(.18,.11,.14),"direction":(0,.45,0),"intent":"three-dimensional back width and thickness","avoid":"uniform torso inflation"},
-    "deltoid_cap": {"region":"shoulder","center":(.70,.48,.59),"radius":(.075,.10,.085),"direction":(.5,0,.04),"intent":"shoulder contour continuous with chest and arm","avoid":"detached ball"},
-    "quadriceps_sweep": {"region":"front_thigh","center":(.57,.27,.18),"radius":(.07,.08,.10),"direction":(.12,-.25,0),"intent":"continuous thigh mass and lateral sweep","avoid":"isolated muscle lumps"},
+    "pec_lateral_insertion": {"region":"outer_chest","center":(.66,.22,.57),"radius":(.065,.09,.075),"direction":(.45,-.65,0),"bilateral":True,"intent":"paired lateral sweep into anterior deltoids","avoid":"floating outer pec"},
+    "lat_sweep": {"region":"upper_back","center":(.68,.78,.55),"radius":(.11,.11,.14),"direction":(.45,.45,0),"bilateral":True,"intent":"paired lateral and posterior lat sweep","avoid":"uniform torso inflation"},
+    "deltoid_cap": {"region":"shoulder","center":(.70,.48,.59),"radius":(.075,.10,.085),"direction":(.5,0,.04),"bilateral":True,"intent":"paired shoulder contours continuous with chest and arms","avoid":"detached ball"},
+    "quadriceps_sweep": {"region":"front_thigh","center":(.57,.27,.18),"radius":(.07,.08,.10),"direction":(.12,-.25,0),"bilateral":True,"intent":"paired continuous thigh mass and lateral sweep","avoid":"isolated muscle lumps"},
 }
 
 # Comparative emphasis is deliberately asymmetric: the selected chest direction
@@ -76,12 +76,26 @@ def build_sculpt_strategy(appeal_model: Mapping[str,Any], registry: Mapping[str,
              "geometry_weight":0.0} for r in selected]
     # These are user-authored comparative design weights, not measurements
     # extracted from unreviewed public-reference media.
-    brushes=[{"id":key,**spec,"strength":PREFERRED_SCULPT_STRENGTHS[key],
-              "status":"preference-calibrated-provisional",
-              "provenance":["characters/MASCULINE_APPEAL_MODEL.json",
-                            "docs/PREFERRED_FORM_REGISTRY.md",
-                            "docs/GROWTH.md"]}
-             for key,spec in ANATOMICAL_BRUSHES.items()]
+    brushes=[]
+    for key,spec in ANATOMICAL_BRUSHES.items():
+        strength=PREFERRED_SCULPT_STRENGTHS[key]
+        provenance=["characters/MASCULINE_APPEAL_MODEL.json",
+                    "docs/PREFERRED_FORM_REGISTRY.md","docs/GROWTH.md"]
+        if spec.get("bilateral"):
+            right={**spec,"id":key+"_R","center":spec["center"],
+                   "direction":spec["direction"]}
+            left={**spec,"id":key+"_L",
+                  "center":(1-spec["center"][0],*spec["center"][1:]),
+                  "direction":(-spec["direction"][0],*spec["direction"][1:])}
+            pair=[left,right]
+        else:
+            pair=[{**spec,"id":key}]
+        for brush in pair:
+            brush.update({"strength":strength,
+                          "status":"preference-calibrated-provisional",
+                          "provenance":provenance})
+            brush.pop("bilateral",None)
+            brushes.append(brush)
     physique=next((d for d in appeal_model["dimensions"] if d.get("id")=="physique"),{})
     pec=physique.get("pectorals",{})
     return {"schema":"geehub.hyperphysique-sculpt-strategy/1",

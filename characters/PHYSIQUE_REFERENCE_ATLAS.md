@@ -245,9 +245,11 @@ This is an anatomical blockout, not a visually validated final sculpt. Review it
 
 ## A Tale in My Life — 2026-12-31
 
-This photograph is part of the user's personal history. The user describes it as “a tale in my life” and asks that it be treated as more tale than fanaticism. Its first meaning in GEEHUB is therefore narrative: a remembered moment, situated in an ordinary domestic setting, with a human subject and a life beyond the image. Do not turn it into an idol, a bodybuilding manifesto, a spectacle, or a claim about the user's identity or circumstances. The specific story behind it has not yet been supplied; preserve that open space rather than inventing a backstory.
+The photograph belongs to a story in the user's life. It catches an ordinary moment at home: a drink in hand, a pause at the counter, the room quietly carrying on around him. His build is striking, but it is not the whole subject. The small details give the image its sense of place; the gesture and setting make it feel remembered rather than staged.
 
-The photograph may also serve as a secondary visual reference for broad pectorals, rounded shoulders, thick arms and a long abdominal wall. Those observations should remain subordinate to the image's place in the life archive. No measurements, identity, or unseen views are inferred from this single photograph.
+In the archive, keep those details together. Let the photograph remain a personal keepsake before it becomes a source for any design work. Its physical form can be noted gently when useful, but the story should never be crowded out by technical analysis or idealization. The circumstances and meaning are the user's to tell, so leave them open until he chooses to add them.
+
+For occasional visual reference, the image shows a broad, rounded chest, full shoulders, substantial arms and a clearly defined abdomen. These are observations from one view, not measurements or rules for how a body ought to look.
 
 Repository asset: `characters/records/assets/user-uploaded-heavyweight-physique-2026-12-31.jpg`.
 Reference ID: `user-uploaded-heavyweight-physique-2026-12-31`.

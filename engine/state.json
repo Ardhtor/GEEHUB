@@ -1,5 +1,5 @@
 {
-  "pulse": 599,
+  "pulse": 600,
   "events": [
     {
       "pulse": 1,
@@ -13581,6 +13581,37 @@
       "occurred_at": "2026-12-30T18:44:53.737471+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000600",
+      "pulse": 600,
+      "time": "2026-12-31T00:11:11.778954+00:00",
+      "actor": "LUKE",
+      "world": "THE COMMON TABLE",
+      "region_id": "common-table",
+      "previous_region_id": "common-table",
+      "phase": "ATMOSPHERE",
+      "breath": {
+        "cycle": 150,
+        "pulse": 600,
+        "phase": "INHALE",
+        "world_phase": "ATMOSPHERE",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "take in the current place and its conditions"
+      },
+      "source": "worlds/common-table/README.md",
+      "desire_state": "attention",
+      "action": "SETH: Fresh bread is cooling at the end of the oak table. Soup, roasted vegetables, fruit, and water are set out beneath the high windows, with the courtyard doors open to the evening air.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "narrative_rule": "approach extends geography",
+      "relation": null,
+      "next_region": null,
+      "pressure": 0.98,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-31T00:11:11.778954+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -13631,7 +13662,7 @@
     "northgate-library": 598.5,
     "athletic-commons": 585.5
   },
-  "pressure": 0.9600000000000001,
+  "pressure": 0.9800000000000001,
   "memory": 1,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 17,
@@ -13645,7 +13676,7 @@
     "README.md": 17,
     "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md": 19,
     "index.html": 19,
-    "worlds/common-table/README.md": 53,
+    "worlds/common-table/README.md": 54,
     "worlds/cedar-house/README.md": 35,
     "worlds/cat-gardens/README.md": 36,
     "worlds/founders-dormitory/README.md": 30,
@@ -13657,9 +13688,9 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 0,
+  "phase": 1,
   "active_region": "common-table",
-  "current_phase": "LONG_PLAY_CROSSING",
+  "current_phase": "ATMOSPHERE",
   "current_desire_state": "attention",
   "current_question": "What does this place do while nobody intervenes?",
   "current_narrative_rule": "approach extends geography",
@@ -14984,7 +15015,7 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 150,
-    "pulse": 599,
+    "pulse": 600,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

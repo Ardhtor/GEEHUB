@@ -24,8 +24,8 @@ class SculptStrategyTests(unittest.TestCase):
         self.assertTrue(all(b["strength"] > 0 for b in p["brushes"]))
         self.assertEqual(p["sculpt_basis"],"existing comparative preference data; unreviewed reference assets have zero geometry influence")
         strengths={b["id"]:b["strength"] for b in p["brushes"]}
-        self.assertGreater(strengths["pec_sternocostal"],strengths["lat_sweep"])
-        self.assertGreater(strengths["pec_costal"],strengths["deltoid_cap"])
+        self.assertGreater(strengths["pec_sternocostal"],strengths["lat_sweep_R"])
+        self.assertGreater(strengths["pec_costal"],strengths["deltoid_cap_R"])
         self.assertTrue(all(0 <= v <= 1 for b in p["brushes"] for v in b["center"]))
         by_id={b["id"]:b for b in p["brushes"]}
         for region in ("pec_lateral_insertion","lat_sweep","deltoid_cap","quadriceps_sweep"):
@@ -41,6 +41,15 @@ class SculptStrategyTests(unittest.TestCase):
         self.assertTrue(all(a["url"] and a["review_status"]!="reviewed" for a in derek["assets"]))
         self.assertEqual(p["signature_anatomy"]["region"],"pectorals")
         self.assertIn("movement", {d["id"] for d in p["design_dimensions"]})
+
+    def test_chest_brushes_align_with_generator_anatomy(self):
+        # build_subject places the chest at z=1.49; the unified skin mesh
+        # spans approximately -0.02..2.02 after excluding the identity head.
+        chest_z=(1.49-(-.02))/(2.02-(-.02))
+        self.assertAlmostEqual(ANATOMICAL_BRUSHES["pec_sternocostal"]["center"][2],chest_z,places=2)
+        self.assertAlmostEqual(ANATOMICAL_BRUSHES["deltoid_cap"]["center"][2],chest_z,places=2)
+        abdomen_z=(1.12-(-.02))/(2.02-(-.02))
+        self.assertGreater(chest_z-abdomen_z,.15)
 
     def test_normalized_adapter_scales_with_mesh_bounds(self):
         brush = [{"center":(.5,.5,.5),"radius":(.5,.5,.5),

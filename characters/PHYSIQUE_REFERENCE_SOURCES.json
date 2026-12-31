@@ -1050,6 +1050,68 @@
         "classification": "curatorial-design-lens-not-verified-observation",
         "visualReviewRequired": true
       }
+    },
+    {
+      "id": "user-uploaded-heavyweight-physique-2026-12-31",
+      "name": "User-uploaded heavyweight physique reference",
+      "aliases": [],
+      "status": "user-supplied-visual-reference",
+      "publicIdentity": "Unidentified adult male shown in a user-supplied photograph; do not infer identity.",
+      "sourceLinks": [],
+      "modellingFocus": [
+        "very broad, full pectorals with pronounced forward projection",
+        "large rounded deltoids blending into exceptionally thick upper arms",
+        "substantial chest-to-arm transition and broad upper torso",
+        "long, clearly segmented abdominal wall with visible oblique transition",
+        "heavy but integrated upper-body mass and natural relaxed posture"
+      ],
+      "focusProvenance": "Directly supplied by the user as a GEEHUB physique reference on 2026-12-31. Descriptions are visual observations from the supplied single image, not measurements.",
+      "retrievalTargets": [
+        "front three-quarter torso",
+        "chest and shoulder transition",
+        "upper-arm mass",
+        "abdomen length and rib-to-waist transition"
+      ],
+      "unresolved": [
+        "side and rear views",
+        "neutral relaxed full-body view",
+        "source identity and original publication context",
+        "multi-view anatomical review"
+      ],
+      "assetRecords": [
+        {
+          "assetId": "user-uploaded-heavyweight-physique-2026-12-31-image",
+          "mediaType": "image",
+          "title": "User-uploaded heavyweight physique reference",
+          "url": "chatgpt-attachment:file_000000001a6091f58cfb4b9652b30e26",
+          "publisher": "User-supplied",
+          "publishedAt": null,
+          "access": "Conversation attachment supplied by the user",
+          "usefulViews": [
+            "front three-quarter upper body",
+            "pectoral volume and projection",
+            "deltoid-to-biceps transition",
+            "abdominal length and definition",
+            "relaxed arm and torso relationship"
+          ],
+          "frameAnnotations": [],
+          "rightsNote": "User-supplied reference. Original image bytes have not yet been copied into the repository; this attachment pointer is conversation-scoped.",
+          "reviewStatus": "visually-inspected-single-view",
+          "indexedAt": "2026-12-31",
+          "retrievedAt": "2026-12-31",
+          "visualReviewAt": "2026-12-31",
+          "rightsStatus": "user-supplied; repository media copy pending"
+        }
+      ],
+      "reviewStatus": "visually-inspected-single-view",
+      "discoveryCheckedAt": "2026-12-31",
+      "appealProfile": {
+        "visualSignature": "extreme upper-body mass, broad projecting chest, rounded shoulders and thick arms balanced by a long defined abdomen",
+        "presenceLens": "casual, grounded physical scale in an ordinary domestic setting",
+        "sourceUse": "Use as a proportional and surface-form reference for chest, shoulder, arm and abdominal relationships; do not copy identity, pose, wardrobe or product branding.",
+        "classification": "user-supplied-single-image-observation",
+        "visualReviewRequired": true
+      }
     }
   ],
   "futureReferenceQueue": [

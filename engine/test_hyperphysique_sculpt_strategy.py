@@ -39,7 +39,8 @@ class SculptStrategyTests(unittest.TestCase):
         self.assertAlmostEqual(by_id["shoulder_span_R"]["strength"],.035)
         self.assertGreater(by_id["shoulder_span_R"]["direction"][0],0)
         self.assertAlmostEqual(by_id["abdomen_length"]["strength"],.028)
-        self.assertLess(by_id["abdomen_length"]["direction"][2],0)
+        self.assertEqual(by_id["abdomen_length"]["deformation"],"axial_stretch_z")
+        self.assertGreater(by_id["abdomen_length"]["direction"][2],0)
         self.assertAlmostEqual(by_id["pec_width_R"]["strength"],.042)
         self.assertGreater(by_id["pec_width_R"]["direction"][0],0)
         self.assertAlmostEqual(by_id["shoulder_span_R"]["strength"],.035)
@@ -102,6 +103,17 @@ class SculptStrategyTests(unittest.TestCase):
         self.assertAlmostEqual(left_delta[1],right_delta[1],places=10)
         self.assertAlmostEqual(left_delta[2],right_delta[2],places=10)
         self.assertLess(left_delta[1],0)
+
+    def test_abdomen_length_brush_stretches_both_sides_of_midline(self):
+        brush = {"center":(.5,.5,.5),"radius":(.5,.5,.5),
+                 "direction":(0,0,1),"strength":.1,
+                 "deformation":"axial_stretch_z"}
+        lower = apply_normalized_brush_stack(
+            [(.5,.5,.4)], [brush], (0,0,0), (1,1,1))[0]
+        upper = apply_normalized_brush_stack(
+            [(.5,.5,.6)], [brush], (0,0,0), (1,1,1))[0]
+        self.assertLess(lower[2],.4)
+        self.assertGreater(upper[2],.6)
 
     def test_normalized_adapter_rejects_flat_bounds(self):
         with self.assertRaises(ValueError):

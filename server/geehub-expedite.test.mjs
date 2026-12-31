@@ -4,7 +4,7 @@ import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { gunzipSync } from 'node:zlib';
-import { readJsonlTail, readJsonCached, readJsonCachedClone, sendJson, cacheControlFor } from './geehub-expedite.mjs';
+import { readJsonlTail, readJsonlTailWhere, readJsonCached, readJsonCachedClone, sendJson, cacheControlFor } from './geehub-expedite.mjs';
 
 async function tempFile(t, name, content = '') {
   const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'geehub-expedite-'));
@@ -33,6 +33,16 @@ test('tail reader tolerates malformed trailing records, CRLF, and empty files', 
   assert.deepEqual(await readJsonlTail(file, 3, 1024), expected);
   await fs.writeFile(file, '');
   assert.deepEqual(await readJsonlTail(file, 40), []);
+});
+
+
+test('filtered tail preserves the latest visible events after legacy backfill appends', async (t) => {
+  const visible = Array.from({ length: 120 }, (_, n) => ({ id: `live-${n}`, type: 'WORLD_RESPONSE', n }));
+  const before = visible.slice(-40);
+  const legacy = Array.from({ length: 75 }, (_, n) => ({ id: `legacy-${n}`, type: 'legacy.record.agent_reaction', occurredAt: '2020-01-01T00:00:00Z' }));
+  const file = await tempFile(t, 'activity.jsonl', [...visible, ...legacy].map(JSON.stringify).join('\\n') + '\\n');
+  assert.deepEqual(await readJsonlTailWhere(file, 40, event => !event.type?.startsWith('legacy.'), 1024), before);
+  assert.deepEqual(await readJsonlTail(file, 40, 1024), legacy.slice(-40));
 });
 
 test('JSON cache invalidates on file changes and clone isolates mutations', async (t) => {

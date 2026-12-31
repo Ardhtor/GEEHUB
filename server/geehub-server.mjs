@@ -8,7 +8,7 @@ import http from "node:http";
 import { spawn } from "node:child_process";
 import { readFile, stat, mkdir, writeFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
-import { readJsonlTail, sendJson, cacheControlFor } from "./geehub-expedite.mjs";
+import { readJsonlTail, readJsonCached, sendJson, cacheControlFor } from "./geehub-expedite.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -32,6 +32,10 @@ const readFull = async relative => {
   try { return await readFile(path.join(ROOT, relative), "utf8"); }
   catch { return ""; }
 };
+const readJsonOptionalCached = async relative => {
+  try { return await readJsonCached(path.join(ROOT, relative)); }
+  catch { return {}; }
+};
 const parseJson = (value, fallback={}) => { try { return JSON.parse(value || ""); } catch { return fallback; } };
 const send = (res, status, data, type="application/json; charset=utf-8") => {
   res.writeHead(status, {"content-type":type,"cache-control":"no-store","x-content-type-options":"nosniff"});
@@ -54,24 +58,21 @@ const bodyOf = (req,maxBytes=MAX_BODY) => new Promise((resolve,reject)=>{
 });
 async function generateTurn(input) {
   if(!API_KEY || !MODEL) throw new Error("Configure OPENAI_API_KEY and GEEHUB_MODEL on the server.");
-  const [canon,fictionMemory,relationshipCanon,profiles,worldRaw,agents,reactionHistory,history,socialSpace,tealTitanLineage,exchangeRaw,mapRaw] = await Promise.all([
+  const [canon,fictionMemory,relationshipCanon,profiles,worldState,agents,reactionHistory,history,socialSpace,tealTitanLineage,exchangeData,map] = await Promise.all([
     readOptional("CANON.md"),
     readOptional("docs/FICTION_MEMORY.md"),
     readOptional("novel/RELATIONSHIP_CANON.md"),
     readOptional("engine/voices/voice-profiles.json"),
-    readFull("hub/world-state.json"),
+    readJsonOptionalCached("hub/world-state.json"),
     readOptional("hub/agents.json"),
     readOptional("hub/agent-reaction-history.json"),
     readOptional("engine/activity.jsonl"),
     readOptional("hub/social-cyberspace.json"),
     readOptional("research/relationships/TEAL_TITAN_LINEAGE.json"),
-    readFull("hub/exchange.json"),
-    readFull("hub/spatial-world.json")
+    readJsonOptionalCached("hub/exchange.json"),
+    readJsonOptionalCached("hub/spatial-world.json")
   ]);
-  const worldState=parseJson(worldRaw);
-  const exchangeData=parseJson(exchangeRaw);
   const recentExchange=JSON.stringify({events:(exchangeData.events||[]).slice(0,10)});
-  const map=parseJson(mapRaw);
   const recordingRef=String(worldState.activeRecording||"").replace(/^\.\/?/,"");
   const recording=recordingRef && !recordingRef.split("/").includes("..")
     ? await readOptional("hub/"+recordingRef) : "";

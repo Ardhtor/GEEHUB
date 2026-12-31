@@ -24,9 +24,9 @@ Where an existing scene contains pressure or hurt, do not erase its facts. Reduc
 
 ## Paragraphs and breaks
 
-Write the scene, not around it. Use direct sentences, active verbs, and concrete nouns. Keep the prose as short as the material allows. Cut repeated beats, duplicated explanations, filler transitions, decorative fragments, and adjectives that add no information.
+Write the scene, not around it. Use direct sentences, active verbs, and concrete nouns. Cut repeated beats, duplicated explanations, filler transitions, decorative fragments, and adjectives that add no information.
 
-Paragraph length follows the scene. Keep related action together; break when focus, speaker, place, or time changes. Environmental detail should establish something the reader needs to see or feel. Do not add scenery to justify a paragraph break.
+Use substantial, connected prose paragraphs throughout every manuscript. Every narrative prose paragraph must contain at least five complete sentences; do not use one-sentence paragraphs or isolate each dialogue turn on its own line. Combine related action, observation, thought, and dialogue into coherent paragraphs, keeping speaker attribution clear and preserving the natural rhythm of the exchange. Break paragraphs at genuine changes of scene, place, time, or narrative focus, not after each beat or sentence. This rule applies retrospectively to existing manuscripts and prospectively to all new writing; headings, lists, code, tables, and other non-prose structures remain structurally separate.
 
 ## Dialogue that unfolds
 

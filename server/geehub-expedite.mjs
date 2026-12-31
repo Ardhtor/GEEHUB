@@ -24,11 +24,11 @@ export async function readJsonlTail(filePath, limit = 40, chunkSize = 65536) {
         offset += bytesRead;
       }
       const actual = offset === length ? chunk : chunk.subarray(0, offset);
-      chunks.unshift(actual);
+      chunks.push(actual);
       for (const byte of actual) if (byte === 10) newlineCount++;
       if (offset !== length) break;
     }
-    let buffer = Buffer.concat(chunks);
+    let buffer = Buffer.concat(chunks.reverse());
     if (position > 0) {
       const boundary = Buffer.alloc(1);
       await handle.read(boundary, 0, 1, position - 1);

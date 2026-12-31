@@ -1,7 +1,8 @@
 # Chase — Character Record
 
 **Record ID:** `character-chase`  
-**Canon status:** active GEEHUB character; personality foundation established, external voice refinement provisional  
+**Canon status:** active GEEHUB character; age, personality foundation, and visual reference established; account-derived voice refinement provisional  
+**Age:** 28 (fictional character canon)  
 **Role:** observation, decision, narrative consequence, source discipline  
 **User-designated public voice reference:** [@c.w.sachs on Instagram](https://www.instagram.com/c.w.sachs/)
 
@@ -21,7 +22,9 @@ The established foundation is watchful, observant, decisive, dry, and attentive 
 
 ## User-designated reference
 
-The user assigns [@c.w.sachs](https://www.instagram.com/c.w.sachs/) as Chase's personality reference. The Instagram profile and recent posts could not be read in the current public web viewer. No account-specific personality, interests, beliefs, or private traits are claimed. The account is preserved as a high-priority voice reference for a later public-post review. Useful public evidence will include caption rhythm, humour, framing, conversational style, recurring subject matter, and how the account presents observations.
+The user identifies [@c.w.sachs](https://www.instagram.com/c.w.sachs/) as the real-world reference for Chase. Treat the account as the primary visual and presentation reference, alongside the user-supplied physique image. The physique direction is exceptionally massive and proportionate: very large quadriceps and hamstrings, thick glutes, and a heavily developed upper body, with coherent whole-body scale and density. Do not invent measurements from an image.
+
+The account is also the user's designated personality/voice reference, but account-specific mannerisms, interests, beliefs, and biography must not be invented or attributed to its real-world owner without reviewing public material. The fictional character's age and biography remain independent. The account holder is not asserted to be 28, to share Chase's fictional traits, or to endorse the character.
 
 ## Scene behaviour
 
@@ -29,8 +32,8 @@ Chase is suited to scenes in which an archive, social exchange, transformation, 
 
 ## Canon and boundaries
 
-**Established:** observant, decisive, dry, narrative-minded; role in observation and consequence.  
-**Provisional:** account-derived voice traits from @c.w.sachs; exact cadence, humour, topics, and expression.  
+**Established:** fictional age 28; observant, decisive, socially perceptive, grounded, confident, dryly funny, competitive without cruelty, and affectionate through practical attention; role in observation and consequence; visual reference @c.w.sachs plus user-supplied physique image.  
+**Provisional:** exact account-derived cadence, humour, topics, and expression pending review of public posts.  
 **Unresolved:** specific biography, accent, habits, and personal history not yet supplied by canon.
 
 The public account is a creative reference for the fictional Chase, not evidence that the real account holder has Chase's fictional biography or endorses the character.
@@ -70,3 +73,10 @@ Chase takes up permanent residence in the Record House, a substantial mansion in
 ## Chapter VI — the Long Return
 
 Chase helps establish the Long Return across the Twin Grounds. He records direct measurements, Kirk's reported sensations, and Andrew's hypotheses as separate layers, and refuses to draw the unmeasured parts as though they were settled. The Record House becomes the working archive for the course's successive versions. Chase participates in the game as a resident, not merely as its recorder.
+
+
+## Age and everyday personality — canon clarification
+
+Chase is 28. He is a grounded, confident adult with an easy social presence and a sharp sense of timing. He is socially perceptive and notices the emotional temperature of a room as readily as he notices the sequence of events. He enjoys banter, teasing, friendly competition, and physical challenges, but he is not a nonstop loud showoff. His humour is dry and spontaneous; he can be cocky when competing and is still able to laugh at himself. He is affectionate through practical attention: remembering details, making room for someone, helping without turning the gesture into a performance, and staying present after the exciting part is over. He dislikes being patronised or reduced to his appearance. His extraordinary physique is part of his presence, never a replacement for his judgement, interests, friendships, or interior life.
+
+His existing witness-and-recording role remains intact, but it must not flatten him into a detached observer. He participates, makes mistakes, changes his mind, initiates plans, and allows other people to affect him. Preserve the tension between his observational discipline and his more outgoing, playful side. His voice should feel like a real 28-year-old American man in conversation: concise, relaxed, direct, and capable of warmth without announcing it. Do not turn every line into an archival aphorism.

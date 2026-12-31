@@ -198,17 +198,17 @@ def build_subject(cfg):
     body.name = "BODY / unified anatomical surface"
     remesh = body.modifiers.new("Anatomical union / voxel surface", "REMESH")
     remesh.mode = "VOXEL"
-    remesh.voxel_size = 0.03
+    remesh.voxel_size = 0.024
     remesh.use_smooth_shade = True
     bpy.ops.object.modifier_apply(modifier=remesh.name)
     smooth = body.modifiers.new("Anatomical transitions / relax", "SMOOTH")
-    smooth.factor = 0.55
-    smooth.iterations = 2
+    smooth.factor = 0.82
+    smooth.iterations = 3
     bpy.ops.object.modifier_apply(modifier=smooth.name)
     for face in body.data.polygons: face.use_smooth = True
     return {"body_scale": scale, "shoulder_width": shoulder, "chest_depth": chest,
             "arm_size": arms, "leg_size": legs, "pose": pose,
-            "surface": "unified_voxel_remesh", "voxel_size": 0.03}
+            "surface": "unified_voxel_remesh", "voxel_size": 0.024}
 
 def setup_scene(cfg, out):
     bpy.ops.object.select_all(action="SELECT")
@@ -236,11 +236,13 @@ def setup_scene(cfg, out):
     target=Vector((0,0,1.12))
     camera.rotation_euler=(target- camera.location).to_track_quat("-Z","Y").to_euler()
     camera.data.lens=70
+    camera.data.type="ORTHO"
+    camera.data.ortho_scale=8.2
     angle=cfg.get("camera", "three_quarter")
     if angle == "front":
-        camera.location=(0,-8.4,1.55)
+        camera.location=(0,-10.0,1.18)
     elif angle == "side":
-        camera.location=(8.4,-.2,1.55)
+        camera.location=(10.0,-.2,1.18)
     camera.rotation_euler=(target-camera.location).to_track_quat("-Z","Y").to_euler()
     bpy.context.scene.camera=camera
     def area(name, loc, power, size, color):

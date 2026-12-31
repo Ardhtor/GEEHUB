@@ -2215,3 +2215,11 @@ NICK: The world crosses the route from THE COMMON TABLE into CEDAR HOUSE. The ea
 SETH: A warm cedar home with a generous kitchen, deep sitting room, sheltered porch, reading alcove, and an open door for unhurried visits. Relation carried forward: A TABLE IS SET.
 
 Source retained: worlds/cedar-house/README.md. Pressure 0.88; memory 1.00.
+
+## THE COMPLEX / pulse 604 / ATMOSPHERE
+
+SETH: The corridor smells faintly of cedar and warm electronics. A mug has left a pale ring on the sill, and sunlight reaches the wall where a doorway used to cast a narrower shadow.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Source retained: projects.json. Pressure 0.96; memory 1.00.

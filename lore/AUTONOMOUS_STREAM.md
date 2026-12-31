@@ -4733,3 +4733,11 @@ NICK: The world crosses the route from THE COMMON TABLE into CEDAR HOUSE. The ea
 SETH: A warm cedar home with a generous kitchen, deep sitting room, sheltered porch, reading alcove, and an open door for unhurried visits. Relation carried forward: A TABLE IS SET.
 
 Rule: meaningful change becomes an outward-facing signal
+
+### Pulse 604 — ATMOSPHERE / THE COMPLEX / 2026-12-31T06:38:41.793480+00:00
+
+SETH: The corridor smells faintly of cedar and warm electronics. A mug has left a pale ring on the sill, and sunlight reaches the wall where a doorway used to cast a narrower shadow.
+
+NICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.
+
+Rule: approach extends geography

@@ -21,6 +21,11 @@ class SculptStrategyTests(unittest.TestCase):
         self.assertTrue(p["source_observations_are_not_measurements"])
         self.assertEqual(len(p["brushes"]),len(ANATOMICAL_BRUSHES))
         self.assertEqual({r["geometry_weight"] for r in p["reference_lenses"]},{0.0})
+        derek=next(r for r in p["reference_lenses"] if r["reference_id"]=="derek-lunsford")
+        self.assertTrue(derek["assets"])
+        self.assertTrue(all(a["url"] and a["review_status"]!="reviewed" for a in derek["assets"]))
+        self.assertEqual(p["signature_anatomy"]["region"],"pectorals")
+        self.assertIn("movement", {d["id"] for d in p["design_dimensions"]})
 
     def test_normalized_adapter_scales_with_mesh_bounds(self):
         brush = [{"center":(.5,.5,.5),"radius":(.5,.5,.5),

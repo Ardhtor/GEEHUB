@@ -4,6 +4,7 @@
 */
 (() => {
   const SCRIPT_URL = document.currentScript?.src || location.href;
+  let storybookMemory = null;
   const CONFIG = {
     version: 2,
     id: 'geehub-image-worker',
@@ -85,6 +86,7 @@
     state.referenceSources = state.referenceLibrary.references;
     state.buildPhysiquePrompt = adapter.buildPhysiquePrompt;
     state.buildMasculineAppealDirective = adapter.buildMasculineAppealDirective;
+    storybookMemory = await import(new URL('./storybook-visual-memory.mjs', SCRIPT_URL).href);
   }
 
   function readJobs() {
@@ -179,7 +181,7 @@
         '<label class="image-worker-wide">EDIT INSTRUCTION<textarea id="imagePrompt" rows="4">' + esc(state.prompt) + '</textarea></label>' +
         '<label class="image-worker-wide">SCENE LOCATIONS / ONE PER LINE<textarea id="imageSceneLocations" rows="4" placeholder="sunlit gym floor\nquiet lakeside path\nlarge stone courtyard">' + esc(state.sceneLocations) + '</textarea></label>' +
         '<label class="image-worker-strength">EDIT STRENGTH <span id="imageStrengthValue">0.62</span><input id="imageStrength" type="range" min="0.20" max="0.75" step="0.05" value="0.62"></label>' +
-        '<div class="image-worker-actions"><button id="buildImage" class="run-button" type="button" ' + (state.running ? 'disabled' : '') + '>' + (state.sourceDataUrl ? 'EDIT SOURCE IMAGE' : 'BUILD NEW IMAGE') + '</button><button id="buildGrowthSeries" class="run-button" type="button" ' + (state.running || state.continuousGrowth ? 'disabled' : '') + '>PROGRESSIVE GROWTH SERIES</button><button id="buildContinuousGrowth" class="run-button" type="button" ' + ((!state.sourceDataUrl || (state.running && !state.continuousGrowth)) ? 'disabled' : '') + '>' + (state.continuousGrowth ? 'STOP CONTINUOUS GROWTH' : 'START CONTINUOUS GROWTH') + '</button><button id="buildSceneSeries" class="run-button" type="button" ' + (state.running || state.continuousGrowth ? 'disabled' : '') + '>BUILD SCENE SERIES</button></div>' +
+        '<div class="image-worker-actions"><button id="buildImage" class="run-button" type="button" ' + (state.running ? 'disabled' : '') + '>' + (state.sourceDataUrl ? 'EDIT SOURCE IMAGE' : 'BUILD NEW IMAGE') + '</button><button id="buildGrowthSeries" class="run-button" type="button" ' + (state.running || state.continuousGrowth ? 'disabled' : '') + '>PROGRESSIVE GROWTH SERIES</button><button id="buildContinuousGrowth" class="run-button" type="button" ' + ((!state.sourceDataUrl || (state.running && !state.continuousGrowth)) ? 'disabled' : '') + '>' + (state.continuousGrowth ? 'STOP CONTINUOUS GROWTH' : 'START CONTINUOUS GROWTH') + '</button><button id="buildSceneSeries" class="run-button" type="button" ' + (state.running || state.continuousGrowth ? 'disabled' : '') + '>BUILD SCENE SERIES</button><button id="buildStorybookSeries" class="run-button" type="button" ' + (state.running || state.continuousGrowth ? 'disabled' : '') + '>TELL BOOK IV–V STORY</button></div>' +
       '</div>' +
       '<div class="image-worker-media-grid">' +
         '<div class="image-worker-source"><div class="image-worker-panel-label">SOURCE</div>' + sourcePanel + '</div>' +
@@ -238,6 +240,7 @@
     });
 
     host.querySelector('#buildSceneSeries').addEventListener('click', () => buildSceneSeries());
+    host.querySelector('#buildStorybookSeries').addEventListener('click', () => buildStorybookSeries());
     host.querySelector('#buildGrowthSeries').addEventListener('click', () => buildProgressiveGrowthSeries());
     host.querySelector('#buildContinuousGrowth').addEventListener('click', () => {
       if (state.continuousGrowth) {
@@ -368,6 +371,8 @@
     job.growthState = detail?.growthState || null;
     job.parentArtifactId = detail?.parentArtifactId || null;
     job.seriesMode = detail?.seriesMode || null;
+    job.storybookId = detail?.storybookId || null;
+    job.storyBeat = detail?.storyBeat || null;
     upsertJob(job);
     const result = host.querySelector('#imageResult');
     if (result) result.innerHTML = '<div class="image-worker-panel-label">RESULT</div><span>JOB CREATED / CONTACTING VISUAL ENGINE…</span>';
@@ -436,7 +441,9 @@
             seriesCount: detail?.seriesCount || null,
             growthState: detail?.growthState || null,
             parentArtifactId: detail?.parentArtifactId || null,
-            seriesMode: detail?.seriesMode || null
+            seriesMode: detail?.seriesMode || null,
+            storybookId: detail?.storybookId || null,
+            storyBeat: detail?.storyBeat || null
           }
         })
       });
@@ -485,6 +492,8 @@
           growthState: detail?.growthState || null,
           parentArtifactId: detail?.parentArtifactId || null,
           seriesMode: detail?.seriesMode || null,
+          storybookId: detail?.storybookId || null,
+          storyBeat: detail?.storyBeat || null,
           mediaPath: mediaReceipt.media_path,
           mediaSha256: mediaReceipt.sha256,
           sourceReference: mediaReceipt.source_reference || null
@@ -628,6 +637,59 @@
     }
     state.continuousGrowth = false;
     state.last = {title:'LIVING GROWTH / ' + stage + ' STAGES',html:'<div class="image-worker-return">' + lastStatus + ' / ' + stage + ' CUMULATIVE STAGES INSCRIBED. The master image remains unchanged.</div>'};
+    render();
+  }
+
+  async function buildStorybookSeries() {
+    if (state.running || state.continuousGrowth) return;
+    if (!state.sourceDataUrl) {
+      state.last = {title:'BOOK IV–V STORY',html:'<span>SELECT A CHARACTER OR SCENE MASTER IMAGE FIRST.</span>'};
+      render();
+      return;
+    }
+    await loadPhysiqueProfiles();
+    const memory = storybookMemory;
+    const beats = memory.storybookBeats;
+    const storybookId = 'book-v-pantry-story-' + Date.now();
+    const basePrompt = host.querySelector('#imagePrompt')?.value || state.prompt;
+    const strength = Number(host.querySelector('#imageStrength')?.value || 0.62);
+    let parentDataUrl = state.sourceDataUrl;
+    let parentArtifactId = null;
+    const completed = [];
+    for (let index = 0; index < beats.length; index += 1) {
+      const beat = beats[index];
+      const prompt = [
+        memory.storybookDirection(),
+        'BOOK V STORY SEQUENCE / ' + beat.title + '.',
+        beat.action,
+        'Visual staging: ' + beat.camera + '.',
+        'Maintain the same people, faces, physiques, clothing, props, inn geography and garden geography from the immediately preceding inscribed scene. This is the next beat in the same story, not a reset or a collection of unrelated illustrations.',
+        'Let the scene read clearly without written captions, labels or poster layout. Use natural human-height camera placement, believable perspective and enough environment to understand what is happening.',
+        'The squirrel remains a small, frightened wild animal, never a pet or comic prop. Its eventual death is outside this sequence and must not be shown or foreshadowed.',
+        basePrompt
+      ].filter(Boolean).join(' ');
+      const result = await build({
+        title:'BOOK V / ' + beat.title,
+        prompt,
+        sourceDataUrl:parentDataUrl,
+        seriesId:storybookId,
+        seriesMode:'BOOK_IV_V_STORYBOOK_CHAIN',
+        seriesIndex:index + 1,
+        seriesCount:beats.length,
+        parentArtifactId,
+        storybookId,
+        storyBeat:{index:index + 1,title:beat.title,action:beat.action,videoSources:memory.videoMemories.map(item=>item.id)},
+        denoisingStrength:strength
+      });
+      if (result?.status !== 'RETURNED_AND_INSCRIBED' || !state.lastDataUrl) break;
+      completed.push(beat.title);
+      parentDataUrl = state.lastDataUrl;
+      parentArtifactId = 'image-artifact-' + result.id;
+    }
+    state.last = {
+      title:'BOOK V STORY / ' + completed.length + ' OF ' + beats.length,
+      html:'<div class="image-worker-return">STORY SEQUENCE / ' + completed.length + ' OF ' + beats.length + ' SCENES INSCRIBED. Each scene continues from the preceding image; uploaded video memories and Books IV–V context are recorded in source lineage.</div>'
+    };
     render();
   }
 

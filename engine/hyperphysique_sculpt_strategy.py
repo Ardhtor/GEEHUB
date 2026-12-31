@@ -62,3 +62,37 @@ def build_sculpt_strategy(appeal_model: Mapping[str,Any], registry: Mapping[str,
             "calibration_order":["neutral silhouette and joint landmarks","rib cage and pelvis",
              "chest and shoulder transition","back depth and lat sweep",
              "arm continuity","thigh, knee and calf continuity","pose deformation and movement"]}
+
+
+def apply_normalized_brush_stack(
+    vertices: Iterable[V3],
+    brushes: Iterable[Mapping[str, Any]],
+    bounds_min: V3,
+    bounds_max: V3,
+) -> list[V3]:
+    """Deform world-space vertices using brushes authored in normalized body space.
+
+    Each axis is normalized independently from the supplied mesh bounds. Brush
+    displacement is converted back to world units per axis, so the operation
+    remains proportionate when a character is rescaled or has a different
+    aspect ratio. Zero-strength design brushes are intentionally inert.
+    """
+    lo, hi = _vec(bounds_min), _vec(bounds_max)
+    extent = tuple(hi[i] - lo[i] for i in range(3))
+    if any(size <= 0 for size in extent):
+        raise ValueError("mesh bounds must have positive extent on every axis")
+    stack = list(brushes)
+    result = []
+    for vertex in vertices:
+        world = _vec(vertex)
+        normalized = tuple((world[i] - lo[i]) / extent[i] for i in range(3))
+        delta = [0.0, 0.0, 0.0]
+        for brush in stack:
+            displacement = gaussian_brush(
+                normalized, brush["center"], brush["radius"],
+                brush["direction"], brush["strength"]
+            )
+            for axis in range(3):
+                delta[axis] += displacement[axis] * extent[axis]
+        result.append(tuple(world[i] + delta[i] for i in range(3)))
+    return result

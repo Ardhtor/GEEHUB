@@ -22,5 +22,6 @@
     "preserve_silhouette": true,
     "preserve_proportions": true,
     "refinement_only": true
-  }
+  },
+  "pectoral_projection": 1.65
 }

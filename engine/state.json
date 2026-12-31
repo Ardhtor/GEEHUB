@@ -1,5 +1,5 @@
 {
-  "pulse": 607,
+  "pulse": 608,
   "events": [
     {
       "pulse": 1,
@@ -13829,6 +13829,37 @@
       "occurred_at": "2026-12-31T17:30:52.800875+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000608",
+      "pulse": 608,
+      "time": "2026-12-31T17:32:34.126709+00:00",
+      "actor": "JOSEPH",
+      "world": "LUKE // BWOMPH",
+      "region_id": "luke-bwomph",
+      "previous_region_id": "growth",
+      "phase": "CROSSING",
+      "breath": {
+        "cycle": 152,
+        "pulse": 608,
+        "phase": "SETTLE",
+        "world_phase": "CROSSING",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "cross the route and carry the prior state forward"
+      },
+      "source": "creative/luke-bwomph.json",
+      "desire_state": "continuity",
+      "action": "NICK: The world crosses the route from GROWTH CANVAS into LUKE // BWOMPH. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: Luke's bar-gym growth cycle: baseline → pressure → Bwomph → Hypeer acceleration → stabilization → new baseline. Identity persists while scale changes. Relation carried forward: HYPEER BASELINE.",
+      "narrative_rule": "meaningful change becomes an outward-facing signal",
+      "relation": "HYPEER BASELINE",
+      "next_region": null,
+      "pressure": 0.88,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2026-12-31T17:32:34.126709+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -13836,7 +13867,7 @@
     "beefythiq": 18,
     "facility": 19,
     "embodied-scale": 19,
-    "luke-bwomph": 18,
+    "luke-bwomph": 19,
     "growth": 19,
     "deep-lore": 19,
     "male-harem": 23,
@@ -13860,7 +13891,7 @@
     "beefythiq": 550.5,
     "facility": 549.5,
     "embodied-scale": 547,
-    "luke-bwomph": 535.5,
+    "luke-bwomph": 608,
     "growth": 604.5,
     "deep-lore": 543.5,
     "male-harem": 530.5,
@@ -13879,11 +13910,11 @@
     "northgate-library": 598.5,
     "athletic-commons": 585.5
   },
-  "pressure": 1.0,
+  "pressure": 0.88,
   "memory": 1.0,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 17,
-    "creative/luke-bwomph.json": 31,
+    "creative/luke-bwomph.json": 32,
     "lore/DEEP_LORE.md": 30,
     "world.json": 29,
     "research/embodied-scale/README.md": 29,
@@ -13904,19 +13935,14 @@
     "worlds/athletic-commons/README.md": 26,
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
-  "next_region": "luke-bwomph",
-  "phase": 3,
-  "active_region": "growth",
-  "current_phase": "ROUTE_OPEN",
-  "current_desire_state": "tension",
-  "current_question": "Which existing relation now becomes traversable?",
-  "current_narrative_rule": "arrival activates aftermath",
-  "next_relation": {
-    "title": "HYPEER BASELINE",
-    "text": "A completed Bwomph is not a reset. The newly stabilized Luke becomes the starting point for the next cycle.",
-    "from": "luke-bwomph",
-    "to": "growth"
-  },
+  "next_region": null,
+  "phase": 0,
+  "active_region": "luke-bwomph",
+  "current_phase": "CROSSING",
+  "current_desire_state": "continuity",
+  "current_question": "What can change without erasing where it came from?",
+  "current_narrative_rule": "meaningful change becomes an outward-facing signal",
+  "next_relation": null,
   "long_play": {
     "cycle": 358,
     "agent": "andrew",
@@ -15237,11 +15263,11 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 152,
-    "pulse": 607,
-    "phase": "EXHALE",
-    "world_phase": "ROUTE_OPEN",
+    "pulse": 608,
+    "phase": "SETTLE",
+    "world_phase": "CROSSING",
     "target_interval_minutes": 15,
     "cycle_minutes": 60,
-    "meaning": "open a route supported by an existing relation"
+    "meaning": "cross the route and carry the prior state forward"
   }
 }

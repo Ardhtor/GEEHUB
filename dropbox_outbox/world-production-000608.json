@@ -1,0 +1,30 @@
+{
+  "id": "world-production-000608",
+  "created_at": "2026-12-31T17:32:34.126709+00:00",
+  "source": "GEEHUB autonomous world engine",
+  "kind": "world-production",
+  "title": "CROSSING / LUKE // BWOMPH / creative/luke-bwomph.json",
+  "content": "NICK: The world crosses the route from GROWTH CANVAS into LUKE // BWOMPH. The earlier place remains in the history; this is a crossing, not a replacement.\n\nSETH: Luke's bar-gym growth cycle: baseline → pressure → Bwomph → Hypeer acceleration → stabilization → new baseline. Identity persists while scale changes. Relation carried forward: HYPEER BASELINE.",
+  "production_note": "The world resolved its crossing rule and retained the earlier state. Breath settle / cycle 152.",
+  "lineage": {
+    "pulse": 608,
+    "actor": "JOSEPH",
+    "world": "LUKE // BWOMPH",
+    "region_id": "luke-bwomph",
+    "source": "creative/luke-bwomph.json",
+    "phase": "CROSSING",
+    "breath": {
+      "cycle": 152,
+      "pulse": 608,
+      "phase": "SETTLE",
+      "world_phase": "CROSSING",
+      "target_interval_minutes": 15,
+      "cycle_minutes": 60,
+      "meaning": "cross the route and carry the prior state forward"
+    },
+    "relation": "HYPEER BASELINE"
+  },
+  "canon": "unclassified",
+  "dreamable": true,
+  "next_action": "continue the retained world state"
+}

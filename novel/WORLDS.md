@@ -2247,3 +2247,11 @@ SETH: A line becomes visible between GROWTH CANVAS and LUKE // BWOMPH. The archi
 NICK: A completed Bwomph is not a reset. The newly stabilized Luke becomes the starting point for the next cycle. The current place remains visible; the route is open, but nobody has crossed it yet.
 
 Source retained: world.json. Pressure 1.00; memory 1.00.
+
+## LUKE // BWOMPH / pulse 608 / CROSSING
+
+NICK: The world crosses the route from GROWTH CANVAS into LUKE // BWOMPH. The earlier place remains in the history; this is a crossing, not a replacement.
+
+SETH: Luke's bar-gym growth cycle: baseline → pressure → Bwomph → Hypeer acceleration → stabilization → new baseline. Identity persists while scale changes. Relation carried forward: HYPEER BASELINE.
+
+Source retained: creative/luke-bwomph.json. Pressure 0.88; memory 1.00.

@@ -193,30 +193,30 @@ def build_subject(cfg):
         ellipsoid("Forearm flexor mass " + str(side), (side*.56*shoulder*scale, -.045*scale, (elbow[2]+wrist[2])*.5),
                   (.078*arms*scale, .075*arms*scale, abs(elbow[2]-wrist[2])*.31), skin)
         limb("Forearm " + str(side), elbow, wrist, .085*arms*scale, .06*arms*scale, skin)
-        hand_loc = (side*.46*shoulder*scale, -.04*scale, 2.06) if pose == "front_double_biceps" else (side*.55*shoulder*scale, -.04, .34)
+        hand_loc = (side*.46*shoulder*scale, -.04*scale, 2.06) if pose == "front_double_biceps" else (side*.55*shoulder*scale, -.04*scale, .34)
         anchor("hand " + suffix, hand_loc)
         ellipsoid("Hand " + str(side), hand_loc, (.075*scale, .055*scale, .12*scale), skin)
         ellipsoid("Lat " + str(side), (side*.23*scale, .105*scale, 1.12), (.16*scale, .10*scale, .42*scale), skin)
-        ellipsoid("Serratus " + str(side), (side*.205*scale, -.145, 1.20),
-                  (.075*scale, .045, .19*scale), skin)
-        ellipsoid("External oblique " + str(side), (side*.225*scale, -.125, .91),
-                  (.095*scale, .065, .245*scale), skin)
+        ellipsoid("Serratus " + str(side), (side*.205*scale, -.145*scale, 1.20),
+                  (.075*scale, .045*scale, .19*scale), skin)
+        ellipsoid("External oblique " + str(side), (side*.225*scale, -.125*scale, .91),
+                  (.095*scale, .065*scale, .245*scale), skin)
         ellipsoid("Glute " + str(side), (side*.15*scale, .025*scale, .53), (.17*scale, .17*scale, .22*scale), skin)
         hip = (side*.16*scale, 0, .66)
         knee = (side*.18*scale, 0, .34)
-        ankle = (side*.18*scale, -.005, .065)
+        ankle = (side*.18*scale, -.005*scale, .065)
         anchor("hip " + suffix, hip)
         anchor("knee " + suffix, knee)
         anchor("ankle " + suffix, ankle)
         limb("Thigh " + str(side), hip, knee, .18*legs*scale, .125*legs*scale, skin)
-        ellipsoid("Quadriceps " + str(side), (side*.18*scale, -.115, .37),
-                  (.13*legs*scale, .105, .19*legs*scale), skin)
-        ellipsoid("Vastus lateralis " + str(side), (side*.255*scale, -.075, .39),
-                  (.075*legs*scale, .075, .17*legs*scale), skin)
-        ellipsoid("Hamstring " + str(side), (side*.18*scale, .105, .39),
-                  (.105*legs*scale, .085, .18*legs*scale), skin)
-        ellipsoid("Gastrocnemius " + str(side), (side*.18*scale, -.045, .19),
-                  (.095*legs*scale, .09, .115*legs*scale), skin)
+        ellipsoid("Quadriceps " + str(side), (side*.18*scale, -.115*scale, .37),
+                  (.13*legs*scale, .105*scale, .19*legs*scale), skin)
+        ellipsoid("Vastus lateralis " + str(side), (side*.255*scale, -.075*scale, .39),
+                  (.075*legs*scale, .075*scale, .17*legs*scale), skin)
+        ellipsoid("Hamstring " + str(side), (side*.18*scale, .105*scale, .39),
+                  (.105*legs*scale, .085*scale, .18*legs*scale), skin)
+        ellipsoid("Gastrocnemius " + str(side), (side*.18*scale, -.045*scale, .19),
+                  (.095*legs*scale, .09*scale, .115*legs*scale), skin)
         limb("Calf " + str(side), knee, ankle, .12*legs*scale, .075*legs*scale, skin)
         foot_loc = (side*.18*scale, -.10*scale, .035)
         anchor("foot " + suffix, foot_loc)

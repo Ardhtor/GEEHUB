@@ -385,6 +385,25 @@ test("refuses a symlinked source frame without following it or writing a camera 
   });
 });
 
+test("refuses a symlinked segmentation mask without following it or writing a camera artifact", async () => {
+  await withFixture(async fixture => {
+    const uri = fixture.sidecar.frames[0].bodyMask.uri;
+    const maskPath = path.join(
+      fixture.dropboxRoot, "GEEHUB",
+      uri.slice("dropbox://GEEHUB/".length)
+    );
+    const externalPath = path.join(fixture.directory, "external-body-mask.png");
+    const original = await readFile(maskPath);
+    await writeFile(externalPath, original);
+    await rm(maskPath);
+    await symlink(externalPath, maskPath);
+    await assert.rejects(runRegistration(fixture), {
+      code: "camera-registration-dropbox-symlink"
+    });
+    await assert.rejects(readFile(fixture.outputPath), { code: "ENOENT" });
+  });
+});
+
 test("rejects a mask whose bytes differ from the registered segmentation sidecar", async () => {
   await withFixture(async fixture => {
     const uri = fixture.sidecar.frames[0].bodyMask.uri;

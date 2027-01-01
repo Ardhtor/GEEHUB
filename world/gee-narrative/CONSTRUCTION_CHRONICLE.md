@@ -732,3 +732,10 @@ At the camera room's intake, a frame index names a particular PNG and its digest
 The instrument has not gained a new rendering power. It has gained a tested defense against a path being substituted after the index was prepared. The test is committed; its CI execution is pending. The source-frame index, masks, and camera evidence remain synthetic in this fixture, and the production FFmpeg batch receipt is still not joined to this file-backed camera/plate route.
 
 No anatomical segmentation, physique-growth pixels, local Resolve operation, or export is claimed. The next operation is to carry the production batch worker's persisted receipt through the file-backed camera and scene-plate builders without relaxing any source or mask evidence checks.
+
+
+## 2027-01-01 — The mask door refuses a borrowed path
+
+The camera room already checks the source-frame door against symbolic links. The segmentation shelf needed the same explicit test: a body mask is not merely a filename and a digest, but a file reached through every directory of the configured exchange root. This pass replaces one registered mask with a link to an otherwise valid PNG outside that root and requires the intake instrument to stop at the link before writing a camera artifact.
+
+The defense was already present in the file reader; the new regression makes its refusal observable. The test has been committed, but no new CI or local execution has yet verified it. It establishes path integrity only, not that the mask describes a real body or correctly protects the face. The next construction remains the production batch receipt crossing into file-backed camera registration and scene-plate composition, with every evidence boundary kept intact.

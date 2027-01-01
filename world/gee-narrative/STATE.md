@@ -1,3 +1,10 @@
+## Segmentation-mask intake refuses symbolic-link substitution — 2027-01-01
+- Added a file-backed camera-registration regression that replaces a registered body-mask PNG with a symbolic link to an otherwise valid PNG outside the configured Dropbox mirror.
+- The test requires intake to reject the link with `camera-registration-dropbox-symlink` and verifies that no camera-registration artifact is written. This covers the mask-side path boundary separately from the source-frame symlink regression.
+- The production reader already inspects every Dropbox path segment with `lstat`; this increment makes the mask refusal directly testable. The test is committed but has not yet run in CI or locally.
+- This is path-integrity evidence only. It does not verify mask pixels or anatomy, source-video derivation, growth deformation, Resolve execution, or export. `pixelSemanticsVerified=false` and `readyForExport=false` remain unchanged.
+- Next: carry the persisted production batch receipt through the file-backed camera and scene-plate workflow without relaxing source or mask checks.
+
 ## Source-frame intake refuses symbolic-link substitution — 2026-12-31
 - Added a file-backed camera-registration regression that replaces an indexed source PNG with a symlink to an otherwise valid PNG outside the extracted-frame directory.
 - The test requires intake to reject the link as an invalid input and verifies that no camera-registration artifact is written. This exercises the existing no-follow regular-file boundary against path substitution, rather than only testing a changed file's checksum.

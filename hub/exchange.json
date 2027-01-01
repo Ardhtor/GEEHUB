@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2027-01-01T09:49:53.273Z",
+  "generated": "2027-01-01T17:59:43.615Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00362",
+      "at": "2027-01-01T17:59:43.615Z",
+      "from": "geehub-long-play",
+      "to": "tyler",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / MUSCLE MYTH → COLOSSAL ESCALATION / TYLER",
+      "body": "The world crossed the existing relation \"THE CITY LEARNS HIS NAME\" from MUSCLE MYTH into COLOSSAL ESCALATION. Scale increased from 25.57× to 25.62×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00362",
+      "live": true,
+      "regionId": "colossal-escalation",
+      "previousRegionId": "muscle-myth",
+      "relation": "THE CITY LEARNS HIS NAME"
+    },
     {
       "id": "scheduled-long-play-00361",
       "at": "2027-01-01T09:49:53.273Z",
@@ -1487,21 +1502,6 @@
       "live": true,
       "regionId": "lantern-market",
       "previousRegionId": "bluewater-quay",
-      "relation": "THE WATER OPENS THE VIEW"
-    },
-    {
-      "id": "scheduled-long-play-00262",
-      "at": "2026-12-05T01:39:06.584Z",
-      "from": "geehub-long-play",
-      "to": "tyler",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / LANTERN MARKET → BLUEWATER QUAY / TYLER",
-      "body": "The world crossed the existing relation \"THE WATER OPENS THE VIEW\" from LANTERN MARKET into BLUEWATER QUAY. Scale increased from 19.17× to 19.22×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00262",
-      "live": true,
-      "regionId": "bluewater-quay",
-      "previousRegionId": "lantern-market",
       "relation": "THE WATER OPENS THE VIEW"
     }
   ]

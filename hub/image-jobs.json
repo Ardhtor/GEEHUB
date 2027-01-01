@@ -2,6 +2,23 @@
   "version": 1,
   "jobs": [
     {
+      "id": "scheduled-image-00362",
+      "status": "QUEUED",
+      "type": "IMAGE",
+      "sourceRecording": "./recordings/scheduled-recording-00362.json",
+      "map": "./spatial-world.json",
+      "target": "visual-synthesis",
+      "title": "MUSCLE MYTH → COLOSSAL ESCALATION / TYLER",
+      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00362. Travel from MUSCLE MYTH (Pantheon, symbols, artifacts, transformation, mass, charisma.) into COLOSSAL ESCALATION (Oversized → room-dominant → building-scale → monumental → landscape-scale → mythic colossus. Identity persists as the world rescales.) through the relation \"THE CITY LEARNS HIS NAME\": The existing world connection is followed in reverse from MUSCLE MYTH to COLOSSAL ESCALATION. Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 25.57× to 25.62× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
+      "created": "2027-01-01T17:59:43.615Z",
+      "lineage": {
+        "from": "muscle-myth",
+        "to": "colossal-escalation",
+        "relation": "THE CITY LEARNS HIS NAME",
+        "cycle": 362
+      }
+    },
+    {
       "id": "scheduled-image-00361",
       "status": "QUEUED",
       "type": "IMAGE",
@@ -3382,23 +3399,6 @@
         "to": "veyrthalis",
         "relation": "THE DOOR REMEMBERS",
         "cycle": 163
-      }
-    },
-    {
-      "id": "scheduled-image-00162",
-      "status": "QUEUED",
-      "type": "IMAGE",
-      "sourceRecording": "./recordings/scheduled-recording-00162.json",
-      "map": "./spatial-world.json",
-      "target": "visual-synthesis",
-      "title": "EMBODIED SCALE → DISCOVERY / TYLER",
-      "prompt": "Continue the canonical GEEHUB world from recording scheduled-recording-00162. Travel from EMBODIED SCALE into DISCOVERY through the relation \"SCALE HAS HISTORY\". Preserve the inherited geography, recognizable adult male identity, face, name, and prior body baselines. Show scale increasing from 12.77× to 12.82× through body, room clearance, furniture, material response, and camera distance. One in-world scene frame, not a poster, not a reset.",
-      "created": "2026-11-05T22:23:31.225Z",
-      "lineage": {
-        "from": "embodied-scale",
-        "to": "discovery",
-        "relation": "SCALE HAS HISTORY",
-        "cycle": 162
       }
     }
   ]

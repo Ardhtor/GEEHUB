@@ -1,0 +1,81 @@
+{
+  "id": "scheduled-recording-00360",
+  "map": "geehub-persistent-spatial-world",
+  "regionId": "colossal-escalation",
+  "position": {
+    "x": 48,
+    "y": 37,
+    "z": 0
+  },
+  "camera": {
+    "x": 48,
+    "y": 37,
+    "z": 1.7,
+    "heading": 0,
+    "pitch": 0,
+    "fov": 50
+  },
+  "subject": {
+    "agent": "chase",
+    "scale": 25.54,
+    "priorScale": 25.5,
+    "identityContinuity": true
+  },
+  "environment": {
+    "occupancy": 25.54,
+    "clearance": 0.0392,
+    "dominantMaterials": [],
+    "lighting": "inherited",
+    "sound": "inherited",
+    "pressure": 0.96,
+    "relation": "THE NAME SURVIVES THE SCALE",
+    "placeDescription": "Oversized → room-dominant → building-scale → monumental → landscape-scale → mythic colossus. Identity persists as the world rescales.",
+    "previousPlaceDescription": "The world speaking through residue: recurring laws, poetic traces, returns, witnesses, thresholds, names, and things the archive cannot say directly."
+  },
+  "anchors": [
+    {
+      "type": "region",
+      "id": "deep-lore",
+      "name": "DEEP LORE"
+    },
+    {
+      "type": "region",
+      "id": "colossal-escalation",
+      "name": "COLOSSAL ESCALATION"
+    },
+    {
+      "type": "relation",
+      "title": "THE NAME SURVIVES THE SCALE"
+    }
+  ],
+  "deltas": [
+    {
+      "property": "subject.scale",
+      "from": 25.5,
+      "to": 25.54
+    },
+    {
+      "property": "location.regionId",
+      "from": "deep-lore",
+      "to": "colossal-escalation",
+      "relation": "THE NAME SURVIVES THE SCALE"
+    },
+    {
+      "property": "environment.clearance",
+      "from": 0.0392,
+      "to": 0.0392
+    }
+  ],
+  "intent": "LONG PLAY / DEEP LORE → COLOSSAL ESCALATION / CHASE",
+  "lineage": {
+    "session": "geehub-long-play-state",
+    "cycle": 360,
+    "previousRegionId": "deep-lore",
+    "regionId": "colossal-escalation",
+    "relation": "THE NAME SURVIVES THE SCALE",
+    "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
+    "scaleBaselineFrom": 25.5,
+    "scaleBaselineTo": 25.54
+  },
+  "timestamp": "2027-01-01T02:01:20.938Z"
+}

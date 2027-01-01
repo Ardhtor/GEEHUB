@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00359.json",
+  "activeRecording": "./recordings/scheduled-recording-00360.json",
   "activeEncounter": {
-    "regionId": "deep-lore",
-    "regionName": "DEEP LORE",
+    "regionId": "colossal-escalation",
+    "regionName": "COLOSSAL ESCALATION",
     "subject": {
-      "agent": "joseph",
-      "scale": 25.5,
+      "agent": "chase",
+      "scale": 25.54,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / VEYRTHALIS → DEEP LORE / JOSEPH",
+    "intent": "LONG PLAY / DEEP LORE → COLOSSAL ESCALATION / CHASE",
     "continuity": [
       "face",
       "identity",
@@ -21,21 +21,21 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 25.38× → 25.50×",
-      "VEYRTHALIS → DEEP LORE",
-      "relation: DEPARTURE LEAVES A SHAPE",
+      "scale 25.50× → 25.54×",
+      "DEEP LORE → COLOSSAL ESCALATION",
+      "relation: THE NAME SURVIVES THE SCALE",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
-    "previousRegionId": "veyrthalis",
+    "previousRegionId": "deep-lore",
     "environment": {
-      "regionId": "deep-lore",
-      "description": "The world speaking through residue: recurring laws, poetic traces, returns, witnesses, thresholds, names, and things the archive cannot say directly.",
-      "previousRegionId": "veyrthalis",
-      "previousDescription": "Fog, amber woods, Digitorium, Procession, Binding, Temple of Moon.",
+      "regionId": "colossal-escalation",
+      "description": "Oversized → room-dominant → building-scale → monumental → landscape-scale → mythic colossus. Identity persists as the world rescales.",
+      "previousRegionId": "deep-lore",
+      "previousDescription": "The world speaking through residue: recurring laws, poetic traces, returns, witnesses, thresholds, names, and things the archive cannot say directly.",
       "clearance": 0.0392
     },
-    "narrativeArtifact": "./chronicles/scheduled-recording-00359.md",
+    "narrativeArtifact": "./chronicles/scheduled-recording-00360.md",
     "narrativeStatus": "GENERATED FIELD CHRONICLE"
   },
   "rendererContract": "./renderer-contract.json",
@@ -46,18 +46,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2026-12-31T21:15:47.044Z",
+  "snapshot": "2027-01-01T02:01:20.938Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 359,
-    "agent": "joseph",
-    "previousRegionId": "veyrthalis",
-    "regionId": "deep-lore",
-    "relation": "DEPARTURE LEAVES A SHAPE",
+    "cycle": 360,
+    "agent": "chase",
+    "previousRegionId": "deep-lore",
+    "regionId": "colossal-escalation",
+    "relation": "THE NAME SURVIVES THE SCALE",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 25.38,
-    "scale": 25.5,
-    "recording": "scheduled-recording-00359",
-    "at": "2026-12-31T21:15:47.044Z"
+    "previousScale": 25.5,
+    "scale": 25.54,
+    "recording": "scheduled-recording-00360",
+    "at": "2027-01-01T02:01:20.938Z"
   }
 }

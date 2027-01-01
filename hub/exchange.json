@@ -1,9 +1,24 @@
 {
   "version": 1,
   "space": "geehub-interaction-space",
-  "generated": "2026-12-31T21:15:47.044Z",
+  "generated": "2027-01-01T02:01:20.938Z",
   "note": "Seeded exchange records establish the connective tissue from observed repository material. They are not presented as live agent messages.",
   "events": [
+    {
+      "id": "scheduled-long-play-00360",
+      "at": "2027-01-01T02:01:20.938Z",
+      "from": "geehub-long-play",
+      "to": "chase",
+      "type": "TRANSFORM",
+      "title": "LONG PLAY / DEEP LORE → COLOSSAL ESCALATION / CHASE",
+      "body": "The world crossed the existing relation \"THE NAME SURVIVES THE SCALE\" from DEEP LORE into COLOSSAL ESCALATION. Scale increased from 25.50× to 25.54×. Earlier locations and baselines remain in the record.",
+      "source": "GEEHUB scheduled runner",
+      "artifact": "scheduled-recording-00360",
+      "live": true,
+      "regionId": "colossal-escalation",
+      "previousRegionId": "deep-lore",
+      "relation": "THE NAME SURVIVES THE SCALE"
+    },
     {
       "id": "scheduled-long-play-00359",
       "at": "2026-12-31T21:15:47.044Z",
@@ -1488,21 +1503,6 @@
       "regionId": "lantern-market",
       "previousRegionId": "common-table",
       "relation": "THE LANTERNS COME ON"
-    },
-    {
-      "id": "scheduled-long-play-00260",
-      "at": "2026-12-04T09:58:06.955Z",
-      "from": "geehub-long-play",
-      "to": "chase",
-      "type": "TRANSFORM",
-      "title": "LONG PLAY / CEDAR HOUSE → THE COMMON TABLE / CHASE",
-      "body": "The world crossed the existing relation \"A TABLE IS SET\" from CEDAR HOUSE into THE COMMON TABLE. Scale increased from 19.10× to 19.14×. Earlier locations and baselines remain in the record.",
-      "source": "GEEHUB scheduled runner",
-      "artifact": "scheduled-recording-00260",
-      "live": true,
-      "regionId": "common-table",
-      "previousRegionId": "cedar-house",
-      "relation": "A TABLE IS SET"
     }
   ]
 }

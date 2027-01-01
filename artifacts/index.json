@@ -46734,6 +46734,114 @@
       "canon": "unclassified",
       "dreamable": true,
       "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "activity-world-pulse-000625",
+      "created_at": "2027-01-01T23:45:28.153757+00:00",
+      "source": "tractus-world-engine",
+      "kind": "activity-event",
+      "title": "MUSCLE MYTH",
+      "content": "SETH: Amber light collects along the carved shoulder of a figure in the recessed arch. Resin-dark beams reflect a dull shine where generations of hands have passed.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "lineage": {
+        "event_id": "world-pulse-000625",
+        "event": {
+          "id": "world-pulse-000625",
+          "pulse": 625,
+          "time": "2027-01-01T23:45:28.153757+00:00",
+          "actor": "LUKE",
+          "world": "MUSCLE MYTH",
+          "region_id": "muscle-myth",
+          "previous_region_id": "muscle-myth",
+          "phase": "ATMOSPHERE",
+          "breath": {
+            "cycle": 157,
+            "pulse": 625,
+            "phase": "INHALE",
+            "world_phase": "ATMOSPHERE",
+            "target_interval_minutes": 15,
+            "cycle_minutes": 60,
+            "meaning": "take in the current place and its conditions"
+          },
+          "source": "lore/MUSCLE_MYTH_GENTLE_KING_LION.md",
+          "desire_state": "attention",
+          "action": "SETH: Amber light collects along the carved shoulder of a figure in the recessed arch. Resin-dark beams reflect a dull shine where generations of hands have passed.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+          "narrative_rule": "approach extends geography",
+          "relation": null,
+          "next_region": null,
+          "pressure": 1.0,
+          "memory": 1.0,
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2027-01-01T23:45:28.153757+00:00",
+          "inscription": "same-event",
+          "inscription_source": "tractus-world-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
+    },
+    {
+      "id": "world-production-000625",
+      "created_at": "2027-01-01T23:45:28.153757+00:00",
+      "source": "GEEHUB autonomous world engine",
+      "kind": "world-production",
+      "title": "ATMOSPHERE / MUSCLE MYTH / lore/MUSCLE_MYTH_GENTLE_KING_LION.md",
+      "content": "SETH: Amber light collects along the carved shoulder of a figure in the recessed arch. Resin-dark beams reflect a dull shine where generations of hands have passed.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "production_note": "The world resolved its atmosphere rule and retained the earlier state. Breath inhale / cycle 157.",
+      "lineage": {
+        "pulse": 625,
+        "actor": "LUKE",
+        "world": "MUSCLE MYTH",
+        "region_id": "muscle-myth",
+        "source": "lore/MUSCLE_MYTH_GENTLE_KING_LION.md",
+        "phase": "ATMOSPHERE",
+        "breath": {
+          "cycle": 157,
+          "pulse": 625,
+          "phase": "INHALE",
+          "world_phase": "ATMOSPHERE",
+          "target_interval_minutes": 15,
+          "cycle_minutes": 60,
+          "meaning": "take in the current place and its conditions"
+        },
+        "relation": null
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue the retained world state"
+    },
+    {
+      "id": "activity-northgate-campus-00456",
+      "created_at": "2027-01-01T23:45:28.371660+00:00",
+      "source": "northgate-campus-engine",
+      "kind": "activity-event",
+      "title": "THE QUAD BETWEEN LECTURES",
+      "content": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
+      "lineage": {
+        "event_id": "northgate-campus-00456",
+        "event": {
+          "id": "northgate-campus-00456",
+          "cycle": 456,
+          "world_pulse": 625,
+          "at": "2027-01-01T23:45:28.371660+00:00",
+          "region": "northgate-university",
+          "title": "THE QUAD BETWEEN LECTURES",
+          "kind": "study",
+          "participants": [
+            "Dan Roman",
+            "Marek Ionescu",
+            "Elliot Ward"
+          ],
+          "description": "A group of students leaves the engineering lecture hall together. One carries a model under his arm; another is still explaining why the bridge supports need to be moved. They settle beneath the plane trees and the discussion becomes less formal, turning into plans for the afternoon.",
+          "status": "OCCURRED_AND_INSCRIBED",
+          "occurred_at": "2027-01-01T23:45:28.371660+00:00",
+          "inscription": "same-event",
+          "inscription_source": "northgate-campus-engine"
+        }
+      },
+      "canon": "unclassified",
+      "dreamable": true,
+      "next_action": "continue from this event's changed world state"
     }
   ]
 }

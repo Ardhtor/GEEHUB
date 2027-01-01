@@ -1,5 +1,5 @@
 {
-  "pulse": 621,
+  "pulse": 622,
   "events": [
     {
       "pulse": 1,
@@ -14263,6 +14263,37 @@
       "occurred_at": "2026-12-31T21:18:16.082679+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000622",
+      "pulse": 622,
+      "time": "2027-01-01T02:02:46.084257+00:00",
+      "actor": "LUKE",
+      "world": "COLOSSAL ESCALATION",
+      "region_id": "colossal-escalation",
+      "previous_region_id": "colossal-escalation",
+      "phase": "ATMOSPHERE",
+      "breath": {
+        "cycle": 156,
+        "pulse": 622,
+        "phase": "INHALE",
+        "world_phase": "ATMOSPHERE",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "take in the current place and its conditions"
+      },
+      "source": "research/embodied-scale/colossal-escalation.json",
+      "desire_state": "attention",
+      "action": "SETH: The view retreats from doorway to building while the man's face remains recognizable. The first threshold stays visible at the bottom of the scene as a scale memory.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "narrative_rule": "approach extends geography",
+      "relation": null,
+      "next_region": null,
+      "pressure": 0.98,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2027-01-01T02:02:46.084257+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -14313,7 +14344,7 @@
     "northgate-library": 598.5,
     "athletic-commons": 585.5
   },
-  "pressure": 0.96,
+  "pressure": 0.98,
   "memory": 1,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 19,
@@ -14322,7 +14353,7 @@
     "world.json": 29,
     "research/embodied-scale/README.md": 33,
     "archive/male-harem/README.md": 27,
-    "research/embodied-scale/colossal-escalation.json": 31,
+    "research/embodied-scale/colossal-escalation.json": 32,
     "projects.json": 17,
     "README.md": 19,
     "lore/veyrthalis/HYPERSPACE_EXPEDITION_2026-09-21.md": 20,
@@ -14339,9 +14370,9 @@
     "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
   },
   "next_region": null,
-  "phase": 0,
+  "phase": 1,
   "active_region": "colossal-escalation",
-  "current_phase": "LONG_PLAY_CROSSING",
+  "current_phase": "ATMOSPHERE",
   "current_desire_state": "attention",
   "current_question": "What does this place do while nobody intervenes?",
   "current_narrative_rule": "approach extends geography",
@@ -15666,7 +15697,7 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 156,
-    "pulse": 621,
+    "pulse": 622,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

@@ -1,0 +1,45 @@
+{
+  "id": "activity-world-pulse-000622",
+  "created_at": "2027-01-01T02:02:46.084257+00:00",
+  "source": "tractus-world-engine",
+  "kind": "activity-event",
+  "title": "COLOSSAL ESCALATION",
+  "content": "SETH: The view retreats from doorway to building while the man's face remains recognizable. The first threshold stays visible at the bottom of the scene as a scale memory.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+  "lineage": {
+    "event_id": "world-pulse-000622",
+    "event": {
+      "id": "world-pulse-000622",
+      "pulse": 622,
+      "time": "2027-01-01T02:02:46.084257+00:00",
+      "actor": "LUKE",
+      "world": "COLOSSAL ESCALATION",
+      "region_id": "colossal-escalation",
+      "previous_region_id": "colossal-escalation",
+      "phase": "ATMOSPHERE",
+      "breath": {
+        "cycle": 156,
+        "pulse": 622,
+        "phase": "INHALE",
+        "world_phase": "ATMOSPHERE",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "take in the current place and its conditions"
+      },
+      "source": "research/embodied-scale/colossal-escalation.json",
+      "desire_state": "attention",
+      "action": "SETH: The view retreats from doorway to building while the man's face remains recognizable. The first threshold stays visible at the bottom of the scene as a scale memory.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "narrative_rule": "approach extends geography",
+      "relation": null,
+      "next_region": null,
+      "pressure": 0.98,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2027-01-01T02:02:46.084257+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
+    }
+  },
+  "canon": "unclassified",
+  "dreamable": true,
+  "next_action": "continue from this event's changed world state"
+}

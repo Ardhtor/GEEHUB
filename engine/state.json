@@ -1,5 +1,5 @@
 {
-  "pulse": 622,
+  "pulse": 623,
   "events": [
     {
       "pulse": 1,
@@ -14294,6 +14294,37 @@
       "occurred_at": "2027-01-01T02:02:46.084257+00:00",
       "inscription": "same-event",
       "inscription_source": "tractus-world-engine"
+    },
+    {
+      "id": "world-pulse-000623",
+      "pulse": 623,
+      "time": "2027-01-01T09:51:30.941893+00:00",
+      "actor": "LUKE",
+      "world": "MUSCLE MYTH",
+      "region_id": "muscle-myth",
+      "previous_region_id": "muscle-myth",
+      "phase": "ATMOSPHERE",
+      "breath": {
+        "cycle": 156,
+        "pulse": 623,
+        "phase": "INHALE",
+        "world_phase": "ATMOSPHERE",
+        "target_interval_minutes": 15,
+        "cycle_minutes": 60,
+        "meaning": "take in the current place and its conditions"
+      },
+      "source": "lore/MUSCLE_MYTH_GENTLE_KING_LION.md",
+      "desire_state": "attention",
+      "action": "SETH: Amber light collects along the carved shoulder of a figure in the recessed arch. Resin-dark beams reflect a dull shine where generations of hands have passed.\n\nNICK: Nothing needs to happen for this place to keep existing. The weather, surfaces, distance, and quiet sounds are part of the record too.",
+      "narrative_rule": "approach extends geography",
+      "relation": null,
+      "next_region": null,
+      "pressure": 1.0,
+      "memory": 1.0,
+      "status": "OCCURRED_AND_INSCRIBED",
+      "occurred_at": "2027-01-01T09:51:30.941893+00:00",
+      "inscription": "same-event",
+      "inscription_source": "tractus-world-engine"
     }
   ],
   "visits": {
@@ -14344,7 +14375,7 @@
     "northgate-library": 598.5,
     "athletic-commons": 585.5
   },
-  "pressure": 0.98,
+  "pressure": 1.0,
   "memory": 1,
   "source_counts": {
     "novel/REWRITTEN_OPENING.md": 19,
@@ -14367,12 +14398,12 @@
     "worlds/lantern-market/README.md": 19,
     "worlds/northgate-library/README.md": 49,
     "worlds/athletic-commons/README.md": 26,
-    "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 11
+    "lore/MUSCLE_MYTH_GENTLE_KING_LION.md": 12
   },
   "next_region": null,
-  "phase": 0,
+  "phase": 1,
   "active_region": "muscle-myth",
-  "current_phase": "LONG_PLAY_CROSSING",
+  "current_phase": "ATMOSPHERE",
   "current_desire_state": "attention",
   "current_question": "What does this place do while nobody intervenes?",
   "current_narrative_rule": "approach extends geography",
@@ -15697,7 +15728,7 @@
   "last_action": "write-the-unentered-place",
   "breath": {
     "cycle": 156,
-    "pulse": 622,
+    "pulse": 623,
     "phase": "INHALE",
     "world_phase": "ATMOSPHERE",
     "target_interval_minutes": 15,

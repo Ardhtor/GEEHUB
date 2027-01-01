@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00360.json",
+  "activeRecording": "./recordings/scheduled-recording-00361.json",
   "activeEncounter": {
-    "regionId": "colossal-escalation",
-    "regionName": "COLOSSAL ESCALATION",
+    "regionId": "muscle-myth",
+    "regionName": "MUSCLE MYTH",
     "subject": {
-      "agent": "chase",
-      "scale": 25.54,
+      "agent": "luke",
+      "scale": 25.57,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / DEEP LORE → COLOSSAL ESCALATION / CHASE",
+    "intent": "LONG PLAY / COLOSSAL ESCALATION → MUSCLE MYTH / LUKE",
     "continuity": [
       "face",
       "identity",
@@ -21,21 +21,21 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 25.50× → 25.54×",
-      "DEEP LORE → COLOSSAL ESCALATION",
-      "relation: THE NAME SURVIVES THE SCALE",
+      "scale 25.54× → 25.57×",
+      "COLOSSAL ESCALATION → MUSCLE MYTH",
+      "relation: THE CITY LEARNS HIS NAME",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
-    "previousRegionId": "deep-lore",
+    "previousRegionId": "colossal-escalation",
     "environment": {
-      "regionId": "colossal-escalation",
-      "description": "Oversized → room-dominant → building-scale → monumental → landscape-scale → mythic colossus. Identity persists as the world rescales.",
-      "previousRegionId": "deep-lore",
-      "previousDescription": "The world speaking through residue: recurring laws, poetic traces, returns, witnesses, thresholds, names, and things the archive cannot say directly.",
-      "clearance": 0.0392
+      "regionId": "muscle-myth",
+      "description": "Pantheon, symbols, artifacts, transformation, mass, charisma.",
+      "previousRegionId": "colossal-escalation",
+      "previousDescription": "Oversized → room-dominant → building-scale → monumental → landscape-scale → mythic colossus. Identity persists as the world rescales.",
+      "clearance": 0.0391
     },
-    "narrativeArtifact": "./chronicles/scheduled-recording-00360.md",
+    "narrativeArtifact": "./chronicles/scheduled-recording-00361.md",
     "narrativeStatus": "GENERATED FIELD CHRONICLE"
   },
   "rendererContract": "./renderer-contract.json",
@@ -46,18 +46,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2027-01-01T02:01:20.938Z",
+  "snapshot": "2027-01-01T09:49:53.273Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 360,
-    "agent": "chase",
-    "previousRegionId": "deep-lore",
-    "regionId": "colossal-escalation",
-    "relation": "THE NAME SURVIVES THE SCALE",
+    "cycle": 361,
+    "agent": "luke",
+    "previousRegionId": "colossal-escalation",
+    "regionId": "muscle-myth",
+    "relation": "THE CITY LEARNS HIS NAME",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 25.5,
-    "scale": 25.54,
-    "recording": "scheduled-recording-00360",
-    "at": "2027-01-01T02:01:20.938Z"
+    "previousScale": 25.54,
+    "scale": 25.57,
+    "recording": "scheduled-recording-00361",
+    "at": "2027-01-01T09:49:53.273Z"
   }
 }

@@ -134,6 +134,64 @@
 
      The room became blue. The table, chairs, mirror, host, and men remained visible, but their shadows disappeared. The eyes stayed open in the darkness below, carrying the histories of the well in their light. The abandoned building had not revealed who built it or why it was left empty. It had shown the group what still moved beneath it. The host stood beside the table. The faceless figure waited at the sixth place. Luke, Tyler, Kirk, Joseph, and the stranger remained together, each watching a different part of the event. The water continued to rise through the building.
 
+
+
+## Chapter LXXIII: The Room That Could Hear Them
+
+     The man who had come up from beneath the house did not move toward the table. He stood near the open door, wet with luminous Serum, while the sixth place remained occupied by the figure none of them could name. The footsteps below had stopped, but the silence they left behind was not empty. It seemed to have weight, and each man heard it differently: Tyler in the pause between readings, Luke in the way the doorway stayed clear, Kirk in the floor beneath his boots, and Joseph in the fact that the returned man had not yet looked at him again.
+
+     “You said we left the door open,” Kirk said. “Which door?”
+
+     The returned man looked at him. “The one you thought was only a door.”
+
+     It was not an answer, and Kirk did not pretend otherwise. He glanced at Luke, who had already moved far enough from the threshold to leave a clear passage in both directions. The stranger still held the wooden handle, though the door itself had no visible lock. Tyler checked the screen and found that the floor plan had acquired a new room, but the room appeared on no level he could identify. The readings did not show a new chamber so much as a space between the existing ones, a region the building had begun to acknowledge without giving it dimensions.
+
+     Joseph approached the table, not the returned man. “The sixth place,” he said. “Was it waiting for you?”
+
+     “No.”
+
+     “Was it waiting for someone else?”
+
+     The man looked at the empty-looking chair beside the occupied place. “It was waiting for the question.”
+
+     “That sounds convenient,” Kirk said.
+
+     “It sounds unfinished,” Tyler replied. He turned the screen so the others could see. The new room had no measured boundary, but the display registered a change whenever one of them spoke. When Kirk asked about the door, the room widened toward the entrance. When Joseph asked about the chair, the room narrowed around the table. When Luke said that nobody should approach the threshold until they understood the floor, the outline stopped moving. Tyler repeated the statements in a different order. The room responded again, though not in exactly the same way.
+
+     “It is listening,” the stranger said.
+
+     “Or the instrument is responding to our voices,” Tyler said. “Those are different claims.”
+
+     The stranger nodded. He did not appear offended. “Then keep them different.”
+
+     Kirk looked toward the returned man. “And you? What do you think it is?”
+
+     “I think it has been here longer than I have.”
+
+     That answer altered the room more than the others. The screen's new outline stretched beyond its own frame, while the building gave a low, structural sound from somewhere above them. Luke stepped back from the table. The stranger loosened his grip on the wooden handle. Joseph did not move, but his attention shifted from the man to the sixth place, where the seated figure had finally raised its head.
+
+     Its face was still unfamiliar. Its expression was not. It looked at each of them with the patience of someone who had been listening to a long argument and had not yet decided whether any of it concerned him. Then it spoke, and the voice came from the chair rather than the figure's mouth.
+
+     “You have been describing the house as if it were a thing you entered.”
+
+     Tyler stopped the recording. “Did anyone else hear that from the chair?”
+
+     “Yes,” Joseph said.
+
+     “I heard it from the floor,” Kirk replied.
+
+     Luke looked at the open doorway. “I heard it from the passage.”
+
+     The returned man closed his eyes. For the first time since he had entered, he looked tired. “That is why I came back.”
+
+     No one asked him to explain at once. The room had changed again, and the floor plan now showed two doors where there had been one. One opened toward the dining room. The other opened toward a place the display could not render. Luke placed a strip of chalk across the threshold, not as a seal but as a reference mark. Tyler recorded the time and the screen state. Kirk checked the floor for movement. Joseph stayed beside the table, leaving the stranger and the returned man enough room to choose whether they would come closer.
+
+     The sixth figure stood. The chair remained where it was, but the place at the table did not become empty. It remained occupied in the way a doorway remained open after a person had passed through it. The figure looked at Joseph, then at Kirk, and said, “You have mistaken the one who returns for the one who arrives.”
+
+     Beyond the second door, someone knocked.
+
+     This time the sound came from the other side of the wall, and the house did not grow. It waited.
+
 — Ardhtor
 
 ## Chapter LXVIII: The Unnamed Man

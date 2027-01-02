@@ -226,3 +226,11 @@ Three numbered-book manuscripts have received new narrative chapters, each advan
 - **Book V, Chapter LXXXVI — “The Photograph on the Mantel”:** follows the garden repair and group photograph. Gilford chooses to keep a copy in his room, without the choice being treated as a promise to stay. The first heavy rain provides a follow-up drainage check; the path and wall hold, and the squirrel remains wild.
 
 These chapters apply the long-form standard through scene, dialogue, practical action, and accumulated consequences. They do not resolve the Book I anomaly, grant access in Book IV, or convert Gilford's attachment into an obligation in Book V. The three manuscripts retain separate continuities.
+
+
+## Numbered-book continuation — 2 January 2027
+
+- **Book II, Chapter LII — “The Line Beneath the Water”:** the stonewright returns to examine the eastern retaining course. A crossed-out maintenance entry points to a buried drain chamber and a junior keeper named Matteo, but the evidence does not yet identify the chamber's condition or justify opening it. A non-invasive survey and further rain readings are required; the hatch remains closed.
+- **Book III, Section LXXVII — “The People Who Did Not Return”:** the voluntary practice study gains a small further sample. The original threshold still flags ordinary play, while the contextual view improves description without establishing intent or validated classification. The report is corrected, participant choice remains protected, and the findings stay descriptive with no enforcement use. A final method review is proposed, not yet approved.
+
+The numbered series' Book II and Book III have now each advanced in their canonical manuscripts. The separate Kirk Expedition remains unnumbered and is not used as a substitute for Book II.

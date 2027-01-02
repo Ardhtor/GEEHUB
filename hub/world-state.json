@@ -3,16 +3,16 @@
   "id": "geehub-current-world-state",
   "title": "CURRENT WORLD STATE",
   "map": "./spatial-world.json",
-  "activeRecording": "./recordings/scheduled-recording-00364.json",
+  "activeRecording": "./recordings/scheduled-recording-00365.json",
   "activeEncounter": {
-    "regionId": "colossal-escalation",
-    "regionName": "COLOSSAL ESCALATION",
+    "regionId": "muscle-myth",
+    "regionName": "MUSCLE MYTH",
     "subject": {
-      "agent": "joseph",
-      "scale": 25.82,
+      "agent": "chase",
+      "scale": 25.86,
       "physiqueState": "hyper baseline / identity continuous"
     },
-    "intent": "LONG PLAY / MUSCLE MYTH → COLOSSAL ESCALATION / JOSEPH",
+    "intent": "LONG PLAY / COLOSSAL ESCALATION → MUSCLE MYTH / CHASE",
     "continuity": [
       "face",
       "identity",
@@ -21,21 +21,21 @@
       "previous baselines"
     ],
     "delta": [
-      "scale 25.70× → 25.82×",
-      "MUSCLE MYTH → COLOSSAL ESCALATION",
+      "scale 25.82× → 25.86×",
+      "COLOSSAL ESCALATION → MUSCLE MYTH",
       "relation: THE CITY LEARNS HIS NAME",
       "room clearance recalibrated",
       "previous baselines retained"
     ],
-    "previousRegionId": "muscle-myth",
+    "previousRegionId": "colossal-escalation",
     "environment": {
-      "regionId": "colossal-escalation",
-      "description": "Oversized → room-dominant → building-scale → monumental → landscape-scale → mythic colossus. Identity persists as the world rescales.",
-      "previousRegionId": "muscle-myth",
-      "previousDescription": "Pantheon, symbols, artifacts, transformation, mass, charisma.",
+      "regionId": "muscle-myth",
+      "description": "Pantheon, symbols, artifacts, transformation, mass, charisma.",
+      "previousRegionId": "colossal-escalation",
+      "previousDescription": "Oversized → room-dominant → building-scale → monumental → landscape-scale → mythic colossus. Identity persists as the world rescales.",
       "clearance": 0.0387
     },
-    "narrativeArtifact": "./chronicles/scheduled-recording-00364.md",
+    "narrativeArtifact": "./chronicles/scheduled-recording-00365.md",
     "narrativeStatus": "GENERATED FIELD CHRONICLE"
   },
   "rendererContract": "./renderer-contract.json",
@@ -46,18 +46,18 @@
     "sound": "./render-jobs.json"
   },
   "interpretation": "Load map first, then recording, then apply deltas. Renderers must preserve stable region IDs and recording lineage.",
-  "snapshot": "2027-01-02T03:39:23.810Z",
+  "snapshot": "2027-01-02T10:52:49.595Z",
   "canonicalRecording": "./recordings/LUKE_EXPANDED_BASELINE_2026-10-08.json",
   "livePlay": {
-    "cycle": 364,
-    "agent": "joseph",
-    "previousRegionId": "muscle-myth",
-    "regionId": "colossal-escalation",
+    "cycle": 365,
+    "agent": "chase",
+    "previousRegionId": "colossal-escalation",
+    "regionId": "muscle-myth",
     "relation": "THE CITY LEARNS HIS NAME",
     "routeMode": "WORLD GRAPH / CONNECTED ROUTE",
-    "previousScale": 25.7,
-    "scale": 25.82,
-    "recording": "scheduled-recording-00364",
-    "at": "2027-01-02T03:39:23.810Z"
+    "previousScale": 25.82,
+    "scale": 25.86,
+    "recording": "scheduled-recording-00365",
+    "at": "2027-01-02T10:52:49.595Z"
   }
 }

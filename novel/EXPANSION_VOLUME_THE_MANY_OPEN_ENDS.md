@@ -5358,3 +5358,50 @@ LAST READ-BACK: VERIFIED
 &emsp;&emsp;At the end of the evening, the players put the cards away and argued about a completely different game. Ellis was accused of counting too slowly. Priya said he was counting correctly, which was worse. Tyler offered to demonstrate a faster method and immediately lost track of his own score.
 
 &emsp;&emsp;The report remained unfinished. No player had been cleared or accused by the study. What they had learned was narrower: the threshold could flag ordinary sequences, context mattered, and the available sample did not justify a stronger claim. They left the room with the question still open and the people who had volunteered still in control of whether they returned.
+
+
+## Section LXXVII — The People Who Did Not Return
+
+&emsp;&emsp;The invitation round closed on a Thursday, though nobody had planned for the date to mean anything. Priya had asked the league office to leave the notice open until the end of the week, but the final replies arrived early and the list had stopped changing. Four players had agreed to take part in another practice session. Three had declined, one had withdrawn after reading the revised information sheet, and two had asked questions without making a decision. Ellis kept the names in the consent record and the participation codes in the analysis file, with the link between them held separately. The report would describe the number of invitations and responses, but it would not turn silence into a category or imply that a person who did not answer had somehow failed the study.
+
+&emsp;&emsp;Martin came to the office carrying a paper bag with two sandwiches and a folded copy of the first report. He had marked a sentence in the conclusion where the writer had described the revised display as “more accurate.” The phrase was not supported by the evidence. It was easier to read, and it preserved more context, but the group had not established that it measured the underlying behaviour more accurately. Martin set the report beside Ellis's keyboard and waited until he looked up.
+
+&emsp;&emsp;“This is the kind of sentence that grows legs,” Martin said.
+
+&emsp;&emsp;Ellis read the marked line. “It was meant to say the display is more informative.”
+
+&emsp;&emsp;“Then say that. Someone will quote the other version as if we proved it.”
+
+&emsp;&emsp;Priya came in while Ellis was changing the sentence. She read the paragraph and asked whether the contextual display had been validated against an independent reference. It had not. The group had compared two representations of the same recorded sequences, not tested either one against a known classification. She asked Ellis to add that limitation beside the description of the interface rather than burying it in the methods appendix. He did so, then saved a new version without overwriting the earlier report. The previous wording remained available in the revision history, along with the reason for the correction.
+
+&emsp;&emsp;“It feels as though every improvement makes the conclusion smaller,” Ellis said.
+
+&emsp;&emsp;“It makes the conclusion fit,” Priya replied. “That is not the same thing.”
+
+&emsp;&emsp;The four participants arrived separately. One had brought a notebook of practice combinations he had used for years, another preferred to improvise, and the third asked whether he could stop between runs to adjust the chair. The fourth was new to the league's earlier dispute and had only seen the public notice. Priya explained the study again, including what would be recorded and what would not. Each man chose his own sequence. The chair adjustment was recorded as a practical interruption, not as a suspicious pause, and the player was given as much time as he needed before beginning again.
+
+&emsp;&emsp;The session did not produce a clean pattern. One participant repeated a familiar combination with almost identical timing, then changed it when he noticed that Ellis was watching the display. Another played quickly but paused whenever he reached a particular card. The new participant made several mistakes, laughed at himself, and asked to restart one run. None of those events could be reduced to a reliable distinction between deliberate play and automation. The original threshold flagged two sequences. The contextual display showed the actions around them, but it did not explain why the players had acted as they did.
+
+&emsp;&emsp;Tyler leaned over the table after the last run. “The old score says two flags. The new view says two different stories.”
+
+&emsp;&emsp;“It says two different contexts,” Priya corrected.
+
+&emsp;&emsp;“And we don't know the stories.”
+
+&emsp;&emsp;“No. We know what was recorded, and we know what the players told us when they chose to explain it. We do not know their private intentions.”
+
+&emsp;&emsp;Martin asked whether the new participant's mistakes should be included. Ellis said yes, because the study was about ordinary practice and the participant had consented to the run. Priya added that the report should distinguish a mistake, a pause, and a deliberate repetition rather than grouping them under a single label. The raw sequence was retained under its code, and the participant was asked whether he wanted his brief explanation included in the contextual notes. He agreed to the explanation but not to any quotation under his name. That limit was recorded before the notes were circulated.
+
+&emsp;&emsp;After the session, the group reviewed the invitation totals and the revised analysis plan. The sample had grown, but not enough to support the comparison they had originally hoped to make. They could describe the range of ordinary sequences observed in these sessions. They could report that the threshold continued to flag some of them. They could not estimate how often the same pattern occurred across the wider league, and they could not identify automation from timing alone. Priya recommended one final review of the method, followed by a decision about whether further recruitment would add useful evidence or simply prolong an inconclusive exercise.
+
+&emsp;&emsp;“I don't want another invitation round just because we dislike the answer,” Martin said.
+
+&emsp;&emsp;“Neither do I,” Ellis replied. “But I don't want to close it because the work is inconvenient.”
+
+&emsp;&emsp;Tyler took the report and read the limitations again. “Then decide what question the next round could answer. If we cannot state that clearly, we stop.”
+
+&emsp;&emsp;They wrote the question on the board: whether a larger, independently recruited practice sample could describe the range of timing patterns without claiming to classify intent. They did not yet authorise the next round. The question would go to the league's review group, along with the revised information sheet, the withdrawal procedure, and a summary of the limits. Until that review, the analysis remained descriptive and no result could be used for ranking, discipline, or public accusation.
+
+&emsp;&emsp;The sandwiches were still in the paper bag. Martin opened it and passed one to Ellis, who had forgotten lunch. Priya took the other half and Tyler went to find coffee. Their conversation moved to the weekend fixture, then to a broken hinge on the practice-room cabinet, then to whether the league should replace the old chairs before the next season. Nobody tried to turn the meal into a verdict on the study. The room was ordinary again, with its scuffed table, the cards stacked in the wrong order, and four consent codes waiting to be checked against the session log.
+
+&emsp;&emsp;At the end of the day, Ellis closed the analysis branch and wrote the current status at the top of the working report: *descriptive findings only; insufficient evidence for classification*. He did not mark the study complete. Priya reviewed the line and agreed that it described what they had. Martin asked for a copy of the revised wording, not because he wanted to approve it but because he wanted to know exactly what would be said about the players. The people who had declined remained absent from the room, and their absence did not become evidence against them. The next decision would concern the value of further study, not the patience or character of the people who had chosen not to return.

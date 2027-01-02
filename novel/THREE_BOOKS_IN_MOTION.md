@@ -215,3 +215,14 @@ The Atlas application support now treats project relationships and territory rel
 ## Further manuscript continuation — 3 December 2026
 
 The active storylines have advanced across nine manuscripts. The quarry's storm inspection adds evidence but not permission to open the hatch; the league's automated suspicion now has a player-facing challenge path in draft; Joseph keeps the historical stair drawing from being mistaken for current authority; and the shipping crew begins a time-limited schedule trial under its own operational control. The orchard cart route remains closed pending drainage verification. The household gallery now distinguishes shared display from private images. Elias and the narrator meet Mark and Daniel without defining the future in advance. The machine shop accounts for a new bank fee rather than allowing it to disappear into general costs. Neptune's procession waits for the attendants who make it possible.
+
+
+## Cross-book continuation — 2 January 2027
+
+Three numbered-book manuscripts have received new narrative chapters, each advancing its own established thread without merging its world rules or cast functions:
+
+- **Book I, Continuation 03, Chapter LXXIII — “The Room That Could Hear Them”:** continues directly from the open door and the returning figure. The house begins responding to distinct questions and viewpoints; Tyler preserves the difference between instrument response and interpretation, Luke keeps the passage clear, Joseph attends to the sixth place, and Kirk insists on asking which door is meant. A new knock arrives from beyond the second door. The anomaly remains unresolved.
+- **Book IV, Chapter LVI — “The Word Before Permission”:** continues the Office's limited handoff trial. The corrected receipt is usable for custody evidence, while the alarm sequence and old stair access remain separately unapproved. Peter's envelope is received without being opened or treated as an accepted request. Kirk and Joseph share a private lunch conversation that leaves their relationship open and unforced.
+- **Book V, Chapter LXXXVI — “The Photograph on the Mantel”:** follows the garden repair and group photograph. Gilford chooses to keep a copy in his room, without the choice being treated as a promise to stay. The first heavy rain provides a follow-up drainage check; the path and wall hold, and the squirrel remains wild.
+
+These chapters apply the long-form standard through scene, dialogue, practical action, and accumulated consequences. They do not resolve the Book I anomaly, grant access in Book IV, or convert Gilford's attachment into an obligation in Book V. The three manuscripts retain separate continuities.

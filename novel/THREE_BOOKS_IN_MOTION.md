@@ -234,3 +234,8 @@ These chapters apply the long-form standard through scene, dialogue, practical a
 - **Book III, Section LXXVII — “The People Who Did Not Return”:** the voluntary practice study gains a small further sample. The original threshold still flags ordinary play, while the contextual view improves description without establishing intent or validated classification. The report is corrected, participant choice remains protected, and the findings stay descriptive with no enforcement use. A final method review is proposed, not yet approved.
 
 The numbered series' Book II and Book III have now each advanced in their canonical manuscripts. The separate Kirk Expedition remains unnumbered and is not used as a substitute for Book II.
+
+
+## Series-wide growth continuity — 2 January 2027
+
+The user's governing direction is now explicit: every saga is ultimately a growth arc, and character size is never lost. The new cumulative growth law in `FICTION_ENGINE.md` applies across Books I–V and continuing canon branches. Growth is gradual, individual, proportionally varied, and inherited by every later scene; ordinary scenes retain the current larger baseline through body movement, clothing, furniture, architecture, equipment, and social space. New continuations: Book I Chapter LXXIV (“The Mark That Stayed”); Book II Chapter LIII (“The Body That the Old Coat Remembered”); Book III Section LXXVIII (“A Larger Measure of Practice”); Book IV Chapter LVII (“The Doorway That Had to Change”); Book V Chapter LXXXVII (“The Coat on the Peg”).

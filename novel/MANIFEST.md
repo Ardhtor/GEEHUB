@@ -856,3 +856,12 @@ The non-canon branch in `novel/PARALLEL_UNIVERSE_KIRK_JOSEPH.md` now contains se
 ## Multi-book continuation — 2 January 2027
 
 New chapters added and read back in three active manuscripts: Book I, Continuation 03, Chapter LXXIII, “The Room That Could Hear Them”; Book IV, Chapter LVI, “The Word Before Permission”; and Book V, Chapter LXXXVI, “The Photograph on the Mantel.” The additions continue each manuscript from its actual latest endpoint, preserve its separate cast and unresolved threads, and use longer connected scenes with practical and relational consequences. The cross-book continuation register is recorded in `novel/THREE_BOOKS_IN_MOTION.md`. No unresolved anomaly, access request, relationship decision, or domestic obligation is declared settled by implication.
+
+
+## Book II — Chapter LII, “The Line Beneath the Water” — 2 January 2027
+
+The stonewright's second visit identifies a possible buried drain chamber on the eastern side of the hatch. The old maintenance register records a chamber covered after settlement and names a junior keeper, Matteo, but the records do not establish that his later entries concern the same work. The stonewright requires a non-invasive ground survey and further water readings before proposing any inspection opening. The cover remains closed; no excavation, lifting, or load test is authorised.
+
+## Book III — Section LXXVII, “The People Who Did Not Return” — 2 January 2027
+
+The voluntary practice study receives a further small sample. Its threshold continues to flag ordinary sequences, while the contextual display makes surrounding actions easier to describe without establishing intent or a validated classification. The report is corrected to distinguish an informative display from a proven more accurate measure. Participants retain control over explanations and withdrawal; non-participation is not treated as evidence. Findings remain descriptive only, with no use for ranking, discipline, or accusation. A possible final review is proposed but not authorised.

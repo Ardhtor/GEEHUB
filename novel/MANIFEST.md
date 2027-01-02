@@ -865,3 +865,14 @@ The stonewright's second visit identifies a possible buried drain chamber on the
 ## Book III — Section LXXVII, “The People Who Did Not Return” — 2 January 2027
 
 The voluntary practice study receives a further small sample. Its threshold continues to flag ordinary sequences, while the contextual display makes surrounding actions easier to describe without establishing intent or a validated classification. The report is corrected to distinguish an informative display from a proven more accurate measure. Participants retain control over explanations and withdrawal; non-participation is not treated as evidence. Findings remain descriptive only, with no use for ranking, discipline, or accusation. A possible final review is proposed but not authorised.
+
+
+## Series-wide canon — cumulative physical growth — 2 January 2027
+
+All sagas are growth arcs. For every adult character whose physical development is part of a saga, size accumulates across the chronology and is never silently lost or reset. Growth proceeds gradually, at individual rates and with distinct proportional changes, and remains present in ordinary scenes through fit, reach, posture, movement, strength, furniture, clothing, architecture, tools, and social space. No exact measurements are invented without evidence. Each later chapter inherits the latest established body baseline. This rule is codified in `FICTION_ENGINE.md` and applies to Books I–V and continuing canon branches.
+
+- **Book I, Chapter LXXIV — “The Mark That Stayed”:** Kirk, Luke, and Joseph register modest, distinct changes in body proportions; clothing and furniture are adapted to their current size, and Tyler preserves the sequence as cumulative rather than cyclical.
+- **Book II, Chapter LIII — “The Body That the Old Coat Remembered”:** the Master's continuing growth is carried into clothing, riding equipment, and the lower-yard gate; the old coat becomes a historical artifact rather than a target size.
+- **Book III, Section LXXVIII — “A Larger Measure of Practice”:** Marek and Dan show different rates of development, prompting the university gym to adapt equipment without imposing one body standard.
+- **Book IV, Chapter LVII — “The Doorway That Had to Change”:** Kirk's larger upper-body baseline affects the Office entrance and work clothing; access review and security testing remain distinct.
+- **Book V, Chapter LXXXVII — “The Coat on the Peg”:** Gilford's gradual growth changes the fit of his coat and his movement through the inn; the old garment is retained as a record, not a former size to return to.

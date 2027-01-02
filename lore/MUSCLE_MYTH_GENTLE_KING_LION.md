@@ -3166,3 +3166,38 @@ Status: active canon and continuing novel. The source artwork, its interpretatio
 &emsp;&emsp;Rinaldo brought lunch to the western table: lentils with herbs, warm bread, sliced tomatoes, and a dish of baked apples. The Master put the drawing away before they ate. For once, no one tried to settle the question between mouthfuls.
 
 &emsp;&emsp;Afterward, the new readings were copied into the works ledger, the original drawing was returned to its sleeve, and the inspection boundary was checked. The channel was clear. The hatch remained closed. The water had given them a useful observation, not a verdict, and the missing retaining course had made the next inspection more important rather than less.
+
+
+## Chapter LII — The Line Beneath the Water
+
+&emsp;&emsp;The stonewright returned with the eastern drawing folded inside a square of oilcloth. She had brought the same two assistants as before, though this time one carried a shallow wooden case of measuring tools and the other a bundle of narrow boards for marking the ground. The Master met them at the western table, where Halven had laid out the rain readings, the old foundation plan, and a copy of the later alteration note. Paolo had made coffee, and Rinaldo had put out bread, cheese, and the last of the baked apples. The quarry man who had complained about waiting arrived before the visitors had finished eating, but he sat down when the Master indicated the empty place and did not ask whether they could begin.
+
+&emsp;&emsp;The stonewright studied the drawing without speaking. She compared the eastern retaining course with the measurements taken at the curb, then turned the sheet until its orientation matched the slope beyond the hatch. A faint line, almost lost where the paper had been rubbed, continued beneath the later notation and ended at a small square that had not appeared in the first copy. Halven brought the maintenance register from its sleeve. The square was marked there as a drain chamber, but the entry had been crossed through and replaced by the words *covered after settlement*. No date accompanied the correction, and the hand was not the same as the one that had drawn the plan.
+
+&emsp;&emsp;“That is the thing we need to find,” the stonewright said. “Not the chamber itself. The ground line that leads to it.” She asked Halven to show her the upper channel and the place where the water slowed after rain. They walked the route without disturbing the soil, placing the narrow boards at measured intervals and sighting across them. The channel's fall was consistent until it reached the eastern side of the hatch, where the surface dipped slightly and then rose again. It was too small a change to explain the whole delay, but it was enough to make the old drain line plausible.
+
+&emsp;&emsp;The impatient quarry man crouched beside the marked boundary. “If the chamber is there, we could open the ground from the outside and reach it without touching the cover.”
+
+&emsp;&emsp;“You could,” the stonewright said. “That does not mean you should.” She showed him the drawing's faint line and the later repair note. “If this chamber was covered after settlement, the ground around it may have been packed to carry a load that the original plan never expected. We do not know whether the drain was abandoned, diverted, or simply sealed. Digging toward it could remove the support we are trying to understand.” The man looked at the slope, then at the hatch. He did not like the answer, but this time he asked what evidence would allow them to proceed.
+
+&emsp;&emsp;The stonewright proposed a non-invasive survey of the eastern strip and a second set of water observations after the next rain. She would compare the ground profile with the original plan and the altered drawing, then decide whether a small inspection opening could be made beyond the curb. Even that opening would require a written method, a marked exclusion area, and someone responsible for checking the ground as it was exposed. The cover would remain closed, and no frame would be priced until the buried support had been understood. Halven wrote each condition into the works ledger while the assistants checked the board positions and copied the measurements.
+
+&emsp;&emsp;At the table, Paolo found the old register's crossed-out entry. The correction had been made in a hurried hand, but beneath it someone had written a name: Matteo, junior keeper. There was no explanation of what Matteo had seen or why the chamber had been covered. Rinaldo remembered a family of keepers who had lived near the western wall, though he could not say whether this was the same man. The Master asked Halven to search the household rolls and the old maintenance accounts, not to identify Matteo by guesswork but to find whether the name appeared alongside a payment, a repair, or a transfer of responsibility.
+
+&emsp;&emsp;“If we find him?” Paolo asked.
+
+&emsp;&emsp;“Then we ask what he recorded,” the Master said. “We do not ask him to confirm what we have already decided.”
+
+&emsp;&emsp;The stonewright listened while she packed her instruments. She said the name might be useful, but the physical survey must stand on its own. A keeper's memory could explain why a line had been altered; it could not certify the present condition of a buried support. The Master agreed and asked her to send the estimate in two parts, one for the surface survey and one for any later inspection opening, each with its own assumptions and limits. She promised nothing about the date. The ground would be surveyed when the instruments and the weather allowed it, not when the quarry men grew tired of waiting.
+
+&emsp;&emsp;Lunch was served after the visitors had gone: river fish with parsley, white beans, onions cooked slowly in oil, and a loaf Rinaldo had scored before baking. The quarry man ate quietly, then asked Halven to show him the boundary boards once more. He wanted to know which parts of the slope could be cleared of loose vegetation without affecting the survey. Halven marked the permitted strip and the areas that must remain untouched. The man repeated the limits aloud, not as a challenge but to make certain he had understood them. For the first time, his impatience had become a question about how to help without spoiling the work.
+
+&emsp;&emsp;That afternoon, Halven searched the household rolls. Matteo appeared twice, once as a junior keeper and once beside a small payment for replacing a channel grate. The second entry was dated several years after the alteration note, but the amount was too small to explain the work at the hatch. A third reference appeared in a margin: *sent to the lower orchard after the winter water*. There was no account of what had happened there, and no proof that this Matteo was the same man who had marked the chamber. Halven copied the entries and left the original register in its sleeve.
+
+&emsp;&emsp;The Master read the copies at the end of the day. “We have a name, a possible drain, and a reason to look more carefully.”
+
+&emsp;&emsp;“Not a reason to open it,” Paolo said.
+
+&emsp;&emsp;“No. A reason to know what we are looking at before we do anything else.”
+
+&emsp;&emsp;Outside, the channel carried only a thin stream. The eastern slope held its shape, and the cover remained where it had been for years. The next rain might reveal whether the water followed the old line or found another way through the ground. Until then, the work belonged to the records, the survey, and the people qualified to interpret them. Halven added Matteo's references to the file without joining them into a story. There was still more than one possible explanation, and the men had finally learned to leave room for that.
